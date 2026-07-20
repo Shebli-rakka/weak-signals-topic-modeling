@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import traceback
+from datetime import datetime
+
+import pandas as pd
+from sentence_transformers import SentenceTransformer
+
+from common import PROJECT_DIR, ensure_dir, load_models
+
+
+def main() -> None:
+    rows = []
+    ensure_dir(PROJECT_DIR / "outputs/reports")
+    for model in load_models():
+        started = datetime.now()
+        status = "ok"
+        error = ""
+        actual_dim = None
+        try:
+            st = SentenceTransformer(model["model_id"], trust_remote_code=bool(model.get("trust_remote_code", False)))
+            text = (model.get("document_prefix") or "") + "This is a test sentence."
+            emb = st.encode([text], normalize_embeddings=bool(model.get("normalize_embeddings", True)))
+            actual_dim = int(emb.shape[1])
+            if actual_dim != int(model["expected_dimension"]):
+                status = "dimension_mismatch"
+                error = f"expected {model['expected_dimension']} got {actual_dim}"
+        except Exception:
+            status = "failed"
+            error = traceback.format_exc()
+        rows.append({**model, "status": status, "actual_dimension": actual_dim, "error": error, "started_at": started.isoformat(), "finished_at": datetime.now().isoformat()})
+        print(f"{model['model_slug']}: {status} {error[:120]}")
+    df = pd.DataFrame(rows)
+    csv_path = PROJECT_DIR / "outputs/reports/model_download_status.csv"
+    md_path = PROJECT_DIR / "outputs/reports/model_download_status.md"
+    df.to_csv(csv_path, index=False)
+    md_path.write_text("# Model Download Status\n\n```csv\n" + df[["model_slug", "model_id", "status", "actual_dimension", "error"]].to_csv(index=False) + "```\n", encoding="utf-8")
+    print(f"Wrote {csv_path} and {md_path}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+*.conda/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+*.pid
+
+# Heavy data and outputs
+cache/
+data/
+raw_data/
+processed_data/
+embeddings/
+outputs/
+runs/
+checkpoints/
+models/
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Temporary / backups
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.xdv

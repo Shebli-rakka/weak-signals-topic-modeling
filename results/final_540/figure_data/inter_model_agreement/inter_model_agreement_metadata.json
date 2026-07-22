@@ -1,0 +1,32 @@
+{
+  "script": "scripts/generate_inter_model_agreement_figures.py",
+  "input_file": "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_metrics.csv",
+  "plot_data_file": "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_plot_data.csv",
+  "data_output_dir": "results/final_540/figure_data/inter_model_agreement",
+  "png_output_dir": "results/final_540/figures/inter_model_agreement/png",
+  "pdf_output_dir": "results/final_540/figures/inter_model_agreement/pdf",
+  "rows_used": 60,
+  "expected_rows": 60,
+  "source_experiment_grid": "540 configurations",
+  "umap_dimensions": [
+    2,
+    5,
+    10,
+    20,
+    30
+  ],
+  "alignment_thresholds": [
+    0.5,
+    0.7
+  ],
+  "hdbscan_min_cluster_size": [
+    5,
+    10
+  ],
+  "metrics": [
+    "fleiss_kappa_toa_binary",
+    "majority_agreement_toa_binary"
+  ],
+  "palette": "cividis sampled at positions 0.18, 0.55, 0.82 for datasets and 0.25, 0.75 for metrics",
+  "important_design_choice": "Each metric uses an adaptive zoomed y-axis; majority agreement is not plotted on [0, 1]."
+}

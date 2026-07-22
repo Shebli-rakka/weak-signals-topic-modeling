@@ -1,0 +1,261 @@
+{
+  "work_id": "W3022313073",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "A METHOD TO DISTINGUISH SAFE FROM LESS SAFE DRIVING",
+  "doi": "10.1016/b978-0-08-029365-3.50036-5",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1984.0,
+  "TT": 1987.0,
+  "TI": 1987.0,
+  "anticipation_years": 3.0,
+  "global_topic_id_at_TI": 43.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 12,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 9,
+    "Tfirst": 3
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "traffic",
+      4
+    ],
+    [
+      "safe",
+      4
+    ],
+    [
+      "prediction",
+      3
+    ],
+    [
+      "time",
+      2
+    ],
+    [
+      "distinguish",
+      2
+    ],
+    [
+      "less",
+      2
+    ],
+    [
+      "driving",
+      2
+    ],
+    [
+      "fuzzy",
+      2
+    ],
+    [
+      "controller",
+      2
+    ],
+    [
+      "automobile",
+      2
+    ],
+    [
+      "speed",
+      2
+    ],
+    [
+      "control",
+      2
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "traffic",
+      4
+    ],
+    [
+      "safe",
+      4
+    ],
+    [
+      "prediction",
+      3
+    ],
+    [
+      "time",
+      2
+    ],
+    [
+      "distinguish",
+      2
+    ],
+    [
+      "less",
+      2
+    ],
+    [
+      "driving",
+      2
+    ],
+    [
+      "fuzzy",
+      2
+    ],
+    [
+      "controller",
+      2
+    ],
+    [
+      "automobile",
+      2
+    ],
+    [
+      "speed",
+      2
+    ],
+    [
+      "control",
+      2
+    ],
+    [
+      "long",
+      2
+    ],
+    [
+      "term",
+      2
+    ],
+    [
+      "flow",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.917,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.167,
+  "artifact_flags": [],
+  "quality_score": -5.9,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W2036652878",
+      "title_clean": "A microprocessor based device for traffic investigation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/0303-1268(80)90164-9"
+    },
+    {
+      "work_id": "W2055852895",
+      "title_clean": "A Multimicroprocessor System for Real-Time Classification of Railroad Track Flaws",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1982,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1109/tc.1982.1675910"
+    },
+    {
+      "work_id": "W2658041642",
+      "title_clean": "A Method to Distinguish Safe from Less Safe Driving",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/s1474-6670(17)62565-5"
+    },
+    {
+      "work_id": "W2714880811",
+      "title_clean": "Application of Fuzzy Controller to Automobile Speed Control System",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/s1474-6670(17)62003-2"
+    },
+    {
+      "work_id": "W1971572506",
+      "title_clean": "State prediction for environmental noise system by a generalized adaptive function model",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1984,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1121/1.390760"
+    },
+    {
+      "work_id": "W3022313073",
+      "title_clean": "A METHOD TO DISTINGUISH SAFE FROM LESS SAFE DRIVING",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1984,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/b978-0-08-029365-3.50036-5"
+    },
+    {
+      "work_id": "W3022736192",
+      "title_clean": "A METHOD FOR ANALYSING TRAFFIC STREAMS IN AN URBAN NETWORK",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1984,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/b978-0-08-029365-3.50047-x"
+    },
+    {
+      "work_id": "W2316220593",
+      "title_clean": "Speed Control of Automobile by Fuzzy Logic Controller",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.9746/sicetr1965.21.984"
+    },
+    {
+      "work_id": "W2647251289",
+      "title_clean": "Quantitative Evaluation of Railway Vehicle Behaviour using Time Series Analysis Techniques",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/s1474-6670(17)60703-1"
+    },
+    {
+      "work_id": "W2040319534",
+      "title_clean": "Use of Machine Learning to Generate Rules",
+      "taxonomy_case": "Tfirst",
+      "TA": 1987,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.5244/c.1.4"
+    },
+    {
+      "work_id": "W24781188",
+      "title_clean": "Long Term Prediction of Traffic Flow",
+      "taxonomy_case": "Tfirst",
+      "TA": 1987,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/s1474-6670(17)55876-0"
+    },
+    {
+      "work_id": "W4242822682",
+      "title_clean": "LONG TERM PREDICTION OF TRAFFIC FLOW",
+      "taxonomy_case": "Tfirst",
+      "TA": 1987,
+      "TT": 1987.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/b978-0-08-033438-7.50015-x"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

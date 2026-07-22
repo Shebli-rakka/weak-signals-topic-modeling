@@ -1,0 +1,404 @@
+work_id,title_clean,taxonomy_case,TA,TT,TI,doi_clean
+W2963701245,DNNVM: End-to-End Compiler Leveraging Heterogeneous Optimizations on FPGA-Based CNN Accelerators,Tlate,2020,2019.0,2020.0,10.1109/tcad.2019.2930577
+W2969210150,Optimal memory-aware backpropagation of deep join networks,Tlate,2020,2019.0,2020.0,10.1098/rsta.2019.0049
+W2979411997,A High-Throughput Solver for Marginalized Graph Kernels on GPU,Tlate,2020,2019.0,2020.0,10.1109/ipdps47924.2020.00080
+W3004208721,Characterizing and Understanding GCNs on GPU,Tlate,2020,2019.0,2020.0,10.1109/lca.2020.2970395
+W3004495293,Scalable Deep Learning on Distributed Infrastructures,Tlate,2020,2019.0,2020.0,10.1145/3363554
+W3007713149,Accelerating Stochastic Gradient Descent Based Matrix Factorization on FPGA,Tlate,2020,2019.0,2020.0,10.1109/tpds.2020.2974744
+W3017228913,HyGCN: A GCN Accelerator with Hybrid Architecture,Tlate,2020,2019.0,2020.0,10.1109/hpca47549.2020.00012
+W3031175261,PSGraph: How Tencent trains extremely large-scale graphs with Spark?,Tlate,2020,2019.0,2020.0,10.1109/icde48307.2020.00137
+W3035104014,Accelerating Large Scale GCN Inference on FPGA,Tlate,2020,2019.0,2020.0,10.1109/fccm48280.2020.00074
+W3041406277,On the Limits of Parallelizing Convolutional Neural Networks on GPUs,Tlate,2020,2019.0,2020.0,10.1145/3350755.3400266
+W3042370959,PCGCN: Partition-Centric Processing for Accelerating Graph Convolutional Network,Tlate,2020,2019.0,2020.0,10.1109/ipdps47924.2020.00100
+W3046757167,Hardware Acceleration of Large Scale GCN Inference,Tlate,2020,2019.0,2020.0,10.1109/asap49362.2020.00019
+W3083169979,GNN-PIM: A Processing-in-Memory Architecture for Graph Neural Networks,Tlate,2020,2019.0,2020.0,10.1007/978-981-15-8135-9_6
+W3084654275,Optimizing DNN computation graph using graph substitutions,Tlate,2020,2019.0,2020.0,10.14778/3407790.3407857
+W3084983693,G 3,Tlate,2020,2019.0,2020.0,10.14778/3415478.3415482
+W3086238199,AGL,Tlate,2020,2019.0,2020.0,10.14778/3415478.3415539
+W3086821706,FPGAN: An FPGA Accelerator for Graph Attention Networks With Software and Hardware Co-Optimization,Tlate,2020,2019.0,2020.0,10.1109/access.2020.3023946
+W3090463910,Towards a Deep-Pipelined Architecture for Accelerating Deep GCN on a Multi-FPGA Platform,Tlate,2020,2019.0,2020.0,10.1007/978-3-030-60245-1_36
+W3091862797,Hardware Acceleration of Graph Neural Networks,Tlate,2020,2019.0,2020.0,10.1109/dac18072.2020.9218751
+W3096566397,PaGraph,Tlate,2020,2019.0,2020.0,10.1145/3419111.3421281
+W3109408276,EDGES: An Efficient Distributed GraphEmbedding System on GPU clusters,Tlate,2020,2019.0,2020.0,10.1109/tpds.2020.3041219
+W3111142806,fuseGNN,Tlate,2020,2019.0,2020.0,10.1145/3400302.3415610
+W3111579839,DeepBurning-GL,Tlate,2020,2019.0,2020.0,10.1145/3400302.3415645
+W3113274901,Not Half Bad: Exploring Half-Precision in Graph Convolutional Neural Networks,Tlate,2020,2019.0,2020.0,10.1109/bigdata50022.2020.9378263
+W3113443077,A Novel Inference Algorithm for Large Sparse Neural Network using Task Graph Parallelism,Tlate,2020,2019.0,2020.0,10.1109/hpec43674.2020.9286218
+W3115445994,Scalable Graph Convolutional Network based Link Prediction on a Distributed Graph Database Server,Tlate,2020,2019.0,2020.0,10.1109/cloud49709.2020.00028
+W3117528324,SGQuant: Squeezing the Last Bit on Graph Neural Networks with Specialized Quantization,Tlate,2020,2019.0,2020.0,10.1109/ictai50040.2020.00198
+W3119315853,Graph Representation Matters in Device Placement,Tlate,2020,2019.0,2020.0,10.1145/3429882.3430104
+W3129879130,An Intelligent Algorithm for Mapping of Applications on Parallel Reconfigurable Systems,Tlate,2020,2019.0,2020.0,10.1109/icspis51611.2020.9349558
+W3130421533,FeatGraph: A Flexible and Efficient Backend for Graph Neural Network Systems,Tlate,2020,2019.0,2020.0,10.1109/sc41405.2020.00075
+W3132695675,GE-SpMM: General-Purpose Sparse Matrix-Matrix Multiplication on GPUs for Graph Neural Networks,Tlate,2020,2019.0,2020.0,10.1109/sc41405.2020.00076
+W3133028082,Reducing Communication in Graph Neural Network Training,Tlate,2020,2019.0,2020.0,10.1109/sc41405.2020.00074
+W3134987482,A Survey of FPGA Based on Graph Convolutional Neural Network Accelerator,Tlate,2020,2019.0,2020.0,10.1109/icceic51584.2020.00026
+W3135280793,S-GAT: Accelerating Graph Attention Networks Inference on FPGA Platform with Shift Operation,Tlate,2020,2019.0,2020.0,10.1109/icpads51040.2020.00093
+W3136083603,Memory Efficient Graph Convolutional Network based Distributed Link Prediction,Tlate,2020,2019.0,2020.0,10.1109/bigdata50022.2020.9377874
+W3138061975,Q-learning for Statically Scheduling DAGs,Tlate,2020,2019.0,2020.0,10.1109/bigdata50022.2020.9378062
+W3159953606,DistDGL: Distributed Graph Neural Network Training for Billion-Scale Graphs,Tlate,2020,2019.0,2020.0,10.1109/ia351965.2020.00011
+W3162426571,A Graph Signal Processing Based Strategy for Deep Neural Network Inference,Tlate,2020,2019.0,2020.0,10.1109/icise51755.2020.00107
+W3047846843,EnGN: A High-Throughput and Energy-Efficient Accelerator for Large Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/tc.2020.3014632
+W3086866381,"Accurate, efficient and scalable training of Graph Neural Networks",Tlate,2021,2019.0,2021.0,10.1016/j.jpdc.2020.08.011
+W3090369187,Computing Graph Neural Networks: A Survey from Algorithms to Accelerators,Tlate,2021,2019.0,2021.0,10.1145/3477141
+W3101644761,High performance GPU primitives for graph-tensor learning operations,Tlate,2021,2019.0,2021.0,10.1016/j.jpdc.2020.10.011
+W3119015011,Distributed Training of Graph Convolutional Networks,Tlate,2021,2019.0,2021.0,10.1109/tsipn.2020.3046237
+W3119613749,Distance-Weighted Graph Neural Networks on FPGAs for Real-Time Particle Reconstruction in High Energy Physics,Tlate,2021,2019.0,2021.0,10.3389/fdata.2020.598927
+W3129651170,A Framework for Optimizing GCN Inference on FPGA,Tlate,2021,2019.0,2021.0,10.1145/3431920.3439456
+W3132185085,Understanding and bridging the gaps in current GNN performance optimizations,Tlate,2021,2019.0,2021.0,10.1145/3437801.3441585
+W3136941290,Efficient Data Loader for Fast Sampling-Based GNN Training on Large Graphs,Tlate,2021,2019.0,2021.0,10.1109/tpds.2021.3065737
+W3137187143,A Taxonomy for Classification and Comparison of Dataflows for GNN Accelerators,Tlate,2021,2019.0,2021.0,10.2172/1817326
+W3137434516,An Edge Attribute-Wise Partitioning and Distributed Processing of R-GCN Using GPUs,Tlate,2021,2019.0,2021.0,10.1007/978-3-030-71593-9_10
+W3138871094,Empirical analysis of performance bottlenecks in graph neural network training and inference with GPUs,Tlate,2021,2019.0,2021.0,10.1016/j.neucom.2021.03.015
+W3155058481,"ADGraph: Accurate, Distributed Training on Large Graphs",Tlate,2021,2019.0,2021.0,10.5121/csit.2021.110408
+W3157609068,GCNAX: A Flexible and Energy-efficient Accelerator for Graph Convolutional Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/hpca51647.2021.00070
+W3157784283,Characterizing the Communication Requirements of GNN Accelerators: A Model-Based Approach,Tlate,2021,2019.0,2021.0,10.1109/iscas51556.2021.9401612
+W3157805807,FlexGraph,Tlate,2021,2019.0,2021.0,10.1145/3447786.3456229
+W3158027451,Seastar,Tlate,2021,2019.0,2021.0,10.1145/3447786.3456247
+W3158057740,A computational-graph partitioning method for training memory-constrained DNNs,Tlate,2021,2019.0,2021.0,10.1016/j.parco.2021.102792
+W3158399077,GNNMark: A Benchmark Suite to Characterize Graph Neural Network Training on GPUs,Tlate,2021,2019.0,2021.0,10.1109/ispass51385.2021.00013
+W3158444059,Lazy Batching: An SLA-aware Batching System for Cloud Machine Learning Inference,Tlate,2021,2019.0,2021.0,10.1109/hpca51647.2021.00049
+W3158520854,Scalable Graph Neural Network Training,Tlate,2021,2019.0,2021.0,10.1145/3469379.3469387
+W3159049185,Performance Analysis of Graph Neural Network Frameworks,Tlate,2021,2019.0,2021.0,10.1109/ispass51385.2021.00029
+W3159109662,DGCL,Tlate,2021,2019.0,2021.0,10.1145/3447786.3456233
+W3159894882,Accelerating graph sampling for graph machine learning using GPUs,Tlate,2021,2019.0,2021.0,10.1145/3447786.3456244
+W3159919993,Executing Graphs with OpenCL,Tlate,2021,2019.0,2021.0,10.1145/3456669.3456681
+W3162616539,Binary Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/cvpr46437.2021.00937
+W3163666602,Hardware Acceleration for GCNs via Bidirectional Fusion,Tlate,2021,2019.0,2021.0,10.1109/lca.2021.3077956
+W3165484655,Accelerating large scale real-time GNN inference using channel pruning,Tlate,2021,2019.0,2021.0,10.14778/3461535.3461547
+W3167254314,Global Neighbor Sampling for Mixed CPU-GPU Training on Giant Graphs,Tlate,2021,2019.0,2021.0,10.1145/3447548.3467437
+W3172512547,BoostGCN: A Framework for Optimizing GCN Inference on FPGA,Tlate,2021,2019.0,2021.0,10.1109/fccm51124.2021.00012
+W3173204484,FusedMM: A Unified SDDMM-SpMM Kernel for Graph Embedding and Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/ipdps49936.2021.00034
+W3173701743,Co-Exploration of Graph Neural Network and Network-on-Chip Design Using AutoML,Tlate,2021,2019.0,2021.0,10.1145/3453688.3461741
+W3173938498,GraphGem: Optimized Scalable System for Graph Convolutional Networks,Tlate,2021,2019.0,2021.0,10.1145/3448016.3450573
+W3175760959,Vertex-Centric Visual Programming for Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1145/3448016.3452770
+W3177242809,Making a Better Use of Caches for GCN Accelerators with Feature Slicing and Automatic Tile Morphing,Tlate,2021,2019.0,2021.0,10.1109/lca.2021.3090954
+W3180004386,Brief Industry Paper: optimizing Memory Efficiency of Graph Neural Networks on Edge Computing Platforms,Tlate,2021,2019.0,2021.0,10.1109/rtas52030.2021.00048
+W3188994034,Query-driven video event processing for the internet of multimedia things,Tlate,2021,2019.0,2021.0,10.14778/3476311.3476360
+W3189583948,An Allreduce Algorithm and Network Co-design for Large-Scale Training of Distributed Deep Learning,Tlate,2021,2019.0,2021.0,10.1109/ccgrid51090.2021.00049
+W3191403452,Template-Based Adaptive Training Acceleration Framework for Deep Learning Algorithms,Tlate,2021,2019.0,2021.0,10.3724/sp.j.1089.2021.18587
+W3191930089,Characterizing Input-sensitivity in Tightly-Coupled Collaborative Graph Algorithms,Tlate,2021,2019.0,2021.0,10.1109/ccgrid51090.2021.00038
+W3193907509,Freeing hybrid distributed AI training configuration,Tlate,2021,2019.0,2021.0,10.1145/3468264.3473104
+W3195988899,Accelerating GNN training with locality-aware partial execution,Tlate,2021,2019.0,2021.0,10.1145/3476886.3477515
+W3196351861,Understanding the Implication of Non-Volatile Memory for Large-Scale Graph Neural Network Training,Tlate,2021,2019.0,2021.0,10.1109/lca.2021.3098943
+W3196860522,Improved Partitioning Graph Embedding Framework for Small Cluster,Tlate,2021,2019.0,2021.0,10.1007/978-3-030-82136-4_17
+W3198239267,Large graph convolutional network training with GPU-oriented data communication architecture,Tlate,2021,2019.0,2021.0,10.14778/3476249.3476264
+W3198596759,Efficient Asynchronous GCN Training on a GPU Cluster,Tlate,2021,2019.0,2021.0,10.1109/icpads53394.2021.00086
+W3199624392,DyGA: A Hardware-Efficient Accelerator With Traffic-Aware Dynamic Scheduling for Graph Convolutional Networks,Tlate,2021,2019.0,2021.0,10.1109/tcsi.2021.3112826
+W3200832253,G-CoS: GNN-Accelerator Co-Search Towards Both Better Accuracy and Efficiency,Tlate,2021,2019.0,2021.0,10.1109/iccad51958.2021.9643549
+W3201267481,ACE-GCN: A Fast Data-driven FPGA Accelerator for GCN Embedding,Tlate,2021,2019.0,2021.0,10.1145/3470536
+W3201504383,Performance and Accuracy Tradeoffs for Training Graph Neural Networks on ReRAM-Based Architectures,Tlate,2021,2019.0,2021.0,10.1109/tvlsi.2021.3110721
+W3201678711,Automatic Generation of High-Performance Inference Kernels for Graph Neural Networks on Multi-Core Systems,Tlate,2021,2019.0,2021.0,10.1145/3472456.3473511
+W3206504463,DistGNN,Tlate,2021,2019.0,2021.0,10.1145/3458817.3480856
+W3206743063,I-GCN: A Graph Convolutional Network Accelerator with Runtime Locality Enhancement through Islandization,Tlate,2021,2019.0,2021.0,10.1145/3466752.3480113
+W3207203625,2PGraph: Accelerating GNN Training over Large Graphs on GPU Clusters,Tlate,2021,2019.0,2021.0,10.1109/cluster48925.2021.00036
+W3211445324,PIMGCN: A ReRAM-Based PIM Design for Graph Convolutional Network Acceleration,Tlate,2021,2019.0,2021.0,10.1109/dac18074.2021.9586231
+W3211571895,TARe: Task-Adaptive in-situ ReRAM Computing for Graph Learning,Tlate,2021,2019.0,2021.0,10.1109/dac18074.2021.9586193
+W3213228850,DyGNN: Algorithm and Architecture Support of Dynamic Pruning for Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/dac18074.2021.9586298
+W3214431650,BlockGNN: Towards Efficient GNN Acceleration Using Block-Circulant Weight Matrices,Tlate,2021,2019.0,2021.0,10.1109/dac18074.2021.9586181
+W3214596035,A Parallel Algorithm for Neural Computing,Tlate,2021,2019.0,2021.0,10.4324/9781315784076-102
+W3214705685,GNNerator: A Hardware/Software Framework for Accelerating Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/dac18074.2021.9586122
+W4200014673,Crossbar based Processing in Memory Accelerator Architecture for Graph Convolutional Networks,Tlate,2021,2019.0,2021.0,10.1109/iccad51958.2021.9643465
+W4200072843,A Survey: Handling Irregularities in Neural Network Acceleration with FPGAs,Tlate,2021,2019.0,2021.0,10.1109/hpec49654.2021.9622877
+W4200090124,Fast Sparse Deep Neural Network Inference with Flexible SpMM Optimization Space Exploration,Tlate,2021,2019.0,2021.0,10.1109/hpec49654.2021.9622791
+W4200294488,PCGraph: Accelerating GNN Inference on Large Graphs via Partition Caching,Tlate,2021,2019.0,2021.0,10.1109/ispa-bdcloud-socialcom-sustaincom52081.2021.00048
+W4200388509,DARe: DropLayer-Aware Manycore ReRAM architecture for Training Graph Neural Networks,Tlate,2021,2019.0,2021.0,10.1109/iccad51958.2021.9643511
+W4200467895,Efficient Neighbor-Sampling-based GNN Training on CPU-FPGA Heterogeneous Platform,Tlate,2021,2019.0,2021.0,10.1109/hpec49654.2021.9622822
+W4200504397,GCN Inference Acceleration using High-Level Synthesis,Tlate,2021,2019.0,2021.0,10.1109/hpec49654.2021.9622801
+W4205331659,Accelerate Graph Neural Network Training by Reusing Batch Data on GPUs,Tlate,2021,2019.0,2021.0,10.1109/ipccc51483.2021.9679362
+W4205645269,CM-GCN: A Distributed Framework for Graph Convolutional Networks using Cohesive Mini-batches,Tlate,2021,2019.0,2021.0,10.1109/bigdata52589.2021.9671931
+W4205834599,Accelerating Large Sparse Neural Network Inference using GPU Task Graph Parallelism,Tlate,2021,2019.0,2021.0,10.1109/tpds.2021.3138856
+W4205993941,SGCNAX: A Scalable Graph Convolutional Neural Network Accelerator with Workload Balancing,Tlate,2021,2019.0,2021.0,10.1109/tpds.2021.3133691
+W4213377719,SPNC: Fast Sum-Product Network Inference,Tlate,2021,2019.0,2021.0,10.1007/978-3-030-93736-2_31
+W4214517123,Auto Graph Encoder-Decoder for Neural Network Pruning,Tlate,2021,2019.0,2021.0,10.1109/iccv48922.2021.00630
+W4285326066,A Gather Accelerator for GNNs on FPGA Platform,Tlate,2021,2019.0,2021.0,10.1109/icpads53394.2021.00015
+W3162147375,Rubik: A Hierarchical Architecture for Efficient Graph Neural Network Training,Tlate,2022,2019.0,2022.0,10.1109/tcad.2021.3079142
+W3196391965,Latency-Driven Model Placement for Efficient Edge Intelligence Service,Tlate,2022,2019.0,2022.0,10.1109/tsc.2021.3109094
+W3209244307,Optimizing Sparse Matrix Multiplications for Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1007/978-3-030-99372-6_7
+W3214543564,JMSNAS: Joint Model Split and Neural Architecture Search for Learning over Mobile Edge Networks,Tlate,2022,2019.0,2022.0,10.1109/iccworkshops53468.2022.9814499
+W3215128276,p2pGNN: A Decentralized Graph Neural Network for Node Classification in Peer-to-Peer Networks,Tlate,2022,2019.0,2022.0,10.1109/access.2022.3159688
+W4205778716,G-Nmp: Accelerating Graph Neural Networks with Dimm-Based Near-Memory Processing,Tlate,2022,2019.0,2022.0,10.2139/ssrn.4007736
+W4210631684,GDLL: A Scalable and Share Nothing Architecture Based Distributed Graph Neural Networks Framework,Tlate,2022,2019.0,2022.0,10.1109/access.2022.3148126
+W4210760472,Fp-Gnn: Adaptive Fpga Accelerator for Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.2139/ssrn.4021729
+W4211038054,SPA-GCN: Efficient and Flexible GCN Accelerator with Application for Graph Similarity Computation,Tlate,2022,2019.0,2022.0,10.1145/3490422.3502332
+W4220807331,GNNLab,Tlate,2022,2019.0,2022.0,10.1145/3492321.3519557
+W4221045583,Rethinking graph data placement for graph neural network training on multiple GPUs,Tlate,2022,2019.0,2022.0,10.1145/3503221.3508435
+W4221106024,QGTC,Tlate,2022,2019.0,2022.0,10.1145/3503221.3508408
+W4221155008,Model-Architecture Co-Design for High Performance Temporal GNN Inference on FPGA,Tlate,2022,2019.0,2022.0,10.1109/ipdps53621.2022.00111
+W4224247286,BRGraph: An efficient graph neural network training system by reusing batch data on GPU,Tlate,2022,2019.0,2022.0,10.1002/cpe.6961
+W4224254405,Characterizing and Understanding Distributed GNN Training on GPUs,Tlate,2022,2019.0,2022.0,10.1109/lca.2022.3168067
+W4224322855,Fograph: Enabling Real-Time Deep Graph Inference with Fog Computing,Tlate,2022,2019.0,2022.0,10.1145/3485447.3511982
+W4224926627,Optimizing Task Placement and Online Scheduling for Distributed GNN Training Acceleration,Tlate,2022,2019.0,2022.0,10.1109/infocom48880.2022.9796910
+W4225423474,DLGR: A Rule-Based Approach to Graph Replacement for Deep Learning,Tlate,2022,2019.0,2022.0,10.1109/iceccs54210.2022.00030
+W4225660637,Accelerating Backward Aggregation in GCN Training With Execution Path Preparing on GPUs,Tlate,2022,2019.0,2022.0,10.1109/tpds.2022.3205642
+W4225869830,TCUDB: Accelerating Database with Tensor Processors,Tlate,2022,2019.0,2022.0,10.1145/3514221.3517869
+W4226074815,Practical Near-Data-Processing Architecture for Large-Scale Distributed Graph Neural Network,Tlate,2022,2019.0,2022.0,10.1109/access.2022.3169423
+W4226137788,GCoD: Graph Convolutional Network Acceleration via Dedicated Algorithm and Accelerator Co-Design,Tlate,2022,2019.0,2022.0,10.1109/hpca53966.2022.00041
+W4226275939,COIN: Communication-Aware In-Memory Acceleration for Graph Convolutional Networks,Tlate,2022,2019.0,2022.0,10.1109/jetcas.2022.3169899
+W4226439885,LW-GCN: A Lightweight FPGA-based Graph Convolutional Network Accelerator,Tlate,2022,2019.0,2022.0,10.1145/3550075
+W4280509186,Accelerating Graph Convolutional Networks Using Crossbar-based Processing-In-Memory Architectures,Tlate,2022,2019.0,2022.0,10.1109/hpca53966.2022.00079
+W4280513262,StreamGCN: Accelerating Graph Convolutional Networks with Streaming Processing,Tlate,2022,2019.0,2022.0,10.1109/cicc53496.2022.9772832
+W4280551927,Exploiting Parallelism with Vertex-Clustering in Processing-In-Memory-based GCN Accelerators,Tlate,2022,2019.0,2022.0,10.23919/date54114.2022.9774537
+W4280641199,ReGNN: A Redundancy-Eliminated Graph Neural Networks Accelerator,Tlate,2022,2019.0,2022.0,10.1109/hpca53966.2022.00039
+W4281401915,DynaGraph,Tlate,2022,2019.0,2022.0,10.1145/3534540.3534691
+W4281653546,Algorithms and architecture support of degree-based quantization for graph neural networks,Tlate,2022,2019.0,2022.0,10.1016/j.sysarc.2022.102578
+W4281691175,Graphite,Tlate,2022,2019.0,2022.0,10.1145/3470496.3527403
+W4281725510,NeutronStar: Distributed GNN Training with Hybrid Dependency Management,Tlate,2022,2019.0,2022.0,10.1145/3514221.3526134
+W4281776565,TFR-GCN: A GCN Accelerator with Tile-Fusing Strategy,Tlate,2022,2019.0,2022.0,10.1109/fccm53951.2022.9786065
+W4281778222,Hyperscale FPGA-as-a-service architecture for large-scale distributed graph neural network,Tlate,2022,2019.0,2022.0,10.1145/3470496.3527439
+W4281850905,SmartSAGE,Tlate,2022,2019.0,2022.0,10.1145/3470496.3527391
+W4282011755,G-NMP: Accelerating Graph Neural Networks with DIMM-based Near-Memory Processing,Tlate,2022,2019.0,2022.0,10.1016/j.sysarc.2022.102602
+W4282043800,QEGCN: An FPGA-based accelerator for quantized GCNs with edge-level parallelism,Tlate,2022,2019.0,2022.0,10.1016/j.sysarc.2022.102596
+W4282963011,Rethinking graph data placement for graph neural network training on multiple GPUs,Tlate,2022,2019.0,2022.0,10.1145/3524059.3532384
+W4283206530,FP-GNN: Adaptive FPGA accelerator for Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1016/j.future.2022.06.010
+W4283257642,Graph neural network based on RRAM array,Tlate,2022,2019.0,2022.0,10.1109/edtm53872.2022.9797926
+W4283314525,ByteGNN,Tlate,2022,2019.0,2022.0,10.14778/3514061.3514069
+W4283326779,Nimble GNN Embedding with Tensor-Train Decomposition,Tlate,2022,2019.0,2022.0,10.1145/3534678.3539423
+W4283366315,TGL,Tlate,2022,2019.0,2022.0,10.14778/3529337.3529342
+W4283377648,TLPGNN,Tlate,2022,2019.0,2022.0,10.1145/3502181.3531467
+W4283737104,EPQuant: A Graph Neural Network compression approach based on product quantization,Tlate,2022,2019.0,2022.0,10.1016/j.neucom.2022.06.097
+W4285047314,Architectural Implications for Inference of Graph Neural Networks on CGRA-based Accelerators,Tlate,2022,2019.0,2022.0,10.1109/prime55000.2022.9816810
+W4285101301,Graph Attention Neural Network Distributed Model Training,Tlate,2022,2019.0,2022.0,10.1109/aiiot54504.2022.9817156
+W4285113882,GraNDe: Near-Data Processing Architecture With Adaptive Matrix Mapping for Graph Convolutional Networks,Tlate,2022,2019.0,2022.0,10.1109/lca.2022.3182387
+W4285606578,Survey on Graph Neural Network Acceleration: An Algorithmic Perspective,Tlate,2022,2019.0,2022.0,10.24963/ijcai.2022/772
+W4285815039,Parallelizing Graph Neural Networks via Matrix Compaction for Edge-Conditioned Networks,Tlate,2022,2019.0,2022.0,10.1109/ccgrid54584.2022.00048
+W4286579696,PreGNN: Hardware Acceleration to Take Preprocessing Off the Critical Path in Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1109/lca.2022.3193256
+W4288070868,Sancus,Tlate,2022,2019.0,2022.0,10.14778/3538598.3538614
+W4289533881,EC-Graph: A Distributed Graph Neural Network System with Error-Compensated Compression,Tlate,2022,2019.0,2022.0,10.1109/icde53745.2022.00053
+W4289828268,Scalable Data Parallel Distributed Training for Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1109/ipdpsw55747.2022.00121
+W4290927864,Graph Neural Network Training and Data Tiering,Tlate,2022,2019.0,2022.0,10.1145/3534678.3539038
+W4290998288,GCNSplit,Tlate,2022,2019.0,2022.0,10.1145/3533702.3534920
+W4292718518,Ginex,Tlate,2022,2019.0,2022.0,10.14778/3551793.3551819
+W4292830138,Integer Network for Cross Platform Graph Data Lossless Compression,Tlate,2022,2019.0,2022.0,10.1109/icmew56448.2022.9859525
+W4293023446,ReGNN,Tlate,2022,2019.0,2022.0,10.1145/3489517.3530479
+W4293023584,GLite,Tlate,2022,2019.0,2022.0,10.1145/3489517.3530418
+W4293024135,GTuner,Tlate,2022,2019.0,2022.0,10.1145/3489517.3530584
+W4293024973,GNNIE,Tlate,2022,2019.0,2022.0,10.1145/3489517.3530503
+W4293211155,Memory Efficient Deep Neural Network Training,Tlate,2022,2019.0,2022.0,10.1007/978-3-031-06156-1_41
+W4293243633,Accelerating Large-Scale Graph Neural Network Training on Crossbar Diet,Tlate,2022,2019.0,2022.0,10.1109/tcad.2022.3197342
+W4293246010,Characterizing and Understanding HGNNs on GPUs,Tlate,2022,2019.0,2022.0,10.1109/lca.2022.3198281
+W4294691323,Reconfigurable Acceleration of Graph Neural Networks for Jet Identification in Particle Physics,Tlate,2022,2019.0,2022.0,10.1109/aicas54282.2022.9869941
+W4296440457,Design of Graph Neural Network Accelerator Based on Heterogeneous Architecture,Tlate,2022,2019.0,2022.0,10.1109/icnlp55136.2022.00099
+W4297097518,Large-scale Graph Neural Network Services through Computational SSD and In-Storage Processing Architectures,Tlate,2022,2019.0,2022.0,10.1109/hcs55958.2022.9895623
+W4301207796,Optimize DGL Operations on x86-64 Multi-Core Processors,Tlate,2022,2019.0,2022.0,10.1145/3546000.3546018
+W4308089797,Stitching Weight-Shared Deep Neural Networks for Efficient Multitask Inference on GPU,Tlate,2022,2019.0,2022.0,10.1109/secon55815.2022.9918563
+W4308090217,Towards Fast GPU-based Sparse DNN Inference: A Hybrid Compute Model,Tlate,2022,2019.0,2022.0,10.1109/hpec55821.2022.9926290
+W4308090233,HuGraph: Acceleration of GCN Training on Heterogeneous FPGA Clusters with Quantization,Tlate,2022,2019.0,2022.0,10.1109/hpec55821.2022.9926312
+W4308090745,Sparse Deep Neural Network Inference Using Different Programming Models,Tlate,2022,2019.0,2022.0,10.1109/hpec55821.2022.9926362
+W4309125013,Platforms and Practice of Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1007/978-3-031-16174-2_8
+W4309225329,Accelerating Sample-based GNN Training by Feature Caching on GPUs,Tlate,2022,2019.0,2022.0,10.1109/smartcloud55982.2022.00032
+W4309228617,DGS: Communication-Efficient Graph Sampling for Distributed GNN Training,Tlate,2022,2019.0,2022.0,10.1109/icnp55882.2022.9940348
+W4309688455,GPGCN: A General-Purpose Graph Convolution Neural Network Accelerator Based on RISC-V ISA Extension,Tlate,2022,2019.0,2022.0,10.3390/electronics11223833
+W4310232043,A survey of field programmable gate array (FPGA)-based graph convolutional neural network accelerators: challenges and opportunities,Tlate,2022,2019.0,2022.0,10.7717/peerj-cs.1166
+W4310282800,Galvatron,Tlate,2022,2019.0,2022.0,10.14778/3570690.3570697
+W4311224176,Optimal Launch Bound Selection in CPU-GPU Hybrid Graph Applications with Deep Learning,Tlate,2022,2019.0,2022.0,10.1109/igsc55832.2022.9969364
+W4311314339,Characterizing the Efficiency of Graph Neural Network Frameworks with a Magnifying Glass,Tlate,2022,2019.0,2022.0,10.1109/iiswc55918.2022.00023
+W4311463196,Bottleneck Analysis of Dynamic Graph Neural Network Inference on CPU and GPU,Tlate,2022,2019.0,2022.0,10.1109/iiswc55918.2022.00021
+W4312076502,Workload-Balanced Graph Attention Network Accelerator with Top-K Aggregation Candidates,Tlate,2022,2019.0,2022.0,10.1145/3508352.3549343
+W4312099191,DCIM-GCN,Tlate,2022,2019.0,2022.0,10.1145/3508352.3549465
+W4312265340,GCNTrain: A Unified and Efficient Accelerator for Graph Convolutional Neural Network Training,Tlate,2022,2019.0,2022.0,10.1109/iccd56317.2022.00112
+W4312305797,EGCN: An Efficient GCN Accelerator for Minimizing Off-Chip Memory Access,Tlate,2022,2019.0,2022.0,10.1109/tc.2022.3211413
+W4312325851,Accelerating GNN Training on CPU$$+$$Multi-FPGA Heterogeneous Platform,Tlate,2022,2019.0,2022.0,10.1007/978-3-031-23821-5_2
+W4312472405,FusedGCN: A Systolic Three-Matrix Multiplication Architecture for Graph Convolutional Networks,Tlate,2022,2019.0,2022.0,10.1109/asap54787.2022.00024
+W4312644013,Customizable FPGA-based Accelerator for Binarized Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1109/iscas48785.2022.9937817
+W4312657855,Analyzing GCN Aggregation on GPU,Tlate,2022,2019.0,2022.0,10.1109/access.2022.3217222
+W4313145155,Hardware/Software Co-Exploration for Graph Neural Architectures on FPGAs,Tlate,2022,2019.0,2022.0,10.1109/isvlsi54635.2022.00079
+W4316252349,Regularizing Sparse and Imbalanced Communications for Voxel-based Brain Simulations on Supercomputers,Tlate,2022,2019.0,2022.0,10.1145/3545008.3545019
+W4317514657,Neural Network Reasoning Algorithm of Large-Scale Gragh Based on Parallel Computing,Tlate,2022,2019.0,2022.0,10.1109/iccwamtip56608.2022.10016582
+W4318147856,Distributed Node Classification with Graph Attention Networks,Tlate,2022,2019.0,2022.0,10.1109/bigdata55660.2022.10020664
+W4318256780,Optimizing Aggregate Computation of Graph Neural Networks with on-GPU Interpreter-Style Programming,Tlate,2022,2019.0,2022.0,10.1145/3559009.3569690
+W4318328269,Slice-and-Forge,Tlate,2022,2019.0,2022.0,10.1145/3559009.3569693
+W4318328279,T-GCN,Tlate,2022,2019.0,2022.0,10.1145/3559009.3569648
+W4318328413,GNNear,Tlate,2022,2019.0,2022.0,10.1145/3559009.3569670
+W4318818295,Attribute-Driven Streaming Edge Partitioning with Reconciliations for Distributed Graph Neural Networks Training,Tlate,2022,2019.0,2022.0,10.2139/ssrn.4283544
+W4319430518,SVR: A Shard-aware Vertex Reordering Method for Efficient GNN Execution and Memory Access,Tlate,2022,2019.0,2022.0,10.1109/isocc56007.2022.10031440
+W4320024069,Distributed and Parallel Sparse Computing for Very Large Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1109/bigdata55660.2022.10020457
+W4321448346,Scalable Graph Convolutional Network Training on Distributed-Memory Systems,Tlate,2022,2019.0,2022.0,10.14778/3574245.3574256
+W4321636494,CoGNN: Efficient Scheduling for Concurrent GNN Training on GPUs,Tlate,2022,2019.0,2022.0,10.1109/sc41404.2022.00044
+W4321636549,WholeGraph: A Fast Graph Neural Network Training Framework with Multi-GPU Distributed Shared Memory Architecture,Tlate,2022,2019.0,2022.0,10.1109/sc41404.2022.00059
+W4321637087,H-GCN: A Graph Convolutional Network Accelerator on Versal ACAP Architecture,Tlate,2022,2019.0,2022.0,10.1109/fpl57034.2022.00040
+W4321637135,Optimizing Graph Neural Networks for Jet Tagging in Particle Physics on FPGAs,Tlate,2022,2019.0,2022.0,10.1109/fpl57034.2022.00057
+W4321637181,SDMA: An Efficient and Flexible Sparse-Dense Matrix-Multiplication Architecture for GNNs,Tlate,2022,2019.0,2022.0,10.1109/fpl57034.2022.00054
+W4321637192,SkeletonGCN: A Simple Yet Effective Accelerator For GCN Training,Tlate,2022,2019.0,2022.0,10.1109/fpl57034.2022.00073
+W4360764817,SCGraph: Accelerating Sample-based GNN Training by Staged Caching of Features on GPUs,Tlate,2022,2019.0,2022.0,10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00021
+W4366310357,Compact Multi-level Sparse Neural Networks with Input Independent Dynamic Rerouting,Tlate,2022,2019.0,2022.0,10.1109/ictai56018.2022.00088
+W4367147545,Low-latency Mini-batch GNN Inference on CPU-FPGA Heterogeneous Platform,Tlate,2022,2019.0,2022.0,10.1109/hipc56025.2022.00015
+W4367147569,Joint Partitioning and Sampling Algorithm for Scaling Graph Neural Network,Tlate,2022,2019.0,2022.0,10.1109/hipc56025.2022.00018
+W4367147730,Input Feature Pruning for Accelerating GNN Inference on Heterogeneous Platforms,Tlate,2022,2019.0,2022.0,10.1109/hipc56025.2022.00045
+W4385300643,Topology-Aware Quantization Strategy via Personalized PageRank for Graph Neural Networks,Tlate,2022,2019.0,2022.0,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00143
+W4386159144,Characterization of Emerging AI Workloads: Neural Logic Machines and Graph Convolutional Networks,Tlate,2022,2019.0,2022.0,10.1109/csci58124.2022.00008
+W3045613009,GRIP: A Graph Neural Network Accelerator Architecture,Tlate,2023,2019.0,2023.0,10.1109/tc.2022.3197083
+W3132103835,GIST: distributed training for large-scale graph convolutional networks,Tlate,2023,2019.0,2023.0,10.1007/s41468-023-00127-8
+W3135013702,Runtime Performance Prediction for Deep Learning Models with Graph Neural Network,Tlate,2023,2019.0,2023.0,10.1109/icse-seip58684.2023.00039
+W4281391768,DRAGON: Dynamic Recurrent Accelerator for Graph Online Convolution,Tlate,2023,2019.0,2023.0,10.1145/3524124
+W4296285926,On-demand inference acceleration for directed acyclic graph neural networks over edge-cloud collaboration,Tlate,2023,2019.0,2023.0,10.1016/j.jpdc.2022.09.005
+W4298009069,Graph neural networks meet with distributed graph partitioners and reconciliations,Tlate,2023,2019.0,2023.0,10.1016/j.neucom.2022.09.096
+W4312726386,"A Unified Engine for Accelerating GNN Weighting/Aggregation Operations, With Efficient Load Balancing and Graph-Specific Caching",Tlate,2023,2019.0,2023.0,10.1109/tcad.2022.3232467
+W4312728416,GNN at the Edge: Cost-Efficient Graph Neural Network Processing Over Distributed Edge Servers,Tlate,2023,2019.0,2023.0,10.1109/jsac.2022.3229422
+W4312775822,Accelerating Graph Neural Network Training on ReRAM-Based PIM Architectures via Graph and Model Pruning,Tlate,2023,2019.0,2023.0,10.1109/tcad.2022.3227879
+W4318541522,Betty: Enabling Large-Scale GNN Training with Batch-Level Graph Partitioning,Tlate,2023,2019.0,2023.0,10.1145/3575693.3575725
+W4318541535,uGrapher: High-Performance Graph Operator Computation via Unified Abstraction for Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1145/3575693.3575723
+W4318686642,NTGAT,Tlate,2023,2019.0,2023.0,10.1145/3566097.3567869
+W4319781766,Expediting Distributed DNN Training With Device Topology-Aware Graph Deployment,Tlate,2023,2019.0,2023.0,10.1109/tpds.2023.3243261
+W4319870564,Graph-OPU: An FPGA-Based Overlay Processor for Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1145/3543622.3573152
+W4320008472,Research on FPGA Accelerator Optimization Based on Graph Neural Network,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-20738-9_61
+W4321466207,DSP,Tlate,2023,2019.0,2023.0,10.1145/3572848.3577528
+W4321764554,Software-hardware co-design for accelerating large-scale graph convolutional network inference on FPGA,Tlate,2023,2019.0,2023.0,10.1016/j.neucom.2023.02.032
+W4323030903,Accelerating matrix-centric graph processing on GPUs through bit-level optimizations,Tlate,2023,2019.0,2023.0,10.1016/j.jpdc.2023.02.013
+W4327503237,Accelerating Graph Convolutional Networks Through a PIM-Accelerated Approach,Tlate,2023,2019.0,2023.0,10.1109/tc.2023.3257514
+W4327503242,TurboGNN: Improving the End-to-End Performance for Sampling-Based GNN Training on GPUs,Tlate,2023,2019.0,2023.0,10.1109/tc.2023.3257507
+W4327652214,GNN Transformation Framework for Improving Efficiency and Scalability,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-26390-3_22
+W4360612319,A Distributed-GPU Deep Reinforcement Learning System for Solving Large Graph Optimization Problems,Tlate,2023,2019.0,2023.0,10.1145/3589188
+W4360831816,FlowGNN: A Dataflow Architecture for Real-Time Workload-Agnostic Graph Neural Network Inference,Tlate,2023,2019.0,2023.0,10.1109/hpca56546.2023.10071015
+W4360831958,CEGMA: Coordinated Elastic Graph Matching Acceleration for Graph Matching Networks,Tlate,2023,2019.0,2023.0,10.1109/hpca56546.2023.10070956
+W4360831975,SGCN: Exploiting Compressed-Sparse Features in Deep Graph Convolutional Network Accelerators,Tlate,2023,2019.0,2023.0,10.1109/hpca56546.2023.10071102
+W4361200125,FL-SGCN: federated learning on spiking graph convolutional networks,Tlate,2023,2019.0,2023.0,10.1117/12.2671341
+W4362566336,GShuttle: Optimizing Memory Access Efficiency for Graph Convolutional Neural Network Accelerators,Tlate,2023,2019.0,2023.0,10.1007/s11390-023-2875-9
+W4363676533,Dense or Sparse : Elastic SPMM Implementation for Optimal Big-Data Processing,Tlate,2023,2019.0,2023.0,10.1109/tbdata.2022.3199197
+W4366198975,TurboMGNN: Improving Concurrent GNN Training Tasks on GPU With Fine-Grained Kernel Fusion,Tlate,2023,2019.0,2023.0,10.1109/tpds.2023.3267943
+W4372263604,Fast and Efficient Model Serving Using Multi-GPUs with Direct-Host-Access,Tlate,2023,2019.0,2023.0,10.1145/3552326.3567508
+W4372267520,MariusGNN: Resource-Efficient Out-of-Core Training of Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1145/3552326.3567501
+W4375846716,PCGC: a performance compact graph compiler based on multilevel fusion-splitting rules,Tlate,2023,2019.0,2023.0,10.1007/s11227-023-05298-w
+W4376134101,A GNN Computing-in-Memory Macro and Accelerator with Analog-Digital Hybrid Transformation and CAMenabled Search-reduce,Tlate,2023,2019.0,2023.0,10.1109/cicc57935.2023.10121238
+W4377715555,CoGNN: An Algorithm-Hardware Co-Design Approach to Accelerate GNN Inference With Minibatch Sampling,Tlate,2023,2019.0,2023.0,10.1109/tcad.2023.3279302
+W4377969860,HFGCN: High-speed and Fully-optimized GCN Accelerator,Tlate,2023,2019.0,2023.0,10.1109/isqed57927.2023.10129340
+W4378421908,FTW-GAT: An FPGA-Based Accelerator for Graph Attention Networks With Ternary Weights,Tlate,2023,2019.0,2023.0,10.1109/tcsii.2023.3280180
+W4378800925,IMA-GNN: In-Memory Acceleration of Centralized and Decentralized Graph Neural Networks at the Edge,Tlate,2023,2019.0,2023.0,10.1145/3583781.3590248
+W4378801033,"Exploring Architecture, Dataflow, and Sparsity for GCN Accelerators: A Holistic Framework",Tlate,2023,2019.0,2023.0,10.1145/3583781.3590243
+W4378804724,Algorithm/Hardware Co-Optimization for Sparsity-Aware SpMM Acceleration of GNNs,Tlate,2023,2019.0,2023.0,10.1109/tcad.2023.3281714
+W4378805912,Processing-in-memory (PIM)-based Manycore Architecture for Training Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/vlsi-tsa/vlsi-dat57221.2023.10134172
+W4378895358,Brief Announcement: Accelerate CNN Inference with Zoning Graph at Dynamic Granularity,Tlate,2023,2019.0,2023.0,10.1145/3558481.3591311
+W4379115974,PEDAL: A Power Efficient GCN Accelerator with Multiple DAtafLows,Tlate,2023,2019.0,2023.0,10.23919/date56975.2023.10137240
+W4379116054,FPGA Acceleration of GCN in Light of the Symmetry of Graph Adjacency Matrix,Tlate,2023,2019.0,2023.0,10.23919/date56975.2023.10137076
+W4380366711,VIDGCN: Embracing input data diversity with a configurable graph convolutional network accelerator,Tlate,2023,2019.0,2023.0,10.1016/j.sysarc.2023.102924
+W4380433123,Orca: Scalable Temporal Graph Neural Network Training with Theoretical Guarantees,Tlate,2023,2019.0,2023.0,10.1145/3588737
+W4380875717,MetaNMP: Leveraging Cartesian-Like Product to Accelerate HGNNs with Near-Memory Processing,Tlate,2023,2019.0,2023.0,10.1145/3579371.3589091
+W4381327178,BitGNN: Unleashing the Performance Potential of Binary Graph Neural Networks on GPUs,Tlate,2023,2019.0,2023.0,10.1145/3577193.3593725
+W4381327585,GraphAGILE: An FPGA-Based Overlay Accelerator for Low-Latency GNN Inference,Tlate,2023,2019.0,2023.0,10.1109/tpds.2023.3287883
+W4381328668,Scalable and Efficient Full-Graph GNN Training for Large Graphs,Tlate,2023,2019.0,2023.0,10.1145/3589288
+W4381328689,DUCATI: A Dual-Cache Training System for Graph Neural Networks on Giant Graphs with the GPU,Tlate,2023,2019.0,2023.0,10.1145/3589311
+W4381886158,Characterizing the Scalability of Graph Convolutional Networks on Intel® PIUMA,Tlate,2023,2019.0,2023.0,10.1109/ispass57527.2023.00025
+W4381894545,MergePath-SpMM: Parallel Sparse Matrix-Matrix Algorithm for Graph Neural Network Acceleration,Tlate,2023,2019.0,2023.0,10.1109/ispass57527.2023.00023
+W4382356140,Attribute-driven streaming edge partitioning with reconciliations for distributed graph neural network training,Tlate,2023,2019.0,2023.0,10.1016/j.neunet.2023.06.026
+W4382568006,SUGAR: Efficient Subgraph-Level Training via Resource-Aware Graph Partitioning,Tlate,2023,2019.0,2023.0,10.1109/tc.2023.3288755
+W4382998649,SCV-GNN: Sparse Compressed Vector-Based Graph Neural Network Aggregation,Tlate,2023,2019.0,2023.0,10.1109/tcad.2023.3291672
+W4383501614,Context Swap: Multi-PIM System Preventing Remote Memory Access for Large Embedding Model Acceleration,Tlate,2023,2019.0,2023.0,10.1109/aicas57966.2023.10168595
+W4383749341,DGNN-Booster: A Generic FPGA Accelerator Framework For Dynamic Graph Neural Network Inference,Tlate,2023,2019.0,2023.0,10.1109/fccm57271.2023.00029
+W4383749519,A Framework for Graph Machine Learning on Heterogeneous Architecture,Tlate,2023,2019.0,2023.0,10.1109/fccm57271.2023.00062
+W4383749637,Hardware/Software Co-design for Machine Learning Accelerators,Tlate,2023,2019.0,2023.0,10.1109/fccm57271.2023.00058
+W4384159553,Accelerating Distributed GNN Training by Codes,Tlate,2023,2019.0,2023.0,10.1109/tpds.2023.3295184
+W4384701621,JGNN: Graph Neural Networks on native Java,Tlate,2023,2019.0,2023.0,10.1016/j.softx.2023.101459
+W4384705369,Communication Optimization for Distributed Execution of Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00058
+W4384705370,Dynasparse: Accelerating GNN Inference through Dynamic Sparsity Exploitation,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00032
+W4384705380,Generalizable Reinforcement Learning-Based Coarsening Model for Resource Allocation over Large and Diverse Stream Processing Graphs,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00051
+W4384705396,Power Constrained Autotuning using Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00060
+W4384705403,Fast Sparse GPU Kernels for Accelerated Training of Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00057
+W4384705419,HyScale-GNN: A Scalable Hybrid GNN Training System on Single-Node Heterogeneous Architecture,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00062
+W4384705444,GraphTensor: Comprehensive GNN-Acceleration Framework for Efficient Parallel Processing of Massive Datasets,Tlate,2023,2019.0,2023.0,10.1109/ipdps54959.2023.00011
+W4384834989,To Think Like a Vertex (or Not) for Distributed Training of Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/ccgridw59191.2023.00082
+W4384835073,Performance Modelling of Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/ccgridw59191.2023.00076
+W4384890885,GammaGL: A Multi-Backend Library for Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1145/3539618.3591891
+W4384947892,SaGNN: a Sample-based GNN Training and Inference Hardware Accelerator,Tlate,2023,2019.0,2023.0,10.1109/iscas46773.2023.10182227
+W4385270423,InferTurbo: A Scalable System for Boosting Full-graph Inference of Graph Neural Network over Huge Graphs,Tlate,2023,2019.0,2023.0,10.1109/icde55515.2023.00248
+W4385567658,PGLBox: Multi-GPU Graph Learning Framework for Web-Scale Recommendation,Tlate,2023,2019.0,2023.0,10.1145/3580305.3599885
+W4385575060,A Comparison of Spectral and Spatial Graph Convolutional Neural Network Kernels Using GraphSAGE-Sparse,Tlate,2023,2019.0,2023.0,10.1109/ipdpsw59300.2023.00041
+W4385585374,AdaptGear,Tlate,2023,2019.0,2023.0,10.1145/3587135.3592199
+W4385585441,Optimizing Irregular Dense Operators of Heterogeneous GNN Models on GPU,Tlate,2023,2019.0,2023.0,10.1109/ipdpsw59300.2023.00042
+W4385623050,Redundancy-Free High-Performance Dynamic GNN Training with Hierarchical Pipeline Parallelism,Tlate,2023,2019.0,2023.0,10.1145/3588195.3592990
+W4385654165,A Graph Partitioning Algorithm Based on Graph Structure and Label Propagation for Citation Network Prediction,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-40286-9_24
+W4385654316,A Sparse Matrix Optimization Method for Graph Neural Networks Training,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-40283-8_11
+W4385763851,Sancus: Staleness-Aware Communication-Avoiding Full-Graph Decentralized Training in Large-Scale Graph Neural Networks (Extended Abstract),Tlate,2023,2019.0,2023.0,10.24963/ijcai.2023/724
+W4385819934,Accelerating GNN Training by Adapting Large Graphs to Distributed Heterogeneous Architectures,Tlate,2023,2019.0,2023.0,10.1109/tc.2023.3305077
+W4386106779,Auto-Divide GNN: Accelerating GNN Training with Subgraph Division,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-39698-4_25
+W4386106797,DIPPM: A Deep Learning Inference Performance Predictive Model Using Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-39698-4_1
+W4386124351,Exploring the Use of Dataflow Architectures for Graph Neural Network Workloads,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-40843-4_48
+W4386128172,Lotan: Bridging the Gap between GNNs and Scalable Graph Analytics Engines,Tlate,2023,2019.0,2023.0,10.14778/3611479.3611483
+W4386243294,AGO: Boosting Mobile AI Inference Performance by Removing Constraints on Graph Optimization,Tlate,2023,2019.0,2023.0,10.1109/infocom53939.2023.10228858
+W4386290320,RACE: An Efficient Redundancy-aware Accelerator for Dynamic Graph Neural Network,Tlate,2023,2019.0,2023.0,10.1145/3617685
+W4386568606,MaGNAS: A Mapping-Aware Graph Neural Architecture Search Framework for Heterogeneous MPSoC Deployment,Tlate,2023,2019.0,2023.0,10.1145/3609386
+W4386764001,Lift: Exploiting Hybrid Stacked Memory for Energy-Efficient Processing of Graph Convolutional Networks,Tlate,2023,2019.0,2023.0,10.1109/dac56929.2023.10247871
+W4386764393,Hardware-Aware Graph Neural Network Automated Design for Edge Computing Platforms,Tlate,2023,2019.0,2023.0,10.1109/dac56929.2023.10247875
+W4386765310,AdaGL: Adaptive Learning for Agile Distributed Training of Gigantic GNNs,Tlate,2023,2019.0,2023.0,10.1109/dac56929.2023.10248003
+W4386859295,A Multicore GNN Training Accelerator,Tlate,2023,2019.0,2023.0,10.1109/islped58423.2023.10244283
+W4387321090,UGACHE: A Unified GPU Cache for Embedding-based Deep Learning,Tlate,2023,2019.0,2023.0,10.1145/3600006.3613169
+W4387422453,Affordable Graph Neural Network Framework Using Topological Graph Contraction,Tlate,2023,2019.0,2023.0,10.1007/978-3-031-44917-8_4
+W4387713080,Investigation into Massively Parallel MIMD Architecture based IPU System through Application Benchmarking,Tlate,2023,2019.0,2023.0,10.1109/icitacee58587.2023.10277517
+W4388214721,Exploiting On-Chip Heterogeneity of Versal Architecture for GNN Inference Acceleration,Tlate,2023,2019.0,2023.0,10.1109/fpl60245.2023.00038
+W4388214724,Graph-OPU: A Highly Integrated FPGA-Based Overlay Processor for Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/fpl60245.2023.00039
+W4388214769,HyperGRAF: Hyperdimensional Graph-Based Reasoning Acceleration on FPGA,Tlate,2023,2019.0,2023.0,10.1109/fpl60245.2023.00013
+W4388214771,"GNNBuilder: An Automated Framework for Generic Graph Neural Network Accelerator Generation, Simulation, and Optimization",Tlate,2023,2019.0,2023.0,10.1109/fpl60245.2023.00037
+W4388228560,Degree-Aware Graph Neural Network Quantization,Tlate,2023,2019.0,2023.0,10.3390/e25111510
+W4388581275,An Analysis of Graph Neural Network Memory Access Patterns,Tlate,2023,2019.0,2023.0,10.1145/3624062.3624168
+W4388581461,An Efficient Distributed Graph Engine for Deep Learning on Graphs,Tlate,2023,2019.0,2023.0,10.1145/3624062.3624169
+W4388662070,TANGO: re-thinking quantization for graph neural network training on GPUs,Tlate,2023,2019.0,2023.0,10.1145/3581784.3607037
+W4388662082,DistTGL: Distributed Memory-Based Temporal Graph Neural Network Training,Tlate,2023,2019.0,2023.0,10.1145/3581784.3607056
+W4388738128,Efficient SpMM with Kernel Switching on GPUs for Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1145/3606043.3606051
+W4388855511,GPU Occupancy Prediction of Deep Learning Models Using Graph Neural Network,Tlate,2023,2019.0,2023.0,10.1109/cluster52292.2023.00034
+W4388878526,DeltaGNN: Accelerating Graph Neural Networks on Dynamic Graphs with Delta Updating,Tlate,2023,2019.0,2023.0,10.1109/tcad.2023.3335153
+W4389115441,HongTu: Scalable Full-Graph GNN Training on Multiple GPUs,Tlate,2023,2019.0,2023.0,10.1145/3626733
+W4389166684,SAGA: Sparsity-Agnostic Graph Convolutional Network Acceleration with Near-Optimal Workload Balance,Tlate,2023,2019.0,2023.0,10.1109/iccad57390.2023.10323898
+W4389166781,Accel-GCN: High-Performance GPU Accelerator Design for Graph Convolution Networks,Tlate,2023,2019.0,2023.0,10.1109/iccad57390.2023.10323722
+W4389459073,Exploiting Intrinsic Redundancies in Dynamic Graph Neural Networks for Processing Efficiency,Tlate,2023,2019.0,2023.0,10.1109/lca.2023.3340504
+W4389476227,TT-GNN: Efficient On-Chip Graph Neural Network Training via Embedding Reformation and Hardware Optimization,Tlate,2023,2019.0,2023.0,10.1145/3613424.3614305
+W4389495241,A Comprehensive Survey on Distributed Training of Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/jproc.2023.3337442
+W4389609877,DGC: Training Dynamic Graphs with Spatio-Temporal Non-Uniformity using Graph Partitioning by Chunks,Tlate,2023,2019.0,2023.0,10.1145/3626724
+W4389628214,ADGNN: Towards Scalable GNN Training with Aggregation-Difference Aware Sampling,Tlate,2023,2019.0,2023.0,10.1145/3626716
+W4389870145,Based on TPUGRAPHS Predicting Model Runtimes Using Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.54097/fcis.v6i1.13
+W4390097783,FlexGM: An Adaptive Runtime System to Accelerate Graph Matching Networks on GPUs,Tlate,2023,2019.0,2023.0,10.1109/iccd58817.2023.00060
+W4390097858,STAG: Enabling Low Latency and Low Staleness of GNN-based Services with Dynamic Graphs,Tlate,2023,2019.0,2023.0,10.1109/iccd58817.2023.00034
+W4390097869,GNNHLS: Evaluating Graph Neural Network Inference via High-Level Synthesis,Tlate,2023,2019.0,2023.0,10.1109/iccd58817.2023.00092
+W4390097964,PANG: A Pattern-Aware GCN Accelerator for Universal Graphs,Tlate,2023,2019.0,2023.0,10.1109/iccd58817.2023.00048
+W4390098012,GIM: Versatile GNN Acceleration with Reconfigurable Processing-in-Memory,Tlate,2023,2019.0,2023.0,10.1109/iccd58817.2023.00083
+W4390188205,Performance of Graph Neural Networks for Point Cloud Applications,Tlate,2023,2019.0,2023.0,10.1109/hpec58863.2023.10363595
+W4390189091,Accelerating GNN-Based SAR Automatic Target Recognition on HBM-Enabled FPGA,Tlate,2023,2019.0,2023.0,10.1109/hpec58863.2023.10363615
+W4390280290,G-Sparse: Compiler-Driven Acceleration for Generalized Sparse Computation for Graph Neural Networks on Modern GPUs,Tlate,2023,2019.0,2023.0,10.1109/pact58117.2023.00020
+W4390280323,Barad-dur: Near-Storage Accelerator for Training Large Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/pact58117.2023.00027
+W4391054902,NeutronStream: A Dynamic GNN Training Framework with Sliding Window for Graph Streams,Tlate,2023,2019.0,2023.0,10.14778/3632093.3632108
+W4391381979,Hardware-Friendly Block Variable-Length Sampling Pruning for Graph Neural Networks,Tlate,2023,2019.0,2023.0,10.1109/mwscas57524.2023.10406094
+W4360982028,GNNSampler: Bridging the Gap Between Sampling Algorithms of GNN and Hardware,TODlate,2023,2019.0,2024.0,10.1007/978-3-031-26419-1_30
+W4312288674,Toward Quantized Model Parallelism for Graph-Augmented MLPs Based on Gradient-Free ADMM Framework,Tlate,2024,2019.0,2024.0,10.1109/tnnls.2022.3223879
+W4379622897,GraNDe: Efficient Near-Data Processing Architecture for Graph Neural Networks,Tlate,2024,2019.0,2024.0,10.1109/tc.2023.3283677
+W4385062764,Serving Graph Neural Networks With Distributed Fog Servers for Smart IoT Services,Tlate,2024,2019.0,2024.0,10.1109/tnet.2023.3293052
+W4386608845,Morph-GCNX: A Universal Architecture for High-Performance and Energy-Efficient Graph Convolutional Network Acceleration,Tlate,2024,2019.0,2024.0,10.1109/tsusc.2023.3313880
+W4387682255,Tuning DNN Model Compression to Resource and Data Availability in Cooperative Training,Tlate,2024,2019.0,2024.0,10.1109/tnet.2023.3323023
+W4387789707,Architectural Implications of GNN Aggregation Programming Abstractions,Tlate,2024,2019.0,2024.0,10.1109/lca.2023.3326170
+W4388240255,TCAM-GNN: A TCAM-based Data Processing Strategy for GNN over Sparse Graphs,Tlate,2024,2019.0,2024.0,10.1109/tetc.2023.3328008
+W4388440499,MSHGN: Multi-scenario adaptive hierarchical spatial graph convolution network for GPU utilization prediction in heterogeneous GPU clusters,Tlate,2024,2019.0,2024.0,10.1016/j.jpdc.2023.104796
+W4389161127,Approximation- and Quantization-Aware Training for Graph Neural Networks,Tlate,2024,2019.0,2024.0,10.1109/tc.2023.3337319
+W4390357523,An Efficient GCN Accelerator Based on Workload Reorganization and Feature Reduction,Tlate,2024,2019.0,2024.0,10.1109/tcsi.2023.3343515
+W4390783039,Efficient Inference of Graph Neural Networks using Local Sensitive Hash,Tlate,2024,2019.0,2024.0,10.1109/tsusc.2024.3351282
+W4390880528,LL-GNN: Low Latency Graph Neural Networks on FPGAs for High Energy Physics,Tlate,2024,2019.0,2024.0,10.1145/3640464
+W4391491534,Hulk: Graph Neural Networks for Optimizing Regionally Distributed Computing Systems,Tlate,2024,2019.0,2024.0,10.1007/978-3-031-47721-8_38
+W4391559146,Inference serving with end-to-end latency SLOs over dynamic edge networks,Tlate,2024,2019.0,2024.0,10.1007/s11241-024-09418-4
+W4391682413,TLPGNN : A Lightweight Two-Level Parallelism Paradigm for Graph Neural Network Computation on Single and Multiple GPUs,Tlate,2024,2019.0,2024.0,10.1145/3644712
+W4391884321,Distributed Graph Neural Network Training: A Survey,Tlate,2024,2019.0,2024.0,10.1145/3648358
+W4391952159,POSTER: ParGNN: Efficient Training for Large-Scale Graph Neural Network on GPU Clusters,Tlate,2024,2019.0,2024.0,10.1145/3627535.3638488
+W4392024605,Parallel and Distributed Graph Neural Networks: An In-Depth Concurrency Analysis,Tlate,2024,2019.0,2024.0,10.1109/tpami.2023.3303431
+W4392251585,HitGNN: High-Throughput GNN Training Framework on CPU+Multi-FPGA Heterogeneous Platform,Tlate,2024,2019.0,2024.0,10.1109/tpds.2024.3371332
+W4392639576,Deep Quantization of Graph Neural Networks with Run-Time Hardware-Aware Training,Tlate,2024,2019.0,2024.0,10.1007/978-3-031-55673-9_3
+W4392806407,"NEM-GNN - DAC/ADC-less, Scalable, Reconfigurable, Graph and Sparsity-Aware Near-Memory Accelerator for Graph Neural Networks",Tlate,2024,2019.0,2024.0,10.1145/3652607
+W4393072226,SH-GAT: Software-hardware co-design for accelerating graph attention networks on FPGA,Tlate,2024,2019.0,2024.0,10.3934/era.2024105
+W4393421265,HLPerf: Demystifying the Performance of HLS-based Graph Neural Networks with Dataflow Architectures,Tlate,2024,2019.0,2024.0,10.1145/3655627
+W4393576445,HR-GCN: An Efficient GCN Accelerator for Heterogeneous Graph Data and R-GCN Model,Tlate,2024,2019.0,2024.0,10.1145/3626202.3637602
+W4394827161,DCIM-GCN: Digital Computing-in-Memory Accelerator for Graph Convolutional Network,Tlate,2024,2019.0,2024.0,10.1109/tcsi.2024.3384748
+W4394923015,WiseGraph,Tlate,2024,2019.0,2024.0,10.1145/3627703.3650063
+W4394998407,MaxK-GNN: Extremely Fast GPU Kernel Design for Accelerating Graph Neural Networks Training,Tlate,2024,2019.0,2024.0,10.1145/3620665.3640426
+W4395106477,MAGIS: Memory Optimization via Coordinated Graph Transformation and Scheduling for DNN,Tlate,2024,2019.0,2024.0,10.1145/3620666.3651330
+W4395116186,Hector: An Efficient Programming and Compilation Framework for Implementing Relational Graph Neural Networks in GPU Architectures,Tlate,2024,2019.0,2024.0,10.1145/3620666.3651322
+W4396571432,XGNN: Boosting Multi-GPU GNN Training via Global GNN Memory Store,Tlate,2024,2019.0,2024.0,10.14778/3641204.3641219
+W4396571465,ETC: Efficient Training of Temporal Graph Neural Networks over Large-Scale Dynamic Graphs,Tlate,2024,2019.0,2024.0,10.14778/3641204.3641215
+W4396601317,DAHA: Accelerating GNN Training with Data and Hardware Aware Execution Planning,Tlate,2024,2019.0,2024.0,10.14778/3648160.3648176
+W4396601684,Comprehensive Evaluation of GNN Training Systems: A Data Management Perspective,Tlate,2024,2019.0,2024.0,10.14778/3648160.3648167
+W4396613032,Data Pruning-enabled High Performance and Reliable Graph Neural Network Training on ReRAM-based Processing-in-Memory Accelerators,Tlate,2024,2019.0,2024.0,10.1145/3656171
+W4396628137,FreshGNN: Reducing Memory Access via Stable Historical Embeddings for Graph Neural Network Training,Tlate,2024,2019.0,2024.0,10.14778/3648160.3648184
+W4396758741,λGrapher: A Resource-Efficient Serverless System for GNN Serving through Graph Sharing,Tlate,2024,2019.0,2024.0,10.1145/3589334.3645383
+W4396843644,iSpLib: A Library for Accelerating Graph Neural Networks using Auto-tuned Sparse Operations,Tlate,2024,2019.0,2024.0,10.1145/3589335.3651528
+W4398765711,PerfTop: Towards Performance Prediction of Distributed Learning over General Topology,Tlate,2024,2019.0,2024.0,10.1016/j.jpdc.2024.104922
+W4399175255,SIMPLE: Efficient Temporal Graph Neural Network Training at Scale with Dynamic Data Placement,Tlate,2024,2019.0,2024.0,10.1145/3654977
+W4399205157,A Survey on Graph Neural Network Acceleration: A Hardware Perspective,Tlate,2024,2019.0,2024.0,10.23919/cje.2023.00.135
+W4399208305,NeutronOrch: Rethinking Sample-Based GNN Training under CPU-GPU Heterogeneous Environments,Tlate,2024,2019.0,2024.0,10.14778/3659437.3659453
+W4399282122,FASTEN: Fast GPU-accelerated Segmented Matrix Multiplication for Heterogenous Graph Neural Networks,Tlate,2024,2019.0,2024.0,10.1145/3650200.3656593
+W4401325673,POSTER:In-network Model Inference for Distributed Systems via Programmable Switches,Tlate,2024,2019.0,2024.0,10.1145/3672202.3673749
+W4401352657,GENTI: GPU-Powered Walk-Based Subgraph Extraction for Scalable Representation Learning on Dynamic Graphs,Tlate,2024,2019.0,2024.0,10.14778/3665844.3665856
+W4401408768,BrickDL: Graph-Level Optimizations for DNNs with Fine-Grained Data Blocking on GPUs,Tlate,2024,2019.0,2024.0,10.1145/3673038.3673046
+W4401408827,Sparsity-Aware Communication for Distributed Graph Neural Network Training,Tlate,2024,2019.0,2024.0,10.1145/3673038.3673152
+W4401863698,MSPipe: Efficient Temporal GNN Training via Staleness-Aware Pipeline,Tlate,2024,2019.0,2024.0,10.1145/3637528.3671844

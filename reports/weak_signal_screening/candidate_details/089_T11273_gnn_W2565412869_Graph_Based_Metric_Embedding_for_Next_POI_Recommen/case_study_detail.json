@@ -1,0 +1,1946 @@
+{
+  "work_id": "W2565412869",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Graph-Based Metric Embedding for Next POI Recommendation",
+  "doi": "10.1007/978-3-319-48743-4_17",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2016.0,
+  "TT": 2018.0,
+  "TI": 2018.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 117.0,
+  "final_global_topic_id": 117.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 161,
+  "n_articles_same_final_topic": 172,
+  "n_integration_years_after_creation": 6,
+  "creation_case_counts": {
+    "Tfirst": 8,
+    "TOAfirst": 6
+  },
+  "after_case_counts": {
+    "Tlate": 161
+  },
+  "creation_keywords": [
+    [
+      "recommendation",
+      10
+    ],
+    [
+      "interest",
+      6
+    ],
+    [
+      "point",
+      5
+    ],
+    [
+      "travel",
+      3
+    ],
+    [
+      "knowledge",
+      3
+    ],
+    [
+      "graph",
+      3
+    ],
+    [
+      "attractions",
+      2
+    ],
+    [
+      "graphs",
+      2
+    ],
+    [
+      "next",
+      2
+    ],
+    [
+      "poi",
+      2
+    ],
+    [
+      "temporal",
+      2
+    ],
+    [
+      "location",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "recommendation",
+      133
+    ],
+    [
+      "poi",
+      96
+    ],
+    [
+      "graph",
+      73
+    ],
+    [
+      "next",
+      44
+    ],
+    [
+      "interest",
+      41
+    ],
+    [
+      "point",
+      38
+    ],
+    [
+      "aware",
+      29
+    ],
+    [
+      "attention",
+      26
+    ],
+    [
+      "embedding",
+      23
+    ],
+    [
+      "temporal",
+      22
+    ],
+    [
+      "multi",
+      21
+    ],
+    [
+      "neural",
+      19
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "recommendation",
+      143
+    ],
+    [
+      "poi",
+      98
+    ],
+    [
+      "graph",
+      76
+    ],
+    [
+      "interest",
+      47
+    ],
+    [
+      "next",
+      46
+    ],
+    [
+      "point",
+      43
+    ],
+    [
+      "aware",
+      29
+    ],
+    [
+      "attention",
+      27
+    ],
+    [
+      "embedding",
+      24
+    ],
+    [
+      "temporal",
+      24
+    ],
+    [
+      "multi",
+      22
+    ],
+    [
+      "location",
+      20
+    ],
+    [
+      "neural",
+      20
+    ],
+    [
+      "social",
+      18
+    ],
+    [
+      "knowledge",
+      14
+    ]
+  ],
+  "creation_keyword_coverage": 0.786,
+  "after_keyword_coverage": 0.963,
+  "repeated_title_ratio": 0.011,
+  "artifact_flags": [
+    "iupac_glossary_or_terminology_artifact"
+  ],
+  "quality_score": 93.7,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W4241890779",
+      "title_clean": "Framework",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2014,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-1-4939-0286-6_5"
+    },
+    {
+      "work_id": "W2404337210",
+      "title_clean": "Deriving an Effective Hypergraph Model for Point of Interest Recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2015,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-25159-2_71"
+    },
+    {
+      "work_id": "W2546499891",
+      "title_clean": "Travel Attractions Recommendation with Knowledge Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-49004-5_27"
+    },
+    {
+      "work_id": "W2565412869",
+      "title_clean": "Graph-Based Metric Embedding for Next POI Recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-48743-4_17"
+    },
+    {
+      "work_id": "W2740292062",
+      "title_clean": "Learning Max-Margin GeoSocial Multimedia Network Representations for Point-of-Interest Suggestion",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3077136.3080656"
+    },
+    {
+      "work_id": "W2743289629",
+      "title_clean": "Bridging Collaborative Filtering and Semi-Supervised Learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3097983.3098094"
+    },
+    {
+      "work_id": "W2808111827",
+      "title_clean": "Exploiting POI-Specific Geographical Influence for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.24963/ijcai.2018/539"
+    },
+    {
+      "work_id": "W2891563063",
+      "title_clean": "Travel Attractions Recommendation with Travel Spatial-Temporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-981-13-2206-8_19"
+    },
+    {
+      "work_id": "W2892473650",
+      "title_clean": "Tourist Attraction Recommendation Based on Knowledge Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-00828-4_9"
+    },
+    {
+      "work_id": "W2893346805",
+      "title_clean": "Point-of-Interest Recommendation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3269206.3271733"
+    },
+    {
+      "work_id": "W2898546762",
+      "title_clean": "Friend Recommendation in Location-Based Social Networks via Deep Pairwise Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/asonam.2018.8508362"
+    },
+    {
+      "work_id": "W2907639449",
+      "title_clean": "Next Point-of-Interest Recommendation with Temporal and Multi-level Context Attention",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icdm.2018.00144"
+    },
+    {
+      "work_id": "W2912655655",
+      "title_clean": "Recommendation of Points-of-Interest Using Graph Embeddings",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/dsaa.2018.00013"
+    },
+    {
+      "work_id": "W2913214317",
+      "title_clean": "TCENR: A Hybrid Neural Recommender for Location Based Social Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icdmw.2018.00170"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2914041468",
+      "title_clean": "Spatiotemporal Representation Learning for Translation-Based POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3295499"
+    },
+    {
+      "work_id": "W2914062731",
+      "title_clean": "GeoDCF: Deep Collaborative Filtering with Multifaceted Contextual Information in Location-Based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-10928-8_42"
+    },
+    {
+      "work_id": "W2928021002",
+      "title_clean": "Event2Vec: Learning Event Representations Using Spatial-Temporal Information for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-16142-2_25"
+    },
+    {
+      "work_id": "W2941623731",
+      "title_clean": "Modeling Heterogeneous Influences for Point-of-Interest Recommendation in Location-Based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-19274-7_6"
+    },
+    {
+      "work_id": "W2946420264",
+      "title_clean": "Location Embeddings for Next Trip Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3308560.3316535"
+    },
+    {
+      "work_id": "W2952045699",
+      "title_clean": "Deep Neural Model for Point-of-Interest Recommendation Fused with Graph Embedding Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-23597-0_40"
+    },
+    {
+      "work_id": "W2965426524",
+      "title_clean": "Geo-ALM: POI Recommendation by Fusing Geographical Information and Adversarial Learning Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.24963/ijcai.2019/250"
+    },
+    {
+      "work_id": "W2968597970",
+      "title_clean": "POI Representation Learning by a Hybrid Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/mdm.2019.00010"
+    },
+    {
+      "work_id": "W2976221824",
+      "title_clean": "Dynamic Recommendation of POI Sequence Responding to Historical Trajectory",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.3390/ijgi8100433"
+    },
+    {
+      "work_id": "W2976882421",
+      "title_clean": "A Factored Relevance Model for Contextual Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3341981.3344230"
+    },
+    {
+      "work_id": "W2977925906",
+      "title_clean": "ST-RNet: A Time-aware Point-of-interest Recommendation Method based on Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/ijcnn.2019.8852377"
+    },
+    {
+      "work_id": "W2989332548",
+      "title_clean": "Network Embedding-Aware Point-of-Interest Recommendation in Location-Based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1155/2019/3574194"
+    },
+    {
+      "work_id": "W2991533150",
+      "title_clean": "Next POI Recommendation via Graph Embedding Representation From H-Deepwalk on Hybrid Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/access.2019.2956138"
+    },
+    {
+      "work_id": "W2995695372",
+      "title_clean": "HRec: Heterogeneous Graph Embedding-Based Personalized Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-36718-3_4"
+    },
+    {
+      "work_id": "W2998935051",
+      "title_clean": "Neural embedding features for point-of-interest recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3341161.3343672"
+    },
+    {
+      "work_id": "W3002273476",
+      "title_clean": "POI Recommendation Based on Heterogeneous Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/iccke48569.2019.8964762"
+    },
+    {
+      "work_id": "W4236948837",
+      "title_clean": "User Data Driven Recommendation for Location",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.35940/ijitee.k1223.09811s19"
+    },
+    {
+      "work_id": "W3005366486",
+      "title_clean": "VGMF: Visual contents and geographical influence enhanced point‐of‐interest recommendation in location‐based social network",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1002/ett.3889"
+    },
+    {
+      "work_id": "W3012632375",
+      "title_clean": "A Category-Aware Deep Model for Successive POI Recommendation on Sparse Check-in Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3366423.3380202"
+    },
+    {
+      "work_id": "W3022729904",
+      "title_clean": "Relation Embedding for Personalised Translation-Based POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-47426-3_5"
+    },
+    {
+      "work_id": "W3023706892",
+      "title_clean": "Modeling POI-Specific Spatial-Temporal Context for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-47426-3_11"
+    },
+    {
+      "work_id": "W3034992133",
+      "title_clean": "HME",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3397271.3401049"
+    },
+    {
+      "work_id": "W3038062469",
+      "title_clean": "Dynamic discovery of favorite locations in spatio-temporal social networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.ipm.2020.102337"
+    },
+    {
+      "work_id": "W3065432481",
+      "title_clean": "Exploiting bi-directional global transition patterns and personal preferences for missing POI category identification",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.neunet.2020.08.015"
+    },
+    {
+      "work_id": "W3090968664",
+      "title_clean": "TimeSAN: A Time-Modulated Self-Attentive Network for Next Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/ijcnn48605.2020.9207273"
+    },
+    {
+      "work_id": "W3093741743",
+      "title_clean": "Learning Graph-Based Geographical Latent Representation for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3340531.3411905"
+    },
+    {
+      "work_id": "W3107627144",
+      "title_clean": "POI Atmosphere Categorization Using Web Search Session Behavior",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3397536.3422196"
+    },
+    {
+      "work_id": "W3117467770",
+      "title_clean": "PRPOIR: Exploiting the Region-Level Interest for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/ictai50040.2020.00020"
+    },
+    {
+      "work_id": "W3118318158",
+      "title_clean": "Location Rating Based on Graph Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3444370.3444566"
+    },
+    {
+      "work_id": "W3129017148",
+      "title_clean": "STGCN: A Spatial-Temporal Aware Graph Learning Method for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icdm50108.2020.00124"
+    },
+    {
+      "work_id": "W3031324346",
+      "title_clean": "POI neural-rec model via graph embedding representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.26599/tst.2019.9010059"
+    },
+    {
+      "work_id": "W3118661748",
+      "title_clean": "Attentional Memory Network with Correlation-based Embedding for time-aware POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.knosys.2021.106747"
+    },
+    {
+      "work_id": "W3140535812",
+      "title_clean": "Personalized POI Recommendation: Spatio-Temporal Representation Learning with Social Tie",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-73194-6_37"
+    },
+    {
+      "work_id": "W3153264274",
+      "title_clean": "ToP: Time-dependent Zone-enhanced Points-of-interest Embedding-based Explainable Recommender system",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/infocom42981.2021.9488726"
+    },
+    {
+      "work_id": "W3158326018",
+      "title_clean": "Point of Interest Recommendation Based on Graph Convolutional Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1088/1742-6596/1883/1/012132"
+    },
+    {
+      "work_id": "W3161089013",
+      "title_clean": "A Scalable Knowledge Graph Embedding Model for Next Point-of-Interest Recommendation in Tallinn City",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-75018-3_29"
+    },
+    {
+      "work_id": "W3168428557",
+      "title_clean": "Region-aware POI Recommendation with Semantic Spatial Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/cscwd49262.2021.9437810"
+    },
+    {
+      "work_id": "W3170935377",
+      "title_clean": "Exploiting Category-Level Multiple Characteristics for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/tkde.2021.3088148"
+    },
+    {
+      "work_id": "W3172429379",
+      "title_clean": "HGAMN: Heterogeneous Graph Attention Matching Network for Multilingual POI Retrieval at Baidu Maps",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3447548.3467059"
+    },
+    {
+      "work_id": "W3181746755",
+      "title_clean": "CNNA: A study of Convolutional Neural Networks with Attention",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.procs.2021.05.049"
+    },
+    {
+      "work_id": "W3182886609",
+      "title_clean": "POI Recommendation Method Using Deep Learning in Location-Based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1155/2021/9120864"
+    },
+    {
+      "work_id": "W3188497560",
+      "title_clean": "Discovering Collaborative Signals for Next POI Recommendation with Iterative Seq2Graph Augmentation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.24963/ijcai.2021/206"
+    },
+    {
+      "work_id": "W3189845972",
+      "title_clean": "Leveraging graph neural networks for point-of-interest recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.neucom.2021.07.063"
+    },
+    {
+      "work_id": "W3197754267",
+      "title_clean": "GraphShop: Graph-based Approach for Shop-type Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1137/1.9781611976700.7"
+    },
+    {
+      "work_id": "W3197907940",
+      "title_clean": "CHA: Categorical Hierarchy-based Attention for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3464300"
+    },
+    {
+      "work_id": "W3202545208",
+      "title_clean": "SgWalk: Location Recommendation by User Subgraph-Based Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/access.2021.3116226"
+    },
+    {
+      "work_id": "W3203589076",
+      "title_clean": "Sequential-Knowledge-Aware Next POI Recommendation: A Meta-Learning Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3460198"
+    },
+    {
+      "work_id": "W3205919834",
+      "title_clean": "SPENT+: A Category- and Region-aware Successive POI Recommendation Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.23919/apnoms52696.2021.9562645"
+    },
+    {
+      "work_id": "W3209428859",
+      "title_clean": "A Graph Neural Network-Based Algorithm for Point-of-Interest Recommendation Using Social Relation and Time Series",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.4018/ijwsr.2021100103"
+    },
+    {
+      "work_id": "W3209944162",
+      "title_clean": "Hierarchical POI Attention Model for Successive POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-71704-9_11"
+    },
+    {
+      "work_id": "W3214366753",
+      "title_clean": "Time-aware User Modeling with Check-in Time Prediction for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/icws53863.2021.00028"
+    },
+    {
+      "work_id": "W3215411791",
+      "title_clean": "Embedding Hierarchical Structures for Venue Category Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3478285"
+    },
+    {
+      "work_id": "W3216918679",
+      "title_clean": "POI recommendation model based on Attention-based Gated Recurrent Unit Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/icce-tw52618.2021.9602875"
+    },
+    {
+      "work_id": "W4200063388",
+      "title_clean": "POI Recommendation Based on Graph Enhanced Attention GNN",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/icicip53388.2021.9642167"
+    },
+    {
+      "work_id": "W4200241363",
+      "title_clean": "Multi-network Embedding for Missing Point-of-Interest Identification",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ispa-bdcloud-socialcom-sustaincom52081.2021.00189"
+    },
+    {
+      "work_id": "W4206149497",
+      "title_clean": "MGSAN: A Multi-granularity Self-attention Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-91560-5_14"
+    },
+    {
+      "work_id": "W4206359351",
+      "title_clean": "CTHGAT:Category-aware and Time-aware Next Point-of-Interest via Heterogeneous Graph Attention Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/smc52423.2021.9658805"
+    },
+    {
+      "work_id": "W4206547969",
+      "title_clean": "ADQ-GNN: Next POI Recommendation by Fusing GNN and Area Division with Quadtree",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-91560-5_13"
+    },
+    {
+      "work_id": "W4213024433",
+      "title_clean": "Multi-view hypergraph convolution network for semantic annotation in LBSNs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3487351.3488341"
+    },
+    {
+      "work_id": "W4285522225",
+      "title_clean": "Network Embedding for Recommendation Systems on LBSNs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-031-01590-8_11"
+    },
+    {
+      "work_id": "W3037358162",
+      "title_clean": "Kernel density estimation based factored relevance model for multi-contextual point-of-interest recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/s10791-021-09400-9"
+    },
+    {
+      "work_id": "W3040157551",
+      "title_clean": "Where to Go Next: A Spatio-Temporal Gated Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tkde.2020.3007194"
+    },
+    {
+      "work_id": "W3209451568",
+      "title_clean": "A survey on deep learning based Point-of-Interest (POI) recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.neucom.2021.05.114"
+    },
+    {
+      "work_id": "W4200289922",
+      "title_clean": "TransMKR: Translation-based knowledge graph enhanced multi-task point-of-interest recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.neucom.2021.11.049"
+    },
+    {
+      "work_id": "W4210558159",
+      "title_clean": "Spatio-Temporal Representation Learning with Social Tie for Personalized POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/s41019-022-00180-w"
+    },
+    {
+      "work_id": "W4213457653",
+      "title_clean": "Graph-Enhanced Spatial-Temporal Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3513092"
+    },
+    {
+      "work_id": "W4214823533",
+      "title_clean": "An Attention-Based Spatiotemporal GGNN for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/access.2022.3156618"
+    },
+    {
+      "work_id": "W4214861970",
+      "title_clean": "FG-CF: Friends-aware graph collaborative filtering for POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.neucom.2022.02.070"
+    },
+    {
+      "work_id": "W4224319012",
+      "title_clean": "STAM: A Spatiotemporal Aggregation Method for Graph Neural Network-based Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3485447.3512041"
+    },
+    {
+      "work_id": "W4225112624",
+      "title_clean": "Multi-view Attention Mechanism Learning for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1088/1742-6596/2258/1/012041"
+    },
+    {
+      "work_id": "W4225142319",
+      "title_clean": "Influence-Aware Successive Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/s11280-022-01055-w"
+    },
+    {
+      "work_id": "W4226251559",
+      "title_clean": "POI Recommendation System using Hypergraph Embedding and Logical Matrix Factorization",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.36548/jaicn.2022.1.003"
+    },
+    {
+      "work_id": "W4283159339",
+      "title_clean": "BMAM: complete the missing POI in the incomplete trajectory via mask and bidirectional attention model",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1186/s13638-022-02137-z"
+    },
+    {
+      "work_id": "W4284668299",
+      "title_clean": "GETNext",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3531983"
+    },
+    {
+      "work_id": "W4284679298",
+      "title_clean": "Learning Graph-based Disentangled Representations for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3532012"
+    },
+    {
+      "work_id": "W4284696020",
+      "title_clean": "Hierarchical Multi-Task Graph Recurrent Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3531989"
+    },
+    {
+      "work_id": "W4285058634",
+      "title_clean": "Deep Pairwise Learning for User Preferences Via Dual Graph Attention Model in Location-Based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.2139/ssrn.4137573"
+    },
+    {
+      "work_id": "W4286423771",
+      "title_clean": "Session-Based Graph Attention POI Recommendation Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1155/2022/6557936"
+    },
+    {
+      "work_id": "W4286629457",
+      "title_clean": "Point-of-Interest Recommendation Model Based on Graph Convolutional Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1155/2022/7638117"
+    },
+    {
+      "work_id": "W4290943973",
+      "title_clean": "Graph-Flashback Network for Next Location Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3534678.3539383"
+    },
+    {
+      "work_id": "W4290948198",
+      "title_clean": "G2NET: A General Geography-Aware Representation Network for Hotel Search Ranking",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3534678.3539025"
+    },
+    {
+      "work_id": "W4292969058",
+      "title_clean": "Fusing User Preferences and Spatiotemporal Information for Sequential Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/access.2022.3201339"
+    },
+    {
+      "work_id": "W4293901038",
+      "title_clean": "Cross-Regional Friendship Inference via Category-Aware Multi-Bipartite Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/lcn53696.2022.9843580"
+    },
+    {
+      "work_id": "W4294879413",
+      "title_clean": "URPI-GRU: An approach of next POI recommendation based on user relationship and preference information",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2022.109848"
+    },
+    {
+      "work_id": "W4296526511",
+      "title_clean": "Multi-Graph Convolutional Network for Fine-Grained and Personalized POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/electronics11182966"
+    },
+    {
+      "work_id": "W4296912216",
+      "title_clean": "Spatio-Temporal Mogrifier LSTM and Attention Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icws55610.2022.00019"
+    },
+    {
+      "work_id": "W4297963447",
+      "title_clean": "Building and exploiting spatial–temporal knowledge graph for next POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2022.109951"
+    },
+    {
+      "work_id": "W4303649199",
+      "title_clean": "A POI Recommendation Algorithm Based on the Heterogeneous Graph Convolution Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1155/2022/9154712"
+    },
+    {
+      "work_id": "W4304820081",
+      "title_clean": "MFIP: Multi-Factor Interlinked Point-of-Interest Recommendation in Location-Based Social Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ipccc55026.2022.9894333"
+    },
+    {
+      "work_id": "W4308217440",
+      "title_clean": "A POI Recommendation Model with Temporal-Regional Based Graph Representation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/iciscae55891.2022.9927672"
+    },
+    {
+      "work_id": "W4311855771",
+      "title_clean": "Understanding User Preferences in Location-Based Social Networks via a Novel Self-Attention Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/su142416414"
+    },
+    {
+      "work_id": "W4312913341",
+      "title_clean": "GN-GCN: Combining Geographical Neighbor Concept with Graph Convolution Network for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-21047-1_15"
+    },
+    {
+      "work_id": "W4313147730",
+      "title_clean": "THAN: Multimodal Transportation Recommendation With Heterogeneous Graph Attention Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tits.2022.3221370"
+    },
+    {
+      "work_id": "W4316923876",
+      "title_clean": "MAHGE: Point-of-Interest Recommendation Using Meta-path Aggregated Heterogeneous Graph Embeddings",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-24521-3_18"
+    },
+    {
+      "work_id": "W4318812521",
+      "title_clean": "Kernel-based Substructure Exploration for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icdm54844.2022.00032"
+    },
+    {
+      "work_id": "W4319587149",
+      "title_clean": "Next POI Recommender System: Multi-view Representation Learning for Outstanding Performance in Various Context",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icdmw58026.2022.00150"
+    },
+    {
+      "work_id": "W4323520191",
+      "title_clean": "Leveraging GCN and User Friendship for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3578741.3578786"
+    },
+    {
+      "work_id": "W4324119403",
+      "title_clean": "Memory-Enhanced Gated Graph Attention Network for Next Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/cac57257.2022.10054755"
+    },
+    {
+      "work_id": "W4360764811",
+      "title_clean": "Spatio-Temporal Aware Knowledge Graph Embedding for Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00119"
+    },
+    {
+      "work_id": "W4362516052",
+      "title_clean": "Personalized Point-of-Interest Recommendation with Relation-Enhanced Graph Convolutional Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3579895.3579934"
+    },
+    {
+      "work_id": "W4385300512",
+      "title_clean": "Vehicle Check-In Data-driven POI Recommendation Based on Improved SVD and Graph Convolutional Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00295"
+    },
+    {
+      "work_id": "W4226043096",
+      "title_clean": "Conversation-Based Adaptive Relational Translation Method for Next POI Recommendation With Uncertain Check-Ins",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tnnls.2022.3146443"
+    },
+    {
+      "work_id": "W4285215208",
+      "title_clean": "Efficient Point-of-Interest Recommendation Services With Heterogenous Hypergraph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tsc.2022.3187038"
+    },
+    {
+      "work_id": "W4307900231",
+      "title_clean": "A top-k POI recommendation approach based on LBSN and multi-graph fusion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neucom.2022.10.048"
+    },
+    {
+      "work_id": "W4309484087",
+      "title_clean": "Dual-grained human mobility learning for location-aware trip recommendation with spatial–temporal graph knowledge fusion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.inffus.2022.11.018"
+    },
+    {
+      "work_id": "W4311344234",
+      "title_clean": "Multimodal interaction aware embedding for location-based social networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/aic-220161"
+    },
+    {
+      "work_id": "W4319923635",
+      "title_clean": "User Multi-behavior Enhanced POI Recommendation with Efficient and Informative Negative Sampling",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-25201-3_11"
+    },
+    {
+      "work_id": "W4321021174",
+      "title_clean": "Hybrid Graph Neural Networks-Based Poi Recommendation for Occasional Groups",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.2139/ssrn.4361661"
+    },
+    {
+      "work_id": "W4321480031",
+      "title_clean": "DisenPOI: Disentangling Sequential and Geographical Influence for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539597.3570408"
+    },
+    {
+      "work_id": "W4323040667",
+      "title_clean": "Muti-channel graph attention networks for POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/jifs-222952"
+    },
+    {
+      "work_id": "W4323315181",
+      "title_clean": "A Next POI Recommendation Based on Graph Convolutional Network by Adaptive Time Patterns",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/electronics12051241"
+    },
+    {
+      "work_id": "W4324057533",
+      "title_clean": "Capturing Dynamic Interests of Similar Users for POI Recommendation Using Self-Attention Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/su15065034"
+    },
+    {
+      "work_id": "W4327522204",
+      "title_clean": "Uncertainty-Aware Heterogeneous Representation Learning in POI Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tsmc.2023.3252079"
+    },
+    {
+      "work_id": "W4365792345",
+      "title_clean": "Multi-view Spatial-Temporal Enhanced Hypergraph Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-30672-3_16"
+    },
+    {
+      "work_id": "W4365794610",
+      "title_clean": "Memory-Enhanced Period-Aware Graph Neural Network for General POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-30672-3_31"
+    },
+    {
+      "work_id": "W4366771234",
+      "title_clean": "Exploring Behavior Patterns for Next-POI Recommendation via Graph Self-Supervised Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/electronics12081939"
+    },
+    {
+      "work_id": "W4366824814",
+      "title_clean": "Deep pairwise learning for user preferences via dual graph attention model in location-based social networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.eswa.2023.120222"
+    },
+    {
+      "work_id": "W4367043208",
+      "title_clean": "EPT-GCN: Edge propagation-based time-aware graph convolution network for POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neucom.2023.126272"
+    },
+    {
+      "work_id": "W4380091056",
+      "title_clean": "Point-of-interest Recommendation using Deep Semantic Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.eswa.2023.120727"
+    },
+    {
+      "work_id": "W4381379021",
+      "title_clean": "Pre-Training Across Different Cities for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3605554"
+    },
+    {
+      "work_id": "W4381746761",
+      "title_clean": "An Effective and Efficient Self-Attention Based Model for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/percomworkshops56833.2023.10150227"
+    },
+    {
+      "work_id": "W4382239876",
+      "title_clean": "Next POI Recommendation with Dynamic Graph and Explicit Dependency",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1609/aaai.v37i4.25608"
+    },
+    {
+      "work_id": "W4384642752",
+      "title_clean": "Adaptive Graph Representation Learning for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591634"
+    },
+    {
+      "work_id": "W4384655702",
+      "title_clean": "Fine-Grained Preference-Aware Personalized Federated POI Recommendation with Data Sparsity",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591688"
+    },
+    {
+      "work_id": "W4384656510",
+      "title_clean": "EEDN: Enhanced Encoder-Decoder Network with Local and Global Context Learning for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591678"
+    },
+    {
+      "work_id": "W4384895066",
+      "title_clean": "Spatio-Temporal Hypergraph Learning for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591770"
+    },
+    {
+      "work_id": "W4385303231",
+      "title_clean": "Learning Hierarchical Spatial Tasks with Visiting Relations for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3610584"
+    },
+    {
+      "work_id": "W4385490865",
+      "title_clean": "Self-Supervised Spatio-Temporal Graph Learning for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/app13158885"
+    },
+    {
+      "work_id": "W4385583963",
+      "title_clean": "Hierarchical Transformer with Spatio-temporal Context Aggregation for Next Point-of-interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3597930"
+    },
+    {
+      "work_id": "W4385614271",
+      "title_clean": "KDRank: Knowledge-driven user-aware POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.knosys.2023.110884"
+    },
+    {
+      "work_id": "W4385877598",
+      "title_clean": "Next POI recommendation method based on heterogeneous graph neural network and GRU",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1117/12.3004863"
+    },
+    {
+      "work_id": "W4385978585",
+      "title_clean": "Personalized Point-of-Interest Recommendation Using Improved Graph Convolutional Network in Location-Based Social Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/electronics12163495"
+    },
+    {
+      "work_id": "W4386158966",
+      "title_clean": "Mandari: Multi-Modal Temporal Knowledge Graph-aware Sub-graph Embedding for Next-POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icme55011.2023.00264"
+    },
+    {
+      "work_id": "W4386173299",
+      "title_clean": "Intent-aware Graph Neural Network for Point-of-Interest embedding and recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neucom.2023.126734"
+    },
+    {
+      "work_id": "W4387846566",
+      "title_clean": "STGIN: Spatial-Temporal Graph Interaction Network for Large-scale POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3583780.3615200"
+    },
+    {
+      "work_id": "W4387848768",
+      "title_clean": "Personalized Interest Sustainability Modeling for Sequential POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3583780.3615278"
+    },
+    {
+      "work_id": "W4387851199",
+      "title_clean": "A BiLSTM-attention-based point-of-interest recommendation algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1515/jisys-2023-0033"
+    },
+    {
+      "work_id": "W4388069341",
+      "title_clean": "Temporal-geographical attention-based transformer for point-of-interest recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/jifs-234824"
+    },
+    {
+      "work_id": "W4388551856",
+      "title_clean": "A Dynamic-aware Heterogeneous Graph Neural Network for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-7019-3_30"
+    },
+    {
+      "work_id": "W4389080134",
+      "title_clean": "Location-Aware Social Network Recommendation via Temporal Graph Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3615896.3628342"
+    },
+    {
+      "work_id": "W4391528991",
+      "title_clean": "IKGN: Intention-aware Knowledge Graph Network for POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icdm58522.2023.00100"
+    },
+    {
+      "work_id": "W4398758447",
+      "title_clean": "Research on Point-of-Interest Recommendation Method based on Graph Autoencoders and Long Short-Term Preferences",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3652628.3652772"
+    },
+    {
+      "work_id": "W4386783489",
+      "title_clean": "POI recommendation for occasional groups Based on hybrid graph neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.eswa.2023.121583"
+    },
+    {
+      "work_id": "W4387374535",
+      "title_clean": "Contrastive graph learning long and short-term interests for POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.eswa.2023.121931"
+    },
+    {
+      "work_id": "W4388240381",
+      "title_clean": "Bayes-Enhanced Multi-View Attention Networks for Robust POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tkde.2023.3329673"
+    },
+    {
+      "work_id": "W4388915548",
+      "title_clean": "Siamese learning based on graph differential equation for Next-POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.asoc.2023.111086"
+    },
+    {
+      "work_id": "W4389611871",
+      "title_clean": "Sampling-based epoch differentiation calibrated graph convolution network for point-of-interest recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neucom.2023.127140"
+    },
+    {
+      "work_id": "W4391553717",
+      "title_clean": "POI recommendation for random groups based on cooperative graph neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ipm.2024.103676"
+    },
+    {
+      "work_id": "W4391656686",
+      "title_clean": "Hybrid structural graph attention network for POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.eswa.2024.123436"
+    },
+    {
+      "work_id": "W4392626599",
+      "title_clean": "Meta-path aware dynamic graph learning for friend recommendation with user mobility",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2024.120448"
+    },
+    {
+      "work_id": "W4392697649",
+      "title_clean": "A multi-view heterogeneous knowledge learning method for personalized POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3233/jifs-232792"
+    },
+    {
+      "work_id": "W4396712858",
+      "title_clean": "Bi-Level Graph Structure Learning for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tkde.2024.3397683"
+    },
+    {
+      "work_id": "W4396758571",
+      "title_clean": "Higher-order embedded learning for heterogeneous information networks and adaptive POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ipm.2024.103763"
+    },
+    {
+      "work_id": "W4396793140",
+      "title_clean": "MvStHgL: Multi-view Hypergraph Learning with Spatial-temporal Periodic Interests for Next POI Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3664651"
+    },
+    {
+      "work_id": "W4396794084",
+      "title_clean": "City Matters! A Dual-Target Cross-City Sequential POI Recommendation Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3664284"
+    },
+    {
+      "work_id": "W4396843992",
+      "title_clean": "GraphSAGE-based POI Recommendation via Continuous-Time Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3589335.3651515"
+    },
+    {
+      "work_id": "W4399168326",
+      "title_clean": "KGNext: Knowledge-Graph-Enhanced Transformer for Next POI Recommendation With Uncertain Check-Ins",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tcss.2024.3396506"
+    },
+    {
+      "work_id": "W4399310005",
+      "title_clean": "MCGCL: A multi-contextual graph contrastive learning-based approach for POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3934/era.2024166"
+    },
+    {
+      "work_id": "W4399689909",
+      "title_clean": "Multi-granularity contrastive learning model for next POI recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3389/fnbot.2024.1428785"
+    },
+    {
+      "work_id": "W4399999421",
+      "title_clean": "Multimodal transportation recommendation: Embedding travel intention and transit reliability by heterogeneous graph attention network",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.eswa.2024.124579"
+    },
+    {
+      "work_id": "W4401535886",
+      "title_clean": "Extracting Representations from Multi-View Contextual Graphs via Convolutional Neural Networks for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/app14167010"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 6,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TA": 2020,
+      "n_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TA": 2021,
+      "n_articles": 30,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 30
+    },
+    {
+      "TA": 2022,
+      "n_articles": 41,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TA": 2023,
+      "n_articles": 41,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TA": 2024,
+      "n_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 19
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 5,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 6,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 30,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 30
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 41,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 41,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 19
+    }
+  ]
+}

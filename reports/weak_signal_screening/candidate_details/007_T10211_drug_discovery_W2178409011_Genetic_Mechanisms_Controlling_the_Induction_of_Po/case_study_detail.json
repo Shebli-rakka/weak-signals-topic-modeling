@@ -1,0 +1,5575 @@
+{
+  "work_id": "W2178409011",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Genetic Mechanisms Controlling the Induction of Polysubstrate Monooxygenase (P-450) Activities",
+  "doi": "10.1146/annurev.pa.21.040181.002243",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1981.0,
+  "TT": 1997.0,
+  "TI": 1997.0,
+  "anticipation_years": 16.0,
+  "global_topic_id_at_TI": 382.0,
+  "final_global_topic_id": 1925.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 10,
+  "n_articles_at_creation": 6,
+  "n_articles_after_creation": 1007,
+  "n_articles_same_final_topic": 1123,
+  "n_integration_years_after_creation": 27,
+  "creation_case_counts": {
+    "TOAfirst": 5,
+    "Tfirst": 1
+  },
+  "after_case_counts": {
+    "Tlate": 591,
+    "TODlate": 284,
+    "Tfirst": 84,
+    "TOAlate": 44,
+    "TOAfirst": 4
+  },
+  "creation_keywords": [
+    [
+      "cytochrome",
+      4
+    ],
+    [
+      "structural",
+      2
+    ],
+    [
+      "basis",
+      2
+    ],
+    [
+      "selective",
+      2
+    ],
+    [
+      "p450",
+      2
+    ],
+    [
+      "inhibition",
+      2
+    ],
+    [
+      "genetic",
+      1
+    ],
+    [
+      "mechanisms",
+      1
+    ],
+    [
+      "controlling",
+      1
+    ],
+    [
+      "induction",
+      1
+    ],
+    [
+      "polysubstrate",
+      1
+    ],
+    [
+      "monooxygenase",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "p450",
+      644
+    ],
+    [
+      "cytochrome",
+      591
+    ],
+    [
+      "molecular",
+      135
+    ],
+    [
+      "human",
+      126
+    ],
+    [
+      "binding",
+      123
+    ],
+    [
+      "prediction",
+      120
+    ],
+    [
+      "structure",
+      113
+    ],
+    [
+      "substrate",
+      109
+    ],
+    [
+      "site",
+      102
+    ],
+    [
+      "metabolism",
+      102
+    ],
+    [
+      "inhibitors",
+      100
+    ],
+    [
+      "drug",
+      99
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "p450",
+      646
+    ],
+    [
+      "cytochrome",
+      595
+    ],
+    [
+      "molecular",
+      135
+    ],
+    [
+      "human",
+      127
+    ],
+    [
+      "binding",
+      123
+    ],
+    [
+      "prediction",
+      120
+    ],
+    [
+      "structure",
+      113
+    ],
+    [
+      "substrate",
+      109
+    ],
+    [
+      "site",
+      102
+    ],
+    [
+      "metabolism",
+      102
+    ],
+    [
+      "inhibitors",
+      100
+    ],
+    [
+      "drug",
+      99
+    ],
+    [
+      "dynamics",
+      78
+    ],
+    [
+      "modeling",
+      77
+    ],
+    [
+      "interactions",
+      76
+    ]
+  ],
+  "creation_keyword_coverage": 0.667,
+  "after_keyword_coverage": 0.853,
+  "repeated_title_ratio": 0.004,
+  "artifact_flags": [],
+  "quality_score": 129.5,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2178409011",
+      "title_clean": "Genetic Mechanisms Controlling the Induction of Polysubstrate Monooxygenase (P-450) Activities",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1146/annurev.pa.21.040181.002243"
+    },
+    {
+      "work_id": "W2166260496",
+      "title_clean": "The Regulation of Cytochrome P-450 Gene Expression",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1146/annurev.pa.26.040186.002001"
+    },
+    {
+      "work_id": "W2098008357",
+      "title_clean": "Characterization of Human Microsomal Cytochrome P-450 Enzymes",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1146/annurev.pa.29.040189.001325"
+    },
+    {
+      "work_id": "W2121633072",
+      "title_clean": "Structural Basis of Selective Cytochrome P450 Inhibition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1146/annurev.pa.35.040195.000333"
+    },
+    {
+      "work_id": "W4250664271",
+      "title_clean": "Structural Basis of Selective Cytochrome P450 Inhibition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1146/annurev.pharmtox.35.1.29"
+    },
+    {
+      "work_id": "W2006195537",
+      "title_clean": "P.1.100 Mirtazapine: An evaluation of the tolerability of initial doses of 15 and 30 mg in patients with major depressive disorder",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1016/s0924-977x(97)88549-5"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2116143054",
+      "title_clean": "Relationship Between Molecular Structure and Cytochrome P450−Metabolic Intermediate Complex Formation",
+      "taxonomy_case": "TOAlate",
+      "TA": 1984,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1002/jps.2600730723"
+    },
+    {
+      "work_id": "W2093674505",
+      "title_clean": "Active site model of cytochrome P-450 LM2",
+      "taxonomy_case": "TOAlate",
+      "TA": 1988,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/0006-291x(88)90727-9"
+    },
+    {
+      "work_id": "W2078632298",
+      "title_clean": "The place of neurology in pain control",
+      "taxonomy_case": "TOAlate",
+      "TA": 1991,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0303-8467(91)90066-x"
+    },
+    {
+      "work_id": "W1975246115",
+      "title_clean": "Substitution of the ISP α Subunit of Biphenyl Dioxygenase from Pseudomonas Results in a Modification of the Enzyme Activity",
+      "taxonomy_case": "TOAlate",
+      "TA": 1994,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/bbrc.1994.2546"
+    },
+    {
+      "work_id": "W2045436142",
+      "title_clean": "Affinity Isolation and Characterization of Cytochrome-P450-102 (BM-3) from Barbiturate-Induced Bacillus megaterium",
+      "taxonomy_case": "TOAlate",
+      "TA": 1994,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/abbi.1994.1148"
+    },
+    {
+      "work_id": "W2209859808",
+      "title_clean": "Regulation of cytochrome P4502B2 gene expression",
+      "taxonomy_case": "TOAlate",
+      "TA": 1994,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1042/bst022125s"
+    },
+    {
+      "work_id": "W1994006708",
+      "title_clean": "Computer graphics analysis of the interaction of alkoxy methylenedioxybenzenes with cytochromes P4501",
+      "taxonomy_case": "TOAlate",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/0378-4274(94)03192-4"
+    },
+    {
+      "work_id": "W1998554747",
+      "title_clean": "Molecular Dynamics Simulations of Phenylimidazole Inhibitor Complexes of Cytochrome P450 cam",
+      "taxonomy_case": "TOAlate",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/978-94-011-0497-5_16"
+    },
+    {
+      "work_id": "W1999222753",
+      "title_clean": "Molecular Dynamics Simulations Indicate that F87W,T185F-Cytochrome P450cam May Reductively Dehalogenate 1,1,1-Trichloroethane",
+      "taxonomy_case": "TOAlate",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1080/07391102.1995.10508851"
+    },
+    {
+      "work_id": "W2004444253",
+      "title_clean": "Active-Site Topology of Bovine Cholesterol Side-Chain Cleavage Cytochrome P450 (P450scc) and Evidence for Interaction of Tyrosine 94 with the Side Chain of Cholesterol",
+      "taxonomy_case": "TOAlate",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/abbi.1995.1451"
+    },
+    {
+      "work_id": "W2029306959",
+      "title_clean": "Active-Site Analysis of Ferric P450 Enzymes: Hydrogen-Bonding Effects on the Circular Dichroism Spectra",
+      "taxonomy_case": "TOAlate",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/bbrc.1995.1826"
+    },
+    {
+      "work_id": "W2066481469",
+      "title_clean": "Comparative Molecular Field Analysis of Compounds with CYP2A5 Binding Affinity",
+      "taxonomy_case": "TOAlate",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/qsar.19950140603"
+    },
+    {
+      "work_id": "W1995371071",
+      "title_clean": "Molecular modelling of CYP3A4 from an alignment with CYP102: Identification of key interactions between putative active site residues and CYP3A-specific chemicals",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.3109/00498259609167423"
+    },
+    {
+      "work_id": "W2076820287",
+      "title_clean": "Improved Binding of Cytochrome P450cam Substrate Analogues Designed To Fill Extra Space in the Substrate Binding Pocket",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/bi951817l"
+    },
+    {
+      "work_id": "W2084348001",
+      "title_clean": "High Reductase Activity of Recombinant NOS2 Flavoprotein Domain Lacking the Calmodulin Binding Regulatory Sequence",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/bbrc.1996.0522"
+    },
+    {
+      "work_id": "W2093835179",
+      "title_clean": "Rational approach to improving reductive catalysis by cytochrome P450cam",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0300-9084(97)82529-1"
+    },
+    {
+      "work_id": "W2111481982",
+      "title_clean": "Comparative study of free energies of solvation of phenylimidazole inhibitors of cytochrome P450cam by free energy simulation, AMSOL, and Poisson Boltzmann methods",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/(sici)1096-987x(199602)17:33.0.co;2-s"
+    },
+    {
+      "work_id": "W2153834789",
+      "title_clean": "A Three-Dimensional Protein Model for Human Cytochrome P450 2D6 Based on the Crystal Structures of P450 101, P450 102, and P450 108",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/tx960003i"
+    },
+    {
+      "work_id": "W1254606157",
+      "title_clean": "Predicting the Regioselectivity and Stereoselectivity of Cytochrome P450-Mediated Reactions",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1007/978-1-4757-9480-9_43"
+    },
+    {
+      "work_id": "W1533363651",
+      "title_clean": "[37] Substrate docking algorithms and the prediction of substrate specificity",
+      "taxonomy_case": "TOAlate",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/s0076-6879(96)72039-6"
+    },
+    {
+      "work_id": "W1964485247",
+      "title_clean": "Oxygen Activation by Cytochrome P450BM-3: Effects of Mutating an Active Site Acidic Residue",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/abbi.1996.9763"
+    },
+    {
+      "work_id": "W1980861015",
+      "title_clean": "A molecular dynamics study of Fe2S2 putidaredoxin: multiple conformations of the C-terminal region",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0006-3495(97)78244-4"
+    },
+    {
+      "work_id": "W1997365504",
+      "title_clean": "Molecular modelling of mammalian CYP2B isoforms and their interaction with substrates, inhibitors and redox partners",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1080/004982597240433"
+    },
+    {
+      "work_id": "W2041102327",
+      "title_clean": "Substrate Docking Algorithms and Prediction of the Substrate Specificity of Cytochrome P450cam and Its L244A Mutant",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/ja970349v"
+    },
+    {
+      "work_id": "W2059766696",
+      "title_clean": "1,2,3-Thiadiazole: A Novel Heterocyclic Heme Ligand for the Design of Cytochrome P450 Inhibitors",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/bi9623183"
+    },
+    {
+      "work_id": "W2077141405",
+      "title_clean": "Exceptionally Stable Salt Bridges in Cytochrome P450cam Have Functional Roles",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/bi9622940"
+    },
+    {
+      "work_id": "W2131414900",
+      "title_clean": "A Refined Substrate Model for Human Cytochrome P450 2D6",
+      "taxonomy_case": "TODlate",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/tx960129f"
+    },
+    {
+      "work_id": "W1970657607",
+      "title_clean": "Interactions of Substrate and Product with Cytochrome P450: P4502B4versus P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/abbi.1998.0650"
+    },
+    {
+      "work_id": "W1975858052",
+      "title_clean": "Amino acid residue 250 has a functional role in the assembly of rabbit liver microsomal cytochrome P450 2B4",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1080/15216549800202232"
+    },
+    {
+      "work_id": "W1977444218",
+      "title_clean": "Structural determinants of cytochrome P450 substrate specificity, binding affinity and catalytic rate",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0009-2797(98)00068-4"
+    },
+    {
+      "work_id": "W1989657663",
+      "title_clean": "Gibberellins and cytochrome P450s",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s1360-1385(98)01309-0"
+    },
+    {
+      "work_id": "W2025378173",
+      "title_clean": "Anab initioapproach to the understanding of cytochrome P450-ligand interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1080/004982598239713"
+    },
+    {
+      "work_id": "W2035946051",
+      "title_clean": "Roles of negatively charged surface residues of putidaredoxin in interactions with redox partners in P450cam monooxygenase system",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0167-4838(98)00094-6"
+    },
+    {
+      "work_id": "W2037577929",
+      "title_clean": "Electron Shuttle between Membrane-Bound Cytochrome P450 3A4 andb5Rules Uncoupling Mechanisms",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/bi980908q"
+    },
+    {
+      "work_id": "W2054192469",
+      "title_clean": "Interactions among P450 Enzymes When Combined in Reconstituted Systems: Formation of a 2B4−1A2 Complex with a High Affinity for NADPH−Cytochrome P450 Reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1021/bi980674a"
+    },
+    {
+      "work_id": "W2060107894",
+      "title_clean": "An improved procedure for the preparation of X-ray diffraction-quality crystals of cytochrome P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1107/s0907444997012195"
+    },
+    {
+      "work_id": "W2065752096",
+      "title_clean": "Thr268 in Substrate Binding and Catalysis in P450BM-3",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/abbi.1997.0400"
+    },
+    {
+      "work_id": "W2080070878",
+      "title_clean": "The substrate specificity of cytochrome P450 cam",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0968-0896(98)00091-1"
+    },
+    {
+      "work_id": "W2124782035",
+      "title_clean": "The CYP2 family: models, mutants and interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1080/004982598239236"
+    },
+    {
+      "work_id": "W2132350183",
+      "title_clean": "Membrane Topology of Cytochrome P450 2B4 in Langmuir–Blodgett Monolayers",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/abbi.1998.0889"
+    },
+    {
+      "work_id": "W2138346971",
+      "title_clean": "Engineering molecular recognition in alkane oxidation catalysed by cytochrome P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1039/a801637b"
+    },
+    {
+      "work_id": "W1832059623",
+      "title_clean": "Three-dimensional-quantitative structure activity relationship analysis of cytochrome P-450 3A4 substrates.",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0022-3565(24)35117-1"
+    },
+    {
+      "work_id": "W1964479777",
+      "title_clean": "Dual Targeting Property of the N-terminal Signal Sequence of P4501A1",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1074/jbc.274.34.24014"
+    },
+    {
+      "work_id": "W1966851974",
+      "title_clean": "Heterobifunctional Photoaffinity Probes for Cytochrome P450 2B",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/abbi.1999.1408"
+    },
+    {
+      "work_id": "W1969445064",
+      "title_clean": "Atomic Force Microscopy Studies of Langmuir−Blodgett Films of Cytochrome P450scc: Hemeprotein Aggregation States and Interaction with Lipids",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1021/la980726x"
+    },
+    {
+      "work_id": "W1988280744",
+      "title_clean": "The Optical Biosensor Studies on the Role of Hydrophobic Tails of NADPH-Cytochrome P450 Reductase and Cytochromes P450 2B4 and b5 upon Productive Complex Formation within a Monomeric Reconstituted System",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/abbi.1998.0981"
+    },
+    {
+      "work_id": "W2013695717",
+      "title_clean": "The power of evolution: accessing the synthetic potential of P450s",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s1074-5521(00)80013-7"
+    },
+    {
+      "work_id": "W2020079815",
+      "title_clean": "Optical biosensor studies on the productive complex formation between the components of cytochrome P450scc dependent monooxygenase system",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1080/15216549900201353"
+    },
+    {
+      "work_id": "W2069383163",
+      "title_clean": "Electrostatic Interaction between Cytochrome P450 and NADPH-P450 Reductase: Comparison of Mixed and Fused Systems Consisting of Rat Cytochrome P450 1A1 and Yeast NADPH-P450 Reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/bbrc.1999.0455"
+    },
+    {
+      "work_id": "W2074402745",
+      "title_clean": "A Novel Approach to Predicting P450 Mediated Drug Metabolism. CYP2D6 Catalyzed N-Dealkylation Reactions and Qualitative Metabolite Predictions Using a Combined Protein and Pharmacophore Model for CYP2D6",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1021/jm991058v"
+    },
+    {
+      "work_id": "W2084466443",
+      "title_clean": "Novel Approach To Predicting P450-Mediated Drug Metabolism: Development of a Combined Protein and Pharmacophore Model for CYP2D6",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1021/jm981118h"
+    },
+    {
+      "work_id": "W2120822742",
+      "title_clean": "AFM Study of Membrane Proteins, Cytochrome P450 2B4, and NADPH–Cytochrome P450 Reductase and Their Complex Formation",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/abbi.1999.1412"
+    },
+    {
+      "work_id": "W2136106754",
+      "title_clean": "Cytochrome P450 Substrate Specificities, Substrate Structural Templates and Enzyme Active Site Geometries",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1515/dmdi.1999.15.1.1"
+    },
+    {
+      "work_id": "W2145080446",
+      "title_clean": "How Similar Are P450s and What Can Their Differences Teach Us?",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/abbi.1999.1350"
+    },
+    {
+      "work_id": "W2164380925",
+      "title_clean": "Formation of Indigo by Recombinant Mammalian Cytochrome P450",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/bbrc.1999.1702"
+    },
+    {
+      "work_id": "W4247608125",
+      "title_clean": "Homology modeling and substrate binding study of human CYP4A11 enzyme",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1002/(sici)1097-0134(19990215)34:33.0.co;2-d"
+    },
+    {
+      "work_id": "W2094978678",
+      "title_clean": "Crystal structure of the FMN‐binding domain of human cytochrome P450 reductase at 1.93 Å resolution",
+      "taxonomy_case": "TODlate",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1110/ps.8.2.298"
+    },
+    {
+      "work_id": "W2128864226",
+      "title_clean": "Three- and four-dimensional quantitative structure activity relationship analyses of cytochrome P-450 3A4 inhibitors.",
+      "taxonomy_case": "TODlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0022-3565(24)34917-1"
+    },
+    {
+      "work_id": "W1905339962",
+      "title_clean": "Three-dimensional quantitative structure activity relationship analyses of substrates for CYP2B6.",
+      "taxonomy_case": "TODlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0022-3565(24)37919-4"
+    },
+    {
+      "work_id": "W2141878244",
+      "title_clean": "Homology modeling and substrate binding study of human CYP2C9 enzyme",
+      "taxonomy_case": "TODlate",
+      "TA": 1999,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/(sici)1097-0134(19991101)37:23.0.co;2-8"
+    },
+    {
+      "work_id": "W1523522949",
+      "title_clean": "Flexibility and stability of the structure of cytochromes P450 3A4 and BM‐3",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1046/j.1432-1327.2000.01305.x"
+    },
+    {
+      "work_id": "W1969248870",
+      "title_clean": "Optical Biosensor Study of Ternary Complex Formation in a Cytochrome P4502B4 System",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1006/bbrc.2000.2973"
+    },
+    {
+      "work_id": "W1986333080",
+      "title_clean": "Oxidation of Indole by Cytochrome P450 Enzymes",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1021/bi001229u"
+    },
+    {
+      "work_id": "W1992679494",
+      "title_clean": "Crystal structures of ligand complexes of P450eryF exhibiting homotropic cooperativity",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1073/pnas.97.7.3050"
+    },
+    {
+      "work_id": "W2000220038",
+      "title_clean": "Crystallization and preliminary X-ray diffraction analysis of a cytochrome P450 (CYP119) fromSulfolobus solfataricus",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1107/s0907444900008234"
+    },
+    {
+      "work_id": "W2002678890",
+      "title_clean": "Crystal Structure of a Thermophilic Cytochrome P450 from the Archaeon Sulfolobus solfataricus",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1074/jbc.m004281200"
+    },
+    {
+      "work_id": "W2018174124",
+      "title_clean": "Structural Similarities and Differences of the Heme Pockets of Various P450 Isoforms as Revealed by Resonance Raman Spectroscopy",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1006/abbi.2000.2034"
+    },
+    {
+      "work_id": "W2032865420",
+      "title_clean": "Microsomal cytochrome P450 2C5: comparison to microbial P450s and unique features",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0162-0134(00)00102-1"
+    },
+    {
+      "work_id": "W2038342306",
+      "title_clean": "Hydrogen-Bonding Interactions in the Active Sites of Cytochrome P450cam and Its Site-Directed Mutants",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1021/ja001517d"
+    },
+    {
+      "work_id": "W2051639214",
+      "title_clean": "Mammalian Microsomal Cytochrome P450 Monooxygenase",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s1097-2765(00)80408-6"
+    },
+    {
+      "work_id": "W2055005853",
+      "title_clean": "A Refined 3-Dimensional QSAR of Cytochrome P450 2C9: Computational Predictions of Drug Interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1021/jm000048n"
+    },
+    {
+      "work_id": "W2127771741",
+      "title_clean": "Identification of Key Residues in Rabbit Liver Microsomal Cytochrome P450 2B4: Importance in Interactions with NADPH-Cytochrome P450 Reductase",
+      "taxonomy_case": "Tfirst",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1093/oxfordjournals.jbchem.a022578"
+    },
+    {
+      "work_id": "W2139225812",
+      "title_clean": "Three- and four-dimensional-quantitative structure activity relationship (3D/4D-QSAR) analyses of CYP2C9 inhibitors.",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0090-9556(24)15175-6"
+    },
+    {
+      "work_id": "W2922298792",
+      "title_clean": "Optical biosensor study of protein-protein interaction in cytochrome P450 monoxygenase systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1042/bst028a415b"
+    },
+    {
+      "work_id": "W4212806232",
+      "title_clean": "Cytochrome P450rm of Rhodotorula Functions in the .BETA.-Ketoadipate Pathway for Dissimilation of L-Phenylalanine.",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1263/jbb.90.465"
+    },
+    {
+      "work_id": "W4235291759",
+      "title_clean": "Crystal structures of ligand complexes of P450eryF exhibiting homotropic cooperativity",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1073/pnas.050406897"
+    },
+    {
+      "work_id": "W44103836",
+      "title_clean": "Molecular modeling of mammalian cytochromes P450: Application of study enzyme function",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1997.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0083-6729(00)58021-2"
+    },
+    {
+      "work_id": "W1991231974",
+      "title_clean": "Elucidation of Distinct Ligand Binding Sites for Cytochrome P450 3A4",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1021/bi992765t"
+    },
+    {
+      "work_id": "W1993997359",
+      "title_clean": "Cytochrome P450 52A3: Modelling of 3D Structure and Surface Mutations",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1080/08927020008022382"
+    },
+    {
+      "work_id": "W2001997090",
+      "title_clean": "Homology Modeling, Molecular Dynamics Simulations, and Analysis of CYP119, a P450 Enzyme from Extreme Acidothermophilic Archaeon Sulfolobus solfataricus",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1021/bi991966u"
+    },
+    {
+      "work_id": "W2015290597",
+      "title_clean": "Protein engineering of cytochrome P450cam (CYP101) for the oxidation of polycyclic aromatic hydrocarbons",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1093/protein/13.2.121"
+    },
+    {
+      "work_id": "W2091392856",
+      "title_clean": "How do substrates enter and products exit the buried active site of cytochrome P450cam? 1. Random expulsion molecular dynamics investigation of ligand access channels and mechanisms 1 1Edited by J. Thornton",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/jmbi.2000.4154"
+    },
+    {
+      "work_id": "W2145133880",
+      "title_clean": "Molecular modelling of human CYP2E1 by homology with the CYP102 haemoprotein domain: investigation of the interactions of substrates and inhibitors within the putative active site of the human CYP2E1 isoform",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1080/004982500237794"
+    },
+    {
+      "work_id": "W2163693227",
+      "title_clean": "Roles of NADPH-P450 Reductase in the O-Deethylation of 7-Ethoxycoumarin by Recombinant Human Cytochrome P450 1B1 Variants in Escherichia coli",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/prep.2000.1302"
+    },
+    {
+      "work_id": "W2922315793",
+      "title_clean": "Structural Perturbations of NADPH-Cytochrome P450 Oxidoreductase: Implications for IT-IT Orbital Overlap",
+      "taxonomy_case": "TODlate",
+      "TA": 2000,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1042/bst028a327b"
+    },
+    {
+      "work_id": "W2090900559",
+      "title_clean": "How do substrates enter and products exit the buried active site of cytochrome P450cam? 2. Steered molecular dynamics and adiabatic mapping of substrate pathways 1 1Edited by J. Thornton",
+      "taxonomy_case": "TOAlate",
+      "TA": 2000,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1006/jmbi.2000.4155"
+    },
+    {
+      "work_id": "W158483489",
+      "title_clean": "Cross-Linking Study of Cytochrome P450 1A2 in Proteoliposomes",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1023/a:1010486118448"
+    },
+    {
+      "work_id": "W1898420966",
+      "title_clean": "Competitive CYP2C9 Inhibitors: Enzyme Inhibition Studies, Protein Homology Modeling, and Three-Dimensional Quantitative Structure-Activity Relationship Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1124/mol.59.4.909"
+    },
+    {
+      "work_id": "W1971007618",
+      "title_clean": "Differences in flexibility of active sites of cytochromes P450 probed by resonance Raman and UV–Vis absorption spectroscopy",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0162-0134(01)00389-0"
+    },
+    {
+      "work_id": "W1974151714",
+      "title_clean": "Cytochrome P450 Pattern Revision",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1080/07391102.2001.10506737"
+    },
+    {
+      "work_id": "W1974453031",
+      "title_clean": "Molecular Recognition in the P450cam Monooxygenase System: Direct Monitoring of Protein–Protein Interactions by Using Optical Biosensor",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/abbi.2001.2405"
+    },
+    {
+      "work_id": "W1975049545",
+      "title_clean": "Looking for Selectivity among Cytochrome P450s Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1021/jm015567k"
+    },
+    {
+      "work_id": "W1997116632",
+      "title_clean": "Optical biosensor investigation of interactions of biomembrane and water‐soluble cytochromes P450 and their redox partners with covalently immobilized phosphatidylethanolamine layers",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1002/jmr.532"
+    },
+    {
+      "work_id": "W2012271559",
+      "title_clean": "Analysis of Mammalian Cytochrome P450 Structure and Function by Site-Directed Mutagenesis",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.2174/1389200013338612"
+    },
+    {
+      "work_id": "W2014368608",
+      "title_clean": "Ketoconazole-induced conformational changes in the active site of cytochrome P450eryF",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/jmbi.2001.4803"
+    },
+    {
+      "work_id": "W2016100028",
+      "title_clean": "Exploiting the Versatility of Human Cytochrome P450 Enzymes: The Promise of Blue Roses From Biotechnology",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1080/152165401317291110"
+    },
+    {
+      "work_id": "W2028528954",
+      "title_clean": "Evolutionarily divergent electron donor proteins interact with P450MT2 through the same helical domain but different contact points",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1093/emboj/20.10.2394"
+    },
+    {
+      "work_id": "W2036026119",
+      "title_clean": "Revelation of ternary complexes between redox partners in cytochrome P450-containing monooxygenase systems by the optical biosensor method",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0162-0134(01)00332-4"
+    },
+    {
+      "work_id": "W2036775363",
+      "title_clean": "Expression, Purification, and Physical Properties of Recombinant Flavocytochrome Fusion Proteins Containing Rat Cytochrome b5 Linked to NADPH-Cytochrome P450 Reductase by Different Membrane-Binding Segments",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/abbi.2001.2371"
+    },
+    {
+      "work_id": "W2053076602",
+      "title_clean": "Application of in silico approaches to predicting drug–drug interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1056-8719(01)00119-8"
+    },
+    {
+      "work_id": "W2054166508",
+      "title_clean": "NADPH-Cytochrome P450 Oxidoreductase",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1074/jbc.m101731200"
+    },
+    {
+      "work_id": "W2064310789",
+      "title_clean": "Modelling of three-dimensional structures of cytochromes P450 11B1 and 11B2",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0162-0134(01)00331-2"
+    },
+    {
+      "work_id": "W2071758350",
+      "title_clean": "Role of LYS271 and LYS279 Residues in the Interaction of Cytochrome P4501A1 with NADPH–Cytochrome P450 Reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/abbi.2000.2174"
+    },
+    {
+      "work_id": "W2091150196",
+      "title_clean": "An Enzymatically Active Chimeric Protein Containing the Hydrophilic Form of NADPH-Cytochrome P450 Reductase Fused to the Membrane-Binding Domain of Cytochrome b5",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/bbrc.2001.5075"
+    },
+    {
+      "work_id": "W2099242535",
+      "title_clean": "Mechanism-Based Inactivators as Probes of Cytochrome P450 Structure and Function",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.2174/1389200013338478"
+    },
+    {
+      "work_id": "W2119197747",
+      "title_clean": "Random Mutagenesis of Human Cytochrome P450 2A6 and Screening with Indole Oxidation Products1",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1006/abbi.2001.2569"
+    },
+    {
+      "work_id": "W2128714409",
+      "title_clean": "Effect of microsome–liposome fusion on the rotational mobility of cytochrome P450IIB4 in rabbit liver microsomes",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0162-0134(00)00169-0"
+    },
+    {
+      "work_id": "W2133834597",
+      "title_clean": "Directed Evolution of a Cytochrome P450 Monooxygenase for Alkane Oxidation",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1002/1615-4169(200108)343:6/73.0.co;2-9"
+    },
+    {
+      "work_id": "W2149719805",
+      "title_clean": "Quantitative Structure-Activity Relationships (QSARs) Within Series of Inhibitors for Mammalian Cytochromes P450 (CYPs)",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1080/14756360109162380"
+    },
+    {
+      "work_id": "W2288383525",
+      "title_clean": "Quantitative Structure-Activity Relationships (QSARs) Within Substrates of Human Cytochromes P450 Involved in Drug Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1997.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1515/dmdi.2001.18.3-4.221"
+    },
+    {
+      "work_id": "W4238156564",
+      "title_clean": "Evolution of bioinorganic motifs in P450-containing systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1042/bst029a010"
+    },
+    {
+      "work_id": "W4247891101",
+      "title_clean": "Directed Evolution of a Cytochrome P450 Monooxygenase for Alkane Oxidation",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 2000.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1002/1615-4169(200108)343:6/73.3.co;2-0"
+    },
+    {
+      "work_id": "W1499957258",
+      "title_clean": "Combining pharmacophore and protein modeling to predict CYP450 inhibitors and substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1997.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0076-6879(02)57673-4"
+    },
+    {
+      "work_id": "W1545818838",
+      "title_clean": "Molecular replacement in P450 crystal structure determinations",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0076-6879(02)57668-0"
+    },
+    {
+      "work_id": "W1571213309",
+      "title_clean": "Purification and crystallization of N-terminally truncated forms of microsomal cytochrome P450 2C5",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0076-6879(02)57667-9"
+    },
+    {
+      "work_id": "W1965030559",
+      "title_clean": "Atomic resolution structure of resting and intermediate states of nitric oxide reductase (cytochrome P450nor)",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1107/s010876730209709x"
+    },
+    {
+      "work_id": "W1976686930",
+      "title_clean": "Molecular Lego: design of molecular assemblies of P450 enzymes for nanobiotechnology",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0956-5663(01)00286-x"
+    },
+    {
+      "work_id": "W1980128327",
+      "title_clean": "Homology Modeling of Rat and Human Cytochrome P450 2D (CYP2D) Isoforms and Computational Rationalization of Experimental Ligand-Binding Specificities",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1021/jm0209578"
+    },
+    {
+      "work_id": "W1986075035",
+      "title_clean": "Changing the Substrate Reactivity of 2-Hydroxybiphenyl 3-Monooxygenase from Pseudomonas azelaica HBP1 by Directed Evolution",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1074/jbc.m110018200"
+    },
+    {
+      "work_id": "W1987505127",
+      "title_clean": "Combined Three-Dimensional Quantitative Structure-Activity Relationship Analysis of Cytochrome P450 2B6 Substrates and Protein Homology Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1124/dmd.30.1.86"
+    },
+    {
+      "work_id": "W1987687892",
+      "title_clean": "Modelling human cytochromes P450 involved in drug metabolism from the CYP2C5 crystallographic template",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0162-0134(02)00429-4"
+    },
+    {
+      "work_id": "W1996286663",
+      "title_clean": "Comparative modelling of cytochromes P450",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0169-409x(02)00010-8"
+    },
+    {
+      "work_id": "W2000177594",
+      "title_clean": "Spin state transitions in Langmuir–Blodgett films of recombinant cytochrome P450scc and adrenodoxin",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0927-7765(01)00261-2"
+    },
+    {
+      "work_id": "W2006905097",
+      "title_clean": "Three-Dimensional Quantitative Structure Activity Relationship for Cyp2d6 Substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1997.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1002/1521-3838(200210)21:43.0.co;2-d"
+    },
+    {
+      "work_id": "W2017670951",
+      "title_clean": "A fast virtual screening filter for cytochrome P450 3A4 inhibition liability of compound libraries",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1997.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1002/1521-3838(200208)21:33.0.co;2-s"
+    },
+    {
+      "work_id": "W2029967286",
+      "title_clean": "P450 BM3: the very model of a modern flavocytochrome",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0968-0004(02)02086-8"
+    },
+    {
+      "work_id": "W2049359331",
+      "title_clean": "A New Approach to the Study of Protein−Protein Interaction by FTIR: Complex Formation between Cytochrome P450BM-3 Heme Domain and FMN Reductase Domain",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1021/bi0262505"
+    },
+    {
+      "work_id": "W2050705112",
+      "title_clean": "Development of a Combined Protein and Pharmacophore Model for Cytochrome P450 2C9",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1021/jm0110791"
+    },
+    {
+      "work_id": "W2055020620",
+      "title_clean": "Catalytic and immunochemical properties of NADPH-cytochrome P450 reductase from fungus Rhizopus nigricans",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0960-0760(02)00145-0"
+    },
+    {
+      "work_id": "W2087790269",
+      "title_clean": "Homology modelling of human CYP2 family enzymes based on the CYP2C5 crystal structure",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1080/00498250110112015"
+    },
+    {
+      "work_id": "W2093896943",
+      "title_clean": "A neural network based virtual screening of cytochrome P450 3A4 inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1997.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0960-894x(01)00771-5"
+    },
+    {
+      "work_id": "W2127606049",
+      "title_clean": "Impact of incorporating the 2C5 crystal structure into comparative models of cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1002/prot.10192"
+    },
+    {
+      "work_id": "W2135568463",
+      "title_clean": "Relaxation Kinetics of Cytochrome P450 Reductase: Internal Electron Transfer Is Limited by Conformational Change and Regulated by Coenzyme Binding",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1021/bi0159433"
+    },
+    {
+      "work_id": "W2136869792",
+      "title_clean": "Molecular modeling of human cytochrome P450–substrate interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1081/dmr-120001390"
+    },
+    {
+      "work_id": "W2312663808",
+      "title_clean": "Molecular Modelling of CYP2B6 Based on Homology with the CYP2C5 Crystal Structure: Analysis of Enzyme-Substrate Interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2000.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1515/dmdi.2002.19.2.115"
+    },
+    {
+      "work_id": "W1964605133",
+      "title_clean": "Explicit Water Near the Catalytic I Helix Thr in the Predicted Solution Structure of CYP2A4",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0006-3495(03)74832-2"
+    },
+    {
+      "work_id": "W1968127936",
+      "title_clean": "Predicting Drug Metabolism: A Site of Metabolism Prediction Tool Applied to the Cytochrome P450 2C9",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/jm021104i"
+    },
+    {
+      "work_id": "W1968219618",
+      "title_clean": "Homology modelling of CYP2A6 based on the CYP2C5 crystallographic template: enzyme–substrate interactions and QSARs for binding affinity and inhibition",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0887-2333(02)00132-7"
+    },
+    {
+      "work_id": "W1968446972",
+      "title_clean": "Homology modelling of human CYP2E1 based on the CYP2C5 crystal structure: investigation of enzyme–substrate and enzyme–inhibitor interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0887-2333(02)00098-x"
+    },
+    {
+      "work_id": "W1970009415",
+      "title_clean": "Structure of a Substrate Complex of Mammalian Cytochrome P450 2C5 at 2.3 Å Resolution: Evidence for Multiple Substrate Binding Modes,",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/bi0273922"
+    },
+    {
+      "work_id": "W1978402738",
+      "title_clean": "Characterization of Substrate Binding to Cytochrome P450 1A1 Using Molecular Modeling and Kinetic Analyses: Case of Residue 382",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1124/dmd.31.4.412"
+    },
+    {
+      "work_id": "W1997420244",
+      "title_clean": "On the Estimation of Binding Affinity (&amp;#916;Gbind) for Human P450 Substrates (Based on Km and K&amp;#916; Values)",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.2174/1389200033489343"
+    },
+    {
+      "work_id": "W2004725646",
+      "title_clean": "Comparative molecular field analysis and QSAR on substrates binding to cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0968-0896(03)00525-x"
+    },
+    {
+      "work_id": "W2025427505",
+      "title_clean": "Investigation of Enzyme Selectivity in the Human CYP2C Subfamily: Homology Modelling of CYP2C8, CYP2C9 and CYP2C19 from the CYP2C5 Crystallographic Template",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1515/dmdi.2003.19.4.257"
+    },
+    {
+      "work_id": "W2032422031",
+      "title_clean": "Preliminary Characterization and Crystal Structure of a Thermostable Cytochrome P450 from Thermus thermophilus",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1074/jbc.m206568200"
+    },
+    {
+      "work_id": "W2052233703",
+      "title_clean": "Resonance Raman scattering of cytochrome P450 BM3 and effect of imidazole inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1002/bip.10502"
+    },
+    {
+      "work_id": "W2069447114",
+      "title_clean": "Structure of Mammalian Cytochrome P450 2C5 Complexed with Diclofenac at 2.1 Å Resolution: Evidence for an Induced Fit Model of Substrate Binding,",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/bi034556l"
+    },
+    {
+      "work_id": "W2070479664",
+      "title_clean": "Steady-State Kinetic Investigation of Cytochrome P450cam: Interaction with Redox Partners and Reaction with Molecular Oxygen",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/bi0356045"
+    },
+    {
+      "work_id": "W2072852575",
+      "title_clean": "Modeling of Human Cytochrome P450-Mediated Drug Metabolism Using Unsupervised Machine Learning Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/jm030102a"
+    },
+    {
+      "work_id": "W2076329732",
+      "title_clean": "Functional interaction of cytochrome P450 with its redox partners: a critical assessment and update of the topology of predicted contact regions",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0162-0134(03)00152-1"
+    },
+    {
+      "work_id": "W2083977952",
+      "title_clean": "Examining the mechanism of stimulation of cytochrome P450 by cytochrome b5: the effect of cytochrome b5 on the interaction between cytochrome P450 2B4 and P450 reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0162-0134(03)00275-7"
+    },
+    {
+      "work_id": "W2085041652",
+      "title_clean": "Laboratory evolution of cytochrome P450 BM‐3 monooxygenase for organic cosolvents",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1002/bit.10896"
+    },
+    {
+      "work_id": "W2089353933",
+      "title_clean": "Residues Glutamate 216 and Aspartate 301 Are Key Determinants of Substrate Specificity and Product Regioselectivity in Cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1074/jbc.m209519200"
+    },
+    {
+      "work_id": "W2092751622",
+      "title_clean": "Essential requirements for substrate binding affinity and selectivity toward human CYP2 family enzymes",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0003-9861(02)00349-1"
+    },
+    {
+      "work_id": "W2095635665",
+      "title_clean": "Homology modelling of human CYP1A2 based on the CYP2C5 crystallographic template structure",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1080/0049825021000048791"
+    },
+    {
+      "work_id": "W2099646268",
+      "title_clean": "Use of Robust Classification Techniques for the Prediction of Human Cytochrome P450 2D6 Inhibition",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/ci030283p"
+    },
+    {
+      "work_id": "W2101900366",
+      "title_clean": "A Model for Predicting Likely Sites of CYP3A4-mediated Metabolism on Drug-like Molecules",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/jm020400s"
+    },
+    {
+      "work_id": "W2104180764",
+      "title_clean": "An open conformation of mammalian cytochrome P450 2B4 at 1.6-Å resolution",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1073/pnas.2133986100"
+    },
+    {
+      "work_id": "W2112413571",
+      "title_clean": "Comparison of AdaBoost and Genetic Programming for Combining Neural Networks for Drug Discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-36605-9_9"
+    },
+    {
+      "work_id": "W2160627561",
+      "title_clean": "New perspectives on the conformational equilibrium regulating multi-phasic reduction of cytochrome P450 2B4 by cytochrome P450 reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2000.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0162-0134(03)00310-6"
+    },
+    {
+      "work_id": "W2174028107",
+      "title_clean": "Prediction of Drug Metabolism: The Case of Cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.2174/1568026033451998"
+    },
+    {
+      "work_id": "W2206331532",
+      "title_clean": "4D-QSAR Analysis of a Series of Antifungal P450 Inhibitors and 3D-Pharmacophore Comparisons as a Function of Alignment",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1021/ci034142z"
+    },
+    {
+      "work_id": "W2065602856",
+      "title_clean": "Construction and Assessment of Models of CYP2E1: Predictions of Metabolism from Docking, Molecular Dynamics, and Density Functional Theoretical Calculations",
+      "taxonomy_case": "TODlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm020538a"
+    },
+    {
+      "work_id": "W2025264200",
+      "title_clean": "Three Dimensional Pharmacophore Modeling of Human CYP17 Inhibitors. Potential Agents for Prostate Cancer Therapy",
+      "taxonomy_case": "TODlate",
+      "TA": 2003,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/jm020576u"
+    },
+    {
+      "work_id": "W1580013292",
+      "title_clean": "Cytochrome P450 Classification of Drugs with Support Vector Machines Implementing the Nearest Point Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-30478-4_17"
+    },
+    {
+      "work_id": "W1618585289",
+      "title_clean": "Protein Engineering of the Cytochrome P450 Monooxygenase from Bacillus megaterium",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0076-6879(04)88019-4"
+    },
+    {
+      "work_id": "W1963695919",
+      "title_clean": "Immunodetection and quantification of cytochromes P450 using epitope tagging: immunological, spectroscopic, and kinetic analysis of cinnamate 4-hydroxylase",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.jim.2004.06.007"
+    },
+    {
+      "work_id": "W1982172626",
+      "title_clean": "Structure conservation in cytochromes P450",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/prot.20354"
+    },
+    {
+      "work_id": "W1985687417",
+      "title_clean": "Quantitative Structure−Activity Relationship Analysis of Inhibitors of the Nicotine Metabolizing CYP2A6 Enzyme",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/jm049536b"
+    },
+    {
+      "work_id": "W1986464522",
+      "title_clean": "Mutagenesis and molecular dynamics suggest structural and functional roles for residues in the N-terminal portion of the cytochrome P450 2B1 I helix",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.abb.2003.12.035"
+    },
+    {
+      "work_id": "W1989895996",
+      "title_clean": "The use of Yarrowia lipolytica for the expression of human cytochrome P450 CYP1A1",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/yea.1127"
+    },
+    {
+      "work_id": "W1992286049",
+      "title_clean": "High-level expression of human cytochrome P450 1A2 by co-expression with human molecular chaperone HDJ-1(Hsp40)",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.pep.2004.03.005"
+    },
+    {
+      "work_id": "W2003196353",
+      "title_clean": "Crystal structures of the S64C mutant monomer and dimer fromDesulfovibrio vulgarisin the semiquinone state",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1107/s0108767304097600"
+    },
+    {
+      "work_id": "W2027557495",
+      "title_clean": "Crystallization of Cytochromes P450 and Substrate-Enzyme Interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.2174/1568026043387205"
+    },
+    {
+      "work_id": "W2038618756",
+      "title_clean": "Kinetic crystallography on cholinesterases",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1107/s0108767304097594"
+    },
+    {
+      "work_id": "W2042489884",
+      "title_clean": "Enhanced expression of human cytochrome P450 1A2 by co-expression with human molecular chaperone Hsp70",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.toxlet.2004.05.002"
+    },
+    {
+      "work_id": "W2067556491",
+      "title_clean": "Validation of Model of Cytochrome P450 2D6: An in Silico Tool for Predicting Metabolism and Inhibition",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/jm049934e"
+    },
+    {
+      "work_id": "W2071809692",
+      "title_clean": "Hydrogen Bonding in Human P450-Substrate Interactions: A Major Contribution to Binding Affinity",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1100/tsw.2004.210"
+    },
+    {
+      "work_id": "W2088589486",
+      "title_clean": "Conformational States of Cytochrome P450cam Revealed by Trapping of Synthetic Molecular Wires",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.jmb.2004.09.046"
+    },
+    {
+      "work_id": "W2093006770",
+      "title_clean": "Quantitative Binding Models for CYP2C9 Based on Benzbromarone Analogues",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/bi049651o"
+    },
+    {
+      "work_id": "W2097799982",
+      "title_clean": "In Silico Methods for Predicting Ligand Binding Determinants of Cytochromes P450",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2004.0,
+      "doi_clean": "10.2174/1568026043387061"
+    },
+    {
+      "work_id": "W2167265569",
+      "title_clean": "Cytochrome P450 Conformational Diversity",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.str.2004.10.002"
+    },
+    {
+      "work_id": "W2168800173",
+      "title_clean": "QUANTITATIVE STRUCTURE-METABOLISM RELATIONSHIP MODELING OF METABOLICN-DEALKYLATION REACTION RATES",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1124/dmd.104.000364"
+    },
+    {
+      "work_id": "W2953075262",
+      "title_clean": "4D‐QSAR Analysis of a Series of Antifungal P450 Inhibitors and 3D‐Pharmacophore Comparisons as a Function of Alignment.",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/chin.200406232"
+    },
+    {
+      "work_id": "W3024135733",
+      "title_clean": "Molecular modeling of mammalian cytochrome P450s",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2004.0,
+      "doi_clean": "10.2741/1437"
+    },
+    {
+      "work_id": "W1995425465",
+      "title_clean": "Conformer- and Alignment-Independent Model for Predicting Structurally Diverse Competitive CYP2C9 Inhibitors",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/jm030972s"
+    },
+    {
+      "work_id": "W2021963626",
+      "title_clean": "Modeling the Backbone Dynamics of Reduced and Oxidized Solvated Rat Microsomal Cytochrome b5",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1529/biophysj.103.036657"
+    },
+    {
+      "work_id": "W4238242182",
+      "title_clean": "STRUCTURAL ANALYSIS OF CYP2C9 AND CYP2C5 AND AN EVALUATION OF COMMONLY USED MOLECULAR MODELING TECHNIQUES",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1124/dmd.32.11.1218"
+    },
+    {
+      "work_id": "W4241849123",
+      "title_clean": "Temperature-induced structural changes in putidaredoxin: a circular dichroism and UV?VIS absorption study1",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/s1570-9639(04)00068-8"
+    },
+    {
+      "work_id": "W2127188829",
+      "title_clean": "KOHONEN MAPS FOR PREDICTION OF BINDING TO HUMAN CYTOCHROME P450 3A4",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1124/dmd.104.000356"
+    },
+    {
+      "work_id": "W2472887803",
+      "title_clean": "Prediction of Drug-Like Molecular Properties",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1385/1-59259-802-1:449"
+    },
+    {
+      "work_id": "W4253453039",
+      "title_clean": "Characterization of the CYP2C8 Active Site by Homology Modeling",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1248/cpb.52.836"
+    },
+    {
+      "work_id": "W1969222718",
+      "title_clean": "Computer-Assisted Design of Selective Imidazole Inhibitors for Cytochrome P450 Enzymes",
+      "taxonomy_case": "TOAlate",
+      "TA": 2004,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm030608t"
+    },
+    {
+      "work_id": "W2019447387",
+      "title_clean": "Characterization of the CYP3A4 Active Site by Homology Modeling",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1248/cpb.52.830"
+    },
+    {
+      "work_id": "W2058184306",
+      "title_clean": "Analysis of Human Cytochrome P450 2C8 Substrate Specificity Using a Substrate Pharmacophore and Site-Directed Mutants",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/bi0489309"
+    },
+    {
+      "work_id": "W2090716527",
+      "title_clean": "A reaction network model for CYP2E1-mediated metabolism of toxicant mixtures",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.etap.2004.02.012"
+    },
+    {
+      "work_id": "W1964130270",
+      "title_clean": "Thermal inactivation of the reductase domain of cytochrome P450 BM3",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.abb.2005.04.022"
+    },
+    {
+      "work_id": "W1965951315",
+      "title_clean": "Interactions of mammalian cytochrome P450, NADPH-cytochrome P450 reductase, and cytochrome b5 enzymes",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.abb.2004.12.008"
+    },
+    {
+      "work_id": "W1968500384",
+      "title_clean": "A Rapid Computational Filter for Cytochrome P450 1A2 Inhibition Potential of Compound Libraries",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/jm048959a"
+    },
+    {
+      "work_id": "W1971150795",
+      "title_clean": "Predictive Model for Identifying Potential CYP2D6 Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1111/j.1742-7843.2005.pto960320.x"
+    },
+    {
+      "work_id": "W1976772813",
+      "title_clean": "Involvement of Nonlamellar-Prone Lipids in the Stability Increase of Human Cytochrome P450 1A2 in Reconstituted Membranes",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/bi050051e"
+    },
+    {
+      "work_id": "W1984259445",
+      "title_clean": "Prediction of Drug Metabolism: The Case of Cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.2174/1567204052930998"
+    },
+    {
+      "work_id": "W1993779639",
+      "title_clean": "Expansion of Substrate Specificity of Cytochrome P450 2A6 by Random and Site-directed Mutagenesis*",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1074/jbc.m508182200"
+    },
+    {
+      "work_id": "W1998630182",
+      "title_clean": "A retinoic acid binding cytochrome P450: CYP120A1 from Synechocystis sp. PCC 6803",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.abb.2005.01.011"
+    },
+    {
+      "work_id": "W2000648456",
+      "title_clean": "Expression, crystallization and preliminary diffraction studies of thePseudomonas putidacytochrome P450cam operon repressor CamR",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1107/s1744309105023225"
+    },
+    {
+      "work_id": "W2007675138",
+      "title_clean": "Prediction of Human Cytochrome P450 Inhibition Using Support Vector Machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1002/qsar.200430925"
+    },
+    {
+      "work_id": "W2008184555",
+      "title_clean": "Multivariate modeling of cytochrome P450 3A4 inhibition",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.ejps.2004.12.009"
+    },
+    {
+      "work_id": "W2023091935",
+      "title_clean": "Progress in cytochrome P450 active site modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.abb.2004.08.026"
+    },
+    {
+      "work_id": "W2024059620",
+      "title_clean": "Cytochrome P450 in Silico: An Integrative Modeling Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/jm040180d"
+    },
+    {
+      "work_id": "W2025338314",
+      "title_clean": "Predictive Three-Dimensional Quantitative Structure−Activity Relationship of Cytochrome P450 1A2 Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/jm0489713"
+    },
+    {
+      "work_id": "W2033165590",
+      "title_clean": "Detection of a High-Barrier Conformational Change in the Active Site of Cytochrome P450cam upon Binding of Putidaredoxin",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/ja051195j"
+    },
+    {
+      "work_id": "W2033631234",
+      "title_clean": "Structure refinements of protein-ligand complex by the maximum entropy method",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1107/s010876730508222x"
+    },
+    {
+      "work_id": "W2035573592",
+      "title_clean": "A 3D-QSAR model for CYP2D6 inhibition in the aryloxypropanolamine series",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.bmcl.2005.06.007"
+    },
+    {
+      "work_id": "W2040324575",
+      "title_clean": "Prediction of Cytochrome P450 3A4, 2D6, and 2C9 Inhibitors and Substrates by Using Support Vector Machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/ci0500536"
+    },
+    {
+      "work_id": "W2044602983",
+      "title_clean": "Cytochrome P450 structures and their substrate interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1002/ddr.20040"
+    },
+    {
+      "work_id": "W2066601429",
+      "title_clean": "Multiple molecular recognition mechanisms. Cytochrome P450—A case study",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.bbapap.2005.07.044"
+    },
+    {
+      "work_id": "W2066645278",
+      "title_clean": "Homology modeling of cytochrome P450scc and the mutations for optimal amperometric sensor",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.jtbi.2004.12.008"
+    },
+    {
+      "work_id": "W2066950391",
+      "title_clean": "New AMBER force field parameters of heme iron for cytochrome P450s determined by quantum chemical calculations of simplified models",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1002/jcc.20221"
+    },
+    {
+      "work_id": "W2077573190",
+      "title_clean": "Modeling Km values using electrotopological state: Substrates for cytochrome P450 3A4-mediated metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.bmcl.2005.06.015"
+    },
+    {
+      "work_id": "W2089244496",
+      "title_clean": "Substrate binding in the active site of cytochrome P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.cplett.2004.12.092"
+    },
+    {
+      "work_id": "W2090987012",
+      "title_clean": "Functional role of residues in the helix B′ region of cytochrome P450 2B1",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.abb.2004.12.014"
+    },
+    {
+      "work_id": "W2101646342",
+      "title_clean": "Development of CYP3A4 Inhibition Models: Comparisons of Machine-Learning Techniques and Molecular Descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1177/1087057104274091"
+    },
+    {
+      "work_id": "W2114746663",
+      "title_clean": "POSSIBLE PATHWAY(S) OF TESTOSTERONE EGRESS FROM THE ACTIVE SITE OF CYTOCHROME P450 2B1: A STEERED MOLECULAR DYNAMICS SIMULATION",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1124/dmd.105.004200"
+    },
+    {
+      "work_id": "W2119413915",
+      "title_clean": "THREE-DIMENSIONAL QUANTITATIVE STRUCTURE-ACTIVITY RELATIONSHIP ANALYSIS OF CYTOCHROMES P450: EFFECT OF INCORPORATING HIGHER-AFFINITY LIGANDS AND POTENTIAL NEW APPLICATIONS",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1124/dmd.105.004325"
+    },
+    {
+      "work_id": "W2134368304",
+      "title_clean": "Purification of Cytochrome P450 BM-3 as a Monooxygenase",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2000.0,
+      "TI": 2005.0,
+      "doi_clean": "10.2174/0929866053765653"
+    },
+    {
+      "work_id": "W2117000356",
+      "title_clean": "Prediction of binding modes for ligands in the cytochromes P450 and other heme‐containing proteins",
+      "taxonomy_case": "TODlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/prot.20389"
+    },
+    {
+      "work_id": "W2127349017",
+      "title_clean": "Binding Mode Prediction of Cytochrome P450 and Thymidine Kinase Protein−Ligand Complexes by Consideration of Water and Rescoring in Automated Docking",
+      "taxonomy_case": "TODlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/jm049650u"
+    },
+    {
+      "work_id": "W2122961062",
+      "title_clean": "NON-MICHAELIS-MENTEN KINETICS IN CYTOCHROME P450-CATALYZED REACTIONS",
+      "taxonomy_case": "TODlate",
+      "TA": 2005,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1146/annurev.pharmtox.45.120403.100004"
+    },
+    {
+      "work_id": "W1963523368",
+      "title_clean": "Computational Models for Predicting Interactions with Cytochrome p450 Enzyme",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.2174/156802606778108951"
+    },
+    {
+      "work_id": "W1968190196",
+      "title_clean": "Line-Walking Method for Predicting the Inhibition of P450 Drug Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/jm0601553"
+    },
+    {
+      "work_id": "W1969496029",
+      "title_clean": "Application of Support Vector Machines to In Silico Prediction of Cytochrome P450 Enzyme Substrates and Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.2174/156802606778108942"
+    },
+    {
+      "work_id": "W1974459781",
+      "title_clean": "Photoaffinity labeling of P450Cam by an imidazole-tethered benzophenone probe",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.abb.2005.10.014"
+    },
+    {
+      "work_id": "W1980002973",
+      "title_clean": "Bioelektrokatalyse mit P450 Monooxygenasen",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1002/cite.200650143"
+    },
+    {
+      "work_id": "W1982005737",
+      "title_clean": "Functional interaction of nitrogenous organic bases with cytochrome P450: A critical assessment and update of substrate features and predicted key active-site elements steering the access, binding, and orientation of amines",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.bbapap.2006.01.013"
+    },
+    {
+      "work_id": "W1985945621",
+      "title_clean": "IN SILICO AND IN VITRO SCREENING FOR INHIBITION OF CYTOCHROME P450 CYP3A4 BY COMEDICATIONS COMMONLY USED BY PATIENTS WITH CANCER",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1124/dmd.105.007625"
+    },
+    {
+      "work_id": "W1993418191",
+      "title_clean": "Investigation of the role of cytochrome P450 2B4 active site residues in substrate metabolism based on crystal structures of the ligand-bound enzyme",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.abb.2006.08.024"
+    },
+    {
+      "work_id": "W1993702713",
+      "title_clean": "Insights into Drug Metabolism from Modelling Studies of Cytochrome P450-Drug Interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.2174/156802606778108933"
+    },
+    {
+      "work_id": "W1994410661",
+      "title_clean": "Protein dynamics and imidazole binding in cytochrome P450 enzymes",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1042/bst0341170"
+    },
+    {
+      "work_id": "W1999228108",
+      "title_clean": "Pharmacophoric Fingerprint Method (TOPP) for 3D-QSAR Modeling: Application to CYP2D6 Metabolic Stability",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/ci060143q"
+    },
+    {
+      "work_id": "W2010990083",
+      "title_clean": "Mapping electrostatic potential of a protein on its hydrophobic surface: Implications for crystallization of Cytochrome P450scc",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.jtbi.2005.11.021"
+    },
+    {
+      "work_id": "W2034253864",
+      "title_clean": "Engineering of Cytochrome P450 3A4 for Enhanced Peroxide-Mediated Substrate Oxidation Using Directed Evolution and Site-Directed Mutagenesis",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1124/dmd.106.012054"
+    },
+    {
+      "work_id": "W2036970052",
+      "title_clean": "Rapid Conformational Dynamics of Cytochrome P450 2E1 in a Natural Biological Membrane Environment",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/bi061873u"
+    },
+    {
+      "work_id": "W2082329809",
+      "title_clean": "Cytochrome P450 monooxygenases: perspectives for synthetic application",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.tibtech.2006.05.002"
+    },
+    {
+      "work_id": "W2097721540",
+      "title_clean": "Three-Dimensional Quantitative Structure-Activity Relationship Analysis of Human CYP51 Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1124/dmd.106.013888"
+    },
+    {
+      "work_id": "W2103520152",
+      "title_clean": "An Efficient in Silico Screening Method Based on the Protein−Compound Affinity Matrix and Its Application to the Design of a Focused Library for Cytochrome P450 (CYP) Ligands",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/ci600334u"
+    },
+    {
+      "work_id": "W2105587896",
+      "title_clean": "Crystal Structure of Human Cytochrome P450 2D6",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1074/jbc.m511232200"
+    },
+    {
+      "work_id": "W2106853807",
+      "title_clean": "Engineering mammalian cytochrome P450 2B1 by directed evolution for enhanced catalytic tolerance to temperature and dimethyl sulfoxide",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1093/protein/gzl042"
+    },
+    {
+      "work_id": "W2123275178",
+      "title_clean": "Prediction of Small‐Molecule Binding to Cytochrome P450 3A4: Flexible Docking Combined with Multidimensional QSAR",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1002/cmdc.200500024"
+    },
+    {
+      "work_id": "W2125791810",
+      "title_clean": "Computational Solvent Mapping Reveals the Importance of Local Conformational Changes for Broad Substrate Specificity in Mammalian Cytochromes P450",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/bi060343v"
+    },
+    {
+      "work_id": "W2126749466",
+      "title_clean": "Topological role of cytochrome P450 2D6 active site residues",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.abb.2006.01.002"
+    },
+    {
+      "work_id": "W2135822159",
+      "title_clean": "Quantitative structure–activity relationships (QSARs) in CYP3A4 inhibitors: The importance of lipophilic character and hydrogen bonding",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1080/14756360500532747"
+    },
+    {
+      "work_id": "W2141755600",
+      "title_clean": "Quantitative Structure Activity Relationships in Drug Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.2174/156802606778108960"
+    },
+    {
+      "work_id": "W2152605836",
+      "title_clean": "Discovery strategies in a pharmaceutical setting: the application of computational techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1517/17460441.1.7.709"
+    },
+    {
+      "work_id": "W2318559540",
+      "title_clean": "QUANTITATIVE STRUCTURE-ACTIVITY RELATIONSHIPS (QSARs) WITHIN CYTOCHROMES P450 2B (CYP2B) SUBFAMILY ENZYMES: THE IMPORTANCE OF LIPOPHILICITY FOR BINDING AND METABOLISM",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1515/dmdi.2006.21.3-4.213"
+    },
+    {
+      "work_id": "W2411732526",
+      "title_clean": "Establishment of Functional Human Cytochrome P450 Monooxygenase Systems in &lt;i&gt;Escherichia coli&lt;/i&gt;",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1385/1-59259-998-2:19"
+    },
+    {
+      "work_id": "W2766188009",
+      "title_clean": "Dynamics of P450 3A4 Oligomers in Solution",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1096/fasebj.20.4.a458-d"
+    },
+    {
+      "work_id": "W2769602283",
+      "title_clean": "COOPERATIVITY MECHANISM IN CYTOCHROME P450 3A4 DEMONSTRATED BY FRET AND ABSORBANCE SPECTROSCOPY",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1096/fasebj.20.4.a459-b"
+    },
+    {
+      "work_id": "W3174493526",
+      "title_clean": "In silico screening of commercially available libraries for CYP2D6 binding",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1096/fasebj.20.4.a464-d"
+    },
+    {
+      "work_id": "W3176774708",
+      "title_clean": "Conformational flexibility of mammalian cytochrome P450 2B4 in binding imidazole inhibitors of different ring chemistry and side chains",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1096/fasebj.20.4.a264"
+    },
+    {
+      "work_id": "W594587000",
+      "title_clean": "Novel Modifications of Job’s Method Applied to Determination of the Stoichiometry of Cytochrome P450 3A4 Interactions With Substrates",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1096/fasebj.20.4.a459"
+    },
+    {
+      "work_id": "W2038526015",
+      "title_clean": "Variable path length and counter-flow continuous variation methods for the study of the formation of high-affinity complexes by absorbance spectroscopy. An application to the studies of substrate binding in cytochrome P450",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.bpc.2006.04.007"
+    },
+    {
+      "work_id": "W2130983257",
+      "title_clean": "Structural basis for ligand promiscuity in cytochrome P450 3A4",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1073/pnas.0603236103"
+    },
+    {
+      "work_id": "W2165140171",
+      "title_clean": "COMPARISON OF METHODS FOR THE PREDICTION OF THE METABOLIC SITES FOR CYP3A4-MEDIATED METABOLIC REACTIONS",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1124/dmd.105.008631"
+    },
+    {
+      "work_id": "W1976048892",
+      "title_clean": "Reconstitution of β-carotene hydroxylase activity of thermostable CYP175A1 monooxygenase",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.bbrc.2005.11.023"
+    },
+    {
+      "work_id": "W2010164223",
+      "title_clean": "Conformational Equilibrium of Cytochrome P450 BM-3 Complexed with N-Palmitoylglycine: A Replica Exchange Molecular Dynamics Study",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ja058465i"
+    },
+    {
+      "work_id": "W2010546664",
+      "title_clean": "Recursive Partitioning for the Prediction of Cytochromes P450 2D6 and 1A2 Inhibition: Importance of the Quality of the Dataset",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm060267u"
+    },
+    {
+      "work_id": "W2070424612",
+      "title_clean": "Global Effects of the Energetics of Coenzyme Binding: NADPH Controls the Protein Interaction Properties of Human Cytochrome P450 Reductase",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/bi052115r"
+    },
+    {
+      "work_id": "W2080156380",
+      "title_clean": "Catalytic Site Prediction and Virtual Screening of Cytochrome P450 2D6 Substrates by Consideration of Water and Rescoring in Automated Docking",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm0508538"
+    },
+    {
+      "work_id": "W2094357946",
+      "title_clean": "Conformational Dynamics of Substrate in the Active Site of Cytochrome P450 BM-3/NPG Complex: Insights from NMR Order Parameters",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ja0672371"
+    },
+    {
+      "work_id": "W2148804536",
+      "title_clean": "Classification of Highly Unbalanced CYP450 Data of Drugs Using Cost Sensitive Machine Learning Techniques",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci6002619"
+    },
+    {
+      "work_id": "W2326015791",
+      "title_clean": "Molecular Mechanism of Metal-Containing Oxygenases",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.5940/jcrsj.48.418"
+    },
+    {
+      "work_id": "W3166808726",
+      "title_clean": "Conformational plasticity of cytochrome P450 2B4: crystallographic and solution studies",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1096/fasebj.20.4.a659"
+    },
+    {
+      "work_id": "W2016910688",
+      "title_clean": "Homology Model of Human Retinoic Acid Metabolising Enzyme Cytochrome P450 26A1 (CYP26A1): Active Site Architecture and Ligand Binding",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1080/14756360600742014"
+    },
+    {
+      "work_id": "W2032864693",
+      "title_clean": "Multiple molecular dynamics simulations of human p450 monooxygenase CYP2C9: The molecular basis of substrate binding and regioselectivity toward warfarin",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/prot.20951"
+    },
+    {
+      "work_id": "W2113159581",
+      "title_clean": "In silico prediction of cytochrome P450 inhibitors",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/ddr.20108"
+    },
+    {
+      "work_id": "W2120681931",
+      "title_clean": "QSAR Modeling of in Vitro Inhibition of Cytochrome P450 3A4*",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci0600915"
+    },
+    {
+      "work_id": "W2176859706",
+      "title_clean": "Synergistic Use of Compound Properties and Docking Scores in Neural Network Modeling of CYP2D6 Binding: Predicting Affinity and Conformational Sampling",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci600267k"
+    },
+    {
+      "work_id": "W2951122884",
+      "title_clean": "Computational Approaches for Predicting CYP‐Related Metabolism Properties in the Screening of New Drugs",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/chin.200650265"
+    },
+    {
+      "work_id": "W1915185668",
+      "title_clean": "CYP102A P450 monooxygenases: comparative analysis and construction of cytochrome P450 chimera",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.18419/opus-888"
+    },
+    {
+      "work_id": "W1970982745",
+      "title_clean": "The bacterial P450 BM3: a prototype for a biocatalyst with human P450 activities",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.tibtech.2007.05.003"
+    },
+    {
+      "work_id": "W1975448236",
+      "title_clean": "In Silico Prediction of Cytochrome P450 2D6 and 3A4 Inhibition Using Gaussian Kernel Weighted k-Nearest Neighbor and Extended Connectivity Fingerprints, Including Structural Fragment Analysis of Inhibitors versus Noninhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/jm060333s"
+    },
+    {
+      "work_id": "W1983569709",
+      "title_clean": "CYP2C9 Structure−Metabolism Relationships: Substrates, Inhibitors, and Metabolites",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/jm070745g"
+    },
+    {
+      "work_id": "W1987667080",
+      "title_clean": "Comparative homology modeling of human cytochrome P4501A1 (CYP1A1) and confirmation of residues involved in 7-ethoxyresorufin O-deethylation by site-directed mutagenesis and enzyme kinetic analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.abb.2007.09.014"
+    },
+    {
+      "work_id": "W2005258920",
+      "title_clean": "Identification of inhibitors of the nicotine metabolising CYP2A6 enzyme—an in silico approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1038/sj.tpj.6500481"
+    },
+    {
+      "work_id": "W2011293379",
+      "title_clean": "Structure–function analysis of cytochromes P450 2B",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.bbagen.2006.07.006"
+    },
+    {
+      "work_id": "W2014762261",
+      "title_clean": "3D structure modeling of cytochrome P450 2C19 and its implication for personalized drug design",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.bbrc.2007.01.185"
+    },
+    {
+      "work_id": "W2016557841",
+      "title_clean": "Dissecting the Thermodynamics and Cooperativity of Ligand Binding in Cytochrome P450eryF",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/ja066303w"
+    },
+    {
+      "work_id": "W2019265845",
+      "title_clean": "Crystal structure of cytochrome P450 MoxA from Nonomuraea recticatena (CYP105)",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.bbrc.2007.07.062"
+    },
+    {
+      "work_id": "W2032024929",
+      "title_clean": "CYP2C9 Structure−Metabolism Relationships: Optimizing the Metabolic Stability of COX-2 Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/jm0705096"
+    },
+    {
+      "work_id": "W2035278971",
+      "title_clean": "Rapid Classification of CYP3A4 Inhibition Potential Using Support Vector Machine Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.2174/157018007780077462"
+    },
+    {
+      "work_id": "W2039412459",
+      "title_clean": "Use of Simple Docking Methods To Screen a Virtual Library for Heteroactivators of Cytochrome P450 2C9",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/jm060706p"
+    },
+    {
+      "work_id": "W2044636211",
+      "title_clean": "A Virtual Screening Filter for Identification of Cytochrome P450 2C9 (CYP2C9) Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/qsar.200630143"
+    },
+    {
+      "work_id": "W2059916495",
+      "title_clean": "Molecular Modeling-Guided Site-Directed Mutagenesis of Cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.2174/138920007779315062"
+    },
+    {
+      "work_id": "W2060907949",
+      "title_clean": "Structural and Thermodynamic Consequences of 1-(4-Chlorophenyl)imidazole Binding to Cytochrome P450 2B4,",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/bi7011614"
+    },
+    {
+      "work_id": "W2061932379",
+      "title_clean": "New potent and selective cytochrome P450 2B6 (CYP2B6) inhibitors based on three‐dimensional quantitative structure‐activity relationship (3D‐QSAR) analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1038/sj.bjp.0707173"
+    },
+    {
+      "work_id": "W2062159004",
+      "title_clean": "Evidence for the functional role of residues in the B′–C loop of baboon cytochrome P450 side-chain cleavage (CYP11A1) obtained by site-directed mutagenesis, kinetic analysis and homology modelling",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.jsbmb.2006.07.003"
+    },
+    {
+      "work_id": "W2103474680",
+      "title_clean": "Optimizing Classification of Drug-Drug Interaction Potential for CYP450 Isoenzyme Inhibition Assays in Early Drug Discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1177/1087057106295897"
+    },
+    {
+      "work_id": "W2113920096",
+      "title_clean": "Thermodynamics of Ligand Binding to P450 2B4 and P450eryF Studied by Isothermal Titration Calorimetry",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1080/03602530701498182"
+    },
+    {
+      "work_id": "W2131306866",
+      "title_clean": "Filling a Hole in Cytochrome P450 BM3 Improves Substrate Binding and Catalytic Efficiency",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.jmb.2007.08.015"
+    },
+    {
+      "work_id": "W2147761750",
+      "title_clean": "Ligand-Based Models for the Isoform Specificity of Cytochrome P450 3A4, 2D6, and 2C9 Substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/ci700010t"
+    },
+    {
+      "work_id": "W2154854459",
+      "title_clean": "Probing ligand binding modes of human cytochrome P450 2J2 by homology modeling, molecular dynamics simulation, and flexible molecular docking",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/prot.21778"
+    },
+    {
+      "work_id": "W2158717465",
+      "title_clean": "An In Silico Method for Screening Nicotine Derivatives as Cytochrome P450 2A6 Selective Inhibitors Based on Kernel Partial Least Squares",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.3390/i8020166"
+    },
+    {
+      "work_id": "W2159211381",
+      "title_clean": "Structural rationalization of novel drug metabolizing mutants of cytochrome P450 BM3",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/prot.21697"
+    },
+    {
+      "work_id": "W2167581329",
+      "title_clean": "AmineDB: Large scale docking of amines with CYP2D6 and scoring for druglike properties—towards defining the scope of the chemical defense against foreign amines in humans",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1080/00498250601089162"
+    },
+    {
+      "work_id": "W2204890642",
+      "title_clean": "Exploration of Enzyme−Ligand Interactions in CYP2D6 &amp; 3A4 Homology Models and Crystal Structures Using a Novel Computational Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1021/ci600561v"
+    },
+    {
+      "work_id": "W2949212704",
+      "title_clean": "Classification of Highly Unbalanced CYP450 Data of Drugs Using Cost Sensitive Machine Learning Techniques.",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/chin.200715216"
+    },
+    {
+      "work_id": "W2953106320",
+      "title_clean": "An Efficient in Silico Screening Method Based on the Protein—Compound Affinity Matrix and Its Application to the Design of a Focused Library for Cytochrome P450 (CYP) Ligands.",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/chin.200709210"
+    },
+    {
+      "work_id": "W1990609551",
+      "title_clean": "Cloning, expression and characterization of a fast self-sufficient P450: CYP102A5 from Bacillus cereus",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.abb.2007.09.010"
+    },
+    {
+      "work_id": "W1997039157",
+      "title_clean": "Empirical Regioselectivity Models for Human Cytochromes P450 3A4, 2D6, and 2C9",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm0613471"
+    },
+    {
+      "work_id": "W2000060182",
+      "title_clean": "Development of a fed-batch process for the production of the cytochrome P450 monooxygenase CYP102A1 from Bacillus megaterium in E. coli",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.jbiotec.2007.01.013"
+    },
+    {
+      "work_id": "W2006560243",
+      "title_clean": "Optimization of fermentation conditions for P450 BM-3 monooxygenase production by hybrid design methodology",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1631/jzus.2007.b0027"
+    },
+    {
+      "work_id": "W2008122819",
+      "title_clean": "Conformational Dynamics and the Energetics of Protein−Ligand Interactions: Role of Interdomain Loop in Human Cytochrome P450 Reductase",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/bi700596s"
+    },
+    {
+      "work_id": "W2014946064",
+      "title_clean": "Structural insight into the altered substrate specificity of human cytochrome P450 2A6 mutants",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.abb.2007.04.028"
+    },
+    {
+      "work_id": "W2084833598",
+      "title_clean": "FTIR studies of the redox partner interaction in cytochrome P450: The Pdx–P450cam couple",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.bbagen.2006.08.020"
+    },
+    {
+      "work_id": "W2100748232",
+      "title_clean": "Visible Spectra of Type II Cytochrome P450-Drug Complexes: Evidence that “Incomplete” Heme Coordination Is Common",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1124/dmd.106.012609"
+    },
+    {
+      "work_id": "W2134956595",
+      "title_clean": "MOLECULAR DOCKING STUDY OF THE AFFINITY OF CYP2C9 AND CYP2D6 FOR IMRECOXIB",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1142/s0219633607003179"
+    },
+    {
+      "work_id": "W2148873733",
+      "title_clean": "Activity of human P450 2D6 in biphasic solvent systems",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/bit.21449"
+    },
+    {
+      "work_id": "W2153467586",
+      "title_clean": "State-of-the-art Tools for Computational Site of Metabolism Predictions: Comparative Analysis, Mechanistical Insights, and Future Applications",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1080/03602530600969374"
+    },
+    {
+      "work_id": "W2167832671",
+      "title_clean": "Possible Pathway(s) of Metyrapone Egress from the Active Site of Cytochrome P450 3A4: A Molecular Dynamics Simulation",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1124/dmd.106.014019"
+    },
+    {
+      "work_id": "W2322020354",
+      "title_clean": "Topological Study of Membrane Proteins by Mass Spectrometry",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.5702/massspec.55.221"
+    },
+    {
+      "work_id": "W2951844248",
+      "title_clean": "Exploration of Enzyme—Ligand Interactions in CYP2D6 &amp; 3A4 Homology Models and Crystal Structures Using a Novel Computational Approach.",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/chin.200734216"
+    },
+    {
+      "work_id": "W7576605",
+      "title_clean": "Cytochrome b5 and NADPH‐Cytochrome P450 Reductase Compete for a Binding Site on the Proximal Surface of Cytochrome P450 2B4",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1096/fasebj.21.5.a670-d"
+    },
+    {
+      "work_id": "W2016347738",
+      "title_clean": "Quantitative structure-activity relationships (QSARs) in inhibitors of various cytochromes P450: The importance of compound lipophilicity",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1080/14756360600952183"
+    },
+    {
+      "work_id": "W2170826134",
+      "title_clean": "The Cytochrome P450 Engineering Database: a navigation and prediction tool for the cytochrome P450 protein family",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1093/bioinformatics/btm268"
+    },
+    {
+      "work_id": "W2953353256",
+      "title_clean": "Synergistic Use of Compound Properties and Docking Scores in Neural Network Modeling of CYP2D6 Binding: Predicting Affinity and Conformational Sampling.",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/chin.200711224"
+    },
+    {
+      "work_id": "W134810077",
+      "title_clean": "Reverse Conservation Analysis Reveals the Specificity Determining Residues of Cytochrome P450 Family 2 (CYP 2)",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.4137/ebo.s291"
+    },
+    {
+      "work_id": "W1972267232",
+      "title_clean": "Ligand-Induced Conformational Heterogeneity of Cytochrome P450 CYP119 Identified by 2D NMR Spectroscopy with the Unnatural Amino Acid 13C-p-Methoxyphenylalanine",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ja8071463"
+    },
+    {
+      "work_id": "W1975538973",
+      "title_clean": "Generalized Proteochemometric Model of Multiple Cytochrome P450 Enzymes and Their Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci8000953"
+    },
+    {
+      "work_id": "W1976582335",
+      "title_clean": "Multiple-Ligand Binding in CYP2A6: Probing Mechanisms of Cytochrome P450 Cooperativity by Assessing Substrate Dynamics",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/bi702020y"
+    },
+    {
+      "work_id": "W1980057452",
+      "title_clean": "Analysis of CYP2D6 substrate interactions by computational methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.jmgm.2007.07.004"
+    },
+    {
+      "work_id": "W1989594375",
+      "title_clean": "Bioconversion by functional P450 1A9 and P450 1C1 of Anguilla japonica",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.cbpc.2007.11.004"
+    },
+    {
+      "work_id": "W1991708137",
+      "title_clean": "Thermodynamic Fidelity of the Mammalian Cytochrome P450 2B4 Active Site in Binding Substrates and Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.jmb.2007.12.068"
+    },
+    {
+      "work_id": "W1994110494",
+      "title_clean": "High Confidence Predictions of Drug−Drug Interactions: Predicting Affinities for Cytochrome P450 2C9 with Multiple Computational Methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm701130z"
+    },
+    {
+      "work_id": "W1999539210",
+      "title_clean": "Modification of Serine 360 by a Reactive Intermediate of 17-α-Ethynylestradiol Results in Mechanism-Based Inactivation of Cytochrome P450s 2B1 and 2B6",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/tx800138v"
+    },
+    {
+      "work_id": "W1999728525",
+      "title_clean": "Bioconversion of small molecules by cytochrome P450 species expressed in Escherichia coli",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1042/ba20070173"
+    },
+    {
+      "work_id": "W2003794789",
+      "title_clean": "Characterization of Type II Ligands in CYP2C9 and CYP3A4",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm701121y"
+    },
+    {
+      "work_id": "W2005570891",
+      "title_clean": "Resonance Raman Studies of Cytochrome P450 2B4 in Its Interactions with Substrates and Redox Partners",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/bi800034b"
+    },
+    {
+      "work_id": "W2007230769",
+      "title_clean": "Crystal Structure of Inhibitor-Bound P450BM-3 Reveals Open Conformation of Substrate Access Channel,",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/bi7023964"
+    },
+    {
+      "work_id": "W2012119658",
+      "title_clean": "Ionic liquid effects on the activity of monooxygenase P450 BM-3",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1039/b714674d"
+    },
+    {
+      "work_id": "W2012559532",
+      "title_clean": "Molecular Characterization of CYP2B6 Substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.2174/138920008784746346"
+    },
+    {
+      "work_id": "W2023235660",
+      "title_clean": "Prediction of human cytochrome P450 2B6‐substrate interactions using hierarchical support vector regression approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/jcc.21190"
+    },
+    {
+      "work_id": "W2024897249",
+      "title_clean": "Regioselectivity Prediction of CYP1A2-Mediated Phase I Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci800001m"
+    },
+    {
+      "work_id": "W2025707637",
+      "title_clean": "Crystal Structure of CYP199A2, a Para-Substituted Benzoic Acid Oxidizing Cytochrome P450 from Rhodopseudomonas palustris",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.jmb.2008.08.033"
+    },
+    {
+      "work_id": "W2064967998",
+      "title_clean": "Electron Transfer in the P450cam/PDX Complex. The QM/MM e-Pathway",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jp803538u"
+    },
+    {
+      "work_id": "W2065687591",
+      "title_clean": "Virtual Screening and Prediction of Site of Metabolism for Cytochrome P450 1A2 Ligands",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci800371f"
+    },
+    {
+      "work_id": "W2076768880",
+      "title_clean": "Anchoring effects in a wide binding pocket: The molecular basis of regioselectivity in engineered cytochrome P450 monooxygenase from B. megaterium",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/prot.22083"
+    },
+    {
+      "work_id": "W2080739909",
+      "title_clean": "Heterologous expression and characterization of wild-type human cytochrome P450 1A2 without conventional N-terminal modification in Escherichia coli",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.pep.2007.10.010"
+    },
+    {
+      "work_id": "W2081397130",
+      "title_clean": "Prediction of Cytochrome P450 2B6-Substrate Interactions Using Pharmacophore Ensemble/Support Vector Machine (PhE/SVM) Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.2174/157340608784872226"
+    },
+    {
+      "work_id": "W2108056944",
+      "title_clean": "Principal Component Analysis of CYP2C9 and CYP3A4 Probe Substrate/Inhibitor Panels",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1124/dmd.108.022061"
+    },
+    {
+      "work_id": "W2121205779",
+      "title_clean": "Identification of selectivity‐determining residues in cytochrome P450 monooxygenases: A systematic analysis of the substrate recognition site 5",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/prot.22242"
+    },
+    {
+      "work_id": "W2122919464",
+      "title_clean": "Novel haem co-ordination variants of flavocytochrome P450 BM3",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1042/bj20081133"
+    },
+    {
+      "work_id": "W2124137657",
+      "title_clean": "Transition-State Docking of Flunitrazepam and Progesterone in Cytochrome P450",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ct700313j"
+    },
+    {
+      "work_id": "W2127943842",
+      "title_clean": "Use of complementary cation and anion heavy-atom salt derivatives to solve the structure of cytochrome P450 46A1",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1107/s0907444908004046"
+    },
+    {
+      "work_id": "W2138794713",
+      "title_clean": "Advances in the interpretation and prediction of CYP2E1 metabolism from a biochemical perspective",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1517/17425255.4.8.1053"
+    },
+    {
+      "work_id": "W2139492966",
+      "title_clean": "Purification, Crystallization and Preliminary Crystallographic Analysis of CYP 195A2, a P450 Enzyme from Rhodopseudomonas palustris",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.2174/092986608784246470"
+    },
+    {
+      "work_id": "W2144070700",
+      "title_clean": "Classification of Cytochrome P450 1A2 Inhibitors and Noninhibitors by Machine Learning Techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1124/dmd.108.023507"
+    },
+    {
+      "work_id": "W2149582427",
+      "title_clean": "Novel Hierarchical Classification and Visualization Method for Multiobjective Optimization of Drug Properties: Application to Structure−Activity Relationship Analysis of Cytochrome P450 Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci700262y"
+    },
+    {
+      "work_id": "W2154416985",
+      "title_clean": "Modeling and synthesis of novel tight-binding inhibitors of cytochrome P450 2C9",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.bmc.2008.01.021"
+    },
+    {
+      "work_id": "W2163114090",
+      "title_clean": "Application of Molecular Modeling for Prediction of Substrate Specificity in Cytochrome P450 1A2 Mutants",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1124/dmd.108.022640"
+    },
+    {
+      "work_id": "W2164273714",
+      "title_clean": "Prediction of Metabolism by Cytochrome P450 2C9: Alignment and Docking Studies of a Validated Database of Substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/jm7009793"
+    },
+    {
+      "work_id": "W2168883410",
+      "title_clean": "Enzyme-Substrate Binding Interaction Energies and Their Application to the Cytochrome P450 System",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.2174/157340908784533274"
+    },
+    {
+      "work_id": "W2316354903",
+      "title_clean": "Crystal structure of cytochrome P450 105A1 in complex with 1α,25-dihydroxyvitamin D3",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1107/s0108767308090740"
+    },
+    {
+      "work_id": "W2482745244",
+      "title_clean": "Structure-based Computational Approaches to Drug Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1142/9789812778789_0021"
+    },
+    {
+      "work_id": "W2521599072",
+      "title_clean": "Role of physico-chemical parameters in Quantitative Structure-Activity Relationship based modeling of CYP26A1 inhibitory activity",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2008.0,
+      "doi_clean": "10.5281/zenodo.5817080"
+    },
+    {
+      "work_id": "W2950338270",
+      "title_clean": "ChemInform Abstract: Novel Hierarchical Classification and Visualization Method for Multiobjective Optimization of Drug Properties: Application to Structure—Activity Relationship Analysis of Cytochrome P450 Metabolism.",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/chin.200821216"
+    },
+    {
+      "work_id": "W42680821",
+      "title_clean": "The Structure of Human Cytochrome P450 2C19: Active site differences between P450s 2C19 and 2C9",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1096/fasebj.22.1_supplement.919.3"
+    },
+    {
+      "work_id": "W1976848675",
+      "title_clean": "Characterization of the Peroxidase Activity of CYP119, a Thermostable P450 From Sulfolobus acidocaldarius",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cbic.200700450"
+    },
+    {
+      "work_id": "W2007769709",
+      "title_clean": "Structure prediction and R115866 binding study of human CYP26A1: homology modelling, fold recognition, molecular docking and MD simulations",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1080/08927020801930562"
+    },
+    {
+      "work_id": "W2031655565",
+      "title_clean": "New Combined Model for the Prediction of Regioselectivity in Cytochrome P450/3A4 Mediated Metabolism",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci7003576"
+    },
+    {
+      "work_id": "W2104551701",
+      "title_clean": "Interactions of CYP2C9 with Different Substrates and its Implications for Metabolic Mechanism",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icbbe.2008.45"
+    },
+    {
+      "work_id": "W2137423499",
+      "title_clean": "Re-engineering of CYP2C9 to Probe Acid-Base Substrate Selectivity",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1124/dmd.108.022186"
+    },
+    {
+      "work_id": "W2370818131",
+      "title_clean": "Homotropic and heterotropic cooperativity of CYP3A4 and drug‐drug interactions",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1096/fasebj.22.1_supplement.919.6"
+    },
+    {
+      "work_id": "W2395483284",
+      "title_clean": "Impact of Plasticity and Flexibility on Docking Results for Cytochrome P450 2D6: A Combined Approach of Molecular Dynamics and Ligand Docking",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/jm801005m"
+    },
+    {
+      "work_id": "W1967534991",
+      "title_clean": "Structural and Dynamic Implications of an Effector-induced Backbone Amide cis–trans Isomerization in Cytochrome P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.jmb.2009.03.046"
+    },
+    {
+      "work_id": "W1973663333",
+      "title_clean": "Phylogenetic analysis of Bacillus P450 monooxygenases and evaluation of their activity towards steroids",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.steroids.2009.06.005"
+    },
+    {
+      "work_id": "W1982320452",
+      "title_clean": "Structure‐based Drug Metabolism Predictions for Drug Design",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1111/j.1747-0285.2009.00899.x"
+    },
+    {
+      "work_id": "W1993517521",
+      "title_clean": "Classification models for CYP450 3A4 inhibitors and non-inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.ejmech.2008.08.013"
+    },
+    {
+      "work_id": "W2009769082",
+      "title_clean": "Colorimetric monitoring of the activity of recombinant Escherichia coli expressing styrene monooxygenase",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.jiec.2008.12.014"
+    },
+    {
+      "work_id": "W2011522182",
+      "title_clean": "Heterologous expression, purification, and characterization of cytochrome P450sca-2 and mutants with improved solubility in Escherichia coli",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.pep.2008.11.012"
+    },
+    {
+      "work_id": "W2011689559",
+      "title_clean": "Human P450s involved in drug metabolism and the use of structural modelling for understanding substrate selectivity and binding affinity",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1080/00498250903000255"
+    },
+    {
+      "work_id": "W2012580167",
+      "title_clean": "Domain Motion in Cytochrome P450 Reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1074/jbc.m109.054304"
+    },
+    {
+      "work_id": "W2015219850",
+      "title_clean": "Crystal Structures of Cytochrome P450 2B4 in Complex with the Inhibitor 1-Biphenyl-4-methyl-1H-imidazole: Ligand-Induced Structural Response through α-Helical Repositioning,",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/bi9003765"
+    },
+    {
+      "work_id": "W2016160402",
+      "title_clean": "Probabilistic Prediction of the Human CYP3A4 and CYP2D6 Metabolism Sites",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cbdv.200900078"
+    },
+    {
+      "work_id": "W2021080722",
+      "title_clean": "Classification of Cytochrome P450 Inhibitors with Respect to Binding Free Energy and pIC50 Using Common Molecular Descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci900247t"
+    },
+    {
+      "work_id": "W2023442875",
+      "title_clean": "A comparative analysis of binding sites between mouse CYP2C38 and CYP2C39 based on homology modeling, molecular dynamics simulation and docking studies",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.bbapap.2009.03.021"
+    },
+    {
+      "work_id": "W2025317111",
+      "title_clean": "CypScore: Quantitative Prediction of Reactivity toward Cytochromes P450 Based on Semiempirical Molecular Orbital Theory",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cmdc.200800384"
+    },
+    {
+      "work_id": "W2031216614",
+      "title_clean": "Classification of Cytochrome P450 Activities Using Machine Learning Methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/mp900217x"
+    },
+    {
+      "work_id": "W2034592653",
+      "title_clean": "Fragment-based prediction of cytochromes P450 2D6 and 1A2 inhibition by recursive partitioning",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1080/10629360902726650"
+    },
+    {
+      "work_id": "W2039946622",
+      "title_clean": "Structure-Based CoMFA As a Predictive Model - CYP2C9 Inhibitors As a Test Case",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci800313h"
+    },
+    {
+      "work_id": "W2042040522",
+      "title_clean": "Directed Evolution of the Actinomycete Cytochrome P450 MoxA (CYP105) for Enhanced Activity",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1271/bbb.90013"
+    },
+    {
+      "work_id": "W2047243929",
+      "title_clean": "Ethynyl and Propynylpyrene Inhibitors of Cytochrome P450",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/s10870-009-9659-0"
+    },
+    {
+      "work_id": "W2049557754",
+      "title_clean": "P450 Enzymes: Their Structure, Reactivity, and Selectivity—Modeled by QM/MM Calculations",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/cr900121s"
+    },
+    {
+      "work_id": "W2051175104",
+      "title_clean": "Exploring QSAR and QAAR for inhibitors of cytochrome P450 2A6 and 2A5 enzymes using GFA and G/PLS techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.ejmech.2008.11.010"
+    },
+    {
+      "work_id": "W2052642028",
+      "title_clean": "Comparison of Two Vectors for Functional Expression of a Bacterial Cytochrome P450 Gene inEscherichia coliUsingCYP153Genes",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1271/bbb.90199"
+    },
+    {
+      "work_id": "W2052958668",
+      "title_clean": "EaMEAD: Activation Energy Prediction of Cytochrome P450 Mediated Metabolism with Effective Atomic Descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci900011g"
+    },
+    {
+      "work_id": "W2057597700",
+      "title_clean": "Insight into the effects of chiral isomers quinidine and quinine on CYP2D6 inhibition",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.bmcl.2008.12.016"
+    },
+    {
+      "work_id": "W2058328452",
+      "title_clean": "Reduced vdW Radius Improves Site of Metabolism Predictions Using X‐Ray Structure of CYP2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/qsar.200860181"
+    },
+    {
+      "work_id": "W2060862064",
+      "title_clean": "Comparison of Multilabel and Single-Label Classification Applied to the Prediction of the Isoform Specificity of Cytochrome P450 Substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci900299a"
+    },
+    {
+      "work_id": "W2065469142",
+      "title_clean": "Molecular modeling of human cytochrome P450 2W1 and its interactions with substrates",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.jmgm.2009.06.002"
+    },
+    {
+      "work_id": "W2066060241",
+      "title_clean": "QSAR Studies of CYP2D6 Inhibitor Aryloxypropanolamines Using 2D and 3D Descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1111/j.1747-0285.2009.00791.x"
+    },
+    {
+      "work_id": "W2067143232",
+      "title_clean": "Evaluation of the binding orientations of testosterone in the active site of homology models for CYP2C11 and CYP2C13",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.bcp.2009.04.020"
+    },
+    {
+      "work_id": "W2069258251",
+      "title_clean": "Theoretical and Experimental Studies of the Conversion of Chromopyrrolic Acid to an Antitumor Derivative by Cytochrome P450 StaP: The Catalytic Role of Water Molecules",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ja9003365"
+    },
+    {
+      "work_id": "W2071861224",
+      "title_clean": "Rational Design of a Minimal and Highly Enriched CYP102A1 Mutant Library with Improved Regio‐, Stereo‐ and Chemoselectivity",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cbic.200800799"
+    },
+    {
+      "work_id": "W2073114139",
+      "title_clean": "Reduced Catalytic Activity of P450 2A6 Mutants with Coumarin: A Computational Investigation",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ct900018t"
+    },
+    {
+      "work_id": "W2078880422",
+      "title_clean": "Modulation of the Cytochrome P450 Reductase Redox Potential by the Phospholipid Bilayer",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/bi9011435"
+    },
+    {
+      "work_id": "W2080961736",
+      "title_clean": "Role of Water in Molecular Docking Simulations of Cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci900293e"
+    },
+    {
+      "work_id": "W2094484494",
+      "title_clean": "Structure of the open conformation of a functional chimeric NADPH cytochrome P450 reductase",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1038/embor.2009.82"
+    },
+    {
+      "work_id": "W2095533951",
+      "title_clean": "Fast Prediction of Cytochrome P450 Mediated Drug Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cmdc.200900363"
+    },
+    {
+      "work_id": "W2097195817",
+      "title_clean": "Site of metabolism prediction for six biotransformations mediated by cytochromes P450",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1093/bioinformatics/btp140"
+    },
+    {
+      "work_id": "W2103424513",
+      "title_clean": "A novel method for predicting ligand regioselectivity to metabolism by the CYP3A4 enzyme",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1186/1752-153x-3-s1-o8"
+    },
+    {
+      "work_id": "W2118163167",
+      "title_clean": "Structure of Cytochrome P450s and Personalized Drug",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.2174/092986709787002727"
+    },
+    {
+      "work_id": "W2126891682",
+      "title_clean": "Molecular Properties and CYP2D6 Substrates: Central Nervous System Therapeutics Case Study and Pattern Analysis of a Substrate Database",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1124/dmd.109.028134"
+    },
+    {
+      "work_id": "W2129425310",
+      "title_clean": "Virtual Screening for Cytochromes P450: Successes of Machine Learning Filters",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.2174/138620709788167935"
+    },
+    {
+      "work_id": "W2141889229",
+      "title_clean": "Exploring QSAR for CYP11B2 binding affinity and CYP11B2/CYP11B1 selectivity of diverse functional compounds using GFA and G/PLS techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.3109/14756360903179476"
+    },
+    {
+      "work_id": "W2147278875",
+      "title_clean": "Discovery of 2‐Naphthoic Acid Monooxygenases by Genome Mining and their Use as Biocatalysts",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cssc.200900054"
+    },
+    {
+      "work_id": "W2168726599",
+      "title_clean": "Improvement of Site of Metabolism Predictions for CYP3A4 by Using Discriminant Analysis of Compound Preference of CYP3A4 X‐Ray Structural Conformers and Subsequent Docking",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1997.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/qsar.200810182"
+    },
+    {
+      "work_id": "W1965835026",
+      "title_clean": "Homology modeling, binding site identification and docking in flavone hydroxylase CYP105P2 in Streptomyces peucetius ATCC 27952",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.compbiolchem.2010.08.002"
+    },
+    {
+      "work_id": "W1971743379",
+      "title_clean": "Tuning the substrate specificity by engineering the active site of cytochrome P450cam: A rational approach",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1039/b922885c"
+    },
+    {
+      "work_id": "W1974516556",
+      "title_clean": "Peroxidase activity of bacterial cytochrome P450 enzymes: Modulation by fatty acids and organic solvents",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/biot.201000028"
+    },
+    {
+      "work_id": "W1982055122",
+      "title_clean": "Determination of the Secondary Structure of Membrane-associated Proteins in Case of Human Cytochrome",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1615/jautomatinfscien.v42.i8.40"
+    },
+    {
+      "work_id": "W1982439290",
+      "title_clean": "Quantitative Prediction of Regioselectivity Toward Cytochrome P450/3A4 Using Machine Learning Approaches",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/minf.200900086"
+    },
+    {
+      "work_id": "W1983193358",
+      "title_clean": "Exhaustive computational search of ionic-charge clusters that mediate interactions between mammalian cytochrome P450 (CYP) and P450-oxidoreductase (POR) proteins",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.compbiolchem.2009.10.006"
+    },
+    {
+      "work_id": "W1990318611",
+      "title_clean": "Cross-linking of human cytochrome P450 2B6 to NADPH-cytochrome P450 reductase: Identification of a potential site of interaction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.jinorgbio.2009.12.017"
+    },
+    {
+      "work_id": "W2001057804",
+      "title_clean": "Structural Basis for the Properties of Two Single‐Site Proline Mutants of CYP102A1 (P450BM3)",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/cbic.201000421"
+    },
+    {
+      "work_id": "W2001490808",
+      "title_clean": "Structural features of cytochromes P450 and ligands that affect drug metabolism as revealed by x-ray crystallography and NMR",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.4155/fmc.10.229"
+    },
+    {
+      "work_id": "W2030646301",
+      "title_clean": "FMN Binding Site of Yeast NADPH-Cytochrome P450 Reductase Exposed at the Surface Is Highly Specific",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1021/cb100055v"
+    },
+    {
+      "work_id": "W2032414375",
+      "title_clean": "The structure of CYP101D2 unveils a potential path for substrate entry into the active site",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1042/bj20101017"
+    },
+    {
+      "work_id": "W2038276737",
+      "title_clean": "Bayesian Classification of Cytochrome P450 3A4 Substrates/Non-substrates and Color Mapping for Chemical Interpretation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.2751/jcac.11.19"
+    },
+    {
+      "work_id": "W2039831682",
+      "title_clean": "Structural and Biochemical Characterization of the Cytochrome P450 CypX (CYP134A1) from Bacillus subtilis: A Cyclo-l-leucyl-l-leucyl Dipeptide Oxidase",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1021/bi100910y"
+    },
+    {
+      "work_id": "W2047170189",
+      "title_clean": "Classification of CYP450 1A2 inhibitors using PubChem data",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1758-2946-2-s1-p40"
+    },
+    {
+      "work_id": "W2061588136",
+      "title_clean": "Characterization of cytochrome P450 monooxygenase CYP154H1 from the thermophilic soil bacterium Thermobifida fusca",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/s00253-010-2965-9"
+    },
+    {
+      "work_id": "W2062202831",
+      "title_clean": "Machine learning algorithms for the prediction of hERG and CYP450 binding in drug development",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1517/17425255.2010.489550"
+    },
+    {
+      "work_id": "W2066256098",
+      "title_clean": "Forecasting CYP2D6 and CYP3A4 Risk with a Global/Local Fusion Model of CYP450 Inhibition",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/minf.200900040"
+    },
+    {
+      "work_id": "W2071139525",
+      "title_clean": "Defining the Structural Consequences of Mechanism-Based Inactivation of Mammalian Cytochrome P450 2B4 Using Resonance Raman Spectroscopy",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1021/ja910276s"
+    },
+    {
+      "work_id": "W2075166936",
+      "title_clean": "Mass-spectrometric identification of interaction sites for cytochrome P450 2b4/nadph cytochrome P450 reductase",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.18097/pbmc20105601040"
+    },
+    {
+      "work_id": "W2078180525",
+      "title_clean": "Understanding uncoupling in the multiredox centre P450 3A4–BMR model system",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/s00775-010-0708-0"
+    },
+    {
+      "work_id": "W2080580475",
+      "title_clean": "Conformational Plasticity and Structure/Function Relationships in Cytochromes P450",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1089/ars.2010.3109"
+    },
+    {
+      "work_id": "W2086843025",
+      "title_clean": "The computational model to predict accurately inhibitory activity for inhibitors towardsCYP3A4",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.compbiomed.2010.09.004"
+    },
+    {
+      "work_id": "W2087329318",
+      "title_clean": "Beta sheet 2–alpha helix C loop of cytochrome P450 reductase serves as a docking site for redox partners",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.bbapap.2010.02.003"
+    },
+    {
+      "work_id": "W2091450245",
+      "title_clean": "Prediction of cytochrome P450 isoform responsible for metabolizing a drug molecule",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1471-2210-10-8"
+    },
+    {
+      "work_id": "W2100416227",
+      "title_clean": "Computational Prediction of Binding Affinity for CYP1A2-Ligand Complexes Using Empirical Free Energy Calculations",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1124/dmd.110.032946"
+    },
+    {
+      "work_id": "W2103327162",
+      "title_clean": "Structural diversity of cytochrome P450 enzyme system",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1093/jb/mvq001"
+    },
+    {
+      "work_id": "W2122368088",
+      "title_clean": "Crystal Structure of a Cytochrome P450 2B6 Genetic Variant in Complex with the Inhibitor 4-(4-Chlorophenyl)imidazole at 2.0-Å Resolution",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1124/mol.109.062570"
+    },
+    {
+      "work_id": "W2125187374",
+      "title_clean": "Plasticity of Cytochrome P450 2B4 as Investigated by Hydrogen-Deuterium Exchange Mass Spectrometry and X-ray Crystallography",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1074/jbc.m110.180646"
+    },
+    {
+      "work_id": "W2132504067",
+      "title_clean": "Probing Small‐Molecule Binding to Cytochrome P450 2D6 and 2C9: An In Silico Protocol for Generating Toxicity Alerts",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/cmdc.201000358"
+    },
+    {
+      "work_id": "W2135965571",
+      "title_clean": "Quantitative structure-activity relationships (QSARs) for inhibitors and substrates of CYP2B enzymes: importance of compound lipophilicity in explanation of potency differences",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.3109/14756360903514149"
+    },
+    {
+      "work_id": "W2140826179",
+      "title_clean": "Homology modeling and molecular dynamics of CYP1A1 and CYP2B1 to explore the metabolism of aryl derivatives by docking and experimental assays",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.ejmech.2010.07.055"
+    },
+    {
+      "work_id": "W2274981017",
+      "title_clean": "Structural importance of residue 334 in the stability of cytochromes P450 2B6 and 2B11",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1096/fasebj.24.1_supplement.967.14"
+    },
+    {
+      "work_id": "W2936536157",
+      "title_clean": "A high‐resolution crystal structure of ligand‐free cytochrome P450 2B4 (H226Y) in a closed conformation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1096/fasebj.24.1_supplement.lb530"
+    },
+    {
+      "work_id": "W3166556191",
+      "title_clean": "Crystal Structure of a Cytochrome P450 2B6 Genetic Variant in Complex with the Inhibitor 4‐(4‐Chlorophenyl)imidazole at 2.0 Å Resolution",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1096/fasebj.24.1_supplement.967.16"
+    },
+    {
+      "work_id": "W1974254541",
+      "title_clean": "SMARTCyp: A 2D Method for Prediction of Cytochrome P450-Mediated Drug Metabolism",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ml100016x"
+    },
+    {
+      "work_id": "W2032915932",
+      "title_clean": "Improved Cytochrome P450 3A4 Molecular Models Accurately Predict the Phe215 Requirement for Raloxifene Dehydrogenation Selectivity",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/bi101139q"
+    },
+    {
+      "work_id": "W2088604903",
+      "title_clean": "Improved Ligand-Protein Binding Affinity Predictions Using Multiple Binding Modes",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.bpj.2010.02.034"
+    },
+    {
+      "work_id": "W2150837030",
+      "title_clean": "Classical and 3D-QSAR studies of cytochrome 17 inhibitor imidazole-substituted biphenyls",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1080/08927020903426493"
+    },
+    {
+      "work_id": "W2152755813",
+      "title_clean": "Molecular modeling study on orphan human protein CYP4A22 for identification of potential ligand binding site",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.jmgm.2009.11.010"
+    },
+    {
+      "work_id": "W2166709318",
+      "title_clean": "Pharmacophore mapping, molecular docking and QSAR studies of structurally diverse compounds as CYP2B6 inhibitors",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1080/08927022.2010.492834"
+    },
+    {
+      "work_id": "W2167187056",
+      "title_clean": "Investigation of binding features: Effects on the interaction between CYP2A6 and inhibitors",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1002/jcc.21455"
+    },
+    {
+      "work_id": "W2170439793",
+      "title_clean": "Exploring coumarin egress channels in human cytochrome p450 2a6 by random acceleration and steered molecular dynamics simulations",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2010,
+      "TT": 2011.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1002/prot.22880"
+    },
+    {
+      "work_id": "W2284265471",
+      "title_clean": "Homology modeling and molecular dynamics of CYP1A1 and CYP2B1 to explore aryl derivatives metabolism by docking, followed by experimental assays",
+      "taxonomy_case": "TODlate",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1096/fasebj.24.1_supplement.967.8"
+    },
+    {
+      "work_id": "W2055031731",
+      "title_clean": "Analysis of binding modes of ligands to multiple conformations of CYP3A4",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2011.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.bbapap.2010.06.008"
+    },
+    {
+      "work_id": "W1976338440",
+      "title_clean": "Oxidation of human cytochrome P450 1A2 substrates by Bacillus megaterium cytochrome P450 BM3",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.molcatb.2010.01.017"
+    },
+    {
+      "work_id": "W2007952881",
+      "title_clean": "Bioconversion of aromatic compounds by Escherichia coli that expresses cytochrome P450 CYP153A13a gene isolated from an alkane-assimilating marine bacterium Alcanivorax borkumensis",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.molcatb.2010.05.015"
+    },
+    {
+      "work_id": "W2015740008",
+      "title_clean": "A Computational Approach towards the Development of Newer Anticancer Agents",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1155/2010/582710"
+    },
+    {
+      "work_id": "W2018684250",
+      "title_clean": "Molecular Modeling on Inhibitor Complexes and Active-Site Dynamics of Cytochrome P450 C17, a Target for Prostate Cancer Therapy",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.jmb.2010.05.069"
+    },
+    {
+      "work_id": "W2053490888",
+      "title_clean": "Prediction and analysis of the modular structure of cytochrome P450 monooxygenases",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/1472-6807-10-34"
+    },
+    {
+      "work_id": "W2112863694",
+      "title_clean": "Engineering Bacterial Cytochrome P450 (P450) BM3 into a Prototype with Human P450 Enzyme Activity Using Indigo Formation",
+      "taxonomy_case": "TOAlate",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1124/dmd.109.030759"
+    },
+    {
+      "work_id": "W1510373770",
+      "title_clean": "Optimizing QSAR Models for Predicting Ligand Binding to the Drug‐Metabolizing Cytochrome P450 Isoenzyme CYP2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1111/j.1747-0285.2011.01137.x"
+    },
+    {
+      "work_id": "W1562809130",
+      "title_clean": "Comparative QSAR Analyses of Competitive CYP2C9 Inhibitors using Three‐Dimensional Molecular Descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1111/j.1747-0285.2011.01106.x"
+    },
+    {
+      "work_id": "W1882723718",
+      "title_clean": "Investigation by site‐directed mutagenesis of the role of cytochrome P450 2B4 non‐active‐site residues in protein–ligand interactions based on crystal structures of the ligand‐bound enzyme",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1111/j.1742-4658.2011.08411.x"
+    },
+    {
+      "work_id": "W1973057639",
+      "title_clean": "Ligand-Based Site of Metabolism Prediction for Cytochrome P450 2D6",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ml200246f"
+    },
+    {
+      "work_id": "W1975644576",
+      "title_clean": "Structural Fine-Tuning of a Multifunctional Cytochrome P450 Monooxygenase",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ja110146z"
+    },
+    {
+      "work_id": "W1987862016",
+      "title_clean": "Potentially increasing the metabolic stability of drug candidates via computational site of metabolism prediction by CYP2C9: The utility of incorporating protein flexibility via an ensemble of structures",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.ejmech.2011.05.067"
+    },
+    {
+      "work_id": "W1988418480",
+      "title_clean": "Construction of a CYP2E1-template system for prediction of the metabolism on both site and preference order",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.3109/03602532.2011.624103"
+    },
+    {
+      "work_id": "W1996720964",
+      "title_clean": "Mutation probability of cytochrome P450 based on a genetic algorithm and support vector machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1002/biot.201000450"
+    },
+    {
+      "work_id": "W1999628683",
+      "title_clean": "QSAR models of cytochrome P450 enzyme 1A2 inhibitors using CoMFA, CoMSIA and HQSAR",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1080/1062936x.2011.623320"
+    },
+    {
+      "work_id": "W2001330182",
+      "title_clean": "IDSite: An Accurate Approach to Predict P450-Mediated Drug Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ct200462q"
+    },
+    {
+      "work_id": "W2001943404",
+      "title_clean": "Energy Decomposition Analysis of the Protein Environmental Effect: The Case of Cytochrome P450cam Compound I",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1246/cl.2011.1179"
+    },
+    {
+      "work_id": "W2012444866",
+      "title_clean": "Selecting Relevant Descriptors for Classification by Bayesian Estimates: A Comparison with Decision Trees and Support Vector Machines Approaches for Disparate Data Sets",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1002/minf.201100069"
+    },
+    {
+      "work_id": "W2013118387",
+      "title_clean": "TRANSFER LEARNING FOR CYTOCHROME P450 ISOZYME SELECTIVITY PREDICTION",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1142/s0219720011005434"
+    },
+    {
+      "work_id": "W2015780823",
+      "title_clean": "Structures of Cytochrome P450 2B6 Bound to 4-Benzylpyridine and 4-(4-Nitrobenzyl)pyridine: Insight into Inhibitor Binding and Rearrangement of Active Site Side Chains",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1124/mol.111.074427"
+    },
+    {
+      "work_id": "W2017417437",
+      "title_clean": "Insights into Molecular Basis of Cytochrome P450 Inhibitory Promiscuity of Compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ci200317s"
+    },
+    {
+      "work_id": "W2033479383",
+      "title_clean": "Structural Characterization of the Complex between α-Naphthoflavone and Human Cytochrome P450 1B1",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1074/jbc.m110.204420"
+    },
+    {
+      "work_id": "W2034247009",
+      "title_clean": "Identification of novel CYP2A6 inhibitors by virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.bmc.2011.09.054"
+    },
+    {
+      "work_id": "W2043998269",
+      "title_clean": "Structural Analysis of Mammalian Cytochrome P450 2B4 Covalently Bound to the Mechanism-Based Inactivatortert-Butylphenylacetylene: Insight into Partial Enzymatic Activity",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/bi200482g"
+    },
+    {
+      "work_id": "W2045580944",
+      "title_clean": "Three Clusters of Conformational States in P450cam Reveal a Multistep Pathway for Closing of the Substrate Access Channel,",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/bi101726d"
+    },
+    {
+      "work_id": "W2045776044",
+      "title_clean": "Predictive Models for Cytochrome P450 Isozymes Based on Quantitative High Throughput Screening Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ci200311w"
+    },
+    {
+      "work_id": "W2051577656",
+      "title_clean": "Active-site residues move independently from the rest of the protein in a 200 ns molecular dynamics simulation of cytochrome P450 CYP119",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.abb.2011.02.020"
+    },
+    {
+      "work_id": "W2064355980",
+      "title_clean": "Application of AFM and optical biosensor for investigation of complexes formed in P450-containing monooxygenase systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.bbapap.2010.08.013"
+    },
+    {
+      "work_id": "W2066157547",
+      "title_clean": "Structure and Function of Cytochromes P450 2B: From Mechanism-Based Inactivators to X-Ray Crystal Structures and Back",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1124/dmd.111.039719"
+    },
+    {
+      "work_id": "W2067392510",
+      "title_clean": "Dynamics Investigation of the Cytochrome P450cam Active Site Mutant Thr252ALA",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.bpj.2010.12.1423"
+    },
+    {
+      "work_id": "W2068241216",
+      "title_clean": "Spring-loading the active site of cytochrome P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1039/c0mt00065e"
+    },
+    {
+      "work_id": "W2069829128",
+      "title_clean": "Molecular modeling and identification of substrate binding site of orphan human cytochrome P450 4F22",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.6026/97320630007207"
+    },
+    {
+      "work_id": "W2070540904",
+      "title_clean": "Identification of CYP1A2 ligands by structure-based and ligand-based virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1039/c1md00087j"
+    },
+    {
+      "work_id": "W2070701383",
+      "title_clean": "Predicting Oxidation Sites with Order of Occurrence among Multiple Sites for CYP4A-mediated Reactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.2133/dmpk.dmpk-11-rg-004"
+    },
+    {
+      "work_id": "W2074904264",
+      "title_clean": "Structural biology of redox partner interactions in P450cam monooxygenase: A fresh look at an old system",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.abb.2010.08.022"
+    },
+    {
+      "work_id": "W2077736710",
+      "title_clean": "A comparison of different QSAR approaches to modeling CYP450 1A2 inhibition",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ci200091h"
+    },
+    {
+      "work_id": "W2081086772",
+      "title_clean": "Adaptive Accelerated Molecular Dynamics (Ad-AMD) Revealing the Molecular Plasticity of P450cam",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/jz101462n"
+    },
+    {
+      "work_id": "W2084027511",
+      "title_clean": "On the deduction and analysis of singlet and two-state gating-models from the static structures of mammalian CYP450",
+      "taxonomy_case": "Tfirst",
+      "TA": 2011,
+      "TT": 2011.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.jsb.2010.09.026"
+    },
+    {
+      "work_id": "W2092229275",
+      "title_clean": "Development of Two-dimensional Template System for the Prediction of CYP2B6-mediated Reaction Sites",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.2133/dmpk.dmpk-10-rg-097"
+    },
+    {
+      "work_id": "W2100665316",
+      "title_clean": "Unimolecular and Bimolecular Binding System for the Prediction of CYP2D6-Mediated Metabolism",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1124/dmd.111.043125"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1980,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1981,
+      "n_articles": 2,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 1982,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1983,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 1984,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1985,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 1986,
+      "n_articles": 2,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 1987,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1988,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 1989,
+      "n_articles": 4,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 1990,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 1991,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 1992,
+      "n_articles": 15,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 15
+    },
+    {
+      "TA": 1993,
+      "n_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 11,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1994,
+      "n_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 3,
+      "n_TODlate": 3,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TA": 1995,
+      "n_articles": 18,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 6,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 1996,
+      "n_articles": 23,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 7,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 1997,
+      "n_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 7,
+      "n_Tfirst": 4,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 1998,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 1999,
+      "n_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 4,
+      "n_Tfirst": 9,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2000,
+      "n_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 8,
+      "n_Tfirst": 1,
+      "n_Tlate": 16
+    },
+    {
+      "TA": 2001,
+      "n_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TA": 2002,
+      "n_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TA": 2003,
+      "n_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 27
+    },
+    {
+      "TA": 2004,
+      "n_articles": 32,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 1,
+      "n_TODlate": 8,
+      "n_Tfirst": 8,
+      "n_Tlate": 13
+    },
+    {
+      "TA": 2005,
+      "n_articles": 32,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 3,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TA": 2006,
+      "n_articles": 50,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 18,
+      "n_Tfirst": 19,
+      "n_Tlate": 13
+    },
+    {
+      "TA": 2007,
+      "n_articles": 47,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 18,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TA": 2008,
+      "n_articles": 48,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 7,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TA": 2009,
+      "n_articles": 43,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 43
+    },
+    {
+      "TA": 2010,
+      "n_articles": 50,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 7,
+      "n_TODlate": 8,
+      "n_Tfirst": 34,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2011,
+      "n_articles": 56,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 12,
+      "n_TODlate": 4,
+      "n_Tfirst": 1,
+      "n_Tlate": 39
+    },
+    {
+      "TA": 2012,
+      "n_articles": 53,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 29,
+      "n_Tfirst": 4,
+      "n_Tlate": 19
+    },
+    {
+      "TA": 2013,
+      "n_articles": 37,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 21,
+      "n_Tfirst": 0,
+      "n_Tlate": 15
+    },
+    {
+      "TA": 2014,
+      "n_articles": 34,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 16,
+      "n_Tfirst": 0,
+      "n_Tlate": 18
+    },
+    {
+      "TA": 2015,
+      "n_articles": 38,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 3,
+      "n_Tfirst": 0,
+      "n_Tlate": 34
+    },
+    {
+      "TA": 2016,
+      "n_articles": 37,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 22,
+      "n_Tfirst": 6,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2017,
+      "n_articles": 39,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 22,
+      "n_Tfirst": 0,
+      "n_Tlate": 16
+    },
+    {
+      "TA": 2018,
+      "n_articles": 43,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 24,
+      "n_Tfirst": 2,
+      "n_Tlate": 17
+    },
+    {
+      "TA": 2019,
+      "n_articles": 31,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 19,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TA": 2020,
+      "n_articles": 38,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 21,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TA": 2021,
+      "n_articles": 35,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 20,
+      "n_Tfirst": 0,
+      "n_Tlate": 15
+    },
+    {
+      "TA": 2022,
+      "n_articles": 44,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 44
+    },
+    {
+      "TA": 2023,
+      "n_articles": 32,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 32
+    },
+    {
+      "TA": 2024,
+      "n_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 24
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1980.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1981.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 1982.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1983.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 1984.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1985.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 1986.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 1987.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1988.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 1989.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 1990.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 1992.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 15
+    },
+    {
+      "TI": 1993.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 11,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1994.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TI": 1995.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 1996.0,
+      "n_integrated_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 1997.0,
+      "n_integrated_articles": 23,
+      "n_TOAfirst": 8,
+      "n_TOAlate": 0,
+      "n_TODlate": 3,
+      "n_Tfirst": 4,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 1998.0,
+      "n_integrated_articles": 37,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 16,
+      "n_TODlate": 7,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 1999.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 9,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2000.0,
+      "n_integrated_articles": 18,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 1,
+      "n_Tlate": 16
+    },
+    {
+      "TI": 2001.0,
+      "n_integrated_articles": 37,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 2,
+      "n_TODlate": 9,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TI": 2002.0,
+      "n_integrated_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 27,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 27
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 21,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 8,
+      "n_Tlate": 13
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 33,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 4,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 34,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 19,
+      "n_Tlate": 13
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 36,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 6,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 69,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 2,
+      "n_TODlate": 26,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 64,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 21,
+      "n_Tfirst": 0,
+      "n_Tlate": 43
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 34,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 34,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 49,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 8,
+      "n_Tfirst": 1,
+      "n_Tlate": 39
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 3,
+      "n_Tfirst": 4,
+      "n_Tlate": 19
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 15,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 15
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 4,
+      "n_Tfirst": 0,
+      "n_Tlate": 18
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 114,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 18,
+      "n_TODlate": 62,
+      "n_Tfirst": 0,
+      "n_Tlate": 34
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 4,
+      "n_Tfirst": 6,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 16
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 20,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 2,
+      "n_Tlate": 17
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 18,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 6,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 22,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 5,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 25,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 10,
+      "n_Tfirst": 0,
+      "n_Tlate": 15
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 152,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 4,
+      "n_TODlate": 104,
+      "n_Tfirst": 0,
+      "n_Tlate": 44
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 34,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 32
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 24
+    }
+  ]
+}

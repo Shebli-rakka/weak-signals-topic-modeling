@@ -1,0 +1,642 @@
+{
+  "work_id": "W1984990229",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Proceedings of the 26th International Conference on Defects in Semiconductors (ICDS-26)",
+  "doi": "10.1016/s0921-4526(12)00510-8",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2012.0,
+  "TT": 2019.0,
+  "TI": 2019.0,
+  "anticipation_years": 7.0,
+  "global_topic_id_at_TI": 296.0,
+  "final_global_topic_id": 666.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 8,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 14,
+  "n_articles_at_creation": 7,
+  "n_articles_after_creation": 27,
+  "n_articles_same_final_topic": 32,
+  "n_integration_years_after_creation": 5,
+  "creation_case_counts": {
+    "TOAfirst": 5,
+    "Tfirst": 2
+  },
+  "after_case_counts": {
+    "Tlate": 27
+  },
+  "creation_keywords": [
+    [
+      "information",
+      6
+    ],
+    [
+      "heterogeneous",
+      4
+    ],
+    [
+      "recommendation",
+      4
+    ],
+    [
+      "meta",
+      3
+    ],
+    [
+      "attention",
+      3
+    ],
+    [
+      "top",
+      2
+    ],
+    [
+      "neural",
+      2
+    ],
+    [
+      "graph",
+      2
+    ],
+    [
+      "over",
+      2
+    ],
+    [
+      "proceedings",
+      1
+    ],
+    [
+      "26th",
+      1
+    ],
+    [
+      "international",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "recommendation",
+      24
+    ],
+    [
+      "heterogeneous",
+      21
+    ],
+    [
+      "information",
+      17
+    ],
+    [
+      "graph",
+      9
+    ],
+    [
+      "meta",
+      9
+    ],
+    [
+      "attention",
+      7
+    ],
+    [
+      "over",
+      7
+    ],
+    [
+      "path",
+      6
+    ],
+    [
+      "embedding",
+      6
+    ],
+    [
+      "multi",
+      5
+    ],
+    [
+      "top",
+      4
+    ],
+    [
+      "fusion",
+      4
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "recommendation",
+      28
+    ],
+    [
+      "heterogeneous",
+      25
+    ],
+    [
+      "information",
+      23
+    ],
+    [
+      "meta",
+      12
+    ],
+    [
+      "graph",
+      11
+    ],
+    [
+      "attention",
+      10
+    ],
+    [
+      "over",
+      9
+    ],
+    [
+      "path",
+      7
+    ],
+    [
+      "top",
+      6
+    ],
+    [
+      "embedding",
+      6
+    ],
+    [
+      "neural",
+      5
+    ],
+    [
+      "fusion",
+      5
+    ],
+    [
+      "multi",
+      5
+    ],
+    [
+      "aware",
+      3
+    ],
+    [
+      "mechanism",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.857,
+  "after_keyword_coverage": 1.0,
+  "repeated_title_ratio": 0.029,
+  "artifact_flags": [
+    "generic_editorial_or_letter",
+    "iupac_glossary_or_terminology_artifact"
+  ],
+  "quality_score": 89.8,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W1984990229",
+      "title_clean": "Proceedings of the 26th International Conference on Defects in Semiconductors (ICDS-26)",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2012,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/s0921-4526(12)00510-8"
+    },
+    {
+      "work_id": "W2798383927",
+      "title_clean": "An Information Retrieval Framework for Contextual Suggestion Based on Heterogeneous Information Network Embeddings",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3209978.3210103"
+    },
+    {
+      "work_id": "W2884134047",
+      "title_clean": "Leveraging Meta-path based Context for Top- N Recommendation with A Neural Co-Attention Model",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3219819.3219965"
+    },
+    {
+      "work_id": "W2897346171",
+      "title_clean": "Heterogeneous Neural Attentive Factorization Machine for Rating Prediction",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3269206.3271759"
+    },
+    {
+      "work_id": "W2897676029",
+      "title_clean": "Local and Global Information Fusion for Top-N Recommendation in Heterogeneous Information Network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3269206.3269278"
+    },
+    {
+      "work_id": "W2942018288",
+      "title_clean": "Combining Meta-Graph and Attention for Recommendation over Heterogenous Information Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-18576-3_23"
+    },
+    {
+      "work_id": "W2952544030",
+      "title_clean": "Meta-Graph Based Attention-Aware Recommendation over Heterogeneous Information Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-22741-8_41"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W3022124452",
+      "title_clean": "GAMMA: A Graph and Multi-view Memory Attention Mechanism for Top-N Heterogeneous Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-47426-3_3"
+    },
+    {
+      "work_id": "W3080152140",
+      "title_clean": "An Efficient Neighborhood-based Interaction Model for Recommendation on Heterogeneous Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3394486.3403050"
+    },
+    {
+      "work_id": "W3092049809",
+      "title_clean": "A Tri-Attention Neural Network Model-BasedRecommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1155/2020/3857871"
+    },
+    {
+      "work_id": "W3113722882",
+      "title_clean": "Meta-path Embedding based Recommendation over Heterogeneous Information Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/ictai50040.2020.00042"
+    },
+    {
+      "work_id": "W3093482530",
+      "title_clean": "Attentive Meta-graph Embedding for item Recommendation in heterogeneous information networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.knosys.2020.106524"
+    },
+    {
+      "work_id": "W3123332422",
+      "title_clean": "Attention-aware metapath-based network embedding for HIN based recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.eswa.2021.114601"
+    },
+    {
+      "work_id": "W3144566064",
+      "title_clean": "Combining Meta-path Instances into Layer-Wise Graphs for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-73200-4_22"
+    },
+    {
+      "work_id": "W3171127484",
+      "title_clean": "First-order and High-order Information Fusion over Heterogeneous Information Network for Top-N Recommendation System",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/cscwd49262.2021.9437779"
+    },
+    {
+      "work_id": "W3201455680",
+      "title_clean": "Meta-graph Embedding in Heterogeneous Information Network for Top-N Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ijcnn52387.2021.9534101"
+    },
+    {
+      "work_id": "W3205185363",
+      "title_clean": "Learning Unified Embeddings for Recommendation via Meta-path Semantics",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3474085.3475407"
+    },
+    {
+      "work_id": "W4200214432",
+      "title_clean": "Recommendation algorithm based on attributed multiplex heterogeneous network",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.7717/peerj-cs.822"
+    },
+    {
+      "work_id": "W4206717204",
+      "title_clean": "DiffGNN: Capturing Different Behaviors in Multiplex Heterogeneous Networks for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-93046-2_2"
+    },
+    {
+      "work_id": "W3015135076",
+      "title_clean": "Multi-Task Learning for Recommendation Over Heterogeneous Information Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tkde.2020.2983409"
+    },
+    {
+      "work_id": "W3134067704",
+      "title_clean": "Heterogeneous information network-based interest composition with graph neural network for recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/s10489-021-03018-6"
+    },
+    {
+      "work_id": "W4212874631",
+      "title_clean": "Double attention based recommendation for heterogeneous information",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1002/cpe.6885"
+    },
+    {
+      "work_id": "W4213074633",
+      "title_clean": "Meta-Graph-Based Embedding for Recommendation over Heterogeneous Information Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-16-8048-9_36"
+    },
+    {
+      "work_id": "W4283369234",
+      "title_clean": "An Effective Two-way Metapath Encoder over Heterogeneous Information Network for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3512527.3531402"
+    },
+    {
+      "work_id": "W4283773253",
+      "title_clean": "Self-attention Mechanism Fusion for Recommendation in Heterogeneous Information Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-19-3387-5_137"
+    },
+    {
+      "work_id": "W4297682444",
+      "title_clean": "Automatic Meta-Path Discovery for Effective Graph-Based Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3511808.3557244"
+    },
+    {
+      "work_id": "W4312955704",
+      "title_clean": "Heterogeneous Adaptive Denoising Networks for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-19-6142-7_3"
+    },
+    {
+      "work_id": "W4362472154",
+      "title_clean": "A selection-pattern-aware recommendation model with colored-motif attention network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neucom.2023.03.039"
+    },
+    {
+      "work_id": "W4382021450",
+      "title_clean": "A recommendation model with multi-scale semantic fusion on heterogeneous information network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1117/12.2684834"
+    },
+    {
+      "work_id": "W4385283882",
+      "title_clean": "Multi-task Learning for Recommendation over Heterogeneous Information Network (Extended abstract)",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icde55515.2023.00314"
+    },
+    {
+      "work_id": "W4385525394",
+      "title_clean": "Self-Supervised Meta-Path-Based Heterogeneous Graph Embedding for Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ccai57533.2023.10201255"
+    },
+    {
+      "work_id": "W4387337508",
+      "title_clean": "Collaborative information and semantic information Fusion over Heterogeneous information Network for Top-N Recommendation System",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3622896.3622904"
+    },
+    {
+      "work_id": "W4390467374",
+      "title_clean": "Recommendation Algorithm Based on Heterogeneous Information Network and Attention Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/app14010353"
+    },
+    {
+      "work_id": "W4401068111",
+      "title_clean": "MIMA: Multi-Feature Interaction Meta-Path Aggregation Heterogeneous Graph Neural Network for Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2023.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/fi16080270"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2012,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2020,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2021,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 2022,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 2023,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2024,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+work_id,title_clean,taxonomy_case,TA,TT,TI,doi_clean
+W66095516,Parallel Implementations of Gusfield’s Cut Tree Algorithm,TOAlate,2011,2015.0,2016.0,10.1007/978-3-642-24650-0_22
+W2011329918,Efficient decomposition of strongly connected components on GPUs,TOAlate,2014,2015.0,2016.0,10.1016/j.sysarc.2013.10.014
+W2047345171,BFS and Coloring-Based Parallel Algorithms for Strongly Connected Components and Related Problems,TOAlate,2014,2015.0,2016.0,10.1109/ipdps.2014.64
+W2090885171,OPT,TOAlate,2014,2015.0,2016.0,10.1145/2588555.2588563
+W2291321158,Cracker: Crumbling large graphs into connected components,TODlate,2015,2015.0,2016.0,10.1109/iscc.2015.7405576
+W2297018065,I/O efficient ECC graph decomposition via graph reduction,Tlate,2016,2015.0,2016.0,10.14778/2904483.2904484
+W2310059131,GPU centric extensions for parallel strongly connected components computation,Tlate,2016,2015.0,2016.0,10.1145/2884045.2884048
+W2478626498,Application of Graph Sparsification in Developing Parallel Algorithms for Updating Connected Components,Tlate,2016,2015.0,2016.0,10.1109/ipdpsw.2016.180
+W2582141005,High Performance Detection of Strongly Connected Components in Sparse Graphs on GPUs,Tlate,2017,2014.0,2017.0,10.1145/3026937.3026941
+W2603339361,Effective k-Vertex Connected Component Detection in Large-Scale Networks,Tlate,2017,2014.0,2017.0,10.1007/978-3-319-55699-4_25
+W2886397534,Optimizing Parallel Graph Connectivity Computation via Subgraph Sampling,Tlate,2018,2015.0,2018.0,10.1109/ipdps.2018.00012
+W2900898752,Fast analysis of upstream features on spatial networks (GIS cup),Tlate,2018,2015.0,2018.0,10.1145/3274895.3276474
+W2902940306,iSpan: Parallel Identification of Strongly Connected Components with Spanning Trees,Tlate,2018,2015.0,2018.0,10.1109/sc.2018.00061
+W2950638793,Parallel Strongly Connected Components Detection with Multi-partition on GPUs,Tlate,2019,2015.0,2019.0,10.1007/978-3-030-22747-0_2
+W2986225379,Towards k-vertex connected component discovery from large networks,Tlate,2019,2015.0,2019.0,10.1007/s11280-019-00725-6
+W3165516070,An Experimental Study of External Memory Algorithms for Connected Components,Tlate,2021,2006.0,2021.0,10.4230/lipics.sea.2021.23
+W3167215324,DMGA: A Distributed Shortest Path Algorithm for Multistage Graph,Tlate,2021,2006.0,2021.0,10.1155/2021/6639008
+W3204075099,Thrifty Label Propagation: Fast Connected Components for Skewed-Degree Graphs,Tlate,2021,2006.0,2021.0,10.1109/cluster48925.2021.00042
+W4229024662,Efficient trimming for strongly connected components calculation,Tlate,2022,2015.0,2022.0,10.1145/3528416.3530247
+W4284900192,i S pan : Parallel Identification of Strongly Connected Components with Spanning Trees,Tlate,2022,2015.0,2022.0,10.1145/3543542
+W4285503904,Communication-efficient Massively Distributed Connected Components,Tlate,2022,2015.0,2022.0,10.1109/ipdps53621.2022.00037
+W4289827799,Distributed Algorithms for the Graph Biconnectivity and Least Common Ancestor Problems,Tlate,2022,2015.0,2022.0,10.1109/ipdpsw55747.2022.00187
+W4323923247,A fast approximate method for k-edge connected component detection in graphs with high accuracy,Tfirst,2023,2023.0,2023.0,10.1016/j.ins.2023.03.009
+W4388031375,A GPU Algorithm for Detecting Strongly Connected Components,Tfirst,2023,2023.0,2023.0,10.1145/3581784.3607071
+W4399207699,A Granulation Strategy-Based Algorithm for Computing Strongly Connected Components in Parallel,Tlate,2024,2006.0,2024.0,10.3390/math12111723

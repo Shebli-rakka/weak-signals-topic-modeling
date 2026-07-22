@@ -1,0 +1,560 @@
+{
+  "work_id": "W1512538053",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "A MRF Based Random Graph Modelling the Human Cortical Topography",
+  "doi": "10.1007/978-3-540-49197-2_20",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1995.0,
+  "TT": 1996.0,
+  "TI": 1996.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 0.0,
+  "final_global_topic_id": 377.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 16,
+  "n_articles_after_creation": 11,
+  "n_articles_same_final_topic": 12,
+  "n_integration_years_after_creation": 3,
+  "creation_case_counts": {
+    "TOAfirst": 10,
+    "Tfirst": 6
+  },
+  "after_case_counts": {
+    "TOAfirst": 7,
+    "Tlate": 2,
+    "Tfirst": 2
+  },
+  "creation_keywords": [
+    [
+      "graph",
+      6
+    ],
+    [
+      "matching",
+      6
+    ],
+    [
+      "subgraph",
+      3
+    ],
+    [
+      "isomorphism",
+      2
+    ],
+    [
+      "correcting",
+      2
+    ],
+    [
+      "pattern",
+      2
+    ],
+    [
+      "recognition",
+      2
+    ],
+    [
+      "random",
+      2
+    ],
+    [
+      "graphs",
+      2
+    ],
+    [
+      "structural",
+      2
+    ],
+    [
+      "relaxation",
+      2
+    ],
+    [
+      "relational",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "graph",
+      12
+    ],
+    [
+      "matching",
+      10
+    ],
+    [
+      "cortical",
+      3
+    ],
+    [
+      "anatomical",
+      2
+    ],
+    [
+      "generalized",
+      2
+    ],
+    [
+      "median",
+      2
+    ],
+    [
+      "automatic",
+      2
+    ],
+    [
+      "sulci",
+      2
+    ],
+    [
+      "labeling",
+      2
+    ],
+    [
+      "wise",
+      2
+    ],
+    [
+      "multi",
+      2
+    ],
+    [
+      "sulcal",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "graph",
+      18
+    ],
+    [
+      "matching",
+      16
+    ],
+    [
+      "graphs",
+      4
+    ],
+    [
+      "cortical",
+      4
+    ],
+    [
+      "subgraph",
+      3
+    ],
+    [
+      "multi",
+      3
+    ],
+    [
+      "isomorphism",
+      2
+    ],
+    [
+      "correcting",
+      2
+    ],
+    [
+      "pattern",
+      2
+    ],
+    [
+      "recognition",
+      2
+    ],
+    [
+      "random",
+      2
+    ],
+    [
+      "structural",
+      2
+    ],
+    [
+      "relaxation",
+      2
+    ],
+    [
+      "detection",
+      2
+    ],
+    [
+      "relational",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.75,
+  "after_keyword_coverage": 0.909,
+  "repeated_title_ratio": 0.037,
+  "artifact_flags": [],
+  "quality_score": 98.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2093152516",
+      "title_clean": "A subgraph isomorphism algorithm using resolution",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0031-3203(81)90093-5"
+    },
+    {
+      "work_id": "W2045527716",
+      "title_clean": "Subgraph error-correcting isomorphisms for syntactic pattern recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/tsmc.1983.6313029"
+    },
+    {
+      "work_id": "W1971105294",
+      "title_clean": "Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/tpami.1985.4767707"
+    },
+    {
+      "work_id": "W1596369312",
+      "title_clean": "Fast algorithm for ring perception",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1002/jcc.540090503"
+    },
+    {
+      "work_id": "W2060781734",
+      "title_clean": "Graph matching by stochastic optimisation applied to the implementation of multi layer perceptrons on transputer networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0167-8191(89)90013-6"
+    },
+    {
+      "work_id": "W2323805884",
+      "title_clean": "Managerial decision analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0377-2217(89)90479-7"
+    },
+    {
+      "work_id": "W1699892442",
+      "title_clean": "The Classification of Structured Knowledge Objects",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.7152/acro.v4i1.12618"
+    },
+    {
+      "work_id": "W2134152592",
+      "title_clean": "SubGemini",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1145/157485.164556"
+    },
+    {
+      "work_id": "W1488211288",
+      "title_clean": "Efficient attributed graph matching and its application to image analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/3-540-60298-4_235"
+    },
+    {
+      "work_id": "W1512538053",
+      "title_clean": "A MRF Based Random Graph Modelling the Human Cortical Topography",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/978-3-540-49197-2_20"
+    },
+    {
+      "work_id": "W1534884691",
+      "title_clean": "Graph matching by relaxation technique",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.5281/zenodo.36235"
+    },
+    {
+      "work_id": "W1677817168",
+      "title_clean": "Subgraph isomorphism detection in polynomial time on preprocessed model graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/3-540-60793-5_91"
+    },
+    {
+      "work_id": "W2006836707",
+      "title_clean": "A Lagrangian relaxation network for graph matching",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/72.548165"
+    },
+    {
+      "work_id": "W2010271929",
+      "title_clean": "Relational matching with mean field annealing",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/icpr.1996.546849"
+    },
+    {
+      "work_id": "W2106124775",
+      "title_clean": "Graph matching by graduated assignment",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/cvpr.1996.517080"
+    },
+    {
+      "work_id": "W2170859376",
+      "title_clean": "Gauging relational consistency and correcting structural errors",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/cvpr.1996.517052"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2064905494",
+      "title_clean": "Graph to graph matching: Facing clinical challenges",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1996.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1109/cbms.2011.5999139"
+    },
+    {
+      "work_id": "W1984930921",
+      "title_clean": "Computer assisted matching of anatomical vessel trees",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2011,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.cag.2010.12.009"
+    },
+    {
+      "work_id": "W2078854400",
+      "title_clean": "Robust Anatomical Correspondence Detection by Hierarchical Sparse Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 1996.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/tmi.2012.2223710"
+    },
+    {
+      "work_id": "W2962780696",
+      "title_clean": "Mapping Tractography Across Subjects",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-319-45174-9_3"
+    },
+    {
+      "work_id": "W2914038220",
+      "title_clean": "Graph Matching and Generalized Median Graph for Automatic Annotation of Cortical Sulci",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/cistem.2018.8613579"
+    },
+    {
+      "work_id": "W2890063848",
+      "title_clean": "Graph matching approach and generalized median graph for automatic labeling of cortical sulci with parallel and distributed algorithms",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2019,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.cogsys.2018.08.008"
+    },
+    {
+      "work_id": "W2980137708",
+      "title_clean": "Group-Wise Graph Matching of Cortical Gyral Hinges",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2019,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-030-32251-9_9"
+    },
+    {
+      "work_id": "W3173612122",
+      "title_clean": "Graph matching survey for medical imaging: On the way to deep learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2022,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ymeth.2021.06.008"
+    },
+    {
+      "work_id": "W4297808924",
+      "title_clean": "On The Relevance of Multi-Graph Matching for Sulcal Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2022,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icip46576.2022.9897185"
+    },
+    {
+      "work_id": "W4307216589",
+      "title_clean": "Bisected graph matching improves automated pairing of bilaterally homologous neurons from connectomes",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1162/netn_a_00287"
+    },
+    {
+      "work_id": "W4328135328",
+      "title_clean": "Population-wise labeling of sulcal graphs using multi-graph matching",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1371/journal.pone.0293886"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1995,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2011,
+      "n_articles": 2,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2013,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2022,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2023,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1996.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 7,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    }
+  ]
+}

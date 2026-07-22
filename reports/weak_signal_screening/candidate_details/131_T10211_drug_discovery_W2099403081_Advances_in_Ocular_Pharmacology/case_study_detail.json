@@ -1,0 +1,234 @@
+{
+  "work_id": "W2099403081",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "Advances in Ocular Pharmacology",
+  "doi": "10.1146/annurev.pa.20.040180.002215",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1980.0,
+  "TT": 1985.0,
+  "TI": 1985.0,
+  "anticipation_years": 5.0,
+  "global_topic_id_at_TI": 95.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 9,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 6,
+    "Tfirst": 3
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "information",
+      2
+    ],
+    [
+      "ocular",
+      2
+    ],
+    [
+      "clinically",
+      2
+    ],
+    [
+      "desirable",
+      2
+    ],
+    [
+      "drug",
+      2
+    ],
+    [
+      "interactions",
+      2
+    ],
+    [
+      "retrieval",
+      1
+    ],
+    [
+      "toxicology",
+      1
+    ],
+    [
+      "advances",
+      1
+    ],
+    [
+      "pharmacology",
+      1
+    ],
+    [
+      "mechanism",
+      1
+    ],
+    [
+      "action",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "information",
+      2
+    ],
+    [
+      "ocular",
+      2
+    ],
+    [
+      "clinically",
+      2
+    ],
+    [
+      "desirable",
+      2
+    ],
+    [
+      "drug",
+      2
+    ],
+    [
+      "interactions",
+      2
+    ],
+    [
+      "retrieval",
+      1
+    ],
+    [
+      "toxicology",
+      1
+    ],
+    [
+      "advances",
+      1
+    ],
+    [
+      "pharmacology",
+      1
+    ],
+    [
+      "mechanism",
+      1
+    ],
+    [
+      "action",
+      1
+    ],
+    [
+      "barbiturates",
+      1
+    ],
+    [
+      "predictive",
+      1
+    ],
+    [
+      "receptor",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.667,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.222,
+  "artifact_flags": [],
+  "quality_score": 5.7,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W2085265284",
+      "title_clean": "Information Retrieval in Toxicology",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1146/annurev.pa.20.040180.001441"
+    },
+    {
+      "work_id": "W2099403081",
+      "title_clean": "Advances in Ocular Pharmacology",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1146/annurev.pa.20.040180.002215"
+    },
+    {
+      "work_id": "W1895067531",
+      "title_clean": "Mechanism of Action of Barbiturates",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1146/annurev.pa.21.040181.000503"
+    },
+    {
+      "work_id": "W2006375881",
+      "title_clean": "Predictive models of information systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1016/0306-4573(81)90031-5"
+    },
+    {
+      "work_id": "W2043194007",
+      "title_clean": "Receptor Adaptations to Centrally Acting Drugs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1146/annurev.pa.21.040181.002041"
+    },
+    {
+      "work_id": "W1982993250",
+      "title_clean": "Therapy selection in an expert medical consultation system for ocular herpes simplex",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1984,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1016/0010-4825(84)90030-1"
+    },
+    {
+      "work_id": "W2029278737",
+      "title_clean": "Clinically Desirable Drug Interactions",
+      "taxonomy_case": "Tfirst",
+      "TA": 1985,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1146/annurev.pa.25.040185.000435"
+    },
+    {
+      "work_id": "W2939714402",
+      "title_clean": "Wenn wir schlafen und traumens",
+      "taxonomy_case": "Tfirst",
+      "TA": 1985,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1016/0005-7967(85)90186-x"
+    },
+    {
+      "work_id": "W4236721941",
+      "title_clean": "Clinically Desirable Drug Interactions",
+      "taxonomy_case": "Tfirst",
+      "TA": 1985,
+      "TT": 1985.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1146/annurev.pharmtox.25.1.67"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

@@ -1,0 +1,1352 @@
+{
+  "work_id": "W2138101053",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Cold-start news recommendation with domain-dependent browse graph",
+  "doi": "10.1145/2645710.2645726",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2014.0,
+  "TT": 2019.0,
+  "TI": 2019.0,
+  "anticipation_years": 5.0,
+  "global_topic_id_at_TI": 136.0,
+  "final_global_topic_id": 136.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 10,
+  "n_articles_at_creation": 18,
+  "n_articles_after_creation": 92,
+  "n_articles_same_final_topic": 110,
+  "n_integration_years_after_creation": 5,
+  "creation_case_counts": {
+    "TOAfirst": 10,
+    "Tfirst": 8
+  },
+  "after_case_counts": {
+    "Tlate": 92
+  },
+  "creation_keywords": [
+    [
+      "recommendation",
+      16
+    ],
+    [
+      "news",
+      13
+    ],
+    [
+      "knowledge",
+      5
+    ],
+    [
+      "attention",
+      5
+    ],
+    [
+      "graph",
+      4
+    ],
+    [
+      "personalized",
+      3
+    ],
+    [
+      "user",
+      2
+    ],
+    [
+      "irors",
+      2
+    ],
+    [
+      "fine",
+      2
+    ],
+    [
+      "grained",
+      2
+    ],
+    [
+      "aware",
+      2
+    ],
+    [
+      "self",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "news",
+      94
+    ],
+    [
+      "recommendation",
+      76
+    ],
+    [
+      "graph",
+      28
+    ],
+    [
+      "knowledge",
+      20
+    ],
+    [
+      "user",
+      18
+    ],
+    [
+      "neural",
+      14
+    ],
+    [
+      "aware",
+      13
+    ],
+    [
+      "modeling",
+      12
+    ],
+    [
+      "multi",
+      12
+    ],
+    [
+      "attention",
+      12
+    ],
+    [
+      "recommender",
+      8
+    ],
+    [
+      "personalized",
+      7
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "news",
+      107
+    ],
+    [
+      "recommendation",
+      92
+    ],
+    [
+      "graph",
+      32
+    ],
+    [
+      "knowledge",
+      25
+    ],
+    [
+      "user",
+      20
+    ],
+    [
+      "attention",
+      17
+    ],
+    [
+      "neural",
+      16
+    ],
+    [
+      "aware",
+      15
+    ],
+    [
+      "modeling",
+      13
+    ],
+    [
+      "multi",
+      13
+    ],
+    [
+      "personalized",
+      10
+    ],
+    [
+      "recommender",
+      8
+    ],
+    [
+      "enhanced",
+      7
+    ],
+    [
+      "interest",
+      6
+    ],
+    [
+      "topic",
+      6
+    ]
+  ],
+  "creation_keyword_coverage": 0.889,
+  "after_keyword_coverage": 0.957,
+  "repeated_title_ratio": 0.009,
+  "artifact_flags": [
+    "iupac_glossary_or_terminology_artifact"
+  ],
+  "quality_score": 89.5,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W2013955429",
+      "title_clean": "Modeling and broadening temporal user interest in personalized news recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2014,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.eswa.2013.11.020"
+    },
+    {
+      "work_id": "W2138101053",
+      "title_clean": "Cold-start news recommendation with domain-dependent browse graph",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2014,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/2645710.2645726"
+    },
+    {
+      "work_id": "W4548461",
+      "title_clean": "News Recommendation in Real-Time",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2015,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-319-14178-7_6"
+    },
+    {
+      "work_id": "W2782720312",
+      "title_clean": "$$\\mathcal {IRORS}$$ IRORS : intelligent recommendation of RSS feeds",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/s40595-015-0054-9"
+    },
+    {
+      "work_id": "W2743333519",
+      "title_clean": "The Adressa dataset for news recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3106426.3109436"
+    },
+    {
+      "work_id": "W2771406548",
+      "title_clean": "Fine-grained news recommendation by fusing matrix factorization, topic analysis and knowledge graph representation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/smc.2017.8122727"
+    },
+    {
+      "work_id": "W2799114560",
+      "title_clean": "Event2Vec",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3209978.3210136"
+    },
+    {
+      "work_id": "W2811381482",
+      "title_clean": "Personalized news recommendation using graph-based approach",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.3233/ida-173442"
+    },
+    {
+      "work_id": "W2910296436",
+      "title_clean": "Fine-Grained Deep Knowledge-Aware Network for News Recommendation with Self-Attention",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/wi.2018.0-104"
+    },
+    {
+      "work_id": "W2963869731",
+      "title_clean": "DKN",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3178876.3186175"
+    },
+    {
+      "work_id": "W2914796493",
+      "title_clean": "POLAR: Attention-Based CNN for One-Shot Personalized Article Recommendation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-10928-8_40"
+    },
+    {
+      "work_id": "W2946340210",
+      "title_clean": "Content based News Recommendation via Shortest Entity Distance over Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3308560.3317703"
+    },
+    {
+      "work_id": "W2970087231",
+      "title_clean": "Neural News Recommendation with Heterogeneous User Behavior",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.18653/v1/d19-1493"
+    },
+    {
+      "work_id": "W2970793364",
+      "title_clean": "Neural News Recommendation with Multi-Head Self-Attention",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.18653/v1/d19-1671"
+    },
+    {
+      "work_id": "W2981272383",
+      "title_clean": "Next News Recommendation via Knowledge-Aware Sequential Model",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-32381-3_18"
+    },
+    {
+      "work_id": "W2987762971",
+      "title_clean": "NCR-KG: news community recommendation with knowledge graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/s42486-019-00020-3"
+    },
+    {
+      "work_id": "W3000604253",
+      "title_clean": "Phrase-guided attention web article recommendation for next clicks and views",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3341161.3342869"
+    },
+    {
+      "work_id": "W3004271756",
+      "title_clean": "Dynamic News Recommendation with Hierarchical Attention Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/icdm.2019.00190"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2988777870",
+      "title_clean": "Graph neural news recommendation with long-term and short-term interest modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.ipm.2019.102142"
+    },
+    {
+      "work_id": "W3007963287",
+      "title_clean": "3bij3 – Developing a framework for researching recommender systems and their effects",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.5117/ccr2020.1.003.loec"
+    },
+    {
+      "work_id": "W3021738048",
+      "title_clean": "Accurate News Recommendation Coalescing Personal and Global Temporal Preferences",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-47426-3_7"
+    },
+    {
+      "work_id": "W3027940946",
+      "title_clean": "KSR: Knowledge-based Sequential News Recommendation System",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1088/1757-899x/799/1/012042"
+    },
+    {
+      "work_id": "W3034414418",
+      "title_clean": "Graph Neural News Recommendation with Unsupervised Preference Disentanglement",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.18653/v1/2020.acl-main.392"
+    },
+    {
+      "work_id": "W3034518013",
+      "title_clean": "HyperNews: Simultaneous News Recommendation and Active-Time Prediction via a Double-Task Deep Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.24963/ijcai.2020/482"
+    },
+    {
+      "work_id": "W3034803240",
+      "title_clean": "MVL: Multi-View Learning for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3397271.3401294"
+    },
+    {
+      "work_id": "W3035725536",
+      "title_clean": "User Modeling with Click Preference and Reading Satisfaction for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.24963/ijcai.2020/418"
+    },
+    {
+      "work_id": "W3047428196",
+      "title_clean": "Entity Thematic Similarity Measurement for Personal Explainable Searching Services in the Edge Environment",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/access.2020.3014185"
+    },
+    {
+      "work_id": "W3088971166",
+      "title_clean": "Context-aware Graph Embedding for Session-based News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3383313.3418477"
+    },
+    {
+      "work_id": "W3093729421",
+      "title_clean": "News Recommendation with Topic-Enriched Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3340531.3411932"
+    },
+    {
+      "work_id": "W3094210285",
+      "title_clean": "An Event-Oriented Neural Ranking Model for News Retrieval",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3340531.3412082"
+    },
+    {
+      "work_id": "W3121507512",
+      "title_clean": "Social network-based News Recommendation with Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/iciba50161.2020.9276847"
+    },
+    {
+      "work_id": "W3129973053",
+      "title_clean": "News Recommender System: A review of recent progress, challenges, and opportunities",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.48550/arxiv.2009.04964"
+    },
+    {
+      "work_id": "W2283743478",
+      "title_clean": "Leveraging Browsing Patterns for Topic Discovery and Photostream Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1609/icwsm.v7i1.14445"
+    },
+    {
+      "work_id": "W3117286046",
+      "title_clean": "Real-time Relevant Recommendation Suggestion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3437963.3441733"
+    },
+    {
+      "work_id": "W3139206052",
+      "title_clean": "News Recommendation Systems in the Era of Information Overload",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.13052/jwe1540-9589.20210"
+    },
+    {
+      "work_id": "W3144320185",
+      "title_clean": "DCAN: Deep Co-Attention Network by Modeling User Preference and News Lifecycle for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-73200-4_7"
+    },
+    {
+      "work_id": "W3152500092",
+      "title_clean": "RMBERT: News Recommendation via Recurrent Reasoning Memory Network over BERT",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3463234"
+    },
+    {
+      "work_id": "W3154275079",
+      "title_clean": "AMM: Attentive Multi-field Matching for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3463232"
+    },
+    {
+      "work_id": "W3154394390",
+      "title_clean": "Joint Knowledge Pruning and Recurrent Graph Convolution for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3462912"
+    },
+    {
+      "work_id": "W3156925821",
+      "title_clean": "Session-based news recommendations using SimRank on multi-modal graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.eswa.2021.115028"
+    },
+    {
+      "work_id": "W3164255383",
+      "title_clean": "Reinforced Anchor Knowledge Graph Generation for News Recommendation Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3447548.3467315"
+    },
+    {
+      "work_id": "W3168247839",
+      "title_clean": "Combining Explicit Entity Graph with Implicit Text Information for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3442442.3452329"
+    },
+    {
+      "work_id": "W3173115375",
+      "title_clean": "The graph-based behavior-aware recommendation for interactive news",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/s10489-021-02497-x"
+    },
+    {
+      "work_id": "W3177164857",
+      "title_clean": "Temporal sensitive heterogeneous graph neural network for news recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.future.2021.06.007"
+    },
+    {
+      "work_id": "W3182452706",
+      "title_clean": "Personalized News Recommendation with Knowledge-aware Interactive Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3462861"
+    },
+    {
+      "work_id": "W3189967866",
+      "title_clean": "UNBERT: User-News Matching BERT for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.24963/ijcai.2021/462"
+    },
+    {
+      "work_id": "W3190660689",
+      "title_clean": "User-as-Graph: User Modeling with Heterogeneous Graph Pooling for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.24963/ijcai.2021/224"
+    },
+    {
+      "work_id": "W3197342750",
+      "title_clean": "Dual Attention Network Based on Knowledge Graph for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-85928-2_29"
+    },
+    {
+      "work_id": "W3199369553",
+      "title_clean": "Attention-Based Graph Neural Network for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ijcnn52387.2021.9534339"
+    },
+    {
+      "work_id": "W3210782630",
+      "title_clean": "WG4Rec",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3459637.3482401"
+    },
+    {
+      "work_id": "W3211271340",
+      "title_clean": "Popularity-Enhanced News Recommendation with Multi-View Interest Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3459637.3482462"
+    },
+    {
+      "work_id": "W3213396808",
+      "title_clean": "Research on News Recommendation Based on Deep Knowledge Perception Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iccse51940.2021.9569639"
+    },
+    {
+      "work_id": "W3215799567",
+      "title_clean": "A Hybrid Approach to News Recommendation Based on Knowledge Graph and Long Short-Term User Preferences",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/scc53864.2021.00029"
+    },
+    {
+      "work_id": "W4200609346",
+      "title_clean": "No news is an island: Joint heterogeneous graph network for news classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iscc53001.2021.9631486"
+    },
+    {
+      "work_id": "W4206588201",
+      "title_clean": "Deep Neural Network to Tradeoff between Accuracy and Diversity in a News Recommender System",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/bigdata52589.2021.9671467"
+    },
+    {
+      "work_id": "W3128744564",
+      "title_clean": "FeedRec: News Feed Recommendation with Various User Feedbacks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3485447.3512082"
+    },
+    {
+      "work_id": "W3154657822",
+      "title_clean": "Two Birds with One Stone: Unified Model Learning for Both Recall and Ranking in News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.18653/v1/2022.findings-acl.274"
+    },
+    {
+      "work_id": "W3168953488",
+      "title_clean": "Knowledge-Guided Article Embedding Refinement for Session-Based News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tnnls.2021.3084958"
+    },
+    {
+      "work_id": "W3195223948",
+      "title_clean": "Is News Recommendation a Sequential Recommendation Task?",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3531862"
+    },
+    {
+      "work_id": "W4210509099",
+      "title_clean": "Graph Neural News Recommendation with User Existing and Potential Interest Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3511708"
+    },
+    {
+      "work_id": "W4211035199",
+      "title_clean": "Knowledge Graph and GNN-Based News Recommendation Algorithm With Edge Computing Support",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.4018/ijdst.291080"
+    },
+    {
+      "work_id": "W4224253356",
+      "title_clean": "SI-News: Integrating social information for news recommendation with attention-based graph convolutional network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.neucom.2022.04.073"
+    },
+    {
+      "work_id": "W4224315167",
+      "title_clean": "FUM: Fine-grained and Fast User Modeling for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3531790"
+    },
+    {
+      "work_id": "W4225308875",
+      "title_clean": "News Recommendation Via Multi-Interest News Sequence Modelling",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icassp43922.2022.9747149"
+    },
+    {
+      "work_id": "W4284682627",
+      "title_clean": "Exploring Expressed Emotions for Neural News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3511047.3536414"
+    },
+    {
+      "work_id": "W4285819441",
+      "title_clean": "KEAN: Knowledge-Enhanced and Attention Network for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-10983-6_34"
+    },
+    {
+      "work_id": "W4289546300",
+      "title_clean": "AiRS: A Large-Scale Recommender System at NAVER News",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icde53745.2022.00319"
+    },
+    {
+      "work_id": "W4290945693",
+      "title_clean": "Training Large-Scale News Recommenders with Pretrained Language Models in the Loop",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3534678.3539120"
+    },
+    {
+      "work_id": "W4294975686",
+      "title_clean": "A News Recommendation Model Based on Time Awareness and News Relevance",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/iri54793.2022.00020"
+    },
+    {
+      "work_id": "W4304755950",
+      "title_clean": "NRKM: News Recommendation Based on Knowledge Graph with Multi-View Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3562007.3562030"
+    },
+    {
+      "work_id": "W4306317679",
+      "title_clean": "Is It Enough Just Looking at the Title?",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3511808.3557619"
+    },
+    {
+      "work_id": "W4310580025",
+      "title_clean": "A multiple perceptual news recommendation method based on dynamic multi-convolution kernel CNN and attention mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1117/12.2641046"
+    },
+    {
+      "work_id": "W4312308062",
+      "title_clean": "Multi-attention mechanism news recommendation model with fused entity features",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icbaie56435.2022.9985901"
+    },
+    {
+      "work_id": "W4312535200",
+      "title_clean": "High-Quality Article Classification Based on Named Entities of Knowledge Graph and Multi-head Attention",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-19-8300-9_12"
+    },
+    {
+      "work_id": "W4313165460",
+      "title_clean": "Combining User Specific and Global News Features for Neural News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-21743-2_52"
+    },
+    {
+      "work_id": "W4318811823",
+      "title_clean": "IGNiteR: News Recommendation in Microblogging Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icdm54844.2022.00111"
+    },
+    {
+      "work_id": "W4319587114",
+      "title_clean": "Incorporating Accuracy and Diversity in a News Recommender System",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/dsaa54385.2022.10032442"
+    },
+    {
+      "work_id": "W4324268384",
+      "title_clean": "UNEG: A Description-Enhanced Graph-based News Recommendation Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/iscsic57216.2022.00037"
+    },
+    {
+      "work_id": "W4360765128",
+      "title_clean": "Session-based News Recommendation from Temporal User Commenting Dynamics",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/asonam55673.2022.10068595"
+    },
+    {
+      "work_id": "W4385300868",
+      "title_clean": "Capturing High-order Interactions for Interest-aware News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00267"
+    },
+    {
+      "work_id": "W4385573329",
+      "title_clean": "DIGAT: Modeling News Recommendation with Dual-Graph Interaction",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.18653/v1/2022.findings-emnlp.491"
+    },
+    {
+      "work_id": "W4223982309",
+      "title_clean": "Personalized News Recommendation: Methods and Challenges",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3530257"
+    },
+    {
+      "work_id": "W4317206950",
+      "title_clean": "News Recommendation Based on User Topic and Entity Preferences in Historical Behavior",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/info14020060"
+    },
+    {
+      "work_id": "W4319034470",
+      "title_clean": "Recognize News Transition from Collective Behavior for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3578362"
+    },
+    {
+      "work_id": "W4321485456",
+      "title_clean": "Improving News Recommendation with Channel-Wise Dynamic Representations and Contrastive User Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539597.3570447"
+    },
+    {
+      "work_id": "W4327729944",
+      "title_clean": "News Recommendation System Based on Topic Embedding and Knowledge Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1051/wujns/2023281029"
+    },
+    {
+      "work_id": "W4365791031",
+      "title_clean": "Intention-Aware User Modeling for Personalized News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-30672-3_12"
+    },
+    {
+      "work_id": "W4365802423",
+      "title_clean": "MnRec: A News Recommendation Fusion Model Combining Multi-granularity Information",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-1639-9_29"
+    },
+    {
+      "work_id": "W4367311075",
+      "title_clean": "Is the Impression Log Beneficial to Effective Model Training in News Recommender Systems? No, It’s NOT",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543873.3587312"
+    },
+    {
+      "work_id": "W4382240054",
+      "title_clean": "LANCER: A Lifetime-Aware News Recommender System",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1609/aaai.v37i4.25530"
+    },
+    {
+      "work_id": "W4384661137",
+      "title_clean": "Simplifying Content-Based Neural News Recommendation: On User Modeling and Training Objectives",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3592062"
+    },
+    {
+      "work_id": "W4385568117",
+      "title_clean": "Fresh Content Needs More Attention: Multi-funnel Fresh Content Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3580305.3599826"
+    },
+    {
+      "work_id": "W4385654145",
+      "title_clean": "Candidate-Aware Attention Enhanced Graph Neural Network for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-40289-0_20"
+    },
+    {
+      "work_id": "W4385719559",
+      "title_clean": "News recommendation model based on user implicit feedback noise processing",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1117/12.2689848"
+    },
+    {
+      "work_id": "W4385830186",
+      "title_clean": "Improving fragment information recommendation via enhanced knowledge graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1117/12.2685739"
+    },
+    {
+      "work_id": "W4386352396",
+      "title_clean": "A Survey of Personalized News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/s41019-023-00228-5"
+    },
+    {
+      "work_id": "W4386729896",
+      "title_clean": "✨ Going Beyond Local: Global Graph-Enhanced Personalized News Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3604915.3608801"
+    },
+    {
+      "work_id": "W4386781359",
+      "title_clean": "Knowledge Graphs for News Recommendation in a Local News Organization",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-3236-8_61"
+    },
+    {
+      "work_id": "W4387427046",
+      "title_clean": "Neural News Recommendation with Interactive News Encoding and Mixed User Encoding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44696-2_29"
+    },
+    {
+      "work_id": "W4387742962",
+      "title_clean": "MNN4Rec: A relation-aware approach based on multi-view news network for news recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1177/01655515231182072"
+    },
+    {
+      "work_id": "W4387848893",
+      "title_clean": "TCCM: Time and Content-Aware Causal Model for Unbiased News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3583780.3615272"
+    },
+    {
+      "work_id": "W4388777033",
+      "title_clean": "Enhanced Semantic Matching with Topic-aware and Fine-grained User Modeling for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3625403.3625437"
+    },
+    {
+      "work_id": "W4389374264",
+      "title_clean": "Global Knowledge-Aware and Local Attention-Aware Framework for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3628797.3628817"
+    },
+    {
+      "work_id": "W4390338679",
+      "title_clean": "Bias Reduction News Recommendation System",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/digital4010003"
+    },
+    {
+      "work_id": "W4294775229",
+      "title_clean": "A survey on knowledge-aware news recommender systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3233/sw-222991"
+    },
+    {
+      "work_id": "W4376863511",
+      "title_clean": "NRMG: News Recommendation With Multiview Graph Convolutional Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tcss.2023.3266520"
+    },
+    {
+      "work_id": "W4385819669",
+      "title_clean": "SIIR: Symmetrical Information Interaction Modeling for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tnnls.2023.3299790"
+    },
+    {
+      "work_id": "W4392595024",
+      "title_clean": "Heterogeneous Graph Neural Network with Personalized and Adaptive Diversity for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3649886"
+    },
+    {
+      "work_id": "W4392867763",
+      "title_clean": "Dual-view hypergraph attention network for news recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.engappai.2024.108256"
+    },
+    {
+      "work_id": "W4398150329",
+      "title_clean": "LKPNR: Large Language Models and Knowledge Graph for Personalized News Recommendation Framework",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.32604/cmc.2024.049129"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2014,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 4,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 8,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2020,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2021,
+      "n_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TA": 2022,
+      "n_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TA": 2023,
+      "n_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TA": 2024,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 18,
+      "n_TOAfirst": 10,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 8,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    }
+  ]
+}

@@ -1,0 +1,1442 @@
+{
+  "work_id": "W1974166884",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d20_align0p5_mcs10",
+  "title": "Drug design by machine learning: support vector machines for pharmaceutical data analysis",
+  "doi": "10.1016/s0097-8485(01)00094-8",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2001.0,
+  "TT": 2004.0,
+  "TI": 2004.0,
+  "anticipation_years": 3.0,
+  "global_topic_id_at_TI": 363.0,
+  "final_global_topic_id": 659.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 2,
+  "n_articles_at_creation": 7,
+  "n_articles_after_creation": 86,
+  "n_articles_same_final_topic": 93,
+  "n_integration_years_after_creation": 19,
+  "creation_case_counts": {
+    "Tfirst": 4,
+    "TOAfirst": 3
+  },
+  "after_case_counts": {
+    "Tlate": 78,
+    "TODlate": 6,
+    "TOAlate": 2
+  },
+  "creation_keywords": [
+    [
+      "drug",
+      5
+    ],
+    [
+      "selection",
+      3
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "vector",
+      2
+    ],
+    [
+      "machines",
+      2
+    ],
+    [
+      "discovery",
+      2
+    ],
+    [
+      "feature",
+      2
+    ],
+    [
+      "design",
+      1
+    ],
+    [
+      "machine",
+      1
+    ],
+    [
+      "pharmaceutical",
+      1
+    ],
+    [
+      "comparison",
+      1
+    ],
+    [
+      "ranking",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "screening",
+      36
+    ],
+    [
+      "vector",
+      34
+    ],
+    [
+      "support",
+      33
+    ],
+    [
+      "machine",
+      28
+    ],
+    [
+      "virtual",
+      28
+    ],
+    [
+      "drug",
+      21
+    ],
+    [
+      "activity",
+      15
+    ],
+    [
+      "compounds",
+      15
+    ],
+    [
+      "machines",
+      14
+    ],
+    [
+      "prediction",
+      13
+    ],
+    [
+      "ligand",
+      13
+    ],
+    [
+      "discovery",
+      10
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "screening",
+      37
+    ],
+    [
+      "vector",
+      36
+    ],
+    [
+      "support",
+      35
+    ],
+    [
+      "machine",
+      29
+    ],
+    [
+      "virtual",
+      29
+    ],
+    [
+      "drug",
+      26
+    ],
+    [
+      "machines",
+      16
+    ],
+    [
+      "activity",
+      15
+    ],
+    [
+      "compounds",
+      15
+    ],
+    [
+      "prediction",
+      13
+    ],
+    [
+      "ligand",
+      13
+    ],
+    [
+      "discovery",
+      12
+    ],
+    [
+      "ranking",
+      9
+    ],
+    [
+      "kernel",
+      9
+    ],
+    [
+      "molecular",
+      9
+    ]
+  ],
+  "creation_keyword_coverage": 0.857,
+  "after_keyword_coverage": 0.849,
+  "repeated_title_ratio": 0.022,
+  "artifact_flags": [],
+  "quality_score": 112.9,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W1974166884",
+      "title_clean": "Drug design by machine learning: support vector machines for pharmaceutical data analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2001,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0097-8485(01)00094-8"
+    },
+    {
+      "work_id": "W2049241863",
+      "title_clean": "Comparison of Ranking Methods for Virtual Screening in Lead-Discovery Programs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/ci025586i"
+    },
+    {
+      "work_id": "W2091860620",
+      "title_clean": "Partially Unified Multiple Property Recursive Partitioning (PUMP-RP): A New Method for Predicting and Understanding Drug Selectivity",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2003,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/ci0203794"
+    },
+    {
+      "work_id": "W1607350267",
+      "title_clean": "Discovering compact and highly discriminative features or combinations of drug activities using support vector machines",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/csb.2003.1227321"
+    },
+    {
+      "work_id": "W1608560000",
+      "title_clean": "Improving Pattern Recognition Based Pharmacological Drug Selection Through ROC Analysis",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-30463-0_78"
+    },
+    {
+      "work_id": "W2034038739",
+      "title_clean": "A Comparative Study on Feature Selection Methods for Drug Discovery",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/ci049875d"
+    },
+    {
+      "work_id": "W2042022290",
+      "title_clean": "SVM-Based Feature Selection for Characterization of Focused Compound Collections",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1021/ci0342876"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2949734777",
+      "title_clean": "ChemInform Abstract: Prediction of Biological Activity for High‐Throughput Screening Using Binary Kernel Discrimination.",
+      "taxonomy_case": "TOAlate",
+      "TA": 2001,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1002/chin.200148231"
+    },
+    {
+      "work_id": "W2049353177",
+      "title_clean": "Prediction of antifungal activity by support vector machine approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.theochem.2005.06.032"
+    },
+    {
+      "work_id": "W2177508090",
+      "title_clean": "Virtual Screening of Molecular Databases Using a Support Vector Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1021/ci049641u"
+    },
+    {
+      "work_id": "W2020756525",
+      "title_clean": "Virtual Screening Using Binary Kernel Discrimination: Analysis of Pesticide Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/ci050397w"
+    },
+    {
+      "work_id": "W2054886599",
+      "title_clean": "Virtual Screening Using Binary Kernel Discrimination: Effect of Noisy Training Data and the Optimization of Performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1021/ci0505426"
+    },
+    {
+      "work_id": "W2078240823",
+      "title_clean": "Assessing Different Classification Methods for Virtual Screening",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ci050519k"
+    },
+    {
+      "work_id": "W1968506227",
+      "title_clean": "Evaluation of machine-learning methods for ligand-based virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/s10822-006-9096-5"
+    },
+    {
+      "work_id": "W2151394536",
+      "title_clean": "Optimization of the SVM Screening Kernel-Application to Hit Definition in Compound Screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-75175-5_28"
+    },
+    {
+      "work_id": "W2950481841",
+      "title_clean": "One‐ to Four‐Dimensional Kernels for Virtual Screening and the Prediction of Physical, Chemical, and Biological Properties.",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/chin.200733219"
+    },
+    {
+      "work_id": "W2145784250",
+      "title_clean": "Target Specific Compound Identification Using a Support Vector Machine",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.2174/138620707780126705"
+    },
+    {
+      "work_id": "W2030322724",
+      "title_clean": "Evaluation of Virtual Screening Performance of Support Vector Machines Trained by Sparsely Distributed Active Compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci800022e"
+    },
+    {
+      "work_id": "W2062145093",
+      "title_clean": "How To Winnow Actives from Inactives: Introducing Molecular Orthogonal Sparse Bigrams (MOSBs) and Multiclass Winnow",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ci700350n"
+    },
+    {
+      "work_id": "W2104092073",
+      "title_clean": "Using subspace-based learning methods for medical drug design and characterization",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icsmc.2008.4811603"
+    },
+    {
+      "work_id": "W2146508360",
+      "title_clean": "Improving prediction accuracy of drug activities by utilising unlabelled instances with feature selection",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1504/ijcbdd.2008.018706"
+    },
+    {
+      "work_id": "W2953171566",
+      "title_clean": "ChemInform Abstract: Evaluation of Virtual Screening Performance of Support Vector Machines Trained by Sparsely Distributed Active Compounds.",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/chin.200835216"
+    },
+    {
+      "work_id": "W2146248261",
+      "title_clean": "TVscreen: Trend Vector Virtual SCREENing of Large Commercial Compounds Collections",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/biotechno.2008.15"
+    },
+    {
+      "work_id": "W2045337285",
+      "title_clean": "Data mining PubChem using a support vector machine with the Signature molecular descriptor: Classification of factor XIa inhibitors",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.jmgm.2008.08.004"
+    },
+    {
+      "work_id": "W2076657942",
+      "title_clean": "Comparative Study of Machine-Learning and Chemometric Tools for Analysis of In-Vivo High-Throughput Screening Data",
+      "taxonomy_case": "TOAlate",
+      "TA": 2008,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1021/ci800142d"
+    },
+    {
+      "work_id": "W2076412827",
+      "title_clean": "Searching for Target-Selective Compounds Using Different Combinations of Multiclass Support Vector Machine Ranking Methods, Kernel Functions, and Fingerprint Descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci800441c"
+    },
+    {
+      "work_id": "W2082252201",
+      "title_clean": "Target Fishing for Chemical Compounds Using Target-Ligand Activity Data and Ranking Based Methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1021/ci9000376"
+    },
+    {
+      "work_id": "W2105029490",
+      "title_clean": "Performance of Machine Learning Methods for Ligand-Based Virtual Screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.2174/138620709788167962"
+    },
+    {
+      "work_id": "W2125335678",
+      "title_clean": "Virtual screening of bioassay data",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1186/1758-2946-1-21"
+    },
+    {
+      "work_id": "W1506509537",
+      "title_clean": "Learning Improved Feature Rankings through Decremental Input Pruning for Support Vector Based Drug Activity Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-13025-0_67"
+    },
+    {
+      "work_id": "W2021630848",
+      "title_clean": "Ranking Chemical Structures for Drug Discovery: A New Machine Learning Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1021/ci9003865"
+    },
+    {
+      "work_id": "W2058984761",
+      "title_clean": "Using Machine Learning Methods to Predict Experimental High Throughput Screening Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.2174/138620710791292958"
+    },
+    {
+      "work_id": "W2108058314",
+      "title_clean": "New learning approach for drug design",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/siu.2010.5651756"
+    },
+    {
+      "work_id": "W2126255586",
+      "title_clean": "StructRank: A New Approach for Ligand-Based Virtual Screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1021/ci100308f"
+    },
+    {
+      "work_id": "W2165557159",
+      "title_clean": "Potency‐Directed Similarity Searching Using Support Vector Machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1111/j.1747-0285.2010.01059.x"
+    },
+    {
+      "work_id": "W2419105462",
+      "title_clean": "Application of Support Vector Machine-Based Ranking Strategies to Search for Target-Selective Compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-1-60761-839-3_21"
+    },
+    {
+      "work_id": "W1984635143",
+      "title_clean": "Large-Scale Learning of Structure−Activity Relationships Using a Linear Support Vector Machine and Problem-Specific Metrics",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1021/ci100073w"
+    },
+    {
+      "work_id": "W2007026358",
+      "title_clean": "Evaluation of different machine learning methods for ligand-based virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1186/1758-2946-3-s1-p41"
+    },
+    {
+      "work_id": "W2019931042",
+      "title_clean": "LigSeeSVM: Ligand-based virtual Screening using Support Vector Machines and data fusion",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1504/ijcbdd.2011.041415"
+    },
+    {
+      "work_id": "W2505297357",
+      "title_clean": "3D Ligand-Based Virtual Screening with Support Vector Machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.4018/978-1-61520-911-8.ch003"
+    },
+    {
+      "work_id": "W1996546016",
+      "title_clean": "Potency-directed similarity searching using support vector machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1186/1758-2946-4-s1-p12"
+    },
+    {
+      "work_id": "W2011238288",
+      "title_clean": "Note on Naive Bayes Based on Binary Descriptors in Cheminformatics",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1021/ci200303m"
+    },
+    {
+      "work_id": "W2068766552",
+      "title_clean": "Probabilistic classifier: generated using randomised sub-sampling of the feature space",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1186/1758-2946-4-s1-p40"
+    },
+    {
+      "work_id": "W2083364396",
+      "title_clean": "A classification updating procedure motivated by high-content screening data",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1080/02664763.2011.580335"
+    },
+    {
+      "work_id": "W2139797826",
+      "title_clean": "APPLICATIONS OF SUPPORT VECTOR MACHINES AS A ROBUST TOOL IN HIGH THROUGHPUT VIRTUAL SCREENING",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.34040/ijcb.1.1.2012.12"
+    },
+    {
+      "work_id": "W2143582647",
+      "title_clean": "Ranking of multidimensional drug profiling data by fractional-adjusted bi-partitional scores",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1093/bioinformatics/bts232"
+    },
+    {
+      "work_id": "W2196893841",
+      "title_clean": "APPLICATION OF SUPPORT VECTOR MACHINES IN VIRTUAL SCREENING",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.34040/ijcb.1.1.2012.20"
+    },
+    {
+      "work_id": "W2030763112",
+      "title_clean": "Implementation of multiple-instance learning in drug activity prediction",
+      "taxonomy_case": "TODlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1471-2105-13-s15-s3"
+    },
+    {
+      "work_id": "W2092080827",
+      "title_clean": "Multiple Kernel Learning for Drug Discovery",
+      "taxonomy_case": "TODlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1002/minf.201100146"
+    },
+    {
+      "work_id": "W127815413",
+      "title_clean": "Drug Activity Characterization Using One-Class Support Vector Machines with Counterexamples",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-41827-3_5"
+    },
+    {
+      "work_id": "W1996975182",
+      "title_clean": "Benchmarking Ligand-Based Virtual High-Throughput Screening with the PubChem Database",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.3390/molecules18010735"
+    },
+    {
+      "work_id": "W1999751734",
+      "title_clean": "An Empirical Investigation of Virtual Screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/smc.2013.451"
+    },
+    {
+      "work_id": "W2025580327",
+      "title_clean": "Support vector machines for drug discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1517/17460441.2014.866943"
+    },
+    {
+      "work_id": "W2039749139",
+      "title_clean": "Heterogeneous Classifier Fusion for Ligand-Based Virtual Screening: Or, How Decision Making by Committee Can Be a Good Thing",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1021/ci400466r"
+    },
+    {
+      "work_id": "W2045017572",
+      "title_clean": "Prediction of Compounds with Closely Related Activity Profiles Using Weighted Support Vector Machine Linear Combinations",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1021/ci400090t"
+    },
+    {
+      "work_id": "W2046842230",
+      "title_clean": "Comparison of Confirmed Inactive and Randomly Selected Compounds as Negative Training Examples in Support Vector Machine-Based Virtual Screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1021/ci4002712"
+    },
+    {
+      "work_id": "W2115207619",
+      "title_clean": "Full “Laplacianised” posterior naive Bayesian algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1758-2946-5-37"
+    },
+    {
+      "work_id": "W2122629583",
+      "title_clean": "The influence of the inactives subset generation on the performance of machine learning methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1758-2946-5-17"
+    },
+    {
+      "work_id": "W2169116654",
+      "title_clean": "The influence of training actives/inactives ratio on machine learning performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2004.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1758-2946-5-s1-p30"
+    },
+    {
+      "work_id": "W2009550290",
+      "title_clean": "Prediction of Compound Potency Changes in Matched Molecular Pairs Using Support Vector Regression",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2004.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1021/ci5003944"
+    },
+    {
+      "work_id": "W2018632273",
+      "title_clean": "Drug/nondrug classification using Support Vector Machines with various feature selection strategies",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2004.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.cmpb.2014.08.009"
+    },
+    {
+      "work_id": "W2113846323",
+      "title_clean": "The influence of negative training set size on machine learning-based virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2004.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1186/1758-2946-6-32"
+    },
+    {
+      "work_id": "W2162121701",
+      "title_clean": "Compound Structure‐Independent Activity Prediction in High‐Dimensional Target Space",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2004.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1002/minf.201400051"
+    },
+    {
+      "work_id": "W1560585634",
+      "title_clean": "Verifying the fully “Laplacianised” posterior Naïve Bayesian approach and more",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s13321-015-0075-5"
+    },
+    {
+      "work_id": "W1809990924",
+      "title_clean": "Robust optimization of SVM hyperparameters in the classification of bioactive compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s13321-015-0088-0"
+    },
+    {
+      "work_id": "W1993617475",
+      "title_clean": "MLViS: A Web Tool for Machine Learning-Based Virtual Screening in Early-Phase of Drug Discovery and Development",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1371/journal.pone.0124600"
+    },
+    {
+      "work_id": "W2006203663",
+      "title_clean": "Systematic Artifacts in Support Vector Regression-Based Compound Potency Prediction Revealed by Statistical and Activity Landscape Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1371/journal.pone.0119301"
+    },
+    {
+      "work_id": "W2090259762",
+      "title_clean": "Exploiting uncertainty measures in compounds activity prediction using support vector machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.bmcl.2014.11.005"
+    },
+    {
+      "work_id": "W2116528443",
+      "title_clean": "When drug discovery meets web search: Learning to Rank for ligand-based virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s13321-015-0052-z"
+    },
+    {
+      "work_id": "W2165644686",
+      "title_clean": "A ranking method for the concurrent learning of compounds with various activity profiles",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s13321-014-0050-6"
+    },
+    {
+      "work_id": "W2183877761",
+      "title_clean": "A note on utilising binary features as ligand descriptors",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s13321-015-0105-3"
+    },
+    {
+      "work_id": "W858625544",
+      "title_clean": "Multi-kernel multi-criteria optimization classifier with fuzzification and penalty factors for predicting biological activity",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2011.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.knosys.2015.07.011"
+    },
+    {
+      "work_id": "W2493157521",
+      "title_clean": "Large-scale ligand-based predictive modelling using support vector machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2011.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1186/s13321-016-0151-5"
+    },
+    {
+      "work_id": "W2537311432",
+      "title_clean": "Raw datasets for Large Scale SVM Experiment(s)",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2011.0,
+      "TI": 2016.0,
+      "doi_clean": "10.6084/m9.figshare.4036857.v1"
+    },
+    {
+      "work_id": "W2289034962",
+      "title_clean": "Developing an in silico pipeline for faster drug candidate discovery: Virtual high throughput screening with the Signature molecular descriptor using support vector machine models",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2011.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.ces.2016.02.037"
+    },
+    {
+      "work_id": "W2604205578",
+      "title_clean": "The influence of the negative-positive ratio and screening database size on the performance of machine learning-based virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2011.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1371/journal.pone.0175410"
+    },
+    {
+      "work_id": "W2605274794",
+      "title_clean": "Influence of Varying Training Set Composition and Size on Support Vector Machine-Based Prediction of Active Compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2011.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1021/acs.jcim.7b00088"
+    },
+    {
+      "work_id": "W2761058956",
+      "title_clean": "Support Vector Machine Classification and Regression Prioritize Different Structural Features for Binary Compound Activity and Potency Value Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2011.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1021/acsomega.7b01079"
+    },
+    {
+      "work_id": "W2776147583",
+      "title_clean": "PKRank: a novel learning-to-rank method for ligand-based virtual screening using pairwise kernel and RankSVM",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2011.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/s10015-017-0416-8"
+    },
+    {
+      "work_id": "W2902189168",
+      "title_clean": "Advances with support vector machines for novel drug discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2017.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1080/17460441.2019.1549033"
+    },
+    {
+      "work_id": "W2905487000",
+      "title_clean": "Exploring Alternative Strategies for the Identification of Potent Compounds Using Support Vector Machine and Regression Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2017.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1021/acs.jcim.8b00584"
+    },
+    {
+      "work_id": "W2963392959",
+      "title_clean": "Learning-to-rank technique based on ignoring meaningless ranking orders between compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2017.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.jmgm.2019.07.009"
+    },
+    {
+      "work_id": "W2967889176",
+      "title_clean": "A Multiobjective Approach to Classification in Drug Discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2017.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/cibcb.2019.8791463"
+    },
+    {
+      "work_id": "W3011066670",
+      "title_clean": "Deep Ranking Analysis by Power Eigenvectors (DRAPE): A polypharmacology case study",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.chemolab.2020.104001"
+    },
+    {
+      "work_id": "W3048529838",
+      "title_clean": "A semi-supervised learning framework for quantitative structure–activity regression modelling",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1093/bioinformatics/btaa711"
+    },
+    {
+      "work_id": "W3134386172",
+      "title_clean": "Comparison of Chemical Structure and Cell Morphology Information for Multitask Bioactivity Predictions",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1021/acs.jcim.0c00864"
+    },
+    {
+      "work_id": "W3213530827",
+      "title_clean": "Ensemble Machine Learning Approaches in Molecular Fingerprint based Virtual screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/gcat52182.2021.9587658"
+    },
+    {
+      "work_id": "W4210326727",
+      "title_clean": "Automatic Kernel Selection of Support Vector Machine for Drug/Non-Drug Compounds Classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/indicon52576.2021.9691528"
+    },
+    {
+      "work_id": "W4220753559",
+      "title_clean": "Evolution of Support Vector Machine and Regression Modeling in Chemoinformatics and Drug Discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/s10822-022-00442-9"
+    },
+    {
+      "work_id": "W4288447964",
+      "title_clean": "Small Molecular Drug Screening Based on Clinical Therapeutic Effect",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/molecules27154807"
+    },
+    {
+      "work_id": "W4306800010",
+      "title_clean": "Multiple Instance Learning Based on Mol2vec Molecular Substructure Embeddings for Discovery of NDM-1 Inhibitors",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-17024-9_6"
+    },
+    {
+      "work_id": "W4379404037",
+      "title_clean": "Support vector machine in drug design",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2011.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/b978-0-443-18638-7.00021-9"
+    },
+    {
+      "work_id": "W4385331499",
+      "title_clean": "Discovering NDM-1 inhibitors using molecular substructure embeddings representations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2011.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1515/jib-2022-0050"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2001,
+      "n_articles": 2,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2002,
+      "n_articles": 2,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2004,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2005,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2006,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2007,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2008,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2009,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2010,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2011,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2012,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2013,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 2014,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2015,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2016,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2017,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2018,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2022,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2023,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "work_id": "W2516589327",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Higher Order Derivatives Calculation Method of Universal Learning Network",
+  "doi": "10.1541/ieejeiss1987.115.12_1499",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1995.0,
+  "TT": 1997.0,
+  "TI": 1997.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 603.0,
+  "final_global_topic_id": 976.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 13,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 22,
+  "n_articles_same_final_topic": 29,
+  "n_integration_years_after_creation": 7,
+  "creation_case_counts": {
+    "Tfirst": 8,
+    "TOAfirst": 6
+  },
+  "after_case_counts": {
+    "Tlate": 11,
+    "Tfirst": 11
+  },
+  "creation_keywords": [
+    [
+      "universal",
+      11
+    ],
+    [
+      "control",
+      6
+    ],
+    [
+      "order",
+      3
+    ],
+    [
+      "theory",
+      3
+    ],
+    [
+      "dynamical",
+      3
+    ],
+    [
+      "nonlinear",
+      3
+    ],
+    [
+      "evolution",
+      2
+    ],
+    [
+      "holon",
+      2
+    ],
+    [
+      "autonomous",
+      2
+    ],
+    [
+      "decentralized",
+      2
+    ],
+    [
+      "derivatives",
+      2
+    ],
+    [
+      "chaos",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "universal",
+      21
+    ],
+    [
+      "chaos",
+      6
+    ],
+    [
+      "control",
+      6
+    ],
+    [
+      "order",
+      5
+    ],
+    [
+      "derivatives",
+      5
+    ],
+    [
+      "generalization",
+      5
+    ],
+    [
+      "ability",
+      5
+    ],
+    [
+      "dynamic",
+      4
+    ],
+    [
+      "second",
+      3
+    ],
+    [
+      "probabilistic",
+      3
+    ],
+    [
+      "clustering",
+      2
+    ],
+    [
+      "higher",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "universal",
+      32
+    ],
+    [
+      "control",
+      12
+    ],
+    [
+      "order",
+      8
+    ],
+    [
+      "chaos",
+      8
+    ],
+    [
+      "derivatives",
+      7
+    ],
+    [
+      "generalization",
+      6
+    ],
+    [
+      "ability",
+      6
+    ],
+    [
+      "dynamic",
+      6
+    ],
+    [
+      "second",
+      5
+    ],
+    [
+      "nonlinear",
+      5
+    ],
+    [
+      "theory",
+      4
+    ],
+    [
+      "dynamical",
+      4
+    ],
+    [
+      "multi",
+      4
+    ],
+    [
+      "higher",
+      3
+    ],
+    [
+      "its",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.786,
+  "after_keyword_coverage": 0.955,
+  "repeated_title_ratio": 0.028,
+  "artifact_flags": [],
+  "quality_score": 115.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2330013211",
+      "title_clean": "On Evolution of Holon Network by Using Autonomous Decentralized Adaptation Method",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.9746/sicetr1965.31.908"
+    },
+    {
+      "work_id": "W2516589327",
+      "title_clean": "Higher Order Derivatives Calculation Method of Universal Learning Network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejeiss1987.115.12_1499"
+    },
+    {
+      "work_id": "W2514394963",
+      "title_clean": "Stability Theory of Universal Learning Network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejeiss1987.116.8_973"
+    },
+    {
+      "work_id": "W2517518978",
+      "title_clean": "Universal Learning Network Theory",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejeiss1987.116.7_794"
+    },
+    {
+      "work_id": "W2726224075",
+      "title_clean": "On Emergent Evolution of Holon Networks Using an Autonomous Decentralized Method",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1016/s1474-6670(17)58334-2"
+    },
+    {
+      "work_id": "W3155366409",
+      "title_clean": "Chaos Control on Universal Learning Network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.9746/sicetr1965.32.844"
+    },
+    {
+      "work_id": "W1968974700",
+      "title_clean": "Robust Control for System Parameter Perturbation Using Second Order Derivatives of Universal Learning Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.9746/sicetr1965.33.289"
+    },
+    {
+      "work_id": "W2240886287",
+      "title_clean": "Dynamical Complex System. Nonlinear Dynamical System Robust Control for Changes of System Initial Values Using Second Order Derivative of Universal Learning Network.",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejias.117.289"
+    },
+    {
+      "work_id": "W2313078274",
+      "title_clean": "Universal Learning Network-Based Fuzzy System and Its Application to Non-Linear Control System",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.9746/sicetr1965.33.930"
+    },
+    {
+      "work_id": "W2510203208",
+      "title_clean": "Chaos Control on Multi-Branch Universal Learning Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejeiss1987.117.3_262"
+    },
+    {
+      "work_id": "W2510613919",
+      "title_clean": "Automaton Learning Network Theory",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejeiss1987.117.8_1069"
+    },
+    {
+      "work_id": "W2511138614",
+      "title_clean": "Dynamical Complex System. Multi-Objective Nonlinear Control System by Fuzzy Weighting Factor Method based on Universal Learning Network.",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejias.117.298"
+    },
+    {
+      "work_id": "W2618836948",
+      "title_clean": "Generalization Ability of Modeling Dynamic Systems Using Universal Learning Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1016/s1474-6670(17)43003-5"
+    },
+    {
+      "work_id": "W411215913",
+      "title_clean": "Modeling Nonlinear Dynamic Systems Using Universal Learning Network with Filtering Mechanism",
+      "taxonomy_case": "Tfirst",
+      "TA": 1997,
+      "TT": 1997.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1541/ieejeiss1987.117.9_1259"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2325633305",
+      "title_clean": "Probability and Possibility Automaton Learning Network",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1541/ieejias.118.291"
+    },
+    {
+      "work_id": "W2507526439",
+      "title_clean": "Propabilistic Universal Learning Network Theory",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1541/ieejeiss1987.118.2_224"
+    },
+    {
+      "work_id": "W2585757589",
+      "title_clean": "Chaos Universal Learning Network Clustering Control",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.20965/jrm.1998.p0305"
+    },
+    {
+      "work_id": "W29610521",
+      "title_clean": "Computing Higher Order Derivatives in Universal Learning Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1997.0,
+      "TI": 1998.0,
+      "doi_clean": "10.20965/jaciii.1998.p0047"
+    },
+    {
+      "work_id": "W404354333",
+      "title_clean": "Generalization Ability of Dynamic Systems by Using Second Order Derivatives of Universal Learning Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1999,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1541/ieejeiss1987.119.5_567"
+    },
+    {
+      "work_id": "W2058654788",
+      "title_clean": "Universal learning network and its application to chaos control",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0893-6080(99)00100-8"
+    },
+    {
+      "work_id": "W2170364036",
+      "title_clean": "Chaos control on universal learning networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1109/5326.827458"
+    },
+    {
+      "work_id": "W2510170329",
+      "title_clean": "Nonlinear System Identification Using Probabilistic Universal Learning Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1999.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1541/ieejeiss1987.120.10_1380"
+    },
+    {
+      "work_id": "W2043679190",
+      "title_clean": "Improvement of generalization ability for identifying dynamical systems by using universal learning networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1999.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0893-6080(01)00117-4"
+    },
+    {
+      "work_id": "W1520433614",
+      "title_clean": "Generalization ability of universal learning network by using second order derivatives",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1998.728159"
+    },
+    {
+      "work_id": "W1599740995",
+      "title_clean": "Modeling dynamic systems using universal learning network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1996.571252"
+    },
+    {
+      "work_id": "W1851303326",
+      "title_clean": "Improvement of generalization ability for identifying dynamic systems by using universal learning networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/ijcnn.2001.939532"
+    },
+    {
+      "work_id": "W1912988376",
+      "title_clean": "Affection of the multi-branch number of universal learning networks on network structure",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.2001.969919"
+    },
+    {
+      "work_id": "W2077841274",
+      "title_clean": "Chaos control using second order derivatives of universal learning network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1995.487342"
+    },
+    {
+      "work_id": "W2094022387",
+      "title_clean": "Universal learning network and computation of its higher order derivatives",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1995.487339"
+    },
+    {
+      "work_id": "W2109555197",
+      "title_clean": "Forward propagation universal learning network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1996.548917"
+    },
+    {
+      "work_id": "W2130142154",
+      "title_clean": "Probabilistic universal learning network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1997.626220"
+    },
+    {
+      "work_id": "W2132496015",
+      "title_clean": "Clustering control of chaos universal learning network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/ijcnn.1998.685995"
+    },
+    {
+      "work_id": "W2162144675",
+      "title_clean": "Chaos control using maximum Lyapunov number of universal learning network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2002,
+      "TT": 2002.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1998.728139"
+    },
+    {
+      "work_id": "W1521179488",
+      "title_clean": "Improving generalization ability of universal learning networks with superfluous parameters",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2002.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icsmc.1999.815584"
+    },
+    {
+      "work_id": "W1571567797",
+      "title_clean": "Identification of nonlinear dynamic systems by using probabilistic universal learning networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2002.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1999.832715"
+    },
+    {
+      "work_id": "W2087695366",
+      "title_clean": "Study of multi-branch structure of Universal Learning Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2002.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.asoc.2008.01.012"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1995,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1996,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1997,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1998,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 1999,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2000,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2001,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2002,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 10,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2009,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1997.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1998.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 1999.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2000.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2001.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2002.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 10,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "work_id": "W2123181064",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Tuberculosis: The Return of an Old Enemy",
+  "doi": "10.3109/10408419309113520",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1993.0,
+  "TT": 1999.0,
+  "TI": 1999.0,
+  "anticipation_years": 6.0,
+  "global_topic_id_at_TI": 238.0,
+  "final_global_topic_id": 1372.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 11,
+  "n_articles_after_creation": 49,
+  "n_articles_same_final_topic": 50,
+  "n_integration_years_after_creation": 18,
+  "creation_case_counts": {
+    "TOAfirst": 11
+  },
+  "after_case_counts": {
+    "Tlate": 40,
+    "Tfirst": 9
+  },
+  "creation_keywords": [
+    [
+      "tuberculosis",
+      10
+    ],
+    [
+      "activity",
+      3
+    ],
+    [
+      "patients",
+      3
+    ],
+    [
+      "mycobacterium",
+      3
+    ],
+    [
+      "serum",
+      2
+    ],
+    [
+      "pyrazinamide",
+      2
+    ],
+    [
+      "superoxide",
+      2
+    ],
+    [
+      "dismutase",
+      2
+    ],
+    [
+      "active",
+      1
+    ],
+    [
+      "principles",
+      1
+    ],
+    [
+      "plants",
+      1
+    ],
+    [
+      "traditional",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "tuberculosis",
+      45
+    ],
+    [
+      "drug",
+      16
+    ],
+    [
+      "mycobacterium",
+      9
+    ],
+    [
+      "development",
+      8
+    ],
+    [
+      "treatment",
+      7
+    ],
+    [
+      "resistant",
+      7
+    ],
+    [
+      "drugs",
+      6
+    ],
+    [
+      "animal",
+      5
+    ],
+    [
+      "host",
+      5
+    ],
+    [
+      "vaccines",
+      5
+    ],
+    [
+      "resistance",
+      5
+    ],
+    [
+      "strategies",
+      4
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "tuberculosis",
+      55
+    ],
+    [
+      "drug",
+      17
+    ],
+    [
+      "mycobacterium",
+      12
+    ],
+    [
+      "development",
+      8
+    ],
+    [
+      "drugs",
+      7
+    ],
+    [
+      "treatment",
+      7
+    ],
+    [
+      "resistant",
+      7
+    ],
+    [
+      "resistance",
+      6
+    ],
+    [
+      "host",
+      6
+    ],
+    [
+      "animal",
+      5
+    ],
+    [
+      "vaccines",
+      5
+    ],
+    [
+      "therapy",
+      4
+    ],
+    [
+      "strategies",
+      4
+    ],
+    [
+      "therapeutic",
+      4
+    ],
+    [
+      "recent",
+      4
+    ]
+  ],
+  "creation_keyword_coverage": 0.818,
+  "after_keyword_coverage": 0.959,
+  "repeated_title_ratio": 0.033,
+  "artifact_flags": [],
+  "quality_score": 123.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2067252625",
+      "title_clean": "Active principles of plants of traditional medicine as models of new drugs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/0378-8741(80)90008-2"
+    },
+    {
+      "work_id": "W4365797578",
+      "title_clean": "Tests of activity in pulmonary tuberculosis in elderly patients: serum angiotensin converting enzyme and serum albumin",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1111/j.1742-1241.1986.tb08031.x"
+    },
+    {
+      "work_id": "W1965481829",
+      "title_clean": "Pyrazinamidase activity of Mycobacterium tuberculosis—A test of sensitivity to pyrazinamide",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/0041-3879(87)90058-4"
+    },
+    {
+      "work_id": "W2014163375",
+      "title_clean": "Experimental Short-course Preventive Therapy of Tuberculosis with Rifampin and Pyrazinamide",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1164/ajrccm/140.5.1189"
+    },
+    {
+      "work_id": "W2023773618",
+      "title_clean": "Superoxide dismutase activity of Mycobacterium tuberculosis isolated from tuberculosis patients and the immunoreactivity of superoxide dismutase from M. tuberculosis H37Rv",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/0962-8479(93)90082-9"
+    },
+    {
+      "work_id": "W2123181064",
+      "title_clean": "Tuberculosis: The Return of an Old Enemy",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.3109/10408419309113520"
+    },
+    {
+      "work_id": "W2066902363",
+      "title_clean": "RES-701-1, comparative study of the synthetic and the microbial-origin compounds",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/0960-894x(95)00264-t"
+    },
+    {
+      "work_id": "W2057776971",
+      "title_clean": "Multiple Drug Resistance in Tuberculosis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1378/chest.112.3.855"
+    },
+    {
+      "work_id": "W2076174684",
+      "title_clean": "Host Responses and Antigens Involved in Protective Immunity to Mycobacterium tuberculosis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1046/j.1365-3083.1997.d01-380.x"
+    },
+    {
+      "work_id": "W2025256967",
+      "title_clean": "Cardiac performance and lipid metabolism of alloxan-induced diabetic rats: Effect of global ischemia",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0928-4680(98)80396-9"
+    },
+    {
+      "work_id": "W2039303340",
+      "title_clean": "Tuberculosis Remains an Important Factor in the Morbidity and Mortality of Hemodialysis Patients",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 1999.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0041-1345(98)00073-6"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2072695164",
+      "title_clean": "Correlation of virulence, lung pathology, bacterial load and delayed type hypersensitivity responses after infection with different Mycobacterium tuberculosis genotypes in a BALB/c mouse model",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1999.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1111/j.1365-2249.2004.02551.x"
+    },
+    {
+      "work_id": "W2107569974",
+      "title_clean": "SHORT REPORT: MODULATION OF MYCOBACTERIUM TUBERCULOSIS INFECTION BY PLASMODIUM IN THE MURINE MODEL",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1999.0,
+      "TI": 2004.0,
+      "doi_clean": "10.4269/ajtmh.2004.70.144"
+    },
+    {
+      "work_id": "W1970791691",
+      "title_clean": "Using Animal Models to Develop New Treatments for Tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1999.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1055/s-0028-1085705"
+    },
+    {
+      "work_id": "W2141849159",
+      "title_clean": "Experimental tuberculosis: the role of comparative pathology in the discovery of improved tuberculosis treatment strategies",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1999.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/s1472-9792(08)70035-0"
+    },
+    {
+      "work_id": "W2060859238",
+      "title_clean": "Animal models of tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1999.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/eji.200939542"
+    },
+    {
+      "work_id": "W1986853290",
+      "title_clean": "Anti-tuberculosis drug therapy in mice of different inbred strains",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1999.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.meegid.2010.07.014"
+    },
+    {
+      "work_id": "W2092551445",
+      "title_clean": "Host response to tuberculosis as basis for rational design of vaccines and biomarkers",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1999.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1753-6561-4-s3-o7"
+    },
+    {
+      "work_id": "W3029443989",
+      "title_clean": "Current developments of therapeutic vaccines for tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1999.0,
+      "TI": 2010.0,
+      "doi_clean": "10.3760/cma.j.issn.1673-4394.2010.03.004"
+    },
+    {
+      "work_id": "W1507290207",
+      "title_clean": "Antitubercular Drugs Development: Recent Advances in Selected Therapeutic Targets and Rational Drug Design",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1999.0,
+      "TI": 2011.0,
+      "doi_clean": "10.5772/27735"
+    },
+    {
+      "work_id": "W2077107428",
+      "title_clean": "Research Spotlight: The TB Alliance: overcoming challenges to chart the future course of TB drug development",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1999.0,
+      "TI": 2011.0,
+      "doi_clean": "10.4155/fmc.11.82"
+    },
+    {
+      "work_id": "W2200489478",
+      "title_clean": "A Comprehensive Review on Tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1999.0,
+      "TI": 2012.0,
+      "doi_clean": "10.18579/jpcrkc/2012/11/4/79361"
+    },
+    {
+      "work_id": "W1968283039",
+      "title_clean": "Mouse Models of Experimental Tuberculosis in ABSL-3 Conditions and Assessment of Animal Welfare",
+      "taxonomy_case": "Tfirst",
+      "TA": 2013,
+      "TT": 2013.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4172/2161-1068.1000137"
+    },
+    {
+      "work_id": "W2319867629",
+      "title_clean": "Review on Molecular Mechanism of First Line Antibiotic Resistance in Mycobacterium tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2013.0,
+      "TI": 2014.0,
+      "doi_clean": "10.4172/2161-1068.1000174"
+    },
+    {
+      "work_id": "W1558701067",
+      "title_clean": "Expression and Purification of the Recombinant Cytochrome P450 CYP141 Protein of Mycobacterium Tuberculosis as a Diagnostic Tool and Vaccine Production",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2013.0,
+      "TI": 2015.0,
+      "doi_clean": "10.5812/ircmj.23191v2"
+    },
+    {
+      "work_id": "W2062698739",
+      "title_clean": "TB drug development: immunology at the table",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2013.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1111/imr.12275"
+    },
+    {
+      "work_id": "W1892382460",
+      "title_clean": "Critical Path to Tuberculosis Drug Regimens: Global collaboration to accelerate development of novel drug regimens and rapid drug susceptibility tests for tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2013.0,
+      "TI": 2016.0,
+      "doi_clean": "10.18063/jmds.2015.01.006"
+    },
+    {
+      "work_id": "W2404638523",
+      "title_clean": "Investigation of Elimination Rate, Persistent Subpopulation Removal, and Relapse Rates of Mycobacterium tuberculosis by Using Combinations of First-Line Drugs in a Modified Cornell Mouse Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2013.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1128/aac.02548-15"
+    },
+    {
+      "work_id": "W2405880023",
+      "title_clean": "Tackling the unknowns of short-course rifapentine-based treatment for active tuberculosis: a decision analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2013.0,
+      "TI": 2016.0,
+      "doi_clean": "10.5588/ijtld.15.0006"
+    },
+    {
+      "work_id": "W2547225842",
+      "title_clean": "TB Alliance regimen development for multidrug-resistant tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2013.0,
+      "TI": 2016.0,
+      "doi_clean": "10.5588/ijtld.16.0069"
+    },
+    {
+      "work_id": "W2553831857",
+      "title_clean": "Host-directed therapies for multidrug resistant tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2013.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.ijmyco.2016.09.044"
+    },
+    {
+      "work_id": "W2527064729",
+      "title_clean": "Replacing, reducing and refining the use of animals in tuberculosis vaccine research",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2013.0,
+      "TI": 2017.0,
+      "doi_clean": "10.14573/altex.1607281"
+    },
+    {
+      "work_id": "W2587945408",
+      "title_clean": "PROGRESS IN THE DEVELOPMENT OF SAFE AND EFFECTIVE TUBERCULOSIS VACCINES",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2013.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1136/bmjgh-2016-000260.37"
+    },
+    {
+      "work_id": "W2610915300",
+      "title_clean": "Animal Models for Tuberculosis in Translational and Precision Medicine",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2013.0,
+      "TI": 2017.0,
+      "doi_clean": "10.3389/fmicb.2017.00717"
+    },
+    {
+      "work_id": "W2756507036",
+      "title_clean": "Addressing the Challenges of Tuberculosis: A Brief Historical Account",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2013.0,
+      "TI": 2017.0,
+      "doi_clean": "10.3389/fphar.2017.00689"
+    },
+    {
+      "work_id": "W2772177788",
+      "title_clean": "Repurposing and Revival of the Drugs: A New Approach to Combat the Drug Resistant Tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2013.0,
+      "TI": 2017.0,
+      "doi_clean": "10.3389/fmicb.2017.02452"
+    },
+    {
+      "work_id": "W2789436041",
+      "title_clean": "Accelerating the development of therapeutic strategies for drug-resistant tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2013.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1038/nrd.2018.28"
+    },
+    {
+      "work_id": "W2965410272",
+      "title_clean": "Potentials of Host-Directed Therapies in Tuberculosis Management",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2017.0,
+      "TI": 2019.0,
+      "doi_clean": "10.3390/jcm8081166"
+    },
+    {
+      "work_id": "W4313366101",
+      "title_clean": "Drug treatment of tuberculosis diminishes but does not abolish the protection against secondary M. tuberculosis challenge",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2017.0,
+      "TI": 2019.0,
+      "doi_clean": "10.4049/jimmunol.202.supp.190.33"
+    },
+    {
+      "work_id": "W3000696728",
+      "title_clean": "Potential role of adjuvant drugs on efficacy of first line oral antitubercular therapy: Drug repurposing",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.tube.2020.101902"
+    },
+    {
+      "work_id": "W3035879069",
+      "title_clean": "Translational research for therapy against tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/b978-0-12-819811-7.00004-7"
+    },
+    {
+      "work_id": "W3036033833",
+      "title_clean": "Recent advancement and future perspective for the treatment of multidrug-resistant tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/b978-0-12-819811-7.00014-x"
+    },
+    {
+      "work_id": "W3122537482",
+      "title_clean": "Comparative analysis of antimicrobial resistance genes of Mycobacterium tuberculosis and Mycobacterium bovis in silico",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.ijid.2020.09.213"
+    },
+    {
+      "work_id": "W3123852066",
+      "title_clean": "Designing multiepitope subunit vaccine for Mycobacterium tuberculosis: Immunoinformatic approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.ijid.2020.09.1251"
+    },
+    {
+      "work_id": "W4238718142",
+      "title_clean": "Animal models of tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/b978-0-12-811710-1.00002-1"
+    },
+    {
+      "work_id": "W3083756865",
+      "title_clean": "Pretomanid: A novel therapeutic paradigm for treatment of drug resistant tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2017.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.ijtb.2020.09.005"
+    },
+    {
+      "work_id": "W3136363979",
+      "title_clean": "Molecular Mechanisms of Genetic Interaction (Epistasis) in the Evolution and Management of Antibiotic Resistance Tuberculosis: Current Consequence and Future Perspectives",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2017.0,
+      "TI": 2021.0,
+      "doi_clean": "10.9734/ijpr/2021/v6i230160"
+    },
+    {
+      "work_id": "W3155600066",
+      "title_clean": "Strategies to Combat Multi-Drug Resistance in Tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2017.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1021/acs.accounts.0c00878"
+    },
+    {
+      "work_id": "W3182811134",
+      "title_clean": "Pharmacokinetics and Target Attainment of SQ109 in Plasma and Human-Like Tuberculosis Lesions in Rabbits",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2017.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1128/aac.00024-21"
+    },
+    {
+      "work_id": "W3211193011",
+      "title_clean": "Global scenario and recent advances in molecular diagnosis and management of drug-resistant tuberculosis",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2017.0,
+      "TI": 2021.0,
+      "doi_clean": "10.51248/.v41i3.441"
+    },
+    {
+      "work_id": "W4206736188",
+      "title_clean": "Drug Resistance in Mycobacterium tuberculosis and its Impact on Modern Medicine",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.26502/ami.93650076"
+    },
+    {
+      "work_id": "W4220949503",
+      "title_clean": "Nucleic-acid tuberculosis vaccines: a scoping review protocol",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.31219/osf.io/g2s4y"
+    },
+    {
+      "work_id": "W4225096580",
+      "title_clean": "Anti-tuberculosis treatment strategies and drug development: challenges and priorities",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1038/s41579-022-00731-y"
+    },
+    {
+      "work_id": "W4280592398",
+      "title_clean": "Recent Advances in Host-Directed Therapies for Tuberculosis and Malaria",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3389/fcimb.2022.905278"
+    },
+    {
+      "work_id": "W4283204882",
+      "title_clean": "Can we improve on a once-in-a-century TB vaccine?",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.54377/728d-ca4c"
+    },
+    {
+      "work_id": "W4283385599",
+      "title_clean": "Current state of developments and research of new candidate vaccines against tuberculosis (literature review)",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.30978/tb-2022-2-48"
+    },
+    {
+      "work_id": "W4296829600",
+      "title_clean": "Host-directed therapies in pulmonary tuberculosis: Updates on anti-inflammatory drugs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3389/fmed.2022.970408"
+    },
+    {
+      "work_id": "W4308394397",
+      "title_clean": "Efektifitas dan Keamanan Pretomanid dalam Pengobatan Tuberkulosis Lini Kedua",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.33024/mnj.v4i11.7216"
+    },
+    {
+      "work_id": "W4380791692",
+      "title_clean": "Translational predictions of phase 2a first-in-patient efficacy studies for antituberculosis drugs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2022.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1183/13993003.00165-2023"
+    },
+    {
+      "work_id": "W4390842180",
+      "title_clean": "The Integration of Omics: A Promising Approach to Personalized Tuberculosis Treatment",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2022.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.meomic.2024.100033"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1993,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2004,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2008,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2009,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2010,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2011,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2012,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2013,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2015,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2016,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2017,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2018,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2021,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2022,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 8,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2023,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2024,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1999.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 8,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "work_id": "W2161106557",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Glossary of terms used in medicinal chemistry. Part II (IUPAC Recommendations 2013)",
+  "doi": "10.1351/pac-rec-12-11-23",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2013.0,
+  "TT": 2016.0,
+  "TI": 2016.0,
+  "anticipation_years": 3.0,
+  "global_topic_id_at_TI": 1885.0,
+  "final_global_topic_id": 1885.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 14,
+  "n_articles_at_creation": 16,
+  "n_articles_after_creation": 1,
+  "n_articles_same_final_topic": 17,
+  "n_integration_years_after_creation": 1,
+  "creation_case_counts": {
+    "Tfirst": 14,
+    "TOAfirst": 2
+  },
+  "after_case_counts": {
+    "TODlate": 1
+  },
+  "creation_keywords": [
+    [
+      "drug",
+      3
+    ],
+    [
+      "glossary",
+      2
+    ],
+    [
+      "terms",
+      2
+    ],
+    [
+      "used",
+      2
+    ],
+    [
+      "medicinal",
+      2
+    ],
+    [
+      "chemistry",
+      2
+    ],
+    [
+      "iupac",
+      2
+    ],
+    [
+      "recommendations",
+      2
+    ],
+    [
+      "cheminformatics",
+      1
+    ],
+    [
+      "targeted",
+      1
+    ],
+    [
+      "delivery",
+      1
+    ],
+    [
+      "atp",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "multitarget",
+      1
+    ],
+    [
+      "directed",
+      1
+    ],
+    [
+      "ligand",
+      1
+    ],
+    [
+      "mtdl",
+      1
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "drug",
+      3
+    ],
+    [
+      "glossary",
+      2
+    ],
+    [
+      "terms",
+      2
+    ],
+    [
+      "used",
+      2
+    ],
+    [
+      "medicinal",
+      2
+    ],
+    [
+      "chemistry",
+      2
+    ],
+    [
+      "iupac",
+      2
+    ],
+    [
+      "recommendations",
+      2
+    ],
+    [
+      "cheminformatics",
+      1
+    ],
+    [
+      "targeted",
+      1
+    ],
+    [
+      "delivery",
+      1
+    ],
+    [
+      "atp",
+      1
+    ],
+    [
+      "binding",
+      1
+    ],
+    [
+      "cassette",
+      1
+    ],
+    [
+      "protein",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.312,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.118,
+  "artifact_flags": [
+    "iupac_glossary_or_terminology_artifact"
+  ],
+  "quality_score": 45.3,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W2161106557",
+      "title_clean": "Glossary of terms used in medicinal chemistry. Part II (IUPAC Recommendations 2013)",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1351/pac-rec-12-11-23"
+    },
+    {
+      "work_id": "W52225866",
+      "title_clean": "Glossary of Terms Used in Medicinal Chemistry Part II (IUPAC Recommendations 2013)",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/b978-0-12-417150-3.00024-7"
+    },
+    {
+      "work_id": "W4230040253",
+      "title_clean": "Cheminformatics",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0825"
+    },
+    {
+      "work_id": "W4231951328",
+      "title_clean": "Targeted Drug Delivery",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0953"
+    },
+    {
+      "work_id": "W4234268691",
+      "title_clean": "ATP Binding Cassette Protein",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0806"
+    },
+    {
+      "work_id": "W4234280616",
+      "title_clean": "Kinase",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0880"
+    },
+    {
+      "work_id": "W4238745315",
+      "title_clean": "Metabotropic Receptor",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0891"
+    },
+    {
+      "work_id": "W4242095112",
+      "title_clean": "Target Validation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0954"
+    },
+    {
+      "work_id": "W4242326607",
+      "title_clean": "Druggability",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0843"
+    },
+    {
+      "work_id": "W4242749644",
+      "title_clean": "Prototype Drug",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0936"
+    },
+    {
+      "work_id": "W4244407133",
+      "title_clean": "Proof of Concept (in Pharmacology)",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0932"
+    },
+    {
+      "work_id": "W4244935996",
+      "title_clean": "Homology Model",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0870"
+    },
+    {
+      "work_id": "W4245965035",
+      "title_clean": "Biomarker",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0817"
+    },
+    {
+      "work_id": "W4246418956",
+      "title_clean": "Molecular Similarity",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0893"
+    },
+    {
+      "work_id": "W4255730519",
+      "title_clean": "Alpha-Helix",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0803"
+    },
+    {
+      "work_id": "W4302446006",
+      "title_clean": "Analogue-Based Drug Discovery",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1515/iupac.85.0805"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W4244820243",
+      "title_clean": "Multitarget-Directed Ligand (MTDL)",
+      "taxonomy_case": "TODlate",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1515/iupac.85.0897"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2013,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 15,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 14,
+      "n_Tlate": 0
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 14,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    }
+  ]
+}

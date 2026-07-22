@@ -1,0 +1,207 @@
+{
+  "work_id": "W1997377500",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "Kinetics of catalyzed tritium oxidation in air at ambient temperature",
+  "doi": "10.1016/0020-708x(80)90272-0",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1980.0,
+  "TT": 1982.0,
+  "TI": 1982.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 42.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 20,
+  "n_articles_at_creation": 6,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 4,
+    "Tfirst": 2
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "guillain",
+      3
+    ],
+    [
+      "barr",
+      3
+    ],
+    [
+      "syndrome",
+      3
+    ],
+    [
+      "influenza",
+      2
+    ],
+    [
+      "vaccine",
+      2
+    ],
+    [
+      "kinetics",
+      1
+    ],
+    [
+      "catalyzed",
+      1
+    ],
+    [
+      "tritium",
+      1
+    ],
+    [
+      "oxidation",
+      1
+    ],
+    [
+      "air",
+      1
+    ],
+    [
+      "ambient",
+      1
+    ],
+    [
+      "temperature",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "guillain",
+      3
+    ],
+    [
+      "barr",
+      3
+    ],
+    [
+      "syndrome",
+      3
+    ],
+    [
+      "influenza",
+      2
+    ],
+    [
+      "vaccine",
+      2
+    ],
+    [
+      "kinetics",
+      1
+    ],
+    [
+      "catalyzed",
+      1
+    ],
+    [
+      "tritium",
+      1
+    ],
+    [
+      "oxidation",
+      1
+    ],
+    [
+      "air",
+      1
+    ],
+    [
+      "ambient",
+      1
+    ],
+    [
+      "temperature",
+      1
+    ],
+    [
+      "recipients",
+      1
+    ],
+    [
+      "jersey",
+      1
+    ],
+    [
+      "inoculation",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.667,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.167,
+  "artifact_flags": [],
+  "quality_score": 7.5,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W1997377500",
+      "title_clean": "Kinetics of catalyzed tritium oxidation in air at ambient temperature",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0020-708x(80)90272-0"
+    },
+    {
+      "work_id": "W2023036951",
+      "title_clean": "Guillain-Barré Syndrome in Recipients of A/New Jersey Influenza Vaccine",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1001/jama.1980.03300500016019"
+    },
+    {
+      "work_id": "W2079736304",
+      "title_clean": "Inoculation of Dengue Virus into Nude Mice",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1099/0022-1317-52-1-71"
+    },
+    {
+      "work_id": "W2336863223",
+      "title_clean": "Guillain-Barré Syndrome and the 1978–1979 Influenza Vaccine",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1056/nejm198106253042601"
+    },
+    {
+      "work_id": "W1588679088",
+      "title_clean": "Specialist Periodical Reports of the Royal Society of Chemistry: Biosynthesis. Volume 6",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0307-4412(82)90155-8"
+    },
+    {
+      "work_id": "W4317564053",
+      "title_clean": "Guillain-Barré Syndrome in the United States, 1979-1980 and 1980-1981",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1001/jama.1982.03330060038030"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

@@ -1,0 +1,342 @@
+{
+  "work_id": "W2082040667",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Characterization of human presenilin 1 using N‐terminal specific monoclonal antibodies: Evidence that Alzheimer mutations affect proteolytic processing",
+  "doi": "10.1016/0014-5793(96)00608-4",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1996.0,
+  "TT": 1998.0,
+  "TI": 1998.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 216.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 4,
+  "n_articles_at_creation": 21,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "Tfirst": 11,
+    "TOAfirst": 10
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "presenilin",
+      15
+    ],
+    [
+      "alzheimer",
+      14
+    ],
+    [
+      "disease",
+      10
+    ],
+    [
+      "mutation",
+      6
+    ],
+    [
+      "gene",
+      6
+    ],
+    [
+      "early",
+      5
+    ],
+    [
+      "onset",
+      5
+    ],
+    [
+      "exon",
+      3
+    ],
+    [
+      "specific",
+      3
+    ],
+    [
+      "mutations",
+      3
+    ],
+    [
+      "associated",
+      3
+    ],
+    [
+      "presenilins",
+      3
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "presenilin",
+      15
+    ],
+    [
+      "alzheimer",
+      14
+    ],
+    [
+      "disease",
+      10
+    ],
+    [
+      "mutation",
+      6
+    ],
+    [
+      "gene",
+      6
+    ],
+    [
+      "early",
+      5
+    ],
+    [
+      "onset",
+      5
+    ],
+    [
+      "exon",
+      3
+    ],
+    [
+      "specific",
+      3
+    ],
+    [
+      "mutations",
+      3
+    ],
+    [
+      "associated",
+      3
+    ],
+    [
+      "presenilins",
+      3
+    ],
+    [
+      "family",
+      3
+    ],
+    [
+      "familial",
+      2
+    ],
+    [
+      "characterization",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.905,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.095,
+  "artifact_flags": [],
+  "quality_score": -11.7,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W1986731623",
+      "title_clean": "Alzheimer's disease: Implications of genetic studies",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/0197-4580(94)90192-9"
+    },
+    {
+      "work_id": "W2038012680",
+      "title_clean": "A Further Presenilin 1 Mutation in the Exon 8 Cluster in Familial Alzheimer's Disease",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1006/neur.1996.0028"
+    },
+    {
+      "work_id": "W2082040667",
+      "title_clean": "Characterization of human presenilin 1 using N‐terminal specific monoclonal antibodies: Evidence that Alzheimer mutations affect proteolytic processing",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/0014-5793(96)00608-4"
+    },
+    {
+      "work_id": "W2020153159",
+      "title_clean": "Cloning of cDNA and expression of the gene encoding rat presenilin-2",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0378-1119(97)00294-1"
+    },
+    {
+      "work_id": "W2032890568",
+      "title_clean": "Assignment of Alzheimer's presenilin-2 (PS-2) gene to 1q42.1 by fluorescence in situ hybridization",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0304-3940(96)13290-0"
+    },
+    {
+      "work_id": "W2052488253",
+      "title_clean": "A novel pathogenic mutation (Leu262Phe) found in the presenilin 1 gene in early-onset Alzheimer's disease",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0304-3940(97)00603-4"
+    },
+    {
+      "work_id": "W2058876174",
+      "title_clean": "Alternative Cleavage of Alzheimer-Associated Presenilins During Apoptosis by a Caspase-3 Family Protease",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1126/science.277.5324.373"
+    },
+    {
+      "work_id": "W2098938948",
+      "title_clean": "Proteolytic processing of presenilin‐1 (PS‐1) is not associated with Alzheimer's disease with or without PS‐1 mutations",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0014-5793(97)01378-1"
+    },
+    {
+      "work_id": "W2145282015",
+      "title_clean": "Early-onset Alzheimer's disease with a presenilin-1 mutation at the site corresponding to the volga German presenilin-2 mutation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/ana.410420121"
+    },
+    {
+      "work_id": "W2156292819",
+      "title_clean": "Phosphorylation, Subcellular Localization, and Membrane Orientation of the Alzheimer's Disease-associated Presenilins",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1074/jbc.272.6.3590"
+    },
+    {
+      "work_id": "W1987287896",
+      "title_clean": "Increased Aβ42(43) from cell lines expressing presenilin 1 mutations",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/ana.410430217"
+    },
+    {
+      "work_id": "W2005899728",
+      "title_clean": "Mutant Presenilin 2 Transgenic Mouse: Effect on an Age-Dependent Increase of Amyloid β-Protein 42 in the Brain",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1046/j.1471-4159.1998.71010313.x"
+    },
+    {
+      "work_id": "W2011706998",
+      "title_clean": "Missense mutation in exon 11 (codon 378) of the presenilin-1 gene in a French family with early-onset Alzheimer's disease and transmission study by mismatch enhanced allele specific amplification",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/(sici)1098-1004(1998)11:63.0.co;2-n"
+    },
+    {
+      "work_id": "W2051402530",
+      "title_clean": "Characterization of human presenilin 1 transgenic rats: increased sensitivity to apoptosis in primary neuronal cultures",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0306-4522(98)00162-6"
+    },
+    {
+      "work_id": "W2070396277",
+      "title_clean": "Presenilin 1 Met146Leu variant due to an A&amp;T transversion in an early‐onset familial Alzheimer's disease pedigree from Argentina",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1111/j.1399-0004.1998.tb02597.x"
+    },
+    {
+      "work_id": "W2072871903",
+      "title_clean": "Aβ42, Presenilins, and Alzheimer’s Disease",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0197-4580(98)00027-x"
+    },
+    {
+      "work_id": "W2077985979",
+      "title_clean": "High concentrations of PS-1 mRNA in skin fibroblasts of patients with Down's syndrome",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1136/jnnp.64.5.690a"
+    },
+    {
+      "work_id": "W2408941742",
+      "title_clean": "An Animal Model for AD",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1056/jp199803010000014"
+    },
+    {
+      "work_id": "W4231260854",
+      "title_clean": "Missense mutation in exon 11 (codon 378) of the presenilin‐1 gene in a French family with early‐onset Alzheimer's disease and transmission study by mismatch enhanced allele specific amplification",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/(sici)1098-1004(1998)11:63.3.co;2-e"
+    },
+    {
+      "work_id": "W4253264374",
+      "title_clean": "Expression and localization in the fish retina of a homologue of the Alzheimerʼs related PS1 gene",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1097/00001756-199809140-00036"
+    },
+    {
+      "work_id": "W92151267",
+      "title_clean": "Identification of Peptides Binding to Presenilin 1 by Screening of Random Peptide Display Libraries",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/978-1-4615-5337-3_20"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

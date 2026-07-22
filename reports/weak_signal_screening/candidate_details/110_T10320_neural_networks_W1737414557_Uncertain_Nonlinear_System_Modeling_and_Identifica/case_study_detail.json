@@ -1,0 +1,452 @@
+{
+  "work_id": "W1737414557",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Uncertain Nonlinear System Modeling and Identification Using Belief Rule-Based Systems",
+  "doi": "10.1007/978-3-642-39515-4_19",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2013.0,
+  "TT": 2023.0,
+  "TI": 2023.0,
+  "anticipation_years": 10.0,
+  "global_topic_id_at_TI": 1494.0,
+  "final_global_topic_id": 1494.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 3,
+  "n_articles_same_final_topic": 16,
+  "n_integration_years_after_creation": 1,
+  "creation_case_counts": {
+    "TOAfirst": 11,
+    "Tfirst": 3
+  },
+  "after_case_counts": {
+    "Tlate": 3
+  },
+  "creation_keywords": [
+    [
+      "rule",
+      14
+    ],
+    [
+      "belief",
+      13
+    ],
+    [
+      "base",
+      7
+    ],
+    [
+      "modeling",
+      4
+    ],
+    [
+      "optimization",
+      4
+    ],
+    [
+      "uncertain",
+      3
+    ],
+    [
+      "nonlinear",
+      3
+    ],
+    [
+      "identification",
+      3
+    ],
+    [
+      "parameter",
+      3
+    ],
+    [
+      "prediction",
+      2
+    ],
+    [
+      "inference",
+      2
+    ],
+    [
+      "structure",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "belief",
+      3
+    ],
+    [
+      "rule",
+      3
+    ],
+    [
+      "base",
+      3
+    ],
+    [
+      "behavior",
+      1
+    ],
+    [
+      "prediction",
+      1
+    ],
+    [
+      "complex",
+      1
+    ],
+    [
+      "structural",
+      1
+    ],
+    [
+      "adaptive",
+      1
+    ],
+    [
+      "cooperative",
+      1
+    ],
+    [
+      "performance",
+      1
+    ],
+    [
+      "assessment",
+      1
+    ],
+    [
+      "multiagent",
+      1
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "rule",
+      17
+    ],
+    [
+      "belief",
+      16
+    ],
+    [
+      "base",
+      10
+    ],
+    [
+      "modeling",
+      4
+    ],
+    [
+      "parameter",
+      4
+    ],
+    [
+      "optimization",
+      4
+    ],
+    [
+      "prediction",
+      3
+    ],
+    [
+      "uncertain",
+      3
+    ],
+    [
+      "nonlinear",
+      3
+    ],
+    [
+      "identification",
+      3
+    ],
+    [
+      "complex",
+      3
+    ],
+    [
+      "extended",
+      3
+    ],
+    [
+      "inference",
+      2
+    ],
+    [
+      "structure",
+      2
+    ],
+    [
+      "accuracy",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 1.0,
+  "repeated_title_ratio": 0.059,
+  "artifact_flags": [
+    "ccdc_database_artifact"
+  ],
+  "quality_score": 59.1,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W117153691",
+      "title_clean": "Selecting Representative Prototypes for Prediction the Oxygen Activity in Electric Arc Furnace",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2012,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-642-29350-4_64"
+    },
+    {
+      "work_id": "W1737414557",
+      "title_clean": "Uncertain Nonlinear System Modeling and Identification Using Belief Rule-Based Systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-642-39515-4_19"
+    },
+    {
+      "work_id": "W2170515401",
+      "title_clean": "On the inference and approximation properties of belief rule based systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ins.2013.01.022"
+    },
+    {
+      "work_id": "W2516540761",
+      "title_clean": "A belief rule inference approach for controlling the system with uncertain parameters",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/chicc.2016.7554804"
+    },
+    {
+      "work_id": "W2412525286",
+      "title_clean": "A modified belief rule based model for uncertain nonlinear systems identification",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/ifs-162191"
+    },
+    {
+      "work_id": "W2596315779",
+      "title_clean": "Belief Rule Base Structure and Parameter Joint Optimization Under Disjunctive Assumption for Nonlinear Complex System Modeling",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tsmc.2017.2678607"
+    },
+    {
+      "work_id": "W3100583336",
+      "title_clean": "Parallel multipopulation optimization for belief rule base learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2021,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ins.2020.09.035"
+    },
+    {
+      "work_id": "W3188102071",
+      "title_clean": "Extended Belief Rule Base Parameter and Structure Optimization Based on Similarity Measure",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2021,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icaica52286.2021.9498019"
+    },
+    {
+      "work_id": "W3191009100",
+      "title_clean": "Extended Belief Rule Base Parameter Optimization Based on Differential Evolution Algorithm",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2021,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icaica52286.2021.9498096"
+    },
+    {
+      "work_id": "W3217621834",
+      "title_clean": "Investigation of Influence of Identification Precision on Modeling Accuracy in Belief Rule Base",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2021,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ccdc52312.2021.9602500"
+    },
+    {
+      "work_id": "W3199216395",
+      "title_clean": "Interpretability and accuracy trade-off in the modeling of belief rule-based systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2022,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.knosys.2021.107491"
+    },
+    {
+      "work_id": "W4306957103",
+      "title_clean": "BRN: A belief rule network model for the health evaluation of complex systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.eswa.2022.119065"
+    },
+    {
+      "work_id": "W4362015380",
+      "title_clean": "A New Prediction System Based on Self-Growth Belief Rule Base with Interpretability Constraints",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.32604/cmc.2023.037686"
+    },
+    {
+      "work_id": "W4366692523",
+      "title_clean": "A new interval constructed belief rule base with rule reliability",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/s11227-023-05284-2"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W4389340549",
+      "title_clean": "A behavior prediction method for complex system based on belief rule base with structural adaptive",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2023.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.asoc.2023.111118"
+    },
+    {
+      "work_id": "W4399357568",
+      "title_clean": "Cooperative performance assessment for multiagent systems based on the belief rule base with continuous inputs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2023.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2024.120815"
+    },
+    {
+      "work_id": "W4399418895",
+      "title_clean": "Parameter Automatic Generation Method For Extended Belief Rule Base",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2023.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3651671.3651692"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2013,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2021,
+      "n_articles": 4,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2022,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2023,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2024,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 10,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ]
+}

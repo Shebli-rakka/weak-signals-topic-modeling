@@ -1,0 +1,16 @@
+Dataset,Rank,model_slug,mean_sil,mean_noise,mean_toa_art
+T10211_drug_discovery,1,bge_small_en_v1_5,0.524,42.9,4.9
+T10211_drug_discovery,2,qwen3_embedding_0_6b,0.516,40.8,5.1
+T10211_drug_discovery,3,snowflake_arctic_embed_l_v2,0.511,42.6,5.2
+T10211_drug_discovery,4,multilingual_e5_large,0.496,43.4,4.5
+T10211_drug_discovery,5,all_mpnet_base_v2,0.493,42.3,4.9
+T10320_neural_networks,1,all_mpnet_base_v2,0.513,44.0,5.2
+T10320_neural_networks,2,bge_small_en_v1_5,0.51,46.9,5.3
+T10320_neural_networks,3,qwen3_embedding_0_6b,0.496,43.4,5.3
+T10320_neural_networks,4,snowflake_arctic_embed_l_v2,0.496,46.2,5.4
+T10320_neural_networks,5,paraphrase_multilingual_minilm_l12_v2,0.489,45.9,4.2
+T11273_gnn,1,qwen3_embedding_0_6b,0.609,32.6,5.5
+T11273_gnn,2,all_mpnet_base_v2,0.591,32.9,5.3
+T11273_gnn,3,snowflake_arctic_embed_l_v2,0.589,37.8,5.4
+T11273_gnn,4,paraphrase_multilingual_mpnet_base_v2,0.587,37.5,5.1
+T11273_gnn,5,bge_small_en_v1_5,0.583,33.6,5.1

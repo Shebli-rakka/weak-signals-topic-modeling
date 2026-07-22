@@ -1,0 +1,594 @@
+{
+  "work_id": "W1967989141",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Hybrid Scoring and Classification Approaches to Predict Human Pregnane X Receptor Activators",
+  "doi": "10.1007/s11095-008-9809-7",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2008.0,
+  "TT": 2012.0,
+  "TI": 2012.0,
+  "anticipation_years": 4.0,
+  "global_topic_id_at_TI": 670.0,
+  "final_global_topic_id": 909.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 4,
+  "n_articles_at_creation": 12,
+  "n_articles_after_creation": 9,
+  "n_articles_same_final_topic": 22,
+  "n_integration_years_after_creation": 7,
+  "creation_case_counts": {
+    "TOAfirst": 7,
+    "Tfirst": 5
+  },
+  "after_case_counts": {
+    "Tlate": 9
+  },
+  "creation_keywords": [
+    [
+      "receptor",
+      9
+    ],
+    [
+      "pregnane",
+      7
+    ],
+    [
+      "human",
+      4
+    ],
+    [
+      "pxr",
+      4
+    ],
+    [
+      "classification",
+      3
+    ],
+    [
+      "approaches",
+      3
+    ],
+    [
+      "predict",
+      3
+    ],
+    [
+      "activators",
+      3
+    ],
+    [
+      "silico",
+      3
+    ],
+    [
+      "predicting",
+      3
+    ],
+    [
+      "ligand",
+      3
+    ],
+    [
+      "hybrid",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "activators",
+      6
+    ],
+    [
+      "receptor",
+      4
+    ],
+    [
+      "pregnane",
+      3
+    ],
+    [
+      "machine",
+      3
+    ],
+    [
+      "pxr",
+      3
+    ],
+    [
+      "prediction",
+      2
+    ],
+    [
+      "human",
+      2
+    ],
+    [
+      "classification",
+      2
+    ],
+    [
+      "hpxr",
+      2
+    ],
+    [
+      "qsar",
+      2
+    ],
+    [
+      "development",
+      2
+    ],
+    [
+      "activation",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "receptor",
+      13
+    ],
+    [
+      "pregnane",
+      10
+    ],
+    [
+      "activators",
+      9
+    ],
+    [
+      "pxr",
+      7
+    ],
+    [
+      "human",
+      6
+    ],
+    [
+      "classification",
+      5
+    ],
+    [
+      "machine",
+      5
+    ],
+    [
+      "silico",
+      4
+    ],
+    [
+      "modeling",
+      4
+    ],
+    [
+      "ligand",
+      4
+    ],
+    [
+      "activation",
+      4
+    ],
+    [
+      "structure",
+      4
+    ],
+    [
+      "hybrid",
+      3
+    ],
+    [
+      "approaches",
+      3
+    ],
+    [
+      "predict",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.917,
+  "after_keyword_coverage": 0.889,
+  "repeated_title_ratio": 0.048,
+  "artifact_flags": [],
+  "quality_score": 96.3,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W1967989141",
+      "title_clean": "Hybrid Scoring and Classification Approaches to Predict Human Pregnane X Receptor Activators",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/s11095-008-9809-7"
+    },
+    {
+      "work_id": "W2027530941",
+      "title_clean": "231 – Grey matter excess in basal ganglia after early treatment in neuroleptic naïve, newly diagnosed schizophrenia",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.schres.2007.12.298"
+    },
+    {
+      "work_id": "W2089837509",
+      "title_clean": "In silico predication of nuclear hormone receptors for organic pollutants by homology modeling and molecular docking",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2009,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.toxlet.2009.08.005"
+    },
+    {
+      "work_id": "W2109157111",
+      "title_clean": "Hybrid Scoring and Classification Using Shape-Based Approaches to Predict Human PXR Activators",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2009,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.bpj.2008.12.2285"
+    },
+    {
+      "work_id": "W2171398711",
+      "title_clean": "Challenges Predicting Ligand-Receptor Interactions of Promiscuous Proteins: The Nuclear Receptor PXR",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2009,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pcbi.1000594"
+    },
+    {
+      "work_id": "W2042250216",
+      "title_clean": "Evaluation of Computational Docking to Identify Pregnane X Receptor Agonists in the ToxCast Database",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1289/ehp.1001930"
+    },
+    {
+      "work_id": "W2315681044",
+      "title_clean": "Predicting Activation of the Promiscuous Human Pregnane X Receptor by Pharmacophore Ensemble/Support Vector Machine Approach",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2011,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1021/tx200310j"
+    },
+    {
+      "work_id": "W1991959407",
+      "title_clean": "In silico identification of human pregnane X receptor activators from molecular descriptors by machine learning approaches",
+      "taxonomy_case": "Tfirst",
+      "TA": 2012,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.chemolab.2012.05.012"
+    },
+    {
+      "work_id": "W2021518912",
+      "title_clean": "PXR ligand classification model with SFED-weighted WHIM and CoMMA descriptors",
+      "taxonomy_case": "Tfirst",
+      "TA": 2012,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1080/1062936x.2012.665385"
+    },
+    {
+      "work_id": "W2033364960",
+      "title_clean": "Development of in silico filters to predict activation of the pregnane X receptor (PXR) by structurally diverse drug-like molecules",
+      "taxonomy_case": "Tfirst",
+      "TA": 2012,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.bmc.2012.04.020"
+    },
+    {
+      "work_id": "W2071054894",
+      "title_clean": "Structure-Activity Relationship Modeling for Predicting Interactions with Pregnane X Receptor by Recursive Partitioning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2012,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.2133/dmpk.dmpk-11-rg-159"
+    },
+    {
+      "work_id": "W2375538599",
+      "title_clean": "Ligand- and Structure-Based Pregnane X Receptor Models",
+      "taxonomy_case": "Tfirst",
+      "TA": 2012,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-1-62703-050-2_15"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2028995091",
+      "title_clean": "Reverse Yeast Two-hybrid System to Identify Mammalian Nuclear Receptor Residues that Interact with Ligands and/or Antagonists",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.3791/51085"
+    },
+    {
+      "work_id": "W2098474053",
+      "title_clean": "Absorption, Distribution, Metabolism, Excretion, and Toxicity Evaluation in Drug Discovery. 14. Prediction of Human Pregnane X Receptor Activators by Using Naive Bayesian Classification Technique",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1021/tx500389q"
+    },
+    {
+      "work_id": "W2319111277",
+      "title_clean": "Classification of Human Pregnane X Receptor (hPXR) Activators and Non-Activators by Machine Learning Techniques: A Multifaceted Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1982.0,
+      "TI": 2016.0,
+      "doi_clean": "10.2174/1386207319666160316122327"
+    },
+    {
+      "work_id": "W2581296844",
+      "title_clean": "QSAR development and profiling of 72,524 REACH substances for PXR activation and CYP3A4 induction",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1982.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.comtox.2017.01.001"
+    },
+    {
+      "work_id": "W2596610257",
+      "title_clean": "In Silico Prediction of hPXR Activators Using Structure-Based Pharmacophore Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1982.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.xphs.2017.03.004"
+    },
+    {
+      "work_id": "W3009169979",
+      "title_clean": "Smallest Maximum Intramolecular Distance: A Novel Method to Mitigate Pregnane Xenobiotic Receptor Activation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1021/acs.jcim.9b00692"
+    },
+    {
+      "work_id": "W4224294971",
+      "title_clean": "Development and Experimental Validation of Regularized Machine Learning Models Detecting New, Structurally Distinct Activators of PXR",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2017.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/cells11081253"
+    },
+    {
+      "work_id": "W4322489983",
+      "title_clean": "Structure-guided approach to modulate small molecule binding to a promiscuous ligand-activated protein",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2017.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1073/pnas.2217804120"
+    },
+    {
+      "work_id": "W4365811004",
+      "title_clean": "Machine learning and traditional QSAR modeling methods: a case study of known PXR activators",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2017.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1080/07391102.2023.2196701"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2006,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2008,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2009,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2010,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2011,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2012,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 5,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2013,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2022,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2023,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 6,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 5,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ]
+}

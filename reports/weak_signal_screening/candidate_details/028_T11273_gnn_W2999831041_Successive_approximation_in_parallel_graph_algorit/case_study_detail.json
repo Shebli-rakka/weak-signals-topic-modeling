@@ -1,0 +1,768 @@
+{
+  "work_id": "W2999831041",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "Successive approximation in parallel graph algorithms",
+  "doi": "10.1007/bfb0028985",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1989.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 1.0,
+  "final_global_topic_id": 21.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 8,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 20,
+  "n_articles_at_creation": 16,
+  "n_articles_after_creation": 25,
+  "n_articles_same_final_topic": 26,
+  "n_integration_years_after_creation": 8,
+  "creation_case_counts": {
+    "TOAfirst": 15,
+    "Tfirst": 1
+  },
+  "after_case_counts": {
+    "Tlate": 18,
+    "TOAlate": 4,
+    "Tfirst": 2,
+    "TODlate": 1
+  },
+  "creation_keywords": [
+    [
+      "graph",
+      5
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "subgraph",
+      2
+    ],
+    [
+      "pattern",
+      2
+    ],
+    [
+      "parallel",
+      2
+    ],
+    [
+      "latent",
+      1
+    ],
+    [
+      "classes",
+      1
+    ],
+    [
+      "group",
+      1
+    ],
+    [
+      "membership",
+      1
+    ],
+    [
+      "barlow",
+      1
+    ],
+    [
+      "silverberg",
+      1
+    ],
+    [
+      "editors",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "connected",
+      18
+    ],
+    [
+      "components",
+      15
+    ],
+    [
+      "strongly",
+      10
+    ],
+    [
+      "parallel",
+      9
+    ],
+    [
+      "graph",
+      6
+    ],
+    [
+      "graphs",
+      4
+    ],
+    [
+      "detection",
+      4
+    ],
+    [
+      "gpus",
+      3
+    ],
+    [
+      "large",
+      3
+    ],
+    [
+      "component",
+      3
+    ],
+    [
+      "fast",
+      3
+    ],
+    [
+      "distributed",
+      3
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "connected",
+      18
+    ],
+    [
+      "components",
+      15
+    ],
+    [
+      "graph",
+      11
+    ],
+    [
+      "parallel",
+      11
+    ],
+    [
+      "strongly",
+      10
+    ],
+    [
+      "graphs",
+      5
+    ],
+    [
+      "fast",
+      4
+    ],
+    [
+      "distributed",
+      4
+    ],
+    [
+      "detection",
+      4
+    ],
+    [
+      "subgraph",
+      3
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "gpus",
+      3
+    ],
+    [
+      "large",
+      3
+    ],
+    [
+      "component",
+      3
+    ],
+    [
+      "pattern",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.438,
+  "after_keyword_coverage": 0.96,
+  "repeated_title_ratio": 0.024,
+  "artifact_flags": [],
+  "quality_score": 121.0,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2011924898",
+      "title_clean": "Latent classes and group membership",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0378-8733(81)90015-0"
+    },
+    {
+      "work_id": "W2083118403",
+      "title_clean": "G.W. Barlow and J. Silverberg, Editors, Sociobiology: Beyond Nature/Nurture?, Westview Press, New Brunswick (1980).",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0140-1750(81)80033-4"
+    },
+    {
+      "work_id": "W2093152516",
+      "title_clean": "A subgraph isomorphism algorithm using resolution",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0031-3203(81)90093-5"
+    },
+    {
+      "work_id": "W2316054642",
+      "title_clean": "A Survey of Statistical Methods for Graph Analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.2307/270740"
+    },
+    {
+      "work_id": "W2045527716",
+      "title_clean": "Subgraph error-correcting isomorphisms for syntactic pattern recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/tsmc.1983.6313029"
+    },
+    {
+      "work_id": "W1971105294",
+      "title_clean": "Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/tpami.1985.4767707"
+    },
+    {
+      "work_id": "W2033023857",
+      "title_clean": "Communication network in a multicenter trial",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0197-2456(86)90133-9"
+    },
+    {
+      "work_id": "W2114371657",
+      "title_clean": "A digraph equation for homomorphic images",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1155/s0161171286000510"
+    },
+    {
+      "work_id": "W1601492989",
+      "title_clean": "Parallel garbage collection for graph machines",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1007/3-540-18420-1_59"
+    },
+    {
+      "work_id": "W1596369312",
+      "title_clean": "Fast algorithm for ring perception",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1002/jcc.540090503"
+    },
+    {
+      "work_id": "W2055188574",
+      "title_clean": "Distributed Graph Recognition with Malicious Faultsa",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1111/j.1749-6632.1989.tb16426.x"
+    },
+    {
+      "work_id": "W2060781734",
+      "title_clean": "Graph matching by stochastic optimisation applied to the implementation of multi layer perceptrons on transputer networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0167-8191(89)90013-6"
+    },
+    {
+      "work_id": "W2323805884",
+      "title_clean": "Managerial decision analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0377-2217(89)90479-7"
+    },
+    {
+      "work_id": "W2999831041",
+      "title_clean": "Successive approximation in parallel graph algorithms",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1007/bfb0028985"
+    },
+    {
+      "work_id": "W2029053187",
+      "title_clean": "Algebraic transformations of objective functions",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0893-6080(90)90055-p"
+    },
+    {
+      "work_id": "W2138684507",
+      "title_clean": "Exploiting locality in maintaining potential causality",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1145/112600.112620"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W66095516",
+      "title_clean": "Parallel Implementations of Gusfield’s Cut Tree Algorithm",
+      "taxonomy_case": "TOAlate",
+      "TA": 2011,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-642-24650-0_22"
+    },
+    {
+      "work_id": "W2011329918",
+      "title_clean": "Efficient decomposition of strongly connected components on GPUs",
+      "taxonomy_case": "TOAlate",
+      "TA": 2014,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.sysarc.2013.10.014"
+    },
+    {
+      "work_id": "W2047345171",
+      "title_clean": "BFS and Coloring-Based Parallel Algorithms for Strongly Connected Components and Related Problems",
+      "taxonomy_case": "TOAlate",
+      "TA": 2014,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/ipdps.2014.64"
+    },
+    {
+      "work_id": "W2090885171",
+      "title_clean": "OPT",
+      "taxonomy_case": "TOAlate",
+      "TA": 2014,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1145/2588555.2588563"
+    },
+    {
+      "work_id": "W2291321158",
+      "title_clean": "Cracker: Crumbling large graphs into connected components",
+      "taxonomy_case": "TODlate",
+      "TA": 2015,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/iscc.2015.7405576"
+    },
+    {
+      "work_id": "W2297018065",
+      "title_clean": "I/O efficient ECC graph decomposition via graph reduction",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.14778/2904483.2904484"
+    },
+    {
+      "work_id": "W2310059131",
+      "title_clean": "GPU centric extensions for parallel strongly connected components computation",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1145/2884045.2884048"
+    },
+    {
+      "work_id": "W2478626498",
+      "title_clean": "Application of Graph Sparsification in Developing Parallel Algorithms for Updating Connected Components",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2015.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/ipdpsw.2016.180"
+    },
+    {
+      "work_id": "W2582141005",
+      "title_clean": "High Performance Detection of Strongly Connected Components in Sparse Graphs on GPUs",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2014.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1145/3026937.3026941"
+    },
+    {
+      "work_id": "W2603339361",
+      "title_clean": "Effective k-Vertex Connected Component Detection in Large-Scale Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2014.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-55699-4_25"
+    },
+    {
+      "work_id": "W2886397534",
+      "title_clean": "Optimizing Parallel Graph Connectivity Computation via Subgraph Sampling",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2015.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/ipdps.2018.00012"
+    },
+    {
+      "work_id": "W2900898752",
+      "title_clean": "Fast analysis of upstream features on spatial networks (GIS cup)",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2015.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3274895.3276474"
+    },
+    {
+      "work_id": "W2902940306",
+      "title_clean": "iSpan: Parallel Identification of Strongly Connected Components with Spanning Trees",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2015.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/sc.2018.00061"
+    },
+    {
+      "work_id": "W2950638793",
+      "title_clean": "Parallel Strongly Connected Components Detection with Multi-partition on GPUs",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2015.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-22747-0_2"
+    },
+    {
+      "work_id": "W2986225379",
+      "title_clean": "Towards k-vertex connected component discovery from large networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2015.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/s11280-019-00725-6"
+    },
+    {
+      "work_id": "W3165516070",
+      "title_clean": "An Experimental Study of External Memory Algorithms for Connected Components",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.4230/lipics.sea.2021.23"
+    },
+    {
+      "work_id": "W3167215324",
+      "title_clean": "DMGA: A Distributed Shortest Path Algorithm for Multistage Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1155/2021/6639008"
+    },
+    {
+      "work_id": "W3204075099",
+      "title_clean": "Thrifty Label Propagation: Fast Connected Components for Skewed-Degree Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/cluster48925.2021.00042"
+    },
+    {
+      "work_id": "W4229024662",
+      "title_clean": "Efficient trimming for strongly connected components calculation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2015.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3528416.3530247"
+    },
+    {
+      "work_id": "W4284900192",
+      "title_clean": "i S pan : Parallel Identification of Strongly Connected Components with Spanning Trees",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2015.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3543542"
+    },
+    {
+      "work_id": "W4285503904",
+      "title_clean": "Communication-efficient Massively Distributed Connected Components",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2015.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ipdps53621.2022.00037"
+    },
+    {
+      "work_id": "W4289827799",
+      "title_clean": "Distributed Algorithms for the Graph Biconnectivity and Least Common Ancestor Problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2015.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ipdpsw55747.2022.00187"
+    },
+    {
+      "work_id": "W4323923247",
+      "title_clean": "A fast approximate method for k-edge connected component detection in graphs with high accuracy",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ins.2023.03.009"
+    },
+    {
+      "work_id": "W4388031375",
+      "title_clean": "A GPU Algorithm for Detecting Strongly Connected Components",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3581784.3607071"
+    },
+    {
+      "work_id": "W4399207699",
+      "title_clean": "A Granulation Strategy-Based Algorithm for Computing Strongly Connected Components in Parallel",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2006.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/math12111723"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1989,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2011,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2014,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 3,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2018,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2022,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2023,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2024,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 4,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

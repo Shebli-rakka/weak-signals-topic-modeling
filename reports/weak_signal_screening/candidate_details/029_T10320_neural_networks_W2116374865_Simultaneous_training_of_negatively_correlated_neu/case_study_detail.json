@@ -1,0 +1,1145 @@
+{
+  "work_id": "W2116374865",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p7_mcs10",
+  "title": "Simultaneous training of negatively correlated neural networks in an ensemble",
+  "doi": "10.1109/3477.809027",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1999.0,
+  "TT": 2005.0,
+  "TI": 2005.0,
+  "anticipation_years": 6.0,
+  "global_topic_id_at_TI": 705.0,
+  "final_global_topic_id": 851.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 6,
+  "n_articles_at_creation": 11,
+  "n_articles_after_creation": 58,
+  "n_articles_same_final_topic": 69,
+  "n_integration_years_after_creation": 15,
+  "creation_case_counts": {
+    "TOAfirst": 6,
+    "Tfirst": 5
+  },
+  "after_case_counts": {
+    "Tlate": 56,
+    "TOAlate": 1,
+    "TODlate": 1
+  },
+  "creation_keywords": [
+    [
+      "neural",
+      8
+    ],
+    [
+      "ensemble",
+      6
+    ],
+    [
+      "correlation",
+      4
+    ],
+    [
+      "negatively",
+      3
+    ],
+    [
+      "correlated",
+      3
+    ],
+    [
+      "negative",
+      3
+    ],
+    [
+      "training",
+      3
+    ],
+    [
+      "via",
+      2
+    ],
+    [
+      "cooperative",
+      2
+    ],
+    [
+      "ensembles",
+      2
+    ],
+    [
+      "time",
+      1
+    ],
+    [
+      "series",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "neural",
+      28
+    ],
+    [
+      "correlation",
+      24
+    ],
+    [
+      "ensemble",
+      23
+    ],
+    [
+      "negative",
+      22
+    ],
+    [
+      "ensembles",
+      12
+    ],
+    [
+      "awareness",
+      8
+    ],
+    [
+      "balanced",
+      7
+    ],
+    [
+      "training",
+      6
+    ],
+    [
+      "combining",
+      4
+    ],
+    [
+      "boosting",
+      4
+    ],
+    [
+      "error",
+      4
+    ],
+    [
+      "selective",
+      3
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "neural",
+      36
+    ],
+    [
+      "ensemble",
+      29
+    ],
+    [
+      "correlation",
+      28
+    ],
+    [
+      "negative",
+      25
+    ],
+    [
+      "ensembles",
+      14
+    ],
+    [
+      "training",
+      9
+    ],
+    [
+      "awareness",
+      8
+    ],
+    [
+      "balanced",
+      7
+    ],
+    [
+      "negatively",
+      6
+    ],
+    [
+      "correlated",
+      6
+    ],
+    [
+      "combining",
+      4
+    ],
+    [
+      "boosting",
+      4
+    ],
+    [
+      "error",
+      4
+    ],
+    [
+      "cooperative",
+      3
+    ],
+    [
+      "selective",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.948,
+  "repeated_title_ratio": 0.029,
+  "artifact_flags": [],
+  "quality_score": 120.7,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W1521017064",
+      "title_clean": "Time Series Prediction by Using Negatively Correlated Neural Networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/3-540-48873-1_43"
+    },
+    {
+      "work_id": "W2061119986",
+      "title_clean": "Ensemble learning via negative correlation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/s0893-6080(99)00073-8"
+    },
+    {
+      "work_id": "W2116374865",
+      "title_clean": "Simultaneous training of negatively correlated neural networks in an ensemble",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/3477.809027"
+    },
+    {
+      "work_id": "W2164043174",
+      "title_clean": "A cooperative ensemble learning system",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/ijcnn.1998.687202"
+    },
+    {
+      "work_id": "W2106390255",
+      "title_clean": "A constructive algorithm for training cooperative neural network ensembles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2003,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/tnn.2003.813832"
+    },
+    {
+      "work_id": "W30037725",
+      "title_clean": "Designing Neural Network Ensembles by Minimizing Mutual Information",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2003,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.4018/978-1-59140-037-0.ch001"
+    },
+    {
+      "work_id": "W1498217822",
+      "title_clean": "Negatively Correlated Neural Network Ensemble with Multi-population Particle Swarm Optimization",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11427391_83"
+    },
+    {
+      "work_id": "W1549723804",
+      "title_clean": "Generate Different Neural Networks by Negative Correlation Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11539087_17"
+    },
+    {
+      "work_id": "W1585574259",
+      "title_clean": "Moderated Innovations in Self-poised Ensemble Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11596448_7"
+    },
+    {
+      "work_id": "W2070866049",
+      "title_clean": "Fast Neural Network Ensemble Learning via Negative-Correlation Data Correction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/tnn.2005.852859"
+    },
+    {
+      "work_id": "W2076362245",
+      "title_clean": "Neural Network Training Algorithm with Positive Correlation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1093/ietisy/e88-d.10.2399"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2144199528",
+      "title_clean": "An experimental comparison of ensemble learning methods on decision boundaries",
+      "taxonomy_case": "TOAlate",
+      "TA": 2003,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2002.1005473"
+    },
+    {
+      "work_id": "W1499050028",
+      "title_clean": "How to find different neural networks by negative correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556462"
+    },
+    {
+      "work_id": "W1503394213",
+      "title_clean": "Local Negative Correlation with Resampling",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11875581_69"
+    },
+    {
+      "work_id": "W1534704612",
+      "title_clean": "A Pruning Algorithm for Training Cooperative Neural Network Ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1093/ietisy/e89-d.3.1257"
+    },
+    {
+      "work_id": "W1566640407",
+      "title_clean": "A Constructive Algorithm for Training Heterogeneous Neural Network Ensemble",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11795131_57"
+    },
+    {
+      "work_id": "W2152014548",
+      "title_clean": "Convergence of coherent components of neural networks by positive correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556225"
+    },
+    {
+      "work_id": "W1822895636",
+      "title_clean": "Neural Network Ensemble Training by Sequential Interaction",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-74690-4_11"
+    },
+    {
+      "work_id": "W2136700866",
+      "title_clean": "Combining Boosting with Negative Correlation Learning for Training Neural Network Ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icict.2007.375344"
+    },
+    {
+      "work_id": "W1529571053",
+      "title_clean": "A Balanced Ensemble Learning with Adaptive Error Functions",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-92137-0_1"
+    },
+    {
+      "work_id": "W2102920636",
+      "title_clean": "Training of neural network ensemble through progressive interaction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2008.4634089"
+    },
+    {
+      "work_id": "W2111715306",
+      "title_clean": "Selective negative correlation learning algorithm for incremental learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2008.4634151"
+    },
+    {
+      "work_id": "W2140285303",
+      "title_clean": "Bagging and Boosting Negatively Correlated Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/tsmcb.2008.922055"
+    },
+    {
+      "work_id": "W2147234763",
+      "title_clean": "Neural-Based Learning Classifier Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/tkde.2007.190671"
+    },
+    {
+      "work_id": "W2114054107",
+      "title_clean": "Reduction of difference among trained neural networks by re-learning",
+      "taxonomy_case": "TODlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/ijcnn.2008.4634054"
+    },
+    {
+      "work_id": "W1503764529",
+      "title_clean": "Balanced Learning for Ensembles with Small Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-04843-2_18"
+    },
+    {
+      "work_id": "W1764484653",
+      "title_clean": "The Research of Negative Correlation Learning Based on Artificial Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-01507-6_90"
+    },
+    {
+      "work_id": "W2024034573",
+      "title_clean": "Selective negative correlation learning approach to incremental learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.neucom.2008.09.022"
+    },
+    {
+      "work_id": "W2062221817",
+      "title_clean": "Progressive interactive training: A sequential neural network ensemble learning method",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.neucom.2009.09.001"
+    },
+    {
+      "work_id": "W1483101528",
+      "title_clean": "Negative Correlation Learning of Neuro-fuzzy System Ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2005.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-13208-7_15"
+    },
+    {
+      "work_id": "W2091369913",
+      "title_clean": "Using NCL, an effective way to improve combination methods of neural classifiers",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2005.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/socpar.2010.5686642"
+    },
+    {
+      "work_id": "W2049106905",
+      "title_clean": "The Research of Penalty Functions Based on Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2005.0,
+      "TI": 2011.0,
+      "doi_clean": "10.4028/www.scientific.net/amm.63-64.205"
+    },
+    {
+      "work_id": "W2066354979",
+      "title_clean": "Looking inside self-organizing map ensembles with resampling and negative correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2005.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.neunet.2010.08.004"
+    },
+    {
+      "work_id": "W2076671199",
+      "title_clean": "Hybrid neural network ensemble construction combining boosting and negative correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2005.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1109/iccitechn.2011.6164886"
+    },
+    {
+      "work_id": "W2404498638",
+      "title_clean": "Hybrid Ensemble Construction with Selected Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2005.0,
+      "TI": 2011.0,
+      "doi_clean": "10.20965/jaciii.2011.p0652"
+    },
+    {
+      "work_id": "W2547046937",
+      "title_clean": "Target shift awareness in balanced ensemble learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2005.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1109/icawst.2011.6163133"
+    },
+    {
+      "work_id": "W1038900426",
+      "title_clean": "Balancing Ensemble Learning between Known and Unknown Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2005.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-34289-9_42"
+    },
+    {
+      "work_id": "W2037812794",
+      "title_clean": "New discoveries in balanced ensemble learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2005.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/ijcnn.2012.6252423"
+    },
+    {
+      "work_id": "W2068639512",
+      "title_clean": "Jensen-Shannon Divergence in Ensembles of Concurrently-Trained Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2005.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/icmla.2012.198"
+    },
+    {
+      "work_id": "W2088499104",
+      "title_clean": "Variation aware control for reliability",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2005.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/icsmc.2012.6378245"
+    },
+    {
+      "work_id": "W2093666796",
+      "title_clean": "Combining features of negative correlation learning with mixture of experts in proposed ensemble methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2005.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.asoc.2012.07.022"
+    },
+    {
+      "work_id": "W2546687792",
+      "title_clean": "Constraint awareness in balanced ensemble learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2005.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/icawst.2012.6469587"
+    },
+    {
+      "work_id": "W2078879893",
+      "title_clean": "Transition Learning between Balanced Ensemble Learning and Negative Correlation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/smc.2013.452"
+    },
+    {
+      "work_id": "W2083372594",
+      "title_clean": "Pattern Classification Based on Neural Network Ensembles with Regularized Negative Correlation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/gcis.2013.24"
+    },
+    {
+      "work_id": "W2112846671",
+      "title_clean": "Transition learning for creating diverse neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/bmei.2013.6747045"
+    },
+    {
+      "work_id": "W2540363203",
+      "title_clean": "Make decision boundary smoother by transition learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/icawst.2013.6765409"
+    },
+    {
+      "work_id": "W659258338",
+      "title_clean": "Gradient Boosting-Based Negative Correlation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-41278-3_44"
+    },
+    {
+      "work_id": "W1967165756",
+      "title_clean": "Fast decorrelated neural network ensembles with random weights",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2005.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.ins.2013.12.016"
+    },
+    {
+      "work_id": "W1985255975",
+      "title_clean": "Ensemble Learning with Correlation-Based Penalty",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2005.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/dasc.2014.69"
+    },
+    {
+      "work_id": "W2022976647",
+      "title_clean": "Control of correlation in negative correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2005.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/icnc.2014.6975801"
+    },
+    {
+      "work_id": "W2080423850",
+      "title_clean": "From low negative correlation learning to high negative correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2005.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/ijcnn.2014.6889706"
+    },
+    {
+      "work_id": "W365603306",
+      "title_clean": "Selective Ensemble of RBFNNs Based on Improved Negative Correlation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2005.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-662-45652-1_31"
+    },
+    {
+      "work_id": "W1620240001",
+      "title_clean": "Bounded learning for neural network ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2008.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/icinfa.2015.7279472"
+    },
+    {
+      "work_id": "W1704952135",
+      "title_clean": "A novel decorrelated neural network ensemble algorithm for face recognition",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2008.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.knosys.2015.09.002"
+    },
+    {
+      "work_id": "W2176523322",
+      "title_clean": "Balanced ensemble learning with adaptive bounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2008.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/icspcc.2015.7338906"
+    },
+    {
+      "work_id": "W2243388978",
+      "title_clean": "Error awareness by lower and upper bounds in ensemble learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2008.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/icnc.2015.7377958"
+    },
+    {
+      "work_id": "W2297581032",
+      "title_clean": "Error Awareness by Lower and Upper Bounds in Ensemble Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2008.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1142/s021800141660003x"
+    },
+    {
+      "work_id": "W2466644325",
+      "title_clean": "Negative Correlation Learning with Difference Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2008.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-981-10-0356-1_27"
+    },
+    {
+      "work_id": "W2549293296",
+      "title_clean": "Control of the error signals in negative correlation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2008.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/icspcc.2016.7753671"
+    },
+    {
+      "work_id": "W2588266902",
+      "title_clean": "Negative selections in ensemble learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2008.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/ssci.2016.7849976"
+    },
+    {
+      "work_id": "W2766802075",
+      "title_clean": "Computational awareness for learning neural network ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2008.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/icinfa.2017.8078937"
+    },
+    {
+      "work_id": "W2790188059",
+      "title_clean": "Random separation learning for neural network ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2008.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/cisp-bmei.2017.8302328"
+    },
+    {
+      "work_id": "W2884296571",
+      "title_clean": "Bidirectional Negative Correlation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2008.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-981-13-1648-7_7"
+    },
+    {
+      "work_id": "W2898889600",
+      "title_clean": "Learning Targets for Building Cooperation Awareness in Ensemble Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2008.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icawst.2018.8517243"
+    },
+    {
+      "work_id": "W2903589132",
+      "title_clean": "Combining Two Negatively Correlated Learning Signals in a Committee Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2008.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icspcc.2018.8567816"
+    },
+    {
+      "work_id": "W2936494012",
+      "title_clean": "Negative Correlation Learning with Multiple Target Values",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2008.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/fskd.2018.8687238"
+    },
+    {
+      "work_id": "W2988168829",
+      "title_clean": "Awareness Learning for Balancing Performance and Diversity in Neural Network Ensembles",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2008.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-32456-8_12"
+    },
+    {
+      "work_id": "W3001530806",
+      "title_clean": "Awareness and Cooperation in Neural Network Ensemble Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2008.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/cisp-bmei48845.2019.8965969"
+    },
+    {
+      "work_id": "W3032383353",
+      "title_clean": "Learning Target Selection in Creating Negatively Correlated Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2008.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-981-15-5577-0_65"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1999,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2002,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 3,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2005,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 5,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2006,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2007,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2008,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2009,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2010,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2011,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2012,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2013,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2014,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2015,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2016,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2018,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 6,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 5,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

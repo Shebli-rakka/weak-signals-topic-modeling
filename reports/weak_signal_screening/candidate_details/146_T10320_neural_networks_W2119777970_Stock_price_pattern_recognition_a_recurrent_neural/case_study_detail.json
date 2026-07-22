@@ -1,0 +1,351 @@
+{
+  "work_id": "W2119777970",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Stock price pattern recognition-a recurrent neural network approach",
+  "doi": "10.1109/ijcnn.1990.137572",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1990.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 105.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 22,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 11,
+    "Tfirst": 11
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "neural",
+      20
+    ],
+    [
+      "stock",
+      6
+    ],
+    [
+      "prediction",
+      5
+    ],
+    [
+      "decision",
+      4
+    ],
+    [
+      "bond",
+      3
+    ],
+    [
+      "rating",
+      3
+    ],
+    [
+      "price",
+      3
+    ],
+    [
+      "evaluation",
+      2
+    ],
+    [
+      "multiple",
+      2
+    ],
+    [
+      "economic",
+      2
+    ],
+    [
+      "making",
+      2
+    ],
+    [
+      "business",
+      2
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "neural",
+      20
+    ],
+    [
+      "stock",
+      6
+    ],
+    [
+      "prediction",
+      5
+    ],
+    [
+      "decision",
+      4
+    ],
+    [
+      "bond",
+      3
+    ],
+    [
+      "rating",
+      3
+    ],
+    [
+      "price",
+      3
+    ],
+    [
+      "evaluation",
+      2
+    ],
+    [
+      "multiple",
+      2
+    ],
+    [
+      "economic",
+      2
+    ],
+    [
+      "making",
+      2
+    ],
+    [
+      "business",
+      2
+    ],
+    [
+      "formulation",
+      1
+    ],
+    [
+      "predictions",
+      1
+    ],
+    [
+      "nonconservative",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.955,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.045,
+  "artifact_flags": [],
+  "quality_score": -7.9,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W2031310197",
+      "title_clean": "THE FORMULATION AND EVALUATION OF PREDICTIONS",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1080/03081078108934819"
+    },
+    {
+      "work_id": "W1510569944",
+      "title_clean": "Bond rating: a nonconservative application of neural networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/icnn.1988.23958"
+    },
+    {
+      "work_id": "W1596728080",
+      "title_clean": "An application of a multiple neural network learning system to emulation of mortgage underwriting judgements",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/icnn.1988.23960"
+    },
+    {
+      "work_id": "W2120224355",
+      "title_clean": "Economic prediction using neural networks: the case of IBM daily stock returns",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/icnn.1988.23959"
+    },
+    {
+      "work_id": "W78978694",
+      "title_clean": "The Impact of Parallel and Neural Computing on Managerial Decision Making",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1080/07421222.1989.11517865"
+    },
+    {
+      "work_id": "W1573769419",
+      "title_clean": "BUSINESS WITH NEURAL NETWORKS",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/b978-0-12-546090-3.50028-0"
+    },
+    {
+      "work_id": "W1983220355",
+      "title_clean": "Stock market prediction system with modular neural networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1990.137535"
+    },
+    {
+      "work_id": "W2008724782",
+      "title_clean": "Neural networks for bond rating improved by multiple hidden layers",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1990.137709"
+    },
+    {
+      "work_id": "W2068805783",
+      "title_clean": "Stock price prediction using neural networks: A project report",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0925-2312(90)90013-h"
+    },
+    {
+      "work_id": "W2083264201",
+      "title_clean": "A comparative study of recursive partitioning algorithm and analog concept learning system",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0957-4174(90)90049-z"
+    },
+    {
+      "work_id": "W2119777970",
+      "title_clean": "Stock price pattern recognition-a recurrent neural network approach",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1990.137572"
+    },
+    {
+      "work_id": "W1557493520",
+      "title_clean": "On the use of hard neural networks for symbolic learning application to company evaluation",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170452"
+    },
+    {
+      "work_id": "W1594409423",
+      "title_clean": "Speculative experiment with neural networks on separation and scoring in financial applications",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170494"
+    },
+    {
+      "work_id": "W1670369968",
+      "title_clean": "Fuzzy neural systems for decision making",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170361"
+    },
+    {
+      "work_id": "W1684995325",
+      "title_clean": "Application of neural sequential associator to long-term stock price prediction",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170559"
+    },
+    {
+      "work_id": "W1835211210",
+      "title_clean": "Bond rating formulas derived through simplifying a trained neural network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170629"
+    },
+    {
+      "work_id": "W1910126518",
+      "title_clean": "Neural network to support unstructured economic decision process",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170696"
+    },
+    {
+      "work_id": "W1982236184",
+      "title_clean": "Artificial neural networks: Foundations and application to a decision problem",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0957-4174(91)90094-u"
+    },
+    {
+      "work_id": "W2004983867",
+      "title_clean": "Neural network models and the prediction of bank bankruptcy",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0305-0483(91)90060-7"
+    },
+    {
+      "work_id": "W2050035305",
+      "title_clean": "Categorization of business owners using neural networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1080/08985629100000015"
+    },
+    {
+      "work_id": "W2318487196",
+      "title_clean": "International Joint Conference on Neural Networks — IJCNN'91 July 8–12, 1991, Seattle, Washington, USA",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0925-2312(91)90041-9"
+    },
+    {
+      "work_id": "W8242173",
+      "title_clean": "NEURAL NETWORKS, GENETIC ALGORITHMS AND STOCK TRADING",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/b978-0-444-89178-5.50183-4"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

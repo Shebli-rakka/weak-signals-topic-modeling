@@ -1,0 +1,484 @@
+{
+  "work_id": "W4234022843",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "bge_m3",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Interval Methods in Knowledge Representation",
+  "doi": "10.1142/s0218488597000099",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1997.0,
+  "TT": 2006.0,
+  "TI": 2006.0,
+  "anticipation_years": 9.0,
+  "global_topic_id_at_TI": 639.0,
+  "final_global_topic_id": 1129.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 18,
+  "n_articles_same_final_topic": 19,
+  "n_integration_years_after_creation": 5,
+  "creation_case_counts": {
+    "TOAfirst": 10,
+    "Tfirst": 4
+  },
+  "after_case_counts": {
+    "Tlate": 12,
+    "Tfirst": 6
+  },
+  "creation_keywords": [
+    [
+      "interval",
+      14
+    ],
+    [
+      "knowledge",
+      14
+    ],
+    [
+      "representation",
+      14
+    ]
+  ],
+  "after_keywords": [
+    [
+      "interval",
+      18
+    ],
+    [
+      "knowledge",
+      18
+    ],
+    [
+      "representation",
+      18
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "interval",
+      32
+    ],
+    [
+      "knowledge",
+      32
+    ],
+    [
+      "representation",
+      32
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 1.0,
+  "repeated_title_ratio": 1.0,
+  "artifact_flags": [],
+  "quality_score": 100.7,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W4234022843",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488597000099"
+    },
+    {
+      "work_id": "W4247708316",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488599000556"
+    },
+    {
+      "work_id": "W4251909249",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488599000064"
+    },
+    {
+      "work_id": "W4235036129",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488500000356"
+    },
+    {
+      "work_id": "W4252744020",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2001,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488501000934"
+    },
+    {
+      "work_id": "W4236456520",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488502001569"
+    },
+    {
+      "work_id": "W4244322718",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488502001673"
+    },
+    {
+      "work_id": "W4245048884",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488502001430"
+    },
+    {
+      "work_id": "W4250255442",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488504003259"
+    },
+    {
+      "work_id": "W4252543027",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2005,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488505003588"
+    },
+    {
+      "work_id": "W4212919454",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488506004242"
+    },
+    {
+      "work_id": "W4232100033",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488506004321"
+    },
+    {
+      "work_id": "W4240812696",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488506004163"
+    },
+    {
+      "work_id": "W4248066718",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "Tfirst",
+      "TA": 2006,
+      "TT": 2006.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0218488506003972"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W4236152100",
+      "title_clean": "INTERVAL METHODS IN KNOWLEDGE REPRESENTATION",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2006.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1142/s0218488511007489"
+    },
+    {
+      "work_id": "W4237911175",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2004.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1142/s0218488517970066"
+    },
+    {
+      "work_id": "W4237927998",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2004.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1142/s0218488517970054"
+    },
+    {
+      "work_id": "W4243675425",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2004.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1142/s0218488517970030"
+    },
+    {
+      "work_id": "W4245943594",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2004.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1142/s0218488517970078"
+    },
+    {
+      "work_id": "W4250185804",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2004.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1142/s0218488517970042"
+    },
+    {
+      "work_id": "W4232978509",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1142/s0218488518970061"
+    },
+    {
+      "work_id": "W4236084551",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1142/s0218488518970073"
+    },
+    {
+      "work_id": "W4243218602",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1142/s0218488518970036"
+    },
+    {
+      "work_id": "W4248481475",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1142/s0218488518970048"
+    },
+    {
+      "work_id": "W4251459409",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1142/s021848851897005x"
+    },
+    {
+      "work_id": "W4254182712",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1142/s0218488518970024"
+    },
+    {
+      "work_id": "W4230014508",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1142/s021848851997002x"
+    },
+    {
+      "work_id": "W4247473084",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1142/s0218488519970067"
+    },
+    {
+      "work_id": "W4247921906",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1142/s0218488519970031"
+    },
+    {
+      "work_id": "W4250645732",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1142/s0218488519970043"
+    },
+    {
+      "work_id": "W4253971451",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1142/s0218488519970055"
+    },
+    {
+      "work_id": "W4313332192",
+      "title_clean": "Interval Methods in Knowledge Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2018.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1142/s0218488522970066"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1997,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2011,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2017,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2018,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 6,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2022,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 6,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

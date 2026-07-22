@@ -1,0 +1,549 @@
+{
+  "work_id": "W72229902",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "bge_m3",
+  "setting": "d2_align0p5_mcs5",
+  "title": "Event Recommendation in Event-Based Social Networks",
+  "doi": "10.1609/aaai.v28i1.9095",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2014.0,
+  "TT": 2018.0,
+  "TI": 2018.0,
+  "anticipation_years": 4.0,
+  "global_topic_id_at_TI": 208.0,
+  "final_global_topic_id": 597.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 8,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 9,
+  "n_articles_after_creation": 12,
+  "n_articles_same_final_topic": 19,
+  "n_integration_years_after_creation": 6,
+  "creation_case_counts": {
+    "TOAfirst": 5,
+    "Tfirst": 4
+  },
+  "after_case_counts": {
+    "Tlate": 12
+  },
+  "creation_keywords": [
+    [
+      "event",
+      12
+    ],
+    [
+      "social",
+      9
+    ],
+    [
+      "recommendation",
+      7
+    ],
+    [
+      "graph",
+      2
+    ],
+    [
+      "joint",
+      2
+    ],
+    [
+      "linked",
+      1
+    ],
+    [
+      "enablement",
+      1
+    ],
+    [
+      "general",
+      1
+    ],
+    [
+      "learn",
+      1
+    ],
+    [
+      "recommend",
+      1
+    ],
+    [
+      "local",
+      1
+    ],
+    [
+      "heterogeneous",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "event",
+      14
+    ],
+    [
+      "recommendation",
+      10
+    ],
+    [
+      "social",
+      10
+    ],
+    [
+      "graph",
+      4
+    ],
+    [
+      "attention",
+      4
+    ],
+    [
+      "group",
+      4
+    ],
+    [
+      "embedding",
+      3
+    ],
+    [
+      "implicit",
+      3
+    ],
+    [
+      "participant",
+      2
+    ],
+    [
+      "relationship",
+      2
+    ],
+    [
+      "fairness",
+      2
+    ],
+    [
+      "aware",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "event",
+      26
+    ],
+    [
+      "social",
+      19
+    ],
+    [
+      "recommendation",
+      17
+    ],
+    [
+      "graph",
+      6
+    ],
+    [
+      "attention",
+      4
+    ],
+    [
+      "group",
+      4
+    ],
+    [
+      "participant",
+      3
+    ],
+    [
+      "embedding",
+      3
+    ],
+    [
+      "implicit",
+      3
+    ],
+    [
+      "heterogeneous",
+      2
+    ],
+    [
+      "successive",
+      2
+    ],
+    [
+      "joint",
+      2
+    ],
+    [
+      "multi",
+      2
+    ],
+    [
+      "relationship",
+      2
+    ],
+    [
+      "fairness",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.917,
+  "repeated_title_ratio": 0.095,
+  "artifact_flags": [],
+  "quality_score": 109.2,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2397674037",
+      "title_clean": "Event Recommendation in Social Networks with Linked Data Enablement",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.5220/0004443903710379"
+    },
+    {
+      "work_id": "W72229902",
+      "title_clean": "Event Recommendation in Event-Based Social Networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2014,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1609/aaai.v28i1.9095"
+    },
+    {
+      "work_id": "W1508314812",
+      "title_clean": "A general graph-based model for recommendation in event-based social networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2015,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icde.2015.7113315"
+    },
+    {
+      "work_id": "W2520560107",
+      "title_clean": "Learn to Recommend Local Event Using Heterogeneous Social Networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-45814-4_14"
+    },
+    {
+      "work_id": "W2549593513",
+      "title_clean": "Collaborative restricted boltzmann machine for social event recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.5555/3192424.3192498"
+    },
+    {
+      "work_id": "W2778717889",
+      "title_clean": "SERGE: Successive Event Recommendation Based on Graph Entropy for Event-Based Social Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/access.2017.2786679"
+    },
+    {
+      "work_id": "W2793484810",
+      "title_clean": "Joint Modeling of Participant Influence and Latent Topics for Recommendation in Event-based Social Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3183712"
+    },
+    {
+      "work_id": "W2793719351",
+      "title_clean": "Multi-role event organization in social networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.ins.2018.03.017"
+    },
+    {
+      "work_id": "W2795104036",
+      "title_clean": "Joint Event-Partner Recommendation in Event-Based Social Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icde.2018.00088"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2917997148",
+      "title_clean": "Evolving graph construction for successive recommendation in event-based social networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.future.2019.02.036"
+    },
+    {
+      "work_id": "W3093182000",
+      "title_clean": "A personalized event–participant arrangement framework based on user interests in social network",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.comnet.2020.107607"
+    },
+    {
+      "work_id": "W3097252766",
+      "title_clean": "Leveraging Social Relationship-Based Graph Attention Model for Group Event Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1155/2020/8834450"
+    },
+    {
+      "work_id": "W3097597014",
+      "title_clean": "A Graph Embedding Based Real-Time Social Event Matching Model for EBSNs Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-62005-9_4"
+    },
+    {
+      "work_id": "W3097967549",
+      "title_clean": "FHAN: Feature-Level Hierarchical Attention Network for Group Event Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-60259-8_35"
+    },
+    {
+      "work_id": "W3156133630",
+      "title_clean": "Deep Heterogeneous Network for Temporal Set Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.knosys.2021.107039"
+    },
+    {
+      "work_id": "W3197327968",
+      "title_clean": "Social Event Recommendation Based on Social Relationship and Attention Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3460569.3460572"
+    },
+    {
+      "work_id": "W3212275514",
+      "title_clean": "Group event recommendation based on graph multi-head attention network combining explicit and implicit information",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.ipm.2021.102797"
+    },
+    {
+      "work_id": "W4318147665",
+      "title_clean": "FAGR: Fairness-aware Group Recommendation in Event-based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/bigdata55660.2022.10020553"
+    },
+    {
+      "work_id": "W4361793639",
+      "title_clean": "FAER: Fairness-aware Event-participant Recommendation in Event-based Social Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3577530.3577555"
+    },
+    {
+      "work_id": "W4385299097",
+      "title_clean": "Attentive Implicit Relation Embedding for Event Recommendation in Event-based Social Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3603781.3603828"
+    },
+    {
+      "work_id": "W4391543042",
+      "title_clean": "Attentive Implicit Relation Embedding for Event Recommendation in Event-based Social Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.bdr.2024.100426"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2020,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2021,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2022,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2023,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2024,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

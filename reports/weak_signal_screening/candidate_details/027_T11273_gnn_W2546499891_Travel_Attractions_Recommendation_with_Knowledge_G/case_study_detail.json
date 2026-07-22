@@ -1,0 +1,613 @@
+{
+  "work_id": "W2546499891",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Travel Attractions Recommendation with Knowledge Graphs",
+  "doi": "10.1007/978-3-319-49004-5_27",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2016.0,
+  "TT": 2018.0,
+  "TI": 2018.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 117.0,
+  "final_global_topic_id": 269.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 18,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 18,
+  "n_articles_same_final_topic": 21,
+  "n_integration_years_after_creation": 5,
+  "creation_case_counts": {
+    "Tfirst": 8,
+    "TOAfirst": 6
+  },
+  "after_case_counts": {
+    "Tlate": 12,
+    "Tfirst": 6
+  },
+  "creation_keywords": [
+    [
+      "recommendation",
+      10
+    ],
+    [
+      "interest",
+      6
+    ],
+    [
+      "point",
+      5
+    ],
+    [
+      "travel",
+      3
+    ],
+    [
+      "knowledge",
+      3
+    ],
+    [
+      "graph",
+      3
+    ],
+    [
+      "attractions",
+      2
+    ],
+    [
+      "graphs",
+      2
+    ],
+    [
+      "next",
+      2
+    ],
+    [
+      "poi",
+      2
+    ],
+    [
+      "temporal",
+      2
+    ],
+    [
+      "location",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "graph",
+      16
+    ],
+    [
+      "recommendation",
+      13
+    ],
+    [
+      "knowledge",
+      12
+    ],
+    [
+      "travel",
+      7
+    ],
+    [
+      "tourism",
+      5
+    ],
+    [
+      "personalized",
+      3
+    ],
+    [
+      "event",
+      2
+    ],
+    [
+      "recommender",
+      2
+    ],
+    [
+      "attention",
+      2
+    ],
+    [
+      "attractions",
+      2
+    ],
+    [
+      "travelling",
+      2
+    ],
+    [
+      "multi",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "recommendation",
+      23
+    ],
+    [
+      "graph",
+      19
+    ],
+    [
+      "knowledge",
+      15
+    ],
+    [
+      "travel",
+      10
+    ],
+    [
+      "interest",
+      6
+    ],
+    [
+      "point",
+      5
+    ],
+    [
+      "tourism",
+      5
+    ],
+    [
+      "attractions",
+      4
+    ],
+    [
+      "graphs",
+      3
+    ],
+    [
+      "poi",
+      3
+    ],
+    [
+      "multi",
+      3
+    ],
+    [
+      "attention",
+      3
+    ],
+    [
+      "neural",
+      3
+    ],
+    [
+      "recommender",
+      3
+    ],
+    [
+      "personalized",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.786,
+  "after_keyword_coverage": 0.944,
+  "repeated_title_ratio": 0.031,
+  "artifact_flags": [],
+  "quality_score": 121.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W4241890779",
+      "title_clean": "Framework",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2014,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-1-4939-0286-6_5"
+    },
+    {
+      "work_id": "W2404337210",
+      "title_clean": "Deriving an Effective Hypergraph Model for Point of Interest Recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2015,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-25159-2_71"
+    },
+    {
+      "work_id": "W2546499891",
+      "title_clean": "Travel Attractions Recommendation with Knowledge Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-49004-5_27"
+    },
+    {
+      "work_id": "W2565412869",
+      "title_clean": "Graph-Based Metric Embedding for Next POI Recommendation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-48743-4_17"
+    },
+    {
+      "work_id": "W2740292062",
+      "title_clean": "Learning Max-Margin GeoSocial Multimedia Network Representations for Point-of-Interest Suggestion",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3077136.3080656"
+    },
+    {
+      "work_id": "W2743289629",
+      "title_clean": "Bridging Collaborative Filtering and Semi-Supervised Learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3097983.3098094"
+    },
+    {
+      "work_id": "W2808111827",
+      "title_clean": "Exploiting POI-Specific Geographical Influence for Point-of-Interest Recommendation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.24963/ijcai.2018/539"
+    },
+    {
+      "work_id": "W2891563063",
+      "title_clean": "Travel Attractions Recommendation with Travel Spatial-Temporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-981-13-2206-8_19"
+    },
+    {
+      "work_id": "W2892473650",
+      "title_clean": "Tourist Attraction Recommendation Based on Knowledge Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-00828-4_9"
+    },
+    {
+      "work_id": "W2893346805",
+      "title_clean": "Point-of-Interest Recommendation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3269206.3271733"
+    },
+    {
+      "work_id": "W2898546762",
+      "title_clean": "Friend Recommendation in Location-Based Social Networks via Deep Pairwise Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/asonam.2018.8508362"
+    },
+    {
+      "work_id": "W2907639449",
+      "title_clean": "Next Point-of-Interest Recommendation with Temporal and Multi-level Context Attention",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icdm.2018.00144"
+    },
+    {
+      "work_id": "W2912655655",
+      "title_clean": "Recommendation of Points-of-Interest Using Graph Embeddings",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/dsaa.2018.00013"
+    },
+    {
+      "work_id": "W2913214317",
+      "title_clean": "TCENR: A Hybrid Neural Recommender for Location Based Social Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icdmw.2018.00170"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W3018332606",
+      "title_clean": "Tourism Recommendation System based on Knowledge Graph Feature Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/iccmc48092.2020.iccmc-00022"
+    },
+    {
+      "work_id": "W3057815231",
+      "title_clean": "Event-centric Tourism Knowledge Graph—A Case Study of Hainan",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-55130-8_1"
+    },
+    {
+      "work_id": "W3142803507",
+      "title_clean": "Hotel Recommender System based on Knowledge Graph and Collaborative Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.47839/ijc.20.1.2093"
+    },
+    {
+      "work_id": "W3215365270",
+      "title_clean": "Travel Buddy: Travel Companion using Knowledge Graph Attention Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.2139/ssrn.3867158"
+    },
+    {
+      "work_id": "W4200575592",
+      "title_clean": "A personalized attractions recommendation model based on tourism knowledge graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1117/12.2625599"
+    },
+    {
+      "work_id": "W4210846605",
+      "title_clean": "A Travelling Recommendation System based on Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iaecst54258.2021.9695769"
+    },
+    {
+      "work_id": "W3215039417",
+      "title_clean": "Multi-view Graph Attention Network for Travel Recommendation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.eswa.2021.116234"
+    },
+    {
+      "work_id": "W4297201084",
+      "title_clean": "Travelling Route Recommendation Method Based on Graph Neural Network for Improving Travel Experience",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1142/s0218126623501025"
+    },
+    {
+      "work_id": "W4304606360",
+      "title_clean": "Personalized Chinese Tourism Recommendation Algorithm Based on Knowledge Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/app122010226"
+    },
+    {
+      "work_id": "W4312597818",
+      "title_clean": "Study on Time-sharing Reservation Recommendation System of Scenic Spots Based on Relationship Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/cost57098.2022.00014"
+    },
+    {
+      "work_id": "W4312955273",
+      "title_clean": "Knowledge Graph-based Conversational Recommender System in Travel",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ijcnn55064.2022.9892176"
+    },
+    {
+      "work_id": "W4313287944",
+      "title_clean": "A Knowledge Graph Convolutional Networks Method for Countryside Ecological Patterns Recommendation by Mining Geographical Features",
+      "taxonomy_case": "Tfirst",
+      "TA": 2022,
+      "TT": 2022.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/ijgi11120625"
+    },
+    {
+      "work_id": "W4321597828",
+      "title_clean": "Precise Recommendation Method of Suitable Planting Areas of Maize Varieties Based on Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2022.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/agriculture13030526"
+    },
+    {
+      "work_id": "W4382052891",
+      "title_clean": "Tourism Event Knowledge Graph for Attractions Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2022.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icccbda56900.2023.10154876"
+    },
+    {
+      "work_id": "W4386867901",
+      "title_clean": "Travel recommendation system using graph neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2022.0,
+      "TI": 2023.0,
+      "doi_clean": "10.33545/27076571.2023.v4.i2a.66"
+    },
+    {
+      "work_id": "W4388262306",
+      "title_clean": "Few-shot learning-based lesser-known POI category estimation based on syntactic and semantic information",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2022.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/access.2023.3327636"
+    },
+    {
+      "work_id": "W4391103910",
+      "title_clean": "Geography-aware Heterogeneous Graph Contrastive Learning for Travel Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2018.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3641277"
+    },
+    {
+      "work_id": "W4392558162",
+      "title_clean": "MMKG-PAR: Multi-Modal Knowledge Graphs-Based Personalized Attraction Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2022.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/su16052211"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2020,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2021,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2022,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 6,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2023,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2024,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 6,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ]
+}

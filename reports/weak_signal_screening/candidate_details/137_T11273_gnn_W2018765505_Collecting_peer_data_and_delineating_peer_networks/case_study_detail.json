@@ -1,0 +1,288 @@
+{
+  "work_id": "W2018765505",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Collecting peer data and delineating peer networks in a complete network",
+  "doi": "10.1016/0378-8733(95)00280-4",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1996.0,
+  "TT": 2007.0,
+  "TI": 2007.0,
+  "anticipation_years": 11.0,
+  "global_topic_id_at_TI": 14.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 15,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "Tfirst": 8,
+    "TOAfirst": 7
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "link",
+      10
+    ],
+    [
+      "prediction",
+      7
+    ],
+    [
+      "social",
+      7
+    ],
+    [
+      "probabilistic",
+      3
+    ],
+    [
+      "peer",
+      2
+    ],
+    [
+      "parameterized",
+      2
+    ],
+    [
+      "evolution",
+      2
+    ],
+    [
+      "supervised",
+      2
+    ],
+    [
+      "collecting",
+      1
+    ],
+    [
+      "delineating",
+      1
+    ],
+    [
+      "complete",
+      1
+    ],
+    [
+      "high",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "link",
+      10
+    ],
+    [
+      "prediction",
+      7
+    ],
+    [
+      "social",
+      7
+    ],
+    [
+      "probabilistic",
+      3
+    ],
+    [
+      "peer",
+      2
+    ],
+    [
+      "parameterized",
+      2
+    ],
+    [
+      "evolution",
+      2
+    ],
+    [
+      "supervised",
+      2
+    ],
+    [
+      "collecting",
+      1
+    ],
+    [
+      "delineating",
+      1
+    ],
+    [
+      "complete",
+      1
+    ],
+    [
+      "high",
+      1
+    ],
+    [
+      "performance",
+      1
+    ],
+    [
+      "parallel",
+      1
+    ],
+    [
+      "bio",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.867,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.2,
+  "artifact_flags": [],
+  "quality_score": 1.1,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W2018765505",
+      "title_clean": "Collecting peer data and delineating peer networks in a complete network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/0378-8733(95)00280-4"
+    },
+    {
+      "work_id": "W2420733993",
+      "title_clean": "The link prediction problem for social networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2003,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1145/956863.956972"
+    },
+    {
+      "work_id": "W1974489066",
+      "title_clean": "High-performance parallel bio-computing",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.parco.2004.01.003"
+    },
+    {
+      "work_id": "W2039750798",
+      "title_clean": "Dynamic social network analysis using latent space models",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2005,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1145/1117454.1117459"
+    },
+    {
+      "work_id": "W2140584250",
+      "title_clean": "The case for anomalous link discovery",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2005,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1145/1117454.1117460"
+    },
+    {
+      "work_id": "W2115670837",
+      "title_clean": "Pruning Social Networks Using Structural Properties and Descriptive Attributes",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2006,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icdm.2005.125"
+    },
+    {
+      "work_id": "W2147809096",
+      "title_clean": "A Parameterized Probabilistic Model of Network Evolution for Supervised Link Prediction",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2006,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icdm.2006.8"
+    },
+    {
+      "work_id": "W1604463058",
+      "title_clean": "Generating Social Network Features for Link-Based Classification",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-74976-9_15"
+    },
+    {
+      "work_id": "W2125082260",
+      "title_clean": "Local Probabilistic Models for Link Prediction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icdm.2007.108"
+    },
+    {
+      "work_id": "W2134094446",
+      "title_clean": "Link Analysis of Incomplete Relationship Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/cidm.2007.368844"
+    },
+    {
+      "work_id": "W2159697746",
+      "title_clean": "Link Prediction of Social Networks Based on Weighted Proximity Measures",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/wi.2007.52"
+    },
+    {
+      "work_id": "W2477875585",
+      "title_clean": "A Bayesian Belief Network Approach for Modeling Complex Domains",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.4018/978-1-59904-141-4.ch002"
+    },
+    {
+      "work_id": "W2542590204",
+      "title_clean": "A Parameterized Probabilistic Model of Network Evolution for Supervised Link Prediction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1527/tjsai.22.209"
+    },
+    {
+      "work_id": "W2999817249",
+      "title_clean": "The link-prediction problem for social networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.5555/1241540.1241551"
+    },
+    {
+      "work_id": "W4232932184",
+      "title_clean": "The link‐prediction problem for social networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2007,
+      "TT": 2007.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/asi.20591"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

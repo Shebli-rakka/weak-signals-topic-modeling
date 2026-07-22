@@ -1,0 +1,648 @@
+{
+  "work_id": "W2968422580",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d10_align0p5_mcs5",
+  "title": "Challenging the generalization capabilities of Graph Neural Networks for network modeling",
+  "doi": "10.1145/3342280.3342327",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2019.0,
+  "TT": 2020.0,
+  "TI": 2020.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 355.0,
+  "final_global_topic_id": 355.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 7,
+  "n_articles_after_creation": 28,
+  "n_articles_same_final_topic": 35,
+  "n_integration_years_after_creation": 4,
+  "creation_case_counts": {
+    "Tfirst": 4,
+    "TOAfirst": 3
+  },
+  "after_case_counts": {
+    "Tlate": 28
+  },
+  "creation_keywords": [
+    [
+      "graph",
+      4
+    ],
+    [
+      "latency",
+      2
+    ],
+    [
+      "prediction",
+      2
+    ],
+    [
+      "completion",
+      2
+    ],
+    [
+      "neural",
+      2
+    ],
+    [
+      "modeling",
+      2
+    ],
+    [
+      "end",
+      2
+    ],
+    [
+      "dynamic",
+      1
+    ],
+    [
+      "adaptive",
+      1
+    ],
+    [
+      "matrix",
+      1
+    ],
+    [
+      "challenging",
+      1
+    ],
+    [
+      "generalization",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "graph",
+      15
+    ],
+    [
+      "neural",
+      13
+    ],
+    [
+      "performance",
+      6
+    ],
+    [
+      "modeling",
+      5
+    ],
+    [
+      "routenet",
+      5
+    ],
+    [
+      "networking",
+      4
+    ],
+    [
+      "gnns",
+      4
+    ],
+    [
+      "prediction",
+      3
+    ],
+    [
+      "software",
+      2
+    ],
+    [
+      "defined",
+      2
+    ],
+    [
+      "communication",
+      2
+    ],
+    [
+      "predicting",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "graph",
+      19
+    ],
+    [
+      "neural",
+      15
+    ],
+    [
+      "modeling",
+      7
+    ],
+    [
+      "performance",
+      7
+    ],
+    [
+      "prediction",
+      5
+    ],
+    [
+      "routenet",
+      5
+    ],
+    [
+      "end",
+      4
+    ],
+    [
+      "networking",
+      4
+    ],
+    [
+      "gnns",
+      4
+    ],
+    [
+      "latency",
+      3
+    ],
+    [
+      "communication",
+      3
+    ],
+    [
+      "delay",
+      3
+    ],
+    [
+      "adaptive",
+      2
+    ],
+    [
+      "completion",
+      2
+    ],
+    [
+      "generalization",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.714,
+  "repeated_title_ratio": 0.029,
+  "artifact_flags": [],
+  "quality_score": 108.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2947364548",
+      "title_clean": "Dynamic Network Latency Prediction with Adaptive Matrix Completion",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/spcom.2018.8724422"
+    },
+    {
+      "work_id": "W2968422580",
+      "title_clean": "Challenging the generalization capabilities of Graph Neural Networks for network modeling",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2019,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3342280.3342327"
+    },
+    {
+      "work_id": "W2981451208",
+      "title_clean": "Performance Analytics by Means of the M5P Machine Learning Algorithm",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2019,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/itc31.2019.00023"
+    },
+    {
+      "work_id": "W3009819530",
+      "title_clean": "On Estimating Communication Delays using Graph Convolutional Networks with Semi-Supervised Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icoin48656.2020.9016603"
+    },
+    {
+      "work_id": "W3107756477",
+      "title_clean": "Graph Neural Network-based Virtual Network Function Deployment Prediction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.23919/cnsm50824.2020.9269085"
+    },
+    {
+      "work_id": "W3130667054",
+      "title_clean": "Network Latency Estimation with Graph-Laplacian Regularization Tensor Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/globecom42002.2020.9348071"
+    },
+    {
+      "work_id": "W3159364886",
+      "title_clean": "Cooperative learning for end-to-end delay modeling in multi-domain networks [Dataset]",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.5821/data-2117-333712-1"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W3185374659",
+      "title_clean": "The graph neural networking challenge",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3477482.3477485"
+    },
+    {
+      "work_id": "W3189257268",
+      "title_clean": "Network Representation Learning Aided Resource Allocation in Software Defined Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iwcmc51323.2021.9498831"
+    },
+    {
+      "work_id": "W3193636605",
+      "title_clean": "IGNNITION",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3472716.3472853"
+    },
+    {
+      "work_id": "W4210426806",
+      "title_clean": "On Inferring Communication Delays Using Semi-Supervised Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icoin53446.2022.9687221"
+    },
+    {
+      "work_id": "W4281661365",
+      "title_clean": "Exploring the Limitations of Current Graph Neural Networks for Network Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/noms54207.2022.9789708"
+    },
+    {
+      "work_id": "W4282937073",
+      "title_clean": "Predicting network performance using GNNs: generalization to larger unseen networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/noms54207.2022.9789766"
+    },
+    {
+      "work_id": "W4283211170",
+      "title_clean": "RouteNet-Erlang: A Graph Neural Network for Network Performance Evaluation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/infocom48880.2022.9796944"
+    },
+    {
+      "work_id": "W4283212732",
+      "title_clean": "xNet: Improving Expressiveness and Granularity for Network Modeling with Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/infocom48880.2022.9796726"
+    },
+    {
+      "work_id": "W4297818342",
+      "title_clean": "GNN-based End-to-end Delay Prediction in Software Defined Networking",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/dcoss54816.2022.00066"
+    },
+    {
+      "work_id": "W4300960448",
+      "title_clean": "Addressing RouteNet scalability through input and output design",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.52953/giod4389"
+    },
+    {
+      "work_id": "W4309200315",
+      "title_clean": "Graph neural network‐based virtual network function deployment optimization",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1002/nem.2217"
+    },
+    {
+      "work_id": "W4315630042",
+      "title_clean": "Shapley Explainer - An Interpretation Method for GNNs Used in SDN",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/globecom48099.2022.10001460"
+    },
+    {
+      "work_id": "W4324118786",
+      "title_clean": "Traffic Analysis of Partially Observable Bearer Network under RouteNet based GNN Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/cac57257.2022.10054979"
+    },
+    {
+      "work_id": "W4328029937",
+      "title_clean": "Leveraging Graph Attention Network for SDN Routing Performance Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icipnp57450.2022.00010"
+    },
+    {
+      "work_id": "W4289821985",
+      "title_clean": "Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/mnet.123.2100773"
+    },
+    {
+      "work_id": "W4294690888",
+      "title_clean": "Network Calculus With Flow Prolongation – A Feedforward FIFO Analysis Enabled by ML",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tc.2022.3204225"
+    },
+    {
+      "work_id": "W4315474421",
+      "title_clean": "MAGNNETO: A Graph Neural Network-Based Multi-Agent System for Traffic Engineering",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tccn.2023.3235719"
+    },
+    {
+      "work_id": "W4375929162",
+      "title_clean": "RouteNet-Fermi: Network Modeling With Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tnet.2023.3269983"
+    },
+    {
+      "work_id": "W4384930689",
+      "title_clean": "Improving Network Delay Predictions Using GNNs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/s10922-023-09758-9"
+    },
+    {
+      "work_id": "W4389154985",
+      "title_clean": "Predicting Latency Quantiles using Network Calculus-assisted GNNs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3630049.3630173"
+    },
+    {
+      "work_id": "W4390321002",
+      "title_clean": "FL Intelligent Wireless Network Optimization System",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3617184.3623453"
+    },
+    {
+      "work_id": "W4391129936",
+      "title_clean": "Adaptive Routing of Task in Computing Force Network by Integrating Graph Convolutional Network and Deep Q-Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ic-nidc59918.2023.10390731"
+    },
+    {
+      "work_id": "W4396879189",
+      "title_clean": "Intent-based Networking for QoS-aware Cloud and Transport Network Management based on Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2020.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/fnwf58287.2023.10520590"
+    },
+    {
+      "work_id": "W4388470070",
+      "title_clean": "xNet: Modeling Network Performance With Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tnet.2023.3329357"
+    },
+    {
+      "work_id": "W4388936636",
+      "title_clean": "ConfigReco: Network Configuration Recommendation with Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/mnet.2023.3336239"
+    },
+    {
+      "work_id": "W4390075313",
+      "title_clean": "Practical Network Modeling Using Weak Supervision Signals for Human-Centric Networking in Metaverse",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/jsac.2023.3345391"
+    },
+    {
+      "work_id": "W4390187284",
+      "title_clean": "QoSGNN: Boosting QoS Prediction Performance With Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tsc.2023.3343351"
+    },
+    {
+      "work_id": "W4393356408",
+      "title_clean": "Performance Evaluation of Graph Neural Network-Based RouteNet Model with Attention Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/fi16040116"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2012,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2020,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2022,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2023,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2024,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    }
+  ]
+}

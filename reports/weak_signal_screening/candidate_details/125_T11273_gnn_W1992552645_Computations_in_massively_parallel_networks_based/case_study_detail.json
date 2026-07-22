@@ -1,0 +1,207 @@
+{
+  "work_id": "W1992552645",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "Computations in massively parallel networks based on the Boltzmann machine: A review",
+  "doi": "10.1016/0167-8191(89)90124-5",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1989.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 0.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 20,
+  "n_articles_at_creation": 6,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 4,
+    "Tfirst": 2
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "connectionist",
+      3
+    ],
+    [
+      "all",
+      1
+    ],
+    [
+      "our",
+      1
+    ],
+    [
+      "children",
+      1
+    ],
+    [
+      "computations",
+      1
+    ],
+    [
+      "massively",
+      1
+    ],
+    [
+      "parallel",
+      1
+    ],
+    [
+      "boltzmann",
+      1
+    ],
+    [
+      "machine",
+      1
+    ],
+    [
+      "review",
+      1
+    ],
+    [
+      "how",
+      1
+    ],
+    [
+      "learn",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "connectionist",
+      3
+    ],
+    [
+      "all",
+      1
+    ],
+    [
+      "our",
+      1
+    ],
+    [
+      "children",
+      1
+    ],
+    [
+      "computations",
+      1
+    ],
+    [
+      "massively",
+      1
+    ],
+    [
+      "parallel",
+      1
+    ],
+    [
+      "boltzmann",
+      1
+    ],
+    [
+      "machine",
+      1
+    ],
+    [
+      "review",
+      1
+    ],
+    [
+      "how",
+      1
+    ],
+    [
+      "learn",
+      1
+    ],
+    [
+      "course",
+      1
+    ],
+    [
+      "adapting",
+      1
+    ],
+    [
+      "bayes",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.667,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.167,
+  "artifact_flags": [],
+  "quality_score": 7.5,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W1566287475",
+      "title_clean": "All our children learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1982,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0272-7757(82)90042-5"
+    },
+    {
+      "work_id": "W1992552645",
+      "title_clean": "Computations in massively parallel networks based on the Boltzmann machine: A review",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0167-8191(89)90124-5"
+    },
+    {
+      "work_id": "W1964626535",
+      "title_clean": "How connectionist models learn: The course of learning in connectionist networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1017/s0140525x00079851"
+    },
+    {
+      "work_id": "W2032945331",
+      "title_clean": "Adapting connectionist learning to Bayes networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0888-613x(90)90002-j"
+    },
+    {
+      "work_id": "W1983572867",
+      "title_clean": "Symmetric Neural Networks and Propositional Logic Satisfiability",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1162/neco.1991.3.2.282"
+    },
+    {
+      "work_id": "W2078875869",
+      "title_clean": "Evaluation of an inference network-based retrieval model",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1145/125187.125188"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

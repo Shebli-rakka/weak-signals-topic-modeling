@@ -1,0 +1,5634 @@
+{
+  "work_id": "W1905901194",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Host Defenses in Murine Malaria: Immunological Characteristics of a Protracted State of Immunity to Plasmodium yoelii",
+  "doi": "10.1128/iai.27.1.68-74.1980",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1980.0,
+  "TT": 1982.0,
+  "TI": 1982.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 22.0,
+  "final_global_topic_id": 1004.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 10,
+  "n_articles_at_creation": 15,
+  "n_articles_after_creation": 649,
+  "n_articles_same_final_topic": 664,
+  "n_integration_years_after_creation": 42,
+  "creation_case_counts": {
+    "TOAfirst": 8,
+    "Tfirst": 7
+  },
+  "after_case_counts": {
+    "Tlate": 649
+  },
+  "creation_keywords": [
+    [
+      "malaria",
+      8
+    ],
+    [
+      "plasmodium",
+      8
+    ],
+    [
+      "mice",
+      4
+    ],
+    [
+      "murine",
+      3
+    ],
+    [
+      "falciparum",
+      3
+    ],
+    [
+      "protein",
+      3
+    ],
+    [
+      "infected",
+      3
+    ],
+    [
+      "host",
+      2
+    ],
+    [
+      "defenses",
+      2
+    ],
+    [
+      "immunological",
+      2
+    ],
+    [
+      "vaccination",
+      2
+    ],
+    [
+      "parasites",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "malaria",
+      431
+    ],
+    [
+      "plasmodium",
+      308
+    ],
+    [
+      "falciparum",
+      228
+    ],
+    [
+      "vaccine",
+      193
+    ],
+    [
+      "protein",
+      96
+    ],
+    [
+      "stage",
+      88
+    ],
+    [
+      "blood",
+      69
+    ],
+    [
+      "human",
+      58
+    ],
+    [
+      "antigen",
+      51
+    ],
+    [
+      "against",
+      50
+    ],
+    [
+      "vaccines",
+      50
+    ],
+    [
+      "immunity",
+      48
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "malaria",
+      439
+    ],
+    [
+      "plasmodium",
+      316
+    ],
+    [
+      "falciparum",
+      231
+    ],
+    [
+      "vaccine",
+      193
+    ],
+    [
+      "protein",
+      99
+    ],
+    [
+      "stage",
+      89
+    ],
+    [
+      "blood",
+      70
+    ],
+    [
+      "human",
+      59
+    ],
+    [
+      "antigen",
+      52
+    ],
+    [
+      "vaccines",
+      51
+    ],
+    [
+      "against",
+      51
+    ],
+    [
+      "immunity",
+      49
+    ],
+    [
+      "antibody",
+      45
+    ],
+    [
+      "infection",
+      45
+    ],
+    [
+      "candidate",
+      44
+    ]
+  ],
+  "creation_keyword_coverage": 0.867,
+  "after_keyword_coverage": 0.975,
+  "repeated_title_ratio": 0.014,
+  "artifact_flags": [],
+  "quality_score": 121.5,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W1905901194",
+      "title_clean": "Host Defenses in Murine Malaria: Immunological Characteristics of a Protracted State of Immunity to Plasmodium yoelii",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1128/iai.27.1.68-74.1980"
+    },
+    {
+      "work_id": "W1913474586",
+      "title_clean": "Host defenses in murine malaria: failure of vaccination with formolized blood parasites to protect athymic mice from Plasmodium berghei",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1128/iai.29.2.827-830.1980"
+    },
+    {
+      "work_id": "W1965312143",
+      "title_clean": "On the Nature of Early Mortality in Murine Malaria",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.2307/3280424"
+    },
+    {
+      "work_id": "W97880390",
+      "title_clean": "Pathology of Malaria",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/b978-0-12-426102-0.50008-7"
+    },
+    {
+      "work_id": "W2033044298",
+      "title_clean": "Inhibition of in Vitro Growth of Plasmodium falciparum by Immune Serum from Monkeys",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1093/infdis/144.3.270"
+    },
+    {
+      "work_id": "W2035093748",
+      "title_clean": "Plasmodium lophurae: Protective immunogenicity of the histidine-rich protein?",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0014-4894(81)90085-0"
+    },
+    {
+      "work_id": "W2078974652",
+      "title_clean": "Falciparum Malaria-Infected Erythrocytes Specifically Bind to Cultured Human Endothelial Cells",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1126/science.7017935"
+    },
+    {
+      "work_id": "W2086797606",
+      "title_clean": "Plasmodium lophurae: Immunogenicity of a histidine-rich protein",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0014-4894(81)90084-9"
+    },
+    {
+      "work_id": "W1951475836",
+      "title_clean": "Biological and immunological properties of Coxiella burnetii vaccines in C57BL/10ScN endotoxin-nonresponder mice",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1128/iai.35.3.1091-1102.1982"
+    },
+    {
+      "work_id": "W1964033856",
+      "title_clean": "Stage specific protein and nucleic acid synthesis during the asexual cycle of the rodent malaria Plasmodium chabaudi",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0166-6851(82)90004-4"
+    },
+    {
+      "work_id": "W1977364656",
+      "title_clean": "Biosynthesis and processing of a Plasmodium falciparum schizont antigen recognized by immune serum and a monoclonal antibody.",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1084/jem.156.5.1528"
+    },
+    {
+      "work_id": "W1981819685",
+      "title_clean": "Protection against plasmodiu chabaudi malaria I. — Vaccination of mice with merozoites and Freund's adjuvants",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0769-2625(82)90006-x"
+    },
+    {
+      "work_id": "W2015849443",
+      "title_clean": "Identification of a schizont- and species-specific surface glycoprotein on erythrocytes infected with rodent malarias",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0166-6851(82)90005-6"
+    },
+    {
+      "work_id": "W2024519327",
+      "title_clean": "The induction of tyrosine aminotransferase activity and its use as an indirect assay for endotoxin in mice infected with Plasmodium vinckei petteri",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0020-7519(82)90030-3"
+    },
+    {
+      "work_id": "W2071225497",
+      "title_clean": "Correlation between susceptibility to malaria and babesia parasites and to endotoxicity",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0035-9203(82)90003-7"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W1531091325",
+      "title_clean": "The Spleen in Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1002/9780470715444.ch7"
+    },
+    {
+      "work_id": "W1964047539",
+      "title_clean": "Impaired cell-mediated immunity in Plasmodium falciparum-infected patients with high-parasitemia and cerebral malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1016/0090-1229(83)90054-5"
+    },
+    {
+      "work_id": "W1980996452",
+      "title_clean": "Inheritance of post‐vaccinal resistance against Plasmodium berghei infection in mice",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1111/j.1365-3024.1983.tb00732.x"
+    },
+    {
+      "work_id": "W2011516987",
+      "title_clean": "Scanning electron microscope-analysis of the protrusions (knobs) present on the surface of Plasmodium falciparum-infected erythrocytes.",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1083/jcb.97.3.795"
+    },
+    {
+      "work_id": "W2134422920",
+      "title_clean": "Host defenses in murine malaria: characteristics of protracted states of immunity to Plasmodium berghei",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1128/iai.40.3.1240-1244.1983"
+    },
+    {
+      "work_id": "W2140481996",
+      "title_clean": "Developmental modulation of protein synthetic patterns by the human malarial parasite Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1139/o83-167"
+    },
+    {
+      "work_id": "W2146949106",
+      "title_clean": "The Role of Cell-Mediated Immune Responses in Resistance to Malaria, with Special Reference to Oxidant Stress",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1146/annurev.iy.01.040183.002045"
+    },
+    {
+      "work_id": "W2166331848",
+      "title_clean": "The cell biology of sexual development in Plasmodium",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1017/s0031182000050824"
+    },
+    {
+      "work_id": "W2438131710",
+      "title_clean": "Heterologous immunity in rodent malaria: comparison of the degree of cross-immunity generated by vaccination with that produced by exposure to live infection",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1080/00034983.1983.11811724"
+    },
+    {
+      "work_id": "W4244036073",
+      "title_clean": "Malaria — Resurgence, Resistance, and Research",
+      "taxonomy_case": "Tlate",
+      "TA": 1983,
+      "TT": 1982.0,
+      "TI": 1983.0,
+      "doi_clean": "10.1056/nejm198304213081605"
+    },
+    {
+      "work_id": "W1939795561",
+      "title_clean": "Plasmodium falciparum: protein antigens identified by analysis of serum samples from vaccinated Aotus monkeys",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.1128/iai.43.1.276-282.1984"
+    },
+    {
+      "work_id": "W2033767913",
+      "title_clean": "Cell-mediated immunity in rats injected with an antimalaria T-cell line",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.1016/0008-8749(84)90072-8"
+    },
+    {
+      "work_id": "W2051271150",
+      "title_clean": "Plasmodium berghei: The effects of suppressor factor on vaccination",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.1016/0020-7519(84)90081-x"
+    },
+    {
+      "work_id": "W2069039905",
+      "title_clean": "Stimulation of autoantibody production in normal blood lymphocytes by malaria culture supernatants",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.1111/j.1365-3024.1984.tb00818.x"
+    },
+    {
+      "work_id": "W2094299262",
+      "title_clean": "Plasmodium falciparum Merozoite Vaccine in Aotus Monkeys: An Evaluation of the Tolerableness of Three Types of Adjuvants",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.3109/00365548409073967"
+    },
+    {
+      "work_id": "W2101403298",
+      "title_clean": "Plasmodium falciparum malaria: association of knobs on the surface of infected erythrocytes with a histidine-rich protein and the erythrocyte skeleton.",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.1083/jcb.98.4.1256"
+    },
+    {
+      "work_id": "W2436252348",
+      "title_clean": "Host Defenses in Murine Malaria: Humoral Immunity to Plasmodium berghei in Mice *",
+      "taxonomy_case": "Tlate",
+      "TA": 1984,
+      "TT": 1982.0,
+      "TI": 1984.0,
+      "doi_clean": "10.4269/ajtmh.1984.33.347"
+    },
+    {
+      "work_id": "W1777505495",
+      "title_clean": "Effects of splenectomy on antibody-independent immunity to Plasmodium chabaudi adami malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1985,
+      "TT": 1982.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1128/iai.48.3.853-858.1985"
+    },
+    {
+      "work_id": "W1992999474",
+      "title_clean": "Rationale for Development of a Synthetic Vaccine AgainstPlasmodium falciparumMalaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1985,
+      "TT": 1982.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1126/science.2409595"
+    },
+    {
+      "work_id": "W2052012042",
+      "title_clean": "Cellular and humoral inhibition of Plasmodium falciparum growth in vitro and recovery from acute malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1985,
+      "TT": 1982.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1111/j.1365-3024.1985.tb00075.x"
+    },
+    {
+      "work_id": "W2059368805",
+      "title_clean": "Protective immunity to malaria: studies with cloned lines of Plasmodium chabaudi and P. berghei in CBA/Ca mice. I. The effectiveness and inter‐and intra‐species specificity of immunity induced by infection",
+      "taxonomy_case": "Tlate",
+      "TA": 1985,
+      "TT": 1982.0,
+      "TI": 1985.0,
+      "doi_clean": "10.1111/j.1365-3024.1985.tb00103.x"
+    },
+    {
+      "work_id": "W2329781346",
+      "title_clean": "PLASMODIUM BERGHEI : A STUDY ON LIVE TYPE VACCINE USING A PERMANENT ATTENUATED MUTANT",
+      "taxonomy_case": "Tlate",
+      "TA": 1985,
+      "TT": 1982.0,
+      "TI": 1985.0,
+      "doi_clean": "10.2974/kmj1951.35.391"
+    },
+    {
+      "work_id": "W2019290596",
+      "title_clean": "Protective immunity to malaria. Studies with cloned lines of Plasmodium chabaudi chabaudi and P. berghei in CBA/Ca mice. II. The effectiveness and inter‐ or intra‐species specificity of the passive transfer of immunity with serum",
+      "taxonomy_case": "Tlate",
+      "TA": 1986,
+      "TT": 1982.0,
+      "TI": 1986.0,
+      "doi_clean": "10.1111/j.1365-3024.1986.tb01036.x"
+    },
+    {
+      "work_id": "W2029359431",
+      "title_clean": "Histidine-rich domain of the knob protein of the human malaria parasite Plasmodium falciparum.",
+      "taxonomy_case": "Tlate",
+      "TA": 1986,
+      "TT": 1982.0,
+      "TI": 1986.0,
+      "doi_clean": "10.1073/pnas.83.20.7938"
+    },
+    {
+      "work_id": "W2109293401",
+      "title_clean": "Induction of protective immunity to monoclonal-antibody-defined Plasmodium falciparum antigens requires strong adjuvant in Aotus monkeys",
+      "taxonomy_case": "Tlate",
+      "TA": 1986,
+      "TT": 1982.0,
+      "TI": 1986.0,
+      "doi_clean": "10.1128/iai.52.1.314-318.1986"
+    },
+    {
+      "work_id": "W2140642452",
+      "title_clean": "Malaria—: Yesterday, Today, and Tomorrow",
+      "taxonomy_case": "Tlate",
+      "TA": 1986,
+      "TT": 1982.0,
+      "TI": 1986.0,
+      "doi_clean": "10.1353/pbm.1986.0083"
+    },
+    {
+      "work_id": "W2336390912",
+      "title_clean": "Immunity to Malaria and Naturally Acquired Antibodies to the Circumsporozoite Protein ofPlasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1986,
+      "TT": 1982.0,
+      "TI": 1986.0,
+      "doi_clean": "10.1056/nejm198609043151001"
+    },
+    {
+      "work_id": "W1970568865",
+      "title_clean": "Invasion of mouse erythrocytes by the human malaria parasite, Plasmodium falciparum.",
+      "taxonomy_case": "Tlate",
+      "TA": 1987,
+      "TT": 1982.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1084/jem.165.6.1713"
+    },
+    {
+      "work_id": "W2079688453",
+      "title_clean": "Synthetic peptide vaccine confers protection against murine malaria.",
+      "taxonomy_case": "Tlate",
+      "TA": 1987,
+      "TT": 1982.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1084/jem.166.5.1591"
+    },
+    {
+      "work_id": "W2102467400",
+      "title_clean": "Rapid parasite multiplication rate, rather than immunosuppression, causes the death of mice infected with virulent Plasmodium yoelii",
+      "taxonomy_case": "Tlate",
+      "TA": 1987,
+      "TT": 1982.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1128/iai.55.2.490-493.1987"
+    },
+    {
+      "work_id": "W2440053044",
+      "title_clean": "Antibodies to the PF155 Antigen of Plasmodium falciparum: Measurement by Cell-ELISA and Correlation with Expected Immune Protection",
+      "taxonomy_case": "Tlate",
+      "TA": 1987,
+      "TT": 1982.0,
+      "TI": 1987.0,
+      "doi_clean": "10.4269/ajtmh.1987.37.22"
+    },
+    {
+      "work_id": "W92267039",
+      "title_clean": "An alternative approach to malaria vaccine with a permanent attenuated mutant from a high virulence plasmodium berghei strain",
+      "taxonomy_case": "Tlate",
+      "TA": 1987,
+      "TT": 1982.0,
+      "TI": 1987.0,
+      "doi_clean": "10.1016/s0176-6724(87)80050-0"
+    },
+    {
+      "work_id": "W1894600172",
+      "title_clean": "Variation in expression of antibody-dependent cell-mediated cytotoxicity in rodents with malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1128/iai.56.11.3007-3010.1988"
+    },
+    {
+      "work_id": "W1996107120",
+      "title_clean": "Plasmodium falciparum exoprotein stimulation of human T-lymphocytes unsensitized to malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1016/s0021-9673(00)94542-4"
+    },
+    {
+      "work_id": "W2000933672",
+      "title_clean": "Molecular biology of malaria parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1016/0014-4894(88)90087-2"
+    },
+    {
+      "work_id": "W2021381209",
+      "title_clean": "Aldolase Activity of a Plasmodium falciparum Protein with Protective Properties",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1126/science.3285469"
+    },
+    {
+      "work_id": "W2066079448",
+      "title_clean": "Protective immunity to malaria: studies with cloned lines of Plasmodium chabaudi chabaudi in CBA/Ca mice. III. Protective and suppressive responses induced by immunization with purified antigens",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1111/j.1365-3024.1988.tb00199.x"
+    },
+    {
+      "work_id": "W2068439710",
+      "title_clean": "Immunogold localization of circumsporozoite proteins of plasmodium falciparum in a mosquito vector (Anopheles stevensi)",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1016/0304-3991(88)90193-3"
+    },
+    {
+      "work_id": "W2081721927",
+      "title_clean": "Monoclonal antibodies to a synthetic peptide corresponding to a repeated sequence in the Plasmodium falciparum antigen Pf155",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1016/0166-6851(88)90115-6"
+    },
+    {
+      "work_id": "W2196522400",
+      "title_clean": "Changes in Size and Cell Populations in Lymphoid Organs during Plasmodium Chabaudi Infection in Resistant and Susceptible Mice",
+      "taxonomy_case": "Tlate",
+      "TA": 1988,
+      "TT": 1982.0,
+      "TI": 1988.0,
+      "doi_clean": "10.1007/978-1-4757-5421-6_12"
+    },
+    {
+      "work_id": "W1994321711",
+      "title_clean": "Histological changes in the spleen and liver of and mice during Plasmodium chabaudi AS infection",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1016/0014-4800(89)90009-9"
+    },
+    {
+      "work_id": "W2003993628",
+      "title_clean": "Plasmodium berghei: Malaria infection causes increased cardiac output in rats, Rattus rattus",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1016/0014-4894(89)90107-0"
+    },
+    {
+      "work_id": "W2025945251",
+      "title_clean": "The circumsporozoite protein gene from NF54, a Plasmodium falciparum isolate used in malaria vaccine trials",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1016/0166-6851(89)90121-7"
+    },
+    {
+      "work_id": "W2048357158",
+      "title_clean": "Molecular cloning, genomic structure and localization in a blood stage antigen of Plasmodium falciparum characterized by a serine stretch",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1016/0166-6851(89)90131-x"
+    },
+    {
+      "work_id": "W2049408784",
+      "title_clean": "Protective immunity to malaria: studies with cloned lines of rodent malaria in CBA/Ca mice. IV. The specificity of mechanisms resulting in crisis and resolution of the primary acute phase parasitaemia of. Plasmodium chabaudi chabaudi and P. yoelii yoelii",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1111/j.1365-3024.1989.tb00644.x"
+    },
+    {
+      "work_id": "W2091414543",
+      "title_clean": "Purification and partial characterization of an unusual protein of Plasmodium falciparum: histidine-rich protein II",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1016/0166-6851(89)90117-5"
+    },
+    {
+      "work_id": "W2155421201",
+      "title_clean": "A human 88-kD membrane glycoprotein (CD36) functions in vitro as a receptor for a cytoadherence ligand on Plasmodium falciparum-infected erythrocytes.",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.1172/jci114234"
+    },
+    {
+      "work_id": "W2239043818",
+      "title_clean": "Differential non-Responsiveness in Humans of Candidate Plasmodium Falciparum Vaccine Antigens",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.4269/ajtmh.1989.41.125"
+    },
+    {
+      "work_id": "W2310918933",
+      "title_clean": "Mechanisms of Splenic Control of Murine Malaria: Tissue Culture Studies of the Erythropoietic Interplay of Spleen, Bone Marrow, and Blood in Lethal (Strain 17XL) Plasmodium Yoelii Malaria in BALB/c Mice",
+      "taxonomy_case": "Tlate",
+      "TA": 1989,
+      "TT": 1982.0,
+      "TI": 1989.0,
+      "doi_clean": "10.4269/ajtmh.1989.41.135"
+    },
+    {
+      "work_id": "W1559647651",
+      "title_clean": "Humoral and Cell-Mediated Immune Responses to the Plasmodium falciparum Antigens PF155/RESA and CS Protein: Seasonal Variations in a Population Recently Reexposed to Endemic Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.4269/ajtmh.1990.43.234"
+    },
+    {
+      "work_id": "W1964503554",
+      "title_clean": "A longitudinal study of antibodies to the Plasmodium falciparum antigen Pf155/RESA and immunity to malaria infection in adult Liberians",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0035-9203(90)90307-z"
+    },
+    {
+      "work_id": "W1974707250",
+      "title_clean": "Hepatic phase of malaria is the target of cellular mechanisms induced by the previous and the subsequent stages. A crucial role for liver nonparenchymal cells",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0165-2478(90)90093-6"
+    },
+    {
+      "work_id": "W1989163530",
+      "title_clean": "Reduced antibody response to the repetitive sequence of the Plasmodium falciparum circumsporozoite protein in mice infected with Plasmodium yoelii blood forms",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1007/bf00192461"
+    },
+    {
+      "work_id": "W2055763218",
+      "title_clean": "Expression, purification, biochemical characterization and inhibition of recombinant Plasmodium falciparum aldolase",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0166-6851(90)90189-s"
+    },
+    {
+      "work_id": "W2056381987",
+      "title_clean": "Dependence on cell-mediated mechanisms for the appearance of crisis forms during Plasmodium chabaudi AS infection in C57BL/6 mice",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0882-4010(90)90065-x"
+    },
+    {
+      "work_id": "W2084162837",
+      "title_clean": "Interleukin-2 reverses T cell unresponsiveness to Plasmodium falciparum-antigen in malaria immune subjects",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0008-8749(90)90001-8"
+    },
+    {
+      "work_id": "W2089497949",
+      "title_clean": "Non-specific killing mechanisms effective against blood stage malaria parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0165-2478(90)90110-c"
+    },
+    {
+      "work_id": "W2143261850",
+      "title_clean": "Reduced cellular immune reactivity in healthy individuals during the malaria transmission season",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/0165-2478(90)90121-6"
+    },
+    {
+      "work_id": "W4210953249",
+      "title_clean": "Malaria Vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/s0891-5520(20)30343-3"
+    },
+    {
+      "work_id": "W65850468",
+      "title_clean": "Genetic Diversity in Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1990,
+      "TT": 1982.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1016/s0065-308x(08)60105-0"
+    },
+    {
+      "work_id": "W1997562866",
+      "title_clean": "Human response to a malaria vaccine candidate antigen",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0264-410x(91)90029-6"
+    },
+    {
+      "work_id": "W2003386584",
+      "title_clean": "Malaria antigens expressed on the surface of infected hepatocytes: a role in protective immunity?",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0923-2494(91)90145-9"
+    },
+    {
+      "work_id": "W2008162038",
+      "title_clean": "Antibody responses to a synthetic peptide‐based malaria vaccine candidate: influence of sequence variants of the peptide",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1002/eji.1830210626"
+    },
+    {
+      "work_id": "W2008254383",
+      "title_clean": "Inflammatory status and preerythrocytic stages of malaria: Role of the C-reactive protein",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0014-4894(91)90114-c"
+    },
+    {
+      "work_id": "W2020712913",
+      "title_clean": "Association between immune recognition of the malaria vaccine candidate antigen Pf155/RESA and resistance to clinical disease: a prospective study in a malaria-endemic region of West Africa",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0035-9203(91)90207-f"
+    },
+    {
+      "work_id": "W2025767750",
+      "title_clean": "Development of Immunity against Plasmodium falciparum Malaria: Clinical and Parasitologic Immunity Cannot Be Separated",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1093/infdis/164.5.949"
+    },
+    {
+      "work_id": "W2031774525",
+      "title_clean": "Ethanol euthanasia and its effect on the binding of antibody generated against an immunogenic peptide construct",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0034-5288(91)90007-b"
+    },
+    {
+      "work_id": "W2060978327",
+      "title_clean": "BSP Malaria Meeting",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0169-4758(91)90118-8"
+    },
+    {
+      "work_id": "W2068984744",
+      "title_clean": "Where Are We in the Quest for Vaccines for Malaria?",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.2165/00003495-199141010-00001"
+    },
+    {
+      "work_id": "W2153817725",
+      "title_clean": "Sequestrin, a CD36 recognition protein on Plasmodium falciparum malaria-infected erythrocytes identified by anti-idiotype antibodies.",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1073/pnas.88.8.3175"
+    },
+    {
+      "work_id": "W2159953432",
+      "title_clean": "Synthetic low-toxicity muramyl dipeptide and monophosphoryl lipid A replace Freund complete adjuvant in inducing growth-inhibitory antibodies to the Plasmodium falciparum major merozoite surface protein, gp195",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1128/iai.59.5.1585-1591.1991"
+    },
+    {
+      "work_id": "W2329246429",
+      "title_clean": "The Role of Macrophages in Brain during Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1093/infdis/163.6.1394"
+    },
+    {
+      "work_id": "W2414260369",
+      "title_clean": "Towards the development of the ideal malaria vaccine: A decade of progress in a difficult field",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.5694/j.1326-5377.1991.tb121096.x"
+    },
+    {
+      "work_id": "W2469437129",
+      "title_clean": "Recombinant Plasmodium Falciparum Glutamate Rich Protein; Purification and use in Enzyme-Linked Immunosorbent Assay",
+      "taxonomy_case": "Tlate",
+      "TA": 1991,
+      "TT": 1982.0,
+      "TI": 1991.0,
+      "doi_clean": "10.4269/ajtmh.1991.44.306"
+    },
+    {
+      "work_id": "W1517752894",
+      "title_clean": "Genetic Analysis of Malaria Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1007/978-1-4899-1651-8_9"
+    },
+    {
+      "work_id": "W159087777",
+      "title_clean": "Malaria Vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/b978-0-7506-9265-6.50010-5"
+    },
+    {
+      "work_id": "W1984148768",
+      "title_clean": "The 42-kilodalton rhoptry-associated protein of Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0166-6851(92)90251-e"
+    },
+    {
+      "work_id": "W1984189998",
+      "title_clean": "Plasmodium falciparum: Cytoadherence of malaria-infected erythrocytes to human brain capillary and umbilical vein endothelial cells—A comparative study of adhesive ligands",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0014-4894(92)90212-s"
+    },
+    {
+      "work_id": "W1993947311",
+      "title_clean": "Are antibodies important in mice infected with Plasmodium yoelii?",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0169-4758(92)90172-x"
+    },
+    {
+      "work_id": "W2010837749",
+      "title_clean": "Safety and Immunogenicity of the Synthetic Malaria Vaccine SPf66 in a Large Field Trial",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1093/infdis/166.1.139"
+    },
+    {
+      "work_id": "W2013183919",
+      "title_clean": "Type I autoimmune diabetes",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0753-3322(92)90017-2"
+    },
+    {
+      "work_id": "W2039688586",
+      "title_clean": "Development of a Malaria T‐Cell Vaccine for Blood Stage Immunity",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1111/j.1365-3083.1992.tb01611.x"
+    },
+    {
+      "work_id": "W2042048770",
+      "title_clean": "A specific T‐cell receptor genotype preference in the immune response to a synthetic Plasmodium falciparum malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1111/j.1365-3024.1992.tb00008.x"
+    },
+    {
+      "work_id": "W2058740621",
+      "title_clean": "The characterization of two monoclonal antibodies which react with high molecular weight antigens of asexual Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0166-6851(92)90115-z"
+    },
+    {
+      "work_id": "W2067705240",
+      "title_clean": "Determination of the immunization schedule for field trials with the synthetic malaria vaccine SPf 66",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1111/j.1365-3024.1992.tb00009.x"
+    },
+    {
+      "work_id": "W2077968006",
+      "title_clean": "Seasonal changes in cell mediated immune responses to soluble Plasmodium falciparum antigens in children with haemoglobin AA and haemoglobin AS",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0035-9203(92)90422-9"
+    },
+    {
+      "work_id": "W2091543648",
+      "title_clean": "Effect of adjuvant formulations on the selection of B-cell epitopes expressed by a malaria peptide vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0264-410x(92)90355-n"
+    },
+    {
+      "work_id": "W2114651975",
+      "title_clean": "Specific inflammatory cell infiltration of hepatic schizonts in BALB/c mice immunized with attenuated Plasmodium yoelii sporozoites",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1093/intimm/4.7.711"
+    },
+    {
+      "work_id": "W2147096301",
+      "title_clean": "Mouse model for exoerythrocytic stages of Plasmodium falciparum malaria parasite.",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1073/pnas.89.9.3701"
+    },
+    {
+      "work_id": "W2159950988",
+      "title_clean": "The first field trials of the chemically synthesized malaria vaccine SPf66: safety, immunogenicity and protectivity",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0264-410x(92)90009-9"
+    },
+    {
+      "work_id": "W2441984487",
+      "title_clean": "Purification and in Vitro Selection of Rosette-Positive (R+) and Rosette-Negative (R-) Phenotypes of Knob-Positive Plasmodium falciparum Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.4269/ajtmh.1992.46.371"
+    },
+    {
+      "work_id": "W2464529910",
+      "title_clean": "Structural Strdies of Malaria Vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1248/yakushi1947.112.12_873"
+    },
+    {
+      "work_id": "W4243108037",
+      "title_clean": "Malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1982.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/s0952-7915(06)80035-x"
+    },
+    {
+      "work_id": "W1936282284",
+      "title_clean": "Reactivity profile of human anti-82-kilodalton rhoptry protein antibodies generated during natural infection with Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1128/iai.61.7.2960-2965.1993"
+    },
+    {
+      "work_id": "W2016578307",
+      "title_clean": "Target antigens for asexual malaria vaccine development",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1016/0169-4758(93)90085-t"
+    },
+    {
+      "work_id": "W2078693237",
+      "title_clean": "Cloning and characterization of a Plasmodium falciparum gene encoding a novel high-molecular weight host membrane-associated protein, PfEMP3",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1016/0166-6851(93)90007-k"
+    },
+    {
+      "work_id": "W2112255670",
+      "title_clean": "Natural antibody responses against the non-repeat-sequence-based B-cell epitopes of the Plasmodium falciparum circumsporozoite protein",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1128/iai.61.6.2425-2433.1993"
+    },
+    {
+      "work_id": "W2124897320",
+      "title_clean": "A prospective study of the association between the human humoral immune response to Plasmodium falciparum blood stage antigen gp190 and control of malarial infections",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1128/iai.61.1.40-47.1993"
+    },
+    {
+      "work_id": "W2135705782",
+      "title_clean": "Vaccination with SPf66, a chemically synthesised vaccine, against Plasmodium falciparum malaria in Colombia",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1016/0140-6736(93)90483-w"
+    },
+    {
+      "work_id": "W2401616908",
+      "title_clean": "Humoral and Cellular Immune Responses to the Circumsporozoite Protein of Plasmodium vivax in Madagascar",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.4269/ajtmh.1993.48.524"
+    },
+    {
+      "work_id": "W2410674343",
+      "title_clean": "Immunogenicity of the Plasmodium falciparum Asexual Blood-Stage Synthetic Peptide Vaccine SPf66",
+      "taxonomy_case": "Tlate",
+      "TA": 1993,
+      "TT": 1982.0,
+      "TI": 1993.0,
+      "doi_clean": "10.4269/ajtmh.1993.48.424"
+    },
+    {
+      "work_id": "W1889989174",
+      "title_clean": "Cellular and humoral immune responses to well-defined blood stage antigens (major merozoite surface antigen) of Plasmodium falciparum in adults from an Indian zone where malaria is endemic",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1128/iai.62.2.685-691.1994"
+    },
+    {
+      "work_id": "W1964405534",
+      "title_clean": "Malaria Vaccines: Current Status",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1007/bf03258505"
+    },
+    {
+      "work_id": "W2011084242",
+      "title_clean": "Immunogenicity and antigenicity of a Plasmodium falciparum protein fraction (90–110 kDa) able to protect squirrel monkeys against asexual blood stages",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0264-410x(94)90008-6"
+    },
+    {
+      "work_id": "W2017470930",
+      "title_clean": "Cloning and Expression of a cDNA-Encoding the Homologue of Ran/TC4 GTP-Binding Protein from Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1006/bbrc.1994.1718"
+    },
+    {
+      "work_id": "W2024158169",
+      "title_clean": "Human T-cell responses to malaria: Mostly forgotten or committed to memory?",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0169-4758(94)90087-6"
+    },
+    {
+      "work_id": "W2024475509",
+      "title_clean": "Clinical immunity to Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0169-4758(94)90396-4"
+    },
+    {
+      "work_id": "W2028352314",
+      "title_clean": "Characterization of SPf(66)n: a chimeric molecule used as a malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0264-410x(94)90261-5"
+    },
+    {
+      "work_id": "W2039525207",
+      "title_clean": "The influence of Maloprim chemoprophylaxis on cellular and humoral immune responses to Plasmodium falciparum asexual blood stage antigens in schoolchildren living in a malaria endemic area of Mozambique",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0001-706x(94)90072-8"
+    },
+    {
+      "work_id": "W2040791477",
+      "title_clean": "Safety, immunogenicity and protective effect of the SPf66 malaria synthetic vaccine against Plasmodium falciparum infection in a randomized double-blind placebo-controlled field trial in an endemic area of Ecuador",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0264-410x(94)90098-1"
+    },
+    {
+      "work_id": "W2059364949",
+      "title_clean": "Plasmodium falciparum: Further Characterization of a Functionally Active Region of the Merozoite Invasion Ligand EBA-175",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1006/expr.1994.1027"
+    },
+    {
+      "work_id": "W2060298590",
+      "title_clean": "Malaria Vaccine Research",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1126/science.7864993"
+    },
+    {
+      "work_id": "W2085812302",
+      "title_clean": "Current Status and Prospects for Vaccines Against Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1111/j.1708-8305.1994.tb00599.x"
+    },
+    {
+      "work_id": "W2091426600",
+      "title_clean": "H-2b restriction of the immune response to the pl26Plasmodium falciparumantigen",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1111/j.1365-2249.1994.tb07021.x"
+    },
+    {
+      "work_id": "W2128813386",
+      "title_clean": "A Population-Based Clinical Trial with the SPf66 Synthetic Plasmodium falciparum Malaria Vaccine in Venezuela",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1093/infdis/170.2.396"
+    },
+    {
+      "work_id": "W2138151882",
+      "title_clean": "Age and ‘strain-transcending’ immunity to Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0169-4758(94)90080-9"
+    },
+    {
+      "work_id": "W2142265074",
+      "title_clean": "Malaria vaccines: lessons from field trials",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1590/s0102-311x1994000800009"
+    },
+    {
+      "work_id": "W2398572679",
+      "title_clean": "Plasmodium falciparum Pigment Induces Monocytes to Release High Levels of Tumor Necrosis Factor-α and Interleukin-1β",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1982.0,
+      "TI": 1994.0,
+      "doi_clean": "10.4269/ajtmh.1994.51.430"
+    },
+    {
+      "work_id": "W1983964883",
+      "title_clean": "Protective immunity against malaria: cellular changes in the liver vary according to the method of immunization",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1111/j.1365-3024.1995.tb00917.x"
+    },
+    {
+      "work_id": "W1999588749",
+      "title_clean": "Current Status and Prospects of Malaria Vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1111/j.1708-8305.1995.tb00634.x"
+    },
+    {
+      "work_id": "W2028961351",
+      "title_clean": "Plasmodium yoelii: 17-kDa Hepatic and Erythrocytic Stage Protein Is the Target of an Inhibitory Monoclonal Antibody",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1006/expr.1995.1054"
+    },
+    {
+      "work_id": "W2035768551",
+      "title_clean": "Field trials of an asexual blood stage malaria vaccine: studies of the synthetic peptide polymer SPf66 in Thailand and the analytic plan for a phase IIb efficacy study",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1017/s0031182000001463"
+    },
+    {
+      "work_id": "W2041526570",
+      "title_clean": "A mouse model for human malaria erythrocytic stages",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1016/0169-4758(95)80088-3"
+    },
+    {
+      "work_id": "W2042991815",
+      "title_clean": "Fine specificity of immune responses to epitopic sequences in synthetic peptides containing B and T epitopes from the conserved Plasmodium falciparum blood-stage antigens",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1016/0264-410x(94)00052-o"
+    },
+    {
+      "work_id": "W2070705777",
+      "title_clean": "Cutaneous delayed-type hypersensitivity responsiveness in patients during and after plasmodium falciparum and plasmodium vivax infections",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1016/0090-1229(95)90141-8"
+    },
+    {
+      "work_id": "W2214930044",
+      "title_clean": "Malaria Transmission-Blocking Immunity",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1007/978-1-4615-1891-4_8"
+    },
+    {
+      "work_id": "W2315433299",
+      "title_clean": "Patterns of Antibody Levels to the 96 tR Recombinant Protein of Plasmodium falciparum in Children over a Six-Month Period",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1982.0,
+      "TI": 1995.0,
+      "doi_clean": "10.2307/3283919"
+    },
+    {
+      "work_id": "W2000817396",
+      "title_clean": "Genetic polymorphism of the Duffy receptor binding domain of Plasmodium vivax in Colombian wild isolates",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/s0166-6851(96)02611-4"
+    },
+    {
+      "work_id": "W2007437580",
+      "title_clean": "Comparison of two members of a multigene family coding for high-molecular mass rhoptry proteins of Plasmodium yoelii",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0166-6851(95)02546-4"
+    },
+    {
+      "work_id": "W2047866839",
+      "title_clean": "Malaria vaccine trials: The missing qualitative data",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1038/icb.1996.54"
+    },
+    {
+      "work_id": "W2070345715",
+      "title_clean": "Protective efficacy against malaria of a combination sporozoite and erythrocytic stage vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/s0165-2478(96)02610-7"
+    },
+    {
+      "work_id": "W2077553393",
+      "title_clean": "Evaluation of SPf66 malaria vaccine during a 22-month follow-up field trial in the Pacific coast of Colombia",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/s0264-410x(96)00070-9"
+    },
+    {
+      "work_id": "W2089231473",
+      "title_clean": "Malaria as a Reemerging Disease",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1093/oxfordjournals.epirev.a017918"
+    },
+    {
+      "work_id": "W2099086982",
+      "title_clean": "Duration of Protection and Age-Dependence of the Effects of the SPf66 Malaria Vaccine in African Children Exposed to Intense Transmission of Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1093/infdis/174.2.367"
+    },
+    {
+      "work_id": "W4237799143",
+      "title_clean": "Malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/s0140-6736(05)65436-0"
+    },
+    {
+      "work_id": "W4250597306",
+      "title_clean": "Malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1982.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/bf01541223"
+    },
+    {
+      "work_id": "W2004402071",
+      "title_clean": "Identification of human liver carboxylesterase as one of the proteins involved in Plasmodium falciparum malaria sporozoite invasion in primary cultures of human hepatocytes",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1982.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1016/s0168-8278(97)80086-4"
+    },
+    {
+      "work_id": "W2058371986",
+      "title_clean": "Complete protective immunity induced in mice by immunization with the 19-kilodalton carboxyl-terminal fragment of the merozoite surface protein-1 (MSP1[19]) of Plasmodium yoelii expressed in Saccharomyces cerevisiae: correlation of protection with antigen-specific antibody titer, but not with effector CD4+ T cells.",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1982.0,
+      "TI": 1997.0,
+      "doi_clean": "10.4049/jimmunol.159.7.3400"
+    },
+    {
+      "work_id": "W2082433322",
+      "title_clean": "Malaria peptides expressed on the surface of infected hepatocytes: isolation, synthesis and functional analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1982.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1080/00034983.1997.11813234"
+    },
+    {
+      "work_id": "W2105813928",
+      "title_clean": "Analysis of MultiplePlasmodium falciparumInfections in Tanzanian Children during the Phase III Trial of the Malaria Vaccine SPf66",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1982.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1086/513991"
+    },
+    {
+      "work_id": "W2171109257",
+      "title_clean": "Malaria toxins: effects on murine spleen and bone marrow cell proliferation and cytokine production in vitro",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1982.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1017/s0031182097001595"
+    },
+    {
+      "work_id": "W2460872702",
+      "title_clean": "Differential Effects of Human Serum and Cells on the Growth of Plasmodium falciparum Adapted to Serum-Free in Vitro Culture Conditions",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1982.0,
+      "TI": 1997.0,
+      "doi_clean": "10.4269/ajtmh.1997.57.594"
+    },
+    {
+      "work_id": "W1584128945",
+      "title_clean": "Fc Receptors Are Not Required for Antibody-Mediated Protection Against Lethal Malaria Challenge in a Mouse Model",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.4049/jimmunol.161.4.1908"
+    },
+    {
+      "work_id": "W1964654418",
+      "title_clean": "Malaria Transfection:A New Tool to Study Molecular Function",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0169-4758(97)01202-7"
+    },
+    {
+      "work_id": "W1985050130",
+      "title_clean": "Malaria in 1998",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1097/00001432-199810000-00002"
+    },
+    {
+      "work_id": "W1985550538",
+      "title_clean": "In situ analysis of adhesion molecule expression in kidneys infected with murine malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1002/(sici)1096-9896(199806)185:23.0.co;2-q"
+    },
+    {
+      "work_id": "W2003342073",
+      "title_clean": "Long term survival of Plasmodium falciparum in immuno-compromised mice: implications for the understanding of host specifity and applications to vaccine and drug development",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s1383-5769(98)80142-6"
+    },
+    {
+      "work_id": "W2020042521",
+      "title_clean": "The SPf66 Malaria Vaccine: What is the Evidence for Efficacy?",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0169-4758(98)01242-3"
+    },
+    {
+      "work_id": "W2030713521",
+      "title_clean": "Plasmodium falciparum polyoximes: highly immunogenic synthetic vaccines constructed by chemoselective ligation of repeat B-cell epitopes and a universal T-cell epitope of CS protein",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0264-410x(97)00238-7"
+    },
+    {
+      "work_id": "W2031008157",
+      "title_clean": "Antibodies to nonrepeat sequences of antigen Pf155/RESA of Plasmodium falciparum inhibit parasite growth in vitro",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/s004360050434"
+    },
+    {
+      "work_id": "W2058478438",
+      "title_clean": "Malaria vaccine: roadblocks and possible solutions",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1590/s0100-879x1998000300002"
+    },
+    {
+      "work_id": "W2069498130",
+      "title_clean": "Immunity to Asexual Blood Stages of Plasmodium: Is Resistance to Acute Malaria Adaptive or Innate?",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0169-4758(98)01298-8"
+    },
+    {
+      "work_id": "W2135706358",
+      "title_clean": "Characterization of Protective Epitopes in a Highly ConservedPlasmodium falciparumAntigenic Protein Containing Repeats of Acidic and Basic Residues",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1128/iai.66.6.2895-2904.1998"
+    },
+    {
+      "work_id": "W2155827721",
+      "title_clean": "The Glutamate-Rich Protein (GLURP) ofPlasmodium falciparumIs a Target for Antibody-Dependent Monocyte-Mediated Inhibition of Parasite Growth In Vitro",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1128/iai.66.1.11-17.1998"
+    },
+    {
+      "work_id": "W2160294140",
+      "title_clean": "Molecular basis for evasion of host immunity and pathogenesis in malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0925-4439(97)00078-1"
+    },
+    {
+      "work_id": "W4313341422",
+      "title_clean": "A Longitudinal Study of Type-Specific Antibody Responses toPlasmodium falciparumMerozoite Surface Protein-1 in an Area of Unstable Malaria in Sudan",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1982.0,
+      "TI": 1998.0,
+      "doi_clean": "10.4049/jimmunol.161.1.347"
+    },
+    {
+      "work_id": "W1976017749",
+      "title_clean": "Discrete-Event Models of Mixed-Phenotype Plasmodium falciparum Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1177/003754979907300403"
+    },
+    {
+      "work_id": "W1987667360",
+      "title_clean": "12. Reduction in the mean number of Plasmodium falciparum genotypes in Gambian children immunized with the malaria vaccine SPf66",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0035-9203(99)90330-9"
+    },
+    {
+      "work_id": "W1995698983",
+      "title_clean": "Final stage of maturation of the erythrocytic schizonts of rodent Plasmodium in the lungs",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0764-4469(99)80017-1"
+    },
+    {
+      "work_id": "W2031004719",
+      "title_clean": "The Blood-stage Dynamics of Mixed Plasmodium malariae–Plasmodium falciparum Infections",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1006/jtbi.1999.0932"
+    },
+    {
+      "work_id": "W2059063712",
+      "title_clean": "Inhibition of in vitro growth of Plasmodium falciparum field isolates mediated by human antibodies to Pf155/RESA and Pf332",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1046/j.1365-3024.1999.00210.x"
+    },
+    {
+      "work_id": "W2061111624",
+      "title_clean": "Mice immunised with synthetic peptide from N-terminal conserved region of merozoite surface antigen-2 of human malaria parasite Plasmodium falciparum can control infection induced by Plasmodium yoelii yoelii 265BY strain",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0264-410x(99)00330-8"
+    },
+    {
+      "work_id": "W2069674081",
+      "title_clean": "Malaria: New Developments in Treatment and Prevention",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1146/annurev.med.50.1.179"
+    },
+    {
+      "work_id": "W2081488264",
+      "title_clean": "Human phase I vaccine trials of 3 recombinant asexual stage malaria antigens with Montanide ISA720 adjuvant",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0264-410x(99)00175-9"
+    },
+    {
+      "work_id": "W2100273851",
+      "title_clean": "Differential effect and interaction of monocytes, hyperimmune sera, and immunoglobulin G on the growth of asexual stage Plasmodium falciparum parasites.",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.4269/ajtmh.1999.60.135"
+    },
+    {
+      "work_id": "W2120997299",
+      "title_clean": "Immunogenicity and in vitro protective efficacy of a recombinant multistage Plasmodium falciparum candidate vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1073/pnas.96.4.1615"
+    },
+    {
+      "work_id": "W2295764355",
+      "title_clean": "Malaria: Failure, Puzzle, &amp; Challenge",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1037/e362772004-002"
+    },
+    {
+      "work_id": "W2297954266",
+      "title_clean": "Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/b978-012775390-4/50231-1"
+    },
+    {
+      "work_id": "W3270980",
+      "title_clean": "An Overview of Malaria Vaccine Development Efforts",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1982.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1007/978-3-642-59955-2_15"
+    },
+    {
+      "work_id": "W1532851064",
+      "title_clean": "The Complexity of Protective Immunity Against Liver-Stage Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.4049/jimmunol.165.3.1453"
+    },
+    {
+      "work_id": "W1981125359",
+      "title_clean": "Malaria research: host-parasite interactions and new developments in chemotherapy, immunology and vaccinology",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1097/00001432-200010000-00002"
+    },
+    {
+      "work_id": "W2005849950",
+      "title_clean": "Multiple Host Receptors for Malaria Cytoadherence Protein",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0169-4758(00)01748-8"
+    },
+    {
+      "work_id": "W2017763009",
+      "title_clean": "Mimicking a conformational B cell epitope of the heat shock protein PfHsp70‐1 antigen of Plasmodium falciparum using a multiple antigenic peptide",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1046/j.1365-3024.2000.00333.x"
+    },
+    {
+      "work_id": "W2032386388",
+      "title_clean": "Interaction of HLA and Age on Levels of Antibody toPlasmodium falciparumRhoptry-Associated Proteins 1 and 2",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1128/iai.68.4.2231-2236.2000"
+    },
+    {
+      "work_id": "W2032604625",
+      "title_clean": "Erythropoiesis and Molecular Mechanisms for Sexual Determination in Malaria Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1080/15216540050033078"
+    },
+    {
+      "work_id": "W2051809585",
+      "title_clean": "Naturally Acquired Antibodies to the Glutamate‐Rich Protein Are Associated with Protection againstPlasmodium falciparumMalaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1086/315341"
+    },
+    {
+      "work_id": "W2061516190",
+      "title_clean": "Human Malaria in Immunocompromised Mice",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1084/jem.192.11.1653"
+    },
+    {
+      "work_id": "W2092704006",
+      "title_clean": "Observations on the periodicity of Plasmodium falciparum gametocytes in natural human infections",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0001-706x(00)00110-8"
+    },
+    {
+      "work_id": "W2099299834",
+      "title_clean": "Molecular Aspects of Severe Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1128/cmr.13.3.439"
+    },
+    {
+      "work_id": "W2128229836",
+      "title_clean": "Cytophilic Immunoglobulin Responses toPlasmodium falciparumGlutamate-Rich Protein Are Correlated with Protection against Clinical Malaria in Dielmo, Senegal",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1128/iai.68.5.2617-2620.2000"
+    },
+    {
+      "work_id": "W2132820177",
+      "title_clean": "Cytoadherence characteristics of Plasmodium falciparum isolates in Thailand using an in vitro human lung endothelial cells model.",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.4269/ajtmh.2000.62.38"
+    },
+    {
+      "work_id": "W2140870278",
+      "title_clean": "Immune response to Plasmodium falciparum liver stage antigen-1: geographical variations within Central Africa and their relationship with protection from clinical malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0035-9203(00)90086-5"
+    },
+    {
+      "work_id": "W2168229810",
+      "title_clean": "Malaria transmission-blocking vaccines—how can their development be supported?",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1038/73062"
+    },
+    {
+      "work_id": "W4232681786",
+      "title_clean": "Malaria Vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0169-4758(00)01784-1"
+    },
+    {
+      "work_id": "W4250359422",
+      "title_clean": "Molecular Aspects of Severe Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1982.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1128/cmr.13.3.439-450.2000"
+    },
+    {
+      "work_id": "W1963372189",
+      "title_clean": "Functional and Structural Similarity of Vγ9Vδ2 T Cells in Humans and Aotus Monkeys, a Primate Infection Model for Plasmodium falciparum Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.4049/jimmunol.167.11.6421"
+    },
+    {
+      "work_id": "W2015243764",
+      "title_clean": "Malaria vaccine hope",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0165-6147(00)01874-5"
+    },
+    {
+      "work_id": "W2030157724",
+      "title_clean": "Present and Future Control of Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1126/science.291.5503.435c"
+    },
+    {
+      "work_id": "W2055955463",
+      "title_clean": "Cloning, nucleotide sequencing and analysis of the gene encoding the glutamate-rich protein (GLURP) from Plasmodium reichenowi",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0166-6851(01)00280-8"
+    },
+    {
+      "work_id": "W2069460651",
+      "title_clean": "Specificity of the Protective Antibody Response to Apical Membrane Antigen 1",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1128/iai.69.5.3286-3294.2001"
+    },
+    {
+      "work_id": "W2071550730",
+      "title_clean": "Properties of the Plasmodium falciparum homologue of a protective vaccine candidate of Plasmodium yoelii",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0166-6851(01)00370-x"
+    },
+    {
+      "work_id": "W2093156190",
+      "title_clean": "Plasmodium falciparum erythrocyte membrane protein 1 functions as a ligand for P-selectin",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1182/blood.v98.10.3132"
+    },
+    {
+      "work_id": "W2104461533",
+      "title_clean": "A Robust Neutralization Test for Plasmodium falciparum Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1084/jem.193.12.f51"
+    },
+    {
+      "work_id": "W4253833316",
+      "title_clean": "Antibodies detected against Plasmodium falciparum haemozoin with inhibitory properties to cytokine production",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0378-1097(00)00527-9"
+    },
+    {
+      "work_id": "W1971656543",
+      "title_clean": "Plasmodium chabaudi: rosetting in a rodent malaria model",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0014-4894(02)00103-0"
+    },
+    {
+      "work_id": "W1984112719",
+      "title_clean": "High resolution native and ligand-bound structures of an active trimeric fragment of human SP-D",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1107/s0108767302096265"
+    },
+    {
+      "work_id": "W1993632294",
+      "title_clean": "Safety, tolerability and immunogenicity of new formulations of the Plasmodium falciparum malaria peptide vaccine SPf66 combined with the immunological adjuvant QS-21",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0264-410x(02)00115-9"
+    },
+    {
+      "work_id": "W1993798766",
+      "title_clean": "Acute P. falciparum malaria induces a loss of CD28− T IFN‐γ producing cells",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1046/j.1365-3024.2002.00599.x"
+    },
+    {
+      "work_id": "W2004071097",
+      "title_clean": "Antibody responses to the repetitivePlasmodium falciparumantigen Pf332 in humans naturally primed to the parasite",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1046/j.1365-2249.2002.01891.x"
+    },
+    {
+      "work_id": "W2006162807",
+      "title_clean": "Structure of Domain III of the Blood-stage Malaria Vaccine Candidate, Plasmodium falciparum Apical Membrane Antigen 1 (AMA1)",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0022-2836(02)00806-9"
+    },
+    {
+      "work_id": "W2014416747",
+      "title_clean": "A rodent malaria, Plasmodium berghei, is experimentally transmitted to mice by merely probing of infective mosquito, Anopheles stephensi",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s1383-5769(01)00095-2"
+    },
+    {
+      "work_id": "W2139968244",
+      "title_clean": "High-Level Expression of the Malaria Blood-Stage Vaccine CandidatePlasmodium falciparumApical Membrane Antigen 1 and Induction of Antibodies That Inhibit Erythrocyte Invasion",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1128/iai.70.8.4471-4476.2002"
+    },
+    {
+      "work_id": "W2163850406",
+      "title_clean": "Regulation of Endothelial Cell Adhesion Molecule Expression in an Experimental Model of Cerebral Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1038/sj.mn.7800159"
+    },
+    {
+      "work_id": "W2310242975",
+      "title_clean": "Evaluation of the pyrogenic threshold for Plasmodium falciparum malaria in naive individuals.",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.4269/ajtmh.2002.66.467"
+    },
+    {
+      "work_id": "W101282515",
+      "title_clean": "Current Status of Malaria Vaccine Development",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-36488-9_5"
+    },
+    {
+      "work_id": "W1996127102",
+      "title_clean": "Glycophorin C is the receptor for the Plasmodium falciparum erythrocyte binding ligand PfEBP-2 (baebl)",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1182/blood-2002-10-3076"
+    },
+    {
+      "work_id": "W2008585993",
+      "title_clean": "Protection against severe clinical manifestations of Plasmodium falciparum malaria among sickle cell trait subjects is due to modification of the release of cytokines and/or cytoadherence of infected erythrocytes to the host vascular beds",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0306-9877(03)00095-1"
+    },
+    {
+      "work_id": "W2012056519",
+      "title_clean": "Definition of structural elements in Plasmodium vivax and P. knowlesi Duffy-binding domains necessary for erythrocyte invasion",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1042/bj20030622"
+    },
+    {
+      "work_id": "W2032218765",
+      "title_clean": "Immunity to Liver Stage Malaria: Considerations for Vaccine Design",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1385/ir:27:1:53"
+    },
+    {
+      "work_id": "W2118663519",
+      "title_clean": "Widespread functional specialization of Plasmodium falciparum erythrocyte membrane protein 1 family members to bind CD36 analysed across a parasite genome",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1046/j.1365-2958.2003.03378.x"
+    },
+    {
+      "work_id": "W2138447281",
+      "title_clean": "Distinct Surrogate Markers for Protection againstPlasmodium falciparumInfection and Clinical Malaria Identified in a Senegalese Community after Radical Drug Cure",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1086/379838"
+    },
+    {
+      "work_id": "W2152524682",
+      "title_clean": "ANTIBODY-MEDIATED IN VITRO GROWTH INHIBITION OF FIELD ISOLATES OF PLASMODIUM FALCIPARUM FROM ASYMPTOMATIC CHILDREN IN BURKINA FASO",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.4269/ajtmh.2003.68.728"
+    },
+    {
+      "work_id": "W2167051376",
+      "title_clean": "Peptides of the liver stage antigen-1 (LSA-1) of Plasmodium falciparum bind to human hepatocytes",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0196-9781(03)00135-9"
+    },
+    {
+      "work_id": "W2273133574",
+      "title_clean": "Mouse Models for Pre-Erythrocytic-Stage Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1385/1-59259-271-6:41"
+    },
+    {
+      "work_id": "W4232159438",
+      "title_clean": "Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1993.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1097/00001432-200310000-00004"
+    },
+    {
+      "work_id": "W1964590401",
+      "title_clean": "Investigating antigenic variation and other parasitehost interactions in Plasmodium falciparum infections in nave hosts",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1017/s0031182003004608"
+    },
+    {
+      "work_id": "W1983226220",
+      "title_clean": "var genes, PfEMP1 and the human host",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.molbiopara.2003.09.010"
+    },
+    {
+      "work_id": "W1990129128",
+      "title_clean": "Malaria sporozoite: migrating for a living",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.molmed.2004.01.004"
+    },
+    {
+      "work_id": "W2004504221",
+      "title_clean": "Expression, crystallization and preliminary structural analysis of the ectoplasmic region of apical membrane antigen 1 fromPlasmodium vivax, a malaria-vaccine candidate",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1107/s090744490402116x"
+    },
+    {
+      "work_id": "W2005190814",
+      "title_clean": "Crystallization and preliminary X-ray analysis of thePlasmodium vivaxsexual stage 25 kDa protein Pvs25, a transmission-blocking vaccine candidate for malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1107/s0907444904001398"
+    },
+    {
+      "work_id": "W2076278978",
+      "title_clean": "Pharmacodynamics provide critical insight in drug development",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1182/blood-2004-03-0988"
+    },
+    {
+      "work_id": "W2088118297",
+      "title_clean": "Plasmodium falciparum: red blood cell binding studies using peptides derived from rhoptry-associated protein 2 (RAP2)",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.biochi.2003.11.013"
+    },
+    {
+      "work_id": "W2100533040",
+      "title_clean": "Strain-Specific Humoral Response to a Polymorphic Malaria Vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1128/iai.72.11.6300-6305.2004"
+    },
+    {
+      "work_id": "W2105618771",
+      "title_clean": "Stable SNPs in Malaria Antigen Genes in Isolated Populations",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1126/science.1092077"
+    },
+    {
+      "work_id": "W2107569974",
+      "title_clean": "SHORT REPORT: MODULATION OF MYCOBACTERIUM TUBERCULOSIS INFECTION BY PLASMODIUM IN THE MURINE MODEL",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.4269/ajtmh.2004.70.144"
+    },
+    {
+      "work_id": "W2169302362",
+      "title_clean": "Measurement of Antibody Levels against Region II of the Erythrocyte-Binding Antigen 175 of Plasmodium falciparum in an Area of Malaria Holoendemicity in Western Kenya",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1128/iai.72.2.735-741.2004"
+    },
+    {
+      "work_id": "W2172199089",
+      "title_clean": "Cloning, over‐expression, purification and characterization of Plasmodium falciparum enolase",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1111/j.1432-1033.2004.04450.x"
+    },
+    {
+      "work_id": "W2341218819",
+      "title_clean": "Malaria Vaccine in Children: Modest Efficacy but Potential for Big Effect",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1056/id200411050000001"
+    },
+    {
+      "work_id": "W2889310554",
+      "title_clean": "TESTING VACCINES IN HUMAN EXPERIMENTAL MALARIA: STATISTICAL ANALYSIS OF PARASITEMIA MEASURED BY A QUANTITATIVE REAL-TIME POLYMERASE CHAIN REACTION",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1993.0,
+      "TI": 2004.0,
+      "doi_clean": "10.4269/ajtmh.2004.71.2.0700196"
+    },
+    {
+      "work_id": "W1522238865",
+      "title_clean": "Plasmodium berghei ookinetes bind to Anopheles gambiae and Drosophila melanogaster annexins",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1111/j.1365-2958.2005.04664.x"
+    },
+    {
+      "work_id": "W1964098442",
+      "title_clean": "Variation in the relationship between anti-MSP-119 antibody response and age in children infected with Plasmodium falciparum during the dry and rainy seasons",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.actatropica.2005.06.019"
+    },
+    {
+      "work_id": "W1980883845",
+      "title_clean": "Evaluation of Three Pichia pastoris -Expressed Plasmodium falciparum Merozoite Proteins as a Combination Vaccine against Infection with Blood-Stage Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1128/iai.73.10.6530-6536.2005"
+    },
+    {
+      "work_id": "W1993029758",
+      "title_clean": "Malaria immunology: still much more to understand",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.pt.2005.05.005"
+    },
+    {
+      "work_id": "W2025413782",
+      "title_clean": "A genetic approach to thede novoidentification of targets of strain-specific immunity in malaria parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1073/pnas.0405097102"
+    },
+    {
+      "work_id": "W2035183336",
+      "title_clean": "Invasion by P. falciparum Merozoites Suggests a Hierarchy of Molecular Interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1371/journal.ppat.0010037"
+    },
+    {
+      "work_id": "W2037712586",
+      "title_clean": "Promising Functional Readouts of Immunity in a Blood-Stage Malaria Vaccine Trial",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1371/journal.pmed.0020380"
+    },
+    {
+      "work_id": "W2058848793",
+      "title_clean": "A human phase 1 vaccine clinical trial of the Plasmodium falciparum malaria vaccine candidate apical membrane antigen 1 in Montanide ISA720 adjuvant",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.vaccine.2004.09.040"
+    },
+    {
+      "work_id": "W2065730368",
+      "title_clean": "Pseudopeptides and Reduced Amide Isosteres: Structural Probes Potentially Useful as a Subunit Malarial Vaccine Component",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1002/chin.200546278"
+    },
+    {
+      "work_id": "W2067559517",
+      "title_clean": "A Malaria Vaccine That Elicits in Humans Antibodies Able to Kill Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1371/journal.pmed.0020344"
+    },
+    {
+      "work_id": "W2085020849",
+      "title_clean": "Molecular Mechanism for Switching of P. falciparum Invasion Pathways into Human Erythrocytes",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1126/science.1115257"
+    },
+    {
+      "work_id": "W2135733242",
+      "title_clean": "Heterologous Immunity in the Absence of Variant-Specific Antibodies after Exposure to Subpatent Infection with Blood-Stage Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1128/iai.73.4.2478-2485.2005"
+    },
+    {
+      "work_id": "W2143571515",
+      "title_clean": "Genetic study of ICAM1 in clinical malaria in Senegal",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1111/j.1399-0039.2005.00388.x"
+    },
+    {
+      "work_id": "W2146176813",
+      "title_clean": "Clinical and molecular aspects of severe malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1590/s0001-37652005000300008"
+    },
+    {
+      "work_id": "W2147295137",
+      "title_clean": "Crystal Structure of the Malaria Vaccine Candidate Apical Membrane Antigen 1",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1126/science.1107449"
+    },
+    {
+      "work_id": "W2162205486",
+      "title_clean": "Process Development and Analysis of Liver-Stage Antigen 1, a Preerythrocyte-Stage Protein-Based Vaccine forPlasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1128/iai.73.4.2109-2115.2005"
+    },
+    {
+      "work_id": "W4211099777",
+      "title_clean": "Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/s0140-6736(05)66420-3"
+    },
+    {
+      "work_id": "W56768052",
+      "title_clean": "Reduced amide bond pseudopeptides induce antibodies against native proteins of Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1993.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/0-306-46862-x_84"
+    },
+    {
+      "work_id": "W1986400970",
+      "title_clean": "Development and Optimization of High-Throughput Methods To MeasurePlasmodium falciparum-Specific Growth Inhibitory Antibodies",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1128/jcm.44.5.1665-1673.2006"
+    },
+    {
+      "work_id": "W1987608877",
+      "title_clean": "Sequence polymorphisms in the receptor-binding domain of Plasmodium falciparum EBA-175: Implications for malaria vaccine development",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.molbiopara.2005.09.019"
+    },
+    {
+      "work_id": "W2009281753",
+      "title_clean": "Potency assay design for adjuvanted recombinant proteins as malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.vaccine.2006.01.005"
+    },
+    {
+      "work_id": "W2067376389",
+      "title_clean": "Immunogenicity and protective efficacy of Escherichia coli expressed Plasmodium falciparum merozoite surface protein-142 using human compatible adjuvants",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.vaccine.2005.11.041"
+    },
+    {
+      "work_id": "W2088582527",
+      "title_clean": "Progress towards the development of malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.pt.2006.05.002"
+    },
+    {
+      "work_id": "W2088660399",
+      "title_clean": "A case of ‘hit-and-run’ in Plasmodium genetics",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.pt.2006.08.013"
+    },
+    {
+      "work_id": "W2093002145",
+      "title_clean": "Taking away the sting of malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1503/cmaj.051601"
+    },
+    {
+      "work_id": "W2130923181",
+      "title_clean": "Mixed Strain Infections and Strain-Specific Protective Immunity in the Rodent Malaria Parasite Plasmodium chabaudi chabaudi in Mice",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1128/iai.74.5.2996-3001.2006"
+    },
+    {
+      "work_id": "W2146596513",
+      "title_clean": "Functional and immunological insights from the three-dimensional structures of Plasmodium surface proteins",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.mib.2006.06.002"
+    },
+    {
+      "work_id": "W2154787042",
+      "title_clean": "Plasmodium berghei ANKA infection induces thymocyte apoptosis and thymocyte depletion in CBA mice",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1590/s0074-02762006000500007"
+    },
+    {
+      "work_id": "W2168966214",
+      "title_clean": "Quantitative imaging of Plasmodium sporozoites in the mammalian host",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.crvi.2006.04.003"
+    },
+    {
+      "work_id": "W2169082211",
+      "title_clean": "A high-throughput method for quantifying alleles and haplotypes of the malaria vaccine candidate Plasmodium falciparum merozoite surface protein-1 19 kDa",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1993.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1186/1475-2875-5-31"
+    },
+    {
+      "work_id": "W1607818729",
+      "title_clean": "Differential susceptibility of Plasmodium falciparum versus yeast and mammalian enolases to dissociation into active monomers",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1111/j.1742-4658.2007.05738.x"
+    },
+    {
+      "work_id": "W1968593339",
+      "title_clean": "Construction and evaluation of a multistage combination vaccine against malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.vaccine.2006.11.015"
+    },
+    {
+      "work_id": "W1977489728",
+      "title_clean": "Introduction: Rational vaccine development against malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.micinf.2007.02.005"
+    },
+    {
+      "work_id": "W2044075892",
+      "title_clean": "Introduction: Malaria − the global disease",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1111/j.1742-4658.2007.05996.x"
+    },
+    {
+      "work_id": "W2048038600",
+      "title_clean": "Immunogenicity of a recombinant malaria vaccine based on receptor binding domain of Plasmodium falciparum EBA-175",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.vaccine.2006.09.048"
+    },
+    {
+      "work_id": "W2070167363",
+      "title_clean": "Polymorphism study of rhoptry associated membrane antigen (RAMA) gene of Plasmodium falciparum—A putative vaccine candidate",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.molbiopara.2007.06.001"
+    },
+    {
+      "work_id": "W2080571030",
+      "title_clean": "Cross-reactivity Studies of an Anti-Plasmodium vivax Apical Membrane Antigen 1 Monoclonal Antibody: Binding and Structural Characterisation",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.jmb.2006.12.028"
+    },
+    {
+      "work_id": "W2080574207",
+      "title_clean": "Malaria vaccine boost",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.cub.2007.11.010"
+    },
+    {
+      "work_id": "W2122084284",
+      "title_clean": "A model of the complex between the PfEMP1 malaria protein and the human ICAM‐1 receptor",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1002/prot.21691"
+    },
+    {
+      "work_id": "W2138971282",
+      "title_clean": "Malaria vaccine efficacy: the difficulty of detecting and diagnosing malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1186/1475-2875-6-36"
+    },
+    {
+      "work_id": "W2157937240",
+      "title_clean": "Determination of the Processes Driving the Acquisition of Immunity to Malaria Using a Mathematical Transmission Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1371/journal.pcbi.0030255"
+    },
+    {
+      "work_id": "W2169456716",
+      "title_clean": "Safety and immunogenicity of the Plasmodium falciparum merozoite surface protein-3 long synthethic peptide (MSP3-LSP) malaria vaccine in healthy, semi-immune adult males in Burkina Faso, West Africa",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.vaccine.2006.05.090"
+    },
+    {
+      "work_id": "W4242400132",
+      "title_clean": "Malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1993.0,
+      "TI": 2007.0,
+      "doi_clean": "10.2741/2361"
+    },
+    {
+      "work_id": "W1631306261",
+      "title_clean": "Coinfection with Nonlethal Murine Malaria Parasites Suppresses Pathogenesis Caused by Plasmodium berghei NK65",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.4049/jimmunol.180.10.6877"
+    },
+    {
+      "work_id": "W1964779104",
+      "title_clean": "High Levels of Antibodies to Plasmodium falciparum Liver Stage Antigen-1 in Naturally Infected Individuals in Myanmar",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.3347/kjp.2008.46.3.195"
+    },
+    {
+      "work_id": "W1991944867",
+      "title_clean": "High mobility group box (HMGB) proteins of Plasmodium falciparum: DNA binding proteins with pro-inflammatory activity",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.parint.2007.11.005"
+    },
+    {
+      "work_id": "W1997659370",
+      "title_clean": "Emerging Rules for Subunit-Based, Multiantigenic, Multistage Chemically Synthesized Vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1021/ar700120t"
+    },
+    {
+      "work_id": "W2005301384",
+      "title_clean": "Safety and Immunogenicity of a Malaria Vaccine, Plasmodium falciparum AMA-1/MSP-1 Chimeric Protein Formulated in Montanide ISA 720 in Healthy Adults",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1371/journal.pone.0001952"
+    },
+    {
+      "work_id": "W2022891112",
+      "title_clean": "&lt;i&gt;Plasmodium&lt;/i&gt; Infection In Man: A Review",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.4314/ari.v3i3.40795"
+    },
+    {
+      "work_id": "W2057503094",
+      "title_clean": "Malaria: The end of the beginning",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1038/4511042a"
+    },
+    {
+      "work_id": "W2060028595",
+      "title_clean": "Protection against Plasmodium falciparum challenge induced in Aotus monkeys by liver‐stage antigen‐3‐derived long synthetic peptides",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/eji.200738055"
+    },
+    {
+      "work_id": "W2067192121",
+      "title_clean": "First trial results of a blood-stage malaria vaccine promising",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/s1473-3099(08)70031-8"
+    },
+    {
+      "work_id": "W2074647514",
+      "title_clean": "Antibody-Mediated Growth Inhibition of Plasmodium falciparum: Relationship to Age and Protection from Parasitemia in Kenyan Children and Adults",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1371/journal.pone.0003557"
+    },
+    {
+      "work_id": "W2117162943",
+      "title_clean": "Comparison of the Genetic Diversity and Natural Selection in the Apical Membrane Antigen 1 of Plasmodium falciparum and P. vivax",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.ijid.2008.05.821"
+    },
+    {
+      "work_id": "W2142545346",
+      "title_clean": "Protection Induced by Plasmodium falciparum MSP142 Is Strain-Specific, Antigen and Adjuvant Dependent, and Correlates with Antibody Responses",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1371/journal.pone.0002830"
+    },
+    {
+      "work_id": "W2146806414",
+      "title_clean": "Limited variation of the 5'cis-control region of the transmission blocking vaccine candidate Pfs25 amid great genetic diversity of Plasmodium falciparum in Cameroon",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.5897/ajb07.715"
+    },
+    {
+      "work_id": "W2149463782",
+      "title_clean": "Pattern of humoral immune response to Plasmodium falciparum blood stages in individuals presenting different clinical expressions of malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1186/1475-2875-7-186"
+    },
+    {
+      "work_id": "W2157058601",
+      "title_clean": "Transgenic Rodent Plasmodium berghei Parasites as Tools for Assessment of Functional Immunogenicity and Optimization of Human Malaria Vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1128/ec.00242-08"
+    },
+    {
+      "work_id": "W2368507581",
+      "title_clean": "Malaria — A Potential Vaccine and New Treatments",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1993.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1056/pa200812100000001"
+    },
+    {
+      "work_id": "W1830701116",
+      "title_clean": "Genetic Mapping of the Duffy Binding Protein (DBP) Ligand Domain of Plasmodium vivax from Unstable Malaria Region in the Middle East",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.4269/ajtmh.2009.80.112"
+    },
+    {
+      "work_id": "W1967179305",
+      "title_clean": "Dissociated Induction of Cytotoxicity and DTH by CFA and CpG",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1097/cji.0b013e31819d79a7"
+    },
+    {
+      "work_id": "W1973084607",
+      "title_clean": "Cell-mediated immunity elicited by the blood stage malaria vaccine apical membrane antigen 1 in Malian adults: Results of a Phase I randomized trial",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.vaccine.2009.01.097"
+    },
+    {
+      "work_id": "W1990052081",
+      "title_clean": "Malaria vaccine trial endpoints - bridging the gaps between trial design, public health and the next generation of vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1111/j.1365-3024.2009.01144.x"
+    },
+    {
+      "work_id": "W2004722739",
+      "title_clean": "The multiplicity of Plasmodium falciparum infections is associated with acquired immunity to asexual blood stage antigens",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.micinf.2008.10.012"
+    },
+    {
+      "work_id": "W2012699370",
+      "title_clean": "Identification and characterization of merozoite surface protein 1 epitope",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.6026/97320630004001"
+    },
+    {
+      "work_id": "W2020992709",
+      "title_clean": "The malaria candidate vaccine liver stage antigen-3 is highly conserved in Plasmodium falciparum isolates from diverse geographical areas",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1186/1475-2875-8-247"
+    },
+    {
+      "work_id": "W2049102337",
+      "title_clean": "The hope but challenge for developing a vaccine that might control malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/eji.200939390"
+    },
+    {
+      "work_id": "W2054278252",
+      "title_clean": "Body &amp; Brain: Malaria vaccine closer to reality: Vaccine shows partial protection, paving the way for final trial",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/scin.2009.5591750116"
+    },
+    {
+      "work_id": "W2061564874",
+      "title_clean": "Analysis of PfEMP1—var Gene Sequences in Different Plasmodium falciparum Malarial Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.3814/2009/824949"
+    },
+    {
+      "work_id": "W2066711463",
+      "title_clean": "Vaccinating with the genome: a Sisyphean task?",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.pt.2009.02.006"
+    },
+    {
+      "work_id": "W2069780001",
+      "title_clean": "A vaccine against malaria: a substantial step forward",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/s0140-6736(09)60802-3"
+    },
+    {
+      "work_id": "W2075376185",
+      "title_clean": "Contrasting Population Structures of the Genes Encoding Ten Leading Vaccine-Candidate Antigens of the Human Malaria Parasite, Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1371/journal.pone.0008497"
+    },
+    {
+      "work_id": "W2093496316",
+      "title_clean": "Body &amp; brain: Malaria resists toughest medicine: Strain that challenges frontline drug shows signs of spreading",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/scin.5591761318"
+    },
+    {
+      "work_id": "W2108673381",
+      "title_clean": "Plasmodium falciparum enolase: stage-specific expression and sub-cellular localization",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1186/1475-2875-8-179"
+    },
+    {
+      "work_id": "W2116386511",
+      "title_clean": "Report of a Consultation on the Optimization of Clinical Challenge Trials for Evaluation of Candidate Blood Stage Malaria Vaccines, 18–19 March 2009, Bethesda, MD, USA",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.vaccine.2009.07.049"
+    },
+    {
+      "work_id": "W2122070396",
+      "title_clean": "Anti-Apical-Membrane-Antigen-1 Antibody Is More Effective than Anti-42-Kilodalton-Merozoite-Surface-Protein-1 Antibody in Inhibiting Plasmodium falciparum Growth, as Determined by the In Vitro Growth Inhibition Assay",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1128/cvi.00042-09"
+    },
+    {
+      "work_id": "W2132496057",
+      "title_clean": "Effect ofPlasmodium yoeliiExposure on Vaccination with the 19-Kilodalton Carboxyl Terminus of Merozoite Surface Protein 1 and Vice Versa and Implications for the Application of a Human Malaria Vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1128/iai.01063-08"
+    },
+    {
+      "work_id": "W2136896639",
+      "title_clean": "Vaccine Potentials of an Intrinsically Unstructured Fragment Derived from the Blood Stage-Associated Plasmodium falciparum Protein PFF0165c",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1128/iai.00652-09"
+    },
+    {
+      "work_id": "W2140509012",
+      "title_clean": "A Malaria Vaccine for Control: More Progress",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1086/600121"
+    },
+    {
+      "work_id": "W2155112275",
+      "title_clean": "Structure of a Fab Complex with the C-terminal fragment of merozoite surface protein-1 of Plasmodium vivax determined by Computational Docking",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.3233/jcm-2009-0309"
+    },
+    {
+      "work_id": "W2157412455",
+      "title_clean": "High Throughput Functional Assays of the Variant Antigen PfEMP1 Reveal a Single Domain in the 3D7 Plasmodium falciparum Genome that Binds ICAM1 with High Affinity and Is Targeted by Naturally Acquired Neutralizing Antibodies",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1371/journal.ppat.1000386"
+    },
+    {
+      "work_id": "W4256282422",
+      "title_clean": "Eradicating Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1993.0,
+      "TI": 2009.0,
+      "doi_clean": "10.3184/003685009x440290"
+    },
+    {
+      "work_id": "W164075873",
+      "title_clean": "Modelling Malaria Population Structure and Its Implications for Control",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-1-4419-6064-1_8"
+    },
+    {
+      "work_id": "W1859338592",
+      "title_clean": "Premunition in Plasmodium falciparum malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.5897/ajbx09.034"
+    },
+    {
+      "work_id": "W1972053203",
+      "title_clean": "Atomic evidence that modification of H-bonds established with amino acids critical for host-cell binding induces sterile immunity against malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.bbrc.2010.03.004"
+    },
+    {
+      "work_id": "W1978807233",
+      "title_clean": "Erythrocyte invasion and functionally inhibitory antibodies in Plasmodium falciparum malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.actatropica.2009.05.017"
+    },
+    {
+      "work_id": "W1982332926",
+      "title_clean": "Blood stage vaccines forPlasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.4161/hv.6.8.11446"
+    },
+    {
+      "work_id": "W1987521306",
+      "title_clean": "European malaria vaccine initiative: Portfolio and perspectives for the future",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.4161/hv.6.1.9603"
+    },
+    {
+      "work_id": "W1988834631",
+      "title_clean": "Towards the Rational Design of a Candidate Vaccine against Pregnancy Associated Malaria: Conserved Sequences of the DBL6ε Domain of VAR2CSA",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1371/journal.pone.0011276"
+    },
+    {
+      "work_id": "W2004896101",
+      "title_clean": "Evidences of protection against blood-stage infection of Plasmodium falciparum by the novel protein vaccine SE36",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.parint.2010.05.002"
+    },
+    {
+      "work_id": "W2020884323",
+      "title_clean": "Profile of Thomas E. Wellems",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1073/pnas.1008826107"
+    },
+    {
+      "work_id": "W2048765400",
+      "title_clean": "Stability and potency of the Plasmodium falciparum MSP1-19/AMA-1(III) chimeric vaccine candidate with Montanide ISA720 adjuvant",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.vaccine.2010.02.054"
+    },
+    {
+      "work_id": "W2063750692",
+      "title_clean": "Immune Responses of NIH Mice Infected with Avirulent and Virulent Strains of Plasmodium chabaudi adami Single and Mixed Infections",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.3347/kjp.2010.48.1.23"
+    },
+    {
+      "work_id": "W2072934217",
+      "title_clean": "Immunogenicity of the Plasmodium falciparum Pf332-DBL domain in combination with different adjuvants",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.vaccine.2010.05.027"
+    },
+    {
+      "work_id": "W2098724908",
+      "title_clean": "Epitope mapping of PfCP-2.9, an asexual blood-stage vaccine candidate of Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1475-2875-9-94"
+    },
+    {
+      "work_id": "W2110735482",
+      "title_clean": "Non-variant specific antibody responses to the C-terminal region of merozoite surface protein-1 of Plasmodium falciparum (PfMSP-119) in Iranians exposed to unstable malaria transmission",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1475-2875-9-257"
+    },
+    {
+      "work_id": "W2112094071",
+      "title_clean": "Mapping Epitopes of the Plasmodium vivax Duffy Binding Protein with Naturally Acquired Inhibitory Antibodies",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1128/iai.01036-09"
+    },
+    {
+      "work_id": "W2114120468",
+      "title_clean": "Design of a Phase IIb, randomized, controlled, double-blind, multi-centre study to evaluate the efficacy, safety, and immunogenicity of the GMZ2 candidate malaria vaccine in Ugandan, Ghanaian, Burkinabe and Gabonese children aged 12-60 months",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1475-2875-9-s2-p26"
+    },
+    {
+      "work_id": "W2115137916",
+      "title_clean": "Insights from monkey malaria that can change thinking about human infections",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1475-2875-9-s2-i2"
+    },
+    {
+      "work_id": "W2126127378",
+      "title_clean": "Cloning, expression and transmission-blocking activity of anti-PvWARP, malaria vaccine candidate, in Anopheles stephensi mysorensis",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1186/1475-2875-9-158"
+    },
+    {
+      "work_id": "W2137420478",
+      "title_clean": "Mouse mortality from a high Plasmodium berghei inoculum density may be due to immune suppression in the host",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.5897/ijmms.9000157"
+    },
+    {
+      "work_id": "W4211057005",
+      "title_clean": "Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1995.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/9780470688618.taw0189"
+    },
+    {
+      "work_id": "W1485495984",
+      "title_clean": "Pattern of Pre‐existing IgG Subclass Responses to a Panel of Asexual Stage Malaria Antigens Reported During the Lengthy Dry Season in Daraweesh, Sudan",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1111/j.1365-3083.2011.02585.x"
+    },
+    {
+      "work_id": "W1966973062",
+      "title_clean": "Identification of a Highly Antigenic Linear B Cell Epitope within Plasmodium vivax Apical Membrane Antigen 1 (AMA-1)",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1371/journal.pone.0021289"
+    },
+    {
+      "work_id": "W1979060823",
+      "title_clean": "Binding to CSA receptor is associated with asymptomatic and mild malaria: a preliminary study using P.falciparum field isolates from Sudan",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.4314/ajcem.v12i2.64314"
+    },
+    {
+      "work_id": "W1988654346",
+      "title_clean": "IgG subclass antibodies to three variants of Plasmodium falciparum merozoite surface protein-1 (PfMSP-119) in an area with unstable malaria transmission in Iran",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.actatropica.2011.04.012"
+    },
+    {
+      "work_id": "W2007732761",
+      "title_clean": "Vaccination with Plasmodium knowlesi AMA1 Formulated in the Novel Adjuvant Co-Vaccine HT™ Protects against Blood-Stage Challenge in Rhesus Macaques",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1371/journal.pone.0020547"
+    },
+    {
+      "work_id": "W2025629876",
+      "title_clean": "Protocol for Production of a Genetic Cross of the Rodent Malaria Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.3791/2365"
+    },
+    {
+      "work_id": "W2073125010",
+      "title_clean": "Immunological responses against Plasmodium falciparum Apical Membrane Antigen 1 vaccines vary depending on the population immunized",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.vaccine.2011.01.043"
+    },
+    {
+      "work_id": "W2078408370",
+      "title_clean": "Producing A Successful Malaria Vaccine: Innovation In The Lab And Beyond",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1377/hlthaff.2011.0356"
+    },
+    {
+      "work_id": "W2085969988",
+      "title_clean": "Discovery of \"essential receptor\" on red blood cells raises hope of effective malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1136/bmj.d7278"
+    },
+    {
+      "work_id": "W2119677611",
+      "title_clean": "Comparative Immunogenicities of Full-Length Plasmodium falciparum Merozoite Surface Protein 3 and a 24-Kilodalton N-Terminal Fragment",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1128/cvi.00064-11"
+    },
+    {
+      "work_id": "W2126803437",
+      "title_clean": "Antibodies to Plasmodium falciparum Antigens Predict a Higher Risk of Malaria But Protection From Symptoms Once Parasitemic",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1093/infdis/jir223"
+    },
+    {
+      "work_id": "W2152062652",
+      "title_clean": "Substantially Reduced Pre-patent Parasite Multiplication Rates Are Associated With Naturally Acquired Immunity to Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1093/infdis/jir033"
+    },
+    {
+      "work_id": "W3028844038",
+      "title_clean": "Research development of malaria immune memory",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.3760/cma.j.issn.1673-4394.2011.06.009"
+    },
+    {
+      "work_id": "W3029744121",
+      "title_clean": "Recent progress in malaria immune memory",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 1993.0,
+      "TI": 2011.0,
+      "doi_clean": "10.3760/cma.j.issn.1673-4122.2011.05.010"
+    },
+    {
+      "work_id": "W130287348",
+      "title_clean": "Malaria Vaccine Development Using Synthetic Peptides as a Technical Platform",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/b978-0-12-396548-6.00005-6"
+    },
+    {
+      "work_id": "W1603301828",
+      "title_clean": "Induction of Anti-Plasmodium Immunity Following Subpatent Infection with Live Erythrocytic Stages and Drug Cure",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-1-62703-026-7_37"
+    },
+    {
+      "work_id": "W1989175415",
+      "title_clean": "Acute Plasmodium knowlesi Infection in Olive Baboons (Papio anubis) Is Accompanied by High-Level of Gamma Interferon",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.5539/ijb.v4n2p92"
+    },
+    {
+      "work_id": "W1991983612",
+      "title_clean": "Comparison of protein patterns between Plasmodium falciparum mutant clone T9/94-M1-1(b3) induced by pyrimethamine and the original parent clone T9/94",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/s2221-1691(11)60192-5"
+    },
+    {
+      "work_id": "W2002003376",
+      "title_clean": "The Plasmodium falciparum Erythrocyte Invasion Ligand Pfrh4 as a Target of Functional and Protective Human Antibodies against Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pone.0045253"
+    },
+    {
+      "work_id": "W2013529505",
+      "title_clean": "MALVAC 2012 scientific forum: accelerating development of second-generation malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1186/1475-2875-11-372"
+    },
+    {
+      "work_id": "W2013580450",
+      "title_clean": "Malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.4161/hv.20145"
+    },
+    {
+      "work_id": "W2026268919",
+      "title_clean": "The contribution of Plasmodium chabaudi to our understanding of malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.pt.2011.10.006"
+    },
+    {
+      "work_id": "W2030921786",
+      "title_clean": "The Dynamics of Naturally Acquired Immunity to Plasmodium falciparum Infection",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pcbi.1002729"
+    },
+    {
+      "work_id": "W2033211611",
+      "title_clean": "A model for the progression of receptor–ligand interactions during erythrocyte invasion by Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.ijpara.2012.02.011"
+    },
+    {
+      "work_id": "W2038062554",
+      "title_clean": "Can growth inhibition assays (GIA) predict blood-stage malaria vaccine efficacy?",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.4161/hv.19712"
+    },
+    {
+      "work_id": "W2042565293",
+      "title_clean": "Phase 1 Study in Malaria Naïve Adults of BSAM2/Alhydrogel®+CPG 7909, a Blood Stage Vaccine against P. falciparum Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pone.0046094"
+    },
+    {
+      "work_id": "W2048144818",
+      "title_clean": "When Malaria Slips a Vaccine's Net",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pbio.1001370"
+    },
+    {
+      "work_id": "W2060220636",
+      "title_clean": "Malaria vaccine development: persistent challenges",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.coi.2012.03.009"
+    },
+    {
+      "work_id": "W2064023240",
+      "title_clean": "An evolving picture of the interactions between malaria parasites and their host erythrocytes",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1038/cr.2012.14"
+    },
+    {
+      "work_id": "W2086598211",
+      "title_clean": "Addressing the bottleneck at clinical testing of candidate malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1179/2047772412z.00000000081"
+    },
+    {
+      "work_id": "W2092966634",
+      "title_clean": "Characterization of Inhibitory Anti-Duffy Binding Protein II Immunity: Approach to Plasmodium vivax Vaccine Development in Thailand",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pone.0035769"
+    },
+    {
+      "work_id": "W2094221270",
+      "title_clean": "Comparative Immunogenicities of Full-Length Plasmodium falciparum Merozoite Surface Protein 3 and a 24-Kilodalton N-Terminal Fragment",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1186/1475-2875-11-s1-p117"
+    },
+    {
+      "work_id": "W2103615574",
+      "title_clean": "The Role of Animal Models for Research on Severe Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.ppat.1002401"
+    },
+    {
+      "work_id": "W2144450303",
+      "title_clean": "Flow cytometric readout based on Mitotracker Red CMXRos staining of live asexual blood stage malarial parasites reliably assesses antibody dependent cellular inhibition",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1186/1475-2875-11-235"
+    },
+    {
+      "work_id": "W2148208052",
+      "title_clean": "Comparison of Clinical and Parasitological Data from Controlled Human Malaria Infection Trials",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1371/journal.pone.0038434"
+    },
+    {
+      "work_id": "W2164704912",
+      "title_clean": "Mosquirix (RTS,S): A Novel Vaccine for the Prevention of Plasmodium falciparum Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1345/aph.1aq634"
+    },
+    {
+      "work_id": "W2166094048",
+      "title_clean": "Current scenario of malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.5455/2319-2003.ijbcp002112"
+    },
+    {
+      "work_id": "W2167127128",
+      "title_clean": "Plasmodium knowlesi: A Malaria Parasite of Monkeys and Humans",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1146/annurev-ento-121510-133540"
+    },
+    {
+      "work_id": "W2172162021",
+      "title_clean": "Molecular Basis of Allele-Specific Efficacy of a Blood-Stage Malaria Vaccine: Vaccine Development Implications",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1093/infdis/jis709"
+    },
+    {
+      "work_id": "W2327788393",
+      "title_clean": "Humanizing malaria mice",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1038/scibx.2012.997"
+    },
+    {
+      "work_id": "W2419977373",
+      "title_clean": "Standardization in Generating and Reporting Genetically Modified Rodent Malaria Parasites: The RMgmDB Database",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-1-62703-026-7_9"
+    },
+    {
+      "work_id": "W3029608389",
+      "title_clean": "Adjuvant and Formulation Considerations for a Subunit Blood-Stage Malaria Vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.2139/ssrn.3397972"
+    },
+    {
+      "work_id": "W4323022805",
+      "title_clean": "MALARIA VACCINE: PROSPECTS AND CHALLENGES",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 1995.0,
+      "TI": 2012.0,
+      "doi_clean": "10.52417/njls.v2i1.60"
+    },
+    {
+      "work_id": "W1547825148",
+      "title_clean": "DDT as Anti-Malaria Tool: The Bull in the China Shop or the Elephant in the Room?",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.5772/53241"
+    },
+    {
+      "work_id": "W1569539851",
+      "title_clean": "New Salivary Biomarkers of Human Exposure to Malaria Vector Bites",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.5772/55613"
+    },
+    {
+      "work_id": "W1974473658",
+      "title_clean": "Molecular Architecture of a Complex between an Adhesion Protein from the Malaria Parasite and Intracellular Adhesion Molecule 1",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1074/jbc.m112.416347"
+    },
+    {
+      "work_id": "W1978239352",
+      "title_clean": "Pasteur Approach to a Malaria Vaccine May Take the Lead",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1126/science.1244157"
+    },
+    {
+      "work_id": "W1991690887",
+      "title_clean": "Identification of novel rhoptry neck protein of Plasmodium falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/j.molbiopara.2013.02.007"
+    },
+    {
+      "work_id": "W2023791989",
+      "title_clean": "Challenges of assessing the clinical efficacy of asexual blood-stagePlasmodium falciparummalaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4161/hv.25383"
+    },
+    {
+      "work_id": "W2032109194",
+      "title_clean": "Liver Histophatological Studies of Mice (Mus musculus sp.) Infected With Gamma Rays Irradiated Plasmodium berghei Strains Anka",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4308/hjb.20.3.144"
+    },
+    {
+      "work_id": "W2033720623",
+      "title_clean": "Transfected HEK293 Cells Expressing Functional Recombinant Intercellular Adhesion Molecule 1 (ICAM-1) – A Receptor Associated with Severe Plasmodium falciparum Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1371/journal.pone.0069999"
+    },
+    {
+      "work_id": "W2041985023",
+      "title_clean": "Identification and Characterization of a Novel Plasmodium falciparum Adhesin Involved in Erythrocyte Invasion",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1371/journal.pone.0074790"
+    },
+    {
+      "work_id": "W2044290199",
+      "title_clean": "Synthesis and evaluation of monoclonal antibody against Plasmodium falciparum merozoite surface antigen 2",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/s1995-7645(13)60141-8"
+    },
+    {
+      "work_id": "W2071389161",
+      "title_clean": "Cross-species malaria immunity induced by chemically attenuated parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1172/jci66634"
+    },
+    {
+      "work_id": "W2080023423",
+      "title_clean": "Assessment of the RTS,S/AS01 malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/s1473-3099(13)70047-1"
+    },
+    {
+      "work_id": "W2083083953",
+      "title_clean": "Analysis of lymphocytes in patients with Plasmodium vivax malaria and its relation to the annexin-A1 and IL-10",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1475-2875-12-455"
+    },
+    {
+      "work_id": "W2090390669",
+      "title_clean": "Malaria vaccine: A myth or a reality",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4103/1755-6783.120982"
+    },
+    {
+      "work_id": "W2093410480",
+      "title_clean": "Spleen-Dependent Regulation of Antigenic Variation in Malaria Parasites: Plasmodium knowlesi SICAvar Expression Profiles in Splenic and Asplenic Hosts",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1371/journal.pone.0078014"
+    },
+    {
+      "work_id": "W2097806529",
+      "title_clean": "Sample size calculation for multicentre efficacy trials of blood-stage malaria antigens",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1475-2875-12-253"
+    },
+    {
+      "work_id": "W2124462745",
+      "title_clean": "Comparison of Modeling Methods to Determine Liver-to-blood Inocula and Parasite Multiplication Rates During Controlled Human Malaria Infection",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1093/infdis/jit156"
+    },
+    {
+      "work_id": "W2130648244",
+      "title_clean": "Malaria vaccine research and development: the role of the WHO MALVAC committee",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1475-2875-12-362"
+    },
+    {
+      "work_id": "W2132408817",
+      "title_clean": "Sequestration and histopathology in P lasmodium chabaudi malaria are influenced by the immune response in an organ‐specific manner",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1111/cmi.12212"
+    },
+    {
+      "work_id": "W2132788867",
+      "title_clean": "Malaria vaccine technology roadmap",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/s0140-6736(13)62238-2"
+    },
+    {
+      "work_id": "W2143829191",
+      "title_clean": "Density-Dependent Blood Stage Plasmodium falciparum Suppresses Malaria Super-Infection in a Malaria Holoendemic Population",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4269/ajtmh.13-0049"
+    },
+    {
+      "work_id": "W2144832533",
+      "title_clean": "A Chimeric Plasmodium falciparum Merozoite Surface Protein Vaccine Induces High Titers of Parasite Growth Inhibitory Antibodies",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1128/iai.00522-13"
+    },
+    {
+      "work_id": "W2147438700",
+      "title_clean": "Why haven't we made an efficacious vaccine for malaria?",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1038/embor.2013.103"
+    },
+    {
+      "work_id": "W2165281321",
+      "title_clean": "Taking a Bite out of Malaria: Controlled Human Malaria Infection by Needle and Syringe",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4269/ajtmh.2013.12-0715"
+    },
+    {
+      "work_id": "W2167096209",
+      "title_clean": "Networking the host immune response in Plasmodium vivax malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1475-2875-12-69"
+    },
+    {
+      "work_id": "W2169030260",
+      "title_clean": "Phase 1b Randomized Trial and Follow-Up Study in Uganda of the Blood-Stage Malaria Vaccine Candidate BK-SE36",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1371/journal.pone.0064073"
+    },
+    {
+      "work_id": "W2335184819",
+      "title_clean": "Plasmodium vivax malaria vaccines: Why are we where we are?",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4161/hv.26157"
+    },
+    {
+      "work_id": "W2395143373",
+      "title_clean": "Malaria Vaccine Efficacy Varies by Subgroups and Is of Limited Duration",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1056/id201303060000002"
+    },
+    {
+      "work_id": "W2401596395",
+      "title_clean": "Plasmodium berghei ANKA (PbA) Infection of C57BL/6J Mice: A Model of Severe Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-1-62703-481-4_23"
+    },
+    {
+      "work_id": "W4211254623",
+      "title_clean": "Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2012.0,
+      "TI": 2013.0,
+      "doi_clean": "10.4199/c00091ed1v01y201309isp045"
+    },
+    {
+      "work_id": "W1966301749",
+      "title_clean": "Malaria infections: What and how can mice teach us",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.jim.2014.05.001"
+    },
+    {
+      "work_id": "W2014481982",
+      "title_clean": "Signatures of malaria vaccine efficacy in ageing murine immune memory",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1111/pim.12104"
+    },
+    {
+      "work_id": "W2026205293",
+      "title_clean": "Analysis of Plasmodium falciparum erythrocyte membrane protein 1- DBLα domain variants with respect to antigenic variations and docking interaction analysis with glycosaminoglycans",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1186/1475-2875-13-s1-p104"
+    },
+    {
+      "work_id": "W2046969728",
+      "title_clean": "Is the single variant form of Plasmodium vivax Duffy binding protein-II (PvDBP-II) adequate for inclusion in a PvDBP-II-based vaccine?",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1186/1475-2875-13-s1-p95"
+    },
+    {
+      "work_id": "W2056091943",
+      "title_clean": "Antibody Responses to a Novel Plasmodium falciparum Merozoite Surface Protein Vaccine Correlate with Protection against Experimental Malaria Infection in Aotus Monkeys",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1371/journal.pone.0083704"
+    },
+    {
+      "work_id": "W2088317368",
+      "title_clean": "Malaria vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.4161/hv.28482"
+    },
+    {
+      "work_id": "W2099549818",
+      "title_clean": "Low genetic diversity and functional constraint in loci encoding Plasmodium vivax P12 and P38 proteins in the Colombian population",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1186/1475-2875-13-58"
+    },
+    {
+      "work_id": "W2107807966",
+      "title_clean": "A Cd36 polymorphism associated with eight-times increased susceptibility to cerebral malaria in Central Sudan",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.5897/ijmms2013.1007"
+    },
+    {
+      "work_id": "W2110568683",
+      "title_clean": "Vaccines Against Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1093/cid/ciu954"
+    },
+    {
+      "work_id": "W2113630632",
+      "title_clean": "Genetic diversity, haplotypes and allele groups of Duffy binding protein (PkDBPαII) of Plasmodium knowlesi clinical isolates from Peninsular Malaysia",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1186/1756-3305-7-161"
+    },
+    {
+      "work_id": "W2114153571",
+      "title_clean": "Malaria and hypertension. Another co-evolutionary adaptation?",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.3389/fcimb.2014.00121"
+    },
+    {
+      "work_id": "W2142104242",
+      "title_clean": "Plasmodium falciparum merozoite surface protein 2: epitope mapping and fine specificity of human antibody response against non-polymorphic domains",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1186/1475-2875-13-510"
+    },
+    {
+      "work_id": "W2154333078",
+      "title_clean": "Molecular epidemiology of the emerging human malaria parasite \" Plasmodium knowlesi\"",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.4103/2229-5070.129154"
+    },
+    {
+      "work_id": "W2169185843",
+      "title_clean": "Protective Epitopes of the Plasmodium falciparum SERA5 Malaria Vaccine Reside in Intrinsically Unstructured N-Terminal Repetitive Sequences",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1371/journal.pone.0098460"
+    },
+    {
+      "work_id": "W1452079913",
+      "title_clean": "Mouse Models of Uncomplicated and Fatal Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.21769/bioprotoc.1514"
+    },
+    {
+      "work_id": "W1516444524",
+      "title_clean": "P-selectin is a host receptor for Plasmodium MSP7 ligands",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s12936-015-0750-z"
+    },
+    {
+      "work_id": "W1547206921",
+      "title_clean": "Mastering malaria: What helps and what hurts",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1073/pnas.1501786112"
+    },
+    {
+      "work_id": "W1588026033",
+      "title_clean": "Characterization ofPlasmodium falciparumProteome at Asexual Blood Stages for Screening of Effective Vaccine Candidates: An Immunoinformatics Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.4137/iii.s24755"
+    },
+    {
+      "work_id": "W1751770931",
+      "title_clean": "Malaria vaccines: identifying Plasmodium falciparum liver-stage targets",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.3389/fmicb.2015.00965"
+    },
+    {
+      "work_id": "W1770391136",
+      "title_clean": "Whole organism blood stage vaccines against malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.vaccine.2015.09.057"
+    },
+    {
+      "work_id": "W1796116693",
+      "title_clean": "RTS,S: Toward a first landmark on the Malaria Vaccine Technology Roadmap",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.vaccine.2015.09.061"
+    },
+    {
+      "work_id": "W1826669387",
+      "title_clean": "Possible Roles of Amyloids in Malaria Pathophysiology",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.4155/fso.15.43"
+    },
+    {
+      "work_id": "W1892986689",
+      "title_clean": "Novel serologic biomarkers provide accurate estimates of recent Plasmodium falciparum exposure for individuals and communities",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1073/pnas.1501705112"
+    },
+    {
+      "work_id": "W1917261668",
+      "title_clean": "Recent advances in the development of a chemically synthesised anti-malarial vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1517/14712598.2015.1075505"
+    },
+    {
+      "work_id": "W1928982593",
+      "title_clean": "Insights into the Immunological Properties of Intrinsically Disordered Malaria Proteins Using Proteome Scale Predictions",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1371/journal.pone.0141729"
+    },
+    {
+      "work_id": "W1941945633",
+      "title_clean": "Mapping the Binding Site of a Cross-Reactive Plasmodium falciparum PfEMP1 Monoclonal Antibody Inhibitory of ICAM-1 Binding",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.4049/jimmunol.1501404"
+    },
+    {
+      "work_id": "W1979506263",
+      "title_clean": "Time-to-infection by Plasmodium falciparum is largely determined by random factors",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s12916-014-0252-9"
+    },
+    {
+      "work_id": "W2013446196",
+      "title_clean": "In Vivo and In Vitro Characterization of a Plasmodium Liver Stage-Specific Promoter",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1371/journal.pone.0123473"
+    },
+    {
+      "work_id": "W2014627174",
+      "title_clean": "Anti-CD81 but not anti-SR-BI blocks Plasmodium falciparum liver infection in a humanized mouse model",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1093/jac/dkv019"
+    },
+    {
+      "work_id": "W2036215645",
+      "title_clean": "Phase I Clinical Trial of a Recombinant Blood Stage Vaccine Candidate for Plasmodium falciparum Malaria Based on MSP1 and EBA175",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1371/journal.pone.0117820"
+    },
+    {
+      "work_id": "W2044368609",
+      "title_clean": "The stage‐specific in vitro efficacy of a malaria antigen cocktail provides valuable insights into the development of effective multi‐stage vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1002/biot.201500055"
+    },
+    {
+      "work_id": "W2093499100",
+      "title_clean": "Chloroquine neither eliminates liver stage parasites nor delays their development in a murine Chemoprophylaxis Vaccination model",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.3389/fmicb.2015.00283"
+    },
+    {
+      "work_id": "W2110941902",
+      "title_clean": "Blockade of Plasmodium falciparum erythrocyte invasion: New assessment of anti-Plasmodium falciparum reticulocyte-binding protein homolog 5 antibodies",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.3892/etm.2015.2237"
+    },
+    {
+      "work_id": "W2128584537",
+      "title_clean": "The time-course of protection of the RTS,S vaccine against malaria infections and clinical disease",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1186/s12936-015-0969-8"
+    },
+    {
+      "work_id": "W2143778994",
+      "title_clean": "Investigating the Pathogenesis of Severe Malaria: A Multidisciplinary and Cross-Geographical Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.4269/ajtmh.14-0841"
+    },
+    {
+      "work_id": "W2153223219",
+      "title_clean": "Variation in Plasmodium falciparum Erythrocyte Invasion Phenotypes and Merozoite Ligand Gene Expression across Different Populations in Areas of Malaria Endemicity",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1128/iai.03009-14"
+    },
+    {
+      "work_id": "W2178309674",
+      "title_clean": "Micropatterned coculture of primary human hepatocytes and supportive cells for the study of hepatotropic pathogens",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1038/nprot.2015.128"
+    },
+    {
+      "work_id": "W2280201363",
+      "title_clean": "The RTS,S/AS01 vaccine continues to show modest protection against malaria in African infants and children",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1136/ebmed-2015-110231"
+    },
+    {
+      "work_id": "W2286628087",
+      "title_clean": "Computational screening and characterization of putative vaccine candidates ofPlasmodium vivax",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1080/07391102.2015.1090344"
+    },
+    {
+      "work_id": "W2289089553",
+      "title_clean": "IMMUNOGENICITY OF THE MEROZOITE SURFACE PROTEIN-1 (MSP-1) OF HUMAN PLASMODIUM SP.",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.22452/jummec.vol18no2.4"
+    },
+    {
+      "work_id": "W2339553324",
+      "title_clean": "RTS,S/AS01 Malaria Vaccine Trial: Final Results",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1056/nejm-jw.na37762"
+    },
+    {
+      "work_id": "W2399435414",
+      "title_clean": "Plasmodium Sexual Stage Parasites Present Distinct Targets for Malaria Transmission-Blocking Vaccine Design",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.16966/2470-9948.109"
+    },
+    {
+      "work_id": "W2400883173",
+      "title_clean": "Standardization of the antibody-dependent respiratory burst assay with human neutrophils and Plasmodium falciparum malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1038/srep14081"
+    },
+    {
+      "work_id": "W263176134",
+      "title_clean": "PfEMP1 – A Parasite Protein Family of Key Importance in Plasmodium falciparum Malaria Immunity and Pathogenesis",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/bs.apar.2015.02.004"
+    },
+    {
+      "work_id": "W278308212",
+      "title_clean": "Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial.",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.15496/publikation-6508"
+    },
+    {
+      "work_id": "W313107386",
+      "title_clean": "Recent Developments in Malaria Vaccinology",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/bs.apar.2015.03.001"
+    },
+    {
+      "work_id": "W745359893",
+      "title_clean": "Implementation workshop of WHO guidelines on evaluation of malaria vaccines: Current regulatory concepts and issues related to vaccine quality, Pretoria, South Africa 07 Nov 2014",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.vaccine.2015.06.107"
+    },
+    {
+      "work_id": "W907259060",
+      "title_clean": "Malaria vaccine clinical trials: what's on the horizon",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2012.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.coi.2015.06.008"
+    },
+    {
+      "work_id": "W2228521159",
+      "title_clean": "Immunological processes underlying the slow acquisition of humoral immunity to malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1017/s0031182015001705"
+    },
+    {
+      "work_id": "W2254423892",
+      "title_clean": "Immunogenicity of dimorphic and C-terminal fragments of Plasmodium falciparum MSP2 formulated with different adjuvants in mice",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.vaccine.2016.02.013"
+    },
+    {
+      "work_id": "W2259431331",
+      "title_clean": "Major Histocompatibility Complex and Malaria: Focus on Plasmodium vivax Infection",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.3389/fimmu.2016.00013"
+    },
+    {
+      "work_id": "W2264074478",
+      "title_clean": "Progress and prospects for blood-stage malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1586/14760584.2016.1141680"
+    },
+    {
+      "work_id": "W2264716643",
+      "title_clean": "Global selection of Plasmodium falciparum virulence antigen expression by host antibodies",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1038/srep19882"
+    },
+    {
+      "work_id": "W2269831326",
+      "title_clean": "Genetic diversity and natural selection in the rhoptry-associated protein 1 (RAP-1) of recent Plasmodium knowlesi clinical isolates from Malaysia",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1186/s12936-016-1127-7"
+    },
+    {
+      "work_id": "W2270279135",
+      "title_clean": "Expanding the antimalarial toolkit: Targeting host–parasite interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1084/jem.20151677"
+    },
+    {
+      "work_id": "W2271076325",
+      "title_clean": "In silico Identification and Validation of a Linear and Naturally Immunogenic B-Cell Epitope of the Plasmodium vivax Malaria Vaccine Candidate Merozoite Surface Protein-9",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1371/journal.pone.0146951"
+    },
+    {
+      "work_id": "W2272451392",
+      "title_clean": "Comparative sequence analysis of domain I of Plasmodium falciparum apical membrane antigen 1 from Saudi Arabia and worldwide isolates",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.meegid.2016.02.010"
+    },
+    {
+      "work_id": "W2290970389",
+      "title_clean": "Malaria Vaccine Development: Focusing Field Erythrocyte Invasion Studies on Phenotypic Diversity",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.pt.2015.11.009"
+    },
+    {
+      "work_id": "W2292914839",
+      "title_clean": "Mouse-Based Research on Quiescent Primate Malaria Parasites",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.pt.2016.02.006"
+    },
+    {
+      "work_id": "W2295818578",
+      "title_clean": "Preparing for future efficacy trials of severe malaria vaccines",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.vaccine.2016.02.053"
+    },
+    {
+      "work_id": "W2302204082",
+      "title_clean": "Plasmodium falciparum Secretome in Erythrocyte and Beyond",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.3389/fmicb.2016.00194"
+    },
+    {
+      "work_id": "W2323279253",
+      "title_clean": "Rosette Formation Phenomena on Patophysiology of Malaria Falciparum",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.7454/msk.v5i1.5586"
+    },
+    {
+      "work_id": "W2324398276",
+      "title_clean": "Age-dependent carriage of alleles and haplotypes of Plasmodium falciparum sera5, eba-175, and csp in a region of intense malaria transmission in Uganda",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.ijid.2016.02.754"
+    },
+    {
+      "work_id": "W2395785188",
+      "title_clean": "Analysis of the dose-dependent stage-specific in vitro efficacy of a multi-stage malaria vaccine candidate cocktail",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1186/s12936-016-1328-0"
+    },
+    {
+      "work_id": "W2414563893",
+      "title_clean": "Chemically Attenuated Blood-Stage Plasmodium yoelii Parasites Induce Long-Lived and Strain-Transcending Protection",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1128/iai.00157-16"
+    },
+    {
+      "work_id": "W2460575784",
+      "title_clean": "Transmission-blocking activity is determined by transmission-reducing activity and number of control oocysts in Plasmodium falciparum standard membrane-feeding assay",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.vaccine.2016.06.066"
+    },
+    {
+      "work_id": "W2473848783",
+      "title_clean": "Malaria Parasite Survival Depends on Conserved Binding Peptides' Critical Biological Functions",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.21775/cimb.018.057"
+    },
+    {
+      "work_id": "W2476901538",
+      "title_clean": "Parasite and the Circulating Pool- Characterisation of Leukocyte Number and Morphology in Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.7860/jcdr/2016/16425.7887"
+    },
+    {
+      "work_id": "W2507530290",
+      "title_clean": "Characterization of fine specificity of the immune response to a Plasmodium falciparum rhoptry neck protein, PfAARP",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1186/s12936-016-1510-4"
+    },
+    {
+      "work_id": "W2510167559",
+      "title_clean": "Malaria Vaccines in Clinical Development: Introduction and Recombinant/Subunit Approaches",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.3109/9781420060744-73"
+    },
+    {
+      "work_id": "W2515913617",
+      "title_clean": "Characterization of Pv92, a Novel Merozoite Surface Protein of Plasmodium vivax",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.3347/kjp.2016.54.4.385"
+    },
+    {
+      "work_id": "W2518588419",
+      "title_clean": "Functional Antibodies and Protection against Blood-stage Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.pt.2016.07.003"
+    },
+    {
+      "work_id": "W2525193327",
+      "title_clean": "Identification of Plasmodium falciparum reticulocyte binding protein homologue 5-interacting protein, PfRipr, as a highly conserved blood-stage malaria vaccine candidate",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.vaccine.2016.09.028"
+    },
+    {
+      "work_id": "W2528918363",
+      "title_clean": "Production, Quality Control, Stability and Pharmacotoxicity of a Malaria Vaccine Comprising Three Highly Similar PfAMA1 Protein Molecules to Overcome Antigenic Variation",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1371/journal.pone.0164053"
+    },
+    {
+      "work_id": "W2538382920",
+      "title_clean": "Malaria: Biology and Disease",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.cell.2016.07.055"
+    },
+    {
+      "work_id": "W2546525130",
+      "title_clean": "Comparative antibody responses against three antimalarial vaccine candidate antigens from urban and rural exposed individuals in Gabon",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1556/1886.2016.00027"
+    },
+    {
+      "work_id": "W2555609189",
+      "title_clean": "Antibody titres and boosting after natural malaria infection in BK-SE36 vaccine responders during a follow-up study in Uganda",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1038/srep34363"
+    },
+    {
+      "work_id": "W2569539419",
+      "title_clean": "Malaria Vaccine Development: Recent Advances alongside the Barriers",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.4172/2155-9597.1000300"
+    },
+    {
+      "work_id": "W4313356479",
+      "title_clean": "Secreted heat shock protein gp96-Ig vaccine for malaria prophylaxis",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.4049/jimmunol.196.supp.146.10"
+    },
+    {
+      "work_id": "W65209755",
+      "title_clean": "Prospects of Control of Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.3329/bjmm.v2i1.21789"
+    },
+    {
+      "work_id": "W2476097035",
+      "title_clean": "Recent insights into humoral immunity targeting Plasmodium falciparum and Plasmodium vivax malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.ijpara.2016.06.002"
+    },
+    {
+      "work_id": "W2571217953",
+      "title_clean": "Efficacy of Phase 3 Trial of RTS, S/AS01 Malaria Vaccine in infants: a systematic review and meta-analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1080/21645515.2016.1271686"
+    },
+    {
+      "work_id": "W2577089612",
+      "title_clean": "The Power of Malaria Vaccine Trials Using Controlled Human Malaria Infection",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1371/journal.pcbi.1005255"
+    },
+    {
+      "work_id": "W2586477467",
+      "title_clean": "P113 is a merozoite surface protein that binds the N terminus of Plasmodium falciparum RH5",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1038/ncomms14333"
+    },
+    {
+      "work_id": "W2588858177",
+      "title_clean": "Contribution of Plasmodium knowlesi to Multispecies Human Malaria Infections in North Sumatera, Indonesia",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1093/infdis/jix091"
+    },
+    {
+      "work_id": "W2594506333",
+      "title_clean": "A Malaria-Resistant Phenotype with Immunological Correlates in a Tanzanian Birth Cohort Exposed to Intense Malaria Transmission",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.4269/ajtmh.16-0554"
+    },
+    {
+      "work_id": "W2605218043",
+      "title_clean": "Immune Responses in Malaria",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1101/cshperspect.a025577"
+    },
+    {
+      "work_id": "W2607174089",
+      "title_clean": "Validation of the Infectra&amp;lt;sup&amp;gt;®&amp;lt;/sup&amp;gt;-Kit in Malaria Transmission Studies Using &amp;lt;i&amp;gt;Plasmodium Berghei&amp;lt;/i&amp;gt;",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.11648/j.ajlm.20170204.16"
+    },
+    {
+      "work_id": "W2607625532",
+      "title_clean": "Chemical Attenuation in the Development of a Whole-Organism Malaria Vaccine",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1128/iai.00062-17"
+    },
+    {
+      "work_id": "W2610768356",
+      "title_clean": "Optimization of molecular techniques for the identification of small strongyles",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.jevs.2017.03.059"
+    },
+    {
+      "work_id": "W2611503109",
+      "title_clean": "Accelerated and long term stability study of Pfs25-EPA conjugates adjuvanted with Alhydrogel®",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.vaccine.2017.04.067"
+    },
+    {
+      "work_id": "W2619749012",
+      "title_clean": "Alterations in T-helper cell type 1 and blood cell parameters in malaria-infected patients",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.ejbas.2017.05.002"
+    },
+    {
+      "work_id": "W2624476313",
+      "title_clean": "Functional Analysis Reveals Geographical Variation in Inhibitory Immune Responses Against a Polymorphic Malaria Antigen",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1093/infdis/jix280"
+    },
+    {
+      "work_id": "W2625107977",
+      "title_clean": "Characterisation of Plasmodium falciparum populations selected on the human endothelial receptors P-selectin, E-selectin, CD9 and CD151",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1038/s41598-017-04241-3"
+    },
+    {
+      "work_id": "W2655121766",
+      "title_clean": "Immunization with the Malaria Diversity-Covering Blood-Stage Vaccine Candidate Plasmodium falciparum Apical Membrane Antigen 1 DiCo in Complex with Its Natural Ligand PfRon2 Does Not Improve the In Vitro Efficacy",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.3389/fimmu.2017.00743"
+    },
+    {
+      "work_id": "W2752528473",
+      "title_clean": "Protective immunity differs between routes of administration of attenuated malaria parasites independent of parasite liver load",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1995.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1038/s41598-017-10480-1"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1980,
+      "n_articles": 4,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1981,
+      "n_articles": 4,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1982,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 7,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1983,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 1984,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 1985,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 1986,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 1987,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 1988,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 1989,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 1990,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 1991,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 1992,
+      "n_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 19
+    },
+    {
+      "TA": 1993,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 1994,
+      "n_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TA": 1995,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 1996,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 1997,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 1998,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 1999,
+      "n_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TA": 2000,
+      "n_articles": 16,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 16
+    },
+    {
+      "TA": 2001,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2002,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 2003,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2004,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2005,
+      "n_articles": 18,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 18
+    },
+    {
+      "TA": 2006,
+      "n_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TA": 2007,
+      "n_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TA": 2008,
+      "n_articles": 16,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 16
+    },
+    {
+      "TA": 2009,
+      "n_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TA": 2010,
+      "n_articles": 20,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 20
+    },
+    {
+      "TA": 2011,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2012,
+      "n_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TA": 2013,
+      "n_articles": 30,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 30
+    },
+    {
+      "TA": 2014,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2015,
+      "n_articles": 34,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 34
+    },
+    {
+      "TA": 2016,
+      "n_articles": 32,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 32
+    },
+    {
+      "TA": 2017,
+      "n_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 24
+    },
+    {
+      "TA": 2018,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2019,
+      "n_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TA": 2020,
+      "n_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TA": 2021,
+      "n_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TA": 2022,
+      "n_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 24
+    },
+    {
+      "TA": 2023,
+      "n_articles": 21,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 21
+    },
+    {
+      "TA": 2024,
+      "n_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1982.0,
+      "n_integrated_articles": 15,
+      "n_TOAfirst": 8,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 7,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1983.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 1984.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 1985.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 1986.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 1987.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 1988.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 1989.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 1990.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 1992.0,
+      "n_integrated_articles": 19,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 19
+    },
+    {
+      "TI": 1993.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 1994.0,
+      "n_integrated_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TI": 1995.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 1996.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 1997.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 1998.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 1999.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TI": 2000.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 16
+    },
+    {
+      "TI": 2001.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2002.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 18,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 18
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 16
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 23,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 23
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 20,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 20
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 30,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 30
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 34,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 34
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 32,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 32
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 24
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 29
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 24,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 24
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 21,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 21
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    }
+  ]
+}

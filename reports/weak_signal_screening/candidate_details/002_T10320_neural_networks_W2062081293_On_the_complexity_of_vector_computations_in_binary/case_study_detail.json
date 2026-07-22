@@ -1,0 +1,739 @@
+{
+  "work_id": "W2062081293",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "On the complexity of vector computations in binary tree machines",
+  "doi": "10.1016/0020-0190(81)90124-1",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1981.0,
+  "TT": 1992.0,
+  "TI": 1992.0,
+  "anticipation_years": 11.0,
+  "global_topic_id_at_TI": 371.0,
+  "final_global_topic_id": 2363.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 19,
+  "n_articles_at_creation": 9,
+  "n_articles_after_creation": 24,
+  "n_articles_same_final_topic": 26,
+  "n_integration_years_after_creation": 12,
+  "creation_case_counts": {
+    "Tfirst": 7,
+    "TOAfirst": 2
+  },
+  "after_case_counts": {
+    "Tlate": 20,
+    "TODlate": 4
+  },
+  "creation_keywords": [
+    [
+      "neural",
+      7
+    ],
+    [
+      "recognition",
+      5
+    ],
+    [
+      "pattern",
+      3
+    ],
+    [
+      "image",
+      2
+    ],
+    [
+      "complexity",
+      1
+    ],
+    [
+      "vector",
+      1
+    ],
+    [
+      "computations",
+      1
+    ],
+    [
+      "binary",
+      1
+    ],
+    [
+      "tree",
+      1
+    ],
+    [
+      "machines",
+      1
+    ],
+    [
+      "synthesis",
+      1
+    ],
+    [
+      "variable",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "boltzmann",
+      16
+    ],
+    [
+      "restricted",
+      14
+    ],
+    [
+      "machine",
+      9
+    ],
+    [
+      "machines",
+      6
+    ],
+    [
+      "deep",
+      4
+    ],
+    [
+      "mutual",
+      4
+    ],
+    [
+      "information",
+      4
+    ],
+    [
+      "training",
+      3
+    ],
+    [
+      "gaussian",
+      3
+    ],
+    [
+      "neural",
+      3
+    ],
+    [
+      "bernoulli",
+      2
+    ],
+    [
+      "incremental",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "boltzmann",
+      16
+    ],
+    [
+      "restricted",
+      14
+    ],
+    [
+      "neural",
+      10
+    ],
+    [
+      "machine",
+      9
+    ],
+    [
+      "machines",
+      7
+    ],
+    [
+      "recognition",
+      6
+    ],
+    [
+      "information",
+      5
+    ],
+    [
+      "pattern",
+      4
+    ],
+    [
+      "deep",
+      4
+    ],
+    [
+      "mutual",
+      4
+    ],
+    [
+      "image",
+      3
+    ],
+    [
+      "training",
+      3
+    ],
+    [
+      "gaussian",
+      3
+    ],
+    [
+      "vector",
+      2
+    ],
+    [
+      "binary",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.889,
+  "after_keyword_coverage": 0.792,
+  "repeated_title_ratio": 0.061,
+  "artifact_flags": [],
+  "quality_score": 135.3,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2062081293",
+      "title_clean": "On the complexity of vector computations in binary tree machines",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0020-0190(81)90124-1"
+    },
+    {
+      "work_id": "W2040575523",
+      "title_clean": "New neural network for pattern recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1991,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1049/el:19910852"
+    },
+    {
+      "work_id": "W1791685378",
+      "title_clean": "Synthesis of recognition systems with variable structure by three layer neural networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1109/rnns.1992.268520"
+    },
+    {
+      "work_id": "W1977744346",
+      "title_clean": "Pattern recognition using artificial neural networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0098-1354(92)80054-d"
+    },
+    {
+      "work_id": "W1992635551",
+      "title_clean": "Extending information sent to the input of a neural network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1109/icassp.1992.226066"
+    },
+    {
+      "work_id": "W2083380015",
+      "title_clean": "Connectionist learning of belief networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/0004-3702(92)90065-6"
+    },
+    {
+      "work_id": "W2089947474",
+      "title_clean": "A technique for defining the architecture and weights of a neural image classifier",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1109/icassp.1992.226035"
+    },
+    {
+      "work_id": "W2116504732",
+      "title_clean": "Transputer network-based neural computer for pattern recognition",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1109/rnns.1992.268573"
+    },
+    {
+      "work_id": "W2133636178",
+      "title_clean": "An FDO neural network model and its application to image recognition",
+      "taxonomy_case": "Tfirst",
+      "TA": 1992,
+      "TT": 1992.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1109/iccs.1992.255028"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2116825644",
+      "title_clean": "Training restricted Boltzmann machines using approximations to the likelihood gradient",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1995.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1145/1390156.1390290"
+    },
+    {
+      "work_id": "W1964751685",
+      "title_clean": "Learning algorithm in restricted Boltzmann machines using Kullback-Leibler importance estimation procedure",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1587/nolta.2.153"
+    },
+    {
+      "work_id": "W2136936677",
+      "title_clean": "Improved Learning of Gaussian-Bernoulli Restricted Boltzmann Machines",
+      "taxonomy_case": "TODlate",
+      "TA": 2011,
+      "TT": 2009.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-21735-7_2"
+    },
+    {
+      "work_id": "W2055150415",
+      "title_clean": "Restricted Boltzmann machines for pre-training deep Gaussian networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2009.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/ijcnn.2013.6706918"
+    },
+    {
+      "work_id": "W2054912984",
+      "title_clean": "Gaussian-Bernoulli deep Boltzmann machine",
+      "taxonomy_case": "TODlate",
+      "TA": 2013,
+      "TT": 2011.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/ijcnn.2013.6706831"
+    },
+    {
+      "work_id": "W1963812370",
+      "title_clean": "Discriminative restricted Boltzmann machine for invariant pattern recognition with linear transformations",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2011.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.patrec.2014.03.022"
+    },
+    {
+      "work_id": "W2064487597",
+      "title_clean": "Measuring the usefulness of hidden units in Boltzmann machines with mutual information",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2005.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.neunet.2014.09.004"
+    },
+    {
+      "work_id": "W2173456159",
+      "title_clean": "An incremental learning approach for restricted boltzmann machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2005.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/iccais.2015.7338643"
+    },
+    {
+      "work_id": "W2520624146",
+      "title_clean": "Mutual information-based RBM neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.13016/m25v4b"
+    },
+    {
+      "work_id": "W2526882078",
+      "title_clean": "A Structural Learning Method of Restricted Boltzmann Machine by Neuron Generation and Annihilation Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-319-46681-1_45"
+    },
+    {
+      "work_id": "W2529425452",
+      "title_clean": "Training restricted Boltzmann Machine with dynamic learning rate",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/iccse.2016.7581563"
+    },
+    {
+      "work_id": "W4253809711",
+      "title_clean": "Mutual information-based RBM neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 1995.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/icpr.2016.7900005"
+    },
+    {
+      "work_id": "W2588217037",
+      "title_clean": "A new regularized restricted Boltzmann machine based on class preserving",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1998.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.knosys.2017.02.012"
+    },
+    {
+      "work_id": "W2806947805",
+      "title_clean": "Accelerated Learning for Restricted Boltzmann Machine with a Novel Momentum Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2009.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1049/cje.2018.03.013"
+    },
+    {
+      "work_id": "W2905268556",
+      "title_clean": "Investigation of Incremental Learning as Temporal Feature Extraction",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2009.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.procs.2018.11.082"
+    },
+    {
+      "work_id": "W2921258572",
+      "title_clean": "Investigation on the Effect of L1 an L2 Regularization on Image Features Extracted Using Restricted Boltzmann Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2009.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/iccons.2018.8663071"
+    },
+    {
+      "work_id": "W2903891696",
+      "title_clean": "Exploiting Symmetries of Distributions in CNNs and Folded Coding",
+      "taxonomy_case": "TODlate",
+      "TA": 2018,
+      "TT": 2012.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/crv.2018.00017"
+    },
+    {
+      "work_id": "W2907875327",
+      "title_clean": "A New Sparse Restricted Boltzmann Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2012.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1142/s0218001419510042"
+    },
+    {
+      "work_id": "W2922408907",
+      "title_clean": "An Alternative to Restricted-Boltzmann Learning for Binary Latent Variables based on the Criterion of Maximal Mutual Information",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2012.0,
+      "TI": 2019.0,
+      "doi_clean": "10.5220/0007618608650868"
+    },
+    {
+      "work_id": "W2947209861",
+      "title_clean": "Resource-Aware Data Stream Mining Using the Restricted Boltzmann Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2012.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-20915-5_35"
+    },
+    {
+      "work_id": "W2929736276",
+      "title_clean": "Deep Learning and Vector Space Model",
+      "taxonomy_case": "TODlate",
+      "TA": 2019,
+      "TT": 2008.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-030-14771-6_7"
+    },
+    {
+      "work_id": "W3149692010",
+      "title_clean": "Generalization capabilities of translationally equivariant neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.5281/zenodo.4644549"
+    },
+    {
+      "work_id": "W3199235763",
+      "title_clean": "ボルツマンマシンを基盤とした変化検知システムの検証",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.5687/iscie.34.167"
+    },
+    {
+      "work_id": "W4226096684",
+      "title_clean": "A random energy approach to deep learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2012.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1088/1742-5468/ac7794"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1981,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1992,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2008,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2011,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2013,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2015,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2016,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2017,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2019,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2021,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2022,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1992.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    }
+  ]
+}

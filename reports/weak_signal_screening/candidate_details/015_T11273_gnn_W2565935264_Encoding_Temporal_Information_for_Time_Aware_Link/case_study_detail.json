@@ -1,0 +1,2279 @@
+{
+  "work_id": "W2565935264",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Encoding Temporal Information for Time-Aware Link Prediction",
+  "doi": "10.18653/v1/d16-1260",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2016.0,
+  "TT": 2018.0,
+  "TI": 2018.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 233.0,
+  "final_global_topic_id": 417.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 13,
+  "n_articles_after_creation": 202,
+  "n_articles_same_final_topic": 206,
+  "n_integration_years_after_creation": 6,
+  "creation_case_counts": {
+    "Tfirst": 8,
+    "TOAfirst": 5
+  },
+  "after_case_counts": {
+    "Tlate": 173,
+    "Tfirst": 19,
+    "TODlate": 10
+  },
+  "creation_keywords": [
+    [
+      "temporal",
+      7
+    ],
+    [
+      "time",
+      6
+    ],
+    [
+      "knowledge",
+      6
+    ],
+    [
+      "graph",
+      4
+    ],
+    [
+      "information",
+      2
+    ],
+    [
+      "encoding",
+      2
+    ],
+    [
+      "aware",
+      2
+    ],
+    [
+      "probabilistic",
+      2
+    ],
+    [
+      "graphs",
+      2
+    ],
+    [
+      "decision",
+      1
+    ],
+    [
+      "trees",
+      1
+    ],
+    [
+      "answer",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "temporal",
+      205
+    ],
+    [
+      "knowledge",
+      197
+    ],
+    [
+      "graph",
+      173
+    ],
+    [
+      "completion",
+      58
+    ],
+    [
+      "reasoning",
+      57
+    ],
+    [
+      "embedding",
+      53
+    ],
+    [
+      "time",
+      35
+    ],
+    [
+      "graphs",
+      33
+    ],
+    [
+      "aware",
+      23
+    ],
+    [
+      "prediction",
+      22
+    ],
+    [
+      "via",
+      15
+    ],
+    [
+      "multi",
+      14
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "temporal",
+      212
+    ],
+    [
+      "knowledge",
+      203
+    ],
+    [
+      "graph",
+      177
+    ],
+    [
+      "completion",
+      59
+    ],
+    [
+      "reasoning",
+      57
+    ],
+    [
+      "embedding",
+      54
+    ],
+    [
+      "time",
+      41
+    ],
+    [
+      "graphs",
+      35
+    ],
+    [
+      "aware",
+      25
+    ],
+    [
+      "prediction",
+      23
+    ],
+    [
+      "via",
+      15
+    ],
+    [
+      "link",
+      14
+    ],
+    [
+      "multi",
+      14
+    ],
+    [
+      "attention",
+      12
+    ],
+    [
+      "representation",
+      12
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.995,
+  "repeated_title_ratio": 0.005,
+  "artifact_flags": [],
+  "quality_score": 123.7,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2096057872",
+      "title_clean": "Using Decision Trees as the Answer Networks in Temporal Difference-Networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.3233/978-1-58603-891-5-847"
+    },
+    {
+      "work_id": "W2434080373",
+      "title_clean": "Fusing time-dependent web table data",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/2932194.2932197"
+    },
+    {
+      "work_id": "W2526076264",
+      "title_clean": "A Time Machine for Information",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3003665.3003671"
+    },
+    {
+      "work_id": "W2565935264",
+      "title_clean": "Encoding Temporal Information for Time-Aware Link Prediction",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.18653/v1/d16-1260"
+    },
+    {
+      "work_id": "W2767517922",
+      "title_clean": "Scaling Probabilistic Temporal Query Evaluation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3132847.3133038"
+    },
+    {
+      "work_id": "W2780770411",
+      "title_clean": "Rule Based Temporal Inference",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.4230/oasics.iclp.2017.4"
+    },
+    {
+      "work_id": "W2798326216",
+      "title_clean": "Towards Probabilistic Bitemporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3184558.3191637"
+    },
+    {
+      "work_id": "W2798533386",
+      "title_clean": "Identifying Time Intervals for Knowledge Graph Facts",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3184558.3186917"
+    },
+    {
+      "work_id": "W2798864014",
+      "title_clean": "Deriving Validity Time in Knowledge Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3184558.3191639"
+    },
+    {
+      "work_id": "W2889782235",
+      "title_clean": "Learning Sequence Encoders for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.18653/v1/d18-1516"
+    },
+    {
+      "work_id": "W2890410208",
+      "title_clean": "HyTE: Hyperplane-based Temporally aware Knowledge Graph Embedding",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.18653/v1/d18-1225"
+    },
+    {
+      "work_id": "W2891171825",
+      "title_clean": "Towards Encoding Time in Text-Based Entity Embeddings",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-00671-6_4"
+    },
+    {
+      "work_id": "W2896766406",
+      "title_clean": "Eliminating Temporal Conflicts in Uncertain Temporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-02922-7_23"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2919424135",
+      "title_clean": "Evolving Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/infocom.2019.8737547"
+    },
+    {
+      "work_id": "W2984134369",
+      "title_clean": "Context-Aware Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-34223-4_37"
+    },
+    {
+      "work_id": "W3006180822",
+      "title_clean": "Hybrid-TE: Hybrid Translation-Based Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/ictai.2019.00205"
+    },
+    {
+      "work_id": "W2998528434",
+      "title_clean": "Diachronic Embedding for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1609/aaai.v34i04.5815"
+    },
+    {
+      "work_id": "W3000172280",
+      "title_clean": "Timespan-Aware Dynamic Knowledge Graph Embedding by Incorporating Temporal Evolution",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/access.2020.2964028"
+    },
+    {
+      "work_id": "W3084610728",
+      "title_clean": "Dynamic Relation Extraction with A Learnable Temporal Encoding Method",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icbk50248.2020.00042"
+    },
+    {
+      "work_id": "W3093847257",
+      "title_clean": "Towards Temporal Knowledge Graph Embeddings with Arbitrary Time Precision",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3340531.3412028"
+    },
+    {
+      "work_id": "W3096795485",
+      "title_clean": "TKGFrame: A Two-Phase Framework for Temporal-Aware Knowledge Graph Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-60259-8_16"
+    },
+    {
+      "work_id": "W3097986917",
+      "title_clean": "Recurrent Event Network: Autoregressive Structure Inferenceover Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.18653/v1/2020.emnlp-main.541"
+    },
+    {
+      "work_id": "W3099845049",
+      "title_clean": "TeMP: Temporal Message Passing for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.18653/v1/2020.emnlp-main.462"
+    },
+    {
+      "work_id": "W3101611558",
+      "title_clean": "Temporal Knowledge Base Completion: New Algorithms and Evaluation Protocols",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.18653/v1/2020.emnlp-main.305"
+    },
+    {
+      "work_id": "W3106844781",
+      "title_clean": "Temporal Knowledge Graph Completion Based on Time Series Gaussian Embedding",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-62419-4_37"
+    },
+    {
+      "work_id": "W3115318530",
+      "title_clean": "TeRo: A Time-aware Knowledge Graph Embedding via Temporal Rotation",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.18653/v1/2020.coling-main.139"
+    },
+    {
+      "work_id": "W3168861085",
+      "title_clean": "Specific Time Embedding for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/iccicc50026.2020.9450214"
+    },
+    {
+      "work_id": "W3117206239",
+      "title_clean": "Learning Dynamic Embeddings for Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3437963.3441741"
+    },
+    {
+      "work_id": "W3122065261",
+      "title_clean": "AHyTE: An Adaptive Hyperplane-based Method for Time-aware Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1088/1742-6596/1738/1/012031"
+    },
+    {
+      "work_id": "W3128695267",
+      "title_clean": "Multi-hop reasoning over paths in temporal knowledge graphs using reinforcement learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.asoc.2021.107144"
+    },
+    {
+      "work_id": "W3150091618",
+      "title_clean": "Reasoning over temporal knowledge graph with temporal consistency constraints",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.3233/jifs-210064"
+    },
+    {
+      "work_id": "W3150133442",
+      "title_clean": "Spatial-Temporal Attention Network for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-73194-6_15"
+    },
+    {
+      "work_id": "W3152688462",
+      "title_clean": "TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3462961"
+    },
+    {
+      "work_id": "W3156393901",
+      "title_clean": "TPmod: A Tendency-Guided Prediction Model for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3443687"
+    },
+    {
+      "work_id": "W3159839105",
+      "title_clean": "Learning BiLSTM-based Embeddings for Relation Prediction in Temporal Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1088/1742-6596/1871/1/012050"
+    },
+    {
+      "work_id": "W3162044698",
+      "title_clean": "Temporal Link Prediction Via Reinforcement Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/icassp39728.2021.9413413"
+    },
+    {
+      "work_id": "W3164118822",
+      "title_clean": "RETRA: Recurrent Transformers for Learning Temporally Contextualized Knowledge Graph Embeddings",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-77385-4_25"
+    },
+    {
+      "work_id": "W3166480893",
+      "title_clean": "RTFE: A Recursive Temporal Fact Embedding Framework for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.naacl-main.451"
+    },
+    {
+      "work_id": "W3167316272",
+      "title_clean": "Temporal Knowledge Graph Completion using a Linear Temporal Regularizer and Multivector Embeddings",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.naacl-main.202"
+    },
+    {
+      "work_id": "W3169228325",
+      "title_clean": "Learning to Walk across Time for Interpretable Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3447548.3467292"
+    },
+    {
+      "work_id": "W3174368915",
+      "title_clean": "Learning from History: Modeling Temporal Knowledge Graphs with Sequential Copy-Generation Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1609/aaai.v35i5.16604"
+    },
+    {
+      "work_id": "W3175289776",
+      "title_clean": "Leveraging Static Models for Link Prediction in Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ictai52525.2021.00165"
+    },
+    {
+      "work_id": "W3175405178",
+      "title_clean": "ChronoR: Rotation Based Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1609/aaai.v35i7.16802"
+    },
+    {
+      "work_id": "W3182741322",
+      "title_clean": "Temporal Knowledge Graph Reasoning Based on Evolutional Representation Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3462963"
+    },
+    {
+      "work_id": "W3187578449",
+      "title_clean": "Search from History and Reason for Future: Two-stage Reasoning on Temporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.acl-long.365"
+    },
+    {
+      "work_id": "W3196669501",
+      "title_clean": "TimeTraveler: Reinforcement Learning for Temporal Knowledge Graph Forecasting",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.emnlp-main.655"
+    },
+    {
+      "work_id": "W3198473235",
+      "title_clean": "A Framework of Data Fusion Through Spatio-Temporal Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-82136-4_18"
+    },
+    {
+      "work_id": "W3200062304",
+      "title_clean": "Time-Aware Representation Learning of Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ijcnn52387.2021.9533920"
+    },
+    {
+      "work_id": "W3201005883",
+      "title_clean": "Focus on Inherent Attributes for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ijcnn52387.2021.9533516"
+    },
+    {
+      "work_id": "W3203076314",
+      "title_clean": "Learning Description-Based Representations for Temporal Knowledge Graph Reasoning via Attentive CNN",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1088/1742-6596/2025/1/012003"
+    },
+    {
+      "work_id": "W3205027972",
+      "title_clean": "Embedding Symbolic Temporal Knowledge into Deep Sequential Models",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/icra48506.2021.9561952"
+    },
+    {
+      "work_id": "W3208015520",
+      "title_clean": "Time-Aware Graph Embedding: A Temporal Smoothness and Task-Oriented Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3480243"
+    },
+    {
+      "work_id": "W3211214398",
+      "title_clean": "DACHA: A Dual Graph Convolution Based Temporal Knowledge Graph Representation Learning Method Using Historical Relation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3477051"
+    },
+    {
+      "work_id": "W3211666987",
+      "title_clean": "Learning Neural Ordinary Equations for Forecasting Future Links on Temporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.emnlp-main.658"
+    },
+    {
+      "work_id": "W3212526230",
+      "title_clean": "Time-dependent Entity Embedding is not All You Need: A Re-evaluation of Temporal Knowledge Graph Completion Models under a Unified Framework",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.emnlp-main.639"
+    },
+    {
+      "work_id": "W4205508634",
+      "title_clean": "Learning Diachronic Embedding and Time-Encoding Sequences for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2020.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3474198.3478171"
+    },
+    {
+      "work_id": "W3173950477",
+      "title_clean": "Transformer-Style Relational Reasoning with Dynamic Memory Updating for Temporal Network Modeling",
+      "taxonomy_case": "TODlate",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1609/aaai.v35i5.16583"
+    },
+    {
+      "work_id": "W3199561489",
+      "title_clean": "Temporal Knowledge Graph Completion Using Box Embeddings",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1609/aaai.v36i7.20746"
+    },
+    {
+      "work_id": "W4200131106",
+      "title_clean": "Hyperplane-based time-aware knowledge graph embedding for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3233/jifs-211950"
+    },
+    {
+      "work_id": "W4221126228",
+      "title_clean": "EvoKG",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3488560.3498451"
+    },
+    {
+      "work_id": "W4225854430",
+      "title_clean": "Aligning Internal Regularity and External Influence of Multi-granularity for Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-00129-1_10"
+    },
+    {
+      "work_id": "W4226108537",
+      "title_clean": "TRHyTE: Temporal Knowledge Graph Embedding Based on Temporal-Relational Hyperplanes",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-00123-9_10"
+    },
+    {
+      "work_id": "W4226350104",
+      "title_clean": "TLogic: Temporal Logical Rules for Explainable Link Forecasting on Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1609/aaai.v36i4.20330"
+    },
+    {
+      "work_id": "W4282974123",
+      "title_clean": "Temporal knowledge graph representation learning with local and global evolutions",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2022.109234"
+    },
+    {
+      "work_id": "W4285290570",
+      "title_clean": "TempCaps: A Capsule Network-based Embedding Model for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.18653/v1/2022.spnlp-1.3"
+    },
+    {
+      "work_id": "W4285600519",
+      "title_clean": "TiRGN: Time-Guided Recurrent Graph Network with Local-Global Historical Patterns for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.24963/ijcai.2022/299"
+    },
+    {
+      "work_id": "W4285600843",
+      "title_clean": "Modeling Precursors for Temporal Knowledge Graph Reasoning via Auto-encoder Structure",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.24963/ijcai.2022/284"
+    },
+    {
+      "work_id": "W4285818953",
+      "title_clean": "Dynamic Embedding Graph Attention Networks for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-10983-6_55"
+    },
+    {
+      "work_id": "W4292257276",
+      "title_clean": "Human-Centric Machine Learning for Temporal Knowledge Graphs: Towards Understanding the European Alternative Fuels Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/vl/hcc53370.2022.9833109"
+    },
+    {
+      "work_id": "W4306317226",
+      "title_clean": "Along the Time",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3511808.3557233"
+    },
+    {
+      "work_id": "W4309223161",
+      "title_clean": "Sequence Encoder-based Spatiotemporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.13052/jwe1540-9589.2166"
+    },
+    {
+      "work_id": "W4311387087",
+      "title_clean": "ERGCN: Enhanced Relational Graph Convolution Network, an Optimization for Entity Prediction Tasks on Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/fi14120376"
+    },
+    {
+      "work_id": "W4312278436",
+      "title_clean": "Modeling Unseen Entities from a Semantic Evidence View in Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/dsc55868.2022.00052"
+    },
+    {
+      "work_id": "W4312307393",
+      "title_clean": "Temporal Knowledge Graph Reasoning based on Graph Convolution Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icdis55630.2022.00055"
+    },
+    {
+      "work_id": "W4312702703",
+      "title_clean": "Each Snapshot to Each Space: Space Adaptation for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-19433-7_15"
+    },
+    {
+      "work_id": "W4312949985",
+      "title_clean": "Multi-view Based Entity Frequency-Aware Graph Neural Network for Temporal Knowledge Graph Link Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-20309-1_9"
+    },
+    {
+      "work_id": "W4313133026",
+      "title_clean": "Semantic Reasoning Technology on Temporal Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-20309-1_10"
+    },
+    {
+      "work_id": "W4313154059",
+      "title_clean": "Temporal Knowledge Graph Embedding for Link Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-20309-1_1"
+    },
+    {
+      "work_id": "W4317496110",
+      "title_clean": "Modeling Dynamic Entities in Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ccis57298.2022.10016312"
+    },
+    {
+      "work_id": "W4318812263",
+      "title_clean": "Temporal Knowledge Graph Reasoning via Time-Distributed Representation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icdm54844.2022.00038"
+    },
+    {
+      "work_id": "W4318823771",
+      "title_clean": "THOR: Self-Supervised Temporal Knowledge Graph Embedding via Three-Tower Graph Convolutional Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icdm54844.2022.00127"
+    },
+    {
+      "work_id": "W4319309398",
+      "title_clean": "Hierarchy-Aware Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ickg55886.2022.00054"
+    },
+    {
+      "work_id": "W4323520190",
+      "title_clean": "An effective Time-Aware Encoder for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3578741.3578758"
+    },
+    {
+      "work_id": "W4360996029",
+      "title_clean": "A Temporal Knowledge Graph Completion Method with Text Descriptions Enhancement for Bank Compliance Management",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icftic57696.2022.10075264"
+    },
+    {
+      "work_id": "W4361852575",
+      "title_clean": "Multi-timescale History Modeling for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/msn57253.2022.00082"
+    },
+    {
+      "work_id": "W4362564144",
+      "title_clean": "Zero-Shot Entity Representation Learning for Temporal Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icece57408.2022.10088563"
+    },
+    {
+      "work_id": "W4385301333",
+      "title_clean": "Jointly Learning Time-Structure-History Graph Embedding for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00200"
+    },
+    {
+      "work_id": "W4385326814",
+      "title_clean": "Query-Specific Temporal Knowledge Graph Representation Learning Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00190"
+    },
+    {
+      "work_id": "W4385567036",
+      "title_clean": "Search to Pass Messages for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2022.0,
+      "doi_clean": "10.18653/v1/2022.findings-emnlp.458"
+    },
+    {
+      "work_id": "W4213337779",
+      "title_clean": "Geometric Algebra based Embeddings for Static and Temporal Knowledge Graph Completion",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tkde.2022.3151435"
+    },
+    {
+      "work_id": "W4285105337",
+      "title_clean": "STKE: Temporal Knowledge Graph Embedding in the Spherical Coordinate System",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-06767-9_24"
+    },
+    {
+      "work_id": "W4285224608",
+      "title_clean": "RotateQVS: Representing Temporal Information as Rotations in Quaternion Vector Space for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2022.acl-long.402"
+    },
+    {
+      "work_id": "W4293124987",
+      "title_clean": "Learning neighborhood-based embedding sequence for link prediction in temporal knowledge graphs",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/jifs-210943"
+    },
+    {
+      "work_id": "W4312378953",
+      "title_clean": "CRNet: Modeling Concurrent Events over Temporal Knowledge Graph",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-19433-7_30"
+    },
+    {
+      "work_id": "W4312990567",
+      "title_clean": "Learning Temporal and Spatial Embedding for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-20865-2_10"
+    },
+    {
+      "work_id": "W4385573535",
+      "title_clean": "HiSMatch: Historical Structure Matching based Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2022.findings-emnlp.542"
+    },
+    {
+      "work_id": "W4385573865",
+      "title_clean": "MetaTKG: Learning Evolutionary Meta-Knowledge for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2022.emnlp-main.487"
+    },
+    {
+      "work_id": "W4385574119",
+      "title_clean": "An Adaptive Logical Rule Embedding Model for Inductive Reasoning over Temporal Knowledge Graphs",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2022.emnlp-main.493"
+    },
+    {
+      "work_id": "W4310016294",
+      "title_clean": "Temporal knowledge graphs reasoning with iterative guidance by temporal logical rules",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ins.2022.11.096"
+    },
+    {
+      "work_id": "W4312055489",
+      "title_clean": "Temporal knowledge graph embedding via sparse transfer matrix",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ins.2022.12.019"
+    },
+    {
+      "work_id": "W4315928916",
+      "title_clean": "Adaptive pseudo-Siamese policy network for temporal knowledge prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neunet.2023.01.004"
+    },
+    {
+      "work_id": "W4316654926",
+      "title_clean": "Temporal-structural importance weighted graph convolutional network for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.future.2023.01.012"
+    },
+    {
+      "work_id": "W4318192362",
+      "title_clean": "Extrapolation over temporal knowledge graph via hyperbolic embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1049/cit2.12186"
+    },
+    {
+      "work_id": "W4318960923",
+      "title_clean": "PTKE: Translation-based temporal knowledge graph embedding in polar coordinate system",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neucom.2023.01.079"
+    },
+    {
+      "work_id": "W4320008416",
+      "title_clean": "A Survey on Temporal Knowledge Graphs-Extrapolation and Interpolation Tasks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-20738-9_110"
+    },
+    {
+      "work_id": "W4323670020",
+      "title_clean": "Multi-hop temporal knowledge graph reasoning with temporal path rules guidance",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.eswa.2023.119804"
+    },
+    {
+      "work_id": "W4327652238",
+      "title_clean": "Enhance Temporal Knowledge Graph Completion via Time-Aware Attention Graph Convolutional Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-26390-3_8"
+    },
+    {
+      "work_id": "W4361217552",
+      "title_clean": "DuCape: Dual Quaternion and Capsule Network–Based Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3589644"
+    },
+    {
+      "work_id": "W4365794597",
+      "title_clean": "BiQCap: A Biquaternion and Capsule Network-Based Embedding Model for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-30672-3_45"
+    },
+    {
+      "work_id": "W4365802392",
+      "title_clean": "Evolving Temporal Knowledge Graphs by Iterative Spatio-Temporal Walks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-1639-9_42"
+    },
+    {
+      "work_id": "W4365802864",
+      "title_clean": "Time-aware Quaternion Convolutional Network for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-1639-9_25"
+    },
+    {
+      "work_id": "W4366091946",
+      "title_clean": "IMF: Interpretable Multi-Hop Forecasting on Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/e25040666"
+    },
+    {
+      "work_id": "W4366834312",
+      "title_clean": "RoAN: A relation-oriented attention network for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.engappai.2023.106308"
+    },
+    {
+      "work_id": "W4367046730",
+      "title_clean": "Event Prediction using Case-Based Reasoning over Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583201"
+    },
+    {
+      "work_id": "W4367046931",
+      "title_clean": "Mutually-paced Knowledge Distillation for Cross-lingual Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583407"
+    },
+    {
+      "work_id": "W4367046977",
+      "title_clean": "Hierarchical Self-Attention Embedding for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583397"
+    },
+    {
+      "work_id": "W4367047514",
+      "title_clean": "Learning Long- and Short-term Representations for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583242"
+    },
+    {
+      "work_id": "W4367052837",
+      "title_clean": "Householder Transformation-Based Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/electronics12092001"
+    },
+    {
+      "work_id": "W4367146309",
+      "title_clean": "Dynamic knowledge graph completion through time-aware relational message passing",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/csicc58665.2023.10105381"
+    },
+    {
+      "work_id": "W4372260609",
+      "title_clean": "Hierarchical Hypergraph Recurrent Attention Network for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icassp49357.2023.10095378"
+    },
+    {
+      "work_id": "W4377971427",
+      "title_clean": "QDN: A Quadruplet Distributor Network for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tnnls.2023.3274230"
+    },
+    {
+      "work_id": "W4378364360",
+      "title_clean": "T-GAE: A Timespan-aware Graph Attention-based Embedding Model for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.ins.2023.119225"
+    },
+    {
+      "work_id": "W4378419907",
+      "title_clean": "A Novel Explainable Link Forecasting Framework for Temporal Knowledge Graphs Using Time-Relaxed Cyclic and Acyclic Rules",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-33374-3_21"
+    },
+    {
+      "work_id": "W4378650929",
+      "title_clean": "HTSE: hierarchical time-surface model for temporal knowledge graph embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/s11280-023-01170-2"
+    },
+    {
+      "work_id": "W4379034048",
+      "title_clean": "TARGAT: A Time-Aware Relational Graph Attention Model for Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/taslp.2023.3282101"
+    },
+    {
+      "work_id": "W4379931835",
+      "title_clean": "Sub-Entity Embedding for inductive spatio-temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.future.2023.05.030"
+    },
+    {
+      "work_id": "W4380344018",
+      "title_clean": "Hierarchical graph attention network for temporal knowledge graph reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neucom.2023.126390"
+    },
+    {
+      "work_id": "W4382239641",
+      "title_clean": "Logic and Commonsense-Guided Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1609/aaai.v37i4.25579"
+    },
+    {
+      "work_id": "W4382239895",
+      "title_clean": "Temporal Knowledge Graph Reasoning with Historical Contrastive Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1609/aaai.v37i4.25601"
+    },
+    {
+      "work_id": "W4384643637",
+      "title_clean": "Incorporating Structured Sentences with Time-enhanced BERT for Fully-inductive Temporal Relation Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591700"
+    },
+    {
+      "work_id": "W4384648282",
+      "title_clean": "Understand the Dynamic World: An End-to-End Knowledge Informed Framework for Open Domain Entity State Tracking",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591781"
+    },
+    {
+      "work_id": "W4384648591",
+      "title_clean": "StreamE: Learning to Update Representations for Temporal Knowledge Graphs in Streaming Scenarios",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591772"
+    },
+    {
+      "work_id": "W4384659456",
+      "title_clean": "Learn from Relational Correlations and Periodic Events for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591711"
+    },
+    {
+      "work_id": "W4385285758",
+      "title_clean": "RETIA: Relation-Entity Twin-Interact Aggregation for Temporal Knowledge Graph Extrapolation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icde55515.2023.00138"
+    },
+    {
+      "work_id": "W4385392868",
+      "title_clean": "A Time-Aware Graph Attention Network for Temporal Knowledge Graphs Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-4752-2_4"
+    },
+    {
+      "work_id": "W4385430245",
+      "title_clean": "DREAM: Adaptive Reinforcement Learning based on Attention Mechanism for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591671"
+    },
+    {
+      "work_id": "W4385484714",
+      "title_clean": "Combination of Translation and Rotation in Dual Quaternion Space for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ijcnn54540.2023.10191552"
+    },
+    {
+      "work_id": "W4385571206",
+      "title_clean": "Learning Joint Structural and Temporal Contextualized Knowledge Embeddings for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.findings-acl.28"
+    },
+    {
+      "work_id": "W4385572069",
+      "title_clean": "Holistic Prediction on a Time-Evolving Attributed Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.acl-long.765"
+    },
+    {
+      "work_id": "W4385572097",
+      "title_clean": "TeAST: Temporal Knowledge Graph Embedding via Archimedean Spiral Timeline",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.acl-long.862"
+    },
+    {
+      "work_id": "W4385572373",
+      "title_clean": "History repeats: Overcoming catastrophic forgetting for event-centric temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.findings-acl.490"
+    },
+    {
+      "work_id": "W4385768178",
+      "title_clean": "Temporal Knowledge Graph Completion: A Survey",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.24963/ijcai.2023/734"
+    },
+    {
+      "work_id": "W4385768247",
+      "title_clean": "Adaptive Path-Memory Network for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.24963/ijcai.2023/232"
+    },
+    {
+      "work_id": "W4385893172",
+      "title_clean": "Transformer-based Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ccai57533.2023.10201286"
+    },
+    {
+      "work_id": "W4385893887",
+      "title_clean": "TECHS: Temporal Logical Graph Networks for Explainable Extrapolation Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.acl-long.71"
+    },
+    {
+      "work_id": "W4386076974",
+      "title_clean": "Modifier Embedding for Temporal Knowledge Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/jcice59059.2023.00040"
+    },
+    {
+      "work_id": "W4386429923",
+      "title_clean": "An Improvement of Diachronic Embedding for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-5837-5_10"
+    },
+    {
+      "work_id": "W4386554269",
+      "title_clean": "Rule-Enhanced Evolutional Dual Graph Convolutional Network for Temporal Knowledge Graph Link Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-6222-8_6"
+    },
+    {
+      "work_id": "W4386803892",
+      "title_clean": "Comparing Apples and Oranges? On the Evaluation of Methods for Temporal Knowledge Graph Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-43418-1_32"
+    },
+    {
+      "work_id": "W4386859171",
+      "title_clean": "TKGF-NTP: Temporal Knowledge Graph Forecasting via Neural Temporal Point Process",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icws60048.2023.00051"
+    },
+    {
+      "work_id": "W4386932064",
+      "title_clean": "Hierarchical Diachronic Embedding of Knowledge Graph Combined with Fragmentary Information Filtering",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44216-2_36"
+    },
+    {
+      "work_id": "W4386932121",
+      "title_clean": "Sequence-Based Modeling for Temporal Knowledge Graph Link Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44216-2_45"
+    },
+    {
+      "work_id": "W4386932122",
+      "title_clean": "LogE-Net: Logic Evolution Network for Temporal Knowledge Graph Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44216-2_39"
+    },
+    {
+      "work_id": "W4386938055",
+      "title_clean": "LorenTzE: Temporal Knowledge Graph Embedding Based on Lorentz Transformation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44223-0_38"
+    },
+    {
+      "work_id": "W4387259484",
+      "title_clean": "MSEN: A Multi-Scale Evolutionary Network for Modeling the Evolution of Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/fi15100327"
+    },
+    {
+      "work_id": "W4387426938",
+      "title_clean": "A Novel Semantic-Enhanced Time-Aware Model for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44696-2_12"
+    },
+    {
+      "work_id": "W4387957891",
+      "title_clean": "TouriER: Temporal Knowledge Graph Completion by Leveraging Fourier Transforms",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-46781-3_7"
+    },
+    {
+      "work_id": "W4388071373",
+      "title_clean": "Multi-Hop Reasoning of Temporal Knowledge Graph Based on Reinforcement Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/docs60977.2023.10294552"
+    },
+    {
+      "work_id": "W4388348974",
+      "title_clean": "Joint Embedding of Local Structures and Evolutionary Patterns for Temporal Link Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-46664-9_8"
+    },
+    {
+      "work_id": "W4388349108",
+      "title_clean": "TKGAT: Temporal Knowledge Graph Representation Learning Using Attention Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-46664-9_4"
+    },
+    {
+      "work_id": "W4388653259",
+      "title_clean": "Design of a multi-level domain knowledge graph reasoning framework based on temporal data",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1117/12.3008408"
+    },
+    {
+      "work_id": "W4388660501",
+      "title_clean": "TKGR-RHETNE: A New Temporal Knowledge Graph Reasoning Model via Jointly Modeling Relevant Historical Event and Temporal Neighborhood Event Context",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-8073-4_26"
+    },
+    {
+      "work_id": "W4388734258",
+      "title_clean": "Enhanced Temporal Knowledge Graph Completion via Learning High-Order Connectivity and Attribute Information",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/app132212392"
+    },
+    {
+      "work_id": "W4389221719",
+      "title_clean": "Short-Term Sequential Pattern for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/faia230878"
+    },
+    {
+      "work_id": "W4389302147",
+      "title_clean": "Multi-layer Long Short-Term Memory Recursive Perceptual Network for Temporal Knowledge Graph Representation Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/prai59366.2023.10331942"
+    },
+    {
+      "work_id": "W4389518808",
+      "title_clean": "NeuSTIP: A Neuro-Symbolic Model for Link and Time Prediction in Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.emnlp-main.274"
+    },
+    {
+      "work_id": "W4389519294",
+      "title_clean": "Temporal Knowledge Graph Forecasting Without Knowledge Using In-Context Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.emnlp-main.36"
+    },
+    {
+      "work_id": "W4389519542",
+      "title_clean": "Temporal Knowledge Graph Reasoning Based on N-tuple Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.findings-emnlp.77"
+    },
+    {
+      "work_id": "W4389519891",
+      "title_clean": "SiMFy: A Simple Yet Effective Approach for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.findings-emnlp.249"
+    },
+    {
+      "work_id": "W4389520014",
+      "title_clean": "Re-Temp: Relation-Aware Temporal Representation Learning for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.findings-emnlp.20"
+    },
+    {
+      "work_id": "W4389523868",
+      "title_clean": "Temporal Extrapolation and Knowledge Transfer for Lifelong Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.18653/v1/2023.findings-emnlp.448"
+    },
+    {
+      "work_id": "W4390354429",
+      "title_clean": "Time-aware Knowledge Hypergraph Link Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.21655/ijsi.1673-7288.00310"
+    },
+    {
+      "work_id": "W4390355063",
+      "title_clean": "FS-Net: Frequency Statistical Network for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.21655/ijsi.1673-7288.00308"
+    },
+    {
+      "work_id": "W4391528805",
+      "title_clean": "Homogeneous Entity Context Enhanced Representation Network for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icdm58522.2023.00196"
+    },
+    {
+      "work_id": "W4391528862",
+      "title_clean": "IE-Evo: Internal and External Evolution-Enhanced Temporal Knowledge Graph Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icdm58522.2023.00050"
+    },
+    {
+      "work_id": "W4391557947",
+      "title_clean": "Deep Outdated Fact Detection in Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icdmw60847.2023.00184"
+    },
+    {
+      "work_id": "W4392445489",
+      "title_clean": "Temporal Knowledge Graph Reasoning Method Based on Multi-Dimensional Entity Encoding",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3616901.3616952"
+    },
+    {
+      "work_id": "W4387424271",
+      "title_clean": "Reinforcement learning with time intervals for temporal knowledge graph reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.is.2023.102292"
+    },
+    {
+      "work_id": "W4388451578",
+      "title_clean": "Learning to compensate for lack of information: Extracting latent knowledge for effective temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2023.119857"
+    },
+    {
+      "work_id": "W4388755528",
+      "title_clean": "GTRL: An Entity Group-Aware Temporal Knowledge Graph Representation Learning Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tkde.2023.3334165"
+    },
+    {
+      "work_id": "W4389586432",
+      "title_clean": "Multi-hop path reasoning over sparse temporal knowledge graphs based on path completion and reward shaping",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ipm.2023.103605"
+    },
+    {
+      "work_id": "W4390431442",
+      "title_clean": "Wasserstein adversarial learning based temporal knowledge graph embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2023.120061"
+    },
+    {
+      "work_id": "W4390589757",
+      "title_clean": "Time Split Network for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-981-99-9637-7_25"
+    },
+    {
+      "work_id": "W4391057581",
+      "title_clean": "CDRGN-SDE: Cross-Dimensional Recurrent Graph Network with neural Stochastic Differential Equation for temporal knowledge graph embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.eswa.2024.123295"
+    },
+    {
+      "work_id": "W4391326681",
+      "title_clean": "A Simple But Powerful Graph Encoder for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-3-031-47715-7_49"
+    },
+    {
+      "work_id": "W4391351762",
+      "title_clean": "IndRT-GCNets: Knowledge Reasoning with Independent Recurrent Temporal Graph Convolutional Representations",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.32604/cmc.2023.045486"
+    },
+    {
+      "work_id": "W4391425775",
+      "title_clean": "Temporal inductive path neural network for temporal knowledge graph reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.artint.2024.104085"
+    },
+    {
+      "work_id": "W4391719933",
+      "title_clean": "Quadruple mention text-enhanced temporal knowledge graph reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.engappai.2024.108058"
+    },
+    {
+      "work_id": "W4391742592",
+      "title_clean": "CTHTC: A Hybrid Architecture for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/imcom60618.2024.10418441"
+    },
+    {
+      "work_id": "W4391827219",
+      "title_clean": "Temporal Interaction Embedding for Link Prediction in Global News Event Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tcss.2024.3357696"
+    },
+    {
+      "work_id": "W4391883834",
+      "title_clean": "Intricate Spatiotemporal Dependency Learning for Temporal Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3648366"
+    },
+    {
+      "work_id": "W4392053868",
+      "title_clean": "tHR-Net: A Hybrid Reasoning Framework for Temporal Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-3-031-54528-3_13"
+    },
+    {
+      "work_id": "W4392303384",
+      "title_clean": "An Inductive Reasoning Model based on Interpretable Logical Rules over temporal knowledge graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neunet.2024.106219"
+    },
+    {
+      "work_id": "W4392349682",
+      "title_clean": "Complex expressional characterizations learning based on block decomposition for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.knosys.2024.111591"
+    },
+    {
+      "work_id": "W4392505299",
+      "title_clean": "SANe: Space adaptation network for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2024.120430"
+    },
+    {
+      "work_id": "W4392786690",
+      "title_clean": "Bayesian hypernetwork collaborates with time-difference evolutional network for temporal knowledge prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neunet.2024.106146"
+    },
+    {
+      "work_id": "W4392907537",
+      "title_clean": "Spatiotemporal knowledge graph completion via diachronic and transregional word embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2024.120477"
+    },
+    {
+      "work_id": "W4392911065",
+      "title_clean": "DHyper: A Recurrent Dual Hypergraph Neural Network for Event Prediction in Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3653015"
+    },
+    {
+      "work_id": "W4392931611",
+      "title_clean": "Temporal Knowledge Graph Embedding using Householder Transformations",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/icassp48485.2024.10447572"
+    },
+    {
+      "work_id": "W4393156643",
+      "title_clean": "TEILP: Time Prediction over Knowledge Graphs via Logical Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1609/aaai.v38i14.29544"
+    },
+    {
+      "work_id": "W4394725694",
+      "title_clean": "ConvTKG: A query-aware convolutional neural network-based embedding model for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neucom.2024.127680"
+    },
+    {
+      "work_id": "W4394939026",
+      "title_clean": "Temporal Knowledge Graph Reasoning With Dynamic Memory Enhancement",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tkde.2024.3390683"
+    },
+    {
+      "work_id": "W4395016063",
+      "title_clean": "TAMPI: A Time-aware Multi-perspective Interaction Framework for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-981-97-1087-4_7"
+    },
+    {
+      "work_id": "W4395664921",
+      "title_clean": "Revolutionary Strategy for Depicting Knowledge Graphs with Temporal Attributes",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/math12091324"
+    },
+    {
+      "work_id": "W4396609149",
+      "title_clean": "An embedding model for temporal knowledge graphs with long and irregular intervals",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.knosys.2024.111893"
+    },
+    {
+      "work_id": "W4396843701",
+      "title_clean": "Tackling Long-Tail Entities for Temporal Knowledge Graph Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3589335.3651565"
+    },
+    {
+      "work_id": "W4397029721",
+      "title_clean": "Leveraging Pre-trained Language Models for Time Interval Prediction in Text-Enhanced Temporal Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-3-031-60626-7_4"
+    },
+    {
+      "work_id": "W4398765413",
+      "title_clean": "MetaTKG++: Learning evolving factor enhanced meta-knowledge for temporal knowledge graph reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.patcog.2024.110629"
+    },
+    {
+      "work_id": "W4399908810",
+      "title_clean": "TODEAR: Promoting Explainable TKG Reasoning through Temporal Offset Enhanced Dynamic Embedding and Adaptive Reinforcement Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ins.2024.121066"
+    },
+    {
+      "work_id": "W4400020866",
+      "title_clean": "HierarT: Multi-hop temporal knowledge graph forecasting with hierarchical reinforcement learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.knosys.2024.112164"
+    },
+    {
+      "work_id": "W4400381467",
+      "title_clean": "PLEASING: Exploring the historical and potential events for temporal knowledge graph reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neunet.2024.106516"
+    },
+    {
+      "work_id": "W4400579181",
+      "title_clean": "Flow to Candidate: Temporal Knowledge Graph Reasoning With Candidate-Oriented Relational Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tnnls.2024.3406869"
+    },
+    {
+      "work_id": "W4401023927",
+      "title_clean": "Temporal Inductive Logic Reasoning over Hypergraphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.24963/ijcai.2024/400"
+    },
+    {
+      "work_id": "W4401024926",
+      "title_clean": "History Repeats Itself: A Baseline for Temporal Knowledge Graph Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.24963/ijcai.2024/444"
+    },
+    {
+      "work_id": "W4401269321",
+      "title_clean": "TELS: Learning time-evolving information and latent semantics using dual quaternion for temporal knowledge graph completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.knosys.2024.112268"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2020,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 10,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2021,
+      "n_articles": 30,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 9,
+      "n_Tlate": 20
+    },
+    {
+      "TA": 2022,
+      "n_articles": 41,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 9,
+      "n_Tfirst": 0,
+      "n_Tlate": 32
+    },
+    {
+      "TA": 2023,
+      "n_articles": 79,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 79
+    },
+    {
+      "TA": 2024,
+      "n_articles": 38,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 38
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 10,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 9,
+      "n_Tlate": 20
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 32,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 32
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 89,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 10,
+      "n_Tfirst": 0,
+      "n_Tlate": 79
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 38,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 38
+    }
+  ]
+}

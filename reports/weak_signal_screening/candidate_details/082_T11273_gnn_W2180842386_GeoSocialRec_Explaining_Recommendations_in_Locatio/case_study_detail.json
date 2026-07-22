@@ -1,0 +1,2036 @@
+{
+  "work_id": "W2180842386",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "GeoSocialRec: Explaining Recommendations in Location-Based Social Networks",
+  "doi": "10.1007/978-3-642-40683-6_7",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2013.0,
+  "TT": 2016.0,
+  "TI": 2016.0,
+  "anticipation_years": 3.0,
+  "global_topic_id_at_TI": 138.0,
+  "final_global_topic_id": 138.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 7,
+  "n_articles_after_creation": 173,
+  "n_articles_same_final_topic": 179,
+  "n_integration_years_after_creation": 8,
+  "creation_case_counts": {
+    "TOAfirst": 6,
+    "Tfirst": 1
+  },
+  "after_case_counts": {
+    "Tlate": 173
+  },
+  "creation_keywords": [
+    [
+      "recommendations",
+      3
+    ],
+    [
+      "explanations",
+      2
+    ],
+    [
+      "recommender",
+      2
+    ],
+    [
+      "you",
+      2
+    ],
+    [
+      "explain",
+      2
+    ],
+    [
+      "leveraging",
+      1
+    ],
+    [
+      "inference",
+      1
+    ],
+    [
+      "web",
+      1
+    ],
+    [
+      "support",
+      1
+    ],
+    [
+      "intuitive",
+      1
+    ],
+    [
+      "automated",
+      1
+    ],
+    [
+      "career",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "recommendation",
+      106
+    ],
+    [
+      "explainable",
+      97
+    ],
+    [
+      "knowledge",
+      68
+    ],
+    [
+      "graph",
+      50
+    ],
+    [
+      "recommender",
+      26
+    ],
+    [
+      "reasoning",
+      23
+    ],
+    [
+      "aware",
+      22
+    ],
+    [
+      "recommendations",
+      20
+    ],
+    [
+      "graphs",
+      19
+    ],
+    [
+      "explanations",
+      17
+    ],
+    [
+      "path",
+      16
+    ],
+    [
+      "reinforcement",
+      14
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "recommendation",
+      106
+    ],
+    [
+      "explainable",
+      97
+    ],
+    [
+      "knowledge",
+      68
+    ],
+    [
+      "graph",
+      51
+    ],
+    [
+      "recommender",
+      28
+    ],
+    [
+      "recommendations",
+      23
+    ],
+    [
+      "reasoning",
+      23
+    ],
+    [
+      "aware",
+      22
+    ],
+    [
+      "explanations",
+      19
+    ],
+    [
+      "graphs",
+      19
+    ],
+    [
+      "path",
+      16
+    ],
+    [
+      "reinforcement",
+      14
+    ],
+    [
+      "explanation",
+      13
+    ],
+    [
+      "multi",
+      12
+    ],
+    [
+      "attention",
+      11
+    ]
+  ],
+  "creation_keyword_coverage": 0.714,
+  "after_keyword_coverage": 0.954,
+  "repeated_title_ratio": 0.006,
+  "artifact_flags": [
+    "iupac_glossary_or_terminology_artifact"
+  ],
+  "quality_score": 99.7,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W2127804882",
+      "title_clean": "Towards Leveraging Inference Web to Support Intuitive Explanations in Recommender Systems for Automated Career Counseling",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/achi.2008.36"
+    },
+    {
+      "work_id": "W2046281687",
+      "title_clean": "Knowledgeable Explanations for Recommender Systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2010,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/wi-iat.2010.131"
+    },
+    {
+      "work_id": "W1734443212",
+      "title_clean": "Relational Networks of Conditional Preferences",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2012,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-642-31951-8_6"
+    },
+    {
+      "work_id": "W2148855470",
+      "title_clean": "You should read this! let me explain you why",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2012,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1145/2396761.2398559"
+    },
+    {
+      "work_id": "W2180842386",
+      "title_clean": "GeoSocialRec: Explaining Recommendations in Location-Based Social Networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-642-40683-6_7"
+    },
+    {
+      "work_id": "W1613454498",
+      "title_clean": "Using Hierarchical Graph Maps to Explain Collaborative Filtering Recommendations",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2014,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1002/int.21646"
+    },
+    {
+      "work_id": "W2553048745",
+      "title_clean": "Explanation Retrieval in Semantic Networks - Understanding Spreading Activation based Recommendations",
+      "taxonomy_case": "Tfirst",
+      "TA": 2016,
+      "TT": 2016.0,
+      "TI": 2016.0,
+      "doi_clean": "10.5220/0006050502910298"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2583875861",
+      "title_clean": "Social Collaborative Viewpoint Regression with Explainable Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2016.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1145/3018661.3018686"
+    },
+    {
+      "work_id": "W2746910012",
+      "title_clean": "Using Explainability for Constrained Matrix Factorization",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2016.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1145/3109859.3109913"
+    },
+    {
+      "work_id": "W2801992635",
+      "title_clean": "Learning Heterogeneous Knowledge Base Embeddings for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2016.0,
+      "TI": 2018.0,
+      "doi_clean": "10.3390/a11090137"
+    },
+    {
+      "work_id": "W2807267578",
+      "title_clean": "Explainable Matrix Factorization with Constraints on Neighborhood in the Latent Space",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2016.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-93803-5_10"
+    },
+    {
+      "work_id": "W2810409598",
+      "title_clean": "SIGIR 2018 Workshop on ExplainAble Recommendation and Search (EARS 2018)",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2016.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3209978.3210193"
+    },
+    {
+      "work_id": "W2897405591",
+      "title_clean": "A Reinforcement Learning Framework for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2016.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icdm.2018.00074"
+    },
+    {
+      "work_id": "W2897977873",
+      "title_clean": "Enhancing explanations in recommender systems with knowledge graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2016.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.procs.2018.09.020"
+    },
+    {
+      "work_id": "W2906874999",
+      "title_clean": "Towards Interpretation of Recommender Systems with Sorted Explanation Paths",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2016.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icdm.2018.00082"
+    },
+    {
+      "work_id": "W2903340942",
+      "title_clean": "Explainable Recommendation through Attentive Multi-View Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1609/aaai.v33i01.33013622"
+    },
+    {
+      "work_id": "W2912664727",
+      "title_clean": "Jointly Learning Explainable Rules for Recommendation with Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3308558.3313607"
+    },
+    {
+      "work_id": "W2918654591",
+      "title_clean": "Enhancing explainability of social recommendation using 2D graphs and word cloud visualizations",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3308557.3308702"
+    },
+    {
+      "work_id": "W2964131719",
+      "title_clean": "An Interpretable Recommendations Approach Based on User Preferences and Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-26354-6_33"
+    },
+    {
+      "work_id": "W2966349618",
+      "title_clean": "Explainable Reasoning over Knowledge Graphs for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1609/aaai.v33i01.33015329"
+    },
+    {
+      "work_id": "W2967589453",
+      "title_clean": "Mining Semantic Knowledge Graphs to Add Explainability to Black Box Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/access.2019.2934633"
+    },
+    {
+      "work_id": "W2972348437",
+      "title_clean": "DualDiv",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3298689.3347063"
+    },
+    {
+      "work_id": "W2976966303",
+      "title_clean": "Explanation Chains Model Based on the Fine-Grained Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-32236-6_63"
+    },
+    {
+      "work_id": "W2979264657",
+      "title_clean": "RSLIME: An Efficient Feature Importance Analysis Approach for Industrial Recommendation Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/ijcnn.2019.8852034"
+    },
+    {
+      "work_id": "W2980918481",
+      "title_clean": "Explainable Product Search with a Dynamic Relation Embedding Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3361738"
+    },
+    {
+      "work_id": "W2981109095",
+      "title_clean": "How to Make Latent Factors Interpretable by Feeding Factorization Machines with Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-30793-6_3"
+    },
+    {
+      "work_id": "W2985445767",
+      "title_clean": "Semantics-Aware Autoencoder",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/access.2019.2953308"
+    },
+    {
+      "work_id": "W2991786552",
+      "title_clean": "Explaining Content-Based Recommendations with Topic Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/bracis.2019.00143"
+    },
+    {
+      "work_id": "W3007082796",
+      "title_clean": "Explainable Recommendation Using Review Text and a Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/bigdata47090.2019.9005590"
+    },
+    {
+      "work_id": "W3008055133",
+      "title_clean": "Hybrid Deep Embedding for Recommendations with Dynamic Aspect-Level Explanations",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/bigdata47090.2019.9006111"
+    },
+    {
+      "work_id": "W3015889244",
+      "title_clean": "Joint Knowledge Graph and User Preference for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/iccc47050.2019.9064099"
+    },
+    {
+      "work_id": "W3104561502",
+      "title_clean": "Personalised novel and explainable matrix factorisation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.datak.2019.06.003"
+    },
+    {
+      "work_id": "W3171478366",
+      "title_clean": "Integrating knowledge graph into deep neural network-based recommender system",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2016.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/cybconf47073.2019.9436539"
+    },
+    {
+      "work_id": "W2989134067",
+      "title_clean": "Neural Attention Frameworks for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/tkde.2019.2953157"
+    },
+    {
+      "work_id": "W2998409382",
+      "title_clean": "Attention-Guide Walk Model in Heterogeneous Information Network for Multi-Style Recommendation Explanation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1609/aaai.v34i04.6095"
+    },
+    {
+      "work_id": "W3005142675",
+      "title_clean": "Towards explainable personalized recommendations by learning from users’ photos",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.ins.2020.02.018"
+    },
+    {
+      "work_id": "W3008392753",
+      "title_clean": "XTransE: Explainable Knowledge Graph Embedding for Link Prediction with Lifestyles in e-Commerce",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-981-15-3412-6_8"
+    },
+    {
+      "work_id": "W3017094854",
+      "title_clean": "Interpretable Recommendation System Based on Knowledge Map Features",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1088/1757-899x/782/4/042013"
+    },
+    {
+      "work_id": "W3021007057",
+      "title_clean": "A long short-term memory deep learning framework for explainable recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icics49469.2020.239553"
+    },
+    {
+      "work_id": "W3021451616",
+      "title_clean": "An Effective Model-Based Trust Collaborative Filtering for Explainable Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icics49469.2020.239555"
+    },
+    {
+      "work_id": "W3029587262",
+      "title_clean": "Leveraging Demonstrations for Reinforcement Recommendation Reasoning over Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3397271.3401171"
+    },
+    {
+      "work_id": "W3034328025",
+      "title_clean": "Towards Explainable Conversational Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.24963/ijcai.2020/414"
+    },
+    {
+      "work_id": "W3040301022",
+      "title_clean": "HAGERec: Hierarchical Attention Graph Convolutional Network Incorporating Knowledge Graph for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.knosys.2020.106194"
+    },
+    {
+      "work_id": "W3044563856",
+      "title_clean": "Explaining Recommendations in Heterogeneous Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3397271.3401451"
+    },
+    {
+      "work_id": "W3049489989",
+      "title_clean": "A Model-Agnostic Recommendation Explanation System Based on Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-59051-2_10"
+    },
+    {
+      "work_id": "W3087861141",
+      "title_clean": "An Explainable Recommendation Method Based on Multi-timeslice Graph Embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-60029-7_8"
+    },
+    {
+      "work_id": "W3091926999",
+      "title_clean": "MP4Rec: Explainable and Accurate Top-N Recommendations in Heterogeneous Information Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/access.2020.3028587"
+    },
+    {
+      "work_id": "W3094336927",
+      "title_clean": "Explainable Recommender Systems via Resolving Learning Representations",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3340531.3411919"
+    },
+    {
+      "work_id": "W3115356735",
+      "title_clean": "Exploiting Distributional Semantics Models for Natural Language Context-aware Justifications for Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.4000/books.aaccademia.8899"
+    },
+    {
+      "work_id": "W3118167854",
+      "title_clean": "Framework for Evaluation of Explainable Recommender System",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-981-15-8767-2_11"
+    },
+    {
+      "work_id": "W3126277094",
+      "title_clean": "Interpretable Recommender System With Heterogeneous Information: A Geometric Deep Learning Perspective",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.2139/ssrn.3696092"
+    },
+    {
+      "work_id": "W3127787110",
+      "title_clean": "J-Recs: Principled and Scalable Recommendation Justification",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icdm50108.2020.00151"
+    },
+    {
+      "work_id": "W3129055487",
+      "title_clean": "A convolutional neural network-based reviews classification method for explainable recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/snams52053.2020.9336529"
+    },
+    {
+      "work_id": "W3164912236",
+      "title_clean": "Learning user-item paths for explainable recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2016.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.ifacol.2021.04.119"
+    },
+    {
+      "work_id": "W3094449754",
+      "title_clean": "Attentive preference personalized recommendation with sentence-level explanations",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.neucom.2020.10.041"
+    },
+    {
+      "work_id": "W3113595157",
+      "title_clean": "Temporal Meta-path Guided Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3437963.3441762"
+    },
+    {
+      "work_id": "W3134991359",
+      "title_clean": "IR-Rec: An interpretive rules-guided recommendation over knowledge graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.ins.2021.03.004"
+    },
+    {
+      "work_id": "W3135688768",
+      "title_clean": "Explainable recommendation based on knowledge graph and multi-objective optimization",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/s40747-021-00315-y"
+    },
+    {
+      "work_id": "W3137726751",
+      "title_clean": "Recommendation System with Reasoning Path Based on DQN and Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/imcom51814.2021.9377414"
+    },
+    {
+      "work_id": "W3138731621",
+      "title_clean": "TAERT: Triple-Attentional Explainable Recommendation with Temporal Convolutional Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.ins.2021.03.034"
+    },
+    {
+      "work_id": "W3150313907",
+      "title_clean": "RE-KGR: Relation-Enhanced Knowledge Graph Reasoning for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-73200-4_19"
+    },
+    {
+      "work_id": "W3153105399",
+      "title_clean": "Neural Explicit Factor Model Based on Item Features for Recommendation Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/access.2021.3072539"
+    },
+    {
+      "work_id": "W3156083768",
+      "title_clean": "Towards Trustworthiness in the Context of Explainable Search",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3462799"
+    },
+    {
+      "work_id": "W3156113941",
+      "title_clean": "User-Centric Path Reasoning towards Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3404835.3462847"
+    },
+    {
+      "work_id": "W3165266678",
+      "title_clean": "Explainable Attentional Neural Recommendations for Personalized Social Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-77091-4_5"
+    },
+    {
+      "work_id": "W3167653608",
+      "title_clean": "Reinforced KGs reasoning for explainable sequential recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/s11280-021-00902-6"
+    },
+    {
+      "work_id": "W3169528684",
+      "title_clean": "Multi-modal Knowledge-aware Reinforcement Learning Network for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.knosys.2021.107217"
+    },
+    {
+      "work_id": "W3172887316",
+      "title_clean": "Faithfully Explainable Recommendation via Neural Logic Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.18653/v1/2021.naacl-main.245"
+    },
+    {
+      "work_id": "W3175609241",
+      "title_clean": "Explaining Neural Matrix Factorization with Gradient Rollback",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1609/aaai.v35i6.16632"
+    },
+    {
+      "work_id": "W3184299121",
+      "title_clean": "Conceptual Modeling of Explainable Recommender Systems: An Ontological Formalization to Guide Their Design and Development",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1613/jair.1.12789"
+    },
+    {
+      "work_id": "W3185714829",
+      "title_clean": "Path-based reasoning over heterogeneous networks for recommendation via bidirectional modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.neucom.2021.07.038"
+    },
+    {
+      "work_id": "W3208882574",
+      "title_clean": "XPL-CF",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3459637.3482221"
+    },
+    {
+      "work_id": "W3211254010",
+      "title_clean": "NED",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3459637.3482455"
+    },
+    {
+      "work_id": "W4206238931",
+      "title_clean": "An Explainable Educational Resource Recommendation Model Based on Matrix Factorization",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2016.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ic-nidc54101.2021.9660549"
+    },
+    {
+      "work_id": "W3042224785",
+      "title_clean": "Semantic Interpretation of Top-N Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tkde.2020.3010215"
+    },
+    {
+      "work_id": "W3190867660",
+      "title_clean": "Time-aware Path Reasoning on Knowledge Graph for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3531267"
+    },
+    {
+      "work_id": "W3202556542",
+      "title_clean": "Inferring substitutable and complementary products with Knowledge-Aware Path Reasoning based on dynamic policy network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2021.107579"
+    },
+    {
+      "work_id": "W4200080621",
+      "title_clean": "METoNR: A meta explanation triplet oriented news recommendation model",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2021.107922"
+    },
+    {
+      "work_id": "W4200334431",
+      "title_clean": "An explainable recommendation framework based on an improved knowledge graph attention network with massive volumes of side information",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2021.107970"
+    },
+    {
+      "work_id": "W4205287544",
+      "title_clean": "Knowledge Enhanced Graph Neural Networks for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tkde.2022.3142260"
+    },
+    {
+      "work_id": "W4205625177",
+      "title_clean": "Context-Aware Explainable Recommendation Based on Domain Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/bdcc6010011"
+    },
+    {
+      "work_id": "W4212975546",
+      "title_clean": "Reinforcement Learning over Sentiment-Augmented Knowledge Graphs towards Accurate and Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3488560.3498515"
+    },
+    {
+      "work_id": "W4220936163",
+      "title_clean": "Post-hoc recommendation explanations through an efficient exploitation of the DBpedia category hierarchy",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2022.108560"
+    },
+    {
+      "work_id": "W4220939173",
+      "title_clean": "Similarity-Based Explanations meet Matrix Factorization via Structure-Preserving Embeddings",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3490099.3511104"
+    },
+    {
+      "work_id": "W4220975012",
+      "title_clean": "Explicable recommendation based on knowledge graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.eswa.2022.117035"
+    },
+    {
+      "work_id": "W4220976343",
+      "title_clean": "Towards improving user-recommender systems interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/sii52469.2022.9708869"
+    },
+    {
+      "work_id": "W4224308442",
+      "title_clean": "Accurate and Explainable Recommendation via Review Rationalization",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3485447.3512029"
+    },
+    {
+      "work_id": "W4224315096",
+      "title_clean": "Path Language Modeling over Knowledge Graphsfor Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3485447.3511937"
+    },
+    {
+      "work_id": "W4224316956",
+      "title_clean": "Multi-level Recommendation Reasoning over Knowledge Graphs with Reinforcement Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3485447.3512083"
+    },
+    {
+      "work_id": "W4224936585",
+      "title_clean": "Post Processing Recommender Systems with Knowledge Graphs for Recency, Popularity, and Diversity of Explanations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3532041"
+    },
+    {
+      "work_id": "W4225275672",
+      "title_clean": "Expressive Latent Feature Modelling for Explainable Matrix Factorisation-based Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3530299"
+    },
+    {
+      "work_id": "W4225751959",
+      "title_clean": "A Joint Framework for Explainable Recommendation with Knowledge Reasoning and Graph Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-00129-1_30"
+    },
+    {
+      "work_id": "W4226069744",
+      "title_clean": "An Explainable Recommendation Based on Acyclic Paths in an Edge-Colored Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-030-97546-3_4"
+    },
+    {
+      "work_id": "W4229059396",
+      "title_clean": "Shap-enhanced counterfactual explanations for recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477314.3507029"
+    },
+    {
+      "work_id": "W4281942744",
+      "title_clean": "Scratch‐RL: A preference‐driven adversarial reinforcement reasoning framework over knowledge graphs for explainable recommendation of Scratch",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1002/int.22931"
+    },
+    {
+      "work_id": "W4283205429",
+      "title_clean": "Micro-behaviour with Reinforcement Knowledge-aware Reasoning for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.knosys.2022.109300"
+    },
+    {
+      "work_id": "W4283780413",
+      "title_clean": "Entity-Enhanced Graph Convolutional Network for Accurate and Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3503252.3531316"
+    },
+    {
+      "work_id": "W4283821306",
+      "title_clean": "Using Deep Learning for Positive Reviews Prediction in Explainable Recommendation Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icics55353.2022.9811151"
+    },
+    {
+      "work_id": "W4284685156",
+      "title_clean": "Explainable Session-based Recommendation with Meta-path Guided Instances and Self-Attention Mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3477495.3531895"
+    },
+    {
+      "work_id": "W4285090400",
+      "title_clean": "A Systematic Review of Deep Knowledge Graph-Based Recommender Systems, with Focus on Explainable Embeddings",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/data7070094"
+    },
+    {
+      "work_id": "W4285127390",
+      "title_clean": "Harnessing Distributional Semantics to Build Context-Aware Justifications for Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.2139/ssrn.4160310"
+    },
+    {
+      "work_id": "W4285817597",
+      "title_clean": "Multi-attention User Information Based Graph Convolutional Networks for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-10983-6_16"
+    },
+    {
+      "work_id": "W4288470970",
+      "title_clean": "Trustworthy Explainable Recommendation Framework for Relevancy",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.32604/cmc.2022.028046"
+    },
+    {
+      "work_id": "W4289866400",
+      "title_clean": "Tower Bridge Net (TB-Net): Bidirectional Knowledge Graph Aware Embedding Propagation for Explainable Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icde53745.2022.00309"
+    },
+    {
+      "work_id": "W4292323495",
+      "title_clean": "XRecSys: A framework for path reasoning quality in explainable recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.simpa.2022.100404"
+    },
+    {
+      "work_id": "W4296604400",
+      "title_clean": "Hands on Explainable Recommender Systems with Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3523227.3547374"
+    },
+    {
+      "work_id": "W4296604563",
+      "title_clean": "ProtoMF: Prototype-based Matrix Factorization for Effective and Explainable Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3523227.3546756"
+    },
+    {
+      "work_id": "W4307571364",
+      "title_clean": "Self-Supervised Reinforcement Learning with dual-reward for knowledge-aware recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.asoc.2022.109745"
+    },
+    {
+      "work_id": "W4307822754",
+      "title_clean": "A3R: Argumentative explanations for recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/dsaa54385.2022.10032419"
+    },
+    {
+      "work_id": "W4309009572",
+      "title_clean": "Time-Aware Explainable Recommendation via Updating Enabled Online Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/e24111639"
+    },
+    {
+      "work_id": "W4310036696",
+      "title_clean": "Exploiting Dual-Attention Networks for Explainable Recommendation in Heterogeneous Information Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/e24121718"
+    },
+    {
+      "work_id": "W4310855568",
+      "title_clean": "Proximal Policy Optimization for Explainable Recommended Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/docs55193.2022.9967709"
+    },
+    {
+      "work_id": "W4310893543",
+      "title_clean": "Attentive Knowledge-Aware Path Network for Explainable Travel Mashup",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-20891-1_37"
+    },
+    {
+      "work_id": "W4312291337",
+      "title_clean": "NEAR: Non-supervised Explainability Architecture for Accurate Review-Based Collaborative Filtering",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tkde.2022.3226189"
+    },
+    {
+      "work_id": "W4312780785",
+      "title_clean": "Aspect-guided Syntax Graph Learning for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/tkde.2022.3221847"
+    },
+    {
+      "work_id": "W4312847643",
+      "title_clean": "Explainable Recommendation via Personalized Features on Dynamic Preference Interactions",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/access.2022.3219076"
+    },
+    {
+      "work_id": "W4313484857",
+      "title_clean": "Explanation Generated for Sequential Recommendation based on Transformer model",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/scisisis55246.2022.10002066"
+    },
+    {
+      "work_id": "W4315777762",
+      "title_clean": "Research on Explainable Recommendation Model Based on Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icnsc55942.2022.10004187"
+    },
+    {
+      "work_id": "W4318185322",
+      "title_clean": "Explainable Recommendation Using Knowledge Graphs and Random Walks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/bigdata55660.2022.10021120"
+    },
+    {
+      "work_id": "W4323520326",
+      "title_clean": "Bidirectional Knowledge-Aware Attention Network over Knowledge Graph for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3578741.3578776"
+    },
+    {
+      "work_id": "W4385300756",
+      "title_clean": "Reinforcement Learning-Based Explainable Recommendation over Knowledge Graphs with Negative Sampling",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2016.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00282"
+    },
+    {
+      "work_id": "W4206304212",
+      "title_clean": "Local Model-Agnostic Explanations for Black-box Recommender Systems Using Interaction Graphs and Link Prediction Techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.9781/ijimai.2021.12.001"
+    },
+    {
+      "work_id": "W4220770035",
+      "title_clean": "KR-GCN: Knowledge-Aware Reasoning with Graph Convolution Network for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3511019"
+    },
+    {
+      "work_id": "W4307288541",
+      "title_clean": "ExpGCN: Review-aware Graph Convolution Network for explainable recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.neunet.2022.10.014"
+    },
+    {
+      "work_id": "W4309765757",
+      "title_clean": "Reinforcement recommendation reasoning through knowledge graphs for explanation path quality",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.knosys.2022.110098"
+    },
+    {
+      "work_id": "W4315488047",
+      "title_clean": "Scalable and explainable visually-aware recommender systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.knosys.2023.110258"
+    },
+    {
+      "work_id": "W4317038457",
+      "title_clean": "Reinforcement Learning Based Path Exploration for Sequential Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tkde.2023.3237741"
+    },
+    {
+      "work_id": "W4317502663",
+      "title_clean": "Topic-aware Intention Network for Explainable Recommendation with Knowledge Enhancement",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3579993"
+    },
+    {
+      "work_id": "W4318473325",
+      "title_clean": "Explainable Recommendation Based on Weighted Knowledge Graphs and Graph Convolutional Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1142/s0219649222500988"
+    },
+    {
+      "work_id": "W4320017472",
+      "title_clean": "Neighborhood Constraints Based Bayesian Personalized Ranking for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-25201-3_12"
+    },
+    {
+      "work_id": "W4321485412",
+      "title_clean": "Cognition-aware Knowledge Graph Reasoning for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539597.3570391"
+    },
+    {
+      "work_id": "W4327498249",
+      "title_clean": "Knowledge is Power, Understanding is Impact: Utility and Beyond Goals, Explanation Quality, and Fairness in Path Reasoning Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-28241-6_1"
+    },
+    {
+      "work_id": "W4360612299",
+      "title_clean": "Personalized Prompt Learning for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3580488"
+    },
+    {
+      "work_id": "W4361763909",
+      "title_clean": "Knowledge Embeddings for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-28387-1_11"
+    },
+    {
+      "work_id": "W4367047369",
+      "title_clean": "Recommendation with Causality enhanced Natural Language Explanations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583260"
+    },
+    {
+      "work_id": "W4372338207",
+      "title_clean": "Towards Explainable Recommendation Via Bert-Guided Explanation Generator",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icassp49357.2023.10096389"
+    },
+    {
+      "work_id": "W4378192816",
+      "title_clean": "A graph-based approach for minimising the knowledge requirement of explainable recommender systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/s10115-023-01903-9"
+    },
+    {
+      "work_id": "W4379745655",
+      "title_clean": "Automatic Extraction of Effective Relations in Knowledge Graph for a Recommendation Explanation System",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3555776.3577732"
+    },
+    {
+      "work_id": "W4380353746",
+      "title_clean": "Bayesian Knowledge-driven Critiquing with Indirect Evidence",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591954"
+    },
+    {
+      "work_id": "W4381125108",
+      "title_clean": "A Reusable Model-agnostic Framework for Faithfully Explainable Recommendation and System Scrutability",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3605357"
+    },
+    {
+      "work_id": "W4381163655",
+      "title_clean": "A Knowledge Graph-Based Many-Objective Model for Explainable Social Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tcss.2023.3283574"
+    },
+    {
+      "work_id": "W4383604692",
+      "title_clean": "Knowledge Graph Self-Supervised Rationalization for Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3580305.3599400"
+    },
+    {
+      "work_id": "W4384641488",
+      "title_clean": "RCENR: A Reinforced and Contrastive Heterogeneous Network Reasoning Model for Explainable News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591753"
+    },
+    {
+      "work_id": "W4384649090",
+      "title_clean": "Topic-enhanced Graph Neural Networks for Extraction-based Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591776"
+    },
+    {
+      "work_id": "W4384773367",
+      "title_clean": "Personalized Showcases: Generating Multi-Modal Explanations for Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3592036"
+    },
+    {
+      "work_id": "W4384788259",
+      "title_clean": "Recommendations Based on Reinforcement Learning and Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-36819-6_28"
+    },
+    {
+      "work_id": "W4385283760",
+      "title_clean": "A Generic Reinforced Explainable Framework with Knowledge Graph for Session-based Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icde55515.2023.00101"
+    },
+    {
+      "work_id": "W4385383266",
+      "title_clean": "KGTN: Knowledge Graph Transformer Network for explainable multi-category item recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.knosys.2023.110854"
+    },
+    {
+      "work_id": "W4385488704",
+      "title_clean": "Recommendation with Dynamic Natural Language Explanations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ijcnn54540.2023.10191725"
+    },
+    {
+      "work_id": "W4385654470",
+      "title_clean": "Reinforcement Learning-Based Recommendation with User Reviews on Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-40289-0_12"
+    },
+    {
+      "work_id": "W4385654639",
+      "title_clean": "Explainable Multi-type Item Recommendation System Based on Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-40289-0_1"
+    },
+    {
+      "work_id": "W4386051236",
+      "title_clean": "Knowledge Graphs for Explaination of Black-Box Recommender System",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.2174/9789815079210123010015"
+    },
+    {
+      "work_id": "W4386069798",
+      "title_clean": "Explainable B2B Recommender System for Potential Customer Prediction Using KGAT",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/electronics12173536"
+    },
+    {
+      "work_id": "W4386728841",
+      "title_clean": "Towards Self-Explaining Sequence-Aware Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3604915.3608847"
+    },
+    {
+      "work_id": "W4386729533",
+      "title_clean": "Explainable Graph Neural Network Recommenders; Challenges and Opportunities",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3604915.3608875"
+    },
+    {
+      "work_id": "W4386928348",
+      "title_clean": "Memory Network-Based Interpreter of User Preferences in Content-Aware Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3625239"
+    },
+    {
+      "work_id": "W4387130589",
+      "title_clean": "Explainable Meta-Path Based Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3625828"
+    },
+    {
+      "work_id": "W4387460496",
+      "title_clean": "MHANER: A Multi-source Heterogeneous Graph Attention Network for Explainable Recommendation in Online Games",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3626243"
+    },
+    {
+      "work_id": "W4387531456",
+      "title_clean": "Language Models Explain Recommendations Based on Meta-Information",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-44865-2_24"
+    },
+    {
+      "work_id": "W4387540420",
+      "title_clean": "CETD: Counterfactual Explanations by Considering Temporal Dependencies in Sequential Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3390/app132011176"
+    },
+    {
+      "work_id": "W4387850798",
+      "title_clean": "Counterfactual Explanations for Sequential Recommendation with Temporal Dependencies",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-7254-8_41"
+    },
+    {
+      "work_id": "W4387932387",
+      "title_clean": "Joint Representation of Entities and Relations via Graph Attention Networks for Explainable Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.13052/jwe1540-9589.2243"
+    },
+    {
+      "work_id": "W4388210299",
+      "title_clean": "Triple Dual Learning for Opinion-based Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3631521"
+    },
+    {
+      "work_id": "W4389282348",
+      "title_clean": "Leveraging Large Language Models for Goal-driven Interactive Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3623809.3623965"
+    },
+    {
+      "work_id": "W4390993813",
+      "title_clean": "Recommendation System Based on Temporal Knowledge Graph Path Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3630138.3630436"
+    },
+    {
+      "work_id": "W4391306387",
+      "title_clean": "Combining Embedding-Based and Semantic-Based Models for Post-Hoc Explanations in Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/smc53992.2023.10394410"
+    },
+    {
+      "work_id": "W4392254165",
+      "title_clean": "Interpretable Recommendation Based on Review Aspect-Level Preferences",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2016.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3639479.3639501"
+    },
+    {
+      "work_id": "W4378696932",
+      "title_clean": "Routing User-Interest Markov Tree for Scalable Personalized Knowledge-Aware Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tnnls.2023.3276395"
+    },
+    {
+      "work_id": "W4385194705",
+      "title_clean": "Query-aware Explainable Product Search with Reinforcement Knowledge Graph Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tkde.2023.3297331"
+    },
+    {
+      "work_id": "W4391808710",
+      "title_clean": "Hybrid Prompt Recommendation Explanation Generation combined with Graph Encoder",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/s11063-024-11446-x"
+    },
+    {
+      "work_id": "W4392963650",
+      "title_clean": "Hypergraphs with Attention on Reviews for Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-3-031-56027-9_14"
+    },
+    {
+      "work_id": "W4393100763",
+      "title_clean": "Explainable Recommender Systems with Knowledge Graphs and Language Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-3-031-56069-9_46"
+    },
+    {
+      "work_id": "W4393259121",
+      "title_clean": "Max Explainability Score–A quantitative metric for explainability evaluation in knowledge graph-based recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.compeleceng.2024.109190"
+    },
+    {
+      "work_id": "W4396669082",
+      "title_clean": "DIRECT: Dual Interpretable Recommendation with Multi-aspect Word Attribution",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3663483"
+    },
+    {
+      "work_id": "W4396844271",
+      "title_clean": "Counterfactual Explanations for Visual Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3589335.3651484"
+    },
+    {
+      "work_id": "W4399021912",
+      "title_clean": "Improving Faithfulness and Factuality with Contrastive Learning in Explainable Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3653984"
+    },
+    {
+      "work_id": "W4399426824",
+      "title_clean": "Knowledge-Enriched Graph Convolution Network for Hybrid Explainable Recommendation from Review Texts and Reasoning Path",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/icict60155.2024.10544384"
+    },
+    {
+      "work_id": "W4400057010",
+      "title_clean": "Explicable recommendation model based on a time‐assisted knowledge graph and many‐objective optimization algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1002/cpe.8210"
+    },
+    {
+      "work_id": "W4400919817",
+      "title_clean": "Topic-Centric Explanations for News Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3680295"
+    },
+    {
+      "work_id": "W4401052246",
+      "title_clean": "A counterfactual explanation method based on modified group influence function for recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2016.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/s40747-024-01547-4"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2008,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2010,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2012,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2013,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2018,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2019,
+      "n_articles": 18,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 18
+    },
+    {
+      "TA": 2020,
+      "n_articles": 21,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 21
+    },
+    {
+      "TA": 2021,
+      "n_articles": 20,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 20
+    },
+    {
+      "TA": 2022,
+      "n_articles": 47,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 47
+    },
+    {
+      "TA": 2023,
+      "n_articles": 46,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 46
+    },
+    {
+      "TA": 2024,
+      "n_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 5,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 18,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 18
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 21,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 21
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 20,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 20
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 47,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 47
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 46,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 46
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    }
+  ]
+}

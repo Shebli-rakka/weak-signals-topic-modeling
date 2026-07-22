@@ -1,0 +1,792 @@
+{
+  "work_id": "W70449568",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "The ECOS Framework and the ECO Learning Method for Evolving Connectionist Systems",
+  "doi": "10.20965/jaciii.1998.p0195",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1998.0,
+  "TT": 2003.0,
+  "TI": 2003.0,
+  "anticipation_years": 5.0,
+  "global_topic_id_at_TI": 552.0,
+  "final_global_topic_id": 627.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 12,
+  "n_articles_at_creation": 17,
+  "n_articles_after_creation": 17,
+  "n_articles_same_final_topic": 33,
+  "n_integration_years_after_creation": 12,
+  "creation_case_counts": {
+    "Tfirst": 9,
+    "TOAfirst": 8
+  },
+  "after_case_counts": {
+    "Tlate": 17
+  },
+  "creation_keywords": [
+    [
+      "evolving",
+      15
+    ],
+    [
+      "connectionist",
+      14
+    ],
+    [
+      "evolutionary",
+      3
+    ],
+    [
+      "adaptive",
+      3
+    ],
+    [
+      "knowledge",
+      3
+    ],
+    [
+      "ecos",
+      2
+    ],
+    [
+      "hybrid",
+      2
+    ],
+    [
+      "image",
+      2
+    ],
+    [
+      "recognition",
+      2
+    ],
+    [
+      "line",
+      2
+    ],
+    [
+      "discovery",
+      2
+    ],
+    [
+      "tampopo",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "evolving",
+      11
+    ],
+    [
+      "connectionist",
+      11
+    ],
+    [
+      "adaptive",
+      3
+    ],
+    [
+      "discovery",
+      3
+    ],
+    [
+      "neural",
+      3
+    ],
+    [
+      "knowledge",
+      2
+    ],
+    [
+      "tools",
+      2
+    ],
+    [
+      "evolutionary",
+      2
+    ],
+    [
+      "parameter",
+      2
+    ],
+    [
+      "optimisation",
+      2
+    ],
+    [
+      "line",
+      2
+    ],
+    [
+      "interaction",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "evolving",
+      26
+    ],
+    [
+      "connectionist",
+      25
+    ],
+    [
+      "adaptive",
+      6
+    ],
+    [
+      "evolutionary",
+      5
+    ],
+    [
+      "knowledge",
+      5
+    ],
+    [
+      "discovery",
+      5
+    ],
+    [
+      "line",
+      4
+    ],
+    [
+      "neural",
+      4
+    ],
+    [
+      "ecos",
+      3
+    ],
+    [
+      "hybrid",
+      3
+    ],
+    [
+      "image",
+      3
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "optimisation",
+      3
+    ],
+    [
+      "tools",
+      3
+    ],
+    [
+      "framework",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.941,
+  "after_keyword_coverage": 0.824,
+  "repeated_title_ratio": 0.059,
+  "artifact_flags": [],
+  "quality_score": 121.9,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W80774095",
+      "title_clean": "TAMPOPO: An Evolutionary Learning Machine Based on the Principle of Realtime Minimum Skyline Detection",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/b978-0-12-037105-1.50011-7"
+    },
+    {
+      "work_id": "W70449568",
+      "title_clean": "The ECOS Framework and the ECO Learning Method for Evolving Connectionist Systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.20965/jaciii.1998.p0195"
+    },
+    {
+      "work_id": "W1590519848",
+      "title_clean": "Adaptive, Evolving, Hybrid Connectionist Systems for Image Pattern Recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-7908-1858-1_13"
+    },
+    {
+      "work_id": "W177933433",
+      "title_clean": "The Application of Hybrid Evolving Connectionist Systems to Image Classification",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.20965/jaciii.2000.p0057"
+    },
+    {
+      "work_id": "W195534680",
+      "title_clean": "ECOS — Evolving Connectionist Systems — a New/Old Paradigm for On-line Learning and Knowledge Engineering",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-7908-1856-7_1"
+    },
+    {
+      "work_id": "W2462270045",
+      "title_clean": "Brain-like Functions in Evolving Connectionist Systems for On-line, Knowledge-Based Learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2001,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1142/9789812810304_0005"
+    },
+    {
+      "work_id": "W1917891741",
+      "title_clean": "Representing a generalizations distribution table by connectionist networks for evolutionary rule discovery",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/afss.1996.583626"
+    },
+    {
+      "work_id": "W2096815454",
+      "title_clean": "Ensembles of EFuNNs: an architecture for a multimodule classifier",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/fuzz.2001.1008964"
+    },
+    {
+      "work_id": "W1004567858",
+      "title_clean": "Evolving Processes and Evolving Connectionist Systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-1-4471-3740-5_1"
+    },
+    {
+      "work_id": "W104394101",
+      "title_clean": "Evolving Connectionist-based Decision Support Systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-37008-6_3"
+    },
+    {
+      "work_id": "W1580810813",
+      "title_clean": "Evolving Connectionist Systems for Supervised Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-1-4471-3740-5_3"
+    },
+    {
+      "work_id": "W2095885318",
+      "title_clean": "Evolving connectionist systems: A theory and a case study on adaptive speech recognition",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1999.836007"
+    },
+    {
+      "work_id": "W2150197630",
+      "title_clean": "Evolutionary optimisation of evolving connectionist systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/cec.2002.1006995"
+    },
+    {
+      "work_id": "W2163175363",
+      "title_clean": "Evolving connectionist systems for adaptive learning and knowledge discovery: Methods, tools, applications",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/is.2002.1044223"
+    },
+    {
+      "work_id": "W2167131935",
+      "title_clean": "An investigation of the properties of evolving fuzzy neural networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/iconip.1999.843989"
+    },
+    {
+      "work_id": "W2493364698",
+      "title_clean": "Evolving Connectionist Systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-1-4471-3740-5"
+    },
+    {
+      "work_id": "W4252429523",
+      "title_clean": "Evolving Connectionist Systems for Unsupervised Learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-1-4471-3740-5_2"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W1487018788",
+      "title_clean": "Evolving connectionist systems for adaptive learning and knowledge discovery: methods, tools, applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/iconip.2002.1198126"
+    },
+    {
+      "work_id": "W2134105639",
+      "title_clean": "Evolutionary computation for dynamic parameter optimisation of connectionist systems for on-line prediction of time series with changing dynamics",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/ijcnn.2003.1223386"
+    },
+    {
+      "work_id": "W2146234362",
+      "title_clean": "EVALUATION OF SELECTING INTERVAL VALUES OF INPUT VARIABLES IN CONNECTIONIST NETWORKS",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1142/s146902680400129x"
+    },
+    {
+      "work_id": "W1504819784",
+      "title_clean": "Discovering Rules of Adaptation and Interaction: From Molecules and Gene Interaction to Brain Functions",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2003.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/ichis.2004.38"
+    },
+    {
+      "work_id": "W2133483626",
+      "title_clean": "Incremental learning in autonomous systems: evolving connectionist systems for on-line image and speech recognition",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/arso.2005.1511636"
+    },
+    {
+      "work_id": "W2146395180",
+      "title_clean": "Nominal-scale Evolving Connectionist Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.246974"
+    },
+    {
+      "work_id": "W2152874107",
+      "title_clean": "Evolving Connectionist and Hybrid Systems: Methods, Tools, Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/his.2007.74"
+    },
+    {
+      "work_id": "W4252161020",
+      "title_clean": "Adaptive modeling and discovery in bioinformatics: The evolving connectionist approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1002/int.20282"
+    },
+    {
+      "work_id": "W2304531936",
+      "title_clean": "A Decade of Kasabov's Evolving Connectionist Systems: A Review",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/tsmcc.2008.2012254"
+    },
+    {
+      "work_id": "W2027044662",
+      "title_clean": "Evolving connectionist systems for adaptive learning and knowledge discovery: Trends and directions",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2004.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.knosys.2014.12.032"
+    },
+    {
+      "work_id": "W2554232006",
+      "title_clean": "Sleep learning and Max-Min aggregation of Evolving Connectionist Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2004.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/ijcnn.2016.7727764"
+    },
+    {
+      "work_id": "W2884842191",
+      "title_clean": "Differed Restructuring of Neural Connectome Using Evolutionary Neurodynamic Algorithm for Improved M2M Online Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2004.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.procs.2018.07.037"
+    },
+    {
+      "work_id": "W2889373941",
+      "title_clean": "Artificial Neural Networks. Evolving Connectionist Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2004.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-662-57715-8_2"
+    },
+    {
+      "work_id": "W2909021626",
+      "title_clean": "System Evolution Analytics: Deep Evolution and Change Learning of Inter-Connected Entities",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2004.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/smc.2018.00657"
+    },
+    {
+      "work_id": "W3081015489",
+      "title_clean": "Evolving Recurrent Neural Networks for Pattern Classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2004.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-55180-3_29"
+    },
+    {
+      "work_id": "W4285805420",
+      "title_clean": "On stochastic evolving algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2004.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3520304.3528780"
+    },
+    {
+      "work_id": "W4385484672",
+      "title_clean": "Automatic Parameter Optimisation Framework for ECoS-based Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2004.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ijcnn54540.2023.10191789"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1993,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1998,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2000,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2001,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2002,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 9,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2004,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2005,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2006,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2007,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2008,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2009,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2020,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2022,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2023,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 16,
+      "n_TOAfirst": 7,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 9,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

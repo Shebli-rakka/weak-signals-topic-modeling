@@ -1,0 +1,848 @@
+{
+  "work_id": "W1964626535",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "How connectionist models learn: The course of learning in connectionist networks",
+  "doi": "10.1017/s0140525x00079851",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1990.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 0.0,
+  "final_global_topic_id": 206.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 8,
+  "best_toalate_votes": 2,
+  "n_high_agreement_settings": 20,
+  "n_articles_at_creation": 6,
+  "n_articles_after_creation": 40,
+  "n_articles_same_final_topic": 41,
+  "n_integration_years_after_creation": 11,
+  "creation_case_counts": {
+    "TOAfirst": 4,
+    "Tfirst": 2
+  },
+  "after_case_counts": {
+    "Tlate": 27,
+    "Tfirst": 10,
+    "TODlate": 3
+  },
+  "creation_keywords": [
+    [
+      "connectionist",
+      3
+    ],
+    [
+      "all",
+      1
+    ],
+    [
+      "our",
+      1
+    ],
+    [
+      "children",
+      1
+    ],
+    [
+      "computations",
+      1
+    ],
+    [
+      "massively",
+      1
+    ],
+    [
+      "parallel",
+      1
+    ],
+    [
+      "boltzmann",
+      1
+    ],
+    [
+      "machine",
+      1
+    ],
+    [
+      "review",
+      1
+    ],
+    [
+      "how",
+      1
+    ],
+    [
+      "learn",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "knowledge",
+      24
+    ],
+    [
+      "reasoning",
+      20
+    ],
+    [
+      "memory",
+      12
+    ],
+    [
+      "graph",
+      9
+    ],
+    [
+      "graphs",
+      6
+    ],
+    [
+      "neural",
+      4
+    ],
+    [
+      "representation",
+      3
+    ],
+    [
+      "distributed",
+      3
+    ],
+    [
+      "large",
+      3
+    ],
+    [
+      "scale",
+      3
+    ],
+    [
+      "survey",
+      3
+    ],
+    [
+      "temporal",
+      3
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "knowledge",
+      24
+    ],
+    [
+      "reasoning",
+      20
+    ],
+    [
+      "memory",
+      12
+    ],
+    [
+      "graph",
+      9
+    ],
+    [
+      "graphs",
+      6
+    ],
+    [
+      "neural",
+      5
+    ],
+    [
+      "review",
+      4
+    ],
+    [
+      "connectionist",
+      3
+    ],
+    [
+      "representation",
+      3
+    ],
+    [
+      "distributed",
+      3
+    ],
+    [
+      "large",
+      3
+    ],
+    [
+      "scale",
+      3
+    ],
+    [
+      "survey",
+      3
+    ],
+    [
+      "temporal",
+      3
+    ],
+    [
+      "over",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.667,
+  "after_keyword_coverage": 0.8,
+  "repeated_title_ratio": 0.022,
+  "artifact_flags": [],
+  "quality_score": 131.0,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W1566287475",
+      "title_clean": "All our children learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1982,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0272-7757(82)90042-5"
+    },
+    {
+      "work_id": "W1992552645",
+      "title_clean": "Computations in massively parallel networks based on the Boltzmann machine: A review",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0167-8191(89)90124-5"
+    },
+    {
+      "work_id": "W1964626535",
+      "title_clean": "How connectionist models learn: The course of learning in connectionist networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1017/s0140525x00079851"
+    },
+    {
+      "work_id": "W2032945331",
+      "title_clean": "Adapting connectionist learning to Bayes networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0888-613x(90)90002-j"
+    },
+    {
+      "work_id": "W1983572867",
+      "title_clean": "Symmetric Neural Networks and Propositional Logic Satisfiability",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1162/neco.1991.3.2.282"
+    },
+    {
+      "work_id": "W2078875869",
+      "title_clean": "Evaluation of an inference network-based retrieval model",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1145/125187.125188"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2013728194",
+      "title_clean": "AMIA: A knowledge representation model for computational autobiographic agents",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1991.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/devlrn.2007.4354039"
+    },
+    {
+      "work_id": "W1483380749",
+      "title_clean": "Advances in Neural Information Processing Paradigms",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1991.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-04003-0_1"
+    },
+    {
+      "work_id": "W2167190758",
+      "title_clean": "A modified sparse distributed memory model for extracting clean patterns from noisy inputs",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1991.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/ijcnn.2009.5178873"
+    },
+    {
+      "work_id": "W2010323135",
+      "title_clean": "The Terrace simultaneous chaining paradigm",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1991.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.beproc.2009.12.010"
+    },
+    {
+      "work_id": "W2091710781",
+      "title_clean": "Hypergraph-Based Recognition Memory Model for Lifelong Experience",
+      "taxonomy_case": "Tfirst",
+      "TA": 2014,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1155/2014/354703"
+    },
+    {
+      "work_id": "W2616266520",
+      "title_clean": "Embedding Learning for Declarative Memories",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 1991.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-58068-5_13"
+    },
+    {
+      "work_id": "W2885227216",
+      "title_clean": "An Incremental Reasoning Algorithm for Large Scale Knowledge Graph",
+      "taxonomy_case": "TODlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-319-99365-2_45"
+    },
+    {
+      "work_id": "W2915743400",
+      "title_clean": "Incremental Theory Closure Reasoning for Large Scale Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/access.2019.2900297"
+    },
+    {
+      "work_id": "W2968397397",
+      "title_clean": "A Survey of Knowledge Reasoning based on KG",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1088/1757-899x/569/5/052058"
+    },
+    {
+      "work_id": "W2969463402",
+      "title_clean": "Binding of Sparse Distributed Representations in Hierarchical Temporal Memory",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3320288.3320299"
+    },
+    {
+      "work_id": "W2973116025",
+      "title_clean": "A Summary of Knowledge Reasoning Research Based on Distributed Representation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3349341.3349392"
+    },
+    {
+      "work_id": "W2972535098",
+      "title_clean": "A review: Knowledge reasoning over knowledge graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.eswa.2019.112948"
+    },
+    {
+      "work_id": "W3000670742",
+      "title_clean": "Hybrid reasoning in knowledge graphs: Combing symbolic reasoning and statistical reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.3233/sw-190375"
+    },
+    {
+      "work_id": "W3043562712",
+      "title_clean": "Chapter 6 Reasoning in Knowledge Graphs: An Embeddings Spotlight",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-53199-7_6"
+    },
+    {
+      "work_id": "W3043695211",
+      "title_clean": "A Perpetual Learning Algorithm That Incrementally Improves Performance With Deliberation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2017.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/access.2020.3009718"
+    },
+    {
+      "work_id": "W3167706305",
+      "title_clean": "KompaRe",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3447548.3467128"
+    },
+    {
+      "work_id": "W3177379566",
+      "title_clean": "Selective Replay Enhances Learning in Online Continual Analogical Reasoning",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/cvprw53098.2021.00389"
+    },
+    {
+      "work_id": "W3197983518",
+      "title_clean": "Object-Action Association Extraction from Knowledge Graphs",
+      "taxonomy_case": "TODlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3233/ssw210048"
+    },
+    {
+      "work_id": "W152968423",
+      "title_clean": "Modeling Item and Category Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.4324/9781315782416-119"
+    },
+    {
+      "work_id": "W4226117880",
+      "title_clean": "Cognitive Modeling With Representations From Large-Scale Digital Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1177/09637214211068113"
+    },
+    {
+      "work_id": "W4281609631",
+      "title_clean": "Knowledge graph and knowledge reasoning: A systematic review",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.jnlest.2022.100159"
+    },
+    {
+      "work_id": "W4296914421",
+      "title_clean": "Human Inspired Memory Module for Memory Augmented Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/iaict55358.2022.9887485"
+    },
+    {
+      "work_id": "W4297093206",
+      "title_clean": "Compound short- and long-term memory for memory augmented neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.engappai.2022.105450"
+    },
+    {
+      "work_id": "W4309729081",
+      "title_clean": "An Overview of Knowledge Graph Reasoning: Key Technologies and Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/jsan11040078"
+    },
+    {
+      "work_id": "W4310580243",
+      "title_clean": "A survey of hybrid knowledge reasoning oriented to KG",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1117/12.2641006"
+    },
+    {
+      "work_id": "W4312656308",
+      "title_clean": "A Robust Growing Memory Network for Lifelong Learning of Intelligent Agents",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ijcnn55064.2022.9892827"
+    },
+    {
+      "work_id": "W4366308426",
+      "title_clean": "A Stable Spatial Pooling Algorithm for Hierarchical Temporal Memory Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/ictai56018.2022.00087"
+    },
+    {
+      "work_id": "W4312759795",
+      "title_clean": "VCI-LSTM: Vector Choquet Integral-Based Long Short-Term Memory",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tfuzz.2022.3222035"
+    },
+    {
+      "work_id": "W4361794510",
+      "title_clean": "Introduction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-0279-8_1"
+    },
+    {
+      "work_id": "W4361856000",
+      "title_clean": "Memory-Based DCNs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-0279-8_4"
+    },
+    {
+      "work_id": "W4378806157",
+      "title_clean": "A Review of Knowledge Reasoning Based on Neural Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/csnt57126.2023.10134585"
+    },
+    {
+      "work_id": "W4379053803",
+      "title_clean": "A Semantically Enhanced Knowledge Discovery Method for Knowledge Graph Based on Adjacency Fuzzy Predicates Reasoning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.4018/ijswis.323921"
+    },
+    {
+      "work_id": "W4382049658",
+      "title_clean": "Logical reasoning over knowledge graphs in vector space",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1117/12.2683290"
+    },
+    {
+      "work_id": "W4382450411",
+      "title_clean": "A Machine with Short-Term, Episodic, and Semantic Memory Systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1609/aaai.v37i1.25075"
+    },
+    {
+      "work_id": "W4385568159",
+      "title_clean": "Knowledge Graph Reasoning and Its Applications",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3580305.3599564"
+    },
+    {
+      "work_id": "W4386066734",
+      "title_clean": "Towards symbolic representation-based modeling of Temporal Knowledge Graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2023,
+      "TT": 2023.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/smartnets58706.2023.10215541"
+    },
+    {
+      "work_id": "W4386337662",
+      "title_clean": "The Path to Autonomous Learners",
+      "taxonomy_case": "TODlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-3-031-37717-4_52"
+    },
+    {
+      "work_id": "W4393044470",
+      "title_clean": "PDEC: A Framework for Improving Knowledge Graph Reasoning Performance through Predicate Decomposition",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/a17030129"
+    },
+    {
+      "work_id": "W4393385709",
+      "title_clean": "Overview of Knowledge Reasoning for Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neucom.2024.127571"
+    },
+    {
+      "work_id": "W4399382092",
+      "title_clean": "Structure-Information-Based Reasoning over the Knowledge Graph: A Survey of Methods and Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3671148"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1990,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2007,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2009,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2010,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2020,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2022,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2023,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 9,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2024,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 9,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ]
+}

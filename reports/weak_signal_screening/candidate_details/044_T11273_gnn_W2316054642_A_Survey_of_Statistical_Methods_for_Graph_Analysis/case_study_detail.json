@@ -1,0 +1,650 @@
+{
+  "work_id": "W2316054642",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "A Survey of Statistical Methods for Graph Analysis",
+  "doi": "10.2307/270740",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1981.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 10.0,
+  "global_topic_id_at_TI": 1.0,
+  "final_global_topic_id": 136.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 20,
+  "n_articles_at_creation": 16,
+  "n_articles_after_creation": 13,
+  "n_articles_same_final_topic": 14,
+  "n_integration_years_after_creation": 9,
+  "creation_case_counts": {
+    "TOAfirst": 15,
+    "Tfirst": 1
+  },
+  "after_case_counts": {
+    "Tlate": 10,
+    "Tfirst": 2,
+    "TOAfirst": 1
+  },
+  "creation_keywords": [
+    [
+      "graph",
+      5
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "subgraph",
+      2
+    ],
+    [
+      "pattern",
+      2
+    ],
+    [
+      "parallel",
+      2
+    ],
+    [
+      "latent",
+      1
+    ],
+    [
+      "classes",
+      1
+    ],
+    [
+      "group",
+      1
+    ],
+    [
+      "membership",
+      1
+    ],
+    [
+      "barlow",
+      1
+    ],
+    [
+      "silverberg",
+      1
+    ],
+    [
+      "editors",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "modeling",
+      3
+    ],
+    [
+      "prediction",
+      3
+    ],
+    [
+      "graphs",
+      3
+    ],
+    [
+      "attribute",
+      2
+    ],
+    [
+      "graph",
+      2
+    ],
+    [
+      "processes",
+      2
+    ],
+    [
+      "random",
+      2
+    ],
+    [
+      "communities",
+      2
+    ],
+    [
+      "social",
+      2
+    ],
+    [
+      "patterns",
+      2
+    ],
+    [
+      "multiplicative",
+      1
+    ],
+    [
+      "real",
+      1
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "graph",
+      7
+    ],
+    [
+      "graphs",
+      4
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "random",
+      3
+    ],
+    [
+      "modeling",
+      3
+    ],
+    [
+      "prediction",
+      3
+    ],
+    [
+      "subgraph",
+      2
+    ],
+    [
+      "pattern",
+      2
+    ],
+    [
+      "parallel",
+      2
+    ],
+    [
+      "attribute",
+      2
+    ],
+    [
+      "processes",
+      2
+    ],
+    [
+      "communities",
+      2
+    ],
+    [
+      "social",
+      2
+    ],
+    [
+      "patterns",
+      2
+    ],
+    [
+      "latent",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.5,
+  "after_keyword_coverage": 0.615,
+  "repeated_title_ratio": 0.069,
+  "artifact_flags": [],
+  "quality_score": 112.5,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2011924898",
+      "title_clean": "Latent classes and group membership",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0378-8733(81)90015-0"
+    },
+    {
+      "work_id": "W2083118403",
+      "title_clean": "G.W. Barlow and J. Silverberg, Editors, Sociobiology: Beyond Nature/Nurture?, Westview Press, New Brunswick (1980).",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0140-1750(81)80033-4"
+    },
+    {
+      "work_id": "W2093152516",
+      "title_clean": "A subgraph isomorphism algorithm using resolution",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0031-3203(81)90093-5"
+    },
+    {
+      "work_id": "W2316054642",
+      "title_clean": "A Survey of Statistical Methods for Graph Analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.2307/270740"
+    },
+    {
+      "work_id": "W2045527716",
+      "title_clean": "Subgraph error-correcting isomorphisms for syntactic pattern recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/tsmc.1983.6313029"
+    },
+    {
+      "work_id": "W1971105294",
+      "title_clean": "Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/tpami.1985.4767707"
+    },
+    {
+      "work_id": "W2033023857",
+      "title_clean": "Communication network in a multicenter trial",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0197-2456(86)90133-9"
+    },
+    {
+      "work_id": "W2114371657",
+      "title_clean": "A digraph equation for homomorphic images",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1155/s0161171286000510"
+    },
+    {
+      "work_id": "W1601492989",
+      "title_clean": "Parallel garbage collection for graph machines",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1007/3-540-18420-1_59"
+    },
+    {
+      "work_id": "W1596369312",
+      "title_clean": "Fast algorithm for ring perception",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1002/jcc.540090503"
+    },
+    {
+      "work_id": "W2055188574",
+      "title_clean": "Distributed Graph Recognition with Malicious Faultsa",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1111/j.1749-6632.1989.tb16426.x"
+    },
+    {
+      "work_id": "W2060781734",
+      "title_clean": "Graph matching by stochastic optimisation applied to the implementation of multi layer perceptrons on transputer networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0167-8191(89)90013-6"
+    },
+    {
+      "work_id": "W2323805884",
+      "title_clean": "Managerial decision analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0377-2217(89)90479-7"
+    },
+    {
+      "work_id": "W2999831041",
+      "title_clean": "Successive approximation in parallel graph algorithms",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1007/bfb0028985"
+    },
+    {
+      "work_id": "W2029053187",
+      "title_clean": "Algebraic transformations of objective functions",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0893-6080(90)90055-p"
+    },
+    {
+      "work_id": "W2138684507",
+      "title_clean": "Exploiting locality in maintaining potential causality",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1145/112600.112620"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W4246828000",
+      "title_clean": "Multiplicative Attribute Graph Model of Real-World Networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2010,
+      "TT": 2012.0,
+      "TI": 2012.0,
+      "doi_clean": "10.2172/1124904"
+    },
+    {
+      "work_id": "W2110963884",
+      "title_clean": "Modeling and Prediction for Processes on Network Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2012.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-1-4939-0983-4_8"
+    },
+    {
+      "work_id": "W2427249851",
+      "title_clean": "WITHDRAWN: Biased random walk in time-varying network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2015,
+      "TT": 2015.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.physleta.2015.01.014"
+    },
+    {
+      "work_id": "W2724873080",
+      "title_clean": "A Framework for Imperfectly Observed Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2012.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/s10955-017-1838-3"
+    },
+    {
+      "work_id": "W2894968403",
+      "title_clean": "Pushing the Envelope in Overlapping Communities Detection",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-01768-2_13"
+    },
+    {
+      "work_id": "W2912030618",
+      "title_clean": "Social-Affiliation Networks: Patterns and the SOAR Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2015.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-10928-8_7"
+    },
+    {
+      "work_id": "W2981477435",
+      "title_clean": "A Theoretical Study on Event Spreading Prediction by Probabilistic Connectivity Analysis in Dispersive Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2015.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/idap.2019.8875926"
+    },
+    {
+      "work_id": "W2999444302",
+      "title_clean": "Detecting communities in social networks based on cliques",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2015.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.physa.2019.124100"
+    },
+    {
+      "work_id": "W3082442837",
+      "title_clean": "Approaching the Optimal Solution of the Maximal α-quasi-clique Local Community Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2015.0,
+      "TI": 2020.0,
+      "doi_clean": "10.3390/electronics9091438"
+    },
+    {
+      "work_id": "W4242450105",
+      "title_clean": "Modeling and Prediction for Processes on Network Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2015.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-44129-6_8"
+    },
+    {
+      "work_id": "W3137735975",
+      "title_clean": "An Introduction to Information Network Modeling Capabilities, Utilizing Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2015.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-71903-6_14"
+    },
+    {
+      "work_id": "W4382458163",
+      "title_clean": "Learning attribute and homophily measures through random walks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2015.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/s41109-023-00558-3"
+    },
+    {
+      "work_id": "W4391250171",
+      "title_clean": "Design Thinking-based Graph Mining Technique for Discover Patterns in Complex Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2015.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icacrs58579.2023.10404881"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1981,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2010,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2021,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2023,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    }
+  ]
+}

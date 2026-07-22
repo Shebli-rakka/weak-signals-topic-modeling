@@ -1,0 +1,5450 @@
+{
+  "work_id": "W2120224355",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Economic prediction using neural networks: the case of IBM daily stock returns",
+  "doi": "10.1109/icnn.1988.23959",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1988.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 3.0,
+  "global_topic_id_at_TI": 105.0,
+  "final_global_topic_id": 1354.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 17,
+  "n_articles_at_creation": 11,
+  "n_articles_after_creation": 1265,
+  "n_articles_same_final_topic": 1274,
+  "n_integration_years_after_creation": 33,
+  "creation_case_counts": {
+    "Tfirst": 6,
+    "TOAfirst": 5
+  },
+  "after_case_counts": {
+    "Tlate": 992,
+    "Tfirst": 203,
+    "TODlate": 69,
+    "TOAlate": 1
+  },
+  "creation_keywords": [
+    [
+      "neural",
+      10
+    ],
+    [
+      "stock",
+      6
+    ],
+    [
+      "prediction",
+      5
+    ],
+    [
+      "price",
+      3
+    ],
+    [
+      "formulation",
+      1
+    ],
+    [
+      "evaluation",
+      1
+    ],
+    [
+      "predictions",
+      1
+    ],
+    [
+      "economic",
+      1
+    ],
+    [
+      "case",
+      1
+    ],
+    [
+      "ibm",
+      1
+    ],
+    [
+      "daily",
+      1
+    ],
+    [
+      "returns",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "stock",
+      680
+    ],
+    [
+      "neural",
+      563
+    ],
+    [
+      "prediction",
+      398
+    ],
+    [
+      "forecasting",
+      300
+    ],
+    [
+      "market",
+      273
+    ],
+    [
+      "financial",
+      237
+    ],
+    [
+      "time",
+      181
+    ],
+    [
+      "price",
+      174
+    ],
+    [
+      "series",
+      160
+    ],
+    [
+      "fuzzy",
+      149
+    ],
+    [
+      "index",
+      126
+    ],
+    [
+      "artificial",
+      119
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "stock",
+      686
+    ],
+    [
+      "neural",
+      573
+    ],
+    [
+      "prediction",
+      403
+    ],
+    [
+      "forecasting",
+      300
+    ],
+    [
+      "market",
+      274
+    ],
+    [
+      "financial",
+      238
+    ],
+    [
+      "time",
+      181
+    ],
+    [
+      "price",
+      177
+    ],
+    [
+      "series",
+      160
+    ],
+    [
+      "fuzzy",
+      150
+    ],
+    [
+      "index",
+      126
+    ],
+    [
+      "artificial",
+      119
+    ],
+    [
+      "trading",
+      106
+    ],
+    [
+      "hybrid",
+      95
+    ],
+    [
+      "support",
+      93
+    ]
+  ],
+  "creation_keyword_coverage": 0.909,
+  "after_keyword_coverage": 0.9,
+  "repeated_title_ratio": 0.002,
+  "artifact_flags": [
+    "ccdc_database_artifact"
+  ],
+  "quality_score": 100.9,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W2031310197",
+      "title_clean": "THE FORMULATION AND EVALUATION OF PREDICTIONS",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1080/03081078108934819"
+    },
+    {
+      "work_id": "W2120224355",
+      "title_clean": "Economic prediction using neural networks: the case of IBM daily stock returns",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/icnn.1988.23959"
+    },
+    {
+      "work_id": "W1983220355",
+      "title_clean": "Stock market prediction system with modular neural networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1990.137535"
+    },
+    {
+      "work_id": "W2068805783",
+      "title_clean": "Stock price prediction using neural networks: A project report",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0925-2312(90)90013-h"
+    },
+    {
+      "work_id": "W2119777970",
+      "title_clean": "Stock price pattern recognition-a recurrent neural network approach",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1990.137572"
+    },
+    {
+      "work_id": "W1594409423",
+      "title_clean": "Speculative experiment with neural networks on separation and scoring in financial applications",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170494"
+    },
+    {
+      "work_id": "W1670369968",
+      "title_clean": "Fuzzy neural systems for decision making",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170361"
+    },
+    {
+      "work_id": "W1684995325",
+      "title_clean": "Application of neural sequential associator to long-term stock price prediction",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/ijcnn.1991.170559"
+    },
+    {
+      "work_id": "W2004983867",
+      "title_clean": "Neural network models and the prediction of bank bankruptcy",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0305-0483(91)90060-7"
+    },
+    {
+      "work_id": "W2318487196",
+      "title_clean": "International Joint Conference on Neural Networks — IJCNN'91 July 8–12, 1991, Seattle, Washington, USA",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0925-2312(91)90041-9"
+    },
+    {
+      "work_id": "W8242173",
+      "title_clean": "NEURAL NETWORKS, GENETIC ALGORITHMS AND STOCK TRADING",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/b978-0-444-89178-5.50183-4"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W16376428",
+      "title_clean": "Artificial Neural Networks and ARIMA-Models within the Field of Stock Market Prediction - A Comparison",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1985.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1016/b978-0-444-89838-8.50004-7"
+    },
+    {
+      "work_id": "W1967696505",
+      "title_clean": "Fuzzy Neural Systems for Stock Selection",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1985.0,
+      "TI": 1992.0,
+      "doi_clean": "10.2469/faj.v48.n1.47"
+    },
+    {
+      "work_id": "W2129294676",
+      "title_clean": "Back propagation as a test of the efficient markets hypothesis",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1985.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1109/hicss.1992.183443"
+    },
+    {
+      "work_id": "W2340791394",
+      "title_clean": "Some remarks on forecasting of stock dynamics",
+      "taxonomy_case": "Tlate",
+      "TA": 1992,
+      "TT": 1985.0,
+      "TI": 1992.0,
+      "doi_clean": "10.1007/978-3-642-48417-9_79"
+    },
+    {
+      "work_id": "W2055405938",
+      "title_clean": "Combining artificial neural networks and statistics for stock-market forecasting",
+      "taxonomy_case": "Tfirst",
+      "TA": 1993,
+      "TT": 1993.0,
+      "TI": 1993.0,
+      "doi_clean": "10.1145/170791.170838"
+    },
+    {
+      "work_id": "W1501107346",
+      "title_clean": "An efficient algorithm for clustering data and best model selection using AIC",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1109/icnn.1994.374222"
+    },
+    {
+      "work_id": "W1547439996",
+      "title_clean": "Enhanced learning in neural networks and its application to financial statement analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1109/icnn.1994.374797"
+    },
+    {
+      "work_id": "W1801194034",
+      "title_clean": "A nonlinear model for the conditional expectations of asset returns",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.6092/issn.1973-2201/1020"
+    },
+    {
+      "work_id": "W2042664747",
+      "title_clean": "Integrating artificial neural networks with rule-based expert systems",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0167-9236(94)90021-3"
+    },
+    {
+      "work_id": "W2058358182",
+      "title_clean": "Stock market index prediction using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1117/12.170000"
+    },
+    {
+      "work_id": "W2062140782",
+      "title_clean": "A classification approach using multi-layered neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0167-9236(94)90022-1"
+    },
+    {
+      "work_id": "W2067057029",
+      "title_clean": "Stock performance modeling using neural networks: A comparative study with regression models",
+      "taxonomy_case": "Tlate",
+      "TA": 1994,
+      "TT": 1993.0,
+      "TI": 1994.0,
+      "doi_clean": "10.1016/0893-6080(94)90030-2"
+    },
+    {
+      "work_id": "W2080572422",
+      "title_clean": "Neural networks and some applications to finance",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1993.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1080/13504869500000002"
+    },
+    {
+      "work_id": "W2603440166",
+      "title_clean": "Genetic Programming, Predictability and Stock Market Efficiency",
+      "taxonomy_case": "Tlate",
+      "TA": 1995,
+      "TT": 1993.0,
+      "TI": 1995.0,
+      "doi_clean": "10.1016/s1474-6670(17)47123-0"
+    },
+    {
+      "work_id": "W160021815",
+      "title_clean": "18 Financial applications of Artificial Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/s0169-7161(96)14020-7"
+    },
+    {
+      "work_id": "W1971973014",
+      "title_clean": "Using neural networks to forecast the systematic risk of stocks",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0377-2217(95)00099-2"
+    },
+    {
+      "work_id": "W2011982579",
+      "title_clean": "Embedding technical analysis into neural network based trading systems",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1080/088395196118416"
+    },
+    {
+      "work_id": "W2024681729",
+      "title_clean": "A multi-component nonlinear prediction system for the S&amp;P 500 index",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0925-2312(95)00109-3"
+    },
+    {
+      "work_id": "W2048037886",
+      "title_clean": "&lt;title&gt;Using genetic algorithms to construct a network for financial prediction&lt;/title&gt;",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1117/12.234258"
+    },
+    {
+      "work_id": "W2048506848",
+      "title_clean": "A ‘world’ model of integrated financial markets using artificial neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0925-2312(96)00049-5"
+    },
+    {
+      "work_id": "W2072263839",
+      "title_clean": "An intelligent digital signal processing system for stock trends based upon transient wave detection by using gabor representation and knowledge representation of waveforms",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1002/ecjc.4430790109"
+    },
+    {
+      "work_id": "W2162240164",
+      "title_clean": "A neural network approach to mutual fund net asset value forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0305-0483(95)00059-3"
+    },
+    {
+      "work_id": "W2164438627",
+      "title_clean": "Using percentage accuracy to measure neural network predictions in Stock Market movements",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0925-2312(95)00052-6"
+    },
+    {
+      "work_id": "W2509817928",
+      "title_clean": "Neural Multivariate Prediction Using Event-Knowledge and Selectively Intensive Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 1996,
+      "TT": 1993.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1541/ieejeiss1987.116.7_802"
+    },
+    {
+      "work_id": "W161969668",
+      "title_clean": "Nonlinear Error-Correction Models in the Greek Money Market",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1993.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1007/978-3-642-59270-6_12"
+    },
+    {
+      "work_id": "W1982978977",
+      "title_clean": "Forecasting of time series with fractal geometry by using scale transformations and parameter estimations obtained by the wavelet transform",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1993.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1002/(sici)1520-6440(199708)80:83.0.co;2-4"
+    },
+    {
+      "work_id": "W2001702595",
+      "title_clean": "Cortical connections imaging",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1993.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1016/s0925-4927(97)81537-5"
+    },
+    {
+      "work_id": "W2005877787",
+      "title_clean": "Stock Price Prediction Using Prior Knowledge and Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1993.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1002/(sici)1099-1174(199703)6:13.0.co;2-3"
+    },
+    {
+      "work_id": "W2034105234",
+      "title_clean": "Using a Financial Training Criterion Rather than a Prediction Criterion",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1993.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1142/s0129065797000422"
+    },
+    {
+      "work_id": "W2097395378",
+      "title_clean": "A Constrained Neural Network Kalman Filter for Price Estimation in High Frequency Financial Data",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1993.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1142/s0129065797000409"
+    },
+    {
+      "work_id": "W1516016159",
+      "title_clean": "Incorporating Prior Knowledge About Financial Markets Through Neural Multitask Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/978-1-4615-5625-1_34"
+    },
+    {
+      "work_id": "W1519108372",
+      "title_clean": "The integration of machine and human knowledge by fuzzy logic for the prediction of stock price index",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/bfb0095275"
+    },
+    {
+      "work_id": "W2066431932",
+      "title_clean": "The predictability of security returns with simple technical trading rules",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0927-5398(97)00022-4"
+    },
+    {
+      "work_id": "W2072664345",
+      "title_clean": "Graded forecasting using an array of bipolar predictions: application of probabilistic neural networks to a stock market index",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0169-2070(98)00003-x"
+    },
+    {
+      "work_id": "W2104129931",
+      "title_clean": "Financial prediction and trading strategies using neurofuzzy approaches",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1109/3477.704291"
+    },
+    {
+      "work_id": "W2113050263",
+      "title_clean": "Using Feature Construction to Improve the Performance of Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1287/mnsc.44.3.416"
+    },
+    {
+      "work_id": "W2115652629",
+      "title_clean": "Partial classification: the benefit of deferred decision",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1109/34.709564"
+    },
+    {
+      "work_id": "W2126566747",
+      "title_clean": "Financial markets: very noisy information processing",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1109/5.726786"
+    },
+    {
+      "work_id": "W21345715",
+      "title_clean": "Picking Mutual Funds with Self-Organizing Maps",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/978-1-4471-3913-3_3"
+    },
+    {
+      "work_id": "W2142872991",
+      "title_clean": "Neuro-Fuzzy Methods in Finance Applied to the German Stock Index DAX",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/978-3-642-58272-1_6"
+    },
+    {
+      "work_id": "W2804884810",
+      "title_clean": "A Stock Investment Expert System Based on A Fuzzy Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1993.0,
+      "TI": 1998.0,
+      "doi_clean": "10.5687/sss.1998.255"
+    },
+    {
+      "work_id": "W1985733926",
+      "title_clean": "Improving returns on stock investment through neural network selection",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0957-4174(99)00041-x"
+    },
+    {
+      "work_id": "W1990708180",
+      "title_clean": "Fuzzy associative memory-driven approach to knowledge integration",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1109/fuzzy.1999.793254"
+    },
+    {
+      "work_id": "W1995456904",
+      "title_clean": "NEURAL NETWORKS FOR TECHNICAL ANALYSIS: A STUDY ON KLCI",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1142/s0219024999000145"
+    },
+    {
+      "work_id": "W2013523311",
+      "title_clean": "Research note: neural network analysis of dividend policy",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1108/03074359910766000"
+    },
+    {
+      "work_id": "W2027426093",
+      "title_clean": "New theorem for the definition of the optimal neural structure for financial forecasting: applications to stochastic time series",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1117/12.342910"
+    },
+    {
+      "work_id": "W2029586474",
+      "title_clean": "Stochastic modelling for evolution of stock prices by means of functional principal component analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1002/(sici)1526-4025(199910/12)15:43.0.co;2-c"
+    },
+    {
+      "work_id": "W2088503829",
+      "title_clean": "Predicting mutual fund performance using artificial neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s0305-0483(98)00048-6"
+    },
+    {
+      "work_id": "W2119085375",
+      "title_clean": "A fuzzy perspective towards technical analysis-case study of trend prediction using moving averages",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1109/cifer.1999.771117"
+    },
+    {
+      "work_id": "W2508004932",
+      "title_clean": "Proposal of Qualitative Modeling for Time Series Phenomena based on the Transition of Time Series Data Pattern",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1541/ieejeiss1987.119.6_708"
+    },
+    {
+      "work_id": "W27211771",
+      "title_clean": "A L-based Energy Function for SE Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1007/978-1-4471-0811-5_33"
+    },
+    {
+      "work_id": "W2732701856",
+      "title_clean": "Dynamic Modeling of Stock Market Trading Patterns",
+      "taxonomy_case": "Tlate",
+      "TA": 1999,
+      "TT": 1993.0,
+      "TI": 1999.0,
+      "doi_clean": "10.1016/s1474-6670(17)57076-7"
+    },
+    {
+      "work_id": "W1833173706",
+      "title_clean": "ε-Descending Support Vector Machines for Financial Time Series Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1007/3-540-44491-2_39"
+    },
+    {
+      "work_id": "W192135629",
+      "title_clean": "Neuronale Netze zur Prognose von Finanzzeitreihen und Absatzzahlen",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1007/978-3-642-57656-0_7"
+    },
+    {
+      "work_id": "W1967289526",
+      "title_clean": "Predicting daily probability distributions of S&amp;P500 returns",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1002/1099-131x(200007)19:43.3.co;2-l"
+    },
+    {
+      "work_id": "W2007005290",
+      "title_clean": "Towards an artificial technical analysis of financial markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1109/ijcnn.2000.861444"
+    },
+    {
+      "work_id": "W2060316422",
+      "title_clean": "Neural network analysis and the characteristics of market sentiment in the financial markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1111/1468-0394.00141"
+    },
+    {
+      "work_id": "W2080265874",
+      "title_clean": "Genetic algorithms approach to feature discretization in artificial neural networks for the prediction of stock price index",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0957-4174(00)00027-0"
+    },
+    {
+      "work_id": "W2090302955",
+      "title_clean": "Feedforward networks in financial predictions: the future that modifies the present",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1111/1468-0394.00137"
+    },
+    {
+      "work_id": "W2110503982",
+      "title_clean": "Utilization of artificial neural networks and the TD-learning method for constructing intelligent decision support systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1016/s0377-2217(99)00250-7"
+    },
+    {
+      "work_id": "W2137827012",
+      "title_clean": "Feature Selection for Support Vector Machines in Financial Time Series Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1007/3-540-44491-2_38"
+    },
+    {
+      "work_id": "W2151634668",
+      "title_clean": "Utilization of neural networks and GAs for constructing reliable decision support systems to deal stocks",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1109/ijcnn.2000.861443"
+    },
+    {
+      "work_id": "W2162451214",
+      "title_clean": "Time dependent directional profit model for financial time series forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1109/ijcnn.2000.861475"
+    },
+    {
+      "work_id": "W2166989802",
+      "title_clean": "Active forgetting in machine learning and its application to financial problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1109/ijcnn.2000.861445"
+    },
+    {
+      "work_id": "W2307891255",
+      "title_clean": "Analysis of the predictive ability of time delay neural networks applied to the S&amp;P 500 time series",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1109/5326.897083"
+    },
+    {
+      "work_id": "W51220428",
+      "title_clean": "Hybrid Intelligent Decision Support Systems and Applications for Risk Analysis and Discovery of Evolving Economic Clusters in Europe",
+      "taxonomy_case": "Tlate",
+      "TA": 2000,
+      "TT": 1993.0,
+      "TI": 2000.0,
+      "doi_clean": "10.1007/978-3-7908-1856-7_17"
+    },
+    {
+      "work_id": "W1490089734",
+      "title_clean": "Bootstrap and nonlinear models applied to financial data",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.23919/ecc.2001.7076502"
+    },
+    {
+      "work_id": "W1505300477",
+      "title_clean": "Divided-Data Analysis in a Financial Case Classification with Multi-dendritic Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-45720-8_29"
+    },
+    {
+      "work_id": "W1507992233",
+      "title_clean": "Application of Genetic Algorithms to the Optimisation of Neural Network Configuration for Stock Market Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-45656-2_25"
+    },
+    {
+      "work_id": "W1508061413",
+      "title_clean": "Hybrid Intelligent Systems for Stock Market Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-45718-6_38"
+    },
+    {
+      "work_id": "W1521181563",
+      "title_clean": "The Use of Domain Knowledge in Feature Construction for Financial Time Series Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-45329-6_15"
+    },
+    {
+      "work_id": "W1988518729",
+      "title_clean": "Application of support vector machines in financial time series forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0305-0483(01)00026-3"
+    },
+    {
+      "work_id": "W2042119483",
+      "title_clean": "FORECASTING PRICE INCREMENTS USING AN ARTIFICIAL NEURAL NETWORK",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1142/s0219525901000097"
+    },
+    {
+      "work_id": "W2055513940",
+      "title_clean": "On the Nonlinear Predictability of Stock Returns Using Financial and Economic Variables",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1198/073500101681019927"
+    },
+    {
+      "work_id": "W2064954710",
+      "title_clean": "Using genetic algorithms to select architecture of a feedforward artificial neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0378-4371(00)00479-9"
+    },
+    {
+      "work_id": "W2084876223",
+      "title_clean": "An intelligent stock trading decision support system through integration of genetic algorithm based fuzzy neural network and artificial neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0165-0114(98)00399-6"
+    },
+    {
+      "work_id": "W2098412053",
+      "title_clean": "Experiments on the application of IOHMMs to model financial returns series",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/72.896800"
+    },
+    {
+      "work_id": "W2111440106",
+      "title_clean": "Financial time series prediction using least squares support vector machines within the evidence framework",
+      "taxonomy_case": "Tlate",
+      "TA": 2001,
+      "TT": 1993.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/72.935093"
+    },
+    {
+      "work_id": "W1490436266",
+      "title_clean": "Future trend of the Shanghai stock market",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/iconip.2002.1201908"
+    },
+    {
+      "work_id": "W1490565533",
+      "title_clean": "The applicability of information criteria for neural network architecture selection",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1996.501855"
+    },
+    {
+      "work_id": "W1493047750",
+      "title_clean": "Support Vector Machine Regression for Volatile Stock Market Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1007/3-540-45675-9_58"
+    },
+    {
+      "work_id": "W1509002555",
+      "title_clean": "Stock Price and Index Forecasting by Arbitrage Pricing Theory-Based Gaussian TFA Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1007/3-540-45675-9_54"
+    },
+    {
+      "work_id": "W1519970478",
+      "title_clean": "Piecewise nonlinear model for financial time series forecasting with artificial neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.3233/ida-2002-6205"
+    },
+    {
+      "work_id": "W1533379640",
+      "title_clean": "Neural networks for financial market prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1994.374354"
+    },
+    {
+      "work_id": "W1542013255",
+      "title_clean": "Detecting noise trading using fuzzy exception learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/nafips.2001.944732"
+    },
+    {
+      "work_id": "W1543931904",
+      "title_clean": "Forecasting the KLSE index using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1995.487559"
+    },
+    {
+      "work_id": "W1556193032",
+      "title_clean": "Data Reduction and Noise Filtering for Predicting Times Series",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1007/3-540-45703-8_39"
+    },
+    {
+      "work_id": "W1593818688",
+      "title_clean": "Research of Neural Network Methods for Compound Stock Exchange Indices Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.3233/inf-2002-13407"
+    },
+    {
+      "work_id": "W1600039016",
+      "title_clean": "Financial forecasting and rules extraction from trained networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1994.374745"
+    },
+    {
+      "work_id": "W1608411217",
+      "title_clean": "Utilization of neural network for constructing a user friendly decision support system to deal stocks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1995.487523"
+    },
+    {
+      "work_id": "W1612495194",
+      "title_clean": "An intelligent trend prediction and reversal recognition system using dual-module neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/aiaws.1991.236575"
+    },
+    {
+      "work_id": "W1773018113",
+      "title_clean": "Unsupervised learning for financial forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1998.690316"
+    },
+    {
+      "work_id": "W1840650327",
+      "title_clean": "Simple ensemble-averaging model based on generalized regression neural network in financial forecasting problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/asspcc.2000.882522"
+    },
+    {
+      "work_id": "W1857182291",
+      "title_clean": "Adaptive clustering of stock prices data using cascaded competitive learning neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1996.565541"
+    },
+    {
+      "work_id": "W1872184893",
+      "title_clean": "Dynamic trading decision support system using rule selector based on genetic algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/nnsp.1996.548342"
+    },
+    {
+      "work_id": "W1881216309",
+      "title_clean": "Configuring an improved backpropagation network for forecasting study of interest rate in traditional money market and derivative commodity market",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/afss.1996.583689"
+    },
+    {
+      "work_id": "W1898329759",
+      "title_clean": "Multivariate time series prediction based on neural networks applied to stock market",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.2001.972970"
+    },
+    {
+      "work_id": "W1916428383",
+      "title_clean": "Evolving neural networks for Hang Seng stock index forecast",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cec.2001.934398"
+    },
+    {
+      "work_id": "W1917205115",
+      "title_clean": "Taking time seriously: hidden Markov experts applied to financial engineering",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1997.618944"
+    },
+    {
+      "work_id": "W1923197464",
+      "title_clean": "Automated mathematical modelling for financial time series prediction using fuzzy logic, dynamical systems and fractal theory",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1996.501835"
+    },
+    {
+      "work_id": "W1929410229",
+      "title_clean": "Multiple line-segments regression for stock prices and long-range forecasting system by neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/sice.1998.742990"
+    },
+    {
+      "work_id": "W1934612123",
+      "title_clean": "Experiments in predicting the German stock index DAX with density estimating neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1996.501825"
+    },
+    {
+      "work_id": "W1974766008",
+      "title_clean": "Network-centric decision architecture for financial or 1/f data models",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1117/12.451005"
+    },
+    {
+      "work_id": "W2014341302",
+      "title_clean": "Knowledge-based data mining of news information on the Internet using cognitive maps and neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0957-4174(02)00022-2"
+    },
+    {
+      "work_id": "W2026711836",
+      "title_clean": "The benefit of information reduction for trading strategies",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1080/00036840110061938"
+    },
+    {
+      "work_id": "W2027212376",
+      "title_clean": "STOCK MARKET PREDICTION BY A MIXTURE OF GENETIC-NEURAL EXPERTS",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1142/s0218001402001861"
+    },
+    {
+      "work_id": "W2059527462",
+      "title_clean": "Index forecasting and model selection",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1002/isaf.214"
+    },
+    {
+      "work_id": "W2063606086",
+      "title_clean": "Neural network forecasting of an opening cash price index",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1080/00207720110092216"
+    },
+    {
+      "work_id": "W2085692898",
+      "title_clean": "Predicting stock price using fuzzy grey prediction system",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1016/s0957-4174(01)00047-1"
+    },
+    {
+      "work_id": "W2097847779",
+      "title_clean": "Predicting stock price performance: a neural network approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/hicss.1991.184055"
+    },
+    {
+      "work_id": "W2098619933",
+      "title_clean": "Dynamic trading strategy learning model using learning classifier systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cec.2001.934269"
+    },
+    {
+      "work_id": "W2101543092",
+      "title_clean": "Applications of fuzzy logic/neural network to securities trading decision support system",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1991.169649"
+    },
+    {
+      "work_id": "W2101659239",
+      "title_clean": "An intelligent system for discovering mathematical models for financial time series prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/tencon.1994.369305"
+    },
+    {
+      "work_id": "W2103343697",
+      "title_clean": "An analysis of neural-network forecasts from a large-scale, real-world stock selection system",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1995.495254"
+    },
+    {
+      "work_id": "W2103792907",
+      "title_clean": "Intraday stock price analysis and prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icmit.2000.917268"
+    },
+    {
+      "work_id": "W2104096268",
+      "title_clean": "Stock market prediction using different neural network classification architectures",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1996.501826"
+    },
+    {
+      "work_id": "W2105140404",
+      "title_clean": "Energy function construction and implementation for stock exchange prediction NNs",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/kes.1998.726001"
+    },
+    {
+      "work_id": "W2108980553",
+      "title_clean": "Associative memory neural networks for time series prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icecs.1996.584446"
+    },
+    {
+      "work_id": "W2110581117",
+      "title_clean": "Neural networks, financial trading and the efficient markets hypothesis",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1145/563857.563829"
+    },
+    {
+      "work_id": "W2110641112",
+      "title_clean": "Partial classification: the benefit of indecision",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/kes.1998.725855"
+    },
+    {
+      "work_id": "W2112436458",
+      "title_clean": "Neural multivariate prediction using even-knowledge and selective presentation learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1995.488125"
+    },
+    {
+      "work_id": "W2116990029",
+      "title_clean": "Intelligent decision support systems utilizing neural networks and temporal difference learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/kes.1998.725822"
+    },
+    {
+      "work_id": "W2119043910",
+      "title_clean": "A measure of uncertainty for stock performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1998.690072"
+    },
+    {
+      "work_id": "W2122789673",
+      "title_clean": "Training neural network with genetic algorithms for forecasting the stock price index",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icips.1997.672809"
+    },
+    {
+      "work_id": "W2125203061",
+      "title_clean": "A rule-based neural stock trading decision support system",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1996.501839"
+    },
+    {
+      "work_id": "W2125297113",
+      "title_clean": "Analysis and prediction for the growth enterprise market (GEM)",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icmit.2000.917264"
+    },
+    {
+      "work_id": "W2128412323",
+      "title_clean": "Soft nearest neighbor classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1997.614012"
+    },
+    {
+      "work_id": "W2129828024",
+      "title_clean": "A neural-fuzzy system for forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/hicss.1997.663215"
+    },
+    {
+      "work_id": "W2131436058",
+      "title_clean": "Conservative thirty calendar day stock prediction using a probabilistic neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1995.495262"
+    },
+    {
+      "work_id": "W2139525055",
+      "title_clean": "Adaptive RBF net algorithms for nonlinear signal learning with applications to financial prediction and investment",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icassp.1998.675474"
+    },
+    {
+      "work_id": "W2139618930",
+      "title_clean": "An efficient stock market forecasting model using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1997.614231"
+    },
+    {
+      "work_id": "W2144903550",
+      "title_clean": "Neural nets vs. expert systems: predicting in the financial field",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/caia.1990.89173"
+    },
+    {
+      "work_id": "W2145660485",
+      "title_clean": "Modeling of NASDAQ-GEM stock price relationship using neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icmit.2000.917266"
+    },
+    {
+      "work_id": "W2148729845",
+      "title_clean": "A commodity trading model based on a neural network-expert system hybrid",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/ijcnn.1991.155192"
+    },
+    {
+      "work_id": "W2151861124",
+      "title_clean": "Neural network ensemble for financial trend prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/tencon.2000.892242"
+    },
+    {
+      "work_id": "W2153705835",
+      "title_clean": "Trading a NYSE-stock with a simple artificial neural network-based financial trading system",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/annes.1993.323022"
+    },
+    {
+      "work_id": "W2158363710",
+      "title_clean": "Additional learning and forgetting by potential method for pattern classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1997.614178"
+    },
+    {
+      "work_id": "W2158704839",
+      "title_clean": "Stock market indices in Santiago de Chile: forecasting using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1996.549238"
+    },
+    {
+      "work_id": "W2161931313",
+      "title_clean": "Neural networks in finance: an information analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1995.495273"
+    },
+    {
+      "work_id": "W2165220211",
+      "title_clean": "Stock trading decision support system using a rule selector based on sliding window",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1997.625811"
+    },
+    {
+      "work_id": "W2165540812",
+      "title_clean": "Stock ranking: neural networks vs multiple linear regression",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icnn.1993.298765"
+    },
+    {
+      "work_id": "W2166043866",
+      "title_clean": "Comparing artificial neural networks with statistical methods within the field of stock market prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/hicss.1993.284239"
+    },
+    {
+      "work_id": "W2166382978",
+      "title_clean": "A study of the parameters of a backpropagation stock price prediction model",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/annes.1993.323023"
+    },
+    {
+      "work_id": "W2166694361",
+      "title_clean": "Neurofuzzy characterization of financial time series in an anticipatory framework",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/cifer.1997.618904"
+    },
+    {
+      "work_id": "W2168331163",
+      "title_clean": "Integration of artificial neural networks and fuzzy Delphi for stock market forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/icsmc.1996.571232"
+    },
+    {
+      "work_id": "W2169428980",
+      "title_clean": "Neural network technology for stock market index prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/sipnn.1994.344854"
+    },
+    {
+      "work_id": "W2282602586",
+      "title_clean": "An Up-Trend Detection Using an Auto-Associative Neural Network: KOSPI200 Futures",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1007/3-540-45675-9_53"
+    },
+    {
+      "work_id": "W2311584084",
+      "title_clean": "Market efficiency in Brazilian stock market: a weak form evidence",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.2495/data020661"
+    },
+    {
+      "work_id": "W2532857956",
+      "title_clean": "Neural sequential associator and its application to stock price prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/iecon.1991.239123"
+    },
+    {
+      "work_id": "W4300180295",
+      "title_clean": "Neural Network Design Using an Evolutionary Algorithm: A Financial Example",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 1993.0,
+      "TI": 2002.0,
+      "doi_clean": "10.52399/001c.35313"
+    },
+    {
+      "work_id": "W2171315676",
+      "title_clean": "Stock market trend prediction using ARIMA-based neural networks",
+      "taxonomy_case": "TODlate",
+      "TA": 2002,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icnn.1996.549236"
+    },
+    {
+      "work_id": "W1490996386",
+      "title_clean": "Incremental Learning and Forgetting in RBF Networks and SVMs with Applications to Financial Problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-45224-9_149"
+    },
+    {
+      "work_id": "W1491654721",
+      "title_clean": "Predicting the Australian Stock Market Index Using Neural Networks Exploiting Dynamical Swings and Intermarket Influences",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-24581-0_28"
+    },
+    {
+      "work_id": "W1541144398",
+      "title_clean": "Further improvement of adaptive supervised learning decision (ASLD) network in stock market",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1999.830771"
+    },
+    {
+      "work_id": "W1591806596",
+      "title_clean": "Investigating Neural Network Modeling Decisions for the Australian All-Ordinaries Index",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-44864-0_96"
+    },
+    {
+      "work_id": "W1597521961",
+      "title_clean": "Daily Stock Prediction Using Neuro-genetic Hybrids",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-45110-2_115"
+    },
+    {
+      "work_id": "W1768882895",
+      "title_clean": "Combination of Linear and General Regression Neural Network for Robust Short Term Financial Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-45080-1_31"
+    },
+    {
+      "work_id": "W1801862976",
+      "title_clean": "Trend detection using auto-associative neural networks: Intraday KOSPI 200 futures",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/cifer.2003.1196290"
+    },
+    {
+      "work_id": "W1855210923",
+      "title_clean": "A model auto-selection financial data simulation software using neuron-adaptive feedforward neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1999.830766"
+    },
+    {
+      "work_id": "W1869155793",
+      "title_clean": "Integrating Ensemble of Intelligent Systems for Modeling Stock Indices",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-44869-1_98"
+    },
+    {
+      "work_id": "W1969378317",
+      "title_clean": "Neural Networks as a Decision Maker for Stock Trading: A Technical Analysis Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1080/10255810390245627"
+    },
+    {
+      "work_id": "W1983010478",
+      "title_clean": "Application of neural networks to stock prediction in “pool” companies",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1080/713827208"
+    },
+    {
+      "work_id": "W2012079387",
+      "title_clean": "Financial time series forecasting using support vector machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s0925-2312(03)00372-2"
+    },
+    {
+      "work_id": "W2029005778",
+      "title_clean": "A Comparative Study on the Prediction of KOSPI 200 Using Intelligent Approaches",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.5391/ijfis.2003.3.1.007"
+    },
+    {
+      "work_id": "W2103203568",
+      "title_clean": "A new stock price prediction method based on pattern classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1999.830772"
+    },
+    {
+      "work_id": "W2109943261",
+      "title_clean": "Applying fuzzy clustering to diagnose and modify neural network models in financial engineering",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/nafips.1999.781822"
+    },
+    {
+      "work_id": "W2111556359",
+      "title_clean": "An intelligent forecasting system of stock price using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1992.287183"
+    },
+    {
+      "work_id": "W2123429242",
+      "title_clean": "A self-adjusting and probabilistic decision-making classifier based on the constructive covering algorithm in neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icmlc.2002.1175423"
+    },
+    {
+      "work_id": "W2141119520",
+      "title_clean": "Application of techniques of computational intelligence for constructing reliable decision support systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1999.830770"
+    },
+    {
+      "work_id": "W2152700492",
+      "title_clean": "Stock market time series data mining based on regularized neural network and rough set",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icmlc.2002.1176765"
+    },
+    {
+      "work_id": "W2153223800",
+      "title_clean": "Forecasting real time financial series",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.2002.1005501"
+    },
+    {
+      "work_id": "W2154637546",
+      "title_clean": "Utilization of soft computing techniques for constructing reliable decision support systems for dealing stocks",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.2002.1007474"
+    },
+    {
+      "work_id": "W2161384031",
+      "title_clean": "Combining rules learnt using genetic algorithms for financial forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/cec.1999.782581"
+    },
+    {
+      "work_id": "W2169030579",
+      "title_clean": "A neural stock price predictor using qualitative and quantitative data",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/iconip.1999.845703"
+    },
+    {
+      "work_id": "W2172073485",
+      "title_clean": "Support vector machine with adaptive parameters in financial time series forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/tnn.2003.820556"
+    },
+    {
+      "work_id": "W2253477269",
+      "title_clean": "Optimal discrete perceptrons for graded learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icsmc.1992.271746"
+    },
+    {
+      "work_id": "W250522885",
+      "title_clean": "Using Evolutionary Optimization to Support Artificial Neural Networks for Time-Divided Forecasting: Application to Korea Stock Price Index",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.5351/ckss.2003.10.1.153"
+    },
+    {
+      "work_id": "W2626888769",
+      "title_clean": "Utilization of AI &amp; GAs to Improve the Traditional Technical Analysis in the Financial Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-45224-9_147"
+    },
+    {
+      "work_id": "W2725152219",
+      "title_clean": "What is a Dot-Com Worth? an exploration of the Value Estimates of Information Technology-Based Firms",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1080/08874417.2003.11647082"
+    },
+    {
+      "work_id": "W603628621",
+      "title_clean": "A Two-Phase Stock Trading System based on Pattern Matching and Automatic Rule Induction",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.3745/kipstb.2003.10b.3.257"
+    },
+    {
+      "work_id": "W85970834",
+      "title_clean": "Evolutionarily Developed Neural Networks for Investment Strategies Construction",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1998.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-7908-1902-1_115"
+    },
+    {
+      "work_id": "W1483337025",
+      "title_clean": "Stock Price Forecasting: Statistical, Classical and Fuzzy Neural Network Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-27774-3_5"
+    },
+    {
+      "work_id": "W1513990741",
+      "title_clean": "A New Trial for Improving the Traditional Technical Analysis in the Stock Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-30132-5_62"
+    },
+    {
+      "work_id": "W1562430585",
+      "title_clean": "Financial forecasting through unsupervised clustering and evolutionary trained neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/cec.2003.1299377"
+    },
+    {
+      "work_id": "W1607183577",
+      "title_clean": "Non-fixed and asymmetrical margin approach to stock market prediction using Support Vector Regression",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/iconip.2002.1202850"
+    },
+    {
+      "work_id": "W161385405",
+      "title_clean": "NXCS Experts for Financial Time Series Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-39925-4_3"
+    },
+    {
+      "work_id": "W1701044541",
+      "title_clean": "Robust short term prediction using combination of linear regression and modified probabilistic neural network model",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/ijcnn.2003.1223953"
+    },
+    {
+      "work_id": "W1858254751",
+      "title_clean": "Stock market prediction using neural networks: does trading volume help in short-term prediction?",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/ijcnn.2003.1223946"
+    },
+    {
+      "work_id": "W1867099940",
+      "title_clean": "Evolutionary Ensemble for Stock Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-24855-2_120"
+    },
+    {
+      "work_id": "W1885899143",
+      "title_clean": "Forecasting Stock Price by SVMs Regression",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-30106-6_30"
+    },
+    {
+      "work_id": "W1944057139",
+      "title_clean": "Apply decision tree and support vector regression to predict the gold price",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/ijcnn.2003.1223955"
+    },
+    {
+      "work_id": "W203986095",
+      "title_clean": "Soft Computing in Finance",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-44429-9_8"
+    },
+    {
+      "work_id": "W2059635591",
+      "title_clean": "Artificial neural networks with feature transformation based on domain knowledge for the prediction of stock index futures",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/isaf.252"
+    },
+    {
+      "work_id": "W2062138926",
+      "title_clean": "Data mining for financial prediction and trading: application to single and multiple markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0957-4174(03)00113-1"
+    },
+    {
+      "work_id": "W2072289195",
+      "title_clean": "Neural network revisited: perception on modified Poincare map of financial time-series data",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.physa.2004.06.095"
+    },
+    {
+      "work_id": "W2074169904",
+      "title_clean": "Distribution forecasting of high frequency time series",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0167-9236(03)00083-6"
+    },
+    {
+      "work_id": "W2090580066",
+      "title_clean": "STOCK PRICE FORECASTING IN TAIWAN USING ELLIPSOIDAL FUZZY SYSTEM",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1080/10170660409509396"
+    },
+    {
+      "work_id": "W2101822308",
+      "title_clean": "Hybrid intelligent system for pricing the indices of dual-listing stock markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/iat.2003.1241129"
+    },
+    {
+      "work_id": "W2117400442",
+      "title_clean": "A stock price prediction model by using genetic network programming",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.11499/sicep.2004.0_63_3"
+    },
+    {
+      "work_id": "W2122590186",
+      "title_clean": "Predicting the exchange traded fund DIA with a combination of genetic algorithms and neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.eswa.2004.05.018"
+    },
+    {
+      "work_id": "W2138026596",
+      "title_clean": "Artificial neural networks for non-stationary time series",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/j.neucom.2004.04.002"
+    },
+    {
+      "work_id": "W2142375828",
+      "title_clean": "Intelligence and optimization of internet based services",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/is.2004.1344816"
+    },
+    {
+      "work_id": "W2162936541",
+      "title_clean": "Forecasting stock index increments using neural networks with trust region methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/ijcnn.2003.1223354"
+    },
+    {
+      "work_id": "W2163321693",
+      "title_clean": "Probability distributions, trading strategies and leverage: an application of Gaussian mixture models",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/for.935"
+    },
+    {
+      "work_id": "W2163383924",
+      "title_clean": "The study on the relationship among technical indicators and the development of stock index prediction system",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/nafips.2003.1226799"
+    },
+    {
+      "work_id": "W2164470708",
+      "title_clean": "Computerized profitunity approach based on fuzzy neural networks to shanghai stock market",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icsmc.2003.1244645"
+    },
+    {
+      "work_id": "W2167821121",
+      "title_clean": "Short term forecasting of stock market based on R/S analysis and fuzzy neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icsmc.2003.1244314"
+    },
+    {
+      "work_id": "W2540970041",
+      "title_clean": "Investigation of the effect of training and prediction window sizes on neural financial prediction models",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icmlc.2003.1259858"
+    },
+    {
+      "work_id": "W408872355",
+      "title_clean": "USING NON-PARAMETRIC SEARCH ALGORITHMS TO FORECAST DAILY EXCESS STOCK RETURNS",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0731-9053(04)19004-x"
+    },
+    {
+      "work_id": "W4236045872",
+      "title_clean": "A comparison between Fama and French's model and artificial neural networks in predicting the Chinese stock market",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0305-0548(04)00067-x"
+    },
+    {
+      "work_id": "W1529976091",
+      "title_clean": "Novel time series analysis and prediction of stock trading using fractal theory and time delayed neural network",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/icsmc.2003.1243804"
+    },
+    {
+      "work_id": "W2131545214",
+      "title_clean": "Novel Time Series Analysis and Prediction of Stock Trading Using Fractal Theory and Time-Delayed Neural Networks",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.3233/his-2004-11-209"
+    },
+    {
+      "work_id": "W3095574224",
+      "title_clean": "Novel Time Series Analysis and Prediction of Stock Trading Using Fractal Theory and Time-Delayed Neural Networks",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.5555/1232788.1232797"
+    },
+    {
+      "work_id": "W1485983574",
+      "title_clean": "Stock Trend Prediction Using Neurofuzzy Predictors Based on Brain Emotional Learning Algorithm",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-24844-6_43"
+    },
+    {
+      "work_id": "W1569757215",
+      "title_clean": "Forecasting the Volatility of Stock Index Returns: A Stochastic Neural Network Approach",
+      "taxonomy_case": "TODlate",
+      "TA": 2004,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-24767-8_98"
+    },
+    {
+      "work_id": "W111197492",
+      "title_clean": "Additional Learning in Computational Intelligence and its Applications to Risk Management Problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/b978-044451813-2/50008-7"
+    },
+    {
+      "work_id": "W135851637",
+      "title_clean": "Multi-branch Neural Networks and Its Application to Stock Price Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11552413_1"
+    },
+    {
+      "work_id": "W1490101707",
+      "title_clean": "An Intelligent Utilization of Neural Networks for Improving the Traditional Technical Analysis in the Stock Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11552413_2"
+    },
+    {
+      "work_id": "W1494155632",
+      "title_clean": "Select the Size of Training Set for Financial Forecasting with Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11427445_141"
+    },
+    {
+      "work_id": "W1508463275",
+      "title_clean": "A hybrid cognition system: application to stock market analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/ijcnn.1993.714353"
+    },
+    {
+      "work_id": "W1532528828",
+      "title_clean": "A Novel Adaptive Learning Algorithm for Stock Market Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11602613_45"
+    },
+    {
+      "work_id": "W1537935278",
+      "title_clean": "Explanation of Binarized Time Series using Genetic Learning Model of Investor Sentiment",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/cec.2005.1554999"
+    },
+    {
+      "work_id": "W1550237313",
+      "title_clean": "Time Delay Neural Networks and Genetic Algorithms for Detecting Temporal Patterns in Stock Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11539087_164"
+    },
+    {
+      "work_id": "W1590438506",
+      "title_clean": "Intelligent Data Analysis, Decision Making and Modelling Adaptive Financial Systems Using Hierarchical Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11552451_106"
+    },
+    {
+      "work_id": "W1850613925",
+      "title_clean": "Knowledge Discovery with SOM Networks in Financial Investment Strategy",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/ichis.2004.68"
+    },
+    {
+      "work_id": "W1937162169",
+      "title_clean": "Application of Bayesian Techniques for MLPs to Financial Time Series Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11589990_103"
+    },
+    {
+      "work_id": "W1973467509",
+      "title_clean": "A non-Gaussian model of stock returns: option smiles, credit skews, and a multi-time scale memory(Keynote Address)",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1117/12.610723"
+    },
+    {
+      "work_id": "W1977033623",
+      "title_clean": "A comparison of global, recurrent and smoothed-piecewise neural models for Istanbul stock exchange (ISE) prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.patrec.2005.03.026"
+    },
+    {
+      "work_id": "W1991747756",
+      "title_clean": "DECISION-MAKING MODEL FOR STOCK MARKETS BASED ON PARTICLE SWARM OPTIMIZATION ALGORITHM",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1142/s1793005705000184"
+    },
+    {
+      "work_id": "W2012422411",
+      "title_clean": "A hybrid approach based on neural networks and genetic algorithms to the study of profitability in the Spanish Stock Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1080/1350485042000329103"
+    },
+    {
+      "work_id": "W2016384360",
+      "title_clean": "Market index prediction using fuzzy Boolean nets",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/ichis.2005.71"
+    },
+    {
+      "work_id": "W2016509560",
+      "title_clean": "Forecasting annual excess stock returns via an adaptive network‐based fuzzy inference system",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1002/isaf.264"
+    },
+    {
+      "work_id": "W2025367085",
+      "title_clean": "Stock Market Prediction Using Multi Expression Programming",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/epia.2005.341268"
+    },
+    {
+      "work_id": "W2032170121",
+      "title_clean": "Forecasting stock market movement direction with support vector machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.cor.2004.03.016"
+    },
+    {
+      "work_id": "W2050969841",
+      "title_clean": "Risk analytics for hedge funds",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1117/12.599049"
+    },
+    {
+      "work_id": "W2064306541",
+      "title_clean": "Development of dynamic cognitive networks as complex systems approximators: validation in financial time series",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.asoc.2004.06.004"
+    },
+    {
+      "work_id": "W2070181657",
+      "title_clean": "A hybrid genetic-neural architecture for stock indexes forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.ins.2003.03.023"
+    },
+    {
+      "work_id": "W2095734771",
+      "title_clean": "Amnestic neural network for classification: application on stock trend prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icsssm.2005.1500149"
+    },
+    {
+      "work_id": "W2096771262",
+      "title_clean": "An implementation of knowledge based pattern recognition for financial prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/iccis.2004.1460415"
+    },
+    {
+      "work_id": "W2097623459",
+      "title_clean": "G probability-based method and its application",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icsmc.2004.1399824"
+    },
+    {
+      "work_id": "W2101466958",
+      "title_clean": "Forecasting stock market with fuzzy neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icmlc.2005.1527543"
+    },
+    {
+      "work_id": "W2110181305",
+      "title_clean": "A user friendly decision support system for dealing stocks using neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/ijcnn.1993.714025"
+    },
+    {
+      "work_id": "W2115399100",
+      "title_clean": "Data Mining — An Adaptive Neural Network Model for Financial Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icita.2005.109"
+    },
+    {
+      "work_id": "W2118106078",
+      "title_clean": "Probability distributions and leveraged trading strategies: an application of Gaussian mixture models to the Morgan Stanley Technology Index Tracking Fund",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1080/1469780500244320"
+    },
+    {
+      "work_id": "W2122305859",
+      "title_clean": "Candlestick Tutor: an intelligent tool for investment knowledge learning and sharing",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icalt.2005.82"
+    },
+    {
+      "work_id": "W2126701480",
+      "title_clean": "Stock prediction based on financial correlation",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1145/1068009.1068351"
+    },
+    {
+      "work_id": "W2128674951",
+      "title_clean": "Prediction in dynamic system a divide and conquer approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/smcia.2005.1466972"
+    },
+    {
+      "work_id": "W2130898662",
+      "title_clean": "Financial prediction using modified probabilistic learning network with embedded local linear models",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/cimsa.2004.1397236"
+    },
+    {
+      "work_id": "W2138021241",
+      "title_clean": "Univariate time series forecasting with fuzzy CMAC",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icmlc.2004.1384570"
+    },
+    {
+      "work_id": "W2152216294",
+      "title_clean": "Forecasting stock composite index by fuzzy support vector machines regression",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icmlc.2005.1527554"
+    },
+    {
+      "work_id": "W2153529452",
+      "title_clean": "Modelling Stock Returns With Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/nnat.1993.586052"
+    },
+    {
+      "work_id": "W2157109650",
+      "title_clean": "Tunable free parameters c and epsilon-tube in support vector regression for grey prediction model-SVRGM(1,1|C,e) approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icsmc.2004.1400694"
+    },
+    {
+      "work_id": "W2158779222",
+      "title_clean": "Adapting particle swarm optimization to stock markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/isda.2005.17"
+    },
+    {
+      "work_id": "W2163716107",
+      "title_clean": "Real stock trading using soft computing models",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/itcc.2005.238"
+    },
+    {
+      "work_id": "W2170854601",
+      "title_clean": "Stock tracking : a new multi-dimensional stock forecasting approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icif.2005.1592016"
+    },
+    {
+      "work_id": "W2803136372",
+      "title_clean": "Utilization of Soft Computing Techniques for Improving the Traditional Technical Analysis in the Financial Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.5687/sss.2005.149"
+    },
+    {
+      "work_id": "W3121719008",
+      "title_clean": "Cross-Correlation Measures in the High-Frequency Domain",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.2139/ssrn.841605"
+    },
+    {
+      "work_id": "W3125476711",
+      "title_clean": "Hybrid learning fuzzy neural models in stock price forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1080/02522667.2005.10699661"
+    },
+    {
+      "work_id": "W319355334",
+      "title_clean": "An Architecture-Altering and Training Methodology for Neural Logic Networks: Application in the banking sector",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2005.0,
+      "doi_clean": "10.5220/0001192100820093"
+    },
+    {
+      "work_id": "W2150575030",
+      "title_clean": "Financial forecasting using random subspace classifier",
+      "taxonomy_case": "TODlate",
+      "TA": 2005,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2004.1381085"
+    },
+    {
+      "work_id": "W1481858049",
+      "title_clean": "Application of multi-branch neural networks to stock market prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556303"
+    },
+    {
+      "work_id": "W1493390926",
+      "title_clean": "A Feature Selection Technique based on Distributional Differences",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.3745/jips.2006.2.1.023"
+    },
+    {
+      "work_id": "W1495618038",
+      "title_clean": "Stock Index Prediction Based on the Analytical Center of Version Space",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11760191_67"
+    },
+    {
+      "work_id": "W1513176872",
+      "title_clean": "An Improved OIF Elman Neural Network and Its Applications to Stock Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11892960_3"
+    },
+    {
+      "work_id": "W1525390208",
+      "title_clean": "Estimating market risk with neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1524/stnd.2006.24.2.233"
+    },
+    {
+      "work_id": "W1534851233",
+      "title_clean": "A Novel Nonlinear Neural Network Ensemble Model for Financial Time Series Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11758501_106"
+    },
+    {
+      "work_id": "W1538965516",
+      "title_clean": "Neural Networks, Fuzzy Inference Systems and Adaptive-Neuro Fuzzy Inference Systems for Financial Decision Making",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11893295_48"
+    },
+    {
+      "work_id": "W1558440373",
+      "title_clean": "An Improved Elman Neural Network with Profit Factors and Its Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11816157_34"
+    },
+    {
+      "work_id": "W1574878852",
+      "title_clean": "Utilization of NNs for Improving the Traditional Technical Analysis in the Financial Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11893011_84"
+    },
+    {
+      "work_id": "W1579499405",
+      "title_clean": "Online Forecasting of Stock Market Movement Direction Using the Improved Incremental Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11893295_49"
+    },
+    {
+      "work_id": "W1590360730",
+      "title_clean": "Vector quantized radial basis function neural network with embedded multiple local linear models for financial prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556302"
+    },
+    {
+      "work_id": "W1591036748",
+      "title_clean": "Fuzzy Forecasting with DNA Computing",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11925903_25"
+    },
+    {
+      "work_id": "W1596564722",
+      "title_clean": "Structural Learning of Neural Networks for Forecasting Stock Prices",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11893011_123"
+    },
+    {
+      "work_id": "W1601598096",
+      "title_clean": "A Technical Trading Indicator Based on Dynamical Consistent Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11840930_68"
+    },
+    {
+      "work_id": "W1641999427",
+      "title_clean": "A New Computational Method of Input Selection for Stock Market Forecasting with Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11758549_46"
+    },
+    {
+      "work_id": "W1974488897",
+      "title_clean": "Fault Diagnosis Competitive Neural Network Training Through Condition Monitoring of Industrial Machines and Stock Exchange Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1115/esda2006-95173"
+    },
+    {
+      "work_id": "W1998138216",
+      "title_clean": "A Neuro-Fuzzy Approach for Equity Valuation Based on Fundamental Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/nafips.2006.365441"
+    },
+    {
+      "work_id": "W2023904223",
+      "title_clean": "Application of Support Vector Machines in Paying Rate Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/icmse.2006.314265"
+    },
+    {
+      "work_id": "W2030292188",
+      "title_clean": "A DECISION TREE-BASED CLASSIFICATION APPROACH TO RULE EXTRACTION FOR SECURITY ANALYSIS",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1142/s0219622006001824"
+    },
+    {
+      "work_id": "W2038397575",
+      "title_clean": "A Study of Improving the Coherence in Multi-Step Ahead Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.2991/jcis.2006.152"
+    },
+    {
+      "work_id": "W2045585046",
+      "title_clean": "Stock Price Forecasting using Back Propagation Neural Networks with Time and Profit Based Adjusted Weight Factors",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/sice.2006.315683"
+    },
+    {
+      "work_id": "W2051166321",
+      "title_clean": "Genetically Optimized Artificial Neural Network for Financial Time Series Data Mining",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11903697_89"
+    },
+    {
+      "work_id": "W2059574481",
+      "title_clean": "A Trial for Improving the Traditional Technical Analysis Which Utilizes Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1541/ieejeiss.126.1324"
+    },
+    {
+      "work_id": "W2066495471",
+      "title_clean": "The Forecasting Research of Stock Price Index by the Symbol Sequence",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/icmse.2006.314035"
+    },
+    {
+      "work_id": "W2069365665",
+      "title_clean": "A neural evolutionary approach to financial modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1145/1143997.1144263"
+    },
+    {
+      "work_id": "W2073047957",
+      "title_clean": "Nonlinear forecast of financial time series through dynamical calendar correction",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1080/17446540500461786"
+    },
+    {
+      "work_id": "W2090026055",
+      "title_clean": "Self-organizing maps could improve the classification of Spanish mutual funds",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.ejor.2004.12.018"
+    },
+    {
+      "work_id": "W2091743603",
+      "title_clean": "Refined Group Learning Based on XCS and Neural Network in Intelligent Financial Decision Support System",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/isda.2006.253736"
+    },
+    {
+      "work_id": "W2098408551",
+      "title_clean": "Stock Market Price Prediction using Cyclic Self-Organizing Hierarchical CMAC",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/icarcv.2006.345438"
+    },
+    {
+      "work_id": "W2100735204",
+      "title_clean": "An ETF Trading Decision Support System by Using Neural Network and Technical Indicators",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.247064"
+    },
+    {
+      "work_id": "W2101465260",
+      "title_clean": "Artificial neural networks with evolutionary instance selection for financial forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.eswa.2005.10.007"
+    },
+    {
+      "work_id": "W2110237869",
+      "title_clean": "Recurrent neural network for dynamic portfolio selection",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1016/j.amc.2005.08.031"
+    },
+    {
+      "work_id": "W2110537604",
+      "title_clean": "Utilizing Generalized Growing and Pruning Algorithm for Radial Basis Function (GGAP-RBF) Network in Predicting IPOs Performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.247258"
+    },
+    {
+      "work_id": "W2111204393",
+      "title_clean": "Stock Trading Using RSPOP: A Novel Rough Set-Based Neuro-Fuzzy Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/tnn.2006.875996"
+    },
+    {
+      "work_id": "W2142408535",
+      "title_clean": "Dynamic Asset Allocation Strategy Based on Estimated Excess Demand",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/chicc.2006.4346886"
+    },
+    {
+      "work_id": "W2145613766",
+      "title_clean": "Application of Support Vector Machines in Debt to GDP Ratio Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/icmlc.2006.258504"
+    },
+    {
+      "work_id": "W2158013599",
+      "title_clean": "Study on Modeling and Application of a Chaotic Series Forecasting Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/wcica.2006.1713265"
+    },
+    {
+      "work_id": "W2168884668",
+      "title_clean": "Financial Prediction of Major Indices using Computational Efficient Artificial Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.246982"
+    },
+    {
+      "work_id": "W2169840916",
+      "title_clean": "Application of Innovations Feedback Neural Networks in the Prediction of Ups and Downs Value of Stock Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/wcica.2006.1713158"
+    },
+    {
+      "work_id": "W2289642014",
+      "title_clean": "Neural Networks for the Prediction of Stock Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1080/02564602.2006.11657936"
+    },
+    {
+      "work_id": "W2296403394",
+      "title_clean": "A Modified Particle Swarm Algorithm Combined with Fuzzy Neural Network with Application to Financial Risk Early Warning",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/apscc.2006.12"
+    },
+    {
+      "work_id": "W2316993160",
+      "title_clean": "Trading Rules on the Stock Markets Using Genetic Network Programming with Importance Index",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.9746/sicetr1965.42.559"
+    },
+    {
+      "work_id": "W2560094209",
+      "title_clean": "FINANCIAL FORECASTING USING NEURAL NETWORKS",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.17770/etr2003vol1.2027"
+    },
+    {
+      "work_id": "W4248180676",
+      "title_clean": "An ETF Trading Decision Support System by Using Neural Network and Technical Indicators",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.1716414"
+    },
+    {
+      "work_id": "W4248994607",
+      "title_clean": "Financial Prediction of Major Indices using Computational Efficient Artificial Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.1716372"
+    },
+    {
+      "work_id": "W50728790",
+      "title_clean": "Dependency Mining in Large Sets of Stock Market Trading Rules",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/0-387-23484-5_32"
+    },
+    {
+      "work_id": "W85467525",
+      "title_clean": "Comparison of Forecasting Performance of AR, STAR and ANN Models on the Chinese Stock Market Index",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11760191_68"
+    },
+    {
+      "work_id": "W1546398514",
+      "title_clean": "Recurrent Self-Organising Maps and Local Support Vector Machine Models for Exchange Rate Prediction",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/11760191_74"
+    },
+    {
+      "work_id": "W1606347643",
+      "title_clean": "Predicting Stock Market Time Series Using Evolutionary Artificial Neural Networks with Hurst Exponent Input Windows",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/11941439_66"
+    },
+    {
+      "work_id": "W1608157127",
+      "title_clean": "A Brain-Inspired Cerebellar Associative Memory Approach to Option Pricing and Arbitrage Trading",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/11893295_42"
+    },
+    {
+      "work_id": "W2028827524",
+      "title_clean": "Data preprocessing for stock market forecasting using random subspace classifier network",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556304"
+    },
+    {
+      "work_id": "W2105946505",
+      "title_clean": "Application of Ridge Polynomial Neural Networks to Financial Time Series Prediction",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2006.246783"
+    },
+    {
+      "work_id": "W2109181216",
+      "title_clean": "Comparison of support-vector machines and back propagation neural networks in forecasting the six major Asian stock markets",
+      "taxonomy_case": "TODlate",
+      "TA": 2006,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1504/ijef.2006.008837"
+    },
+    {
+      "work_id": "W1216440120",
+      "title_clean": "Forecasting the Jordanian Stock Prices Using Artificial Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1115/1.802655.paper42"
+    },
+    {
+      "work_id": "W125342689",
+      "title_clean": "Portfolio Optimization Through Elastic Maps: Some Evidence from the Italian Stock Exchange",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-74827-4_80"
+    },
+    {
+      "work_id": "W1486033696",
+      "title_clean": "Towards Automated Share Investment System",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-36247-0_5"
+    },
+    {
+      "work_id": "W1514435006",
+      "title_clean": "New Perspective for Structural Learning Method of Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-72950-1_24"
+    },
+    {
+      "work_id": "W1515832177",
+      "title_clean": "A System for Efficient Portfolio Management",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-77226-2_98"
+    },
+    {
+      "work_id": "W1587082012",
+      "title_clean": "Stock Index Prediction Based on Adaptive Training and Pruning Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-72393-6_55"
+    },
+    {
+      "work_id": "W1588805258",
+      "title_clean": "Stock Prediction Using FCMAC-BYY",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-72393-6_42"
+    },
+    {
+      "work_id": "W1769018856",
+      "title_clean": "Prediction of Golden Cross and Dead Cross by Neural Networks and Its Utilization",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-74827-4_81"
+    },
+    {
+      "work_id": "W184128875",
+      "title_clean": "Stock Trading Based on Neural Network Modeling and Fuzzy-Technical Indicators",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1115/1.802655.paper39"
+    },
+    {
+      "work_id": "W1978520392",
+      "title_clean": "A fusion model of HMM, ANN and GA for stock market forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.eswa.2006.04.007"
+    },
+    {
+      "work_id": "W1990532738",
+      "title_clean": "BIOLOGICAL BRAIN‐INSPIRED GENETIC COMPLEMENTARY LEARNING FOR STOCK MARKET AND BANK FAILURE PREDICTION1",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1111/j.1467-8640.2007.00303.x"
+    },
+    {
+      "work_id": "W2002203871",
+      "title_clean": "Flexible neural trees ensemble for stock index modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.neucom.2006.10.005"
+    },
+    {
+      "work_id": "W2002438623",
+      "title_clean": "Critical factors for determining market price of stocks traded on the Korean Stock Exchanges (KSE)",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1504/ijista.2007.011571"
+    },
+    {
+      "work_id": "W2003264966",
+      "title_clean": "Automated trading on financial instruments with evolved neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1145/1276958.1277387"
+    },
+    {
+      "work_id": "W2008938188",
+      "title_clean": "Stock Price forecasting using PSO-trained neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/cec.2007.4424837"
+    },
+    {
+      "work_id": "W2034192144",
+      "title_clean": "Stock Price Prediction Based on Fuzzy Logic",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icmlc.2007.4370347"
+    },
+    {
+      "work_id": "W2037641724",
+      "title_clean": "Fundamental Analysis of Stock Trading Systems using Classification Techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icmlc.2007.4370359"
+    },
+    {
+      "work_id": "W2044196240",
+      "title_clean": "A neurofuzzy model for stock market trading",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1080/13504850500425717"
+    },
+    {
+      "work_id": "W2074790379",
+      "title_clean": "Kernel principal component analysis and support vector machines for stock price prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2002.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1080/07408170600897486"
+    },
+    {
+      "work_id": "W2093161765",
+      "title_clean": "Stock market prediction of S&amp;#x00026;P 500 and DJIA using Bacterial Foraging Optimization Technique",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/cec.2007.4424794"
+    },
+    {
+      "work_id": "W2097286759",
+      "title_clean": "Extracting Rules of Initial Returns Using Attribute Selection and Entropy-Based Rough Sets in Electronic Firm",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/fskd.2007.284"
+    },
+    {
+      "work_id": "W2097746397",
+      "title_clean": "MNFS-FPM: A novel memetic neuro-fuzzy system based financial portfolio management",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/cec.2007.4424792"
+    },
+    {
+      "work_id": "W2107721024",
+      "title_clean": "Neuro-evolutionary approach to stock market prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/ijcnn.2007.4371354"
+    },
+    {
+      "work_id": "W2108360946",
+      "title_clean": "Neural Network vs. Linear Models for Stock Market Sectors Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/ijcnn.2007.4371157"
+    },
+    {
+      "work_id": "W2117213837",
+      "title_clean": "Study on the VaR Model Based on the Simulation of Support Vector Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2002.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icmlc.2007.4370613"
+    },
+    {
+      "work_id": "W2135617546",
+      "title_clean": "Procedural Neural Network Based on Statistical Features",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icnc.2007.574"
+    },
+    {
+      "work_id": "W2137634615",
+      "title_clean": "A hybrid approach based on neural networks and genetic algorithms for detecting temporal patterns in stock markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.asoc.2006.03.004"
+    },
+    {
+      "work_id": "W2139997280",
+      "title_clean": "Hybrid Intelligent Trading Approach XCS Neural Network Model for Taiwan Stock Index Trend Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/iccit.2007.374"
+    },
+    {
+      "work_id": "W2141910215",
+      "title_clean": "Using Neural Network and Genetic Programming Techniques to Forecast Inter-Commodity Spreads",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icicic.2007.614"
+    },
+    {
+      "work_id": "W2148999633",
+      "title_clean": "A Hybrid Neurogenetic Approach for Stock Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/tnn.2007.891629"
+    },
+    {
+      "work_id": "W2150068769",
+      "title_clean": "Softcomputing Approach for Stock Price Trend Forecasting from Multivariate Time Series",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icicic.2007.527"
+    },
+    {
+      "work_id": "W2161103910",
+      "title_clean": "Predicting Stock Prices Using a Hybrid Kohonen Self Organizing Map (SOM)",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/hicss.2007.441"
+    },
+    {
+      "work_id": "W2164903786",
+      "title_clean": "Automatically Recognizing Stock Patterns Using RPCL Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.2991/iske.2007.28"
+    },
+    {
+      "work_id": "W2183365078",
+      "title_clean": "NEURAL NETWORK MODEL VS. SARIMA MODEL IN FORECASTING KOREAN STOCK PRICE INDEX (KOSPI)",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.48009/2_iis_2007_372-378"
+    },
+    {
+      "work_id": "W2487204163",
+      "title_clean": "Studying the Effect that a Linear Transformation has on the Time-Series Prediction Ability of an Evolutionary Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1142/9789812709677_0086"
+    },
+    {
+      "work_id": "W2541423034",
+      "title_clean": "Dynamic Targets for Stock Market Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icspc.2007.4728495"
+    },
+    {
+      "work_id": "W2751747106",
+      "title_clean": "Forecasting the Change and Direction of Change in Ise Sector Indices: An Artificial Neural Network Application",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.2139/ssrn.3008578"
+    },
+    {
+      "work_id": "W2899279621",
+      "title_clean": "Levenberg-Marquardt Algorithm for Karachi Stock Exchange Share Rates Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.5281/zenodo.1071284"
+    },
+    {
+      "work_id": "W3148668250",
+      "title_clean": "The Efficacy of Neural Networks and Simple Technical Indicators in Predicting Stock Markets",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/iccit.2007.4420595"
+    },
+    {
+      "work_id": "W3148811755",
+      "title_clean": "Hybrid Intelligent Trading Approach XCS Neural Network Model for Taiwan Stock Index Trend Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/iccit.2007.4420453"
+    },
+    {
+      "work_id": "W2023441153",
+      "title_clean": "A multiscale statistical model for time series forecasting",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1117/12.722198"
+    },
+    {
+      "work_id": "W2035853488",
+      "title_clean": "Predicting movement directions of stock index futures by support vector models with data preprocessing",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ieem.2007.4419173"
+    },
+    {
+      "work_id": "W2168816734",
+      "title_clean": "Modeling chaotic behavior of Dhaka Stock Market Index values using the neuro-fuzzy model",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/iccitechn.2007.4579362"
+    },
+    {
+      "work_id": "W2501445006",
+      "title_clean": "Estimating the Conditional Density of Returns Based on Neural Network",
+      "taxonomy_case": "TODlate",
+      "TA": 2007,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1142/9789812709677_0039"
+    },
+    {
+      "work_id": "W1509935810",
+      "title_clean": "Prediction of First-Day Returns of Initial Public Offering in the US Stock Market Using Rule Extraction from Support Vector Machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-75390-2_8"
+    },
+    {
+      "work_id": "W1527421868",
+      "title_clean": "Support vector regression based GARCH model with application to forecasting volatility of financial returns",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.18452/4106"
+    },
+    {
+      "work_id": "W1531956449",
+      "title_clean": "MENN Method Applications for Stock Market Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-87732-5_4"
+    },
+    {
+      "work_id": "W153293020",
+      "title_clean": "Financial Prediction with Neuro-fuzzy Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-69731-2_105"
+    },
+    {
+      "work_id": "W1564490700",
+      "title_clean": "Predicting Trading Signals of Stock Market Indices Using Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-89378-3_53"
+    },
+    {
+      "work_id": "W1605266637",
+      "title_clean": "CHICAGO: A Fast and Accurate Method for Portfolio Risk",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.2139/ssrn.1126706"
+    },
+    {
+      "work_id": "W1771264589",
+      "title_clean": "Neural Network with Matrix Inputs",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.15388/informatica.2008.225"
+    },
+    {
+      "work_id": "W184741606",
+      "title_clean": "Prediction Method for Real Thai Stock Index Based on Neurofuzzy Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-0-387-74935-8_24"
+    },
+    {
+      "work_id": "W1965805826",
+      "title_clean": "Application of wrapper approach and composite classifier to the stock trend prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.eswa.2007.05.035"
+    },
+    {
+      "work_id": "W1966251796",
+      "title_clean": "Prediction of S&amp;#x00026;P 500 and DJIA stock indices using Particle Swarm Optimization technique",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/cec.2008.4630960"
+    },
+    {
+      "work_id": "W1975597002",
+      "title_clean": "Resource allocation neural network in portfolio selection",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.eswa.2007.07.031"
+    },
+    {
+      "work_id": "W1986818175",
+      "title_clean": "Fractal connectivity of long-memory networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1103/physreve.77.036104"
+    },
+    {
+      "work_id": "W2007614242",
+      "title_clean": "An empirical research of forecasting model based on the generalized regression neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ical.2008.4636682"
+    },
+    {
+      "work_id": "W2015274158",
+      "title_clean": "The application of the self-organizing map, the k-means algorithm and the multi-layer perceptron to the detection of technical trading patterns",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1080/09603100701367385"
+    },
+    {
+      "work_id": "W2023149277",
+      "title_clean": "A Neural Network Approach Based on Agent to Predict Stock Performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/wicom.2008.2372"
+    },
+    {
+      "work_id": "W2028478117",
+      "title_clean": "Learning algorithm and application of segment procedure neural network mode",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/grc.2008.4664781"
+    },
+    {
+      "work_id": "W2036927554",
+      "title_clean": "Short term forecasting with support vector machines and application to stock price prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1080/03081070601068595"
+    },
+    {
+      "work_id": "W2048206449",
+      "title_clean": "Research on prediction method based on neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ccdc.2008.4597777"
+    },
+    {
+      "work_id": "W2049878772",
+      "title_clean": "Soft computing in the forecasting of the stock exchange of Thailand (SET)",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icmit.2008.4654554"
+    },
+    {
+      "work_id": "W2050481597",
+      "title_clean": "Model and simulation of stock market based on agent",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icinfa.2008.4608005"
+    },
+    {
+      "work_id": "W2077450031",
+      "title_clean": "Application of a hierarchical coevolutionary fuzzy system for financial prediction and trading",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/cec.2008.4630957"
+    },
+    {
+      "work_id": "W2079295191",
+      "title_clean": "Application of Fuzzy Time Sequence in Stock Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icicic.2008.162"
+    },
+    {
+      "work_id": "W2080041588",
+      "title_clean": "Design of flexible neural trees using multi expression programming",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ccdc.2008.4597554"
+    },
+    {
+      "work_id": "W2082138277",
+      "title_clean": "A MODIFIED LAMSTAR NEURAL NETWORK AND ITS APPLICATIONS",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1142/s0129065708001634"
+    },
+    {
+      "work_id": "W2095975830",
+      "title_clean": "The prediction of applying Smooth Support Vector Regression and Back Propagation Network in mutual fund performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2008.4634250"
+    },
+    {
+      "work_id": "W2099013025",
+      "title_clean": "Theoretical and Empirical Analysis of the Learning Rate and Momentum Factor in Neural Network Modeling for Stock Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-92137-0_76"
+    },
+    {
+      "work_id": "W2103284409",
+      "title_clean": "Integration of an Improved Particle Swarm Algorithm and Fuzzy Neural Network for Shanghai Stock Market Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/peits.2008.85"
+    },
+    {
+      "work_id": "W2103462914",
+      "title_clean": "Applying the Extended Classifier System to Trade Interest Rate Futures Based on Technical Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/isda.2008.219"
+    },
+    {
+      "work_id": "W2104785403",
+      "title_clean": "An integrated stock market forecasting model using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1504/ijbfmi.2008.020813"
+    },
+    {
+      "work_id": "W2114934608",
+      "title_clean": "Daily Stock Price Prediction Using Fuzzy Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.3745/kipstb.2008.15-b.6.603"
+    },
+    {
+      "work_id": "W2115499157",
+      "title_clean": "Empirical Analysis of Optimal Hidden Neurons in Neural Network Modeling for Stock Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/paciia.2008.363"
+    },
+    {
+      "work_id": "W2120139069",
+      "title_clean": "Supervised classification of share price trends",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.ins.2008.06.002"
+    },
+    {
+      "work_id": "W2121526280",
+      "title_clean": "Comparison of GARCH and neural network methods in financial time series prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/iccitechn.2008.4803094"
+    },
+    {
+      "work_id": "W2121610565",
+      "title_clean": "Comparisons of Stock Rates Prediction Accuracy Using Different Technical Indicators with Backpropagation Neural Network and Genetic Algorithm Based Backpropagation Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icetet.2008.59"
+    },
+    {
+      "work_id": "W2122420334",
+      "title_clean": "Prediction of Golden Cross and Dead Cross by artificial neural networks could contribute a lot for constructing an intelligent decision support system for dealing stocks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/iccas.2008.4694284"
+    },
+    {
+      "work_id": "W2123970402",
+      "title_clean": "Application of particle swarm optimization algorithm to decision making model incorporating cluster analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/hsi.2008.4581414"
+    },
+    {
+      "work_id": "W2124756024",
+      "title_clean": "Forecasting financial time series with support vector machines based on dynamic kernels",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/smcia.2008.5045969"
+    },
+    {
+      "work_id": "W2131306544",
+      "title_clean": "A Quantitative Study on the Mutual Fund Rating with LDA",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/kam.2008.23"
+    },
+    {
+      "work_id": "W2132290972",
+      "title_clean": "Stock Price Prediction and Trend Prediction Using Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icetet.2008.223"
+    },
+    {
+      "work_id": "W2137167428",
+      "title_clean": "Data Modeling for Kuala Lumpur Composite Index with ANFIS",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ams.2008.56"
+    },
+    {
+      "work_id": "W2139160703",
+      "title_clean": "Neural Network Approach Based on Agent to Predict Stock Performance",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/csse.2008.1218"
+    },
+    {
+      "work_id": "W2145097934",
+      "title_clean": "New Neural Network Based on Ant Colony Algorithm for Financial Data Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/iih-msp.2008.126"
+    },
+    {
+      "work_id": "W2148360625",
+      "title_clean": "Quantitative study on candlestick pattern for Shenzhen Stock Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icsmc.2008.4811250"
+    },
+    {
+      "work_id": "W2155723353",
+      "title_clean": "A Region Reproduction Algorithm for Optimization of Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icnc.2008.408"
+    },
+    {
+      "work_id": "W2155744005",
+      "title_clean": "DJIA stock selection assisted by neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.eswa.2007.06.039"
+    },
+    {
+      "work_id": "W2158196938",
+      "title_clean": "Neuro-evolutionary Decision Support System for Financial Time Series Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-87656-4_23"
+    },
+    {
+      "work_id": "W2158483458",
+      "title_clean": "TSK Fuzzy Inference System Based GARCH Model for Forecasting Exchange Rate Volatility",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/fskd.2008.228"
+    },
+    {
+      "work_id": "W2159720850",
+      "title_clean": "SOM2W and RBF Neural Network-Based Hybrid Models and Their Applications to New Share Pricing",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icnc.2008.346"
+    },
+    {
+      "work_id": "W2161908013",
+      "title_clean": "Forecasting Stock Exchange Movements Using Artificial Neural Network Models and Hybrid Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-0-387-87685-6_17"
+    },
+    {
+      "work_id": "W2162389778",
+      "title_clean": "A TSK type fuzzy rule based system for stock price prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.eswa.2006.08.020"
+    },
+    {
+      "work_id": "W2165926399",
+      "title_clean": "Long-term forecasting in financial stock market using accelerated LMA on neuro-fuzzy structure and additional fuzzy C-Means clustering for optimizing the GMFs.",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ijcnn.2008.4634367"
+    },
+    {
+      "work_id": "W2167355405",
+      "title_clean": "Stock Price Time Series Prediction using Neuro-Fuzzy with Support Vector Guideline System",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/snpd.2008.55"
+    },
+    {
+      "work_id": "W2167931166",
+      "title_clean": "Combining Technical Analysis and Support Vector Machine for Stock Trading",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/his.2008.76"
+    },
+    {
+      "work_id": "W2168392282",
+      "title_clean": "The Use of Neural Networks in the Prediction of the Stock Exchange of Thailand (SET) Index",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/cimca.2008.83"
+    },
+    {
+      "work_id": "W2171305054",
+      "title_clean": "Mutual Fund Performance Evaluation System Using Fast Adaptive Neural Network Classifier",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icnc.2008.756"
+    },
+    {
+      "work_id": "W2538853653",
+      "title_clean": "A Short-Term Prediction Method of Shanghai Composite Index Based on Back Propagation Neural Network and Inheritance Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/isbim.2008.71"
+    },
+    {
+      "work_id": "W2742076167",
+      "title_clean": "TIME SERIES FORECASTING USING AN ARTIFICIAL NEURAL NETWORK INSTOCK MARKET PRICES",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.4301/contecsi996932008690"
+    },
+    {
+      "work_id": "W3083181011",
+      "title_clean": "Estimating the Models of Stock Prices Forecasting in the Arab Capital Markets and Testing their Accuracy",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.33899/tanra.2008.161738"
+    },
+    {
+      "work_id": "W4238702305",
+      "title_clean": "Forecasting Model of Chinese Stock Index by Stochastic Time Effective Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/wicom.2008.2533"
+    },
+    {
+      "work_id": "W4380606176",
+      "title_clean": "APPLICATION OF ARTIFICIAL NEURAL NETWORKS USING HIJRI LUNAR TRANSACTION AS EXTRACTED VARIABLES TO PREDICT STOCK TREND DIRECTION",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 1998.0,
+      "TI": 2008.0,
+      "doi_clean": "10.51200/ljms.vi.2971"
+    },
+    {
+      "work_id": "W1445356104",
+      "title_clean": "A New Fuzzy DSS/ES for Stock Portfolio Selection using Technical and Fundamental Approaches in Parallel",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.5281/zenodo.1078396"
+    },
+    {
+      "work_id": "W146247403",
+      "title_clean": "Learning and Technical Market -Effects of In-Sample Data Selection-",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.20965/jaciii.2009.p0726"
+    },
+    {
+      "work_id": "W1521212617",
+      "title_clean": "Pronóstico del índice general de la bolsa de valores de Colombia usando redes neuronales",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.22517/23447214.2889"
+    },
+    {
+      "work_id": "W1534119738",
+      "title_clean": "Data Driven Rank Ordering and Its Application to Financial Portfolio Construction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-10488-6_25"
+    },
+    {
+      "work_id": "W1558978912",
+      "title_clean": "Direction-of-Change Financial Time Series Forecasting Using Neural Networks: A Bayesian Approach",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-90-481-2311-7_44"
+    },
+    {
+      "work_id": "W1590521148",
+      "title_clean": "Financial Trading Systems Using Artificial Neural Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.4018/978-1-60566-026-4.ch243"
+    },
+    {
+      "work_id": "W1705826416",
+      "title_clean": "Forecasting Stock Market with Neural Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.2139/ssrn.1327544"
+    },
+    {
+      "work_id": "W186153872",
+      "title_clean": "Isolating Stock Prices Variation with Neural Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-03969-0_37"
+    },
+    {
+      "work_id": "W1879766028",
+      "title_clean": "“Dead” Chromosomes and Their Elimination in the Neuro-Genetic Stock Index Prediction System",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-10684-2_67"
+    },
+    {
+      "work_id": "W1900463929",
+      "title_clean": "A Hybrid Neural Network-Based Trading System",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-02319-4_84"
+    },
+    {
+      "work_id": "W1972701533",
+      "title_clean": "Forecasting stock returns using variable selections with Genetic Algorithm and Artificial Neural-Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/paciia.2009.5406461"
+    },
+    {
+      "work_id": "W1981531537",
+      "title_clean": "A two-stage architecture for stock price forecasting by integrating self-organizing map and support vector regression",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2008.10.065"
+    },
+    {
+      "work_id": "W1985548922",
+      "title_clean": "Adaptation of the projection-slice theorem for stock valuation estimation using random Markov fields",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1117/12.820420"
+    },
+    {
+      "work_id": "W1985927123",
+      "title_clean": "Candlestick Analysis based Short Term Prediction of Stock Price Fluctuation using SOM-CBR",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/iadcc.2009.4809230"
+    },
+    {
+      "work_id": "W2029921820",
+      "title_clean": "Development and performance evaluation of FLANN based model for forecasting of stock markets",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2008.08.008"
+    },
+    {
+      "work_id": "W2030005958",
+      "title_clean": "Stock market prediction of S&amp;P 500 via combination of improved BCO approach and BP neural network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2008.11.028"
+    },
+    {
+      "work_id": "W2042660893",
+      "title_clean": "Trading strategy design in financial investment through a turning points prediction scheme",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2008.11.014"
+    },
+    {
+      "work_id": "W2050748604",
+      "title_clean": "Neural network earnings per share forecasting models: A comparison of backward propagation and the genetic algorithm",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.dss.2008.12.011"
+    },
+    {
+      "work_id": "W2055503689",
+      "title_clean": "Prediction of Stock Market Index Movement by Ten Data Mining Techniques",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.5539/mas.v3n12p28"
+    },
+    {
+      "work_id": "W2071825902",
+      "title_clean": "Hybrid approach to the Japanese candlestick method for financial forecasting",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2008.06.050"
+    },
+    {
+      "work_id": "W2085708398",
+      "title_clean": "Evolving and clustering fuzzy decision tree for financial time series data forecasting",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2008.02.025"
+    },
+    {
+      "work_id": "W2092641980",
+      "title_clean": "Efficient prediction of stock market indices using adaptive bacterial foraging optimization (ABFO) and BFO based techniques",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2009.01.012"
+    },
+    {
+      "work_id": "W2098657866",
+      "title_clean": "Extracting Garch Effects from Asset Returns Using Robust NMF",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/dsp.2009.4785921"
+    },
+    {
+      "work_id": "W2100270817",
+      "title_clean": "A New Algorithm of Neural Network and Prediction in China Stock Market",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/paccs.2009.140"
+    },
+    {
+      "work_id": "W2111351844",
+      "title_clean": "Non-Negative Matrix Factorization for Stock Market Pricing",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/bmei.2009.5304773"
+    },
+    {
+      "work_id": "W2112740259",
+      "title_clean": "An Improved OIF Elman Neural Network Model with Direction Profit Factor and Its Applications",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icmv.2009.39"
+    },
+    {
+      "work_id": "W2116152205",
+      "title_clean": "Integrating a Piecewise Linear Representation Method and a Neural Network Model for Stock Trading Points Prediction",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/tsmcc.2008.2007255"
+    },
+    {
+      "work_id": "W2124329639",
+      "title_clean": "Integration of Unascertained Method and Neural Networks in Financial Early Warning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/bife.2009.23"
+    },
+    {
+      "work_id": "W2124640598",
+      "title_clean": "Stock Yield Forecast Based on LS-SVM in Bayesian Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1985.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/fcc.2009.34"
+    },
+    {
+      "work_id": "W2129777113",
+      "title_clean": "Forecasting Stock Price Using Macroeconomic Variables: A Hybrid ARDL, ARIMA and Artificial Neural Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icife.2009.23"
+    },
+    {
+      "work_id": "W2134212447",
+      "title_clean": "A New Neural-Based Market Prediction Computing Approach",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icnc.2009.295"
+    },
+    {
+      "work_id": "W2134245942",
+      "title_clean": "L-GEM based MCS aided candlestick pattern investment strategy in the Shenzhen stock market",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icmlc.2009.5212499"
+    },
+    {
+      "work_id": "W2136126870",
+      "title_clean": "An Associated-Memory-Based Stock Price Predictor",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-04277-5_35"
+    },
+    {
+      "work_id": "W2138721623",
+      "title_clean": "A fuzzy approach to stock market timing",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icics.2009.5397661"
+    },
+    {
+      "work_id": "W2140308831",
+      "title_clean": "From an artificial neural network to a stock market day-trading system: A case study on the BM&amp;#x00026;F BOVESPA",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/ijcnn.2009.5179050"
+    },
+    {
+      "work_id": "W2152001521",
+      "title_clean": "Stock price prediction using neural networks with RasID‐GA",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/tee.20423"
+    },
+    {
+      "work_id": "W2154023761",
+      "title_clean": "Price Forecast for Gold Futures Based on GA-BP Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1985.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icmss.2009.5302242"
+    },
+    {
+      "work_id": "W2156706050",
+      "title_clean": "Stock Return Forecast with LS-SVM and Particle Swarm Optimization",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 1985.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/bife.2009.42"
+    },
+    {
+      "work_id": "W2158319787",
+      "title_clean": "Selected Malaysia stock predictions using artificial neural network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/cspa.2009.5069265"
+    },
+    {
+      "work_id": "W2167216654",
+      "title_clean": "Stock Index Forecast with Back Propagation Neural Network Optimized by Genetic Algorithm",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icic.2009.441"
+    },
+    {
+      "work_id": "W2168920005",
+      "title_clean": "Multi-objective optimization with an evolutionary artificial neural network for financial forecasting",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1145/1569901.1570096"
+    },
+    {
+      "work_id": "W2170392798",
+      "title_clean": "Estimation for Up/Down Fluctuation of Stock Prices by Using Neural Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2009,
+      "TT": 2009.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-04757-2_19"
+    },
+    {
+      "work_id": "W1493134104",
+      "title_clean": "Application of BP Neural Network in Stock Market Prediction",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-01513-7_119"
+    },
+    {
+      "work_id": "W1974891822",
+      "title_clean": "Stock index prediction: A comparison of MARS, BPN and SVR in an emerging market",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/ieem.2009.5373010"
+    },
+    {
+      "work_id": "W1977906636",
+      "title_clean": "Overview of quantitative news interpretation methods applied in financial market predictions",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.3311/pp.so.2009-1.02"
+    },
+    {
+      "work_id": "W1980025918",
+      "title_clean": "Application Study of BP Neural Network on Stock Market Prediction",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/his.2009.248"
+    },
+    {
+      "work_id": "W1997144655",
+      "title_clean": "Application of Unascertained Neural Networks to Financial Early Warning",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/isecs.2009.133"
+    },
+    {
+      "work_id": "W2030908561",
+      "title_clean": "Non-stationary and stationary prediction of financial time series using dynamic ridge polynomial neural network",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.neucom.2008.12.005"
+    },
+    {
+      "work_id": "W2038370770",
+      "title_clean": "Solve fractal dimension of Shanghai stock market by RBF neural networks",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icmse.2009.5317961"
+    },
+    {
+      "work_id": "W2043406008",
+      "title_clean": "A combination of hidden Markov model and fuzzy model for stock market forecasting",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.neucom.2008.09.029"
+    },
+    {
+      "work_id": "W2047354067",
+      "title_clean": "A prediction algorithm for time series based on adaptive model selection",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.eswa.2007.11.021"
+    },
+    {
+      "work_id": "W2049916782",
+      "title_clean": "Forecasting stock market short-term trends using a neuro-fuzzy based methodology",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.eswa.2009.02.043"
+    },
+    {
+      "work_id": "W2113483316",
+      "title_clean": "Topology Regressive Distributed Model for Financial Time Series Prediction",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icnc.2009.619"
+    },
+    {
+      "work_id": "W2120917074",
+      "title_clean": "A Statistical Neural Network Approach for Value-at-Risk Analysis",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/cso.2009.350"
+    },
+    {
+      "work_id": "W2130925123",
+      "title_clean": "Decision Making Modeling for Stock Portfolio Formation Process through Adaptive Neural Fuzzy Network",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icacc.2009.57"
+    },
+    {
+      "work_id": "W2132962462",
+      "title_clean": "Adaptive Neuro Fuzzy Inference Systems for High Frequency Financial Trading and Forecasting",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/advcomp.2009.23"
+    },
+    {
+      "work_id": "W2133039683",
+      "title_clean": "Financial Market Trading System With a Hierarchical Coevolutionary Fuzzy Predictive Model",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/tevc.2008.911682"
+    },
+    {
+      "work_id": "W2149430708",
+      "title_clean": "Interweave Neural Networks with Evolutionary Algorithms, Cellular Computing, Bayesian Learning and Ensemble Learning",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/bife.2009.25"
+    },
+    {
+      "work_id": "W2149998058",
+      "title_clean": "Financial trend forecasting with fuzzy chaotic oscillatory-based neural networks (CONN)",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/fuzzy.2009.5277326"
+    },
+    {
+      "work_id": "W2172200702",
+      "title_clean": "Financial time series prediction using exogenous series and combined neural networks",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/ijcnn.2009.5178949"
+    },
+    {
+      "work_id": "W4247505278",
+      "title_clean": "Dynamic interaction networks in modelling and predicting the behaviour of multiple interactive stock markets",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1002/isaf.300"
+    },
+    {
+      "work_id": "W4250626636",
+      "title_clean": "Financial Market Trading System With a Hierarchical Coevolutionary Fuzzy Predictive Model",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/tevc.2007.911682"
+    },
+    {
+      "work_id": "W4302510602",
+      "title_clean": "Prediction of financial time series with the technology of high-order Markov chains",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.31812/0564/1131"
+    },
+    {
+      "work_id": "W70361519",
+      "title_clean": "Detecting Environmental Changes through High-Resolution Data of Financial Markets",
+      "taxonomy_case": "TODlate",
+      "TA": 2009,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-00909-9_57"
+    },
+    {
+      "work_id": "W1486166555",
+      "title_clean": "Maximus-AI: Using Elman Neural Networks for Implementing a SLMR Trading Strategy",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-15280-1_55"
+    },
+    {
+      "work_id": "W1519005862",
+      "title_clean": "Notice of Retraction: Predicting stock market volatility by Bayesian treed Gaussian processes based on GARCH model",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icams.2010.5553120"
+    },
+    {
+      "work_id": "W1535146832",
+      "title_clean": "Feature Selection for Neural Network Based Stock Prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-16699-0_15"
+    },
+    {
+      "work_id": "W1573595440",
+      "title_clean": "Notice of Retraction: Short-term forecasting of stock price based on genetic-neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icnc.2010.5584528"
+    },
+    {
+      "work_id": "W1718037707",
+      "title_clean": "Neural Pattern Recognition with Self-organizing Maps for Efficient Processing of Forex Market Data Streams",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-13208-7_39"
+    },
+    {
+      "work_id": "W1820298588",
+      "title_clean": "Online Self-reorganizing Neuro-fuzzy Reasoning in Interval-Forecasting for Financial Time-Series",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-15246-7_48"
+    },
+    {
+      "work_id": "W1967008426",
+      "title_clean": "Modified TSK fuzzy system in stock price forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icife.2010.5609436"
+    },
+    {
+      "work_id": "W1969396493",
+      "title_clean": "Stock market value prediction using neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/cisim.2010.5643675"
+    },
+    {
+      "work_id": "W1973646936",
+      "title_clean": "Prediction of the return of common fund through General Regression Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1080/09720510.2010.10701492"
+    },
+    {
+      "work_id": "W1980458013",
+      "title_clean": "An Adaptive Network-Based Fuzzy Inference System (ANFIS) for the prediction of stock market return: The case of the Istanbul Stock Exchange",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.eswa.2010.04.045"
+    },
+    {
+      "work_id": "W1985930470",
+      "title_clean": "Adapted Neuro-Fuzzy Inference System on indirect approach TSK fuzzy rule base for stock market analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.eswa.2009.11.020"
+    },
+    {
+      "work_id": "W1988068447",
+      "title_clean": "Application of Support Vector Regression Method in Stock Market Forecasting",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icmss.2010.5575354"
+    },
+    {
+      "work_id": "W1993783207",
+      "title_clean": "An Improved Fuzzy Rule-Based Automated Trading Agent",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/sccc.2010.33"
+    },
+    {
+      "work_id": "W1993833851",
+      "title_clean": "Noise Dressing of ECM and Investment Portfolio Selection Based on RMT in China Financial Market",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icmss.2010.5578245"
+    },
+    {
+      "work_id": "W2013583870",
+      "title_clean": "Using fast adaptive neural network classifier for mutual fund performance evaluation",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.eswa.2010.02.003"
+    },
+    {
+      "work_id": "W2013639538",
+      "title_clean": "An Alternate Method Of Examining Ipo Returns",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1080/10798587.2010.10643071"
+    },
+    {
+      "work_id": "W2018270639",
+      "title_clean": "Determining the time period and amount of training data for Stock Exchange of Thailand index prediction",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icife.2010.5609378"
+    },
+    {
+      "work_id": "W2020022683",
+      "title_clean": "Study on stock price prediction based on BP Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icemms.2010.5563502"
+    },
+    {
+      "work_id": "W2021664313",
+      "title_clean": "A method for automatic stock trading combining technical analysis and nearest neighbor classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 1998.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.eswa.2010.03.033"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1981,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1988,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1990,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1991,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1992,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 1993,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1994,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 1995,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 1996,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 1997,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 1998,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 1999,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2000,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2001,
+      "n_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TA": 2002,
+      "n_articles": 73,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 72
+    },
+    {
+      "TA": 2003,
+      "n_articles": 30,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 30
+    },
+    {
+      "TA": 2004,
+      "n_articles": 34,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 5,
+      "n_Tfirst": 3,
+      "n_Tlate": 26
+    },
+    {
+      "TA": 2005,
+      "n_articles": 45,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 44
+    },
+    {
+      "TA": 2006,
+      "n_articles": 53,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 6,
+      "n_Tfirst": 0,
+      "n_Tlate": 47
+    },
+    {
+      "TA": 2007,
+      "n_articles": 44,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 4,
+      "n_Tfirst": 0,
+      "n_Tlate": 40
+    },
+    {
+      "TA": 2008,
+      "n_articles": 60,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 60
+    },
+    {
+      "TA": 2009,
+      "n_articles": 64,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 22,
+      "n_Tfirst": 39,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2010,
+      "n_articles": 48,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 48
+    },
+    {
+      "TA": 2011,
+      "n_articles": 84,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 16,
+      "n_Tfirst": 61,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2012,
+      "n_articles": 63,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 63
+    },
+    {
+      "TA": 2013,
+      "n_articles": 52,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 52
+    },
+    {
+      "TA": 2014,
+      "n_articles": 54,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 10,
+      "n_Tfirst": 39,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2015,
+      "n_articles": 58,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 58
+    },
+    {
+      "TA": 2016,
+      "n_articles": 61,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 60,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 63,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 62
+    },
+    {
+      "TA": 2018,
+      "n_articles": 56,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 55
+    },
+    {
+      "TA": 2019,
+      "n_articles": 63,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 63
+    },
+    {
+      "TA": 2020,
+      "n_articles": 48,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 48
+    },
+    {
+      "TA": 2021,
+      "n_articles": 53,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 53
+    },
+    {
+      "TA": 2022,
+      "n_articles": 42,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TA": 2023,
+      "n_articles": 26,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TA": 2024,
+      "n_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 5,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1992.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 1993.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1994.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 1995.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 1996.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 1997.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 1998.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 1999.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2000.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2001.0,
+      "n_integrated_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TI": 2002.0,
+      "n_integrated_articles": 72,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 72
+    },
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 31,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 30
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 29,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 26
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 44,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 44
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 50,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 3,
+      "n_Tfirst": 0,
+      "n_Tlate": 47
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 40,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 40
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 73,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 13,
+      "n_Tfirst": 0,
+      "n_Tlate": 60
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 42,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 39,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 70,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 22,
+      "n_Tfirst": 0,
+      "n_Tlate": 48
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 67,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 61,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 79,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 16,
+      "n_Tfirst": 0,
+      "n_Tlate": 63
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 52,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 52
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 44,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 39,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 68,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 10,
+      "n_Tfirst": 0,
+      "n_Tlate": 58
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 60,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 60,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 63,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 62
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 56,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 55
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 64,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 63
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 48,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 48
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 54,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 1,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 53
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 41,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 41
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 27,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 26
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 13
+    }
+  ]
+}

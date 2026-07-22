@@ -1,0 +1,1647 @@
+{
+  "work_id": "W105369860",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "An Intrusion Detection Architecture for System Security",
+  "doi": "10.1007/978-3-642-78565-8_27",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1993.0,
+  "TT": 2003.0,
+  "TI": 2003.0,
+  "anticipation_years": 10.0,
+  "global_topic_id_at_TI": 1246.0,
+  "final_global_topic_id": 2246.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 3,
+  "n_high_agreement_settings": 12,
+  "n_articles_at_creation": 12,
+  "n_articles_after_creation": 101,
+  "n_articles_same_final_topic": 111,
+  "n_integration_years_after_creation": 21,
+  "creation_case_counts": {
+    "Tfirst": 7,
+    "TOAfirst": 5
+  },
+  "after_case_counts": {
+    "Tlate": 101
+  },
+  "creation_keywords": [
+    [
+      "detection",
+      6
+    ],
+    [
+      "intrusion",
+      5
+    ],
+    [
+      "neural",
+      5
+    ],
+    [
+      "self",
+      4
+    ],
+    [
+      "computer",
+      3
+    ],
+    [
+      "map",
+      3
+    ],
+    [
+      "organizing",
+      3
+    ],
+    [
+      "classification",
+      2
+    ],
+    [
+      "attacks",
+      2
+    ],
+    [
+      "traffic",
+      2
+    ],
+    [
+      "feature",
+      2
+    ],
+    [
+      "component",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "detection",
+      58
+    ],
+    [
+      "intrusion",
+      49
+    ],
+    [
+      "neural",
+      45
+    ],
+    [
+      "self",
+      9
+    ],
+    [
+      "organizing",
+      8
+    ],
+    [
+      "classification",
+      7
+    ],
+    [
+      "security",
+      7
+    ],
+    [
+      "attacks",
+      6
+    ],
+    [
+      "hybrid",
+      5
+    ],
+    [
+      "radial",
+      5
+    ],
+    [
+      "function",
+      5
+    ],
+    [
+      "maps",
+      5
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "detection",
+      64
+    ],
+    [
+      "intrusion",
+      54
+    ],
+    [
+      "neural",
+      50
+    ],
+    [
+      "self",
+      13
+    ],
+    [
+      "organizing",
+      11
+    ],
+    [
+      "classification",
+      9
+    ],
+    [
+      "security",
+      8
+    ],
+    [
+      "attacks",
+      8
+    ],
+    [
+      "map",
+      7
+    ],
+    [
+      "computer",
+      6
+    ],
+    [
+      "maps",
+      6
+    ],
+    [
+      "fuzzy",
+      5
+    ],
+    [
+      "hybrid",
+      5
+    ],
+    [
+      "radial",
+      5
+    ],
+    [
+      "function",
+      5
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.851,
+  "repeated_title_ratio": 0.018,
+  "artifact_flags": [],
+  "quality_score": 131.9,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W105369860",
+      "title_clean": "An Intrusion Detection Architecture for System Security",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-642-78565-8_27"
+    },
+    {
+      "work_id": "W2059629543",
+      "title_clean": "Design of a neural network for recognition and classification of computer viruses",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/0167-4048(95)00008-v"
+    },
+    {
+      "work_id": "W1547440511",
+      "title_clean": "The Application of Fuzzy ARTMAP in the Detection of Computer Network Attacks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2001,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-44668-0_32"
+    },
+    {
+      "work_id": "W1549217920",
+      "title_clean": "Alarm correlation and network fault resolution using the Kohonen self-organising map",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/glocom.1997.644365"
+    },
+    {
+      "work_id": "W2122015597",
+      "title_clean": "An integrated approach to cellular mobile communication planning using traffic data prestructured by a self-organizing feature map",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icnn.1993.298662"
+    },
+    {
+      "work_id": "W1908122868",
+      "title_clean": "Detecting Anomalous Network Traffic with Self-organizing Maps",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-45248-5_3"
+    },
+    {
+      "work_id": "W1959547409",
+      "title_clean": "An application of a recurrent network to an intrusion detection system",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.1992.226942"
+    },
+    {
+      "work_id": "W2087865662",
+      "title_clean": "Independent component analysis (ICA) and self-organizing map (SOM) approach to multidetection system for network intruders",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1117/12.502262"
+    },
+    {
+      "work_id": "W2120617515",
+      "title_clean": "Intrusion detection using neural networks and support vector machines",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/ijcnn.2002.1007774"
+    },
+    {
+      "work_id": "W2131970275",
+      "title_clean": "A neural network component for an intrusion detection system",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/risp.1992.213257"
+    },
+    {
+      "work_id": "W2162466345",
+      "title_clean": "Feature Selection for Intrusion Detection with Neural Networks and Support Vector Machines",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.3141/1822-05"
+    },
+    {
+      "work_id": "W2535507836",
+      "title_clean": "Investigation of neural network classification of computer network attacks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2003,
+      "TT": 2003.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/itre.2003.1270688"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2013414638",
+      "title_clean": "A network intrusion detection system based on the artificial neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1145/1046290.1046324"
+    },
+    {
+      "work_id": "W2013830202",
+      "title_clean": "Hybrid BP/CNN neural network for intrusion detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1145/1046290.1046341"
+    },
+    {
+      "work_id": "W2136112593",
+      "title_clean": "Network intrusion detection using an improved competitive learning neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/dnsr.2004.1344728"
+    },
+    {
+      "work_id": "W2156004686",
+      "title_clean": "Rule extraction from neural networks for intrusion detection in computer networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 2003.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icsmc.2003.1244584"
+    },
+    {
+      "work_id": "W1639409077",
+      "title_clean": "An Unsupervised Cooperative Pattern Recognition Model to Identify Anomalous Massive SNMP Data Sending",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2003.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11539087_103"
+    },
+    {
+      "work_id": "W1669737173",
+      "title_clean": "A multiple objective optimization based echo state network tree and application to intrusion detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2003.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/iwvdvt.2005.1504645"
+    },
+    {
+      "work_id": "W1949788404",
+      "title_clean": "An Electronic Reconfigurable Neural Architecture for Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2003.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11499305_39"
+    },
+    {
+      "work_id": "W2007270414",
+      "title_clean": "Optimizing radial basis function networks to recognize network attacks for intrusion detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2003.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1117/12.657359"
+    },
+    {
+      "work_id": "W1502223220",
+      "title_clean": "A Novel Intrusion Detection Model Based on Multi-layer Self-Organizing Maps and Principal Component Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2003.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11760191_37"
+    },
+    {
+      "work_id": "W1533686967",
+      "title_clean": "Intrusion Detection Using Emergent Self-organizing Maps",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2003.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11752912_68"
+    },
+    {
+      "work_id": "W1597524601",
+      "title_clean": "An Anomaly Intrusion Detection Approach Using Cellular Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2003.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11902140_94"
+    },
+    {
+      "work_id": "W2110698242",
+      "title_clean": "Hamming Net and LVQ Neural Networks for Classification of Computer Network Attacks: A Comparative Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2003.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/sbrn.2006.21"
+    },
+    {
+      "work_id": "W2122799296",
+      "title_clean": "ARTIFICIAL INTELLIGENCE APPROACHES FOR INTRUSION DETECTION",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2003.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/lisat.2006.4302651"
+    },
+    {
+      "work_id": "W2145278838",
+      "title_clean": "Boosted Modified Probabilistic Neural Network (BMPNN) for Network Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2003.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.247058"
+    },
+    {
+      "work_id": "W1671156703",
+      "title_clean": "Neural Networks Learning Improvement using the K-Means Clustering Algorithm to Detect Network Intrusions",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.5281/zenodo.1059753"
+    },
+    {
+      "work_id": "W2037076205",
+      "title_clean": "A Biologically Inspired pired Denial of Service Detector Using the Random Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/mobhoc.2007.4428683"
+    },
+    {
+      "work_id": "W2055443621",
+      "title_clean": "Network Intrusion Detection using Hybrid Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icscn.2007.350665"
+    },
+    {
+      "work_id": "W2099825894",
+      "title_clean": "Neural Network Ensembles for Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/idaacs.2007.4488487"
+    },
+    {
+      "work_id": "W2100507643",
+      "title_clean": "A FDRS-Based Data Classification Method Used for Abnormal Network Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icnc.2007.27"
+    },
+    {
+      "work_id": "W2138471149",
+      "title_clean": "Application of Neuro-Fuzzy Approach for I2D2RS",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icicic.2007.177"
+    },
+    {
+      "work_id": "W2157446823",
+      "title_clean": "Auto-Associative Neural Techniques for Intrusion Detection Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/isie.2007.4374898"
+    },
+    {
+      "work_id": "W2171075608",
+      "title_clean": "A Logical Model for Detecting Irregular Actions in Physical Access Environment",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/dexa.2007.134"
+    },
+    {
+      "work_id": "W2506977859",
+      "title_clean": "Identification Through Data Mining",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.4018/978-1-59140-991-5.ch043"
+    },
+    {
+      "work_id": "W3207483226",
+      "title_clean": "Hybrid flexible neural-tree-based intrusion detection systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2003.0,
+      "TI": 2007.0,
+      "doi_clean": "10.5555/1228767.1228770"
+    },
+    {
+      "work_id": "W1992610118",
+      "title_clean": "A novel approach of cryptanalysis using SOM",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icsmc.2008.4811611"
+    },
+    {
+      "work_id": "W2071454450",
+      "title_clean": "Detection of Network Attack and Intrusion Using PCA-ICA",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icicic.2008.225"
+    },
+    {
+      "work_id": "W2116113368",
+      "title_clean": "Training MLP neural network to reduce false alerts in IDS",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/icccnet.2008.4787714"
+    },
+    {
+      "work_id": "W2120997875",
+      "title_clean": "An improved Grey Self-Organizing Map based DOS detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/iccis.2008.4670765"
+    },
+    {
+      "work_id": "W2146578883",
+      "title_clean": "Unsupervised Classification Algorithm for Intrusion Detection based on Competitive Learning Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/isise.2008.234"
+    },
+    {
+      "work_id": "W2172061537",
+      "title_clean": "Research on Intrusion Detection System Based on Pattern Recognition",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ncm.2008.13"
+    },
+    {
+      "work_id": "W2503503794",
+      "title_clean": "Model Identification Through Data Mining",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.4018/978-1-59904-951-9.ch135"
+    },
+    {
+      "work_id": "W1581002732",
+      "title_clean": "Network Security Using Growing Hierarchical Self-Organizing Maps",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-04921-7_14"
+    },
+    {
+      "work_id": "W1593591373",
+      "title_clean": "Hierarchical Graphs for Data Clustering",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-02478-8_54"
+    },
+    {
+      "work_id": "W1980476199",
+      "title_clean": "Conversion methods for symbolic features: A comparison applied to an intrusion detection problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.eswa.2009.02.054"
+    },
+    {
+      "work_id": "W2097470841",
+      "title_clean": "An overview of neural networks use in anomaly Intrusion Detection Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/scored.2009.5443289"
+    },
+    {
+      "work_id": "W2130151436",
+      "title_clean": "An Improved Perceptron Tree Learning Model Based Intrusion Detection Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/aici.2009.176"
+    },
+    {
+      "work_id": "W2131533431",
+      "title_clean": "Method for Getting Inter-Independent Features Used to Intrusion Detection System in Controllable and Trusted Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/gcis.2009.393"
+    },
+    {
+      "work_id": "W2136642320",
+      "title_clean": "A new approach for intrusion detection based on Local Linear Embedding algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/icwapr.2009.5207429"
+    },
+    {
+      "work_id": "W175813312",
+      "title_clean": "Intelligent Intrusion Detection Based on Genetically Tuned Artificial Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.20965/jaciii.2010.p0708"
+    },
+    {
+      "work_id": "W2100898861",
+      "title_clean": "Training neural networks for construction of informatics offender profile",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/aqtr.2010.5520743"
+    },
+    {
+      "work_id": "W146889014",
+      "title_clean": "Security Alert Correlation Using Growing Neural Gas",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1007/978-3-642-21323-6_10"
+    },
+    {
+      "work_id": "W4249380761",
+      "title_clean": "Research on Intrusion Detection Method Based on Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2004.0,
+      "TI": 2011.0,
+      "doi_clean": "10.4028/www.scientific.net/amr.403-408.1479"
+    },
+    {
+      "work_id": "W1538768898",
+      "title_clean": "Towards Effective Algorithms for Intelligent Defense Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-35362-8_37"
+    },
+    {
+      "work_id": "W1987351929",
+      "title_clean": "A Method for Determining Scale Factor of CFAR Detector Based on BP Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.2991/iccasm.2012.116"
+    },
+    {
+      "work_id": "W199514610",
+      "title_clean": "Intruder Data Classification Using GM-SOM",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-33260-9_7"
+    },
+    {
+      "work_id": "W2017174989",
+      "title_clean": "Practical Optimizations for Perceptron Algorithms in Large Malware Dataset",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/synasc.2012.33"
+    },
+    {
+      "work_id": "W2099192509",
+      "title_clean": "Distributed intrusion detection system using self organizing map",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/ines.2012.6249817"
+    },
+    {
+      "work_id": "W2125399716",
+      "title_clean": "Sensitivity Analysis of Training Neural Networks by Orthogonal Weight Functions and its Application in Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.4028/www.scientific.net/aef.6-7.1209"
+    },
+    {
+      "work_id": "W2182636961",
+      "title_clean": "Self-Organizing Maps for Early Detection of Denial of Service Attacks",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2004.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-23229-9_9"
+    },
+    {
+      "work_id": "W2000876368",
+      "title_clean": "Variable structure dynamic artificial neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 1998.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/j.bica.2013.05.001"
+    },
+    {
+      "work_id": "W2402884741",
+      "title_clean": "Comparison Between SVM and Back Propagation Neural Network in Building IDS",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 1998.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-94-007-6738-6_138"
+    },
+    {
+      "work_id": "W2049087242",
+      "title_clean": "Cognitive neural network for cybersecurity",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 1998.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/ijcnn.2014.6889430"
+    },
+    {
+      "work_id": "W2073087135",
+      "title_clean": "Network Intrusion Detection Using Self-Recurrent Wavelet Neural Network with Multidimensional Radial Wavelons",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 1998.0,
+      "TI": 2014.0,
+      "doi_clean": "10.5755/j01.itc.43.4.4626"
+    },
+    {
+      "work_id": "W2084771760",
+      "title_clean": "Proposed anticipating learning classifier system for cloud intrusion detection (ALCS-CID)",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 1998.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/icsai.2014.7009306"
+    },
+    {
+      "work_id": "W2106180233",
+      "title_clean": "System Security Monitoring Based on Complex Event Processing and Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 1998.0,
+      "TI": 2014.0,
+      "doi_clean": "10.4028/www.scientific.net/amm.571-572.626"
+    },
+    {
+      "work_id": "W2130073888",
+      "title_clean": "A DDoS Detection Approach Based on CNN in Cloud Computing",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 1998.0,
+      "TI": 2014.0,
+      "doi_clean": "10.4028/www.scientific.net/amm.513-517.579"
+    },
+    {
+      "work_id": "W220179937",
+      "title_clean": "Dynamic Logic Machine Learning for Cybersecurity",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 1998.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-10374-7_6"
+    },
+    {
+      "work_id": "W1601530841",
+      "title_clean": "A Novel Approach to Disqualify Datasets Using Accumulative Statistical Spread Map with Neural Networks (ASSM-NN)",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 1998.0,
+      "TI": 2015.0,
+      "doi_clean": "10.4236/iim.2015.73013"
+    },
+    {
+      "work_id": "W2001942535",
+      "title_clean": "Fast Regularized Least Squares and k-means Clustering Method for Intrusion Detection Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 1998.0,
+      "TI": 2015.0,
+      "doi_clean": "10.5220/0005246802640269"
+    },
+    {
+      "work_id": "W2563850790",
+      "title_clean": "INTELLIGENT NETWORK-MISUSE-DETECTION-SYSTEM USING NEUROTREE CLASSIFIER",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 1998.0,
+      "TI": 2015.0,
+      "doi_clean": "10.14311/nnw.2015.25.027"
+    },
+    {
+      "work_id": "W638255827",
+      "title_clean": "Network Security Situation Prediction: A Review and Discussion",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 1998.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1007/978-3-662-46742-8_39"
+    },
+    {
+      "work_id": "W2345242196",
+      "title_clean": "Computational neural network regression model for Host based Intrusion Detection System",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2002.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.pisc.2016.04.005"
+    },
+    {
+      "work_id": "W2494155958",
+      "title_clean": "Intrusion Detection System Using PCA and Kernel PCA Methods",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2002.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-319-30298-0_50"
+    },
+    {
+      "work_id": "W2494872137",
+      "title_clean": "Design of Neural Networks for Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2002.0,
+      "TI": 2016.0,
+      "doi_clean": "10.12928/telkomnika.v14i3a.4387"
+    },
+    {
+      "work_id": "W2588148055",
+      "title_clean": "Multilayer perceptron algorithms for cyberattack detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2002.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/naecon.2016.7856806"
+    },
+    {
+      "work_id": "W2618459989",
+      "title_clean": "Using Multilayer Perceptron in Computer Security to Improve Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2002.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-59480-4_22"
+    },
+    {
+      "work_id": "W2737201824",
+      "title_clean": "Modeling Neutrosophic Data by Self-Organizing Feature Map: MANETs Data Case Study",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2002.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.procs.2017.11.021"
+    },
+    {
+      "work_id": "W2768425030",
+      "title_clean": "Fractal based cognitive neural network to detect obfuscated and indistinguishable internet threats",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2002.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/icci-cc.2017.8109765"
+    },
+    {
+      "work_id": "W2783354685",
+      "title_clean": "Improvement in the performance of deep neural network model using learning rate",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2002.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/ipact.2017.8245184"
+    },
+    {
+      "work_id": "W2755369310",
+      "title_clean": "Intelligent Radial Basis Function Neural Network for Intrusion Detection in Battle Field",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.4018/978-1-5225-3686-4.ch008"
+    },
+    {
+      "work_id": "W2804391406",
+      "title_clean": "Detection of network attacks based on adaptive resonance theory",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1088/1742-6596/1015/4/042007"
+    },
+    {
+      "work_id": "W2805606795",
+      "title_clean": "Application of Bayesian belief networks and fuzzy cognitive maps in intrusion analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.3233/jifs-169572"
+    },
+    {
+      "work_id": "W2810321333",
+      "title_clean": "Ada-Boosted Locally Enhanced Probabilistic Neural Network for IoT Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-93659-8_52"
+    },
+    {
+      "work_id": "W2810563814",
+      "title_clean": "Intrusion detection system in commands sequences applying one versus rest methodology",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.23919/cisti.2018.8399367"
+    },
+    {
+      "work_id": "W2888767160",
+      "title_clean": "Improvement of SOM Classification Algorithm and Application Effect Analysis in Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-981-10-8944-2_65"
+    },
+    {
+      "work_id": "W2899107905",
+      "title_clean": "Boosted Probabilistic Neural Network for IoT Data Classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/dasc/picom/datacom/cyberscitec.2018.00082"
+    },
+    {
+      "work_id": "W2899942602",
+      "title_clean": "Machine Learning for the Communication Optimization in Distributed Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.14419/ijet.v7i4.1.19491"
+    },
+    {
+      "work_id": "W3011048556",
+      "title_clean": "A Extensive Survey of Rival Penalized Techniques",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2002.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icict43934.2018.9034429"
+    },
+    {
+      "work_id": "W2950121473",
+      "title_clean": "Statistics-Enhanced Direct Batch Growth Self-Organizing Mapping for Efficient DoS Attack Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 1991.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/access.2019.2922737"
+    },
+    {
+      "work_id": "W2965722703",
+      "title_clean": "Intelligent Intrusion Detection Using Radial Basis Function Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 1991.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/sds.2019.8768575"
+    },
+    {
+      "work_id": "W2968985274",
+      "title_clean": "Database Intrusion Detection Using Adaptive Resonance Network Theory Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 1991.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-981-13-8676-3_22"
+    },
+    {
+      "work_id": "W3168974635",
+      "title_clean": "Taxonomy on RapidMiner Using Machine Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 1991.0,
+      "TI": 2019.0,
+      "doi_clean": "10.2139/ssrn.3363071"
+    },
+    {
+      "work_id": "W3048999676",
+      "title_clean": "NSNN Algorithm Performance with Different Neural Network Architectures",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 1991.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/tsp49548.2020.9163469"
+    },
+    {
+      "work_id": "W3081819790",
+      "title_clean": "A Hybrid Model based on Radial basis Function Neural Network for Intrusion Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 1991.0,
+      "TI": 2020.0,
+      "doi_clean": "10.14569/ijacsa.2020.0110896"
+    },
+    {
+      "work_id": "W3088457400",
+      "title_clean": "Deep Network for Network Intrusion with Concept Drift",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 1991.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-981-15-7345-3_79"
+    },
+    {
+      "work_id": "W3167037015",
+      "title_clean": "Data Augmentation Methods and their Effects on Long-Range Dependence",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 1991.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/iccicc50026.2020.9450221"
+    },
+    {
+      "work_id": "W3171506507",
+      "title_clean": "Designing a Cost Function to Assess a Neural Network to Detect Distributed Denial of Service Attacks",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 1991.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/iccicc50026.2020.9450259"
+    },
+    {
+      "work_id": "W3176876952",
+      "title_clean": "A NOVEL FEATURE SELECTION WITH FUZZY DEEP NEURAL NETWORK FOR ATTACK DETECTION IN BIG DATA ENVIRONMENT",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 1991.0,
+      "TI": 2021.0,
+      "doi_clean": "10.21817/indjcse/2021/v12i3/211203009"
+    },
+    {
+      "work_id": "W3179848485",
+      "title_clean": "Poster: Automated Neural Network Structure Selection for IoT Botnet Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 1991.0,
+      "TI": 2021.0,
+      "doi_clean": "10.23919/ifipnetworking52078.2021.9472788"
+    },
+    {
+      "work_id": "W4285340454",
+      "title_clean": "Designing a Neural Network and a Genetic- Algorithm-Based Adaptive Wavelet for Internet Traffic Containing DDoS Attacks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 1991.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iccicc53683.2021.9811314"
+    },
+    {
+      "work_id": "W4220847861",
+      "title_clean": "Enhanced SCADA IDS Security by Using MSOM Hybrid Unsupervised Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 1991.0,
+      "TI": 2022.0,
+      "doi_clean": "10.4018/ijwltt.20220301.oa2"
+    },
+    {
+      "work_id": "W4220978001",
+      "title_clean": "Dimensionality reduction of the attributes using fuzzy optimized independent component analysis for a Big Data Intrusion Detection System",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 1991.0,
+      "TI": 2022.0,
+      "doi_clean": "10.17586/2226-1494-2022-22-1-93-100"
+    },
+    {
+      "work_id": "W4310793371",
+      "title_clean": "Improving Intrusion Detection Using PCA And K-Means Clustering Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 1991.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/wincom55661.2022.9966426"
+    },
+    {
+      "work_id": "W4318712980",
+      "title_clean": "Improving the Efficiency of Probability Intervals for Classification Using Inductive Venn Predictors",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 1991.0,
+      "TI": 2023.0,
+      "doi_clean": "10.2139/ssrn.4332132"
+    },
+    {
+      "work_id": "W4321201281",
+      "title_clean": "Data-Driven Mathematical Modeling for AI-Based Security Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 1991.0,
+      "TI": 2023.0,
+      "doi_clean": "10.4018/978-1-6684-6408-3.ch010"
+    },
+    {
+      "work_id": "W4387781260",
+      "title_clean": "INCREMENTAL LEARNING FOR EDGE NETWORK INTRUSION DETECTION",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 1991.0,
+      "TI": 2023.0,
+      "doi_clean": "10.59277/rrst-ee.2023.3.9"
+    },
+    {
+      "work_id": "W4394940522",
+      "title_clean": "Automated Neural Network Structure Design for Efficient",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 1991.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3638782.3638815"
+    },
+    {
+      "work_id": "W4391351897",
+      "title_clean": "Lightweight Intrusion Detection Using Reservoir Computing",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.32604/cmc.2023.047079"
+    },
+    {
+      "work_id": "W4391769265",
+      "title_clean": "Next-Generation Reservoir Computing (NG-RC) Machine Learning Model for Advanced Cybersecurity",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/ccwc60891.2024.10427810"
+    },
+    {
+      "work_id": "W4400212434",
+      "title_clean": "Deep Learning-Based Echo State Neural Network for Cyber Threat Detection in IoT-Driven IICS Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.47839/ijc.23.4.3538"
+    },
+    {
+      "work_id": "W4400401269",
+      "title_clean": "Deep Learning-Based Echo State Neural Network for Cyber Threat Detection in IoT-Driven IICS Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.47839/ijc.23.2.3538"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1993,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1995,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2001,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 7,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2004,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2005,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2006,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2007,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 2008,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2009,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2010,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2011,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2012,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2013,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2014,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2015,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2016,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2017,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2018,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2019,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2020,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2022,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2023,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2024,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 7,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    }
+  ]
+}

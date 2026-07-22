@@ -1,0 +1,1026 @@
+{
+  "work_id": "W1993251792",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d20_align0p5_mcs10",
+  "title": "Monitoring Drug Target Engagement in Cells and Tissues Using the Cellular Thermal Shift Assay",
+  "doi": "10.1126/science.1233606",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2013.0,
+  "TT": 2014.0,
+  "TI": 2014.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 782.0,
+  "final_global_topic_id": 782.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 2,
+  "n_articles_at_creation": 11,
+  "n_articles_after_creation": 54,
+  "n_articles_same_final_topic": 65,
+  "n_integration_years_after_creation": 10,
+  "creation_case_counts": {
+    "TOAfirst": 6,
+    "Tfirst": 5
+  },
+  "after_case_counts": {
+    "Tlate": 54
+  },
+  "creation_keywords": [
+    [
+      "drug",
+      5
+    ],
+    [
+      "thermal",
+      5
+    ],
+    [
+      "cellular",
+      4
+    ],
+    [
+      "shift",
+      4
+    ],
+    [
+      "assay",
+      4
+    ],
+    [
+      "cells",
+      3
+    ],
+    [
+      "targets",
+      3
+    ],
+    [
+      "monitoring",
+      2
+    ],
+    [
+      "target",
+      2
+    ],
+    [
+      "engagement",
+      2
+    ],
+    [
+      "tissues",
+      2
+    ],
+    [
+      "tracking",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "thermal",
+      34
+    ],
+    [
+      "shift",
+      28
+    ],
+    [
+      "cellular",
+      26
+    ],
+    [
+      "assay",
+      25
+    ],
+    [
+      "cetsa",
+      23
+    ],
+    [
+      "drug",
+      22
+    ],
+    [
+      "target",
+      22
+    ],
+    [
+      "engagement",
+      15
+    ],
+    [
+      "proteome",
+      11
+    ],
+    [
+      "high",
+      7
+    ],
+    [
+      "discovery",
+      7
+    ],
+    [
+      "abstract",
+      6
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "thermal",
+      39
+    ],
+    [
+      "shift",
+      32
+    ],
+    [
+      "cellular",
+      30
+    ],
+    [
+      "assay",
+      29
+    ],
+    [
+      "drug",
+      27
+    ],
+    [
+      "target",
+      24
+    ],
+    [
+      "cetsa",
+      24
+    ],
+    [
+      "engagement",
+      17
+    ],
+    [
+      "proteome",
+      12
+    ],
+    [
+      "cells",
+      8
+    ],
+    [
+      "abstract",
+      7
+    ],
+    [
+      "cell",
+      7
+    ],
+    [
+      "high",
+      7
+    ],
+    [
+      "discovery",
+      7
+    ],
+    [
+      "protein",
+      6
+    ]
+  ],
+  "creation_keyword_coverage": 0.636,
+  "after_keyword_coverage": 0.944,
+  "repeated_title_ratio": 0.031,
+  "artifact_flags": [],
+  "quality_score": 104.9,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2016706284",
+      "title_clean": "Racquets, Hoppers, and Felt Boards--Low-Tech Devices for Processing Seeds",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1353/npj.2004.0013"
+    },
+    {
+      "work_id": "W2005541552",
+      "title_clean": "INTERMITTENT DHT ADMINISTRATION ENHANCES EFFECT OF DOCETAXEL IN A XENOGRAFT MODEL BY MODULATION OF ERβ, AR AND NEK2",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/s1569-9056(08)60824-6"
+    },
+    {
+      "work_id": "W2067400543",
+      "title_clean": "Thermodynamic analysis of protein-ligand binding interactions in complex biological mixtures using the stability of proteins from rates of oxidation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2012,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1038/nprot.2012.146"
+    },
+    {
+      "work_id": "W1993251792",
+      "title_clean": "Monitoring Drug Target Engagement in Cells and Tissues Using the Cellular Thermal Shift Assay",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1126/science.1233606"
+    },
+    {
+      "work_id": "W4210579052",
+      "title_clean": "Faculty Opinions recommendation of Monitoring drug target engagement in cells and tissues using the cellular thermal shift assay.",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.3410/f.718025942.793479702"
+    },
+    {
+      "work_id": "W4237979927",
+      "title_clean": "Tracking Drugs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1056/nejmcibr1308868"
+    },
+    {
+      "work_id": "W1590606028",
+      "title_clean": "Abstract 3479: The cellular thermal shift assay as a tool for setting indivual treatment schemes",
+      "taxonomy_case": "Tfirst",
+      "TA": 2014,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1158/1538-7445.am2014-3479"
+    },
+    {
+      "work_id": "W2020457916",
+      "title_clean": "Mapping Human Drug Targets in the Cell",
+      "taxonomy_case": "Tfirst",
+      "TA": 2014,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1126/scisignal.2005994"
+    },
+    {
+      "work_id": "W2131321938",
+      "title_clean": "Tracking cancer drugs in living cells by thermal profiling of the proteome",
+      "taxonomy_case": "Tfirst",
+      "TA": 2014,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1126/science.1255784"
+    },
+    {
+      "work_id": "W2329881905",
+      "title_clean": "Mapping human drug targets in the cell",
+      "taxonomy_case": "Tfirst",
+      "TA": 2014,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1126/science.346.6205.50-m"
+    },
+    {
+      "work_id": "W4254257483",
+      "title_clean": "Cellular thermal shift assay (CETSA) to identify drug targets",
+      "taxonomy_case": "Tfirst",
+      "TA": 2014,
+      "TT": 2014.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1038/scibx.2014.1248"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2019074750",
+      "title_clean": "Revealing the secrets of intractable cellular functions: All-in-one-well methods for studying protein interaction and secretion",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2014.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1126/science.348.6233.461-c"
+    },
+    {
+      "work_id": "W2154654162",
+      "title_clean": "The Cellular Thermal Shift Assay: A Novel Biophysical Assay for In Situ Drug Target Engagement and Mechanistic Biomarker Studies",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2014.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1146/annurev-pharmtox-010715-103715"
+    },
+    {
+      "work_id": "W2461067938",
+      "title_clean": "Early Perspective",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2014.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1177/1087057116659256"
+    },
+    {
+      "work_id": "W2482458564",
+      "title_clean": "Abstract 4386: CETSA as a new strategy to understand efficacy, adverse effects and resistance development of anticancer drugs",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2014.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1158/1538-7445.am2016-4386"
+    },
+    {
+      "work_id": "W2493144812",
+      "title_clean": "Abstract 354: Physiologically relevant target engagement using CETSA",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2014.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1158/1538-7445.am2016-354"
+    },
+    {
+      "work_id": "W2740024481",
+      "title_clean": "Abstract 4024: Physiologically relevant target engagement using the cellular thermal shift assay (CETSA)",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2014.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1158/1538-7445.am2017-4024"
+    },
+    {
+      "work_id": "W2742124322",
+      "title_clean": "Abstract 2045: Exploring the potential of cellular thermal shift assay (CETSA) to study drug resistance during cancer therapy",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2014.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1158/1538-7445.am2017-2045"
+    },
+    {
+      "work_id": "W2762422564",
+      "title_clean": "CETSA quantitatively verifies in vivo target engagement of novel RIPK1 inhibitors in various biospecimens",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2014.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1038/s41598-017-12513-1"
+    },
+    {
+      "work_id": "W2760763723",
+      "title_clean": "A High-Throughput Dose-Response Cellular Thermal Shift Assay for Rapid Screening of Drug Target Engagement in Living Cells, Exemplified Using SMYD3 and IDO1",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1177/2472555217732014"
+    },
+    {
+      "work_id": "W2766630069",
+      "title_clean": "Cell Density Affects the Detection of Chk1 Target Engagement by the Selective Inhibitor V158411",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1177/2472555217738534"
+    },
+    {
+      "work_id": "W2808681120",
+      "title_clean": "A widely-applicable high-throughput cellular thermal shift assay (CETSA) using split Nano Luciferase",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1038/s41598-018-27834-y"
+    },
+    {
+      "work_id": "W2885179994",
+      "title_clean": "Abstract 5655: Biophysics in the cell—CETSA to study drug binding and cellular processes in cancer therapy",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1158/1538-7445.am2018-5655"
+    },
+    {
+      "work_id": "W2901586330",
+      "title_clean": "Quantitative Interpretation of Intracellular Drug Binding and Kinetics Using the Cellular Thermal Shift Assay",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1021/acs.biochem.8b01057"
+    },
+    {
+      "work_id": "W2902827642",
+      "title_clean": "Using High Content Imaging to Quantify Target Engagement in Adherent Cells",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.3791/58670"
+    },
+    {
+      "work_id": "W2999033643",
+      "title_clean": "Pull Down Of Bmp And Tgfb Receptors Against Xiap. Thermal Melting (Tm) Shift Analysis Of Alk2, Alk5 And Ripk2 Against M4K Pharma Compounds.",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2014.0,
+      "TI": 2018.0,
+      "doi_clean": "10.5281/zenodo.1303991"
+    },
+    {
+      "work_id": "W2903973854",
+      "title_clean": "Positioning High-Throughput CETSA in Early Drug Discovery through Screening against B-Raf and PARP1",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1177/2472555218813332"
+    },
+    {
+      "work_id": "W2911654860",
+      "title_clean": "In-Cell Fast Photochemical Oxidation of Proteins for Proteome Wide Structural Biology",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.bpj.2018.11.1025"
+    },
+    {
+      "work_id": "W2928567438",
+      "title_clean": "Horizontal Cell Biology: Monitoring Global Changes of Protein Interaction States with the Proteome-Wide Cellular Thermal Shift Assay (CETSA)",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1146/annurev-biochem-062917-012837"
+    },
+    {
+      "work_id": "W2950618807",
+      "title_clean": "Application of Bioactive Thermal Proteome Profiling to Decipher the Mechanism of Action of the Lipid Lowering 132-Hydroxy-pheophytin Isolated from a Marine Cyanobacteria",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.3390/md17060371"
+    },
+    {
+      "work_id": "W2978874730",
+      "title_clean": "Nonparametric Analysis of Thermal Proteome Profiles Reveals Novel Drug-binding Proteins*",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1074/mcp.tir119.001481"
+    },
+    {
+      "work_id": "W2996401057",
+      "title_clean": "CETSA-based target engagement of taxanes as biomarkers for efficacy and resistance",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1038/s41598-019-55526-8"
+    },
+    {
+      "work_id": "W4254273610",
+      "title_clean": "Abstract 2555: Modulation of protein interaction states in the cell cycle and during cancer drug action",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2014.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1158/1538-7445.am2019-2555"
+    },
+    {
+      "work_id": "W2979040181",
+      "title_clean": "High-Throughput Cellular Thermal Shift Assays in Research and Drug Discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1177/2472555219877183"
+    },
+    {
+      "work_id": "W2982517944",
+      "title_clean": "Perspective on CETSA Literature: Toward More Quantitative Data Interpretation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1177/2472555219884524"
+    },
+    {
+      "work_id": "W2989449932",
+      "title_clean": "Mass spectrometry-based Cellular Thermal Shift Assay (CETSA®) for target deconvolution in phenotypic drug discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.bmc.2019.115174"
+    },
+    {
+      "work_id": "W3006371860",
+      "title_clean": "An isothermal shift assay for proteome scale drug-target identification",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1038/s42003-020-0795-6"
+    },
+    {
+      "work_id": "W3010647856",
+      "title_clean": "Characterizing Drug–Target Interactions: Shifting towards the Clinic",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.tips.2020.03.001"
+    },
+    {
+      "work_id": "W3099234957",
+      "title_clean": "A computational method for detection of ligand-binding proteins from dose range thermal proteome profiles",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1038/s41467-020-19529-8"
+    },
+    {
+      "work_id": "W4239507857",
+      "title_clean": "Faculty Opinions recommendation of High-Throughput Cellular Thermal Shift Assays in Research and Drug Discovery.",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2014.0,
+      "TI": 2020.0,
+      "doi_clean": "10.3410/f.736696917.793575515"
+    },
+    {
+      "work_id": "W2925130233",
+      "title_clean": "Sensitive Measurement of Drug-Target Engagement by a Cellular Thermal Shift Assay with Multiplex Proximity Extension Readout",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2014.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1021/acs.analchem.1c02225"
+    },
+    {
+      "work_id": "W3131537288",
+      "title_clean": "Identification of Celecoxib-Targeted Proteins Using Label-Free Thermal Proteome Profiling on Rat Hippocampus",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2014.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1124/molpharm.120.000210"
+    },
+    {
+      "work_id": "W3158237481",
+      "title_clean": "A New Drug Discovery Approach Based on Thermal Proteome Profiling to Develop More Effective Drugs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2014.0,
+      "TI": 2021.0,
+      "doi_clean": "10.5812/mejrh.113533"
+    },
+    {
+      "work_id": "W3176040479",
+      "title_clean": "A Bayesian semi-parametric model for thermal proteome profiling",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2014.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1038/s42003-021-02306-8"
+    },
+    {
+      "work_id": "W3181889117",
+      "title_clean": "Rapid Evaluation of Small Molecule Cellular Target Engagement with a Luminescent Thermal Shift Assay",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2014.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1021/acsmedchemlett.1c00276"
+    },
+    {
+      "work_id": "W4221051244",
+      "title_clean": "NMS-873 Leads to Dysfunctional Glycometabolism in A p97-Independent Manner in HCT116 Colon Cancer Cells",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/pharmaceutics14040764"
+    },
+    {
+      "work_id": "W4224862930",
+      "title_clean": "A superior loading control for the cellular thermal shift assay",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1038/s41598-022-10653-7"
+    },
+    {
+      "work_id": "W4225956576",
+      "title_clean": "Cellular thermal shift assay (CETSA) for determining the drug binding affinity using Ba/F3 clones stably expressing receptor pseudokinases",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/bs.mie.2022.03.038"
+    },
+    {
+      "work_id": "W4280645945",
+      "title_clean": "Small Molecule Arranged Thermal Proximity Coaggregation (smarTPCA)—A Novel Approach to Characterize Protein–Protein Interactions in Living Cells by Similar Isothermal Dose–Responses",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/ijms23105605"
+    },
+    {
+      "work_id": "W4281719976",
+      "title_clean": "A cellular thermal shift assay for detecting amino acid sites involved in drug target engagement",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.xpro.2022.101423"
+    },
+    {
+      "work_id": "W4285741740",
+      "title_clean": "Current Advances in CETSA",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3389/fmolb.2022.866764"
+    },
+    {
+      "work_id": "W4293320995",
+      "title_clean": "Two-dimensional electrophoresis–cellular thermal shift assay (2DE-CETSA) for target identification of bioactive compounds",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/bs.mie.2022.07.018"
+    },
+    {
+      "work_id": "W4294167414",
+      "title_clean": "Real-Time Cellular Thermal Shift Assay to Monitor Target Engagement",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1021/acschembio.2c00334"
+    },
+    {
+      "work_id": "W4298086461",
+      "title_clean": "Cellular Thermal Shift Assay for the Detection of Small Molecule–Target Interactions in Arabidopsis Cells",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2014.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-1-0716-2624-5_3"
+    },
+    {
+      "work_id": "W4318773410",
+      "title_clean": "High throughput screening of 0.5 million compounds against CRAF using Alpha CETSAⓇ",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2014.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.slasd.2023.01.006"
+    },
+    {
+      "work_id": "W4327710384",
+      "title_clean": "A Shift in Thinking: Cellular Thermal Shift Assay-Enabled Drug Discovery",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2014.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1021/acsmedchemlett.2c00545"
+    },
+    {
+      "work_id": "W4377143062",
+      "title_clean": "CETSA and thermal proteome profiling strategies for target identification and drug discovery of natural products",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2014.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.phymed.2023.154862"
+    },
+    {
+      "work_id": "W4385712018",
+      "title_clean": "HiBiT Cellular Thermal Shift Assay (HiBiT CETSA)",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2014.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-1-0716-3397-7_11"
+    },
+    {
+      "work_id": "W4389743748",
+      "title_clean": "Quantitative target engagement of RIPK1 in human whole blood via the cellular thermal shift assay for potential pre-clinical and clinical applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2014.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.slasd.2023.12.007"
+    },
+    {
+      "work_id": "W4390201380",
+      "title_clean": "Role of a cellular thermal shift assay on evaluation of drug‐target engagement for compound selection",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2014.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1002/alz.076946"
+    },
+    {
+      "work_id": "W4393200563",
+      "title_clean": "Large-scale characterization of drug mechanism of action using proteome-wide thermal shift assays",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2014.0,
+      "TI": 2024.0,
+      "doi_clean": "10.7554/elife.95595"
+    },
+    {
+      "work_id": "W4393392394",
+      "title_clean": "IMPRINTS.CETSA and IMPRINTS.CETSA.app: an R package and a Shiny application for the analysis and interpretation of IMPRINTS-CETSA data",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2014.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1093/bib/bbae128"
+    },
+    {
+      "work_id": "W4398142245",
+      "title_clean": "Application of the Cellular Thermal Shift Assay (CETSA) to validate drug target engagement in platelets",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2014.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1080/09537104.2024.2354833"
+    },
+    {
+      "work_id": "W4400269507",
+      "title_clean": "A robust CETSA data analysis automation workflow for routine screening",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2014.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.slasd.2024.100172"
+    },
+    {
+      "work_id": "W4400833408",
+      "title_clean": "Determination of Ligand-Target Interaction in vitro by Cellular Thermal Shift Assay and Isothermal Dose-response Fingerprint Assay",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2014.0,
+      "TI": 2024.0,
+      "doi_clean": "10.21769/bioprotoc.5047"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2004,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2008,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2012,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2013,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2014,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 5,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2015,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2016,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2017,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2018,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2019,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2020,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2021,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2022,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2023,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2024,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 6,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 5,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    }
+  ]
+}

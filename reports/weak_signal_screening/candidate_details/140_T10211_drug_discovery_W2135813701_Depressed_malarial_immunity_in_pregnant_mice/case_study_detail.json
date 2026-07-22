@@ -1,0 +1,252 @@
+{
+  "work_id": "W2135813701",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs10",
+  "title": "Depressed malarial immunity in pregnant mice",
+  "doi": "10.1128/iai.28.2.630-632.1980",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1980.0,
+  "TT": 1982.0,
+  "TI": 1982.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 23.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 10,
+  "n_articles_at_creation": 11,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 8,
+    "Tfirst": 3
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "malaria",
+      5
+    ],
+    [
+      "falciparum",
+      5
+    ],
+    [
+      "activity",
+      3
+    ],
+    [
+      "chloroquine",
+      3
+    ],
+    [
+      "plasmodium",
+      3
+    ],
+    [
+      "fansidar",
+      3
+    ],
+    [
+      "parasites",
+      2
+    ],
+    [
+      "against",
+      2
+    ],
+    [
+      "resistant",
+      2
+    ],
+    [
+      "treatment",
+      2
+    ],
+    [
+      "antimalarial",
+      1
+    ],
+    [
+      "selected",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "malaria",
+      5
+    ],
+    [
+      "falciparum",
+      5
+    ],
+    [
+      "activity",
+      3
+    ],
+    [
+      "chloroquine",
+      3
+    ],
+    [
+      "plasmodium",
+      3
+    ],
+    [
+      "fansidar",
+      3
+    ],
+    [
+      "parasites",
+      2
+    ],
+    [
+      "against",
+      2
+    ],
+    [
+      "resistant",
+      2
+    ],
+    [
+      "treatment",
+      2
+    ],
+    [
+      "antimalarial",
+      1
+    ],
+    [
+      "selected",
+      1
+    ],
+    [
+      "aromatic",
+      1
+    ],
+    [
+      "chelators",
+      1
+    ],
+    [
+      "ferriprotoporphyrin",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.818,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.091,
+  "artifact_flags": [],
+  "quality_score": -4.5,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W1797908681",
+      "title_clean": "Antimalarial activity of selected aromatic chelators.",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/s0026-895x(25)13895-9"
+    },
+    {
+      "work_id": "W2063165738",
+      "title_clean": "Ferriprotoporphyrin IX Fulfills the Criteria for Identification as the Chloroquine Receptor of Malaria Parasites.",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1021/bi00549a600"
+    },
+    {
+      "work_id": "W2135813701",
+      "title_clean": "Depressed malarial immunity in pregnant mice",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1128/iai.28.2.630-632.1980"
+    },
+    {
+      "work_id": "W1984709389",
+      "title_clean": "Plasmodium chabaudi: Genetics of resistance to chloroquine",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0014-4894(81)90101-6"
+    },
+    {
+      "work_id": "W2005702128",
+      "title_clean": "Imidazole and Polyene Activity Against Chloroquine-Resistant Plasmodium falciparum",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1093/infdis/144.4.372"
+    },
+    {
+      "work_id": "W2064317961",
+      "title_clean": "QUINIDINE IN FALCIPARUM MALARIA",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/s0140-6736(81)91275-7"
+    },
+    {
+      "work_id": "W2088172921",
+      "title_clean": "The structures of minor congeners of detoxin complex, the selective antagonist of blasticidin S1",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1007/bf01971757"
+    },
+    {
+      "work_id": "W2149526009",
+      "title_clean": "In vitro cultivation of malaria parasites",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/s0196-4399(81)80013-x"
+    },
+    {
+      "work_id": "W2081891935",
+      "title_clean": "Activity of Ketoconazole and Its Deacyl Derivative Against Plasmodium falciparum and Candida Isolates",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1128/aac.22.5.917"
+    },
+    {
+      "work_id": "W2125179880",
+      "title_clean": "A comparative trial of Mefloquine and Fansidar in the treatment of falciparum malaria: failure of Fansidar",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.1016/0035-9203(82)90238-3"
+    },
+    {
+      "work_id": "W2256076735",
+      "title_clean": "Falciparum Malaria Acquired in the Area of the Thai-Khmer Border Resistant to Treatment with Fansidar® *",
+      "taxonomy_case": "Tfirst",
+      "TA": 1982,
+      "TT": 1982.0,
+      "TI": 1982.0,
+      "doi_clean": "10.4269/ajtmh.1982.31.907"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

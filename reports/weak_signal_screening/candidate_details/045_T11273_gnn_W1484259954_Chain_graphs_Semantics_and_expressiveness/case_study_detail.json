@@ -1,0 +1,1323 @@
+{
+  "work_id": "W1484259954",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Chain graphs: Semantics and expressiveness",
+  "doi": "10.1007/3-540-60112-0_9",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1995.0,
+  "TT": 1996.0,
+  "TI": 1996.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 1.0,
+  "final_global_topic_id": 7.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 12,
+  "n_articles_after_creation": 59,
+  "n_articles_same_final_topic": 66,
+  "n_integration_years_after_creation": 23,
+  "creation_case_counts": {
+    "TOAfirst": 11,
+    "Tfirst": 1
+  },
+  "after_case_counts": {
+    "Tlate": 59
+  },
+  "creation_keywords": [
+    [
+      "graphs",
+      4
+    ],
+    [
+      "causal",
+      3
+    ],
+    [
+      "composite",
+      2
+    ],
+    [
+      "beliefs",
+      2
+    ],
+    [
+      "belief",
+      2
+    ],
+    [
+      "ordering",
+      2
+    ],
+    [
+      "inference",
+      2
+    ],
+    [
+      "distributed",
+      1
+    ],
+    [
+      "revision",
+      1
+    ],
+    [
+      "fast",
+      1
+    ],
+    [
+      "recovery",
+      1
+    ],
+    [
+      "sparse",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "bayesian",
+      18
+    ],
+    [
+      "inference",
+      14
+    ],
+    [
+      "markov",
+      13
+    ],
+    [
+      "probabilistic",
+      13
+    ],
+    [
+      "structure",
+      12
+    ],
+    [
+      "logic",
+      6
+    ],
+    [
+      "graphs",
+      5
+    ],
+    [
+      "information",
+      5
+    ],
+    [
+      "mutual",
+      4
+    ],
+    [
+      "exact",
+      4
+    ],
+    [
+      "soft",
+      3
+    ],
+    [
+      "evidential",
+      3
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "bayesian",
+      18
+    ],
+    [
+      "inference",
+      16
+    ],
+    [
+      "probabilistic",
+      14
+    ],
+    [
+      "markov",
+      13
+    ],
+    [
+      "structure",
+      12
+    ],
+    [
+      "graphs",
+      9
+    ],
+    [
+      "logic",
+      6
+    ],
+    [
+      "information",
+      5
+    ],
+    [
+      "belief",
+      4
+    ],
+    [
+      "mutual",
+      4
+    ],
+    [
+      "exact",
+      4
+    ],
+    [
+      "causal",
+      3
+    ],
+    [
+      "ordering",
+      3
+    ],
+    [
+      "chain",
+      3
+    ],
+    [
+      "framework",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.583,
+  "after_keyword_coverage": 0.831,
+  "repeated_title_ratio": 0.028,
+  "artifact_flags": [],
+  "quality_score": 112.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2087284486",
+      "title_clean": "Distributed revision of composite beliefs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0004-3702(87)90034-8"
+    },
+    {
+      "work_id": "W1975062332",
+      "title_clean": "An Algorithm for Fast Recovery of Sparse Causal Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1991,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1177/089443939100900106"
+    },
+    {
+      "work_id": "W2138684507",
+      "title_clean": "Exploiting locality in maintaining potential causality",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1991,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1145/112600.112620"
+    },
+    {
+      "work_id": "W2003513300",
+      "title_clean": "Restricted relativizations of probabilistic polynomial time",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1992,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/0304-3975(92)90333-b"
+    },
+    {
+      "work_id": "W1544151521",
+      "title_clean": "Deriving a Minimal I-map of a Belief Network Relative to a Target Ordering of its Nodes**Supported in part by the National Science Foundation under grant SES-9106440.",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/b978-1-4832-1451-1.50024-x"
+    },
+    {
+      "work_id": "W1750871836",
+      "title_clean": "Deciding Morality of Graphs is NP-complete",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/b978-1-4832-1451-1.50052-4"
+    },
+    {
+      "work_id": "W1587990862",
+      "title_clean": "Optimal Junction Trees",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1016/b978-1-55860-332-5.50050-x"
+    },
+    {
+      "work_id": "W1805220623",
+      "title_clean": "When can association graphs admit a causal interpretation?",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/978-1-4612-2660-4_21"
+    },
+    {
+      "work_id": "W73166197",
+      "title_clean": "Causal inference in artificial intelligence",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/978-1-4612-2660-4_19"
+    },
+    {
+      "work_id": "W1484259954",
+      "title_clean": "Chain graphs: Semantics and expressiveness",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1007/3-540-60112-0_9"
+    },
+    {
+      "work_id": "W2124864978",
+      "title_clean": "A framework for ordering composite beliefs in belief networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.1109/21.364839"
+    },
+    {
+      "work_id": "W263699781",
+      "title_clean": "Computationally Tractable, Conceptually Plausible Classes of Link Matrices for the Inquery Inference Network",
+      "taxonomy_case": "Tfirst",
+      "TA": 1996,
+      "TT": 1996.0,
+      "TI": 1996.0,
+      "doi_clean": "10.21236/ada445756"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2082155260",
+      "title_clean": "Structure of the high-order Boltzmann machine from independence maps",
+      "taxonomy_case": "Tlate",
+      "TA": 1997,
+      "TT": 1996.0,
+      "TI": 1997.0,
+      "doi_clean": "10.1109/72.641458"
+    },
+    {
+      "work_id": "W4252591398",
+      "title_clean": "Temporally invariant junction tree for inference in dynamic bayesian network",
+      "taxonomy_case": "Tlate",
+      "TA": 1998,
+      "TT": 1996.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1007/3-540-64575-6_64"
+    },
+    {
+      "work_id": "W1568487591",
+      "title_clean": "Revising Markov boundary for multiagent probabilistic inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1996.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/iat.2004.94"
+    },
+    {
+      "work_id": "W2013465359",
+      "title_clean": "Bayesian Networks and Decision Graphs by Finn V. Jensen, Springer, 268 pp., £64.95, ISBN 0-387-95259-4",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1996.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1017/s0269888904210165"
+    },
+    {
+      "work_id": "W2123469640",
+      "title_clean": "Efficient probabilistic reasoning in BNs with mutual exclusion and context-specific independence",
+      "taxonomy_case": "Tlate",
+      "TA": 2004,
+      "TT": 1996.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/int.20021"
+    },
+    {
+      "work_id": "W1539812335",
+      "title_clean": "A New Singly Connected Network Classifier based on Mutual Information",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 1996.0,
+      "TI": 2005.0,
+      "doi_clean": "10.3233/ida-2005-9205"
+    },
+    {
+      "work_id": "W1591560007",
+      "title_clean": "Triangulation of Bayesian Networks Using an Adaptive Genetic Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1996.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11875604_16"
+    },
+    {
+      "work_id": "W1974263430",
+      "title_clean": "Iterative Multiagent Probabilistic Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 1996.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/iat.2006.83"
+    },
+    {
+      "work_id": "W2133152145",
+      "title_clean": "Node Level Primitives for Parallel Exact Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1996.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/sbac-pad.2007.18"
+    },
+    {
+      "work_id": "W2154826962",
+      "title_clean": "Composable Markov Building Blocks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 1996.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1007/978-3-540-75410-7_10"
+    },
+    {
+      "work_id": "W2134480729",
+      "title_clean": "Marginal Calibration in Multi-agent Probabilistic Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2006.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/ictai.2008.70"
+    },
+    {
+      "work_id": "W1984223417",
+      "title_clean": "FAULT‐TOLERANT MULTI‐AGENT EXACT BELIEF PROPAGATION",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2006.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1111/j.1467-8640.2008.01328.x"
+    },
+    {
+      "work_id": "W4238657552",
+      "title_clean": "Distributed parallel compilation of MSBNs",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2006.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1002/cpe.1405"
+    },
+    {
+      "work_id": "W2116678136",
+      "title_clean": "Soft Evidential Update via Markov Chain Monte Carlo Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2006.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-16111-7_32"
+    },
+    {
+      "work_id": "W2316252901",
+      "title_clean": "Exact Inference on Manycore Processors using Pointer Jumping",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2006.0,
+      "TI": 2010.0,
+      "doi_clean": "10.2316/p.2010.724-064"
+    },
+    {
+      "work_id": "W2151127467",
+      "title_clean": "Self-Adaptive Evidence Propagation on Manycore Processors",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2006.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1109/ipdps.2011.298"
+    },
+    {
+      "work_id": "W2403004111",
+      "title_clean": "Online Max-Margin Weight Learning for Markov Logic Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2006.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1137/1.9781611972818.55"
+    },
+    {
+      "work_id": "W1578564517",
+      "title_clean": "Exploiting the Probability of Observation for Efficient Bayesian Network Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2006.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-30353-1_12"
+    },
+    {
+      "work_id": "W1702884067",
+      "title_clean": "Parameterized Complexity Results for Exact Bayesian Network Structure Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2006.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1613/jair.3744"
+    },
+    {
+      "work_id": "W1978267297",
+      "title_clean": "Improved heuristic equivalent search algorithm based on Maximal Information Coefficient for Bayesian Network Structure Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2006.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/j.neucom.2013.02.015"
+    },
+    {
+      "work_id": "W2003105814",
+      "title_clean": "A New Inference Framework for Dependency Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2006.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1080/03610926.2011.573157"
+    },
+    {
+      "work_id": "W2097145339",
+      "title_clean": "Probabilistic Soft Logic: A Scalable Approach for Markov Random Fields over Continuous-Valued Variables",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2006.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-39617-5_1"
+    },
+    {
+      "work_id": "W2146271225",
+      "title_clean": "Abstraction in Markov Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2006.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-319-03524-6_13"
+    },
+    {
+      "work_id": "W2005030812",
+      "title_clean": "A graph partitioning approach for Bayesian Network structure learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2006.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/chicc.2014.6897098"
+    },
+    {
+      "work_id": "W2128613082",
+      "title_clean": "A Myopic Approach to Ordering Nodes for Parameter Elicitation in Bayesian Belief Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2006.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/tkde.2013.72"
+    },
+    {
+      "work_id": "W2134922236",
+      "title_clean": "Probabilistic Inference in Credal Networks: New Complexity Results",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2006.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1613/jair.4355"
+    },
+    {
+      "work_id": "W2170036787",
+      "title_clean": "Learning Markov Network Structures Constrained by Context-Specific Independences",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2006.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1142/s0218213014600306"
+    },
+    {
+      "work_id": "W2177917855",
+      "title_clean": "Boosting Undirected Relational Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2006.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-13644-8_4"
+    },
+    {
+      "work_id": "W2598544394",
+      "title_clean": "On Expressiveness of the AMP Chain Graph Interpretation",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2006.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-11433-0_30"
+    },
+    {
+      "work_id": "W1942873076",
+      "title_clean": "foxPSL: A Fast, Optimized and eXtended PSL implementation",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2006.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1016/j.ijar.2015.05.012"
+    },
+    {
+      "work_id": "W2402948796",
+      "title_clean": "Learning Structure in Evidential Networks from Evidential DataBases",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2006.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1007/978-3-319-20807-7_27"
+    },
+    {
+      "work_id": "W2970110578",
+      "title_clean": "Survey of Markov Logic Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2006.0,
+      "TI": 2015.0,
+      "doi_clean": "10.12677/sea.2015.43010"
+    },
+    {
+      "work_id": "W2254573161",
+      "title_clean": "Mouse Movement and Probabilistic Graphical Models Based E-Learning Activity Recognition Improvement Possibilistic Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2006.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/s13369-016-2025-6"
+    },
+    {
+      "work_id": "W2577316008",
+      "title_clean": "Learning Bayesian Network Structure from Large-Scale Datasets",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2006.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/cbd.2016.052"
+    },
+    {
+      "work_id": "W4394241238",
+      "title_clean": "Partition MCMC for Inference on Acyclic Digraphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2006.0,
+      "TI": 2016.0,
+      "doi_clean": "10.6084/m9.figshare.2069687.v1"
+    },
+    {
+      "work_id": "W4394270742",
+      "title_clean": "Partition MCMC for Inference on Acyclic Digraphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2006.0,
+      "TI": 2016.0,
+      "doi_clean": "10.6084/m9.figshare.2069687"
+    },
+    {
+      "work_id": "W2963572185",
+      "title_clean": "Hinge-loss Markov random fields and probabilistic soft logic",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2006.0,
+      "TI": 2017.0,
+      "doi_clean": "10.5555/3122009.3176853"
+    },
+    {
+      "work_id": "W2610828942",
+      "title_clean": "Blankets Joint Posterior score for learning Markov network structures",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2006.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.ijar.2017.10.018"
+    },
+    {
+      "work_id": "W2897838875",
+      "title_clean": "Finding Community Structure of Bayesian Networks by Improved K-Means Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2006.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icivc.2018.8492807"
+    },
+    {
+      "work_id": "W2963655844",
+      "title_clean": "On Robust Trimming of Bayesian Network Classifiers",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2006.0,
+      "TI": 2018.0,
+      "doi_clean": "10.24963/ijcai.2018/694"
+    },
+    {
+      "work_id": "W2969935099",
+      "title_clean": "Learning Bayesian network structures using weakest mutual-information-first strategy",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2006.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.ijar.2019.08.004"
+    },
+    {
+      "work_id": "W2991418272",
+      "title_clean": "Efficient Multiple Query Answering in Switched Probabilistic Relational Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2006.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-35288-2_9"
+    },
+    {
+      "work_id": "W3011210523",
+      "title_clean": "Scaling up Probabilistic Inference in Linear and Non-linear Hybrid Domains by Leveraging Knowledge Compilation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2006.0,
+      "TI": 2020.0,
+      "doi_clean": "10.5220/0008896003470355"
+    },
+    {
+      "work_id": "W3094506236",
+      "title_clean": "Shapley Values and Meta-Explanations for Probabilistic Graphical Model Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2006.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3340531.3411881"
+    },
+    {
+      "work_id": "W3094846477",
+      "title_clean": "A Novel BN Learning Algorithm Based on Block Learning Strategy",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2006.0,
+      "TI": 2020.0,
+      "doi_clean": "10.3390/s20216357"
+    },
+    {
+      "work_id": "W3086257582",
+      "title_clean": "Complex Network Modeling of Evidence Theory",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/tfuzz.2020.3023760"
+    },
+    {
+      "work_id": "W3136638378",
+      "title_clean": "Numerical Markov Logic Network: A Scalable Probabilistic Framework for Hybrid Knowledge Inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.3390/info12030124"
+    },
+    {
+      "work_id": "W3173935866",
+      "title_clean": "Efficient Bayesian Network Structure Learning via Parameterized Local Search on Topological Orderings",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1609/aaai.v35i14.17463"
+    },
+    {
+      "work_id": "W3175020825",
+      "title_clean": "Probabilistic Dependency Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1609/aaai.v35i13.17445"
+    },
+    {
+      "work_id": "W3176890068",
+      "title_clean": "Information graphs and their use for Bayesian network graph construction",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2006.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.ijar.2021.06.007"
+    },
+    {
+      "work_id": "W4280632430",
+      "title_clean": "Revision by Comparison for Ranking Functions",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2006.0,
+      "TI": 2022.0,
+      "doi_clean": "10.24963/ijcai.2022/379"
+    },
+    {
+      "work_id": "W4292245297",
+      "title_clean": "A Dynamic Programming Bayesian Network Structure Learning Algorithm Based on Mutual Information",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2006.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1142/s0218126622501420"
+    },
+    {
+      "work_id": "W4360982525",
+      "title_clean": "On Projectivity in Markov Logic Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2006.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-3-031-26419-1_14"
+    },
+    {
+      "work_id": "W4387185482",
+      "title_clean": "Transparency in Sum-Product Network Decompilation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2006.0,
+      "TI": 2023.0,
+      "doi_clean": "10.3233/faia230470"
+    },
+    {
+      "work_id": "W4387299746",
+      "title_clean": "A MCMC Algorithm for Improved Bayesian Network Structure Learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2006.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/scset58950.2023.00022"
+    },
+    {
+      "work_id": "W4390619181",
+      "title_clean": "Bayesian network structure learning based on HC-PSO algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2006.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3233/jifs-236454"
+    },
+    {
+      "work_id": "W4393930833",
+      "title_clean": "Finding Community Structure in Bayesian Networks by Heuristic K-Standard Deviation Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2006.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.future.2024.03.047"
+    },
+    {
+      "work_id": "W4396943304",
+      "title_clean": "Towards standard imsets for maximal ancestral graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2006.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3150/23-bej1663"
+    },
+    {
+      "work_id": "W4401188230",
+      "title_clean": "A Constrained Local Neighborhood Approach for Efficient Markov Blanket Discovery in Undirected Independent Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2006.0,
+      "TI": 2024.0,
+      "doi_clean": "10.32604/cmc.2024.052166"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1987,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1992,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1993,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1994,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1995,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1996,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1997,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 1998,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2004,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2005,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2006,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2007,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2008,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2009,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2010,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2011,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2012,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2013,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2014,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2015,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2016,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2017,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2021,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2022,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2023,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2024,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1996.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 6,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1997.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 1998.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    }
+  ]
+}

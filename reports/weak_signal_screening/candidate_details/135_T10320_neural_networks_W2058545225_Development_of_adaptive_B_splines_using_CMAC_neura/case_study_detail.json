@@ -1,0 +1,216 @@
+{
+  "work_id": "W2058545225",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Development of adaptive B-splines using CMAC neural networks",
+  "doi": "10.1109/ijcnn.1989.118387",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1989.0,
+  "TT": 1990.0,
+  "TI": 1990.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 199.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 16,
+  "n_articles_at_creation": 7,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "Tfirst": 4,
+    "TOAfirst": 3
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "cmac",
+      5
+    ],
+    [
+      "neural",
+      5
+    ],
+    [
+      "control",
+      4
+    ],
+    [
+      "nonlinear",
+      2
+    ],
+    [
+      "adaptive",
+      2
+    ],
+    [
+      "comparison",
+      2
+    ],
+    [
+      "controller",
+      1
+    ],
+    [
+      "robotic",
+      1
+    ],
+    [
+      "manipulators",
+      1
+    ],
+    [
+      "pattern",
+      1
+    ],
+    [
+      "recognition",
+      1
+    ],
+    [
+      "development",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "cmac",
+      5
+    ],
+    [
+      "neural",
+      5
+    ],
+    [
+      "control",
+      4
+    ],
+    [
+      "nonlinear",
+      2
+    ],
+    [
+      "adaptive",
+      2
+    ],
+    [
+      "comparison",
+      2
+    ],
+    [
+      "controller",
+      1
+    ],
+    [
+      "robotic",
+      1
+    ],
+    [
+      "manipulators",
+      1
+    ],
+    [
+      "pattern",
+      1
+    ],
+    [
+      "recognition",
+      1
+    ],
+    [
+      "development",
+      1
+    ],
+    [
+      "splines",
+      1
+    ],
+    [
+      "function",
+      1
+    ],
+    [
+      "approximation",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.143,
+  "artifact_flags": [],
+  "quality_score": 1.7,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W1969202172",
+      "title_clean": "A Nonlinear Learning Controller for Robotic Manipulators",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1117/12.937756"
+    },
+    {
+      "work_id": "W2028016548",
+      "title_clean": "Pattern Recognition Using A CMAC Based Learning System",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1117/12.948976"
+    },
+    {
+      "work_id": "W2058545225",
+      "title_clean": "Development of adaptive B-splines using CMAC neural networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1109/ijcnn.1989.118387"
+    },
+    {
+      "work_id": "W1555468529",
+      "title_clean": "Neural Networks for Function Approximation in Nonlinear Control",
+      "taxonomy_case": "Tfirst",
+      "TA": 1990,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.23919/acc.1990.4790819"
+    },
+    {
+      "work_id": "W2046018987",
+      "title_clean": "A comparison between CMAC neural network control and two traditional adaptive control systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 1990,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1109/37.55122"
+    },
+    {
+      "work_id": "W2112032710",
+      "title_clean": "CMAC: an associative neural network alternative to backpropagation",
+      "taxonomy_case": "Tfirst",
+      "TA": 1990,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1109/5.58338"
+    },
+    {
+      "work_id": "W2144958673",
+      "title_clean": "Comparison of CMAC architectures for neural network based control",
+      "taxonomy_case": "Tfirst",
+      "TA": 1990,
+      "TT": 1990.0,
+      "TI": 1990.0,
+      "doi_clean": "10.1109/cdc.1990.203399"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

@@ -1,0 +1,749 @@
+{
+  "work_id": "W2769052049",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "bge_m3",
+  "setting": "d5_align0p5_mcs10",
+  "title": "The Influence of Shilling Attacks with Different Attack Cycles",
+  "doi": "10.1109/iiai-aai.2017.208",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2017.0,
+  "TT": 2019.0,
+  "TI": 2019.0,
+  "anticipation_years": 2.0,
+  "global_topic_id_at_TI": 103.0,
+  "final_global_topic_id": 103.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 4,
+  "n_articles_at_creation": 9,
+  "n_articles_after_creation": 33,
+  "n_articles_same_final_topic": 45,
+  "n_integration_years_after_creation": 5,
+  "creation_case_counts": {
+    "TOAfirst": 7,
+    "Tfirst": 2
+  },
+  "after_case_counts": {
+    "Tlate": 33
+  },
+  "creation_keywords": [
+    [
+      "recommender",
+      6
+    ],
+    [
+      "attacks",
+      5
+    ],
+    [
+      "attack",
+      4
+    ],
+    [
+      "detection",
+      3
+    ],
+    [
+      "shilling",
+      3
+    ],
+    [
+      "hybrid",
+      2
+    ],
+    [
+      "social",
+      2
+    ],
+    [
+      "bandwagon",
+      1
+    ],
+    [
+      "average",
+      1
+    ],
+    [
+      "against",
+      1
+    ],
+    [
+      "trust",
+      1
+    ],
+    [
+      "graph",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "recommender",
+      20
+    ],
+    [
+      "attacks",
+      16
+    ],
+    [
+      "poisoning",
+      13
+    ],
+    [
+      "attack",
+      12
+    ],
+    [
+      "graph",
+      7
+    ],
+    [
+      "against",
+      7
+    ],
+    [
+      "shilling",
+      7
+    ],
+    [
+      "recommendation",
+      6
+    ],
+    [
+      "injection",
+      4
+    ],
+    [
+      "detecting",
+      3
+    ],
+    [
+      "social",
+      3
+    ],
+    [
+      "detection",
+      3
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "recommender",
+      26
+    ],
+    [
+      "attacks",
+      21
+    ],
+    [
+      "attack",
+      16
+    ],
+    [
+      "poisoning",
+      14
+    ],
+    [
+      "shilling",
+      10
+    ],
+    [
+      "against",
+      8
+    ],
+    [
+      "graph",
+      8
+    ],
+    [
+      "detection",
+      6
+    ],
+    [
+      "recommendation",
+      6
+    ],
+    [
+      "social",
+      5
+    ],
+    [
+      "injection",
+      5
+    ],
+    [
+      "user",
+      4
+    ],
+    [
+      "robust",
+      3
+    ],
+    [
+      "influence",
+      3
+    ],
+    [
+      "profile",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.97,
+  "repeated_title_ratio": 0.024,
+  "artifact_flags": [
+    "iupac_glossary_or_terminology_artifact"
+  ],
+  "quality_score": 74.3,
+  "status": "artifact_or_low_scientific_value",
+  "creation_articles": [
+    {
+      "work_id": "W2006449417",
+      "title_clean": "Analysis of Bandwagon and Average Hybrid Attack Model against Trust-based Recommender Systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2011,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/icmecg.2011.10"
+    },
+    {
+      "work_id": "W1998765106",
+      "title_clean": "Graph-based detection of shilling attacks in recommender systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/mlsp.2013.6661953"
+    },
+    {
+      "work_id": "W2145224437",
+      "title_clean": "RobuRec: Robust Sybil attack defense in online recommender systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2013,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/icc.2013.6654818"
+    },
+    {
+      "work_id": "W2607917149",
+      "title_clean": "Hybrid attacks on model-based social recommender systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.physa.2017.04.048"
+    },
+    {
+      "work_id": "W2769052049",
+      "title_clean": "The Influence of Shilling Attacks with Different Attack Cycles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2017,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/iiai-aai.2017.208"
+    },
+    {
+      "work_id": "W2810606226",
+      "title_clean": "A Comparative Evaluation of Profile Injection Attacks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-981-13-0277-0_4"
+    },
+    {
+      "work_id": "W2891755057",
+      "title_clean": "Abnormal Item Detection Based on Time Window Merging for Recommender Systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/trustcom/bigdatase.2018.00047"
+    },
+    {
+      "work_id": "W2997616502",
+      "title_clean": "Neural Network Detection of Shilling Attack Based on User Rating History and Latent Features",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/mlbdbi48998.2019.00051"
+    },
+    {
+      "work_id": "W3010088852",
+      "title_clean": "Targeted Poisoning Attacks on Social Recommender Systems",
+      "taxonomy_case": "Tfirst",
+      "TA": 2019,
+      "TT": 2019.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/globecom38437.2019.9013539"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W3002392877",
+      "title_clean": "Data Poisoning Attacks on Graph Convolutional Matrix Completion",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-38961-1_38"
+    },
+    {
+      "work_id": "W3012794253",
+      "title_clean": "Influence Function based Data Poisoning Attacks to Top-N Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3366423.3380072"
+    },
+    {
+      "work_id": "W3012798016",
+      "title_clean": "Practical Data Poisoning Attack against Next-Item Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3366423.3379992"
+    },
+    {
+      "work_id": "W3020878875",
+      "title_clean": "Graph embedding-based approach for detecting group shilling attacks in collaborative recommender systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.knosys.2020.105984"
+    },
+    {
+      "work_id": "W3040265205",
+      "title_clean": "Adversarial Attacks on Content-Based Filtering Journal Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.32604/cmc.2020.010739"
+    },
+    {
+      "work_id": "W3085613544",
+      "title_clean": "Attacking Naive Bayes Journal Recommendation Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-981-15-8101-4_12"
+    },
+    {
+      "work_id": "W3116410051",
+      "title_clean": "Robustness Analysis of Triangle Relations Attack in Social Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2019.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/cloud49709.2020.00084"
+    },
+    {
+      "work_id": "W3122230315",
+      "title_clean": "RMPD: Method for Enhancing the Robustness of Recommendations With Attack Environments",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/access.2021.3054122"
+    },
+    {
+      "work_id": "W3171665710",
+      "title_clean": "Data Poisoning Attack against Recommender System Using Incomplete and Perturbed Data",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3447548.3467233"
+    },
+    {
+      "work_id": "W3182668916",
+      "title_clean": "Ready for emerging threats to recommender systems? A graph convolution-based generative shilling attack",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2019.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1016/j.ins.2021.07.041"
+    },
+    {
+      "work_id": "W4221069742",
+      "title_clean": "A security detection approach based on autonomy-oriented user sensor in social recommendation network",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1177/15501329221082415"
+    },
+    {
+      "work_id": "W4224942092",
+      "title_clean": "Poisoning Deep Learning Based Recommender Model in Federated Learning Scenarios",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.24963/ijcai.2022/306"
+    },
+    {
+      "work_id": "W4286750695",
+      "title_clean": "Knowledge-enhanced Black-box Attacks for Recommendations",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3534678.3539359"
+    },
+    {
+      "work_id": "W4296591822",
+      "title_clean": "Defending Substitution-Based Profile Pollution Attacks on Sequential Recommenders",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3523227.3546770"
+    },
+    {
+      "work_id": "W4310858775",
+      "title_clean": "Detecting Fake Co-visitation Injection Attack in Graph-based Recommendation Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1145/3569551.3569556"
+    },
+    {
+      "work_id": "W4319430176",
+      "title_clean": "Improving Resistance of Matrix Factorization Recommenders To Data Poisoning Attacks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2019.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/cyber-rci55324.2022.10032671"
+    },
+    {
+      "work_id": "W4306789986",
+      "title_clean": "Poisoning GNN-based Recommender Systems with Generative Surrogate-based Attacks",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3567420"
+    },
+    {
+      "work_id": "W4321078739",
+      "title_clean": "KC-GCN: A Semi-Supervised Detection Model against Various Group Shilling Attacks in Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1155/2023/2854874"
+    },
+    {
+      "work_id": "W4367047069",
+      "title_clean": "Interaction-level Membership Inference Attack Against Federated Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583359"
+    },
+    {
+      "work_id": "W4367047346",
+      "title_clean": "Anti-FakeU: Defending Shilling Attacks on Graph Neural Network based Recommender Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3543507.3583289"
+    },
+    {
+      "work_id": "W4367591224",
+      "title_clean": "Robust Graph Embedding Recommendation Against Data Poisoning Attack",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1007/978-981-99-2233-8_8"
+    },
+    {
+      "work_id": "W4368232818",
+      "title_clean": "Adversarial Attacks for Black-Box Recommender Systems via Copying Transferable Cross-Domain User Profiles",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tkde.2023.3272652"
+    },
+    {
+      "work_id": "W4375950582",
+      "title_clean": "A novel classification‐based shilling attack detection approach for multi‐criteria recommender systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1111/coin.12579"
+    },
+    {
+      "work_id": "W4376132596",
+      "title_clean": "Influence-Driven Data Poisoning for Robust Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tpami.2023.3274759"
+    },
+    {
+      "work_id": "W4384655830",
+      "title_clean": "Manipulating Federated Recommender Systems: Poisoning with Synthetic Users and Its Countermeasures",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3539618.3591722"
+    },
+    {
+      "work_id": "W4385285587",
+      "title_clean": "Planning Data Poisoning Attacks on Heterogeneous Recommender Systems in a Multiplayer Setting",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icde55515.2023.00193"
+    },
+    {
+      "work_id": "W4386214655",
+      "title_clean": "Revisiting Data Poisoning Attacks on Deep Learning Based Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/iscc58397.2023.10218302"
+    },
+    {
+      "work_id": "W4387846625",
+      "title_clean": "Single-User Injection for Invisible Shilling Attack against Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3583780.3615062"
+    },
+    {
+      "work_id": "W4387846639",
+      "title_clean": "Targeted Shilling Attacks on GNN-based Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3583780.3615073"
+    },
+    {
+      "work_id": "W4391549718",
+      "title_clean": "Review-Incorporated Model-Agnostic Profile Injection Attacks on Recommender Systems",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2019.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icdm58522.2023.00195"
+    },
+    {
+      "work_id": "W4399358890",
+      "title_clean": "Detecting the Adversarially-Learned Injection Attacks via Knowledge Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.is.2024.102419"
+    },
+    {
+      "work_id": "W4399489982",
+      "title_clean": "Stealthy attack on graph recommendation system",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.eswa.2024.124476"
+    },
+    {
+      "work_id": "W4399528410",
+      "title_clean": "TPoison: Data-Poisoning Attack against GNN-Based Social Trust Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2019.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/math12121813"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2009,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2011,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2013,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2017,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2020,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2022,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2023,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2024,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 7,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ]
+}

@@ -1,0 +1,2953 @@
+{
+  "work_id": "W54659213",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "bge_m3",
+  "setting": "d2_align0p5_mcs10",
+  "title": "A Study of Maximum Matching on Boltzmann Machines",
+  "doi": "10.1016/b978-0-444-89488-5.50030-0",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1992.0,
+  "TT": 2001.0,
+  "TI": 2001.0,
+  "anticipation_years": 9.0,
+  "global_topic_id_at_TI": 0.0,
+  "final_global_topic_id": 26.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 10,
+  "n_articles_at_creation": 73,
+  "n_articles_after_creation": 181,
+  "n_articles_same_final_topic": 190,
+  "n_integration_years_after_creation": 23,
+  "creation_case_counts": {
+    "TOAfirst": 60,
+    "Tfirst": 13
+  },
+  "after_case_counts": {
+    "Tlate": 171,
+    "Tfirst": 10
+  },
+  "creation_keywords": [
+    [
+      "graph",
+      30
+    ],
+    [
+      "matching",
+      16
+    ],
+    [
+      "subgraph",
+      11
+    ],
+    [
+      "graphs",
+      11
+    ],
+    [
+      "isomorphism",
+      8
+    ],
+    [
+      "error",
+      7
+    ],
+    [
+      "correcting",
+      6
+    ],
+    [
+      "fast",
+      6
+    ],
+    [
+      "detection",
+      6
+    ],
+    [
+      "recognition",
+      5
+    ],
+    [
+      "parallel",
+      5
+    ],
+    [
+      "distance",
+      4
+    ]
+  ],
+  "after_keywords": [
+    [
+      "graph",
+      148
+    ],
+    [
+      "matching",
+      138
+    ],
+    [
+      "graphs",
+      18
+    ],
+    [
+      "via",
+      17
+    ],
+    [
+      "attributed",
+      17
+    ],
+    [
+      "spectral",
+      15
+    ],
+    [
+      "hypergraph",
+      11
+    ],
+    [
+      "alignment",
+      10
+    ],
+    [
+      "probabilistic",
+      8
+    ],
+    [
+      "multi",
+      8
+    ],
+    [
+      "similarity",
+      7
+    ],
+    [
+      "subgraph",
+      7
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "graph",
+      178
+    ],
+    [
+      "matching",
+      154
+    ],
+    [
+      "graphs",
+      29
+    ],
+    [
+      "attributed",
+      21
+    ],
+    [
+      "subgraph",
+      18
+    ],
+    [
+      "via",
+      17
+    ],
+    [
+      "spectral",
+      15
+    ],
+    [
+      "hypergraph",
+      11
+    ],
+    [
+      "isomorphism",
+      10
+    ],
+    [
+      "recognition",
+      10
+    ],
+    [
+      "distance",
+      10
+    ],
+    [
+      "alignment",
+      10
+    ],
+    [
+      "fast",
+      9
+    ],
+    [
+      "detection",
+      9
+    ],
+    [
+      "common",
+      9
+    ]
+  ],
+  "creation_keyword_coverage": 0.644,
+  "after_keyword_coverage": 0.978,
+  "repeated_title_ratio": 0.008,
+  "artifact_flags": [],
+  "quality_score": 122.5,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2011924898",
+      "title_clean": "Latent classes and group membership",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0378-8733(81)90015-0"
+    },
+    {
+      "work_id": "W2093152516",
+      "title_clean": "A subgraph isomorphism algorithm using resolution",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0031-3203(81)90093-5"
+    },
+    {
+      "work_id": "W2316054642",
+      "title_clean": "A Survey of Statistical Methods for Graph Analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.2307/270740"
+    },
+    {
+      "work_id": "W2045527716",
+      "title_clean": "Subgraph error-correcting isomorphisms for syntactic pattern recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/tsmc.1983.6313029"
+    },
+    {
+      "work_id": "W1971105294",
+      "title_clean": "Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/tpami.1985.4767707"
+    },
+    {
+      "work_id": "W2033023857",
+      "title_clean": "Communication network in a multicenter trial",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0197-2456(86)90133-9"
+    },
+    {
+      "work_id": "W2114371657",
+      "title_clean": "A digraph equation for homomorphic images",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1155/s0161171286000510"
+    },
+    {
+      "work_id": "W1601492989",
+      "title_clean": "Parallel garbage collection for graph machines",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-18420-1_59"
+    },
+    {
+      "work_id": "W2087284486",
+      "title_clean": "Distributed revision of composite beliefs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0004-3702(87)90034-8"
+    },
+    {
+      "work_id": "W1596369312",
+      "title_clean": "Fast algorithm for ring perception",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1002/jcc.540090503"
+    },
+    {
+      "work_id": "W1992552645",
+      "title_clean": "Computations in massively parallel networks based on the Boltzmann machine: A review",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0167-8191(89)90124-5"
+    },
+    {
+      "work_id": "W2323805884",
+      "title_clean": "Managerial decision analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0377-2217(89)90479-7"
+    },
+    {
+      "work_id": "W2999831041",
+      "title_clean": "Successive approximation in parallel graph algorithms",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/bfb0028985"
+    },
+    {
+      "work_id": "W2032945331",
+      "title_clean": "Adapting connectionist learning to Bayes networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0888-613x(90)90002-j"
+    },
+    {
+      "work_id": "W1975062332",
+      "title_clean": "An Algorithm for Fast Recovery of Sparse Causal Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1991,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1177/089443939100900106"
+    },
+    {
+      "work_id": "W54659213",
+      "title_clean": "A Study of Maximum Matching on Boltzmann Machines",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1992,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/b978-0-444-89488-5.50030-0"
+    },
+    {
+      "work_id": "W1544151521",
+      "title_clean": "Deriving a Minimal I-map of a Belief Network Relative to a Target Ordering of its Nodes**Supported in part by the National Science Foundation under grant SES-9106440.",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/b978-1-4832-1451-1.50024-x"
+    },
+    {
+      "work_id": "W1585433880",
+      "title_clean": "The Use of Fuzzy Set Classification for Pattern Recognition of the Polygraph",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.21236/ada279148"
+    },
+    {
+      "work_id": "W1699892442",
+      "title_clean": "The Classification of Structured Knowledge Objects",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.7152/acro.v4i1.12618"
+    },
+    {
+      "work_id": "W1750871836",
+      "title_clean": "Deciding Morality of Graphs is NP-complete",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/b978-1-4832-1451-1.50052-4"
+    },
+    {
+      "work_id": "W2095867140",
+      "title_clean": "Incremental clustering of attributed graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/21.260671"
+    },
+    {
+      "work_id": "W2134152592",
+      "title_clean": "SubGemini",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1993,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1145/157485.164556"
+    },
+    {
+      "work_id": "W1587990862",
+      "title_clean": "Optimal Junction Trees",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/b978-1-55860-332-5.50050-x"
+    },
+    {
+      "work_id": "W261346656",
+      "title_clean": "Modeling and analysis of manufacturing systems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0377-2217(94)90128-7"
+    },
+    {
+      "work_id": "W1484259954",
+      "title_clean": "Chain graphs: Semantics and expressiveness",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-60112-0_9"
+    },
+    {
+      "work_id": "W1488211288",
+      "title_clean": "Efficient attributed graph matching and its application to image analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-60298-4_235"
+    },
+    {
+      "work_id": "W1512538053",
+      "title_clean": "A MRF Based Random Graph Modelling the Human Cortical Topography",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/978-3-540-49197-2_20"
+    },
+    {
+      "work_id": "W1515899375",
+      "title_clean": "Transputer network implementation of a parallel projection algorithm for conceptual graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-60161-9_40"
+    },
+    {
+      "work_id": "W2124864978",
+      "title_clean": "A framework for ordering composite beliefs in belief networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1995,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/21.364839"
+    },
+    {
+      "work_id": "W150765272",
+      "title_clean": "Matching Graphs to Variables",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/978-1-4757-3843-8_4"
+    },
+    {
+      "work_id": "W1534884691",
+      "title_clean": "Graph matching by relaxation technique",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.5281/zenodo.36235"
+    },
+    {
+      "work_id": "W1677817168",
+      "title_clean": "Subgraph isomorphism detection in polynomial time on preprocessed model graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-60793-5_91"
+    },
+    {
+      "work_id": "W1774549437",
+      "title_clean": "Improved sampling with applications to dynamic graph algorithms",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-61440-0_136"
+    },
+    {
+      "work_id": "W1974323561",
+      "title_clean": "Delayed recognition, reactivation, and memory specificity in an operant task at 6 months",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0163-6383(96)90549-4"
+    },
+    {
+      "work_id": "W2006836707",
+      "title_clean": "A Lagrangian relaxation network for graph matching",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/72.548165"
+    },
+    {
+      "work_id": "W2010271929",
+      "title_clean": "Relational matching with mean field annealing",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/icpr.1996.546849"
+    },
+    {
+      "work_id": "W2018765505",
+      "title_clean": "Collecting peer data and delineating peer networks in a complete network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/0378-8733(95)00280-4"
+    },
+    {
+      "work_id": "W2106124775",
+      "title_clean": "Graph matching by graduated assignment",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/cvpr.1996.517080"
+    },
+    {
+      "work_id": "W2170859376",
+      "title_clean": "Gauging relational consistency and correcting structural errors",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/cvpr.1996.517052"
+    },
+    {
+      "work_id": "W2334709948",
+      "title_clean": "Virtual R-Elements in Bond Graph Analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.9746/sicetr1965.32.1479"
+    },
+    {
+      "work_id": "W263699781",
+      "title_clean": "Computationally Tractable, Conceptually Plausible Classes of Link Matrices for the Inquery Inference Network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1996,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.21236/ada445756"
+    },
+    {
+      "work_id": "W2082155260",
+      "title_clean": "Structure of the high-order Boltzmann machine from independence maps",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/72.641458"
+    },
+    {
+      "work_id": "W2083216665",
+      "title_clean": "Recent Advances in Graph Matching",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1142/s0218001497000081"
+    },
+    {
+      "work_id": "W2287348139",
+      "title_clean": "Fast error-correcting graph isomorphism based on model precompilation",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-63507-6_262"
+    },
+    {
+      "work_id": "W1580557560",
+      "title_clean": "Synthesis of function-described graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/bfb0033229"
+    },
+    {
+      "work_id": "W1887488684",
+      "title_clean": "Parallel Organization Algorithm for Graph Matching and Subgraph Isomorphism Detection",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-49292-5_44"
+    },
+    {
+      "work_id": "W2009881509",
+      "title_clean": "Optimal encoding of graph homomorphism energy using fuzzy information aggregation operators",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0031-3203(97)00067-8"
+    },
+    {
+      "work_id": "W2012459404",
+      "title_clean": "A graph distance metric based on the maximal common subgraph",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0167-8655(97)00179-7"
+    },
+    {
+      "work_id": "W2016868026",
+      "title_clean": "Error-Correcting Graph Isomorphism Using Decision Trees",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1142/s0218001498000415"
+    },
+    {
+      "work_id": "W2021560054",
+      "title_clean": "A new algorithm for subgraph optimal isomorphism",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0031-3203(97)00041-1"
+    },
+    {
+      "work_id": "W2122929441",
+      "title_clean": "A new algorithm for error-tolerant subgraph isomorphism detection",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/34.682179"
+    },
+    {
+      "work_id": "W4252591398",
+      "title_clean": "Temporally invariant junction tree for inference in dynamic bayesian network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1998,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-64575-6_64"
+    },
+    {
+      "work_id": "W1554120798",
+      "title_clean": "APPLYING GRAPH TRANSFORMATIONS TO DATABASE RE-ENGINEERING",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1142/9789812815149_0006"
+    },
+    {
+      "work_id": "W1996077475",
+      "title_clean": "Detection of abnormal change in dynamic networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/idc.1999.754216"
+    },
+    {
+      "work_id": "W2013363798",
+      "title_clean": "A decision tree approach to graph and subgraph isomorphism detection",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0031-3203(98)90142-x"
+    },
+    {
+      "work_id": "W2162551958",
+      "title_clean": "Error correcting graph matching: on the influence of the underlying cost function",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1999,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/34.790431"
+    },
+    {
+      "work_id": "W1523137974",
+      "title_clean": "Graph Matching: Fast Candidate Elimination Using Machine Learning Techniques",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-44522-6_25"
+    },
+    {
+      "work_id": "W1572234608",
+      "title_clean": "A New Error-Correcting Distance for Attributed Relational Graph Problems",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-44522-6_28"
+    },
+    {
+      "work_id": "W1596483676",
+      "title_clean": "Graph Matching and Similarity",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/978-1-4615-4401-2_10"
+    },
+    {
+      "work_id": "W2086190508",
+      "title_clean": "Determining the number of centroids for CMLP network",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0893-6080(00)00021-6"
+    },
+    {
+      "work_id": "W1495953172",
+      "title_clean": "Evaluation of Convex Optimization Techniques for the Weighted Graph-Matching Problem in Computer Vision",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-45404-7_48"
+    },
+    {
+      "work_id": "W1564835021",
+      "title_clean": "The Effects of Disregarding Test Characteristics in Probabilistic Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1007/3-540-48229-6_27"
+    },
+    {
+      "work_id": "W1575611224",
+      "title_clean": "Fast Approximation Algorithms for Finding Node-Independent Paths in Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.2139/ssrn.1831790"
+    },
+    {
+      "work_id": "W2036868373",
+      "title_clean": "GRAPH-BASED HIERARCHICAL CONCEPTUAL CLUSTERING",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1142/s0218213001000441"
+    },
+    {
+      "work_id": "W2046509566",
+      "title_clean": "Graph distances using graph union",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0167-8655(01)00022-8"
+    },
+    {
+      "work_id": "W2071910845",
+      "title_clean": "A graph distance metric combining maximum common subgraph and minimum common supergraph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0167-8655(01)00017-4"
+    },
+    {
+      "work_id": "W2087006267",
+      "title_clean": "Graph Matching using Adjacency Matrix Markov Chains",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.5244/c.15.40"
+    },
+    {
+      "work_id": "W2096347908",
+      "title_clean": "A PCA approach for fast retrieval of structural patterns in attributed graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/3477.956043"
+    },
+    {
+      "work_id": "W2106441870",
+      "title_clean": "Video indexing and similarity retrieval by largest common subgraph detection using decision trees",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s0031-3203(00)00048-0"
+    },
+    {
+      "work_id": "W2122306963",
+      "title_clean": "Symbol recognition by error-tolerant subgraph matching between region adjacency graphs",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/34.954603"
+    },
+    {
+      "work_id": "W2152132697",
+      "title_clean": "Structural graph matching using the EM algorithm and singular value decomposition",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1109/34.954602"
+    },
+    {
+      "work_id": "W2496523396",
+      "title_clean": "13. Boltzmann Machines and Combinatorial Optimization",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1137/1.9780898718539.ch13"
+    },
+    {
+      "work_id": "W4252943641",
+      "title_clean": "Contributions of Jayme Luiz Szwarcfiter to graph theory and computer science",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1590/s0104-65002001000200003"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W1679685030",
+      "title_clean": "String Edit Distance, Random Walks and Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2001.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1007/3-540-70659-3_10"
+    },
+    {
+      "work_id": "W1853172926",
+      "title_clean": "A robust eigendecomposition framework for inexact graph-matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2001.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/iciap.2001.957053"
+    },
+    {
+      "work_id": "W2114209912",
+      "title_clean": "Relational matching with stochastic optimisation",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2001.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1109/iscv.1995.477029"
+    },
+    {
+      "work_id": "W2144404137",
+      "title_clean": "Successive Projection Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2002,
+      "TT": 2001.0,
+      "TI": 2002.0,
+      "doi_clean": "10.1007/3-540-70659-3_27"
+    },
+    {
+      "work_id": "W1721737931",
+      "title_clean": "Similarity Matrices for Pairs of Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2001.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/3-540-45061-0_58"
+    },
+    {
+      "work_id": "W1988295289",
+      "title_clean": "Subgraph Matching with Semidefinite Programming",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2001.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1016/s1571-0653(04)00493-7"
+    },
+    {
+      "work_id": "W2111378409",
+      "title_clean": "View-based 3-D object recognition using shock graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2001.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/icpr.2002.1047786"
+    },
+    {
+      "work_id": "W2135798954",
+      "title_clean": "Many-to-many graph matching via metric embedding",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2001.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/cvpr.2003.1211441"
+    },
+    {
+      "work_id": "W2161302553",
+      "title_clean": "Model indexing: the graph-hashing approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 2001.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1109/cvpr.1992.223252"
+    },
+    {
+      "work_id": "W1515097521",
+      "title_clean": "Graph-based object tracking",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icip.2003.1246611"
+    },
+    {
+      "work_id": "W1601544768",
+      "title_clean": "A Comparison of Least Squares and Spectral Methods for Attributed Graph Matching",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1007/978-3-540-27868-9_34"
+    },
+    {
+      "work_id": "W1967666795",
+      "title_clean": "Detecting image near-duplicate by stochastic attributed relational graph matching with learning",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1145/1027527.1027730"
+    },
+    {
+      "work_id": "W1988336900",
+      "title_clean": "Graph matching using spectral embedding and alignment",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icpr.2004.423"
+    },
+    {
+      "work_id": "W1997356360",
+      "title_clean": "A POCS-based graph matching algorithm",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/tpami.2004.95"
+    },
+    {
+      "work_id": "W2045384766",
+      "title_clean": "A graph decomposition approach to least squares attributed graph matching",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icpr.2004.40"
+    },
+    {
+      "work_id": "W2099833772",
+      "title_clean": "Graphical models for graph matching",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/cvpr.2004.1315201"
+    },
+    {
+      "work_id": "W4234154474",
+      "title_clean": "Graph matching for object recognition and recovery",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1016/s0031-3203(04)00013-5"
+    },
+    {
+      "work_id": "W4239690223",
+      "title_clean": "A graph decomposition approach to least squares attributed graph matching",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icpr.2004.1334265"
+    },
+    {
+      "work_id": "W4247968491",
+      "title_clean": "Graph matching using spectral embedding and alignment",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1109/icpr.2004.1334550"
+    },
+    {
+      "work_id": "W1507964143",
+      "title_clean": "Probabilistic Subgraph Matching Based on Convex Relaxation",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11585978_12"
+    },
+    {
+      "work_id": "W1595224113",
+      "title_clean": "Matching Attributed Graphs: 2nd-Order Probabilities for Pruning the Search Tree",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1007/11492542_17"
+    },
+    {
+      "work_id": "W2063066857",
+      "title_clean": "Object recognition by symmetrised graph matching using relaxation labelling with an inhibitory mechanism",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.patrec.2004.10.020"
+    },
+    {
+      "work_id": "W2106199912",
+      "title_clean": "Matching with PROSAC — Progressive Sample Consensus",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/cvpr.2005.221"
+    },
+    {
+      "work_id": "W2111672770",
+      "title_clean": "A graph-spectral approach to correspondence matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icpr.2002.1047426"
+    },
+    {
+      "work_id": "W2121102186",
+      "title_clean": "Graphical models for graph matching: Approximate models and optimal algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/j.patrec.2004.10.022"
+    },
+    {
+      "work_id": "W3195182268",
+      "title_clean": "Approximate least-squares attributed graph matching via bayesian inference",
+      "taxonomy_case": "Tlate",
+      "TA": 2005,
+      "TT": 2004.0,
+      "TI": 2005.0,
+      "doi_clean": "10.23919/saiee.2005.9488089"
+    },
+    {
+      "work_id": "W1515088735",
+      "title_clean": "Many-to-Many Feature Matching in Object Recognition",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11414353_8"
+    },
+    {
+      "work_id": "W1587816136",
+      "title_clean": "A neural supergraph matching architecture",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556287"
+    },
+    {
+      "work_id": "W2124880088",
+      "title_clean": "A Novel Stochastic Attributed Relational Graph Matching Based on Relation Vector Space Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2004.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1007/11864349_89"
+    },
+    {
+      "work_id": "W2158256890",
+      "title_clean": "Balanced Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2004.0,
+      "TI": 2007.0,
+      "doi_clean": "10.7551/mitpress/7503.003.0044"
+    },
+    {
+      "work_id": "W1480864994",
+      "title_clean": "A Path Following Algorithm for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1007/978-3-540-69905-7_38"
+    },
+    {
+      "work_id": "W1967198948",
+      "title_clean": "A gradient-type algorithm optimizing the coupling between matrices",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1016/j.laa.2007.10.015"
+    },
+    {
+      "work_id": "W2138910149",
+      "title_clean": "Probabilistic graph and hypergraph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2004.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/cvpr.2008.4587500"
+    },
+    {
+      "work_id": "W1512831249",
+      "title_clean": "Graph Matching Based on Node Signatures",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-02124-4_16"
+    },
+    {
+      "work_id": "W1596394867",
+      "title_clean": "Attributed Graph Matching Using Local Descriptions",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1007/978-3-642-04697-1_9"
+    },
+    {
+      "work_id": "W2052310027",
+      "title_clean": "Graph matching using the interference of continuous-time quantum walks",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1016/j.patcog.2008.09.001"
+    },
+    {
+      "work_id": "W2150760714",
+      "title_clean": "Learning Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/tpami.2009.28"
+    },
+    {
+      "work_id": "W2166524953",
+      "title_clean": "A Path Following Algorithm for the Graph Matching Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2004.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/tpami.2008.245"
+    },
+    {
+      "work_id": "W1785295261",
+      "title_clean": "Graduated Assignment Algorithm for Finding the Common Labelling of a Set of Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-14980-1_17"
+    },
+    {
+      "work_id": "W1972596510",
+      "title_clean": "A New Model for Graph Matching and Its Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1587/transinf.e93.d.1294"
+    },
+    {
+      "work_id": "W1988650493",
+      "title_clean": "A Graph Matching Algorithm Using Data-Driven Markov Chain Monte Carlo Sampling",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icpr.2010.690"
+    },
+    {
+      "work_id": "W2057395770",
+      "title_clean": "Graph matching based on mean field theory",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/icip.2010.5652432"
+    },
+    {
+      "work_id": "W2122612844",
+      "title_clean": "Covering trees and lower-bounds on quadratic assignment",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2004.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/cvpr.2010.5540122"
+    },
+    {
+      "work_id": "W1039183358",
+      "title_clean": "Measuring Graph Similarity Using Node Indexing and Message Passing",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2001.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1115/1.859919.paper264"
+    },
+    {
+      "work_id": "W144685780",
+      "title_clean": "High Order Structural Matching Using Dominant Cluster Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2001.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1007/978-3-642-24085-0_1"
+    },
+    {
+      "work_id": "W1543203726",
+      "title_clean": "Graph Matching Based on Dot Product Representation of Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2001.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1007/978-3-642-20844-7_18"
+    },
+    {
+      "work_id": "W2010203455",
+      "title_clean": "Models and algorithms for computing the common labelling of a set of attributed graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2001.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1016/j.cviu.2010.12.007"
+    },
+    {
+      "work_id": "W2279576877",
+      "title_clean": "A Probabilistic Framework to Obtain a Common Labelling between Attributed Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2001.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1007/978-3-642-21257-4_64"
+    },
+    {
+      "work_id": "W3583549",
+      "title_clean": "Symmetric Graph Regularized Constraint Propagation",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2001.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1609/aaai.v25i1.7897"
+    },
+    {
+      "work_id": "W198099597",
+      "title_clean": "Active Graph Matching Based on Pairwise Probabilities between Nodes",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-34166-3_11"
+    },
+    {
+      "work_id": "W2064997150",
+      "title_clean": "Maximum Common Subgraph based locally weighted regression",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1145/2245276.2245309"
+    },
+    {
+      "work_id": "W2076080556",
+      "title_clean": "Factorized graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/cvpr.2012.6247667"
+    },
+    {
+      "work_id": "W2078194082",
+      "title_clean": "Graph matching based on spectral embedding with missing value",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.patcog.2012.03.016"
+    },
+    {
+      "work_id": "W2099720309",
+      "title_clean": "A Message Passing Graph Match Algorithm Based on a Generative Graphical Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-35236-2_27"
+    },
+    {
+      "work_id": "W2103375950",
+      "title_clean": "Progressive graph matching: Making a move of graphs via probabilistic voting",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/cvpr.2012.6247701"
+    },
+    {
+      "work_id": "W2132439255",
+      "title_clean": "Bi-directional probabilistic hypergraph matching method using Bayes theorem",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1117/12.910255"
+    },
+    {
+      "work_id": "W2491858815",
+      "title_clean": "The Node-to-Node Graph Matching Algorithm Schema",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.4018/978-1-4666-1891-6.ch003"
+    },
+    {
+      "work_id": "W35665245",
+      "title_clean": "Graph Matching via Sequential Monte Carlo",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-33712-3_45"
+    },
+    {
+      "work_id": "W48175873",
+      "title_clean": "On the Convergence of Graph Matching: Graduated Assignment Revisited",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-33712-3_59"
+    },
+    {
+      "work_id": "W48281493",
+      "title_clean": "Implicit and Explicit Graph Embedding: Comparison of Both Approaches on Chemoinformatics Applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2007.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-34166-3_56"
+    },
+    {
+      "work_id": "W1436069001",
+      "title_clean": "Robust Anatomical Correspondence Detection by Graph Matching with Sparsity Constraint",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-36620-8_3"
+    },
+    {
+      "work_id": "W144368257",
+      "title_clean": "Graph Matching with Nonnegative Sparse Model",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-38221-5_5"
+    },
+    {
+      "work_id": "W1996536854",
+      "title_clean": "A Bayesian method for matching two similar graphs without seeds",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/allerton.2013.6736720"
+    },
+    {
+      "work_id": "W2002344907",
+      "title_clean": "A spectral-multiplicity-tolerant approach to robust graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/j.patcog.2013.03.003"
+    },
+    {
+      "work_id": "W2023942871",
+      "title_clean": "Learning Graph Matching: Oriented to Category Modeling from Cluttered Scenes",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/iccv.2013.168"
+    },
+    {
+      "work_id": "W2028745452",
+      "title_clean": "Fast and scalable approximate spectral graph matching for correspondence problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/j.ins.2012.07.008"
+    },
+    {
+      "work_id": "W2078854400",
+      "title_clean": "Robust Anatomical Correspondence Detection by Hierarchical Sparse Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/tmi.2012.2223710"
+    },
+    {
+      "work_id": "W2099897767",
+      "title_clean": "A Probabilistic Approach to Spectral Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/tpami.2012.51"
+    },
+    {
+      "work_id": "W2109978172",
+      "title_clean": "The graph association problem: Mathematical models and a lagrangian heuristic",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1002/nav.21532"
+    },
+    {
+      "work_id": "W2110096489",
+      "title_clean": "Improving Graph Matching via Density Maximization",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/iccv.2013.425"
+    },
+    {
+      "work_id": "W2145634381",
+      "title_clean": "GRADUATED ASSIGNMENT ALGORITHM FOR MULTIPLE GRAPH MATCHING BASED ON A COMMON LABELING",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2007.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1142/s0218001413500018"
+    },
+    {
+      "work_id": "W1981469659",
+      "title_clean": "From dense subgraph to graph matching: A label propagation approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2007.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/icalip.2014.7009805"
+    },
+    {
+      "work_id": "W1981727245",
+      "title_clean": "A new approach to isomorphism in attributed graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2007.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/columbiancc.2014.6955352"
+    },
+    {
+      "work_id": "W198573181",
+      "title_clean": "Shifting Hypergraphs by Probabilistic Voting",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2007.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-06605-9_20"
+    },
+    {
+      "work_id": "W1986451263",
+      "title_clean": "A sparse nonnegative matrix factorization technique for graph matching problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2007.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.patcog.2013.08.024"
+    },
+    {
+      "work_id": "W2034794192",
+      "title_clean": "Stable and Informative Spectral Signatures for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2007.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/cvpr.2014.296"
+    },
+    {
+      "work_id": "W2255320195",
+      "title_clean": "Graduated Consistency-Regularized Optimization for Multi-graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2007.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-10590-1_27"
+    },
+    {
+      "work_id": "W1489028836",
+      "title_clean": "Introducing authority and hubness into graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/icma.2015.7237619"
+    },
+    {
+      "work_id": "W1536917028",
+      "title_clean": "Refining graph matching using inherent structure information",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/icme.2015.7177409"
+    },
+    {
+      "work_id": "W1657091615",
+      "title_clean": "Graph Matching Based on Stochastic Perturbation",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/tip.2015.2469153"
+    },
+    {
+      "work_id": "W1901379498",
+      "title_clean": "Discrete hyper-graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/cvpr.2015.7298759"
+    },
+    {
+      "work_id": "W1917573513",
+      "title_clean": "Subgraph matching using compactness prior for robust feature correspondence",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/cvpr.2015.7299142"
+    },
+    {
+      "work_id": "W1973396420",
+      "title_clean": "Fast Approximate Quadratic Programming for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1371/journal.pone.0121002"
+    },
+    {
+      "work_id": "W2005720384",
+      "title_clean": "Consistency-Driven Alternating Optimization for Multigraph Matching: A Unified Approach",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/tip.2014.2387386"
+    },
+    {
+      "work_id": "W2204129796",
+      "title_clean": "A Matrix Decomposition Perspective to Multiple Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/iccv.2015.31"
+    },
+    {
+      "work_id": "W2312210253",
+      "title_clean": "GMWASC: Graph matching with weighted affine and sparse constraints",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/csicsse.2015.7369249"
+    },
+    {
+      "work_id": "W2400692880",
+      "title_clean": "Attributed Relational Graph Matching with Sparse Relaxation and Bistochastic Normalization",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1007/978-3-319-18224-7_22"
+    },
+    {
+      "work_id": "W806450096",
+      "title_clean": "Consensus of Two Graph Correspondences Through a Generalisation of the Bipartite Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2007.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1007/978-3-319-18224-7_9"
+    },
+    {
+      "work_id": "W1976430844",
+      "title_clean": "Graph Matching: Relax at Your Own Risk",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/tpami.2015.2424894"
+    },
+    {
+      "work_id": "W2207830453",
+      "title_clean": "Learning Graph Matching Substitution Weights Based on the Ground Truth Node Correspondence",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1142/s0218001416500051"
+    },
+    {
+      "work_id": "W2236339611",
+      "title_clean": "An algorithm for weighted sub-graph matching based on gradient flows",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.ins.2015.12.033"
+    },
+    {
+      "work_id": "W2369976370",
+      "title_clean": "Multi-Graph Matching via Affinity Optimization with Graduated Consistency Regularization",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/tpami.2015.2477832"
+    },
+    {
+      "work_id": "W2405965731",
+      "title_clean": "Graph matching with low-rank regularization",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/wacv.2016.7477730"
+    },
+    {
+      "work_id": "W2419507445",
+      "title_clean": "A Short Survey of Recent Advances in Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1145/2911996.2912035"
+    },
+    {
+      "work_id": "W2462793074",
+      "title_clean": "Pairwise Matching through Max-Weight Bipartite Belief Propagation",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1109/cvpr.2016.135"
+    },
+    {
+      "work_id": "W2473130600",
+      "title_clean": "A General Framework for Graph Matching and Its Application in Ontology Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-319-39937-9_28"
+    },
+    {
+      "work_id": "W2534615593",
+      "title_clean": "Anytime graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1016/j.patrec.2016.10.004"
+    },
+    {
+      "work_id": "W2551847670",
+      "title_clean": "Simplifying Calculation of Graph Similarity Through Matrices",
+      "taxonomy_case": "Tlate",
+      "TA": 2016,
+      "TT": 2007.0,
+      "TI": 2016.0,
+      "doi_clean": "10.1007/978-3-319-48354-2_41"
+    },
+    {
+      "work_id": "W2279745846",
+      "title_clean": "An Efficient Multilinear Optimization Framework for Hypergraph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/tpami.2016.2574706"
+    },
+    {
+      "work_id": "W2473511884",
+      "title_clean": "Lagrangian relaxation graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.patcog.2016.07.021"
+    },
+    {
+      "work_id": "W2518778726",
+      "title_clean": "Obtaining the consensus of multiple correspondences between graphs through online learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1016/j.patrec.2016.09.003"
+    },
+    {
+      "work_id": "W2584162521",
+      "title_clean": "A Study of Lagrangean Decompositions and Dual Ascent Solvers for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/cvpr.2017.747"
+    },
+    {
+      "work_id": "W2597582675",
+      "title_clean": "A center-biased graph learning algorithm for image classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/bigcomp.2017.7881686"
+    },
+    {
+      "work_id": "W2604427716",
+      "title_clean": "Nonnegative Orthogonal Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1609/aaai.v31i1.11210"
+    },
+    {
+      "work_id": "W2608707591",
+      "title_clean": "A quadratic penalty method for hypergraph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/s10898-017-0583-0"
+    },
+    {
+      "work_id": "W2613973255",
+      "title_clean": "Learning Graph Matching with a Graph-Based Perceptron in a Classification Context",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-58961-9_5"
+    },
+    {
+      "work_id": "W2618668081",
+      "title_clean": "On Automatic Question Answering Using Efficient Primal-Dual Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-59259-6_7"
+    },
+    {
+      "work_id": "W2732300172",
+      "title_clean": "Algebraic Multigrid for Least Squares Problems on Graphs with Applications to HodgeRank",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/ipdpsw.2017.163"
+    },
+    {
+      "work_id": "W2739390039",
+      "title_clean": "Progressive Probabilistic Graph Matching with Local Consistency Regularization",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-64698-5_10"
+    },
+    {
+      "work_id": "W2741009161",
+      "title_clean": "Dynamic Programming Bipartite Belief Propagation For Hyper Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.24963/ijcai.2017/650"
+    },
+    {
+      "work_id": "W2783044580",
+      "title_clean": "Graph similarity algorithm evaluation",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/sai.2017.8252114"
+    },
+    {
+      "work_id": "W2963412473",
+      "title_clean": "A Novel Weighted Distance Measure for Multi-Attributed Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2001.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1145/3140107.3140114"
+    },
+    {
+      "work_id": "W2588249105",
+      "title_clean": "Adaptive Discrete Hypergraph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/tcyb.2017.2655538"
+    },
+    {
+      "work_id": "W2883793655",
+      "title_clean": "Adaptively Transforming Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-01270-0_38"
+    },
+    {
+      "work_id": "W2899164499",
+      "title_clean": "Quadratic Assignment Problem via a Convex and Concave Relaxations Procedure",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1145/3265639.3265665"
+    },
+    {
+      "work_id": "W2899898799",
+      "title_clean": "A Continuous Method for Graph Matching Based on Continuation",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-02698-1_9"
+    },
+    {
+      "work_id": "W2900539716",
+      "title_clean": "Graph Matching Based on Fast Normalized Cut",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-030-04224-0_45"
+    },
+    {
+      "work_id": "W2903441252",
+      "title_clean": "A Game- Theoretic Hyper-Graph Matching Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/icpr.2018.8545827"
+    },
+    {
+      "work_id": "W2962991128",
+      "title_clean": "Typicality Matching for Pairs of Correlated Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/isit.2018.8437567"
+    },
+    {
+      "work_id": "W2963003280",
+      "title_clean": "Information Recovery in Shuffled Graphs via Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/tit.2018.2808999"
+    },
+    {
+      "work_id": "W2963782023",
+      "title_clean": "Product graph-based higher order contextual similarities for inexact subgraph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2001.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.patcog.2017.12.003"
+    },
+    {
+      "work_id": "W2888421223",
+      "title_clean": "High-order graph matching based on ant colony optimization",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.neucom.2018.02.104"
+    },
+    {
+      "work_id": "W2897625065",
+      "title_clean": "A novel method for graph matching based on belief propagation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.neucom.2018.10.018"
+    },
+    {
+      "work_id": "W2934754661",
+      "title_clean": "Progressively Decomposing Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/access.2019.2908925"
+    },
+    {
+      "work_id": "W2963298291",
+      "title_clean": "Weighted Matchings via Unweighted Augmentations",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1145/3293611.3331603"
+    },
+    {
+      "work_id": "W2963429439",
+      "title_clean": "Exploiting multi-layer graph factorization for multi-attributed graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.patrec.2018.09.024"
+    },
+    {
+      "work_id": "W2963567251",
+      "title_clean": "A Functional Representation for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/tpami.2019.2919308"
+    },
+    {
+      "work_id": "W2968281070",
+      "title_clean": "An efficient algorithm for bounded spectral matching with affine constraint",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1002/nla.2264"
+    },
+    {
+      "work_id": "W2971181695",
+      "title_clean": "Multi-Resolution Spectral Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/icip.2019.8803306"
+    },
+    {
+      "work_id": "W2976815201",
+      "title_clean": "Hypergraph isomorphism using association hypergraphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.patrec.2019.09.023"
+    },
+    {
+      "work_id": "W2989875345",
+      "title_clean": "Similarity Evaluation on Labeled Graphs via Hierarchical Core Decomposition",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-981-15-1899-7_21"
+    },
+    {
+      "work_id": "W3008151406",
+      "title_clean": "Graph Matching via Multi-Scale Heat Diffusion",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/bigdata47090.2019.9005526"
+    },
+    {
+      "work_id": "W3086320659",
+      "title_clean": "End-to-End Learning of Graph Similarity",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2001.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/hpcs48598.2019.9188094"
+    },
+    {
+      "work_id": "W2800629944",
+      "title_clean": "Learning error-correcting graph matching with a multiclass neural network",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.patrec.2018.03.031"
+    },
+    {
+      "work_id": "W2810284163",
+      "title_clean": "Subgraph learning for graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.patrec.2018.07.005"
+    },
+    {
+      "work_id": "W2963701864",
+      "title_clean": "Spectral Alignment of Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/tnse.2019.2913233"
+    },
+    {
+      "work_id": "W3015362299",
+      "title_clean": "Efficient Belief Propagation for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/icassp40776.2020.9053147"
+    },
+    {
+      "work_id": "W3017112361",
+      "title_clean": "Unsupervised Learning of Graph and Hypergraph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-42128-1_2"
+    },
+    {
+      "work_id": "W3035661339",
+      "title_clean": "Determinant Regularization for Gradient-Efficient Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/cvpr42600.2020.00715"
+    },
+    {
+      "work_id": "W3037881169",
+      "title_clean": "A novel graph matching method based on the local and global distance information of the graph nodes",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1117/12.2574410"
+    },
+    {
+      "work_id": "W3042669101",
+      "title_clean": "Interactive online learning for graph matching using active strategies",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1016/j.knosys.2020.106275"
+    },
+    {
+      "work_id": "W3044298711",
+      "title_clean": "Deep Neural Matching Models for Graph Retrieval",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3397271.3401216"
+    },
+    {
+      "work_id": "W3093823550",
+      "title_clean": "A Novel Method for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3422713.3422730"
+    },
+    {
+      "work_id": "W3107996752",
+      "title_clean": "Similarity Measure for Binary Function Based on Graph Mover’s Distance",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2011.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/cvidl51233.2020.00-90"
+    },
+    {
+      "work_id": "W2907185643",
+      "title_clean": "Maximum Likelihood Estimation and Graph Matching in Errorfully Observed Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.6084/m9.figshare.13611281"
+    },
+    {
+      "work_id": "W3019350928",
+      "title_clean": "Unifying Offline and Online Multi-Graph Matching via Finding Shortest Paths on Supergraph",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/tpami.2020.2989928"
+    },
+    {
+      "work_id": "W3122882889",
+      "title_clean": "Maximum Likelihood Estimation and Graph Matching in Errorfully Observed Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1080/10618600.2021.1872582"
+    },
+    {
+      "work_id": "W3143881535",
+      "title_clean": "Attributed Graph Matching via Seeds Guiding",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1002/tee.23355"
+    },
+    {
+      "work_id": "W3159504738",
+      "title_clean": "A NOVEL APPROACH FOR PART BASED OBJECT MATCHING USING DISTANCE METRIC LEARNING WITH GRAPH CONVOLUTIONAL NETWORKS",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.5194/isprs-archives-xliv-2-w1-2021-149-2021"
+    },
+    {
+      "work_id": "W3166212038",
+      "title_clean": "Joint Graph Embedding and Alignment with Spectral Pivot",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3447548.3467377"
+    },
+    {
+      "work_id": "W3167750278",
+      "title_clean": "Graph Matching Between Bipartite and Unipartite Networks: To Collapse, or Not to Collapse, That Is the Question",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/tnse.2021.3086508"
+    },
+    {
+      "work_id": "W3170435764",
+      "title_clean": "Deep Graph Matching under Quadratic Constraint",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/cvpr46437.2021.00503"
+    },
+    {
+      "work_id": "W3197501278",
+      "title_clean": "GRASP: Graph Alignment Through Spectral Signatures",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-85896-4_4"
+    },
+    {
+      "work_id": "W3197507027",
+      "title_clean": "Multivalent Graph Matching for Symbol Recognition",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-86159-9_35"
+    },
+    {
+      "work_id": "W3198437605",
+      "title_clean": "Attributed Graph Alignment",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/isit45174.2021.9517967"
+    },
+    {
+      "work_id": "W3209336272",
+      "title_clean": "Boosting Graph Alignment Algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3459637.3482067"
+    },
+    {
+      "work_id": "W4206260317",
+      "title_clean": "Binary Diffing as a Network Alignment Problem via Belief Propagation",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/ase51524.2021.9678782"
+    },
+    {
+      "work_id": "W4214498971",
+      "title_clean": "Hypergraph Neural Networks for Hypergraph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iccv48922.2021.00130"
+    },
+    {
+      "work_id": "W4214700040",
+      "title_clean": "Fusion Moves for Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iccv48922.2021.00621"
+    },
+    {
+      "work_id": "W4226328655",
+      "title_clean": "Convex Joint Graph Matching and Clustering via Semidefinite Relaxations",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/3dv53792.2021.00129"
+    },
+    {
+      "work_id": "W4252362463",
+      "title_clean": "Deep Graph Matching Meets Mixed-Integer Linear Programming: Relax at Your Own Risk?",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2011.0,
+      "TI": 2021.0,
+      "doi_clean": "10.2139/ssrn.3979505"
+    },
+    {
+      "work_id": "W3189530867",
+      "title_clean": "Deep Graph Matching Meets Mixed-Integer Linear Programming: Relax at Your Own Risk?",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.2139/ssrn.4031537"
+    },
+    {
+      "work_id": "W4206199331",
+      "title_clean": "Graph Neural Networks: Graph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-16-6054-2_13"
+    },
+    {
+      "work_id": "W4206280395",
+      "title_clean": "Image Keypoint Matching Using Graph Neural Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-030-93413-2_37"
+    },
+    {
+      "work_id": "W4206556434",
+      "title_clean": "A Self-paced Learning based Transfer Model for Hypergraph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.ins.2022.01.005"
+    },
+    {
+      "work_id": "W4225682659",
+      "title_clean": "Graph regularization multidimensional projection",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.patcog.2022.108690"
+    },
+    {
+      "work_id": "W4285114781",
+      "title_clean": "A Graph Representation Learning Algorithm for Approximate Local Symmetry Feature Extraction to Enhance Malicious Device Detection Preprocessing",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/access.2022.3175581"
+    },
+    {
+      "work_id": "W4306757053",
+      "title_clean": "Cross-graph reference structure based pruning and edge context information for graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1016/j.ins.2022.10.065"
+    },
+    {
+      "work_id": "W4313343255",
+      "title_clean": "Learning Distances Between Graph Nodes and Edges",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2011.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-3-031-23028-8_11"
+    },
+    {
+      "work_id": "W4295136337",
+      "title_clean": "Game-theoretic hypergraph matching with density enhancement",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2011.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1016/j.patcog.2022.109035"
+    },
+    {
+      "work_id": "W4295943290",
+      "title_clean": "GRASP: Scalable Graph Alignment by Spectral Corresponding Functions",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2011.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1145/3561058"
+    },
+    {
+      "work_id": "W4386076212",
+      "title_clean": "Deep Learning of Partial Graph Matching via Differentiable Top-K",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2011.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/cvpr52729.2023.00607"
+    },
+    {
+      "work_id": "W4391382293",
+      "title_clean": "Solutions of the Graph Matching Problem Using Graph Signals",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2011.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/camsap58249.2023.10403434"
+    },
+    {
+      "work_id": "W4395956952",
+      "title_clean": "Optimal bipartite graph matching-based goal selection for policy-based hindsight learning",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.neucom.2024.127734"
+    },
+    {
+      "work_id": "W4396601738",
+      "title_clean": "Capturing More Associations by Referencing External Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.14778/3648160.3648162"
+    },
+    {
+      "work_id": "W4396754386",
+      "title_clean": "Robust Feature Matching via Graph Neighborhood Motion Consensus",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tmm.2024.3398266"
+    },
+    {
+      "work_id": "W4398188080",
+      "title_clean": "Attributed Graph Alignment",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tit.2024.3403810"
+    },
+    {
+      "work_id": "W4399731926",
+      "title_clean": "Deep graph matching meets mixed-integer linear programming: Relax or not ?",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.patcog.2024.110697"
+    },
+    {
+      "work_id": "W4400342079",
+      "title_clean": "A Learned Generalized Geodesic Distance Function-Based Approach for Node Feature Augmentation on Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3637528.3671858"
+    },
+    {
+      "work_id": "W4401264925",
+      "title_clean": "On measuring inconsistency in graph databases with regular path constraints",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.artint.2024.104197"
+    },
+    {
+      "work_id": "W4401269724",
+      "title_clean": "Lightning graph matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2011.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.cam.2024.116189"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1992,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1995,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1996,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2001,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2002,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2003,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2004,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 10,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2005,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TA": 2006,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2007,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2008,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2009,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2010,
+      "n_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2011,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2012,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2013,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2014,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2015,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2016,
+      "n_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TA": 2017,
+      "n_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TA": 2018,
+      "n_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TA": 2019,
+      "n_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TA": 2020,
+      "n_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TA": 2021,
+      "n_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TA": 2022,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TA": 2023,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2024,
+      "n_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2001.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 5,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2002.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 10,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 7
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2016.0,
+      "n_integrated_articles": 10,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 10
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 14,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 14
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 9
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 12,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 12
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 11
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 17,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 17
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 8,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 8
+    }
+  ]
+}

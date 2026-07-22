@@ -1,0 +1,532 @@
+{
+  "work_id": "W2892473650",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "bge_m3",
+  "setting": "d10_align0p5_mcs10",
+  "title": "Tourist Attraction Recommendation Based on Knowledge Graph",
+  "doi": "10.1007/978-3-030-00828-4_9",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2018.0,
+  "TT": 2021.0,
+  "TI": 2021.0,
+  "anticipation_years": 3.0,
+  "global_topic_id_at_TI": 186.0,
+  "final_global_topic_id": 186.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 10,
+  "n_articles_same_final_topic": 23,
+  "n_integration_years_after_creation": 3,
+  "creation_case_counts": {
+    "TOAfirst": 10,
+    "Tfirst": 4
+  },
+  "after_case_counts": {
+    "Tlate": 7,
+    "TODlate": 3
+  },
+  "creation_keywords": [
+    [
+      "knowledge",
+      12
+    ],
+    [
+      "graph",
+      11
+    ],
+    [
+      "tourism",
+      9
+    ],
+    [
+      "travel",
+      5
+    ],
+    [
+      "recommendation",
+      5
+    ],
+    [
+      "construction",
+      4
+    ],
+    [
+      "attractions",
+      3
+    ],
+    [
+      "chinese",
+      3
+    ],
+    [
+      "graphs",
+      2
+    ],
+    [
+      "tourist",
+      2
+    ],
+    [
+      "building",
+      1
+    ],
+    [
+      "ecosystem",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "knowledge",
+      9
+    ],
+    [
+      "graph",
+      9
+    ],
+    [
+      "tourism",
+      6
+    ],
+    [
+      "recommendation",
+      5
+    ],
+    [
+      "methodology",
+      2
+    ],
+    [
+      "personalized",
+      2
+    ],
+    [
+      "language",
+      2
+    ],
+    [
+      "building",
+      1
+    ],
+    [
+      "vietnam",
+      1
+    ],
+    [
+      "text",
+      1
+    ],
+    [
+      "travelling",
+      1
+    ],
+    [
+      "research",
+      1
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "knowledge",
+      21
+    ],
+    [
+      "graph",
+      20
+    ],
+    [
+      "tourism",
+      15
+    ],
+    [
+      "recommendation",
+      10
+    ],
+    [
+      "travel",
+      6
+    ],
+    [
+      "construction",
+      5
+    ],
+    [
+      "attractions",
+      4
+    ],
+    [
+      "chinese",
+      4
+    ],
+    [
+      "graphs",
+      3
+    ],
+    [
+      "personalized",
+      3
+    ],
+    [
+      "building",
+      2
+    ],
+    [
+      "tourist",
+      2
+    ],
+    [
+      "attraction",
+      2
+    ],
+    [
+      "domain",
+      2
+    ],
+    [
+      "event",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 0.929,
+  "after_keyword_coverage": 1.0,
+  "repeated_title_ratio": 0.042,
+  "artifact_flags": [],
+  "quality_score": 100.1,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2546499891",
+      "title_clean": "Travel Attractions Recommendation with Knowledge Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2016,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-319-49004-5_27"
+    },
+    {
+      "work_id": "W2803238753",
+      "title_clean": "Building an Ecosystem for the Tyrolean Tourism Knowledge Graph",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-03056-8_25"
+    },
+    {
+      "work_id": "W2891563063",
+      "title_clean": "Travel Attractions Recommendation with Travel Spatial-Temporal Knowledge Graphs",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-981-13-2206-8_19"
+    },
+    {
+      "work_id": "W2892473650",
+      "title_clean": "Tourist Attraction Recommendation Based on Knowledge Graph",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2018,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-00828-4_9"
+    },
+    {
+      "work_id": "W2969359345",
+      "title_clean": "The Chinese Knowledge Graph on Domain-Tourism",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2019,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-981-32-9244-4_3"
+    },
+    {
+      "work_id": "W3018332606",
+      "title_clean": "Tourism Recommendation System based on Knowledge Graph Feature Learning",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2020,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/iccmc48092.2020.iccmc-00022"
+    },
+    {
+      "work_id": "W3042311352",
+      "title_clean": "A Cross-Field Construction Method of Chinese Tourism Knowledge Graph based on Expasion and Adjustment of Entities",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2020,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/itoec49072.2020.9141655"
+    },
+    {
+      "work_id": "W3057815231",
+      "title_clean": "Event-centric Tourism Knowledge Graph—A Case Study of Hainan",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2020,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-55130-8_1"
+    },
+    {
+      "work_id": "W3098869616",
+      "title_clean": "A Practice of Tourism Knowledge Graph Construction Based on Heterogeneous Information",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2020,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-63031-7_12"
+    },
+    {
+      "work_id": "W3108458049",
+      "title_clean": "An Approach Using Linked Data for Open Tourist Data Exploration of Thua Thien Hue Province",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2020,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-3-030-63119-2_37"
+    },
+    {
+      "work_id": "W3048832394",
+      "title_clean": "Construction of Multimodal Chinese Tourism Knowledge Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1007/978-981-16-5943-0_2"
+    },
+    {
+      "work_id": "W3215365270",
+      "title_clean": "Travel Buddy: Travel Companion using Knowledge Graph Attention Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.2139/ssrn.3867158"
+    },
+    {
+      "work_id": "W4200527754",
+      "title_clean": "Research on Construction and Application of Tourism Sequential Eventic Graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1145/3490322.3490333"
+    },
+    {
+      "work_id": "W4200575592",
+      "title_clean": "A personalized attractions recommendation model based on tourism knowledge graph",
+      "taxonomy_case": "Tfirst",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1117/12.2625599"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W3138218526",
+      "title_clean": "Building a Knowledge Graph of Vietnam Tourism from Text",
+      "taxonomy_case": "TODlate",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-33-4069-5_1"
+    },
+    {
+      "work_id": "W4210846605",
+      "title_clean": "A Travelling Recommendation System based on Knowledge Graph",
+      "taxonomy_case": "TODlate",
+      "TA": 2021,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/iaecst54258.2021.9695769"
+    },
+    {
+      "work_id": "W4294896977",
+      "title_clean": "Research on Knowledge Graph-Based Business Travel Analysis and Evaluation Methodology",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1007/978-981-19-2768-3_14"
+    },
+    {
+      "work_id": "W4304606360",
+      "title_clean": "Personalized Chinese Tourism Recommendation Algorithm Based on Knowledge Graph",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2022.0,
+      "doi_clean": "10.3390/app122010226"
+    },
+    {
+      "work_id": "W4312597818",
+      "title_clean": "Study on Time-sharing Reservation Recommendation System of Scenic Spots Based on Relationship Graph",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/cost57098.2022.00014"
+    },
+    {
+      "work_id": "W4382052891",
+      "title_clean": "Tourism Event Knowledge Graph for Attractions Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/icccbda56900.2023.10154876"
+    },
+    {
+      "work_id": "W4383113550",
+      "title_clean": "Data-Driven Methodology for Knowledge Graph Generation Within the Tourism Domain",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2021.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/access.2023.3292153"
+    },
+    {
+      "work_id": "W4390598969",
+      "title_clean": "CuPe-KG: Cultural perspective–based knowledge graph construction of tourism resources via pretrained language models",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1016/j.ipm.2024.103646"
+    },
+    {
+      "work_id": "W4392558162",
+      "title_clean": "MMKG-PAR: Multi-Modal Knowledge Graphs-Based Personalized Attraction Recommendation",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/su16052211"
+    },
+    {
+      "work_id": "W4400485910",
+      "title_clean": "Optimizing Tourism Accommodation Offers by Integrating Language Models and Knowledge Graph Technologies",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2021.0,
+      "TI": 2024.0,
+      "doi_clean": "10.3390/info15070398"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2016,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2018,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2019,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2020,
+      "n_articles": 4,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2021,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2022,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2023,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2024,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 13,
+      "n_TOAfirst": 9,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    }
+  ]
+}

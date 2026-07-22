@@ -1,0 +1,212 @@
+{
+  "work_id": "W4239439703",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Monitor: molecules and profiles",
+  "doi": "10.1016/s1359-6446(00)01565-8",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2000.0,
+  "TT": 2001.0,
+  "TI": 2001.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 536.0,
+  "final_global_topic_id": 536.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 9,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 9,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "TOAfirst": 5,
+    "Tfirst": 4
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "monitor",
+      8
+    ],
+    [
+      "molecules",
+      8
+    ],
+    [
+      "profiles",
+      8
+    ],
+    [
+      "budding",
+      1
+    ],
+    [
+      "role",
+      1
+    ],
+    [
+      "upr",
+      1
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "monitor",
+      8
+    ],
+    [
+      "molecules",
+      8
+    ],
+    [
+      "profiles",
+      8
+    ],
+    [
+      "budding",
+      1
+    ],
+    [
+      "role",
+      1
+    ],
+    [
+      "upr",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.889,
+  "artifact_flags": [],
+  "quality_score": 12.1,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W2912314412",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(96)30088-3"
+    },
+    {
+      "work_id": "W4255237473",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1997,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(97)01007-6"
+    },
+    {
+      "work_id": "W2113627198",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(00)01506-3"
+    },
+    {
+      "work_id": "W4239439703",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(00)01565-8"
+    },
+    {
+      "work_id": "W4243036964",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2000,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(00)01551-8"
+    },
+    {
+      "work_id": "W2069753035",
+      "title_clean": "A budding role for the UPR",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(00)01673-1"
+    },
+    {
+      "work_id": "W4236865174",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(01)01831-1"
+    },
+    {
+      "work_id": "W4251318018",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(00)01606-8"
+    },
+    {
+      "work_id": "W4252770226",
+      "title_clean": "Monitor: molecules and profiles",
+      "taxonomy_case": "Tfirst",
+      "TA": 2001,
+      "TT": 2001.0,
+      "TI": 2001.0,
+      "doi_clean": "10.1016/s1359-6446(00)01617-2"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [
+    {
+      "TA": 1997,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2000,
+      "n_articles": 3,
+      "n_TOAfirst": 3,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2001,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2001.0,
+      "n_integrated_articles": 9,
+      "n_TOAfirst": 5,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 4,
+      "n_Tlate": 0
+    }
+  ]
+}

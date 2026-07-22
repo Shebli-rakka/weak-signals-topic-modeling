@@ -1,0 +1,279 @@
+{
+  "work_id": "W2071825680",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs5",
+  "title": "Ultraviolet spectrophotometric assay of p-aminobenzenesulfonamides",
+  "doi": "10.1016/0026-265x(80)90268-4",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1980.0,
+  "TT": 1981.0,
+  "TI": 1981.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 29.0,
+  "final_global_topic_id": NaN,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 0,
+  "n_high_agreement_settings": 8,
+  "n_articles_at_creation": 14,
+  "n_articles_after_creation": 0,
+  "n_articles_same_final_topic": 0,
+  "n_integration_years_after_creation": 0,
+  "creation_case_counts": {
+    "Tfirst": 9,
+    "TOAfirst": 5
+  },
+  "after_case_counts": {},
+  "creation_keywords": [
+    [
+      "test",
+      4
+    ],
+    [
+      "accelerated",
+      3
+    ],
+    [
+      "storage",
+      3
+    ],
+    [
+      "pharmaceutical",
+      2
+    ],
+    [
+      "assay",
+      2
+    ],
+    [
+      "errors",
+      2
+    ],
+    [
+      "chromatographic",
+      2
+    ],
+    [
+      "kinetic",
+      2
+    ],
+    [
+      "drugs",
+      2
+    ],
+    [
+      "assessment",
+      2
+    ],
+    [
+      "logarithmic",
+      2
+    ],
+    [
+      "nonisothermal",
+      2
+    ]
+  ],
+  "after_keywords": [],
+  "combined_keywords": [
+    [
+      "test",
+      4
+    ],
+    [
+      "accelerated",
+      3
+    ],
+    [
+      "storage",
+      3
+    ],
+    [
+      "pharmaceutical",
+      2
+    ],
+    [
+      "assay",
+      2
+    ],
+    [
+      "errors",
+      2
+    ],
+    [
+      "chromatographic",
+      2
+    ],
+    [
+      "kinetic",
+      2
+    ],
+    [
+      "drugs",
+      2
+    ],
+    [
+      "assessment",
+      2
+    ],
+    [
+      "logarithmic",
+      2
+    ],
+    [
+      "nonisothermal",
+      2
+    ],
+    [
+      "black",
+      1
+    ],
+    [
+      "spot",
+      1
+    ],
+    [
+      "recognizing",
+      1
+    ]
+  ],
+  "creation_keyword_coverage": 0.643,
+  "after_keyword_coverage": 0.0,
+  "repeated_title_ratio": 0.143,
+  "artifact_flags": [],
+  "quality_score": -13.9,
+  "status": "weak_or_no_retrospective_confirmation",
+  "creation_articles": [
+    {
+      "work_id": "W2011686471",
+      "title_clean": "The black spot test for recognizing poison ivy and related species",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1016/s0190-9622(80)80047-8"
+    },
+    {
+      "work_id": "W2028383229",
+      "title_clean": "Accelerated storage tests on pharmaceutical products: effect of error structure of assay and errors in recorded temperature",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1111/j.2042-7158.1980.tb12881.x"
+    },
+    {
+      "work_id": "W2071825680",
+      "title_clean": "Ultraviolet spectrophotometric assay of p-aminobenzenesulfonamides",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1016/0026-265x(80)90268-4"
+    },
+    {
+      "work_id": "W2090558602",
+      "title_clean": "Thin Layer Chromatographic Systems for the Classification and Identification of Antibiotics",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1080/01483918008060198"
+    },
+    {
+      "work_id": "W3151443502",
+      "title_clean": "Compositional analysis of RX-26-AF - a TATB/HMX/Estane PBX",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1980,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.2172/6810410"
+    },
+    {
+      "work_id": "W1906962602",
+      "title_clean": "Microspectrophotometric studies of Romanowsky stained blood cells",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1111/j.1365-2818.1981.tb00314.x"
+    },
+    {
+      "work_id": "W2016650484",
+      "title_clean": "The Application of Non-Isothermal Accelerated Kinetic Study in Pharmaceutical Product Development",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.3109/03639048109057730"
+    },
+    {
+      "work_id": "W2051394194",
+      "title_clean": "Optical Crystallographic Properties of Drugs of Abuse: Commonly Used Amine Street Drugs",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1002/jps.2600700639"
+    },
+    {
+      "work_id": "W2055194335",
+      "title_clean": "APPLICATION OF A HPLC METHOD OF ANALYSIS OF RETINOIDS TO METABOLIC STUDIES",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1111/j.1749-6632.1981.tb12780.x"
+    },
+    {
+      "work_id": "W2067366155",
+      "title_clean": "Errors in the Estimation of the Activation Energy and the Projected Shelf Life in Employing an Incorrect Kinetic Order in an Accelerated Stability Test",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.3109/03639048109055694"
+    },
+    {
+      "work_id": "W2067944821",
+      "title_clean": "An Assessment of a Logarithmic Nonisothermal Storage Test",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.3109/03639048109055697"
+    },
+    {
+      "work_id": "W2124780125",
+      "title_clean": "High-Performance Liquid Chromatographic Analysis of Captopril in Plasma",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1002/jps.2600700622"
+    },
+    {
+      "work_id": "W2416826699",
+      "title_clean": "Mass Spectral Quantitation of Cocaine HCl in Powders",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.1093/jaoac/64.4.884"
+    },
+    {
+      "work_id": "W4241154553",
+      "title_clean": "An Assessment of a Logarithmic Nonisothermal Storage Test",
+      "taxonomy_case": "Tfirst",
+      "TA": 1981,
+      "TT": 1981.0,
+      "TI": 1981.0,
+      "doi_clean": "10.3109/03639048109057714"
+    }
+  ],
+  "after_creation_articles": [],
+  "evolution_by_TA": [],
+  "evolution_by_TI": []
+}

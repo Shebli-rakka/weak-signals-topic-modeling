@@ -1,0 +1,693 @@
+{
+  "work_id": "W2118178713",
+  "topic_slug": "T10320_neural_networks",
+  "topic_label": "Neural Networks",
+  "model_slug": "bge_m3",
+  "setting": "d5_align0p5_mcs5",
+  "title": "A hardware design for a new learning system based on fuzzy concepts",
+  "doi": "10.1109/fuzz.2003.1206568",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2004.0,
+  "TT": 2005.0,
+  "TI": 2005.0,
+  "anticipation_years": 1.0,
+  "global_topic_id_at_TI": 1227.0,
+  "final_global_topic_id": 2104.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 14,
+  "n_articles_at_creation": 7,
+  "n_articles_after_creation": 22,
+  "n_articles_same_final_topic": 29,
+  "n_integration_years_after_creation": 10,
+  "creation_case_counts": {
+    "TOAfirst": 4,
+    "Tfirst": 3
+  },
+  "after_case_counts": {
+    "Tlate": 22
+  },
+  "creation_keywords": [
+    [
+      "fuzzy",
+      4
+    ],
+    [
+      "modeling",
+      4
+    ],
+    [
+      "hardware",
+      3
+    ],
+    [
+      "ids",
+      3
+    ],
+    [
+      "its",
+      2
+    ],
+    [
+      "aggregative",
+      1
+    ],
+    [
+      "fault",
+      1
+    ],
+    [
+      "detection",
+      1
+    ],
+    [
+      "simulation",
+      1
+    ],
+    [
+      "brain",
+      1
+    ],
+    [
+      "process",
+      1
+    ],
+    [
+      "through",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "ids",
+      12
+    ],
+    [
+      "hardware",
+      5
+    ],
+    [
+      "modeling",
+      4
+    ],
+    [
+      "active",
+      4
+    ],
+    [
+      "its",
+      3
+    ],
+    [
+      "ink",
+      3
+    ],
+    [
+      "drop",
+      3
+    ],
+    [
+      "spread",
+      3
+    ],
+    [
+      "classification",
+      2
+    ],
+    [
+      "performance",
+      2
+    ],
+    [
+      "input",
+      2
+    ],
+    [
+      "structural",
+      2
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "ids",
+      15
+    ],
+    [
+      "hardware",
+      8
+    ],
+    [
+      "modeling",
+      8
+    ],
+    [
+      "fuzzy",
+      6
+    ],
+    [
+      "its",
+      5
+    ],
+    [
+      "active",
+      4
+    ],
+    [
+      "fault",
+      3
+    ],
+    [
+      "design",
+      3
+    ],
+    [
+      "real",
+      3
+    ],
+    [
+      "time",
+      3
+    ],
+    [
+      "performance",
+      3
+    ],
+    [
+      "ink",
+      3
+    ],
+    [
+      "drop",
+      3
+    ],
+    [
+      "spread",
+      3
+    ],
+    [
+      "aggregative",
+      2
+    ]
+  ],
+  "creation_keyword_coverage": 1.0,
+  "after_keyword_coverage": 0.864,
+  "repeated_title_ratio": 0.034,
+  "artifact_flags": [],
+  "quality_score": 120.3,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2616542916",
+      "title_clean": "Aggregative Learning Method and Its Applications to Fault Detection",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2001,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1016/s1474-6670(17)33580-2"
+    },
+    {
+      "work_id": "W1897669807",
+      "title_clean": "Simulation of brain learning process through a novel fuzzy hardware approach",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2003,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/icsmc.1999.823126"
+    },
+    {
+      "work_id": "W2118178713",
+      "title_clean": "A hardware design for a new learning system based on fuzzy concepts",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/fuzz.2003.1206568"
+    },
+    {
+      "work_id": "W2160004592",
+      "title_clean": "Hardware for a new fuzzy-based modeling system and its redundancy",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/nafips.2004.1337369"
+    },
+    {
+      "work_id": "W1923589749",
+      "title_clean": "An experimental study on the modeling ability of the IDS method",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/nafips.2005.1548555"
+    },
+    {
+      "work_id": "W2123922334",
+      "title_clean": "A Study on the Real-Time Modeling Capabilities of the IDS Method",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/fuzzy.2005.1452497"
+    },
+    {
+      "work_id": "W2137672975",
+      "title_clean": "A high performance IDS processing unit for a new fuzzy-based modeling",
+      "taxonomy_case": "Tfirst",
+      "TA": 2005,
+      "TT": 2005.0,
+      "TI": 2005.0,
+      "doi_clean": "10.1109/fuzzy.2004.1375533"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W1516077548",
+      "title_clean": "Classification Performance of the IDS Method Based on the Two-Spiral Benchmark",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/icsmc.2005.1571738"
+    },
+    {
+      "work_id": "W1538382890",
+      "title_clean": "A comparative study of the ids method and feedforward neural networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2005.1556149"
+    },
+    {
+      "work_id": "W2101962092",
+      "title_clean": "Model Accuracy of the IDS Method for Three-input Systems and a Basic Constructive Algorithm for Structural Optimization",
+      "taxonomy_case": "Tlate",
+      "TA": 2006,
+      "TT": 2005.0,
+      "TI": 2006.0,
+      "doi_clean": "10.1109/ijcnn.2006.247221"
+    },
+    {
+      "work_id": "W1659821037",
+      "title_clean": "Aggregative Learning Method and Its Application for Communication Quality Evaluation",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1063/1.2835944"
+    },
+    {
+      "work_id": "W1986915529",
+      "title_clean": "A study on the modeling ability of the IDS method: A soft computing technique using pattern-based information processing",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1016/j.ijar.2006.06.022"
+    },
+    {
+      "work_id": "W2114036072",
+      "title_clean": "A Fast Structural Optimization Technique for IDS Modeling",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/nafips.2007.383838"
+    },
+    {
+      "work_id": "W2115292641",
+      "title_clean": "Fault Tolerance Comparison of IDS Models with Multilayer Perceptron and Radial Basis Function Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/ijcnn.2007.4371108"
+    },
+    {
+      "work_id": "W2122785831",
+      "title_clean": "Experimental Investigation of the Fault Tolerance of IDS Models",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/fuzzy.2007.4295667"
+    },
+    {
+      "work_id": "W2137170240",
+      "title_clean": "Comparison between real-time learning capabilities of the IDS method and Radial Basis Function Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2007,
+      "TT": 2005.0,
+      "TI": 2007.0,
+      "doi_clean": "10.1109/icsmc.2007.4413837"
+    },
+    {
+      "work_id": "W2141195489",
+      "title_clean": "Performance of the IDS Method as a Soft Computing Tool",
+      "taxonomy_case": "Tlate",
+      "TA": 2008,
+      "TT": 2005.0,
+      "TI": 2008.0,
+      "doi_clean": "10.1109/tfuzz.2008.2005693"
+    },
+    {
+      "work_id": "W2012563831",
+      "title_clean": "A novel hardware implementation of IDS method",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1587/elex.6.1626"
+    },
+    {
+      "work_id": "W2099267759",
+      "title_clean": "Development of an IDS hardware unit for real-time learning applications",
+      "taxonomy_case": "Tlate",
+      "TA": 2009,
+      "TT": 2005.0,
+      "TI": 2009.0,
+      "doi_clean": "10.1109/fuzzy.2009.5277072"
+    },
+    {
+      "work_id": "W1508391238",
+      "title_clean": "Fuzzy Modeling by Active Learning Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2005.0,
+      "TI": 2010.0,
+      "doi_clean": "10.5772/9431"
+    },
+    {
+      "work_id": "W2115675927",
+      "title_clean": "A novel pipeline architecture of replacing Ink Drop Spread",
+      "taxonomy_case": "Tlate",
+      "TA": 2010,
+      "TT": 2005.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/nabic.2010.5716347"
+    },
+    {
+      "work_id": "W1997993388",
+      "title_clean": "Effective partitioning of input domains for ALM algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/pria.2013.6528437"
+    },
+    {
+      "work_id": "W2069483971",
+      "title_clean": "A novel inference algorithm for Active Learning Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/pria.2013.6528436"
+    },
+    {
+      "work_id": "W2085518997",
+      "title_clean": "A New Partitioning Method for the IDS Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2005.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/smc.2013.670"
+    },
+    {
+      "work_id": "W1537569238",
+      "title_clean": "Pattern analysis by active learning method classifier",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2013.0,
+      "TI": 2014.0,
+      "doi_clean": "10.3233/ifs-120714"
+    },
+    {
+      "work_id": "W2802194642",
+      "title_clean": "Computation Reduction for IRIS Process using DT-MSOF Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2013.0,
+      "TI": 2018.0,
+      "doi_clean": "10.15676/ijeei.2018.10.1.10"
+    },
+    {
+      "work_id": "W2901770705",
+      "title_clean": "Digital hardware realization of a novel adaptive ink drop spread operator and its application in modeling and classification and on-chip training",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2013.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/s13042-018-0890-x"
+    },
+    {
+      "work_id": "W3046517452",
+      "title_clean": "Hardware-Algorithm Co-Design of a Compressed Fuzzy Active Learning Method",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2013.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1109/tcsi.2020.3010723"
+    },
+    {
+      "work_id": "W4386999807",
+      "title_clean": "Spiking ink drop spread clustering algorithm and its memristor crossbar conceptual hardware design",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2013.0,
+      "TI": 2023.0,
+      "doi_clean": "10.11591/ijece.v13i6.pp7125-7136"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 2001,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2004,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2005,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2006,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2007,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2008,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2009,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2010,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2013,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2014,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2018,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2020,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2023,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2005.0,
+      "n_integrated_articles": 7,
+      "n_TOAfirst": 4,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2006.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2007.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2008.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2009.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

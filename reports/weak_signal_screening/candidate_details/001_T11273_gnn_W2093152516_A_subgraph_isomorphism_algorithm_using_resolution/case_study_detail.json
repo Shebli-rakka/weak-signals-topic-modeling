@@ -1,0 +1,1164 @@
+{
+  "work_id": "W2093152516",
+  "topic_slug": "T11273_gnn",
+  "topic_label": "Graph Neural Networks / GNN",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d2_align0p5_mcs5",
+  "title": "A subgraph isomorphism algorithm using resolution",
+  "doi": "10.1016/0031-3203(81)90093-5",
+  "taxonomy_case": "TOAfirst",
+  "TA": 1981.0,
+  "TT": 1991.0,
+  "TI": 1991.0,
+  "anticipation_years": 10.0,
+  "global_topic_id_at_TI": 1.0,
+  "final_global_topic_id": 83.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 20,
+  "n_articles_at_creation": 16,
+  "n_articles_after_creation": 54,
+  "n_articles_same_final_topic": 55,
+  "n_integration_years_after_creation": 17,
+  "creation_case_counts": {
+    "TOAfirst": 15,
+    "Tfirst": 1
+  },
+  "after_case_counts": {
+    "Tlate": 42,
+    "Tfirst": 6,
+    "TODlate": 4,
+    "TOAlate": 2
+  },
+  "creation_keywords": [
+    [
+      "graph",
+      5
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "subgraph",
+      2
+    ],
+    [
+      "pattern",
+      2
+    ],
+    [
+      "parallel",
+      2
+    ],
+    [
+      "latent",
+      1
+    ],
+    [
+      "classes",
+      1
+    ],
+    [
+      "group",
+      1
+    ],
+    [
+      "membership",
+      1
+    ],
+    [
+      "barlow",
+      1
+    ],
+    [
+      "silverberg",
+      1
+    ],
+    [
+      "editors",
+      1
+    ]
+  ],
+  "after_keywords": [
+    [
+      "subgraph",
+      47
+    ],
+    [
+      "isomorphism",
+      39
+    ],
+    [
+      "graph",
+      8
+    ],
+    [
+      "detection",
+      7
+    ],
+    [
+      "matching",
+      5
+    ],
+    [
+      "graphs",
+      5
+    ],
+    [
+      "common",
+      4
+    ],
+    [
+      "its",
+      4
+    ],
+    [
+      "vf2",
+      4
+    ],
+    [
+      "vf3",
+      4
+    ],
+    [
+      "experimental",
+      4
+    ],
+    [
+      "ising",
+      4
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "subgraph",
+      49
+    ],
+    [
+      "isomorphism",
+      40
+    ],
+    [
+      "graph",
+      13
+    ],
+    [
+      "detection",
+      7
+    ],
+    [
+      "graphs",
+      6
+    ],
+    [
+      "matching",
+      6
+    ],
+    [
+      "common",
+      4
+    ],
+    [
+      "its",
+      4
+    ],
+    [
+      "vf2",
+      4
+    ],
+    [
+      "vf3",
+      4
+    ],
+    [
+      "experimental",
+      4
+    ],
+    [
+      "ising",
+      4
+    ],
+    [
+      "pattern",
+      3
+    ],
+    [
+      "recognition",
+      3
+    ],
+    [
+      "structural",
+      3
+    ]
+  ],
+  "creation_keyword_coverage": 0.5,
+  "after_keyword_coverage": 0.944,
+  "repeated_title_ratio": 0.014,
+  "artifact_flags": [],
+  "quality_score": 135.5,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2011924898",
+      "title_clean": "Latent classes and group membership",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0378-8733(81)90015-0"
+    },
+    {
+      "work_id": "W2083118403",
+      "title_clean": "G.W. Barlow and J. Silverberg, Editors, Sociobiology: Beyond Nature/Nurture?, Westview Press, New Brunswick (1980).",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0140-1750(81)80033-4"
+    },
+    {
+      "work_id": "W2093152516",
+      "title_clean": "A subgraph isomorphism algorithm using resolution",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0031-3203(81)90093-5"
+    },
+    {
+      "work_id": "W2316054642",
+      "title_clean": "A Survey of Statistical Methods for Graph Analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1981,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.2307/270740"
+    },
+    {
+      "work_id": "W2045527716",
+      "title_clean": "Subgraph error-correcting isomorphisms for syntactic pattern recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1983,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/tsmc.1983.6313029"
+    },
+    {
+      "work_id": "W1971105294",
+      "title_clean": "Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1985,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1109/tpami.1985.4767707"
+    },
+    {
+      "work_id": "W2033023857",
+      "title_clean": "Communication network in a multicenter trial",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0197-2456(86)90133-9"
+    },
+    {
+      "work_id": "W2114371657",
+      "title_clean": "A digraph equation for homomorphic images",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1986,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1155/s0161171286000510"
+    },
+    {
+      "work_id": "W1601492989",
+      "title_clean": "Parallel garbage collection for graph machines",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1987,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1007/3-540-18420-1_59"
+    },
+    {
+      "work_id": "W1596369312",
+      "title_clean": "Fast algorithm for ring perception",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1988,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1002/jcc.540090503"
+    },
+    {
+      "work_id": "W2055188574",
+      "title_clean": "Distributed Graph Recognition with Malicious Faultsa",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1111/j.1749-6632.1989.tb16426.x"
+    },
+    {
+      "work_id": "W2060781734",
+      "title_clean": "Graph matching by stochastic optimisation applied to the implementation of multi layer perceptrons on transputer networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0167-8191(89)90013-6"
+    },
+    {
+      "work_id": "W2323805884",
+      "title_clean": "Managerial decision analysis",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0377-2217(89)90479-7"
+    },
+    {
+      "work_id": "W2999831041",
+      "title_clean": "Successive approximation in parallel graph algorithms",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1989,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1007/bfb0028985"
+    },
+    {
+      "work_id": "W2029053187",
+      "title_clean": "Algebraic transformations of objective functions",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1990,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1016/0893-6080(90)90055-p"
+    },
+    {
+      "work_id": "W2138684507",
+      "title_clean": "Exploiting locality in maintaining potential causality",
+      "taxonomy_case": "Tfirst",
+      "TA": 1991,
+      "TT": 1991.0,
+      "TI": 1991.0,
+      "doi_clean": "10.1145/112600.112620"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2021560054",
+      "title_clean": "A new algorithm for subgraph optimal isomorphism",
+      "taxonomy_case": "Tfirst",
+      "TA": 1998,
+      "TT": 1998.0,
+      "TI": 1998.0,
+      "doi_clean": "10.1016/s0031-3203(97)00041-1"
+    },
+    {
+      "work_id": "W1569671123",
+      "title_clean": "Data Dependent Circuit Design: A Case Study",
+      "taxonomy_case": "Tlate",
+      "TA": 2003,
+      "TT": 1991.0,
+      "TI": 2003.0,
+      "doi_clean": "10.1007/978-3-540-45234-8_111"
+    },
+    {
+      "work_id": "W2056477044",
+      "title_clean": "Common subgraph isomorphism detection by backtracking search",
+      "taxonomy_case": "Tfirst",
+      "TA": 2004,
+      "TT": 2004.0,
+      "TI": 2004.0,
+      "doi_clean": "10.1002/spe.588"
+    },
+    {
+      "work_id": "W2143163611",
+      "title_clean": "AllDifferent-based filtering for subgraph isomorphism",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1016/j.artint.2010.05.002"
+    },
+    {
+      "work_id": "W1487058251",
+      "title_clean": "Indexing with Well-Founded Total Order for Faster Subgraph Isomorphism Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1007/978-3-642-20844-7_19"
+    },
+    {
+      "work_id": "W8219814",
+      "title_clean": "Fast Subgraph Isomorphism Detection for Graph-Based Retrieval",
+      "taxonomy_case": "Tlate",
+      "TA": 2011,
+      "TT": 2010.0,
+      "TI": 2011.0,
+      "doi_clean": "10.1007/978-3-642-23291-6_24"
+    },
+    {
+      "work_id": "W2016405275",
+      "title_clean": "An efficient genetic algorithm for subgraph isomorphism",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1145/2330163.2330216"
+    },
+    {
+      "work_id": "W2078717290",
+      "title_clean": "Faster subgraph isomorphism detection by well-founded total order indexing",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1016/j.patrec.2012.04.017"
+    },
+    {
+      "work_id": "W2136422125",
+      "title_clean": "Developing Heuristic for Subgraph Isomorphism Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1007/978-3-642-32129-0_10"
+    },
+    {
+      "work_id": "W2963832509",
+      "title_clean": "SubGraD- An Approach for Subgraph Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.5121/csit.2012.2234"
+    },
+    {
+      "work_id": "W138970988",
+      "title_clean": "A Unified Framework for Strengthening Topological Node Features and Its Application to Subgraph Isomorphism Detection",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2010.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1007/978-3-642-38221-5_2"
+    },
+    {
+      "work_id": "W2163184742",
+      "title_clean": "A subgraph isomorphism algorithm and its application to biochemical data",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2010.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1186/1471-2105-14-s7-s13"
+    },
+    {
+      "work_id": "W197513625",
+      "title_clean": "Search Strategies for Subgraph Isomorphism Algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2010.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-04126-1_7"
+    },
+    {
+      "work_id": "W2047480303",
+      "title_clean": "A hybrid incremental genetic algorithm for subgraph isomorphism problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2010.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1145/2576768.2598382"
+    },
+    {
+      "work_id": "W2065982363",
+      "title_clean": "On the subgraph epimorphism problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2010.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1016/j.dam.2013.08.008"
+    },
+    {
+      "work_id": "W2245915005",
+      "title_clean": "Scoring-Based Neighborhood Dominance for the Subgraph Isomorphism Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2010.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1007/978-3-319-10428-7_12"
+    },
+    {
+      "work_id": "W1649819934",
+      "title_clean": "Improvements to Ullmann's Algorithm for the Subgraph Isomorphism Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2010.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1142/s0218001415500251"
+    },
+    {
+      "work_id": "W2072836707",
+      "title_clean": "An Improved Invariant for Matching Molecular Graphs Based on VF2 Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2010.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/tsmc.2014.2327058"
+    },
+    {
+      "work_id": "W2211800283",
+      "title_clean": "Identifying smallest unique subgraphs in a heterogeneous social network",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2010.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1109/bigdata.2015.7363820"
+    },
+    {
+      "work_id": "W2542507283",
+      "title_clean": "Analyzing Subgraph Isomorphism on Graphs with Diverse Structural Properties",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2010.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1145/2837060.2837088"
+    },
+    {
+      "work_id": "W4254708154",
+      "title_clean": "Tight Bounds for Graph Homomorphism and Subgraph Isomorphism",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2010.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1137/1.9781611974331.ch112"
+    },
+    {
+      "work_id": "W772516776",
+      "title_clean": "VF2 Plus: An Improved version of VF2 for Biological Graphs",
+      "taxonomy_case": "Tlate",
+      "TA": 2015,
+      "TT": 2010.0,
+      "TI": 2015.0,
+      "doi_clean": "10.1007/978-3-319-18224-7_17"
+    },
+    {
+      "work_id": "W2345132433",
+      "title_clean": "On the Variable Ordering in Subgraph Isomorphism Algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2015.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1109/tcbb.2016.2515595"
+    },
+    {
+      "work_id": "W2604114816",
+      "title_clean": "Between Subgraph Isomorphism and Maximum Common Subgraph",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2015.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1609/aaai.v31i1.11137"
+    },
+    {
+      "work_id": "W2613146847",
+      "title_clean": "Introducing VF3: A New Algorithm for Subgraph Isomorphism",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2015.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1007/978-3-319-58961-9_12"
+    },
+    {
+      "work_id": "W2755226476",
+      "title_clean": "An Improved Heuristic Method for Subgraph Isomorphism Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2017,
+      "TT": 2015.0,
+      "TI": 2017.0,
+      "doi_clean": "10.1088/1757-899x/231/1/012050"
+    },
+    {
+      "work_id": "W2608355501",
+      "title_clean": "Challenging the Time Complexity of Exact Subgraph Isomorphism for Huge and Dense Graphs with VF3",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1109/tpami.2017.2696940"
+    },
+    {
+      "work_id": "W2790083100",
+      "title_clean": "Experimental Clarification of Some Issues in Subgraph Isomorphism Algorithms",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-75420-8_7"
+    },
+    {
+      "work_id": "W2795196889",
+      "title_clean": "VF2++—An improved subgraph isomorphism algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2015.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1016/j.dam.2018.02.018"
+    },
+    {
+      "work_id": "W2799599036",
+      "title_clean": "Simple Pattern-only Heuristics Lead to Fast Subgraph Matching Strategies on Very Large Networks",
+      "taxonomy_case": "Tfirst",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-98702-6_16"
+    },
+    {
+      "work_id": "W2886575626",
+      "title_clean": "The VF3-Light Subgraph Isomorphism Algorithm: When Doing Less Is More Effective",
+      "taxonomy_case": "Tlate",
+      "TA": 2018,
+      "TT": 2015.0,
+      "TI": 2018.0,
+      "doi_clean": "10.1007/978-3-319-97785-0_30"
+    },
+    {
+      "work_id": "W2900405222",
+      "title_clean": "Towards a taxonomy of subgraph isomorphism algorithms",
+      "taxonomy_case": "TODlate",
+      "TA": 2018,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1145/3278681.3278696"
+    },
+    {
+      "work_id": "W2943320886",
+      "title_clean": "InfMatch: Finding isomorphism subgraph on a big target graph based on the importance of vertex",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.physa.2019.121278"
+    },
+    {
+      "work_id": "W2948437140",
+      "title_clean": "Experimental Evaluation of Subgraph Isomorphism Solvers",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1007/978-3-030-20081-7_1"
+    },
+    {
+      "work_id": "W2954758077",
+      "title_clean": "VF3-Light: A lightweight subgraph isomorphism algorithm and its experimental evaluation",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1016/j.patrec.2019.07.001"
+    },
+    {
+      "work_id": "W3002471523",
+      "title_clean": "Efficient Ising Model Mapping for Induced Subgraph Isomorphism Problems Using Ising Machines",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/icce-berlin47944.2019.8966218"
+    },
+    {
+      "work_id": "W3036598394",
+      "title_clean": "A comparison of refinement techniques for the backtracking algorithms for the subgraph isomorphism problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2018.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1109/informatics47936.2019.9119286"
+    },
+    {
+      "work_id": "W2954463587",
+      "title_clean": "A Parallel Algorithm for Subgraph Isomorphism (Brief Announcement)",
+      "taxonomy_case": "TOAlate",
+      "TA": 2019,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1145/3323165.3323170"
+    },
+    {
+      "work_id": "W2969473021",
+      "title_clean": "A Novel Approach for Subgraph Isomorphism Problem on Bipartite Graphs",
+      "taxonomy_case": "TOAlate",
+      "TA": 2019,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/siu.2019.8806332"
+    },
+    {
+      "work_id": "W2998336143",
+      "title_clean": "A Learning Based Branch and Bound for Maximum Common Subgraph Related Problems",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1609/aaai.v34i03.5619"
+    },
+    {
+      "work_id": "W3025380722",
+      "title_clean": "The Glasgow Subgraph Solver: Using Constraint Programming to Tackle Hard Subgraph Isomorphism Problem Variants",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1007/978-3-030-51372-6_19"
+    },
+    {
+      "work_id": "W3115011580",
+      "title_clean": "An experimental evaluation of refinement techniques for the subgraph isomorphism backtracking algorithms",
+      "taxonomy_case": "Tlate",
+      "TA": 2020,
+      "TT": 2018.0,
+      "TI": 2020.0,
+      "doi_clean": "10.1515/comp-2020-0149"
+    },
+    {
+      "work_id": "W2956647878",
+      "title_clean": "Answering Top-$k$ Graph Similarity Queries in Graph Databases",
+      "taxonomy_case": "TODlate",
+      "TA": 2020,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1109/tkde.2019.2906608"
+    },
+    {
+      "work_id": "W3126784804",
+      "title_clean": "Subgraph Matching on Multiplex Networks",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1109/tnse.2021.3056329"
+    },
+    {
+      "work_id": "W3149080653",
+      "title_clean": "Mapping Induced Subgraph Isomorphism Problems to Ising Models and Its Evaluations by an Ising Machine",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.1587/transinf.2020edp7026"
+    },
+    {
+      "work_id": "W3191028777",
+      "title_clean": "Solving Graph Homomorphism and Subgraph Isomorphism Problems Faster Through Clique Neighbourhood Constraints",
+      "taxonomy_case": "Tlate",
+      "TA": 2021,
+      "TT": 2018.0,
+      "TI": 2021.0,
+      "doi_clean": "10.24963/ijcai.2021/193"
+    },
+    {
+      "work_id": "W4289600028",
+      "title_clean": "Efficient Graph Isomorphism Query Processing using Degree Sequences and Color-Label Distributions",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2012.0,
+      "TI": 2022.0,
+      "doi_clean": "10.1109/icde53745.2022.00070"
+    },
+    {
+      "work_id": "W4313116586",
+      "title_clean": "Scaling Subgraph Matching by Improving Ullmann Algorithm",
+      "taxonomy_case": "Tlate",
+      "TA": 2022,
+      "TT": 2012.0,
+      "TI": 2022.0,
+      "doi_clean": "10.31577/cai_2022_4_1002"
+    },
+    {
+      "work_id": "W4226269635",
+      "title_clean": "The GNS1 Algorithm for Graph Isomorphism",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1007/978-981-19-0019-8_19"
+    },
+    {
+      "work_id": "W4280565832",
+      "title_clean": "A Strengthened Branch and Bound Algorithm for the Maximum Common (Connected) Subgraph Problem",
+      "taxonomy_case": "TODlate",
+      "TA": 2022,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.24963/ijcai.2022/265"
+    },
+    {
+      "work_id": "W4315630803",
+      "title_clean": "Structural Equivalence in Subgraph Matching",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/tnse.2023.3236028"
+    },
+    {
+      "work_id": "W4385574997",
+      "title_clean": "Billion-scale Detection of Isomorphic Nodes",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2010.0,
+      "TI": 2023.0,
+      "doi_clean": "10.1109/ipdpsw59300.2023.00046"
+    },
+    {
+      "work_id": "W4385763853",
+      "title_clean": "PathLAD+: An Improved Exact Algorithm for Subgraph Isomorphism Problem",
+      "taxonomy_case": "Tlate",
+      "TA": 2023,
+      "TT": 2018.0,
+      "TI": 2023.0,
+      "doi_clean": "10.24963/ijcai.2023/626"
+    },
+    {
+      "work_id": "W4400530640",
+      "title_clean": "GraphSlimmer: Preserving Read Mappability with the Minimum Number of Variants",
+      "taxonomy_case": "Tlate",
+      "TA": 2024,
+      "TT": 2020.0,
+      "TI": 2024.0,
+      "doi_clean": "10.1089/cmb.2024.0601"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1981,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 1998,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TA": 2004,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2010,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2011,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2012,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2013,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2014,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2015,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TA": 2017,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TA": 2018,
+      "n_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 3,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2019,
+      "n_articles": 7,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 2,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TA": 2020,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2021,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2022,
+      "n_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 2,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2023,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2024,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 1991.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 1998.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2003.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    },
+    {
+      "TI": 2004.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 1,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2011.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2015.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 6
+    },
+    {
+      "TI": 2017.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 4
+    },
+    {
+      "TI": 2018.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 3,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 5,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 5
+    },
+    {
+      "TI": 2020.0,
+      "n_integrated_articles": 4,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 1,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2021.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2022.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2023.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2024.0,
+      "n_integrated_articles": 6,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 2,
+      "n_TODlate": 3,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

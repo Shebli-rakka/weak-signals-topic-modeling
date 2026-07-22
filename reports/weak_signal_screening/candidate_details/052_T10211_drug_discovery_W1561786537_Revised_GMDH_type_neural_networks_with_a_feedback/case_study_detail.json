@@ -1,0 +1,540 @@
+{
+  "work_id": "W1561786537",
+  "topic_slug": "T10211_drug_discovery",
+  "topic_label": "Drug Discovery",
+  "model_slug": "all_mpnet_base_v2",
+  "setting": "d5_align0p5_mcs10",
+  "title": "Revised GMDH-type neural networks with a feedback loop and their application to the medical image recognition",
+  "doi": "10.1109/iconip.2002.1201898",
+  "taxonomy_case": "TOAfirst",
+  "TA": 2002.0,
+  "TT": 2010.0,
+  "TI": 2010.0,
+  "anticipation_years": 8.0,
+  "global_topic_id_at_TI": 569.0,
+  "final_global_topic_id": 569.0,
+  "best_toa_votes": 9,
+  "best_toafirst_votes": 9,
+  "best_toalate_votes": 1,
+  "n_high_agreement_settings": 12,
+  "n_articles_at_creation": 12,
+  "n_articles_after_creation": 9,
+  "n_articles_same_final_topic": 20,
+  "n_integration_years_after_creation": 4,
+  "creation_case_counts": {
+    "TOAfirst": 10,
+    "Tfirst": 2
+  },
+  "after_case_counts": {
+    "Tlate": 9
+  },
+  "creation_keywords": [
+    [
+      "gmdh",
+      8
+    ],
+    [
+      "neural",
+      7
+    ],
+    [
+      "type",
+      6
+    ],
+    [
+      "recognition",
+      5
+    ],
+    [
+      "medical",
+      4
+    ],
+    [
+      "image",
+      4
+    ],
+    [
+      "feedback",
+      3
+    ],
+    [
+      "criterion",
+      3
+    ],
+    [
+      "revised",
+      2
+    ],
+    [
+      "self",
+      2
+    ],
+    [
+      "organization",
+      2
+    ],
+    [
+      "prediction",
+      2
+    ]
+  ],
+  "after_keywords": [
+    [
+      "gmdh",
+      8
+    ],
+    [
+      "neural",
+      8
+    ],
+    [
+      "type",
+      7
+    ],
+    [
+      "principal",
+      6
+    ],
+    [
+      "component",
+      6
+    ],
+    [
+      "regression",
+      6
+    ],
+    [
+      "multi",
+      5
+    ],
+    [
+      "medical",
+      5
+    ],
+    [
+      "image",
+      5
+    ],
+    [
+      "cancer",
+      4
+    ],
+    [
+      "layered",
+      4
+    ],
+    [
+      "feedback",
+      3
+    ]
+  ],
+  "combined_keywords": [
+    [
+      "gmdh",
+      16
+    ],
+    [
+      "neural",
+      15
+    ],
+    [
+      "type",
+      13
+    ],
+    [
+      "medical",
+      9
+    ],
+    [
+      "image",
+      9
+    ],
+    [
+      "recognition",
+      7
+    ],
+    [
+      "feedback",
+      6
+    ],
+    [
+      "principal",
+      6
+    ],
+    [
+      "component",
+      6
+    ],
+    [
+      "regression",
+      6
+    ],
+    [
+      "cancer",
+      5
+    ],
+    [
+      "multi",
+      5
+    ],
+    [
+      "criterion",
+      4
+    ],
+    [
+      "its",
+      4
+    ],
+    [
+      "layered",
+      4
+    ]
+  ],
+  "creation_keyword_coverage": 0.667,
+  "after_keyword_coverage": 0.889,
+  "repeated_title_ratio": 0.048,
+  "artifact_flags": [],
+  "quality_score": 109.9,
+  "status": "strong_candidate",
+  "creation_articles": [
+    {
+      "work_id": "W2115212595",
+      "title_clean": "Statistically controlled activation weight initialization (SCAWI)",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1992,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/72.143378"
+    },
+    {
+      "work_id": "W2155710918",
+      "title_clean": "The piecewise linear classifier DIPOL92",
+      "taxonomy_case": "TOAfirst",
+      "TA": 1994,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/3-540-57868-4_86"
+    },
+    {
+      "work_id": "W1561786537",
+      "title_clean": "Revised GMDH-type neural networks with a feedback loop and their application to the medical image recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/iconip.2002.1201898"
+    },
+    {
+      "work_id": "W2117014822",
+      "title_clean": "Medical image recognition by using logistic GMDH-type neural networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2002,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/sice.2001.977843"
+    },
+    {
+      "work_id": "W1982877907",
+      "title_clean": "Improved self-organization with an alternative inhibition gradient in CALMMap networks",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2003,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1080/0954009031000105605"
+    },
+    {
+      "work_id": "W1737407077",
+      "title_clean": "Revised GMDH-type neural networks using PSS criterion",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/mwscas.2004.1354296"
+    },
+    {
+      "work_id": "W2074979092",
+      "title_clean": "Conducting banding analysis with trained networks of sigmoid units",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2004,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1080/09540090412331282278"
+    },
+    {
+      "work_id": "W2115390524",
+      "title_clean": "Feedback GMDH-type neural network algorithm using prediction error criterion for self-organization",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/sice.2008.4654810"
+    },
+    {
+      "work_id": "W2150576405",
+      "title_clean": "Feedback GMDH-type neural network using prediction error criterion and its application to 3-dimensional medical image recognition",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2008,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/sice.2008.4654811"
+    },
+    {
+      "work_id": "W1733371965",
+      "title_clean": "Cloning for Heteroscedasticity Elimination in GMDH Learning Procedure",
+      "taxonomy_case": "TOAfirst",
+      "TA": 2009,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1007/978-3-642-03745-0_31"
+    },
+    {
+      "work_id": "W2152709263",
+      "title_clean": "A hierarchical GMDH-based polynomial neural network for handwritten numeral recognition using topological features",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.1109/ijcnn.2010.5596758"
+    },
+    {
+      "work_id": "W2804884713",
+      "title_clean": "Medical image recognition of cancer of the liver by GMDH-type neural network",
+      "taxonomy_case": "Tfirst",
+      "TA": 2010,
+      "TT": 2010.0,
+      "TI": 2010.0,
+      "doi_clean": "10.5687/sss.2010.81"
+    }
+  ],
+  "after_creation_articles": [
+    {
+      "work_id": "W2007466077",
+      "title_clean": "Rare Events Forecasting Using a Residual-Feedback GMDH Neural Network",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.1109/icdmw.2012.67"
+    },
+    {
+      "work_id": "W2084169490",
+      "title_clean": "Breast Cancer Data Prediction by Dimensionality Reduction Using PCA and Adaptive Neuro Evolution",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.4018/jissc.2012010101"
+    },
+    {
+      "work_id": "W2804451593",
+      "title_clean": "A New Multi-layered GMDH-type Neural Network Algorithm Using Principal Component-Regression Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2012,
+      "TT": 2010.0,
+      "TI": 2012.0,
+      "doi_clean": "10.5687/sss.2012.83"
+    },
+    {
+      "work_id": "W2004191436",
+      "title_clean": "Hybrid Multi-layered GMDH-type Neural Network Using Principal Component Regression Analysis and its Application to Medical Image Diagnosis of Liver Cancer",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2010.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1016/j.procs.2013.09.093"
+    },
+    {
+      "work_id": "W2042477757",
+      "title_clean": "Feedback RBF GMDH-Type Neural Network Using Principal Component-Regression Analysis and Its Application to Medical Image Diagnosis of Lung Cancer",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2010.0,
+      "TI": 2013.0,
+      "doi_clean": "10.1109/candar.2013.29"
+    },
+    {
+      "work_id": "W2803443766",
+      "title_clean": "Medical Image Diagnosis of Liver Cancer by Multi-layered GMDH-type Neural Network Using Principal Component-Regression Analysis and PSS Criterion",
+      "taxonomy_case": "Tlate",
+      "TA": 2013,
+      "TT": 2010.0,
+      "TI": 2013.0,
+      "doi_clean": "10.5687/sss.2013.255"
+    },
+    {
+      "work_id": "W2018577605",
+      "title_clean": "Medical Image Recognition of Abdominal Multi-organs by Hybrid Multi-layered GMDH-type Neural Network Using Principal Component-Regression Analysis",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2010.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/candar.2014.62"
+    },
+    {
+      "work_id": "W2093347662",
+      "title_clean": "Hybrid feedback GMDH-type neural network using principal component-regression analysis and its application to medical image recognition of heart regions",
+      "taxonomy_case": "Tlate",
+      "TA": 2014,
+      "TT": 2010.0,
+      "TI": 2014.0,
+      "doi_clean": "10.1109/scis-isis.2014.7044800"
+    },
+    {
+      "work_id": "W2995384745",
+      "title_clean": "Diverse classifiers ensemble based on GMDH-type neural network algorithm for binary classification",
+      "taxonomy_case": "Tlate",
+      "TA": 2019,
+      "TT": 2010.0,
+      "TI": 2019.0,
+      "doi_clean": "10.1080/03610918.2019.1697451"
+    }
+  ],
+  "evolution_by_TA": [
+    {
+      "TA": 1992,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2002,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2003,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2004,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2008,
+      "n_articles": 2,
+      "n_TOAfirst": 2,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2009,
+      "n_articles": 1,
+      "n_TOAfirst": 1,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2010,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TA": 2012,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2013,
+      "n_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TA": 2014,
+      "n_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TA": 2019,
+      "n_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ],
+  "evolution_by_TI": [
+    {
+      "TI": 2010.0,
+      "n_integrated_articles": 11,
+      "n_TOAfirst": 9,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 2,
+      "n_Tlate": 0
+    },
+    {
+      "TI": 2012.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2013.0,
+      "n_integrated_articles": 3,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 3
+    },
+    {
+      "TI": 2014.0,
+      "n_integrated_articles": 2,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 2
+    },
+    {
+      "TI": 2019.0,
+      "n_integrated_articles": 1,
+      "n_TOAfirst": 0,
+      "n_TOAlate": 0,
+      "n_TODlate": 0,
+      "n_Tfirst": 0,
+      "n_Tlate": 1
+    }
+  ]
+}

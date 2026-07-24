@@ -1,0 +1,91 @@
+{
+  "generated_at_utc": "2026-07-24T13:24:54.421965+00:00",
+  "data_definition": "Integration delay is ΔT = TI - TA in years.",
+  "source_row_semantics": "Rows come from each run's dedicated integration_delays.parquet table and represent documents with an observed outlier phase before integration into a topic.",
+  "validated_conditions": [
+    "integration_delay_years equals TI - TA",
+    "integration_delay_years is strictly positive",
+    "TA <= first_outlier_time < TI",
+    "work_id is unique within every run",
+    "run-level delay count matches n_integrated_outliers",
+    "run-level P90 matches theta_integrat_p90"
+  ],
+  "final_grid": {
+    "configurations": 540,
+    "topics": [
+      "T10211_drug_discovery",
+      "T11273_gnn",
+      "T10320_neural_networks"
+    ],
+    "models": [
+      "all_mpnet_base_v2",
+      "bge_m3",
+      "bge_small_en_v1_5",
+      "labse",
+      "multilingual_e5_large",
+      "paraphrase_multilingual_minilm_l12_v2",
+      "paraphrase_multilingual_mpnet_base_v2",
+      "qwen3_embedding_0_6b",
+      "snowflake_arctic_embed_l_v2"
+    ],
+    "umap_dimensions": [
+      2,
+      5,
+      10,
+      20,
+      30
+    ],
+    "alignment_thresholds": [
+      0.5,
+      0.7
+    ],
+    "hdbscan_min_cluster_sizes": [
+      5,
+      10
+    ],
+    "configurations_per_topic": 180
+  },
+  "parquet_discovery": {
+    "all_integration_delay_files_found": 558,
+    "files_selected_from_final_summary": 540,
+    "files_not_selected": 18,
+    "selection_rule": "Only run_output_dir values listed in the validated final 540 summary were processed."
+  },
+  "best_configuration_selection": {
+    "source": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/reports/topic_modeling_best_configs.csv",
+    "selection_columns": [
+      "topic_slug",
+      "model_slug",
+      "umap_dim",
+      "alignment_threshold",
+      "hdbscan_min_cluster_size"
+    ],
+    "selected_configurations": 15,
+    "selected_per_topic": {
+      "T10211_drug_discovery": 5,
+      "T10320_neural_networks": 5,
+      "T11273_gnn": 5
+    }
+  },
+  "delay_observations_all_540_configs": {
+    "T10211_drug_discovery": 4111960,
+    "T11273_gnn": 675164,
+    "T10320_neural_networks": 4592843
+  },
+  "delay_observations_best_configs": {
+    "T10211_drug_discovery": 159623,
+    "T11273_gnn": 24364,
+    "T10320_neural_networks": 189778
+  },
+  "output_files": [
+    "integration_delay_plot_data.csv",
+    "integration_delay_dataset_summary.csv",
+    "integration_delay_run_level_quantiles.csv",
+    "integration_delay_best_configs.csv",
+    "integration_delay_metadata.json"
+  ],
+  "source_checksums_sha256": {
+    "topic_modeling_all_runs_summary.csv": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
+    "topic_modeling_best_configs.csv": "1c3a286a3d348221421ad8e4f88148b5df20e4ccc18bc3a8bf11c685885c9854"
+  }
+}

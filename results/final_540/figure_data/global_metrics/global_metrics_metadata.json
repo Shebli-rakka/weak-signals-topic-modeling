@@ -1,0 +1,82 @@
+{
+  "aggregation": {
+    "model_level": "Mean, median, minimum, and maximum across 20 configurations per topic/model pair.",
+    "topic_level": "Mean, median, minimum, and maximum across 180 configurations per topic."
+  },
+  "figures": [
+    "global_final_clusters_by_model",
+    "global_final_clusters_by_topic",
+    "global_final_noise_ratio_by_topic",
+    "global_final_outliers_by_topic",
+    "global_noise_ratio_by_model",
+    "global_taxonomy_cases_by_topic",
+    "global_topic_lineages_by_topic"
+  ],
+  "grid": {
+    "alignment_thresholds": [
+      0.5,
+      0.7
+    ],
+    "configurations_per_model": 60,
+    "configurations_per_topic": 180,
+    "configurations_per_topic_model": 20,
+    "hdbscan_min_cluster_sizes": [
+      5,
+      10
+    ],
+    "models": [
+      "all_mpnet_base_v2",
+      "bge_m3",
+      "bge_small_en_v1_5",
+      "labse",
+      "multilingual_e5_large",
+      "paraphrase_multilingual_minilm_l12_v2",
+      "paraphrase_multilingual_mpnet_base_v2",
+      "qwen3_embedding_0_6b",
+      "snowflake_arctic_embed_l_v2"
+    ],
+    "topics": [
+      "T10211_drug_discovery",
+      "T11273_gnn",
+      "T10320_neural_networks"
+    ],
+    "umap_dimensions": [
+      2,
+      5,
+      10,
+      20,
+      30
+    ]
+  },
+  "palette": {
+    "name": "cividis",
+    "taxonomy_positions": {
+      "n_Oold": 0.92,
+      "n_Orecent": 0.78,
+      "n_TOAfirst": 0.08,
+      "n_TOAlate": 0.18,
+      "n_TODlate": 0.32,
+      "n_Tfirst": 0.48,
+      "n_Tlate": 0.62
+    },
+    "topic_positions": {
+      "T10211_drug_discovery": 0.18,
+      "T10320_neural_networks": 0.82,
+      "T11273_gnn": 0.55
+    }
+  },
+  "redundancy_policy": {
+    "comparison_dashboard": "Removed because it duplicates individual topic-level figures.",
+    "silhouette_figures": "Handled in a dedicated silhouette result family, not global_metrics.",
+    "theta_integrat_p90": "Handled in the dedicated integration_delay result family."
+  },
+  "source": {
+    "path": "results/final_540/summaries/topic_modeling_all_runs_summary.csv",
+    "rows": 540,
+    "sha256": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
+    "unique_full_grid_configurations": 540
+  },
+  "validation_notes": {
+    "n_outlier_phase_documents": "Number of documents whose first_outlier_index is non-null, meaning they were observed as an outlier at least once in any cumulative window. This metric is bounded by n_integrated_outliers and n_articles, but is not required to equal the sum of final taxonomy outlier categories."
+  }
+}

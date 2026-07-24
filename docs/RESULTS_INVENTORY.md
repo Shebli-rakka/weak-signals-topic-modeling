@@ -27,6 +27,7 @@ Main figure folders:
 
 results/final_540/figures/global_metrics/
 results/final_540/figures/silhouette_heatmaps/
+results/final_540/figures/silhouette_summary/
 results/final_540/figures/integration_delay/
 results/final_540/figures/inter_model_agreement/
 

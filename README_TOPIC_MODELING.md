@@ -1,0 +1,153 @@
+# Separate Topic Modeling Pipeline
+
+This pipeline applies cumulative temporal topic modeling independently to three
+filtered scientific corpora:
+
+- `T10320_neural_networks`: Neural Networks
+- `T11273_gnn`: Graph Neural Networks (GNN)
+- `T10211_drug_discovery`: Drug Discovery
+
+The expected input for each corpus is:
+
+```text
+../02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic/<topic_slug>/final/final_<topic_slug>_unique_articles.parquet
+```
+
+The current experiment contains:
+
+- 27 embedding computations: 3 corpora × 9 embedding models;
+- 540 topic-modeling configurations: 3 corpora × 9 models × 5 UMAP
+  dimensions × 2 alignment thresholds × 2 HDBSCAN minimum cluster sizes;
+- 180 topic-modeling configurations per corpus.
+
+## Embedding models
+
+The nine embedding models and their exact identifiers are defined in:
+
+```text
+configs/embedding_models.yaml
+```
+
+The configuration file is the authoritative source for model names. Embeddings
+are computed once for each corpus/model pair and reused by all corresponding
+UMAP/HDBSCAN configurations.
+
+## Experiment grid
+
+- UMAP dimensions: `2`, `5`, `10`, `20`, `30`
+- Cluster-alignment thresholds: `0.5`, `0.7`
+- HDBSCAN minimum cluster sizes: `5`, `10`
+- HDBSCAN `min_samples`: equal to the minimum cluster size
+
+The generated grid is stored in:
+
+```text
+configs/experiment_grid.csv
+```
+
+## Cumulative temporal topic modeling
+
+The weak-signal analysis uses cumulative temporal topic modeling rather than a
+single static clustering of the complete corpus.
+
+For each configuration, the pipeline:
+
+1. projects document embeddings into one stable UMAP space;
+2. applies HDBSCAN to cumulative yearly snapshots over the available
+   publication years;
+3. aligns clusters between consecutive snapshots using centroid cosine
+   distance and the configured alignment threshold;
+4. tracks document trajectories through time;
+5. computes article appearance time `TA`, topic appearance time `TT`, and first
+   integration time `TI`;
+6. computes the integration delay as `TI - TA`;
+7. estimates `theta_integrat_p90` as the empirical 90th percentile of
+   integration delays observed for articles that move from outlier status into
+   a topic;
+8. assigns one of the seven implemented taxonomy cases: `TOAfirst`, `TOAlate`,
+   `TODlate`, `Tfirst`, `Tlate`, `Orecent`, or `Oold`.
+
+This is an adaptation of the temporal weak-signal methodology to yearly
+scientific corpora. The earlier static full-corpus test was only a technical
+sanity check and is not part of the valid temporal analysis.
+
+## Working outputs
+
+- Embeddings: `outputs/embeddings/<topic_slug>/<model_slug>/`
+- Individual runs:
+  `outputs/runs/<topic_slug>/<model_slug>/d<dim>_align<threshold>_mcs<size>/`
+- Reports: `outputs/reports/`
+- Working figures: `outputs/figures/png/` and `outputs/figures/pdf/`
+
+The curated, repository-ready results are stored separately under:
+
+```text
+results/final_540/
+```
+
+See `docs/RESULTS_INVENTORY.md` for the canonical result structure.
+
+## Cluster setup
+
+```bash
+cd /home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+chmod +x scripts/*.sh slurm/*.slurm
+bash scripts/setup_topic_modeling_env_cluster.sh
+```
+
+The topic-modeling SLURM scripts use this interpreter directly:
+
+```text
+/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
+```
+
+They therefore do not depend on an interactive `conda activate`.
+
+Check the cluster environment:
+
+```bash
+sbatch slurm/check_topic_modeling_env.slurm
+```
+
+## Build and run the complete grid
+
+```bash
+cd /home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+
+PYTHON=/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
+
+"$PYTHON" scripts/build_embedding_tasks.py
+"$PYTHON" scripts/build_experiment_grid.py
+
+bash scripts/submit_topic_modeling_pipeline_cluster.sh
+```
+
+The submission script handles the pipeline dependencies. Do not also submit the
+individual SLURM stages unless intentionally running the manual alternative
+documented in `docs/TRANSFER_TO_CLUSTER_TOPIC_MODELING.md`.
+
+Monitor jobs and inspect logs:
+
+```bash
+squeue -u shebli
+find logs -maxdepth 1 -type f -name '*.err' -size +0 -print
+tail -n 100 logs/*.out
+```
+
+To relaunch one failed topic-modeling array task, use its configuration ID. For
+example:
+
+```bash
+sbatch --array=17 slurm/run_topic_modeling_array_cluster.slurm
+```
+
+## Reuse on another dataset
+
+The methodology is reusable, but the current repository is configured for the
+three corpora listed above. A new corpus must provide the expected article
+schema and must be added to the relevant configuration/task-generation code.
+Dataset-dependent quantities, including the integration-delay threshold, must
+be recomputed. Check for assumptions tied to the three topic slugs, 540 runs,
+input paths, plotting labels, and colors before calling the pipeline
+dataset-agnostic.
+

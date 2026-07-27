@@ -4,7 +4,7 @@ Generate silhouette-summary figures from the validated final 540 grid.
 
 Input
 -----
-results/final_540/summaries/topic_modeling_all_runs_summary.csv
+results/final_540/source_data/topic_modeling_configurations_540.csv
 
 Outputs
 -------
@@ -26,8 +26,8 @@ import pandas as pd
 
 
 INPUT_CSV = Path(
-    "results/final_540/summaries/"
-    "topic_modeling_all_runs_summary.csv"
+    "results/final_540/source_data/"
+    "topic_modeling_configurations_540.csv"
 )
 
 FIGURE_ROOT = Path(

@@ -4,7 +4,7 @@ Generate publication-quality silhouette heatmaps from the final 540-configuratio
 
 Inputs
 ------
-results/final_540/summaries/topic_modeling_all_runs_summary.csv
+results/final_540/source_data/topic_modeling_configurations_540.csv
 
 Outputs
 -------
@@ -23,7 +23,7 @@ import numpy as np
 import pandas as pd
 
 
-INPUT_CSV = Path("results/final_540/summaries/topic_modeling_all_runs_summary.csv")
+INPUT_CSV = Path("results/final_540/source_data/topic_modeling_configurations_540.csv")
 
 DATA_DIR = Path("results/final_540/figure_data/silhouette_heatmaps")
 PNG_DIR = Path("results/final_540/figures/silhouette_heatmaps/png")

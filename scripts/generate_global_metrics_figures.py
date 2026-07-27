@@ -24,8 +24,8 @@ SOURCE_PATH = (
     PROJECT
     / "results"
     / "final_540"
-    / "summaries"
-    / "topic_modeling_all_runs_summary.csv"
+    / "source_data"
+    / "topic_modeling_configurations_540.csv"
 )
 
 DATA_DIR = (

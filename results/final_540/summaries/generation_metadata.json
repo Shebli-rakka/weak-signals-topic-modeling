@@ -1,0 +1,20 @@
+{
+  "source_file": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "source_sha256": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
+  "source_rows": 540,
+  "source_columns": 34,
+  "unique_configurations": 540,
+  "output_rows": {
+    "dataset_summary.csv": 3,
+    "model_dataset_summary.csv": 27,
+    "best_configurations_by_criterion.csv": 21,
+    "silhouette_noise_pareto_front.csv": 38,
+    "validation_audit.csv": 16
+  },
+  "source_path_columns_are_provenance_only": [
+    "input_dataset_path",
+    "embedding_output_dir",
+    "run_output_dir",
+    "summary_path"
+  ]
+}

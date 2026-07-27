@@ -1,0 +1,26 @@
+{
+  "phase": "separate-topic preprocessing",
+  "topics": [
+    "T10211",
+    "T10320",
+    "T11273"
+  ],
+  "official_filtering_logic": {
+    "topic_distance": "< 0.1",
+    "publication_year": ">= 1980",
+    "doi": "required",
+    "title": "required",
+    "text": "required",
+    "language": "English only",
+    "word_count": "word_count(title + text) > 20",
+    "upper_length_filter": "topic-specific Q99.5"
+  },
+  "review_sources": {
+    "main_archive": "preprocessing_complete_review.tar.gz",
+    "extra_archive": "preprocessing_extra.tar.gz",
+    "extra_archive_entries": 0,
+    "final_parquet_files_supplied": false
+  },
+  "review_date": "2026-07-27",
+  "logic_changed_during_portabilization": false
+}

@@ -1,0 +1,10 @@
+step,rows_before,rows_after,rows_removed,percent_removed,unique_articles_after,notes
+step_00_topic_selected_raw,481747,481747,0,0.0,364845,T10320 Neural Networks
+step_01_distance_filtered,481747,409489,72258,14.999159309762177,292587,topic_distance < 0.1
+step_02_year_filtered,409489,398861,10628,2.5954299138682604,285041,year >= 1980
+step_03_doi_filtered,398861,278203,120658,30.250638693680255,200573,DOI available
+step_04_title_filtered,278203,277160,1043,0.37490609375168493,199892,title available
+step_05_text_filtered,277160,242024,35136,12.677153990474816,175233,text available
+step_06_english_filtered,242024,239931,2093,0.8647902687336793,173820,English only
+step_07_min_words_filtered,239931,239395,536,0.22339756013187126,173453,word_count > 20
+step_08_q995_filtered,239395,238200,1195,0.4991750036550471,172536,topic-specific Q99.5 <= 520.00

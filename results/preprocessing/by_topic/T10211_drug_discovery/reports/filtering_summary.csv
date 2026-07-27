@@ -1,0 +1,10 @@
+step,rows_before,rows_after,rows_removed,percent_removed,unique_articles_after,notes
+step_00_topic_selected_raw,381298,381298,0,0.0,283440,T10211 Drug Discovery
+step_01_distance_filtered,381298,359772,21526,5.645453162618215,261914,topic_distance < 0.1
+step_02_year_filtered,359772,348619,11153,3.100018900859433,253149,year >= 1980
+step_03_doi_filtered,348619,265678,82941,23.79130225260241,194657,DOI available
+step_04_title_filtered,265678,265381,297,0.11178945942080262,194420,title available
+step_05_text_filtered,265381,232657,32724,12.330950595558837,170789,text available
+step_06_english_filtered,232657,229852,2805,1.2056374835057617,168752,English only
+step_07_min_words_filtered,229852,228901,951,0.41374449645859074,168086,word_count > 20
+step_08_q995_filtered,228901,227758,1143,0.4993425105176474,167125,topic-specific Q99.5 <= 1168.00

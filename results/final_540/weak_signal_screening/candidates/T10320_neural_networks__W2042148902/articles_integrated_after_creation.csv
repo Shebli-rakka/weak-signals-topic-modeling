@@ -1,0 +1,31 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2044688329,Digital design of sigmoid approximator for artificial neural networks,10.1049/el:20020008,2002-01-01,2002,Tlate,2002,2001.0,2002.0,0.0,386.0,457.0,0.9994,0.0006
+W2071654592,Efficient digital implementation of the sigmoid function for reprogrammable logic,10.1049/ip-cdt:20030965,2003-01-01,2003,Tlate,2003,2001.0,2003.0,0.0,386.0,457.0,0.999,0.001
+W2023745373,Approximation of sigmoid function and the derivative for hardware implementation of artificial neurons,10.1049/ip-cds:20030607,2004-01-01,2004,Tlate,2004,2001.0,2004.0,0.0,386.0,457.0,0.9997,0.0002999999999999
+W1483062991,Efficient fpga implementation of a generic function approximator and its application to neural net computation,10.1109/mwscas.2003.1562418,2006-01-05,2006,Tlate,2006,2001.0,2006.0,0.0,386.0,457.0,0.9996,0.0003999999999999
+W1505317516,Efficient Sigmoid Function for Neural Networks Based FPGA Design,10.1007/11816157_80,2006-01-01,2006,Tlate,2006,2001.0,2006.0,0.0,386.0,457.0,0.9945,0.0054999999999999
+W1890351280,An Efficient Hardware Architecture for a Neural Network Activation Function Generator,10.1007/11760191_192,2006-01-01,2006,Tlate,2006,2001.0,2006.0,0.0,386.0,457.0,0.9999,9.9999999999989e-05
+W2097582480,FPGA Realization of Activation Function for Artificial Neural Networks,10.1109/isda.2008.333,2008-11-01,2008,Tlate,2008,2001.0,2008.0,0.0,386.0,457.0,0.9988,0.0011999999999999
+W2113863500,Computation of a nonlinear squashing function in digital neural networks,10.1109/ddecs.2008.4538748,2008-04-01,2008,Tlate,2008,2001.0,2008.0,0.0,386.0,457.0,0.9995,0.0004999999999999
+W2167102868,"High-speed, pipelined implementation of squashing functions in neural networks",10.1109/icsict.2008.4735008,2008-10-01,2008,Tlate,2008,2001.0,2008.0,0.0,386.0,457.0,0.9918,0.0081999999999999
+W2138069212,Low-error approximation of artificial neuron sigmoid function and its derivative,10.1049/el.2009.1704,2009-01-01,2009,Tlate,2009,2001.0,2009.0,0.0,386.0,457.0,0.9993,0.0007
+W1860107629,Nöral ve bulanık Sistem Hücre Aktivasyon yaklaşımları ve FPGA'da donanımsal gerçeklenmesi,10.16984/saufbed.19146,2011-06-01,2011,Tlate,2011,2001.0,2011.0,0.0,386.0,457.0,0.9978,0.0021999999999999
+W3177314832,A Non-linear Approximation of the Sigmoid Function Based FPGA,10.1007/978-3-642-25188-7_15,2011-01-01,2011,Tlate,2011,2001.0,2011.0,0.0,386.0,457.0,0.9916,0.0083999999999999
+W2025565099,A non-linear approximation of the sigmoid function based on FPGA,10.1109/icaci.2012.6463155,2012-10-01,2012,Tlate,2012,2001.0,2012.0,0.0,386.0,457.0,0.9926,0.0073999999999999
+W2053198815,Recursive sigmoidal neurons for adaptive accuracy neural network implementations,10.1109/ahs.2012.6268644,2012-06-01,2012,Tlate,2012,2001.0,2012.0,0.0,386.0,457.0,0.9999,9.9999999999989e-05
+W2091085210,Controlled accuracy approximation of sigmoid function for efficient FPGA‐based implementation of artificial neurons,10.1049/el.2013.3098,2013-12-01,2013,Tlate,2013,2001.0,2013.0,0.0,386.0,457.0,0.9997,0.0002999999999999
+W2549571636,Non-linear signal processing with improved STAM algorithm,10.1109/icitec.2014.7105603,2014-12-01,2014,Tlate,2014,2001.0,2014.0,0.0,386.0,457.0,0.99,0.01
+W2102644725,Automatic generation of LUTs for Hardware Neural Networks,10.1016/j.neucom.2015.07.111,2016-03-01,2016,Tlate,2016,2001.0,2016.0,0.0,386.0,457.0,0.9921,0.0079
+W2920589601,FPGA-based approximate calculation system of General Vector Machine,10.1016/j.mejo.2019.02.018,2019-04-01,2019,Tlate,2019,2001.0,2019.0,0.0,386.0,457.0,0.9896,0.0103999999999999
+W3004759583,Low Complexity Sigmoid Function Implementation Using Probability-Based Piecewise Linear Function,10.1145/3377713.3377769,2019-12-20,2019,Tlate,2019,2001.0,2019.0,0.0,386.0,457.0,0.9941,0.0059
+W3011253169,A Novel Sigmoid Function Approximation Suitable for Neural Networks on FPGA,10.1109/icenco48310.2019.9027479,2019-12-01,2019,Tlate,2019,2001.0,2019.0,0.0,386.0,457.0,0.9894,0.0106
+W3026925008,Generic model implementation of deep neural network activation functions using GWO-optimized SCPWL model on FPGA,10.1016/j.micpro.2020.103141,2020-09-01,2020,Tlate,2020,2002.0,2020.0,0.0,457.0,457.0,0.9972,0.0028
+W3032892975,A Novel Approximation Methodology and Its Efficient VLSI Implementation for the Sigmoid Function,10.1109/tcsii.2020.2999458,2020-12-01,2020,Tlate,2020,2002.0,2020.0,0.0,457.0,457.0,0.9987,0.0012999999999999
+W3036321681,Accuracy controlled iterative method for efficient sigmoid function approximation,10.1049/el.2020.0854,2020-09-03,2020,Tlate,2020,2002.0,2020.0,0.0,457.0,457.0,0.9997,0.0002999999999999
+W3082263874,Neural Networks Probability-Based PWL Sigmoid Function Approximation,10.1587/transinf.2020edl8007,2020-09-01,2020,Tlate,2020,2002.0,2020.0,0.0,457.0,457.0,0.9894,0.0106
+W3149795511,Non‐linear activation function approximation using a REMEZ algorithm,10.1049/cds2.12058,2021-03-26,2021,Tlate,2021,2002.0,2021.0,0.0,457.0,457.0,0.9994,0.0006
+W3201834985,A Survey on Efficient Realization of Activation Functions of Artificial Neural Network,10.1109/asiancon51346.2021.9544754,2021-08-27,2021,Tlate,2021,2002.0,2021.0,0.0,457.0,457.0,0.9996,0.0003999999999999
+W4210722876,A Modular Approximation Methodology for Efficient Fixed-Point Hardware Implementation of the Sigmoid Function,10.1109/tie.2022.3146573,2022-10-01,2022,Tlate,2022,2002.0,2022.0,0.0,457.0,457.0,0.9972,0.0028
+W4224440775,FPGA Implementation for the Sigmoid with Piecewise Linear Fitting Method Based on Curvature Analysis,10.3390/electronics11091365,2022-04-25,2022,Tlate,2022,2002.0,2022.0,0.0,457.0,457.0,0.9925,0.0074999999999999
+W4367591474,Application of the Piecewise Linear Approximation Method in a Hardware Accelerators of a Neural Networks Based on a Reconfigurable Computing Environments,10.1007/978-3-031-30648-8_6,2023-01-01,2023,Tlate,2023,2002.0,2023.0,0.0,457.0,457.0,0.9852,0.0148
+W4388214720,DIF-LUT: A Simple Yet Scalable Approximation for Non-Linear Activation Function on FPGA,10.1109/fpl60245.2023.00055,2023-09-04,2023,Tlate,2023,2002.0,2023.0,0.0,457.0,457.0,0.9986,0.0013999999999999

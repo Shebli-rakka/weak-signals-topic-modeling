@@ -1,0 +1,65 @@
+{
+  "alignment_thresholds": [
+    0.5,
+    0.7
+  ],
+  "candidate_count": 1123,
+  "candidate_count_by_topic": {
+    "T10211_drug_discovery": 425,
+    "T10320_neural_networks": 479,
+    "T11273_gnn": 219
+  },
+  "generated_at_utc": "2026-07-27T12:30:21.680224+00:00",
+  "generator": "generate_weak_signal_candidate_listing.py",
+  "hdbscan_min_cluster_sizes": [
+    5,
+    10
+  ],
+  "model_slugs": [
+    "all_mpnet_base_v2",
+    "bge_m3",
+    "bge_small_en_v1_5",
+    "labse",
+    "multilingual_e5_large",
+    "paraphrase_multilingual_minilm_l12_v2",
+    "paraphrase_multilingual_mpnet_base_v2",
+    "qwen3_embedding_0_6b",
+    "snowflake_arctic_embed_l_v2"
+  ],
+  "model_vote_row_count": 50904,
+  "models_per_setting": 9,
+  "per_candidate_context_generated": true,
+  "run_key_columns": [
+    "topic_slug",
+    "model_slug",
+    "umap_dim",
+    "alignment_threshold",
+    "hdbscan_min_cluster_size"
+  ],
+  "selection": {
+    "accepted_taxonomy_cases": [
+      "TOAfirst",
+      "TOAlate"
+    ],
+    "candidate_scope": "all qualifying candidates; no truncation",
+    "minimum_toa_votes": 8,
+    "required_models_per_setting": 9
+  },
+  "summary_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/reports/topic_modeling_all_runs_summary.csv",
+  "summary_sha256": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
+  "supporting_configuration_count": 5656,
+  "topics": [
+    "T10211_drug_discovery",
+    "T10320_neural_networks",
+    "T11273_gnn"
+  ],
+  "umap_dimensions": [
+    2,
+    5,
+    10,
+    20,
+    30
+  ],
+  "validated_run_count": 540,
+  "validated_setting_group_count": 60
+}

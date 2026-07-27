@@ -1,0 +1,48 @@
+{
+  "TA": "1981",
+  "candidate_id": "T10320_neural_networks__W1980456201",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 5,
+      "Tlate": 148
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 158,
+    "articles_integrated_after_creation": 153,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 7,
+      "Tfirst": 4
+    }
+  },
+  "date": "1981-01-01",
+  "doi": "10.1109/taes.1981.309044",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 10,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1981,
+    "TI": 1982.0,
+    "TT": 1982.0,
+    "final_global_topic_id": 30.0,
+    "global_topic_id_at_TI": 30.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Track Initiation of Occasionally Unresolved Radar Targets",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W1980456201",
+  "year": 1981
+}

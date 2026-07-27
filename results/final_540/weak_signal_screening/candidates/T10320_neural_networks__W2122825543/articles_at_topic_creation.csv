@@ -1,0 +1,12 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1971881316,Gradient LASSO for feature selection,10.1145/1015330.1015364,2004-01-01,2004,TOAfirst,2004,2012.0,2012.0,8.0,798.0,,0.9925,0.0074999999999999
+W2122825543,Regularization and Variable Selection Via the Elastic Net,10.1111/j.1467-9868.2005.00503.x,2005-03-09,2005,TOAfirst,2005,2012.0,2012.0,7.0,798.0,226.0,0.9939,0.0060999999999999
+W2129208356,Dimension Reduction-Based Penalized Logistic Regression for Cancer Classification Using Microarray Data,10.1109/tcbb.2005.22,2005-04-01,2005,TOAfirst,2005,2012.0,2012.0,7.0,798.0,,0.9708,0.0292
+W1967656498,Oracle properties of the adaptive elastic net,10.1109/icicisys.2010.5658287,2010-10-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,798.0,226.0,0.9954,0.0046
+W2009999628,Incorporating term selection into nonlinear block structured system identification,10.1109/acc.2010.5530656,2010-06-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,798.0,,0.9939,0.0060999999999999
+W2010441486,The Bayesian elastic net,10.1214/10-ba506,2010-03-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,798.0,226.0,0.9821,0.0179
+W2028089441,Nearest-neighbour ensembles in lasso feature subspaces,10.1049/iet-cvi.2009.0056,2010-01-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,798.0,226.0,0.9769,0.0231
+W2538300532,Smooth LASSO for Classification,10.1109/taai.2010.48,2010-11-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,798.0,226.0,0.9932,0.0068
+W2010119146,Elastic Net Regression Modeling With the Orthant Normal Prior,10.1198/jasa.2011.tm09241,2011-12-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,798.0,226.0,0.9984,0.0016
+W2039739232,Period Analysis using the Least Absolute Shrinkage and Selection Operator (Lasso),10.1093/pasj/64.6.122,2012-12-25,2012,Tfirst,2012,2012.0,2012.0,0.0,798.0,,0.9918,0.0081999999999999
+W2084167880,Grouping Variable Selection by Weight Fused Elastic Net for Multi-Collinear Data,10.1080/03610918.2011.579369,2012-02-01,2012,Tfirst,2012,2012.0,2012.0,0.0,798.0,226.0,0.9783,0.0217

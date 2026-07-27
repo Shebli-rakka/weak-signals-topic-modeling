@@ -1,0 +1,47 @@
+{
+  "TA": "2010",
+  "candidate_id": "T10211_drug_discovery__W1972355793",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAlate": 1
+    },
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 5,
+    "articles_integrated_after_creation": 1,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 2
+    }
+  },
+  "date": "2010-09-30",
+  "doi": "10.1021/ci100250z",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2010,
+    "TI": 2014.0,
+    "TT": 2014.0,
+    "final_global_topic_id": 2187.0,
+    "global_topic_id_at_TI": 1626.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Toward the Discovery of Functional Transthyretin Amyloid Inhibitors: Application of Virtual Screening Methods",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W1972355793",
+  "year": 2010
+}

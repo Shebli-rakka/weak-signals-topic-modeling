@@ -1,0 +1,47 @@
+{
+  "TA": "2009",
+  "candidate_id": "T10211_drug_discovery__W2127553917",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 22
+    },
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 34,
+    "articles_integrated_after_creation": 22,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 3
+    }
+  },
+  "date": "2009-06-04",
+  "doi": "10.1093/nar/gkp456",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/bge_m3/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2009,
+    "TI": 2013.0,
+    "TT": 2013.0,
+    "final_global_topic_id": 586.0,
+    "global_topic_id_at_TI": 586.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "PubChem: a public information system for analyzing bioactivities of small molecules",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2127553917",
+  "year": 2009
+}

@@ -1,0 +1,47 @@
+{
+  "TA": "2011",
+  "candidate_id": "T10211_drug_discovery__W2047402931",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 23
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 34,
+    "articles_integrated_after_creation": 23,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 1
+    }
+  },
+  "date": "2011-01-01",
+  "doi": "10.1016/j.bmc.2010.11.004",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2011,
+    "TI": 2014.0,
+    "TT": 2014.0,
+    "final_global_topic_id": 471.0,
+    "global_topic_id_at_TI": 680.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Identification of novel ASK1 inhibitors using virtual screening",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2047402931",
+  "year": 2011
+}

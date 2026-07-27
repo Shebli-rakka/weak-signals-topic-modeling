@@ -1,0 +1,47 @@
+{
+  "TA": "2002",
+  "candidate_id": "T10320_neural_networks__W1847674345",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 9
+    },
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 15,
+    "articles_integrated_after_creation": 9,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 1
+    }
+  },
+  "date": "2002-01-01",
+  "doi": "10.1007/3-540-46014-4_4",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/bge_m3/d20_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2002,
+    "TI": 2005.0,
+    "TT": 2005.0,
+    "final_global_topic_id": 1240.0,
+    "global_topic_id_at_TI": 1240.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Multi-inference with Multi-neurules",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W1847674345",
+  "year": 2002
+}

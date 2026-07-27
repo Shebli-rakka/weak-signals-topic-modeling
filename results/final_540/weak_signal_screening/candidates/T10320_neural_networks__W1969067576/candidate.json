@@ -1,0 +1,47 @@
+{
+  "TA": "2004",
+  "candidate_id": "T10320_neural_networks__W1969067576",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 39
+    },
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 46,
+    "articles_integrated_after_creation": 39,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 7,
+      "Tfirst": 6
+    }
+  },
+  "date": "2004-06-01",
+  "doi": "10.1016/j.patcog.2004.01.013",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 5,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2004,
+    "TI": 2010.0,
+    "TT": 2010.0,
+    "final_global_topic_id": 221.0,
+    "global_topic_id_at_TI": 922.0,
+    "integration_delay_years": 6.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "GPU implementation of neural networks",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W1969067576",
+  "year": 2004
+}

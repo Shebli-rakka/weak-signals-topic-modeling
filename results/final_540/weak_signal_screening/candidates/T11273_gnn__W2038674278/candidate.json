@@ -1,0 +1,50 @@
+{
+  "TA": "1996",
+  "candidate_id": "T11273_gnn__W2038674278",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "TODlate": 5,
+      "Tfirst": 2,
+      "Tlate": 95
+    },
+    "articles_at_topic_creation": 8,
+    "articles_in_same_final_topic": 109,
+    "articles_integrated_after_creation": 107,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 4
+    }
+  },
+  "date": "1996-10-01",
+  "doi": "10.1090/dimacs/026/08",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 8,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1996,
+    "TI": 2001.0,
+    "TT": 2001.0,
+    "final_global_topic_id": 16.0,
+    "global_topic_id_at_TI": 3.0,
+    "integration_delay_years": 5.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Applying the INN model to the maximum clique problem",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2038674278",
+  "year": 1996
+}

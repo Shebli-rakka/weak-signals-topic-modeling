@@ -1,0 +1,102 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2013414638,A network intrusion detection system based on the artificial neural networks,10.1145/1046290.1046324,2004-11-14,2004,Tlate,2004,2003.0,2004.0,0.0,1246.0,2246.0,0.9782,0.0218
+W2013830202,Hybrid BP/CNN neural network for intrusion detection,10.1145/1046290.1046341,2004-11-14,2004,Tlate,2004,2003.0,2004.0,0.0,1246.0,2246.0,0.9649,0.0351
+W2136112593,Network intrusion detection using an improved competitive learning neural network,10.1109/dnsr.2004.1344728,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,1246.0,2246.0,0.9983,0.0017
+W2156004686,Rule extraction from neural networks for intrusion detection in computer networks,10.1109/icsmc.2003.1244584,2004-04-23,2004,Tlate,2004,2003.0,2004.0,0.0,1246.0,2246.0,0.9965,0.0034999999999999
+W1639409077,An Unsupervised Cooperative Pattern Recognition Model to Identify Anomalous Massive SNMP Data Sending,10.1007/11539087_103,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,1246.0,2246.0,0.9986,0.0013999999999999
+W1669737173,A multiple objective optimization based echo state network tree and application to intrusion detection,10.1109/iwvdvt.2005.1504645,2005-09-09,2005,Tlate,2005,2003.0,2005.0,0.0,1246.0,2246.0,0.9956,0.0043999999999999
+W1949788404,An Electronic Reconfigurable Neural Architecture for Intrusion Detection,10.1007/11499305_39,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,1246.0,2246.0,0.9775,0.0224999999999999
+W2007270414,Optimizing radial basis function networks to recognize network attacks for intrusion detection,10.1117/12.657359,2005-11-19,2005,Tlate,2005,2003.0,2005.0,0.0,1246.0,2246.0,0.9614,0.0385999999999999
+W1502223220,A Novel Intrusion Detection Model Based on Multi-layer Self-Organizing Maps and Principal Component Analysis,10.1007/11760191_37,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,1246.0,2246.0,0.995,0.005
+W1533686967,Intrusion Detection Using Emergent Self-organizing Maps,10.1007/11752912_68,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,1246.0,2246.0,0.9966,0.0033999999999999
+W1597524601,An Anomaly Intrusion Detection Approach Using Cellular Neural Networks,10.1007/11902140_94,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,1246.0,2246.0,0.9864,0.0135999999999999
+W2110698242,Hamming Net and LVQ Neural Networks for Classification of Computer Network Attacks: A Comparative Analysis,10.1109/sbrn.2006.21,2006-10-01,2006,Tlate,2006,2003.0,2006.0,0.0,1246.0,2246.0,0.9984,0.0016
+W2122799296,ARTIFICIAL INTELLIGENCE APPROACHES FOR INTRUSION DETECTION,10.1109/lisat.2006.4302651,2006-05-01,2006,Tlate,2006,2003.0,2006.0,0.0,1246.0,2246.0,0.9856,0.0143999999999999
+W2145278838,Boosted Modified Probabilistic Neural Network (BMPNN) for Network Intrusion Detection,10.1109/ijcnn.2006.247058,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,1246.0,2246.0,0.9881,0.0119
+W1671156703,Neural Networks Learning Improvement using the K-Means Clustering Algorithm to Detect Network Intrusions,10.5281/zenodo.1059753,2007-10-28,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9777,0.0222999999999999
+W2037076205,A Biologically Inspired pired Denial of Service Detector Using the Random Neural Network,10.1109/mobhoc.2007.4428683,2007-10-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9964,0.0036
+W2055443621,Network Intrusion Detection using Hybrid Neural Networks,10.1109/icscn.2007.350665,2007-02-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9987,0.0012999999999999
+W2099825894,Neural Network Ensembles for Intrusion Detection,10.1109/idaacs.2007.4488487,2007-09-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9795,0.0204999999999999
+W2100507643,A FDRS-Based Data Classification Method Used for Abnormal Network Intrusion Detection,10.1109/icnc.2007.27,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9763,0.0237
+W2138471149,Application of Neuro-Fuzzy Approach for I2D2RS,10.1109/icicic.2007.177,2007-09-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9861,0.0139
+W2157446823,Auto-Associative Neural Techniques for Intrusion Detection Systems,10.1109/isie.2007.4374898,2007-06-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9955,0.0044999999999999
+W2171075608,A Logical Model for Detecting Irregular Actions in Physical Access Environment,10.1109/dexa.2007.134,2007-09-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9677,0.0322999999999999
+W2506977859,Identification Through Data Mining,10.4018/978-1-59140-991-5.ch043,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9435,0.0564999999999999
+W3207483226,Hybrid flexible neural-tree-based intrusion detection systems,10.5555/1228767.1228770,2007-04-01,2007,Tlate,2007,2003.0,2007.0,0.0,1246.0,2246.0,0.9189,0.0810999999999999
+W1992610118,A novel approach of cryptanalysis using SOM,10.1109/icsmc.2008.4811611,2008-10-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.9937,0.0062999999999999
+W2071454450,Detection of Network Attack and Intrusion Using PCA-ICA,10.1109/icicic.2008.225,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.9969,0.0030999999999999
+W2116113368,Training MLP neural network to reduce false alerts in IDS,10.1109/icccnet.2008.4787714,2008-12-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.987,0.013
+W2120997875,An improved Grey Self-Organizing Map based DOS detection,10.1109/iccis.2008.4670765,2008-09-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.9595,0.0404999999999999
+W2146578883,Unsupervised Classification Algorithm for Intrusion Detection based on Competitive Learning Network,10.1109/isise.2008.234,2008-12-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.9892,0.0108
+W2172061537,Research on Intrusion Detection System Based on Pattern Recognition,10.1109/ncm.2008.13,2008-09-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.9868,0.0131999999999999
+W2503503794,Model Identification Through Data Mining,10.4018/978-1-59904-951-9.ch135,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,1422.0,2246.0,0.9362,0.0637999999999999
+W1581002732,Network Security Using Growing Hierarchical Self-Organizing Maps,10.1007/978-3-642-04921-7_14,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9645,0.0354999999999999
+W1593591373,Hierarchical Graphs for Data Clustering,10.1007/978-3-642-02478-8_54,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9929,0.0070999999999999
+W1980476199,Conversion methods for symbolic features: A comparison applied to an intrusion detection problem,10.1016/j.eswa.2009.02.054,2009-09-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9771,0.0229
+W2097470841,An overview of neural networks use in anomaly Intrusion Detection Systems,10.1109/scored.2009.5443289,2009-11-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9897,0.0102999999999999
+W2130151436,An Improved Perceptron Tree Learning Model Based Intrusion Detection Approach,10.1109/aici.2009.176,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9917,0.0082999999999999
+W2131533431,Method for Getting Inter-Independent Features Used to Intrusion Detection System in Controllable and Trusted Networks,10.1109/gcis.2009.393,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9929,0.0070999999999999
+W2136642320,A new approach for intrusion detection based on Local Linear Embedding algorithm,10.1109/icwapr.2009.5207429,2009-07-01,2009,Tlate,2009,2004.0,2009.0,0.0,1422.0,2246.0,0.9857,0.0142999999999999
+W175813312,Intelligent Intrusion Detection Based on Genetically Tuned Artificial Neural Networks,10.20965/jaciii.2010.p0708,2010-09-20,2010,Tlate,2010,2004.0,2010.0,0.0,1422.0,2246.0,0.9966,0.0033999999999999
+W2100898861,Training neural networks for construction of informatics offender profile,10.1109/aqtr.2010.5520743,2010-05-01,2010,Tlate,2010,2004.0,2010.0,0.0,1422.0,2246.0,0.9573,0.0426999999999999
+W146889014,Security Alert Correlation Using Growing Neural Gas,10.1007/978-3-642-21323-6_10,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,1422.0,2246.0,0.9935,0.0064999999999999
+W4249380761,Research on Intrusion Detection Method Based on Neural Network,10.4028/www.scientific.net/amr.403-408.1479,2011-11-01,2011,Tlate,2011,2004.0,2011.0,0.0,1422.0,2246.0,0.9644,0.0355999999999999
+W1538768898,Towards Effective Algorithms for Intelligent Defense Systems,10.1007/978-3-642-35362-8_37,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9955,0.0044999999999999
+W1987351929,A Method for Determining Scale Factor of CFAR Detector Based on BP Neural Networks,10.2991/iccasm.2012.116,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9635,0.0364999999999999
+W199514610,Intruder Data Classification Using GM-SOM,10.1007/978-3-642-33260-9_7,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9957,0.0042999999999999
+W2017174989,Practical Optimizations for Perceptron Algorithms in Large Malware Dataset,10.1109/synasc.2012.33,2012-09-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9985,0.0014999999999999
+W2099192509,Distributed intrusion detection system using self organizing map,10.1109/ines.2012.6249817,2012-06-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9614,0.0385999999999999
+W2125399716,Sensitivity Analysis of Training Neural Networks by Orthogonal Weight Functions and its Application in Intrusion Detection,10.4028/www.scientific.net/aef.6-7.1209,2012-09-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9937,0.0062999999999999
+W2182636961,Self-Organizing Maps for Early Detection of Denial of Service Attacks,10.1007/978-3-642-23229-9_9,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,1422.0,2246.0,0.9868,0.0131999999999999
+W2000876368,Variable structure dynamic artificial neural networks,10.1016/j.bica.2013.05.001,2013-10-01,2013,Tlate,2013,1998.0,2013.0,0.0,672.0,2246.0,0.9992,0.0008
+W2402884741,Comparison Between SVM and Back Propagation Neural Network in Building IDS,10.1007/978-94-007-6738-6_138,2013-01-01,2013,Tlate,2013,1998.0,2013.0,0.0,672.0,2246.0,0.9936,0.0063999999999999
+W2049087242,Cognitive neural network for cybersecurity,10.1109/ijcnn.2014.6889430,2014-07-01,2014,Tlate,2014,1998.0,2014.0,0.0,672.0,2246.0,0.9728,0.0272
+W2073087135,Network Intrusion Detection Using Self-Recurrent Wavelet Neural Network with Multidimensional Radial Wavelons,10.5755/j01.itc.43.4.4626,2014-12-17,2014,Tlate,2014,1998.0,2014.0,0.0,672.0,2246.0,0.9836,0.0163999999999999
+W2084771760,Proposed anticipating learning classifier system for cloud intrusion detection (ALCS-CID),10.1109/icsai.2014.7009306,2014-11-01,2014,Tlate,2014,1998.0,2014.0,0.0,672.0,2246.0,0.9633,0.0366999999999999
+W2106180233,System Security Monitoring Based on Complex Event Processing and Neural Network,10.4028/www.scientific.net/amm.571-572.626,2014-06-10,2014,Tlate,2014,1998.0,2014.0,0.0,672.0,2246.0,0.968,0.032
+W2130073888,A DDoS Detection Approach Based on CNN in Cloud Computing,10.4028/www.scientific.net/amm.513-517.579,2014-02-06,2014,Tlate,2014,1998.0,2014.0,0.0,672.0,2246.0,0.9636,0.0363999999999999
+W220179937,Dynamic Logic Machine Learning for Cybersecurity,10.1007/978-3-319-10374-7_6,2014-01-01,2014,Tlate,2014,1998.0,2014.0,0.0,672.0,2246.0,0.9624,0.0375999999999999
+W1601530841,A Novel Approach to Disqualify Datasets Using Accumulative Statistical Spread Map with Neural Networks (ASSM-NN),10.4236/iim.2015.73013,2015-01-01,2015,Tlate,2015,1998.0,2015.0,0.0,672.0,2246.0,0.997,0.003
+W2001942535,Fast Regularized Least Squares and k-means Clustering Method for Intrusion Detection Systems,10.5220/0005246802640269,2015-01-01,2015,Tlate,2015,1998.0,2015.0,0.0,672.0,2246.0,0.9907,0.0092999999999999
+W2563850790,INTELLIGENT NETWORK-MISUSE-DETECTION-SYSTEM USING NEUROTREE CLASSIFIER,10.14311/nnw.2015.25.027,2015-01-01,2015,Tlate,2015,1998.0,2015.0,0.0,672.0,2246.0,0.9899,0.0100999999999999
+W638255827,Network Security Situation Prediction: A Review and Discussion,10.1007/978-3-662-46742-8_39,2015-01-01,2015,Tlate,2015,1998.0,2015.0,0.0,672.0,2246.0,0.996,0.004
+W2345242196,Computational neural network regression model for Host based Intrusion Detection System,10.1016/j.pisc.2016.04.005,2016-09-01,2016,Tlate,2016,2002.0,2016.0,0.0,946.0,2246.0,0.9565,0.0434999999999999
+W2494155958,Intrusion Detection System Using PCA and Kernel PCA Methods,10.1007/978-3-319-30298-0_50,2016-01-01,2016,Tlate,2016,2002.0,2016.0,0.0,946.0,2246.0,0.9712,0.0288
+W2494872137,Design of Neural Networks for Intrusion Detection,10.12928/telkomnika.v14i3a.4387,2016-09-01,2016,Tlate,2016,2002.0,2016.0,0.0,946.0,2246.0,0.947,0.053
+W2588148055,Multilayer perceptron algorithms for cyberattack detection,10.1109/naecon.2016.7856806,2016-07-01,2016,Tlate,2016,2002.0,2016.0,0.0,946.0,2246.0,0.999,0.001
+W2618459989,Using Multilayer Perceptron in Computer Security to Improve Intrusion Detection,10.1007/978-3-319-59480-4_22,2017-05-28,2017,Tlate,2017,2002.0,2017.0,0.0,946.0,2246.0,0.9891,0.0109
+W2737201824,Modeling Neutrosophic Data by Self-Organizing Feature Map: MANETs Data Case Study,10.1016/j.procs.2017.11.021,2017-01-01,2017,Tlate,2017,2002.0,2017.0,0.0,946.0,2246.0,0.9421,0.0578999999999999
+W2768425030,Fractal based cognitive neural network to detect obfuscated and indistinguishable internet threats,10.1109/icci-cc.2017.8109765,2017-07-01,2017,Tlate,2017,2002.0,2017.0,0.0,946.0,2246.0,0.9897,0.0102999999999999
+W2783354685,Improvement in the performance of deep neural network model using learning rate,10.1109/ipact.2017.8245184,2017-04-01,2017,Tlate,2017,2002.0,2017.0,0.0,946.0,2246.0,0.9947,0.0052999999999999
+W2755369310,Intelligent Radial Basis Function Neural Network for Intrusion Detection in Battle Field,10.4018/978-1-5225-3686-4.ch008,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9988,0.0011999999999999
+W2804391406,Detection of network attacks based on adaptive resonance theory,10.1088/1742-6596/1015/4/042007,2018-05-01,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9684,0.0315999999999999
+W2805606795,Application of Bayesian belief networks and fuzzy cognitive maps in intrusion analysis,10.3233/jifs-169572,2018-07-27,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9563,0.0436999999999999
+W2810321333,Ada-Boosted Locally Enhanced Probabilistic Neural Network for IoT Intrusion Detection,10.1007/978-3-319-93659-8_52,2018-06-19,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9949,0.0050999999999999
+W2810563814,Intrusion detection system in commands sequences applying one versus rest methodology,10.23919/cisti.2018.8399367,2018-06-01,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9923,0.0077
+W2888767160,Improvement of SOM Classification Algorithm and Application Effect Analysis in Intrusion Detection,10.1007/978-981-10-8944-2_65,2018-08-23,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9793,0.0207
+W2899107905,Boosted Probabilistic Neural Network for IoT Data Classification,10.1109/dasc/picom/datacom/cyberscitec.2018.00082,2018-08-01,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9866,0.0133999999999999
+W2899942602,Machine Learning for the Communication Optimization in Distributed Systems,10.14419/ijet.v7i4.1.19491,2018-09-12,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9462,0.0537999999999999
+W3011048556,A Extensive Survey of Rival Penalized Techniques,10.1109/icict43934.2018.9034429,2018-11-01,2018,Tlate,2018,2002.0,2018.0,0.0,946.0,2246.0,0.9847,0.0152999999999999
+W2950121473,Statistics-Enhanced Direct Batch Growth Self-Organizing Mapping for Efficient DoS Attack Detection,10.1109/access.2019.2922737,2019-01-01,2019,Tlate,2019,1991.0,2019.0,0.0,244.0,2246.0,0.9509,0.0491
+W2965722703,Intelligent Intrusion Detection Using Radial Basis Function Neural Network,10.1109/sds.2019.8768575,2019-06-01,2019,Tlate,2019,1991.0,2019.0,0.0,244.0,2246.0,0.9939,0.0060999999999999
+W2968985274,Database Intrusion Detection Using Adaptive Resonance Network Theory Model,10.1007/978-981-13-8676-3_22,2019-08-18,2019,Tlate,2019,1991.0,2019.0,0.0,244.0,2246.0,0.9833,0.0167
+W3168974635,Taxonomy on RapidMiner Using Machine Learning,10.2139/ssrn.3363071,2019-01-01,2019,Tlate,2019,1991.0,2019.0,0.0,244.0,2246.0,0.9829,0.0171
+W3048999676,NSNN Algorithm Performance with Different Neural Network Architectures,10.1109/tsp49548.2020.9163469,2020-07-01,2020,Tlate,2020,1991.0,2020.0,0.0,244.0,2246.0,0.9965,0.0034999999999999
+W3081819790,A Hybrid Model based on Radial basis Function Neural Network for Intrusion Detection,10.14569/ijacsa.2020.0110896,2020-01-01,2020,Tlate,2020,1991.0,2020.0,0.0,244.0,2246.0,0.9317,0.0683
+W3088457400,Deep Network for Network Intrusion with Concept Drift,10.1007/978-981-15-7345-3_79,2020-09-25,2020,Tlate,2020,1991.0,2020.0,0.0,244.0,2246.0,0.9908,0.0091999999999999
+W3167037015,Data Augmentation Methods and their Effects on Long-Range Dependence,10.1109/iccicc50026.2020.9450221,2020-09-26,2020,Tlate,2020,1991.0,2020.0,0.0,244.0,2246.0,0.982,0.018
+W3171506507,Designing a Cost Function to Assess a Neural Network to Detect Distributed Denial of Service Attacks,10.1109/iccicc50026.2020.9450259,2020-09-26,2020,Tlate,2020,1991.0,2020.0,0.0,244.0,2246.0,0.9969,0.0030999999999999
+W3176876952,A NOVEL FEATURE SELECTION WITH FUZZY DEEP NEURAL NETWORK FOR ATTACK DETECTION IN BIG DATA ENVIRONMENT,10.21817/indjcse/2021/v12i3/211203009,2021-06-25,2021,Tlate,2021,1991.0,2021.0,0.0,244.0,2246.0,0.9958,0.0041999999999999
+W3179848485,Poster: Automated Neural Network Structure Selection for IoT Botnet Detection,10.23919/ifipnetworking52078.2021.9472788,2021-06-21,2021,Tlate,2021,1991.0,2021.0,0.0,244.0,2246.0,0.9948,0.0051999999999999
+W4285340454,Designing a Neural Network and a Genetic- Algorithm-Based Adaptive Wavelet for Internet Traffic Containing DDoS Attacks,10.1109/iccicc53683.2021.9811314,2021-10-29,2021,Tlate,2021,1991.0,2021.0,0.0,244.0,2246.0,0.9917,0.0082999999999999
+W4220847861,Enhanced SCADA IDS Security by Using MSOM Hybrid Unsupervised Algorithm,10.4018/ijwltt.20220301.oa2,2022-03-16,2022,Tlate,2022,1991.0,2022.0,0.0,244.0,2246.0,0.9653,0.0346999999999999
+W4220978001,Dimensionality reduction of the attributes using fuzzy optimized independent component analysis for a Big Data Intrusion Detection System,10.17586/2226-1494-2022-22-1-93-100,2022-02-01,2022,Tlate,2022,1991.0,2022.0,0.0,244.0,2246.0,0.9724,0.0275999999999999
+W4310793371,Improving Intrusion Detection Using PCA And K-Means Clustering Algorithm,10.1109/wincom55661.2022.9966426,2022-10-26,2022,Tlate,2022,1991.0,2022.0,0.0,244.0,2246.0,0.9791,0.0209
+W4318712980,Improving the Efficiency of Probability Intervals for Classification Using Inductive Venn Predictors,10.2139/ssrn.4332132,2023-01-01,2023,Tlate,2023,1991.0,2023.0,0.0,244.0,2246.0,0.923,0.0769999999999999
+W4321201281,Data-Driven Mathematical Modeling for AI-Based Security Applications,10.4018/978-1-6684-6408-3.ch010,2023-02-17,2023,Tlate,2023,1991.0,2023.0,0.0,244.0,2246.0,0.9662,0.0338
+W4387781260,INCREMENTAL LEARNING FOR EDGE NETWORK INTRUSION DETECTION,10.59277/rrst-ee.2023.3.9,2023-10-12,2023,Tlate,2023,1991.0,2023.0,0.0,244.0,2246.0,0.9076,0.0924
+W4394940522,Automated Neural Network Structure Design for Efficient,10.1145/3638782.3638815,2023-12-06,2023,Tlate,2023,1991.0,2023.0,0.0,244.0,2246.0,0.9956,0.0043999999999999
+W4391351897,Lightweight Intrusion Detection Using Reservoir Computing,10.32604/cmc.2023.047079,2024-01-01,2024,Tlate,2024,2011.0,2024.0,0.0,2246.0,2246.0,0.9643,0.0356999999999999
+W4391769265,Next-Generation Reservoir Computing (NG-RC) Machine Learning Model for Advanced Cybersecurity,10.1109/ccwc60891.2024.10427810,2024-01-08,2024,Tlate,2024,2011.0,2024.0,0.0,2246.0,2246.0,0.9665,0.0334999999999999
+W4400212434,Deep Learning-Based Echo State Neural Network for Cyber Threat Detection in IoT-Driven IICS Networks,10.47839/ijc.23.4.3538,2024-07-01,2024,Tlate,2024,2011.0,2024.0,0.0,2246.0,2246.0,0.9587,0.0413
+W4400401269,Deep Learning-Based Echo State Neural Network for Cyber Threat Detection in IoT-Driven IICS Networks,10.47839/ijc.23.2.3538,2024-07-01,2024,Tlate,2024,2011.0,2024.0,0.0,2246.0,2246.0,0.9587,0.0413

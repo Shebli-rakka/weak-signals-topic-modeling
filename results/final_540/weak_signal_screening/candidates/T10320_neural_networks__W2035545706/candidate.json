@@ -1,0 +1,47 @@
+{
+  "TA": "1996",
+  "candidate_id": "T10320_neural_networks__W2035545706",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 13
+    },
+    "articles_at_topic_creation": 3,
+    "articles_in_same_final_topic": 15,
+    "articles_integrated_after_creation": 14,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 3
+    }
+  },
+  "date": "1996-12-01",
+  "doi": "10.1016/s0893-6080(96)00027-5",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/bge_m3/d5_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1996,
+    "TI": 1999.0,
+    "TT": 1999.0,
+    "final_global_topic_id": 621.0,
+    "global_topic_id_at_TI": 621.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "POPFNN: A Pseudo Outer-product Based Fuzzy Neural Network",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2035545706",
+  "year": 1996
+}

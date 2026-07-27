@@ -1,0 +1,48 @@
+{
+  "TA": "2015",
+  "candidate_id": "T11273_gnn__W2047729491",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 3,
+      "Tlate": 39
+    },
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 51,
+    "articles_integrated_after_creation": 42,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 3
+    }
+  },
+  "date": "2015-10-17",
+  "doi": "10.1145/2806416.2806528",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2015,
+    "TI": 2016.0,
+    "TT": 2016.0,
+    "final_global_topic_id": 82.0,
+    "global_topic_id_at_TI": 82.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Semantic Path based Personalized Recommendation on Weighted Heterogeneous Information Networks",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2047729491",
+  "year": 2015
+}

@@ -1,0 +1,47 @@
+{
+  "TA": "2012",
+  "candidate_id": "T10211_drug_discovery__W2088269641",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 4
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 15,
+    "articles_integrated_after_creation": 4,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 1
+    }
+  },
+  "date": "2012-01-04",
+  "doi": "10.1021/jm201082a",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2012,
+    "TI": 2019.0,
+    "TT": 2019.0,
+    "final_global_topic_id": 505.0,
+    "global_topic_id_at_TI": 1090.0,
+    "integration_delay_years": 7.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "In Silico Assay for Assessing Phospholipidosis Potential of Small Druglike Molecules: Training, Validation, and Refinement Using Several Data Sets",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2088269641",
+  "year": 2012
+}

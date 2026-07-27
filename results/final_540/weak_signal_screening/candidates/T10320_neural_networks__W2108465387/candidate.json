@@ -1,0 +1,49 @@
+{
+  "TA": "1988",
+  "candidate_id": "T10320_neural_networks__W2108465387",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAfirst": 1,
+      "Tfirst": 2,
+      "Tlate": 20
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 33,
+    "articles_integrated_after_creation": 23,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 1
+    }
+  },
+  "date": "1988-01-01",
+  "doi": "10.1016/0895-7177(88)90534-1",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 1,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1988,
+    "TI": 1992.0,
+    "TT": 1992.0,
+    "final_global_topic_id": 341.0,
+    "global_topic_id_at_TI": 144.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Statistical mechanics of mesoscales in neocortex and in command, control and communications (C3)",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2108465387",
+  "year": 1988
+}

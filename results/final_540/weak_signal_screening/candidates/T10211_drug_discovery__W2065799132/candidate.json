@@ -1,0 +1,48 @@
+{
+  "TA": "2001",
+  "candidate_id": "T10211_drug_discovery__W2065799132",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 23
+    },
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 28,
+    "articles_integrated_after_creation": 24,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 8,
+      "Tfirst": 1
+    }
+  },
+  "date": "2001-05-25",
+  "doi": "10.1107/s0907444901006539",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2001,
+    "TI": 2002.0,
+    "TT": 2002.0,
+    "final_global_topic_id": 280.0,
+    "global_topic_id_at_TI": 280.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Crystallization and preliminary crystallographic characterization of catechol-O-methyltransferase in complex with its cosubstrate and an inhibitor",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2065799132",
+  "year": 2001
+}

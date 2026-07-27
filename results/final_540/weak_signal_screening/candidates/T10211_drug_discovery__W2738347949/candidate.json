@@ -1,0 +1,47 @@
+{
+  "TA": "2017",
+  "candidate_id": "T10211_drug_discovery__W2738347949",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 1
+    },
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 7,
+    "articles_integrated_after_creation": 1,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 1
+    }
+  },
+  "date": "2017-04-30",
+  "doi": "10.11594/jtls.07.02.09",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2017,
+    "TI": 2021.0,
+    "TT": 2021.0,
+    "final_global_topic_id": 2700.0,
+    "global_topic_id_at_TI": 2700.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Structural Stability of ADTC5 Peptide: Conformational Insights into Dynamics and Its Binding Mode",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2738347949",
+  "year": 2017
+}

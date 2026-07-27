@@ -1,0 +1,9 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1994648281,A comparison of clustering algorithms applied to color image quantization,10.1016/s0167-8655(97)00116-5,1997-11-01,1997,TOAfirst,1997,2003.0,2003.0,6.0,1343.0,1100.0,0.9717,0.0282999999999999
+W2147704399,Color image compression and limited display using self-organization Kohonen map,10.1109/76.664104,1998-04-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,1343.0,,0.9909,0.0090999999999999
+W1543239798,A self-organizing map with dynamic architecture for efficient color quantization,10.1109/ijcnn.2001.938495,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,1343.0,1100.0,0.9954,0.0046
+W2157159177,Adaptive palette determination for color images based on Kohonen networks,10.1109/icip.1997.648092,2002-11-23,2002,TOAfirst,2002,2003.0,2003.0,1.0,1343.0,1100.0,0.9874,0.0125999999999999
+W2163399418,Competitive neural networks as adaptive algorithms for nonstationary clustering: experimental results on the color quantization of image sequences,10.1109/icnn.1997.614133,2002-11-22,2002,TOAfirst,2002,2003.0,2003.0,1.0,1343.0,,0.9984,0.0016
+W2010122688,A VLSI architecture for 3-D self-organizing map based color quantization and its FPGA implementation,10.1016/s1383-7621(03)00021-3,2003-04-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1343.0,1100.0,0.9965,0.0034999999999999
+W2127106257,An adaptive initialization technique for color quantization by self organizing feature map,10.1109/icassp.2003.1199515,2003-12-22,2003,Tfirst,2003,2003.0,2003.0,0.0,1343.0,1100.0,0.9945,0.0054999999999999
+W2153290755,On the initialization and training methods for Kohonen self-organizing feature maps in color image quantization,10.1109/delta.2002.994639,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,1343.0,1100.0,0.9983,0.0017

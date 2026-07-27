@@ -1,0 +1,151 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2914041468,Spatiotemporal Representation Learning for Translation-Based POI Recommendation,10.1145/3295499,2019-01-27,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9879,0.0121
+W2914062731,GeoDCF: Deep Collaborative Filtering with Multifaceted Contextual Information in Location-Based Social Networks,10.1007/978-3-030-10928-8_42,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9273,0.0726999999999999
+W2928021002,Event2Vec: Learning Event Representations Using Spatial-Temporal Information for Recommendation,10.1007/978-3-030-16142-2_25,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.999,0.001
+W2941623731,Modeling Heterogeneous Influences for Point-of-Interest Recommendation in Location-Based Social Networks,10.1007/978-3-030-19274-7_6,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9737,0.0262999999999999
+W2952045699,Deep Neural Model for Point-of-Interest Recommendation Fused with Graph Embedding Representation,10.1007/978-3-030-23597-0_40,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9882,0.0118
+W2955659697,TDP,10.1145/3331184.3331368,2019-07-18,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9994,0.0006
+W2965426524,Geo-ALM: POI Recommendation by Fusing Geographical Information and Adversarial Learning Mechanism,10.24963/ijcai.2019/250,2019-08-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9917,0.0082999999999999
+W2968597970,POI Representation Learning by a Hybrid Model,10.1109/mdm.2019.00010,2019-06-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9957,0.0042999999999999
+W2976221824,Dynamic Recommendation of POI Sequence Responding to Historical Trajectory,10.3390/ijgi8100433,2019-09-30,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9939,0.0060999999999999
+W2976882421,A Factored Relevance Model for Contextual Point-of-Interest Recommendation,10.1145/3341981.3344230,2019-09-26,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9908,0.0091999999999999
+W2977925906,ST-RNet: A Time-aware Point-of-interest Recommendation Method based on Neural Network,10.1109/ijcnn.2019.8852377,2019-07-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9837,0.0162999999999999
+W2989332548,Network Embedding-Aware Point-of-Interest Recommendation in Location-Based Social Networks,10.1155/2019/3574194,2019-11-04,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.969,0.031
+W2991533150,Next POI Recommendation via Graph Embedding Representation From H-Deepwalk on Hybrid Network,10.1109/access.2019.2956138,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9979,0.0020999999999999
+W2995695372,HRec: Heterogeneous Graph Embedding-Based Personalized Point-of-Interest Recommendation,10.1007/978-3-030-36718-3_4,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9547,0.0453
+W2998935051,Neural embedding features for point-of-interest recommendation,10.1145/3341161.3343672,2019-08-27,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9786,0.0213999999999999
+W3002273476,POI Recommendation Based on Heterogeneous Graph Embedding,10.1109/iccke48569.2019.8964762,2019-10-01,2019,Tlate,2019,2018.0,2019.0,0.0,107.0,107.0,0.9995,0.0004999999999999
+W3005366486,VGMF: Visual contents and geographical influence enhanced point‐of‐interest recommendation in location‐based social network,10.1002/ett.3889,2020-02-05,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9694,0.0305999999999999
+W3012632375,A Category-Aware Deep Model for Successive POI Recommendation on Sparse Check-in Data,10.1145/3366423.3380202,2020-04-20,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9759,0.0241
+W3022729904,Relation Embedding for Personalised Translation-Based POI Recommendation,10.1007/978-3-030-47426-3_5,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9718,0.0282
+W3023706892,Modeling POI-Specific Spatial-Temporal Context for Point-of-Interest Recommendation,10.1007/978-3-030-47426-3_11,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9575,0.0424999999999999
+W3034992133,HME,10.1145/3397271.3401049,2020-07-25,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9804,0.0195999999999999
+W3038062469,Dynamic discovery of favorite locations in spatio-temporal social networks,10.1016/j.ipm.2020.102337,2020-11-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9949,0.0050999999999999
+W3065432481,Exploiting bi-directional global transition patterns and personal preferences for missing POI category identification,10.1016/j.neunet.2020.08.015,2020-12-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9369,0.0631
+W3090968664,TimeSAN: A Time-Modulated Self-Attentive Network for Next Point-of-Interest Recommendation,10.1109/ijcnn48605.2020.9207273,2020-07-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.98,0.02
+W3093741743,Learning Graph-Based Geographical Latent Representation for Point-of-Interest Recommendation,10.1145/3340531.3411905,2020-10-19,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9939,0.0060999999999999
+W3107627144,POI Atmosphere Categorization Using Web Search Session Behavior,10.1145/3397536.3422196,2020-11-03,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9897,0.0102999999999999
+W3117467770,PRPOIR: Exploiting the Region-Level Interest for POI Recommendation,10.1109/ictai50040.2020.00020,2020-11-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9322,0.0677999999999999
+W3129017148,STGCN: A Spatial-Temporal Aware Graph Learning Method for POI Recommendation,10.1109/icdm50108.2020.00124,2020-11-01,2020,Tlate,2020,2018.0,2020.0,0.0,107.0,107.0,0.9907,0.0092999999999999
+W3031324346,POI neural-rec model via graph embedding representation,10.26599/tst.2019.9010059,2021-04-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9963,0.0037
+W3118661748,Attentional Memory Network with Correlation-based Embedding for time-aware POI recommendation,10.1016/j.knosys.2021.106747,2021-02-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9948,0.0051999999999999
+W3140535812,Personalized POI Recommendation: Spatio-Temporal Representation Learning with Social Tie,10.1007/978-3-030-73194-6_37,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.994,0.006
+W3153264274,ToP: Time-dependent Zone-enhanced Points-of-interest Embedding-based Explainable Recommender system,10.1109/infocom42981.2021.9488726,2021-05-10,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9835,0.0164999999999999
+W3158326018,Point of Interest Recommendation Based on Graph Convolutional Neural Network,10.1088/1742-6596/1883/1/012132,2021-04-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9942,0.0058
+W3161089013,A Scalable Knowledge Graph Embedding Model for Next Point-of-Interest Recommendation in Tallinn City,10.1007/978-3-030-75018-3_29,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9958,0.0041999999999999
+W3168428557,Region-aware POI Recommendation with Semantic Spatial Graph,10.1109/cscwd49262.2021.9437810,2021-05-05,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9803,0.0197
+W3170935377,Exploiting Category-Level Multiple Characteristics for POI Recommendation,10.1109/tkde.2021.3088148,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9861,0.0139
+W3172429379,HGAMN: Heterogeneous Graph Attention Matching Network for Multilingual POI Retrieval at Baidu Maps,10.1145/3447548.3467059,2021-08-14,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9958,0.0041999999999999
+W3181746755,CNNA: A study of Convolutional Neural Networks with Attention,10.1016/j.procs.2021.05.049,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9881,0.0119
+W3182886609,POI Recommendation Method Using Deep Learning in Location-Based Social Networks,10.1155/2021/9120864,2021-07-08,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.94,0.06
+W3188497560,Discovering Collaborative Signals for Next POI Recommendation with Iterative Seq2Graph Augmentation,10.24963/ijcai.2021/206,2021-08-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9873,0.0127
+W3189845972,Leveraging graph neural networks for point-of-interest recommendations,10.1016/j.neucom.2021.07.063,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9932,0.0068
+W3197907940,CHA: Categorical Hierarchy-based Attention for Next POI Recommendation,10.1145/3464300,2021-09-08,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9846,0.0153999999999999
+W3202545208,SgWalk: Location Recommendation by User Subgraph-Based Graph Embedding,10.1109/access.2021.3116226,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9964,0.0036
+W3203589076,Sequential-Knowledge-Aware Next POI Recommendation: A Meta-Learning Approach,10.1145/3460198,2021-09-27,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9935,0.0064999999999999
+W3205919834,SPENT+: A Category- and Region-aware Successive POI Recommendation Model,10.23919/apnoms52696.2021.9562645,2021-09-08,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9902,0.0098
+W3209428859,A Graph Neural Network-Based Algorithm for Point-of-Interest Recommendation Using Social Relation and Time Series,10.4018/ijwsr.2021100103,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9776,0.0223999999999999
+W3209944162,Hierarchical POI Attention Model for Successive POI Recommendation,10.1007/978-3-030-71704-9_11,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9907,0.0092999999999999
+W3214366753,Time-aware User Modeling with Check-in Time Prediction for Next POI Recommendation,10.1109/icws53863.2021.00028,2021-09-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9721,0.0279
+W3215411791,Embedding Hierarchical Structures for Venue Category Representation,10.1145/3478285,2021-11-22,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9978,0.0021999999999999
+W3216918679,POI recommendation model based on Attention-based Gated Recurrent Unit Network,10.1109/icce-tw52618.2021.9602875,2021-09-15,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9891,0.0109
+W4200063388,POI Recommendation Based on Graph Enhanced Attention GNN,10.1109/icicip53388.2021.9642167,2021-12-03,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9773,0.0227
+W4200241363,Multi-network Embedding for Missing Point-of-Interest Identification,10.1109/ispa-bdcloud-socialcom-sustaincom52081.2021.00189,2021-09-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9948,0.0051999999999999
+W4206149497,MGSAN: A Multi-granularity Self-attention Network for Next POI Recommendation,10.1007/978-3-030-91560-5_14,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9973,0.0027
+W4206359351,CTHGAT:Category-aware and Time-aware Next Point-of-Interest via Heterogeneous Graph Attention Network,10.1109/smc52423.2021.9658805,2021-10-17,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9841,0.0159
+W4206547969,ADQ-GNN: Next POI Recommendation by Fusing GNN and Area Division with Quadtree,10.1007/978-3-030-91560-5_13,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9863,0.0137
+W4213024433,Multi-view hypergraph convolution network for semantic annotation in LBSNs,10.1145/3487351.3488341,2021-11-08,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9921,0.0079
+W4285522225,Network Embedding for Recommendation Systems on LBSNs,10.1007/978-3-031-01590-8_11,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,107.0,107.0,0.9092,0.0907999999999999
+W3037358162,Kernel density estimation based factored relevance model for multi-contextual point-of-interest recommendation,10.1007/s10791-021-09400-9,2022-01-21,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9973,0.0027
+W3040157551,Where to Go Next: A Spatio-Temporal Gated Network for Next POI Recommendation,10.1109/tkde.2020.3007194,2022-05-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9571,0.0429
+W3209451568,A survey on deep learning based Point-of-Interest (POI) recommendations,10.1016/j.neucom.2021.05.114,2022-02-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9877,0.0122999999999999
+W4200289922,TransMKR: Translation-based knowledge graph enhanced multi-task point-of-interest recommendation,10.1016/j.neucom.2021.11.049,2022-02-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9974,0.0026
+W4210558159,Spatio-Temporal Representation Learning with Social Tie for Personalized POI Recommendation,10.1007/s41019-022-00180-w,2022-01-31,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9888,0.0111999999999999
+W4213457653,Graph-Enhanced Spatial-Temporal Network for Next POI Recommendation,10.1145/3513092,2022-07-30,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9738,0.0262
+W4214823533,An Attention-Based Spatiotemporal GGNN for Next POI Recommendation,10.1109/access.2022.3156618,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.998,0.002
+W4214861970,FG-CF: Friends-aware graph collaborative filtering for POI recommendation,10.1016/j.neucom.2022.02.070,2022-06-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9909,0.0090999999999999
+W4224319012,STAM: A Spatiotemporal Aggregation Method for Graph Neural Network-based Recommendation,10.1145/3485447.3512041,2022-04-25,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9995,0.0004999999999999
+W4225112624,Multi-view Attention Mechanism Learning for POI Recommendation,10.1088/1742-6596/2258/1/012041,2022-04-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9928,0.0071999999999999
+W4225142319,Influence-Aware Successive Point-of-Interest Recommendation,10.1007/s11280-022-01055-w,2022-04-29,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9863,0.0137
+W4226251559,POI Recommendation System using Hypergraph Embedding and Logical Matrix Factorization,10.36548/jaicn.2022.1.003,2022-04-05,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9991,0.0009
+W4283159339,BMAM: complete the missing POI in the incomplete trajectory via mask and bidirectional attention model,10.1186/s13638-022-02137-z,2022-06-20,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9659,0.0341
+W4284668299,GETNext,10.1145/3477495.3531983,2022-07-06,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9831,0.0169
+W4284679298,Learning Graph-based Disentangled Representations for Next POI Recommendation,10.1145/3477495.3532012,2022-07-06,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9617,0.0383
+W4284696020,Hierarchical Multi-Task Graph Recurrent Network for Next POI Recommendation,10.1145/3477495.3531989,2022-07-06,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.995,0.005
+W4285058634,Deep Pairwise Learning for User Preferences Via Dual Graph Attention Model in Location-Based Social Networks,10.2139/ssrn.4137573,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9455,0.0544999999999999
+W4286423771,Session-Based Graph Attention POI Recommendation Network,10.1155/2022/6557936,2022-07-21,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9853,0.0147
+W4286629457,Point-of-Interest Recommendation Model Based on Graph Convolutional Neural Network,10.1155/2022/7638117,2022-07-06,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9272,0.0727999999999999
+W4290943973,Graph-Flashback Network for Next Location Recommendation,10.1145/3534678.3539383,2022-08-14,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.981,0.019
+W4290948198,G2NET: A General Geography-Aware Representation Network for Hotel Search Ranking,10.1145/3534678.3539025,2022-08-14,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9823,0.0177
+W4292969058,Fusing User Preferences and Spatiotemporal Information for Sequential Recommendation,10.1109/access.2022.3201339,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9545,0.0454999999999999
+W4293901038,Cross-Regional Friendship Inference via Category-Aware Multi-Bipartite Graph Embedding,10.1109/lcn53696.2022.9843580,2022-09-26,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9991,0.0009
+W4294879413,URPI-GRU: An approach of next POI recommendation based on user relationship and preference information,10.1016/j.knosys.2022.109848,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9883,0.0117
+W4296526511,Multi-Graph Convolutional Network for Fine-Grained and Personalized POI Recommendation,10.3390/electronics11182966,2022-09-19,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9983,0.0017
+W4296912216,Spatio-Temporal Mogrifier LSTM and Attention Network for Next POI Recommendation,10.1109/icws55610.2022.00019,2022-07-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9454,0.0545999999999999
+W4297963447,Building and exploiting spatial–temporal knowledge graph for next POI recommendation,10.1016/j.knosys.2022.109951,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.996,0.004
+W4303649199,A POI Recommendation Algorithm Based on the Heterogeneous Graph Convolution Network,10.1155/2022/9154712,2022-10-08,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9919,0.0080999999999999
+W4304820081,MFIP: Multi-Factor Interlinked Point-of-Interest Recommendation in Location-Based Social Network,10.1109/ipccc55026.2022.9894333,2022-11-11,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9208,0.0792
+W4308217440,A POI Recommendation Model with Temporal-Regional Based Graph Representation Learning,10.1109/iciscae55891.2022.9927672,2022-09-23,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.997,0.003
+W4311855771,Understanding User Preferences in Location-Based Social Networks via a Novel Self-Attention Mechanism,10.3390/su142416414,2022-12-08,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9972,0.0028
+W4312913341,GN-GCN: Combining Geographical Neighbor Concept with Graph Convolution Network for POI Recommendation,10.1007/978-3-031-21047-1_15,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9955,0.0044999999999999
+W4316923876,MAHGE: Point-of-Interest Recommendation Using Meta-path Aggregated Heterogeneous Graph Embeddings,10.1007/978-3-031-24521-3_18,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9992,0.0008
+W4318812521,Kernel-based Substructure Exploration for Next POI Recommendation,10.1109/icdm54844.2022.00032,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9927,0.0072999999999999
+W4319587149,Next POI Recommender System: Multi-view Representation Learning for Outstanding Performance in Various Context,10.1109/icdmw58026.2022.00150,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.998,0.002
+W4323520191,Leveraging GCN and User Friendship for Next POI Recommendation,10.1145/3578741.3578786,2022-12-23,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9846,0.0153999999999999
+W4324119403,Memory-Enhanced Gated Graph Attention Network for Next Point-of-Interest Recommendation,10.1109/cac57257.2022.10054755,2022-11-25,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9856,0.0143999999999999
+W4360764811,Spatio-Temporal Aware Knowledge Graph Embedding for Recommender Systems,10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00119,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9996,0.0003999999999999
+W4385300512,Vehicle Check-In Data-driven POI Recommendation Based on Improved SVD and Graph Convolutional Network,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00295,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,107.0,107.0,0.9858,0.0141999999999999
+W4226043096,Conversation-Based Adaptive Relational Translation Method for Next POI Recommendation With Uncertain Check-Ins,10.1109/tnnls.2022.3146443,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.991,0.009
+W4285215208,Efficient Point-of-Interest Recommendation Services With Heterogenous Hypergraph Embedding,10.1109/tsc.2022.3187038,2023-03-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9992,0.0008
+W4307900231,A top-k POI recommendation approach based on LBSN and multi-graph fusion,10.1016/j.neucom.2022.10.048,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9673,0.0326999999999999
+W4309484087,Dual-grained human mobility learning for location-aware trip recommendation with spatial–temporal graph knowledge fusion,10.1016/j.inffus.2022.11.018,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9907,0.0092999999999999
+W4311344234,Multimodal interaction aware embedding for location-based social networks,10.3233/aic-220161,2023-02-09,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9952,0.0048
+W4319923635,User Multi-behavior Enhanced POI Recommendation with Efficient and Informative Negative Sampling,10.1007/978-3-031-25201-3_11,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9795,0.0204999999999999
+W4321480031,DisenPOI: Disentangling Sequential and Geographical Influence for Point-of-Interest Recommendation,10.1145/3539597.3570408,2023-02-27,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9727,0.0272999999999999
+W4323040667,Muti-channel graph attention networks for POI recommendation,10.3233/jifs-222952,2023-05-04,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9967,0.0032999999999999
+W4323315181,A Next POI Recommendation Based on Graph Convolutional Network by Adaptive Time Patterns,10.3390/electronics12051241,2023-03-04,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9965,0.0034999999999999
+W4324057533,Capturing Dynamic Interests of Similar Users for POI Recommendation Using Self-Attention Mechanism,10.3390/su15065034,2023-03-13,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9785,0.0214999999999999
+W4327522204,Uncertainty-Aware Heterogeneous Representation Learning in POI Recommender Systems,10.1109/tsmc.2023.3252079,2023-07-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9866,0.0133999999999999
+W4365792345,Multi-view Spatial-Temporal Enhanced Hypergraph Network for Next POI Recommendation,10.1007/978-3-031-30672-3_16,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9903,0.0097
+W4365794610,Memory-Enhanced Period-Aware Graph Neural Network for General POI Recommendation,10.1007/978-3-031-30672-3_31,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9607,0.0393
+W4366771234,Exploring Behavior Patterns for Next-POI Recommendation via Graph Self-Supervised Learning,10.3390/electronics12081939,2023-04-20,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9793,0.0207
+W4366824814,Deep pairwise learning for user preferences via dual graph attention model in location-based social networks,10.1016/j.eswa.2023.120222,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9847,0.0152999999999999
+W4367043208,EPT-GCN: Edge propagation-based time-aware graph convolution network for POI recommendation,10.1016/j.neucom.2023.126272,2023-07-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9985,0.0014999999999999
+W4380091056,Point-of-interest Recommendation using Deep Semantic Model,10.1016/j.eswa.2023.120727,2023-11-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9978,0.0021999999999999
+W4381379021,Pre-Training Across Different Cities for Next POI Recommendation,10.1145/3605554,2023-10-10,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9887,0.0112999999999999
+W4382239876,Next POI Recommendation with Dynamic Graph and Explicit Dependency,10.1609/aaai.v37i4.25608,2023-06-26,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9471,0.0528999999999999
+W4384642752,Adaptive Graph Representation Learning for Next POI Recommendation,10.1145/3539618.3591634,2023-07-18,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9847,0.0152999999999999
+W4384655702,Fine-Grained Preference-Aware Personalized Federated POI Recommendation with Data Sparsity,10.1145/3539618.3591688,2023-07-18,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9772,0.0228
+W4384656510,EEDN: Enhanced Encoder-Decoder Network with Local and Global Context Learning for POI Recommendation,10.1145/3539618.3591678,2023-07-18,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9936,0.0063999999999999
+W4384895066,Spatio-Temporal Hypergraph Learning for Next POI Recommendation,10.1145/3539618.3591770,2023-07-18,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9795,0.0204999999999999
+W4385303231,Learning Hierarchical Spatial Tasks with Visiting Relations for Next POI Recommendation,10.1145/3610584,2023-11-16,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9893,0.0107
+W4385490865,Self-Supervised Spatio-Temporal Graph Learning for Point-of-Interest Recommendation,10.3390/app13158885,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9959,0.0040999999999999
+W4385583963,Hierarchical Transformer with Spatio-temporal Context Aggregation for Next Point-of-interest Recommendation,10.1145/3597930,2023-09-27,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9687,0.0312999999999999
+W4385614271,KDRank: Knowledge-driven user-aware POI recommendation,10.1016/j.knosys.2023.110884,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9961,0.0039
+W4385978585,Personalized Point-of-Interest Recommendation Using Improved Graph Convolutional Network in Location-Based Social Network,10.3390/electronics12163495,2023-08-18,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9829,0.0171
+W4386158966,Mandari: Multi-Modal Temporal Knowledge Graph-aware Sub-graph Embedding for Next-POI Recommendation,10.1109/icme55011.2023.00264,2023-07-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.993,0.007
+W4386173299,Intent-aware Graph Neural Network for Point-of-Interest embedding and recommendation,10.1016/j.neucom.2023.126734,2023-11-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9977,0.0022999999999999
+W4387846566,STGIN: Spatial-Temporal Graph Interaction Network for Large-scale POI Recommendation,10.1145/3583780.3615200,2023-10-21,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9959,0.0040999999999999
+W4387848768,Personalized Interest Sustainability Modeling for Sequential POI Recommendation,10.1145/3583780.3615278,2023-10-21,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9913,0.0087
+W4387851199,A BiLSTM-attention-based point-of-interest recommendation algorithm,10.1515/jisys-2023-0033,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9636,0.0363999999999999
+W4388069341,Temporal-geographical attention-based transformer for point-of-interest recommendation,10.3233/jifs-234824,2023-12-02,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9966,0.0033999999999999
+W4388551856,A Dynamic-aware Heterogeneous Graph Neural Network for Next POI Recommendation,10.1007/978-981-99-7019-3_30,2023-11-10,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9962,0.0038
+W4389080134,Location-Aware Social Network Recommendation via Temporal Graph Networks,10.1145/3615896.3628342,2023-11-13,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9999,9.9999999999989e-05
+W4391528991,IKGN: Intention-aware Knowledge Graph Network for POI Recommendation,10.1109/icdm58522.2023.00100,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9778,0.0221999999999999
+W4398758447,Research on Point-of-Interest Recommendation Method based on Graph Autoencoders and Long Short-Term Preferences,10.1145/3652628.3652772,2023-11-17,2023,Tlate,2023,2018.0,2023.0,0.0,107.0,107.0,0.9405,0.0595
+W4387374535,Contrastive graph learning long and short-term interests for POI recommendation,10.1016/j.eswa.2023.121931,2024-03-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9979,0.0020999999999999
+W4388240381,Bayes-Enhanced Multi-View Attention Networks for Robust POI Recommendation,10.1109/tkde.2023.3329673,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.949,0.051
+W4389611871,Sampling-based epoch differentiation calibrated graph convolution network for point-of-interest recommendation,10.1016/j.neucom.2023.127140,2024-02-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.996,0.004
+W4391656686,Hybrid structural graph attention network for POI recommendation,10.1016/j.eswa.2024.123436,2024-02-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.998,0.002
+W4392626599,Meta-path aware dynamic graph learning for friend recommendation with user mobility,10.1016/j.ins.2024.120448,2024-05-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9996,0.0003999999999999
+W4392697649,A multi-view heterogeneous knowledge learning method for personalized POI recommendation,10.3233/jifs-232792,2024-04-18,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9848,0.0151999999999999
+W4396712858,Bi-Level Graph Structure Learning for Next POI Recommendation,10.1109/tkde.2024.3397683,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9538,0.0462
+W4396758571,Higher-order embedded learning for heterogeneous information networks and adaptive POI recommendation,10.1016/j.ipm.2024.103763,2024-07-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9979,0.0020999999999999
+W4396793140,MvStHgL: Multi-view Hypergraph Learning with Spatial-temporal Periodic Interests for Next POI Recommendation,10.1145/3664651,2024-05-10,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9433,0.0566999999999999
+W4396794084,City Matters! A Dual-Target Cross-City Sequential POI Recommendation Model,10.1145/3664284,2024-05-10,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9836,0.0163999999999999
+W4396843992,GraphSAGE-based POI Recommendation via Continuous-Time Modeling,10.1145/3589335.3651515,2024-05-13,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9903,0.0097
+W4399168326,KGNext: Knowledge-Graph-Enhanced Transformer for Next POI Recommendation With Uncertain Check-Ins,10.1109/tcss.2024.3396506,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9805,0.0194999999999999
+W4399310005,MCGCL: A multi-contextual graph contrastive learning-based approach for POI recommendation,10.3934/era.2024166,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9956,0.0043999999999999
+W4399689909,Multi-granularity contrastive learning model for next POI recommendation,10.3389/fnbot.2024.1428785,2024-06-14,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9915,0.0084999999999999
+W4399999421,Multimodal transportation recommendation: Embedding travel intention and transit reliability by heterogeneous graph attention network,10.1016/j.eswa.2024.124579,2024-12-01,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.9947,0.0052999999999999
+W4401535886,Extracting Representations from Multi-View Contextual Graphs via Convolutional Neural Networks for Point-of-Interest Recommendation,10.3390/app14167010,2024-08-09,2024,Tlate,2024,2018.0,2024.0,0.0,107.0,107.0,0.999,0.001

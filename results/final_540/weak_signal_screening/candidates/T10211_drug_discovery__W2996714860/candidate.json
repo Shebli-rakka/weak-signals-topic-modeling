@@ -1,0 +1,48 @@
+{
+  "TA": "2019",
+  "candidate_id": "T10211_drug_discovery__W2996714860",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 11
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 22,
+    "articles_integrated_after_creation": 12,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 6
+    }
+  },
+  "date": "2019-12-20",
+  "doi": "10.1038/s41467-019-13680-7",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2019,
+    "TI": 2021.0,
+    "TT": 2021.0,
+    "final_global_topic_id": 2811.0,
+    "global_topic_id_at_TI": 2811.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "The METLIN small molecule dataset for machine learning-based retention time prediction",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2996714860",
+  "year": 2019
+}

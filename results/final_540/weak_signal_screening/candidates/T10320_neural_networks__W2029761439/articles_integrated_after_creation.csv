@@ -1,0 +1,71 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W108692033,A Stochastic EM Learning Algorithm for Structured Probabilistic Neural Networks,10.1007/978-3-642-76070-9_22,1990-01-01,1990,Tlate,1990,1987.0,1990.0,0.0,38.0,480.0,0.9959,0.0040999999999999
+W1768296270,Integrating Probabilistic Rules into Neural Networks: A Stochastic EM Learning Algorithm,10.1016/b978-1-55860-203-8.50038-3,1991-01-01,1991,Tlate,1991,1987.0,1991.0,0.0,38.0,480.0,0.9976,0.0023999999999999
+W64415482,Parameter Estimation For Imperfectly Observed Gibbs Fields and Some Comments on Chalmond’s EM Gibbsian Algorithm,10.1007/978-1-4612-2920-9_17,1992-01-01,1992,Tlate,1992,1987.0,1992.0,0.0,38.0,480.0,0.9936,0.0063999999999999
+W317397600,On the Convergence of the EM Algorithm,10.1111/j.2517-6161.1983.tb01229.x,1983-09-01,1983,TOAlate,1983,1987.0,1994.0,11.0,38.0,480.0,0.9071,0.0928999999999999
+W2051183908,On the Rate of Convergence of the ECM Algorithm,10.1214/aos/1176325371,1994-03-01,1994,TODlate,1994,1987.0,1995.0,1.0,38.0,480.0,0.9977,0.0022999999999999
+W2100923606,"Statistical Physics, Mixtures of Distributions, and the EM Algorithm",10.1162/neco.1994.6.2.334,1994-03-01,1994,TODlate,1994,1987.0,1995.0,1.0,38.0,480.0,0.98,0.02
+W2011277999,Convergence results for the EM approach to mixtures of experts architectures,10.1016/0893-6080(95)00014-3,1995-01-01,1995,Tlate,1995,1987.0,1995.0,0.0,38.0,480.0,0.9676,0.0323999999999999
+W2098462325,Exploratory analysis of speedup learning data using expectation maximization,10.1016/0004-3702(95)00115-8,1996-08-01,1996,Tlate,1996,1987.0,1996.0,0.0,38.0,480.0,0.9746,0.0253999999999999
+W1519956335,Global least-squares vs. EM training for the Gaussian mixture of experts,10.1007/bfb0020170,1997-01-01,1997,Tlate,1997,1987.0,1997.0,0.0,38.0,480.0,0.9991,0.0009
+W1585818179,The α-EM algorithm: A block connectable generalized leaning tool for neural networks,10.1007/bfb0032507,1997-01-01,1997,Tlate,1997,1987.0,1997.0,0.0,38.0,480.0,0.9998,0.0001999999999999
+W2056410165,Deterministic annealing for density estimation by multivariate normal mixtures,10.1103/physreve.55.r2089,1997-03-01,1997,Tlate,1997,1987.0,1997.0,0.0,38.0,480.0,0.9662,0.0338
+W121324893,EM Algorithm: A Neural Network View,10.1007/978-1-4471-1520-5_29,1998-01-01,1998,Tlate,1998,1987.0,1998.0,0.0,38.0,480.0,0.9996,0.0003999999999999
+W2089264272,On the rate of convergence of the ECME algorithm,10.1016/s0167-7152(97)00103-x,1998-01-01,1998,Tlate,1998,1987.0,1998.0,0.0,38.0,480.0,0.9935,0.0064999999999999
+W2805031190,WEM Algorithms and Probabilistic Learning,10.5687/sss.1998.261,1998-05-05,1998,Tlate,1998,1987.0,1998.0,0.0,38.0,480.0,0.9972,0.0028
+W2083291282,Improved learning algorithms for mixture of experts in multiclass classification,10.1016/s0893-6080(99)00043-x,1999-11-01,1999,Tlate,1999,1987.0,1999.0,0.0,38.0,480.0,0.9998,0.0001999999999999
+W8406177,A Sequential Modification of EM Algorithm,10.1007/978-3-642-60187-3_15,1999-01-01,1999,Tlate,1999,1987.0,1999.0,0.0,38.0,480.0,0.9801,0.0199
+W2022695405,/spl alpha/-EM algorithm and /spl alpha/-ICA learning based upon extended logarithmic information measures,10.1109/ijcnn.2000.861329,2000-01-01,2000,Tlate,2000,1987.0,2000.0,0.0,38.0,480.0,0.9973,0.0027
+W2071685482,Acceleration of the EM algorithm,10.1002/(sici)1520-684x(200002)31:23.0.co;2-d,2000-02-01,2000,Tlate,2000,1987.0,2000.0,0.0,38.0,480.0,0.9995,0.0004999999999999
+W4238867408,Acceleration of the EM algorithm,10.1002/(sici)1520-684x(200002)31:23.3.co;2-4,2000-02-01,2000,Tlate,2000,1987.0,2000.0,0.0,38.0,480.0,0.9848,0.0151999999999999
+W2012010504,SMEM algorithm for mixture regression problems,10.1002/ecjb.1080,2001-11-26,2001,Tlate,2001,1987.0,2001.0,0.0,38.0,480.0,0.9794,0.0205999999999999
+W1590004574,Fast α-weighted EM learning for neural networks of module mixtures,10.1109/ijcnn.1998.687221,2002-11-27,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9996,0.0003999999999999
+W1817747994,Accelerating the EM algorithm using rescaled block-iterative methods,10.1109/nssmic.1996.587969,2002-12-24,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9858,0.0141999999999999
+W2101401980,"Non-logarithmic information measures, α-weighted EM algorithms and speedup of learning",10.1109/isit.1998.708990,2002-11-27,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9863,0.0137
+W2121256761,Information geometry of maximum partial likelihood estimation for channel equalization,10.1109/icassp.1996.550791,2002-12-23,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9959,0.0040999999999999
+W2157776811,Neural network inversion techniques for EM training and testing of incomplete data,10.1109/nnsp.1994.366067,2002-12-17,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9976,0.0023999999999999
+W2159028473,A general probabilistic formulation for neural classifiers,10.1109/nnsp.1998.710644,2002-11-27,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9994,0.0006
+W2166792712,The probability distribution of parameters learned with the EM algorithm,10.1109/icnn.1996.548909,2002-12-24,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9957,0.0042999999999999
+W2168767705,Multivariate structural Bernoulli mixtures for recognition of handwritten numerals,10.1109/icpr.2000.906142,2002-11-11,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9957,0.0042999999999999
+W2170727062,The weighted EM algorithm and block monitoring,10.1109/icnn.1997.614195,2002-11-22,2002,Tlate,2002,1987.0,2002.0,0.0,38.0,480.0,0.9976,0.0023999999999999
+W1489764288,Maximum partial likelihood methods for nonlinear signal processing,10.1109/acssc.1999.831852,2003-01-22,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.997,0.003
+W1863640648,Training MLP via the deterministic annealing EM algorithm,10.1109/icmlc.2002.1167438,2003-06-25,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9943,0.0057
+W2054137409,Tutorial on maximum likelihood estimation,10.1016/s0022-2496(02)00028-7,2003-02-01,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9872,0.0128
+W2095649006,Partial likelihood methods for probability density estimation,10.1109/nnsp.1999.788133,2003-01-20,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9966,0.0033999999999999
+W2096859547,Partial likelihood for signal processing,10.1109/tsp.2002.806575,2003-01-01,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9935,0.0064999999999999
+W2144773066,The α-EM learning and its cookbook: from mixture-of-expert neural networks to movie random field,10.1109/ijcnn.1999.831162,2003-01-22,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9994,0.0006
+W2156737637,A general formulation for learning multi-class posterior probabilities,10.1109/ijcnn.1999.831175,2003-01-22,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9794,0.0205999999999999
+W2160335420,A new EM algorithm using Tikhonov regularization,10.1109/ijcnn.1999.831530,2003-01-22,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9871,0.0129
+W2162169709,Optimization transfer for computational learning: a hierarchy from f-ICA and alpha-EM to their offsprings,10.1109/ijcnn.2002.1007806,2003-06-25,2003,Tlate,2003,1987.0,2003.0,0.0,38.0,480.0,0.9922,0.0078
+W1990905942,An EM algorithm for learning sparse and overcomplete representations,10.1016/j.neucom.2003.12.002,2004-03-01,2004,Tlate,2004,1987.0,2004.0,0.0,38.0,480.0,0.997,0.003
+W2012166397,Expectation–Maximization approaches to independent component analysis,10.1016/j.neucom.2004.06.007,2004-10-01,2004,Tlate,2004,1987.0,2004.0,0.0,38.0,480.0,0.99,0.01
+W2150139843,Using the EM Algorithm to Train Neural Networks: Misconceptions and a New Algorithm for Multiclass Classification,10.1109/tnn.2004.826217,2004-05-01,2004,Tlate,2004,1987.0,2004.0,0.0,38.0,480.0,0.9999,9.9999999999989e-05
+W4239390603,Hierarchical mixtures of experts and the EM algorithm,10.1109/ijcnn.1993.716791,2005-08-24,2005,Tlate,2005,1987.0,2005.0,0.0,38.0,480.0,0.9939,0.0060999999999999
+W1859950196,Mixtures of Kikuchi Approximations,10.1007/11871842_36,2006-01-01,2006,Tlate,2006,1987.0,2006.0,0.0,38.0,480.0,0.9614,0.0385999999999999
+W2049114234,New developments of the Z-EDM algorithm,10.1109/isda.2006.204,2006-10-01,2006,Tlate,2006,1987.0,2006.0,0.0,38.0,480.0,0.999,0.001
+W2114188975,The EM Algorithm in Independent Component Analysis,10.1109/icassp.2005.1416267,2006-10-04,2006,Tlate,2006,1987.0,2006.0,0.0,38.0,480.0,0.9933,0.0067
+W2021264585,Obtaining EM Initial Points by Using the Primitive Initial Point and Subsampling Strategy,10.1109/ijcnn.2007.4371114,2007-08-01,2007,Tlate,2007,1987.0,2007.0,0.0,38.0,480.0,0.9875,0.0124999999999999
+W2052250766,Convergence Analysis of the EM Algorithm and Joint Minimization of Free Energy,10.1109/mlsp.2007.4414326,2007-08-01,2007,Tlate,2007,1987.0,2007.0,0.0,38.0,480.0,0.998,0.002
+W1549072606,Enhancing the Performance of Maximum–Likelihood Gaussian EDAs Using Anticipated Mean Shift,10.1007/978-3-540-87700-4_14,2008-01-01,2008,Tlate,2008,1987.0,2008.0,0.0,38.0,480.0,0.9884,0.0116
+W2090751903,Cross-validation and aggregated EM training for robust parameter estimation,10.1016/j.csl.2007.07.005,2008-04-01,2008,Tlate,2008,1987.0,2008.0,0.0,38.0,480.0,0.9594,0.0405999999999999
+W2101133792,"A &lt;formula formulatype=""inline""&gt;&lt;tex&gt;$q$&lt;/tex&gt;&lt;/formula&gt;-Parameterized Deterministic Annealing EM Algorithm Based on Nonextensive Statistical Mechanics",10.1109/tsp.2008.919640,2008-07-01,2008,Tlate,2008,1987.0,2008.0,0.0,38.0,480.0,0.9901,0.0099
+W2112541530,Accelerating EM by targeted aggressive double extrapolation,10.1109/icassp.2009.4959907,2009-04-01,2009,Tlate,2009,1987.0,2009.0,0.0,38.0,480.0,0.9973,0.0027
+W2083218555,Consensus for distributed EM-based clustering in WSNs,10.1109/sam.2010.5606758,2010-10-01,2010,Tlate,2010,1987.0,2010.0,0.0,38.0,480.0,0.9886,0.0113999999999999
+W2171717581,Theory and Use of the EM Algorithm,10.1561/9781601984319,2010-01-01,2010,Tlate,2010,1987.0,2010.0,0.0,38.0,480.0,0.9851,0.0149
+W2043346958,Automated proving properties of expectation-maximization algorithm using symbolic tools,10.1109/telfor.2011.6143782,2011-11-01,2011,Tlate,2011,1987.0,2011.0,0.0,38.0,480.0,0.9728,0.0272
+W2123972060,Asymptotic Convergence Properties of the EM Algorithm for Mixture of Experts,10.1162/neco_a_00154,2011-08-01,2011,Tlate,2011,1987.0,2011.0,0.0,38.0,480.0,0.9984,0.0016
+W1988063214,An accelerated learning algorithm of Gaussian mixture processes,10.1109/dictap.2012.6215412,2012-05-01,2012,Tlate,2012,1987.0,2012.0,0.0,38.0,480.0,0.9939,0.0060999999999999
+W1990196893,Factor model estimation by using the alpha-EM algorithm,10.1109/globalsip.2013.6737106,2013-12-01,2013,Tlate,2013,1987.0,2013.0,0.0,38.0,480.0,0.9791,0.0209
+W2186149548,Application of EM Algorithm in Statistics Natural Language Processing,10.19026/rjaset.5.4608,2013-03-25,2013,Tlate,2013,1987.0,2013.0,0.0,38.0,480.0,0.9647,0.0353
+W2962999312,Laplace’s Rule of Succession in Information Geometry,10.1007/978-3-319-25040-3_34,2015-01-01,2015,Tlate,2015,1987.0,2015.0,0.0,38.0,480.0,0.9858,0.0141999999999999
+W2488546812,A DAEM Algorithm for Mixtures of Gaussian Process Functional Regressions,10.1007/978-3-319-42297-8_28,2016-01-01,2016,Tlate,2016,2012.0,2016.0,0.0,793.0,480.0,0.9706,0.0293999999999999
+W2609566800,Deterministic quantum annealing expectation-maximization algorithm,10.1088/1742-5468/aa967e,2017-11-01,2017,Tlate,2017,1987.0,2017.0,0.0,38.0,480.0,0.9771,0.0229
+W2765923872,Algorithmic detectability threshold of the stochastic block model,10.1103/physreve.97.032301,2018-03-02,2018,Tlate,2018,1987.0,2018.0,0.0,38.0,480.0,0.9935,0.0064999999999999
+W2907447729,Maximum Likelihood Estimation from Interval-Valued Data. Application to Fuzzy Clustering,10.1007/978-3-030-04164-9_3,2018-12-29,2018,Tlate,2018,1987.0,2018.0,0.0,38.0,480.0,0.9899,0.0100999999999999
+W3047129708,A note on computing Louis’ observed information matrix identity for IRT and cognitive diagnostic models,10.1111/bmsp.12207,2020-08-05,2020,Tlate,2020,2007.0,2020.0,0.0,573.0,480.0,0.9929,0.0070999999999999
+W3096091550,Geometry of Arimoto algorithm,10.1007/s41884-020-00031-5,2020-10-30,2020,Tlate,2020,2007.0,2020.0,0.0,573.0,480.0,0.9962,0.0038
+W3153514194,Model Error Modelling using a Stochastic Embedding approach with Gaussian Mixture Models for FIR systems,10.1016/j.ifacol.2020.12.841,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,573.0,480.0,0.9892,0.0108
+W4313200731,Optimization Model for Data Learning from the Eigenvector of Bayesian Matrix,10.1016/j.procs.2022.11.147,2022-01-01,2022,Tlate,2022,2004.0,2022.0,0.0,480.0,480.0,0.9802,0.0198
+W4288391326,A Comprehensive Expectation Identification Framework for Multirate Time-Delayed Systems,10.1109/tii.2022.3194656,2023-05-01,2023,Tlate,2023,2004.0,2023.0,0.0,480.0,480.0,0.9981,0.0019
+W4389358138,EM Algorithm and Its Extensions,10.1007/978-981-99-3917-6_9,2023-12-06,2023,Tlate,2023,2004.0,2023.0,0.0,480.0,480.0,0.9512,0.0487999999999999
+W4401362344,"Adapting Gaussian Mixture Model Training to Embedded/Edge Devices: A Low I/O, Deadline-Aware and Energy Efficient Design",10.1145/3687251.3687252,2024-06-01,2024,Tlate,2024,2004.0,2024.0,0.0,480.0,480.0,0.9858,0.0141999999999999

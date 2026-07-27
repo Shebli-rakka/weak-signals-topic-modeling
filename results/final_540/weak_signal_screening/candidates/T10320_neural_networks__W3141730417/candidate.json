@@ -1,0 +1,48 @@
+{
+  "TA": "2007",
+  "candidate_id": "T10320_neural_networks__W3141730417",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 10
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 25,
+    "articles_integrated_after_creation": 11,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 7,
+      "Tfirst": 5
+    }
+  },
+  "date": "2007-04-01",
+  "doi": "10.1109/foci.2007.371498",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2007,
+    "TI": 2010.0,
+    "TT": 2010.0,
+    "final_global_topic_id": 953.0,
+    "global_topic_id_at_TI": 953.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Interval Type-1 Non-Singleton Type-2 TSK Fuzzy Logic Systems Using the Hybrid Training Method RLS-BP",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W3141730417",
+  "year": 2007
+}

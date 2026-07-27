@@ -1,0 +1,4 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W2727914966,T10320_neural_networks,Neural Networks,W2727914966,A Sliding Mode Strategy for Adaptive Learning in Adalines,10.1016/s1474-6670(17)58510-9,1996-06-01,1996,1996,d10_align0p5_mcs5,10,0.5,5,9,8,5,3,0.8888888888888888
+T10320_neural_networks__W2727914966,T10320_neural_networks,Neural Networks,W2727914966,A Sliding Mode Strategy for Adaptive Learning in Adalines,10.1016/s1474-6670(17)58510-9,1996-06-01,1996,1996,d20_align0p5_mcs5,20,0.5,5,9,9,6,3,1.0
+T10320_neural_networks__W2727914966,T10320_neural_networks,Neural Networks,W2727914966,A Sliding Mode Strategy for Adaptive Learning in Adalines,10.1016/s1474-6670(17)58510-9,1996-06-01,1996,1996,d20_align0p7_mcs5,20,0.7,5,9,8,5,3,0.8888888888888888

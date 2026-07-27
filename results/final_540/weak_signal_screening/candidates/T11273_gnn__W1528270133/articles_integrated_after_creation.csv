@@ -1,0 +1,53 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2542511892,False-Name-Proof Recommendations in Social Networks,10.5555/2936924.2936974,2016-05-09,2016,Tlate,2016,2011.0,2016.0,0.0,61.0,169.0,0.9977,0.0022999999999999
+W2607917149,Hybrid attacks on model-based social recommender systems,10.1016/j.physa.2017.04.048,2017-10-01,2017,Tlate,2017,2016.0,2017.0,0.0,166.0,169.0,0.9842,0.0158
+W2769052049,The Influence of Shilling Attacks with Different Attack Cycles,10.1109/iiai-aai.2017.208,2017-07-01,2017,Tlate,2017,2016.0,2017.0,0.0,166.0,169.0,0.9789,0.0211
+W2810606226,A Comparative Evaluation of Profile Injection Attacks,10.1007/978-981-13-0277-0_4,2018-06-29,2018,Tlate,2018,2016.0,2018.0,0.0,166.0,169.0,0.9861,0.0139
+W2891755057,Abnormal Item Detection Based on Time Window Merging for Recommender Systems,10.1109/trustcom/bigdatase.2018.00047,2018-08-01,2018,Tlate,2018,2016.0,2018.0,0.0,166.0,169.0,0.9844,0.0155999999999999
+W2997616502,Neural Network Detection of Shilling Attack Based on User Rating History and Latent Features,10.1109/mlbdbi48998.2019.00051,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,166.0,169.0,0.9537,0.0463
+W3010088852,Targeted Poisoning Attacks on Social Recommender Systems,10.1109/globecom38437.2019.9013539,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,166.0,169.0,0.9987,0.0012999999999999
+W3002392877,Data Poisoning Attacks on Graph Convolutional Matrix Completion,10.1007/978-3-030-38961-1_38,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9998,0.0001999999999999
+W3012794253,Influence Function based Data Poisoning Attacks to Top-N Recommender Systems,10.1145/3366423.3380072,2020-04-20,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9985,0.0014999999999999
+W3012798016,Practical Data Poisoning Attack against Next-Item Recommendation,10.1145/3366423.3379992,2020-04-20,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9855,0.0144999999999999
+W3020878875,Graph embedding-based approach for detecting group shilling attacks in collaborative recommender systems,10.1016/j.knosys.2020.105984,2020-07-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9973,0.0027
+W3030822388,SAShA: Semantic-Aware Shilling Attacks on Recommender Systems Exploiting Knowledge Graphs,10.1007/978-3-030-49461-2_18,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9973,0.0027
+W3034339445,Certifiable Robustness to Discrete Adversarial Perturbations for Factorization Machines,10.1145/3397271.3401087,2020-07-25,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9978,0.0021999999999999
+W3035298482,GCN-Based User Representation Learning for Unifying Robust Recommendation and Fraudster Detection,10.1145/3397271.3401165,2020-07-25,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9996,0.0003999999999999
+W3040265205,Adversarial Attacks on Content-Based Filtering Journal Recommender Systems,10.32604/cmc.2020.010739,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9977,0.0022999999999999
+W3084442666,Probabilistic Inference and Trustworthiness Evaluation of Associative Links toward Malicious Attack Detection for Online Recommendations,10.1109/tdsc.2020.3023114,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9991,0.0009
+W3085613544,Attacking Naive Bayes Journal Recommendation Systems,10.1007/978-981-15-8101-4_12,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9986,0.0013999999999999
+W3116410051,Robustness Analysis of Triangle Relations Attack in Social Recommender Systems,10.1109/cloud49709.2020.00084,2020-10-01,2020,Tlate,2020,2019.0,2020.0,0.0,324.0,169.0,0.9951,0.0049
+W3122230315,RMPD: Method for Enhancing the Robustness of Recommendations With Attack Environments,10.1109/access.2021.3054122,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,324.0,169.0,0.9975,0.0024999999999999
+W3171665710,Data Poisoning Attack against Recommender System Using Incomplete and Perturbed Data,10.1145/3447548.3467233,2021-08-14,2021,Tlate,2021,2019.0,2021.0,0.0,324.0,169.0,0.995,0.005
+W3182668916,Ready for emerging threats to recommender systems? A graph convolution-based generative shilling attack,10.1016/j.ins.2021.07.041,2021-11-01,2021,Tlate,2021,2019.0,2021.0,0.0,324.0,169.0,0.9896,0.0103999999999999
+W4205115804,Ada: Adversarial learning based data augmentation for malicious users detection,10.1016/j.asoc.2022.108414,2022-03-01,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9931,0.0069
+W4210527455,Semantic Shilling Attack against Heterogeneous Information Network Based Recommend Systems,10.1587/transinf.2021bcp0015,2022-02-01,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9959,0.0040999999999999
+W4221069742,A security detection approach based on autonomy-oriented user sensor in social recommendation network,10.1177/15501329221082415,2022-03-01,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9969,0.0030999999999999
+W4224942092,Poisoning Deep Learning Based Recommender Model in Federated Learning Scenarios,10.24963/ijcai.2022/306,2022-07-01,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9678,0.0322
+W4284670593,Adversarial Graph Perturbations for Recommendations at Scale,10.1145/3477495.3531763,2022-07-06,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9996,0.0003999999999999
+W4286750695,Knowledge-enhanced Black-box Attacks for Recommendations,10.1145/3534678.3539359,2022-08-14,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9944,0.0056
+W4296591822,Defending Substitution-Based Profile Pollution Attacks on Sequential Recommenders,10.1145/3523227.3546770,2022-09-13,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9965,0.0034999999999999
+W4310858775,Detecting Fake Co-visitation Injection Attack in Graph-based Recommendation Systems,10.1145/3569551.3569556,2022-12-20,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9989,0.0010999999999999
+W4319430176,Improving Resistance of Matrix Factorization Recommenders To Data Poisoning Attacks,10.1109/cyber-rci55324.2022.10032671,2022-04-25,2022,Tlate,2022,2019.0,2022.0,0.0,318.0,169.0,0.9759,0.0241
+W4306789986,Poisoning GNN-based Recommender Systems with Generative Surrogate-based Attacks,10.1145/3567420,2023-02-07,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9979,0.0020999999999999
+W4309857249,On the Vulnerability of Graph Learning-based Collaborative Filtering,10.1145/3572834,2023-03-23,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9998,0.0001999999999999
+W4321078739,KC-GCN: A Semi-Supervised Detection Model against Various Group Shilling Attacks in Recommender Systems,10.1155/2023/2854874,2023-02-16,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9981,0.0019
+W4367047346,Anti-FakeU: Defending Shilling Attacks on Graph Neural Network based Recommender Model,10.1145/3543507.3583289,2023-04-30,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9977,0.0022999999999999
+W4367591224,Robust Graph Embedding Recommendation Against Data Poisoning Attack,10.1007/978-981-99-2233-8_8,2023-01-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9999,9.9999999999989e-05
+W4368232818,Adversarial Attacks for Black-Box Recommender Systems via Copying Transferable Cross-Domain User Profiles,10.1109/tkde.2023.3272652,2023-12-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.999,0.001
+W4375950582,A novel classification‐based shilling attack detection approach for multi‐criteria recommender systems,10.1111/coin.12579,2023-05-08,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9848,0.0151999999999999
+W4376132596,Influence-Driven Data Poisoning for Robust Recommender Systems,10.1109/tpami.2023.3274759,2023-10-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9972,0.0028
+W4382317897,Revisiting Item Promotion in GNN-Based Collaborative Filtering: A Masked Targeted Topological Attack Perspective,10.1609/aaai.v37i12.26774,2023-06-26,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9868,0.0131999999999999
+W4384655830,Manipulating Federated Recommender Systems: Poisoning with Synthetic Users and Its Countermeasures,10.1145/3539618.3591722,2023-07-18,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9806,0.0193999999999999
+W4385285587,Planning Data Poisoning Attacks on Heterogeneous Recommender Systems in a Multiplayer Setting,10.1109/icde55515.2023.00193,2023-04-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9981,0.0019
+W4385567698,UA-FedRec: Untargeted Attack on Federated News Recommendation,10.1145/3580305.3599923,2023-08-04,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9874,0.0125999999999999
+W4385767996,Rewiring What-to-Watch-Next Recommendations to Reduce Radicalization Pathways (Extended Abstract),10.24963/ijcai.2023/715,2023-08-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9847,0.0152999999999999
+W4386214655,Revisiting Data Poisoning Attacks on Deep Learning Based Recommender Systems,10.1109/iscc58397.2023.10218302,2023-07-09,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9951,0.0049
+W4387846625,Single-User Injection for Invisible Shilling Attack against Recommender Systems,10.1145/3583780.3615062,2023-10-21,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9624,0.0375999999999999
+W4387846639,Targeted Shilling Attacks on GNN-based Recommender Systems,10.1145/3583780.3615073,2023-10-21,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9939,0.0060999999999999
+W4387969689,Enhancing Adversarial Robustness of Multi-modal Recommendation via Modality Balancing,10.1145/3581783.3612337,2023-10-26,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9983,0.0017
+W4389316615,A privacy preserving recommendation and fraud detection method based on graph convolution,10.3934/era.2023382,2023-01-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9936,0.0063999999999999
+W4391549718,Review-Incorporated Model-Agnostic Profile Injection Attacks on Recommender Systems,10.1109/icdm58522.2023.00195,2023-12-01,2023,Tlate,2023,2016.0,2023.0,0.0,169.0,169.0,0.9912,0.0088
+W4399358890,Detecting the Adversarially-Learned Injection Attacks via Knowledge Graphs,10.1016/j.is.2024.102419,2024-06-01,2024,Tlate,2024,2016.0,2024.0,0.0,169.0,169.0,0.9885,0.0114999999999999
+W4399489982,Stealthy attack on graph recommendation system,10.1016/j.eswa.2024.124476,2024-12-01,2024,Tlate,2024,2016.0,2024.0,0.0,169.0,169.0,0.9977,0.0022999999999999
+W4401863692,CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent,10.1145/3637528.3671837,2024-08-24,2024,Tlate,2024,2016.0,2024.0,0.0,169.0,169.0,0.9818,0.0181999999999999

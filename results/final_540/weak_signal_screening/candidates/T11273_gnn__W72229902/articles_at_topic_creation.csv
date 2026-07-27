@@ -1,0 +1,15 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W72229902,Event Recommendation in Event-Based Social Networks,10.1609/aaai.v28i1.9095,2014-06-21,2014,TOAfirst,2014,2022.0,2022.0,8.0,281.0,281.0,0.9972,0.0028
+W1508314812,A general graph-based model for recommendation in event-based social networks,10.1109/icde.2015.7113315,2015-04-01,2015,TOAfirst,2015,2022.0,2022.0,7.0,281.0,281.0,0.9979,0.0020999999999999
+W2520560107,Learn to Recommend Local Event Using Heterogeneous Social Networks,10.1007/978-3-319-45814-4_14,2016-01-01,2016,TOAfirst,2016,2022.0,2022.0,6.0,281.0,281.0,0.9927,0.0072999999999999
+W2793484810,Joint Modeling of Participant Influence and Latent Topics for Recommendation in Event-based Social Networks,10.1145/3183712,2018-03-13,2018,TOAfirst,2018,2022.0,2022.0,4.0,281.0,281.0,0.998,0.002
+W2793719351,Multi-role event organization in social networks,10.1016/j.ins.2018.03.017,2018-06-01,2018,TOAfirst,2018,2022.0,2022.0,4.0,281.0,281.0,0.9917,0.0082999999999999
+W2917997148,Evolving graph construction for successive recommendation in event-based social networks,10.1016/j.future.2019.02.036,2019-07-01,2019,TOAfirst,2019,2022.0,2022.0,3.0,281.0,281.0,0.9937,0.0062999999999999
+W3093182000,A personalized event–participant arrangement framework based on user interests in social network,10.1016/j.comnet.2020.107607,2020-12-01,2020,TOAfirst,2020,2022.0,2022.0,2.0,281.0,281.0,0.9916,0.0083999999999999
+W3097597014,A Graph Embedding Based Real-Time Social Event Matching Model for EBSNs Recommendation,10.1007/978-3-030-62005-9_4,2020-01-01,2020,TOAfirst,2020,2022.0,2022.0,2.0,281.0,281.0,0.9975,0.0024999999999999
+W4205671553,GSNESR: A Global Social Network Embedding Approach for Social Recommendation,10.1007/978-3-030-92185-9_18,2021-01-01,2021,TOAfirst,2021,2022.0,2022.0,1.0,281.0,281.0,0.9966,0.0033999999999999
+W4206423807,Neural Collaborative Autoencoder for Recommendation With Co-Occurrence Embedding,10.1109/access.2021.3133628,2021-01-01,2021,TOAfirst,2021,2022.0,2022.0,1.0,281.0,281.0,0.9432,0.0567999999999999
+W3217215940,A deep learning based trust- and tag-aware recommender system,10.1016/j.neucom.2021.11.064,2022-06-01,2022,Tfirst,2022,2022.0,2022.0,0.0,281.0,281.0,0.9655,0.0344999999999999
+W4206360241,Trust-Based Context-Aware Collaborative Filtering Using Denoising Autoencoder,10.1007/978-981-16-5640-8_4,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,281.0,281.0,0.9691,0.0309
+W4214558423,A reliable deep representation learning to improve trust-aware recommendation systems,10.1016/j.eswa.2022.116697,2022-07-01,2022,Tfirst,2022,2022.0,2022.0,0.0,281.0,281.0,0.9808,0.0191999999999999
+W4320057334,Event Recommendation Based on Heterogeneous Social Network Information and Time Information,10.1145/3573834.3574514,2022-11-25,2022,Tfirst,2022,2022.0,2022.0,0.0,281.0,281.0,0.9902,0.0098

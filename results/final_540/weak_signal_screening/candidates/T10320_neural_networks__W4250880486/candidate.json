@@ -1,0 +1,47 @@
+{
+  "TA": "1985",
+  "candidate_id": "T10320_neural_networks__W4250880486",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 132
+    },
+    "articles_at_topic_creation": 28,
+    "articles_in_same_final_topic": 140,
+    "articles_integrated_after_creation": 132,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 19
+    }
+  },
+  "date": "1985-01-01",
+  "doi": "10.1179/003962685791475297",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 1,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1985,
+    "TI": 1988.0,
+    "TT": 1988.0,
+    "final_global_topic_id": 420.0,
+    "global_topic_id_at_TI": 51.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A METHOD FOR OVERCOMING SOME PROBLEMS OF ILL-CONDITIONED MATRICES IN RIGOROUS RE-ADJUSTMENT OF TRAVERSE NETWORKS",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W4250880486",
+  "year": 1985
+}

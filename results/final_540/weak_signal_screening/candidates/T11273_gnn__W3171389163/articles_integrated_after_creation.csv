@@ -1,0 +1,14 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4321766351,Balanced neighbor exploration for semi-supervised node classification on imbalanced graph data,10.1016/j.ins.2023.02.064,2023-06-01,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9997,0.0002999999999999
+W4327652764,Anonymity can Help Minority: A Novel Synthetic Data Over-Sampling Strategy on Multi-label Graphs,10.1007/978-3-031-26390-3_2,2023-01-01,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9994,0.0006
+W4327652966,GraphMixup: Improving Class-Imbalanced Node Classification by Reinforcement Mixup and Self-supervised Context Prediction,10.1007/978-3-031-26412-2_32,2023-01-01,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9985,0.0014999999999999
+W4364361416,INS-GNN: Improving graph imbalance learning with self-supervision,10.1016/j.ins.2023.118935,2023-08-01,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9977,0.0022999999999999
+W4372185166,Topology Uncertainty Modeling For Imbalanced Node Classification on Graphs,10.1109/icassp49357.2023.10094813,2023-06-04,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9985,0.0014999999999999
+W4375857274,Oversampling-based node imbalance classification method in graph,10.1117/12.2678999,2023-05-08,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9848,0.0151999999999999
+W4382239870,GraphSR: A Data Augmentation Algorithm for Imbalanced Node Classification,10.1609/aaai.v37i4.25622,2023-06-26,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9934,0.0066
+W4385565364,GraphSHA: Synthesizing Harder Samples for Class-Imbalanced Node Classification,10.1145/3580305.3599374,2023-08-04,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9975,0.0024999999999999
+W4387967979,Where to Find Fascinating Inter-Graph Supervision: Imbalanced Graph Classification with Kernel Information Bottleneck,10.1145/3581783.3612039,2023-10-26,2023,Tlate,2023,2022.0,2023.0,0.0,276.0,276.0,0.9996,0.0003999999999999
+W4390619961,Graph Neural Network with curriculum learning for imbalanced node classification,10.1016/j.neucom.2023.127229,2024-03-01,2024,Tlate,2024,2022.0,2024.0,0.0,276.0,276.0,0.9989,0.0010999999999999
+W4395661421,GraphECC: Enhancing GraphSMOTE with enhanced complementary classifier,10.3233/jifs-239663,2024-04-26,2024,Tlate,2024,2022.0,2024.0,0.0,276.0,276.0,0.9957,0.0042999999999999
+W4399830437,REFUEL: rule extraction for imbalanced neural node classification,10.1007/s10994-024-06569-0,2024-06-19,2024,Tlate,2024,2022.0,2024.0,0.0,276.0,276.0,0.9991,0.0009
+W4400111341,Addressing imbalance in graph datasets: Introducing GATE-GNN with graph ensemble weight attention and transfer learning for enhanced node classification,10.1016/j.eswa.2024.124602,2024-12-01,2024,Tlate,2024,2022.0,2024.0,0.0,276.0,276.0,0.9999,9.9999999999989e-05

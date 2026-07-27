@@ -1,0 +1,49 @@
+{
+  "TA": "1995",
+  "candidate_id": "T10320_neural_networks__W2160845693",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAlate": 1,
+      "TODlate": 2,
+      "Tlate": 153
+    },
+    "articles_at_topic_creation": 15,
+    "articles_in_same_final_topic": 171,
+    "articles_integrated_after_creation": 156,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 11
+    }
+  },
+  "date": "1995-01-01",
+  "doi": "10.1109/61.368408",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 1,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1995,
+    "TI": 2002.0,
+    "TT": 2002.0,
+    "final_global_topic_id": 1176.0,
+    "global_topic_id_at_TI": 436.0,
+    "integration_delay_years": 7.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "The classification of power system disturbance waveforms using a neural network approach",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2160845693",
+  "year": 1995
+}

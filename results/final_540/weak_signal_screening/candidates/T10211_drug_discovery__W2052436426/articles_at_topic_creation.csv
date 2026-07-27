@@ -1,0 +1,25 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1971930007,Making sense of gene-expression data,10.1016/s0167-5699(99)01479-6,1999-01-01,1999,TOAfirst,1999,2008.0,2008.0,9.0,447.0,,0.9972,0.0028
+W2052436426,The dynamics of molecular networks: applications to therapeutic discovery,10.1016/s1359-6446(01)02096-7,2001-12-01,2001,TOAfirst,2001,2008.0,2008.0,7.0,447.0,523.0,0.9995,0.0004999999999999
+W2053259982,Mining functional relationships in feature subspaces from gene expression profiles and drug activity profiles,10.1016/s0014-5793(02)02515-2,2002-03-12,2002,TOAfirst,2002,2008.0,2008.0,6.0,447.0,,0.9999,9.9999999999989e-05
+W2092196588,'Omic' and hypothesis-driven research in the molecular pharmacology of cancer,10.1016/s1471-4892(02)00185-6,2002-08-01,2002,TOAfirst,2002,2008.0,2008.0,6.0,447.0,,0.9772,0.0228
+W1995487754,Linking pathway gene expressions to the growth inhibition response from the National Cancer Institute's anticancer screen and drug mechanism of action,10.1038/sj.tpj.6500331,2005-08-16,2005,TOAfirst,2005,2008.0,2008.0,3.0,447.0,,0.9996,0.0003999999999999
+W2123450563,Discovering drug mode of action using reverse-engineered gene networks,10.1109/iembs.2005.1615530,2005-01-01,2005,TOAfirst,2005,2008.0,2008.0,3.0,447.0,,0.9959,0.0040999999999999
+W2126531665,Using gene networks to drug target identification,10.1515/jib-2005-14,2005-12-01,2005,TOAfirst,2005,2008.0,2008.0,3.0,447.0,523.0,0.9989,0.0010999999999999
+W4239263736,COMPUTATIONAL STRATEGY FOR DISCOVERING DRUGGABLE GENE NETWORKS FROM GENOME-WIDE RNA EXPRESSION PROFILES,10.1142/9789812701626_0052,2005-12-01,2005,TOAfirst,2005,2008.0,2008.0,3.0,447.0,,0.9968,0.0031999999999999
+W4245585865,Faculty Opinions recommendation of Chemogenomic profiling on a genome-wide scale using reverse-engineered gene networks.,10.3410/f.1030968.364431,2006-02-14,2006,TOAfirst,2006,2008.0,2008.0,2.0,447.0,,0.9935,0.0064999999999999
+W2081898998,Achieving confidence in mechanism for drug discovery and development,10.1016/j.drudis.2007.10.001,2007-11-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,447.0,,0.9986,0.0013999999999999
+W2127745238,"Pathway analysis software as a tool for drug target selection, prioritization and validation of drug mechanism",10.1517/14728222.11.3.411,2007-02-14,2007,TOAfirst,2007,2008.0,2008.0,1.0,447.0,,0.9983,0.0017
+W2158920494,The protein network as a tool for finding novel drug targets,10.1007/978-3-7643-7567-6_8,2007-01-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,447.0,523.0,0.9991,0.0009
+W4206186696,Faculty Opinions recommendation of Drug-target network.,10.3410/f.1091464.545933,2007-10-14,2007,TOAfirst,2007,2008.0,2008.0,1.0,447.0,523.0,0.9892,0.0108
+W1486861540,Network models in drug discovery and regenerative medicine,10.1016/s1387-2656(08)00005-7,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,523.0,0.9988,0.0011999999999999
+W1966820551,RECONSTRUCTING THE CIRCUITS OF DISEASE:FROM MOLECULAR STATES TO PHYSIOLOGICAL STATES,10.11234/gi1990.21.231,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,,0.9732,0.0268
+W2018243063,Identification of Information Flow-Modulating Drug Targets: A Novel Bridging Paradigm for Drug Discovery,10.1038/clpt.2008.129,2008-07-09,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,523.0,0.9989,0.0010999999999999
+W2026812686,Exploiting Complexity and the Robustness of Network Architecture for Drug Discovery,10.1124/jpet.107.131276,2008-01-17,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,523.0,0.9974,0.0026
+W2042917321,UNRAVELING DYNAMIC ACTIVITIES OF AUTOCRINE PATHWAYS THAT CONTROL DRUG-RESPONSE TRANSCRIPTOME NETWORKS,10.1142/9789812836939_0024,2008-11-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,,0.9991,0.0009
+W2085534521,Bioinformatic Networks: Molecular Reticles for Pinpointing Pharmacological Target Selection,10.1038/clpt.2008.181,2008-11-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,523.0,0.9993,0.0007
+W2089013398,A global view of drug-therapy interactions,10.1186/1471-2210-8-5,2008-03-04,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,523.0,0.9984,0.0016
+W2104837345,In silico pathway analysis: the final frontier towards completely rational drug design,10.1517/17460441.3.8.867,2008-07-16,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,,0.9994,0.0006
+W2121953357,Drug-therapy networks and the prediction of novel drug targets,10.1186/jbiol81,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,523.0,0.9999,9.9999999999989e-05
+W2165240999,Finding multiple target optimal intervention in disease‐related molecular network,10.1038/msb.2008.60,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,,0.9994,0.0006
+W2479184073,RECONSTRUCTING THE CIRCUITS OF DISEASE: FROM MOLECULAR STATES TO PHYSIOLOGICAL STATES,10.1142/9781848163324_0022,2008-11-01,2008,Tfirst,2008,2008.0,2008.0,0.0,447.0,,0.9713,0.0286999999999999

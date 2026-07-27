@@ -1,0 +1,34 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2107815051,A pulse transmission neural network architecture that recognizes patterns and temporally integrates,10.1109/ijcnn.1991.155638,1991-01-01,1991,TOAfirst,1991,2003.0,2003.0,12.0,571.0,602.0,0.9084,0.0916
+W2036351625,Single Neuron Rational Model of Arithmetic and Logic Operations,10.1080/095400999116368,1999-03-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,571.0,602.0,0.9944,0.0056
+W2513878202,Reinforcement Learning Algorithm with Network Extension for Pulse Neural Network,10.1541/ieejeiss1987.121.10_1634,2001-01-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,571.0,602.0,0.9968,0.0031999999999999
+W2113692187,Reinforcement learning algorithm with network extension for pulse neural network,10.1109/icsmc.2000.884383,2002-11-08,2002,TOAfirst,2002,2003.0,2003.0,1.0,571.0,602.0,0.9982,0.0018
+W1529226579,Complex and emergent behavior from neural network pulse stream filters,10.1109/mwscas.1992.271157,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,571.0,602.0,0.9973,0.0027
+W2023953409,Hebbian Learning Rule Restraining Catastrophic Forgetting in Pulse Neural Network,10.1541/ieejeiss.123.1124,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,571.0,602.0,0.999,0.001
+W2124868003,The supervised learning rules of the pulsed neuron model-learning of the connection weights and the delay times,10.1109/iconip.1999.843953,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,571.0,602.0,0.9898,0.0101999999999999
+W2156416921,A pulse neural network learning algorithm for POMDP environment,10.1109/ijcnn.2002.1007764,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,571.0,602.0,0.9795,0.0204999999999999
+W2124588103,Logic operations based on single neuron rational model,10.1109/72.846745,2000-05-01,2000,TOAlate,2000,2003.0,2004.0,4.0,571.0,602.0,0.9994,0.0006
+W2160406595,Multi-mode single neuron arithmetics and logics,10.1109/pacrim.1999.799567,2003-01-20,2003,TODlate,2003,2003.0,2004.0,1.0,571.0,602.0,0.9994,0.0006
+W1487596174,An competitive learning pulsed neural network for temporal signals,10.1109/iconip.2002.1202191,2004-03-22,2004,Tlate,2004,2003.0,2004.0,0.0,571.0,602.0,0.9994,0.0006
+W1980267218,Encoding and decoding of analog signals with a population of neurons,10.1016/s0895-7177(04)90006-4,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,571.0,602.0,0.9995,0.0004999999999999
+W2029133718,Computation with biological neurons,10.1109/acc.2001.945552,2001-01-01,2001,TOAlate,2001,2003.0,2005.0,4.0,571.0,602.0,0.9975,0.0024999999999999
+W1491551822,Pulsed Para-neural Networks (PPNN) Based on MEXORs and Counters,10.1007/11427391_81,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,571.0,602.0,0.9987,0.0012999999999999
+W2009400256,The verification's criterion of learning algorithm,10.1109/isda.2005.93,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,571.0,602.0,0.9949,0.0050999999999999
+W2089023637,Hebbian learning rule restraining catastrophic forgetting in pulse neural network,10.1002/eej.10343,2005-03-07,2005,Tlate,2005,2003.0,2005.0,0.0,571.0,602.0,0.9995,0.0004999999999999
+W2804558687,A pulse neural network incorporating short term synaptic plasticity for engineering applications,10.5687/sss.2005.177,2005-05-05,2005,Tlate,2005,2003.0,2005.0,0.0,571.0,602.0,0.9976,0.0023999999999999
+W4238863430,A pulse neural network reinforcement learning algorithm for partially observable Markov decision processes,10.1002/scj.10645,2005-02-09,2005,Tlate,2005,2003.0,2005.0,0.0,571.0,602.0,0.9993,0.0007
+W2063575015,Applications of Pulsed Neural Network Incorporating Short Term Synaptic Plasticity to Autonomous Mobile Robots,10.1541/ieejeiss.127.1052,2007-01-01,2007,Tlate,2007,2005.0,2007.0,0.0,690.0,602.0,0.9953,0.0047
+W1540449994,A Back-Propagation Training Method for Multilayer Pulsed Neural Networks Using Principle of Duality,10.1007/978-3-642-03040-6_37,2009-01-01,2009,Tlate,2009,2005.0,2009.0,0.0,690.0,602.0,0.9964,0.0036
+W2085213027,POLYCHRONOUS WAVEFRONT COMPUTATIONS,10.1142/s0218127409023809,2009-05-01,2009,Tlate,2009,2005.0,2009.0,0.0,690.0,602.0,0.9966,0.0033999999999999
+W2666867114,1P1-B09 Generation of PWM Waveform for Servo Motor Using Pulse-Type Hardware Neural Networks Inspired by the Brain of Living Organism(Neurorobotics &amp; Cognitive Robotics),10.1299/jsmermd.2013._1p1-b09_1,2013-01-01,2013,Tlate,2013,2005.0,2013.0,0.0,690.0,602.0,0.9705,0.0294999999999999
+W1678863717,Pulse-domain signal parsing and neural computation,10.1109/isit.2015.7282670,2015-06-01,2015,Tlate,2015,2005.0,2015.0,0.0,690.0,602.0,0.9968,0.0031999999999999
+W2047401408,Circuit Elements and Connections Inspired by Neurons,10.1109/mcas.2014.2385558,2015-01-01,2015,Tlate,2015,2005.0,2015.0,0.0,690.0,602.0,0.9956,0.0043999999999999
+W2467538925,An Application of Reccurent Pulsed Neural Networks to Time-Series Processing of Autonomous Mobile Robot,10.1541/ieejeiss.136.1017,2016-01-01,2016,Tlate,2016,2005.0,2016.0,0.0,690.0,602.0,0.9964,0.0036
+W2503369481,Vector-Matrix Models of Pulse Neuron for Digital Signal Processing,10.1007/978-3-319-40663-3_74,2016-01-01,2016,Tlate,2016,2005.0,2016.0,0.0,690.0,602.0,0.998,0.002
+W2746865698,Pulse Neuron Learning Rules for Processing of Dynamical Variables Encoded by Pulse Trains,10.1007/978-3-319-66604-4_8,2017-08-29,2017,Tlate,2017,2005.0,2017.0,0.0,690.0,602.0,0.9983,0.0017
+W1602976508,Nonlinear dynamics based digital logic and circuits,10.3389/fncom.2015.00049,2015-05-15,2015,TODlate,2015,2005.0,2018.0,3.0,690.0,602.0,0.994,0.006
+W2895044013,Linear Filtering Based on a Pulsed Neuron Model with an Orthogonal Filter Bank,10.1007/978-3-030-01328-8_9,2018-10-05,2018,Tlate,2018,2005.0,2018.0,0.0,690.0,602.0,0.9968,0.0031999999999999
+W2768454505,Special issue on “Advances in human-like intelligence towards next-generation web”,10.1016/j.neucom.2017.10.065,2018-03-01,2018,TODlate,2018,2005.0,2019.0,1.0,690.0,602.0,0.9456,0.0544
+W2892997296,Novel systematic mathematical computation based on the spiking frequency gate (SFG): Innovative organization of spiking computer,10.1016/j.ins.2018.09.059,2019-02-01,2019,Tlate,2019,2005.0,2019.0,0.0,690.0,602.0,0.998,0.002
+W2897645050,Multi-Class and Multi-Label Classification Using Associative Pulsing Neural Networks,10.1109/ijcnn.2018.8489176,2018-07-01,2018,TODlate,2018,2005.0,2021.0,3.0,690.0,602.0,0.9986,0.0013999999999999
+W4205120291,Supervised Learning Algorithm Tempotron based on pulse Neural Network,10.1145/3474198.3478150,2021-05-21,2021,Tlate,2021,2005.0,2021.0,0.0,690.0,602.0,0.9961,0.0039

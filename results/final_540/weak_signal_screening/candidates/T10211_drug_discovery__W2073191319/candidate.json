@@ -1,0 +1,48 @@
+{
+  "TA": "2000",
+  "candidate_id": "T10211_drug_discovery__W2073191319",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 32
+    },
+    "articles_at_topic_creation": 7,
+    "articles_in_same_final_topic": 39,
+    "articles_integrated_after_creation": 33,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 6,
+      "Tfirst": 1
+    }
+  },
+  "date": "2000-01-01",
+  "doi": "10.1002/1097-461x(2001)81:2<135::aid-qua4>3.0.co;2-g",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2000,
+    "TI": 2006.0,
+    "TT": 2006.0,
+    "final_global_topic_id": 686.0,
+    "global_topic_id_at_TI": 686.0,
+    "integration_delay_years": 6.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Closed-form formulas for Kirchhoff index",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2073191319",
+  "year": 2000
+}

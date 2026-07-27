@@ -1,0 +1,88 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1517706787,Introducing Long Term Memory in an ANN based Multilevel Darwinist Brain,10.1007/3-540-44868-3_75,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,328.0,1189.0,0.9706,0.0293999999999999
+W61757119,Biologically Plausible Speech Recognition with LSTM Neural Nets,10.1007/978-3-540-27835-1_10,2004-01-01,2004,Tlate,2004,2002.0,2004.0,0.0,328.0,1189.0,0.9956,0.0043999999999999
+W1579050158,A Novel Connectionist Network for Solving Long Time-Lag Prediction Tasks,10.1007/978-3-642-10439-8_56,2009-01-01,2009,Tlate,2009,2002.0,2009.0,0.0,328.0,1189.0,0.9954,0.0046
+W2121805217,Spatio–Temporal Memories for Machine Learning: A Long-Term Memory Organization,10.1109/tnn.2009.2012854,2009-05-01,2009,Tlate,2009,2002.0,2009.0,0.0,328.0,1189.0,0.9953,0.0047
+W2406038071,Feature frame stacking in RNN-based tandem ASR systems - learned vs. predefined context,10.21437/interspeech.2011-94,2011-08-27,2011,Tlate,2011,2002.0,2011.0,0.0,328.0,1189.0,0.9318,0.0682
+W2099052794,A generalized LSTM-like training algorithm for second-order recurrent neural networks,10.1016/j.neunet.2011.07.003,2012-01-01,2012,Tlate,2012,2002.0,2012.0,0.0,328.0,1189.0,0.9996,0.0003999999999999
+W2122340689,Neural Network Structure for Spatio-Temporal Long-Term Memory,10.1109/tnnls.2012.2191419,2012-06-01,2012,Tlate,2012,2002.0,2012.0,0.0,328.0,1189.0,0.9764,0.0235999999999999
+W292810525,Investigating Long Short-Term Memory Networks for Various Pattern Recognition Problems,10.1007/978-3-319-08979-9_37,2014-01-01,2014,Tlate,2014,2002.0,2014.0,0.0,328.0,1189.0,0.9996,0.0003999999999999
+W1609589712,An analysis of Dynamic Cortex Memory networks,10.1109/ijcnn.2015.7280753,2015-07-01,2015,Tlate,2015,2002.0,2015.0,0.0,328.0,1189.0,0.9985,0.0014999999999999
+W2288502450,Deep bi-directional recurrent networks over spectral windows,10.1109/asru.2015.7404777,2015-12-01,2015,Tlate,2015,2002.0,2015.0,0.0,328.0,1189.0,0.9969,0.0030999999999999
+W2547418827,Phased LSTM: Accelerating Recurrent Network Training for Long or Event-based Sequences,10.5167/uzh-149394,2016-12-05,2016,Tlate,2016,2002.0,2016.0,0.0,328.0,1189.0,0.9942,0.0058
+W2548924894,Comparison of Various Neural Network Language Models in Speech Recognition,10.1109/icisce.2016.195,2016-07-01,2016,Tlate,2016,2002.0,2016.0,0.0,328.0,1189.0,0.9927,0.0072999999999999
+W2584624128,Simplified gating in long short-term memory (LSTM) recurrent neural networks,10.1109/mwscas.2017.8053244,2017-08-01,2017,Tlate,2017,2002.0,2017.0,0.0,328.0,1189.0,0.9992,0.0008
+W2618360053,LSTM Recurrent Neural Networks for Short Text and Sentiment Classification,10.1007/978-3-319-59060-8_50,2017-01-01,2017,Tlate,2017,2002.0,2017.0,0.0,328.0,1189.0,0.9963,0.0037
+W2733061004,Neural networks based online learning,10.1109/siu.2017.7960218,2017-05-01,2017,Tlate,2017,2002.0,2017.0,0.0,328.0,1189.0,0.9971,0.0029
+W2735244900,Long short-term memory based on a reward/punishment strategy for recurrent neural networks,10.1109/yac.2017.7967428,2017-05-01,2017,Tlate,2017,2002.0,2017.0,0.0,328.0,1189.0,0.9953,0.0047
+W2767938701,Chemical substance classification using long short-term memory recurrent neural network,10.1109/icct.2017.8359978,2017-10-01,2017,Tlate,2017,2002.0,2017.0,0.0,328.0,1189.0,0.9942,0.0058
+W2767186681,Online Training of LSTM Networks in Distributed Systems for Variable Length Data Sequences,10.1109/tnnls.2017.2770179,2018-10-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9985,0.0014999999999999
+W2777635022,A New Delay Connection for Long Short-Term Memory Networks,10.1142/s0129065717500617,2018-06-24,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9981,0.0019
+W2832586745,Sentiment Analysis in the Light of LSTM Recurrent Neural Networks,10.4018/ijse.2018010103,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.999,0.001
+W2859696895,A highly efficient recurrent neural network architecture for data regression,10.1109/siu.2018.8404708,2018-05-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9999,9.9999999999989e-05
+W2863476589,Recurrent neural networks based online learning algorithms for distributed systems,10.1109/siu.2018.8404806,2018-05-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9994,0.0006
+W2884132739,Modeling Intra-label Dynamics and Analyzing the Role of Blank in Connectionist Temporal Classification,10.22067/cke.v1i2.69769,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9982,0.0018
+W2884688169,Long-Short Term Memory Networks for Modelling Embodied Mathematical Cognition in Robots,10.1109/ijcnn.2018.8489140,2018-07-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9462,0.0537999999999999
+W2889351375,Non-linear system modeling using LSTM neural networks,10.1016/j.ifacol.2018.07.326,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9991,0.0009
+W2891423184,Multimedia Data Modelling Using Multidimensional Recurrent Neural Networks,10.3390/sym10090370,2018-09-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9991,0.0009
+W2897593193,Using Accuracy Measure for Improving the Training of LSTM with Metaheuristic Algorithms,10.1016/j.procs.2018.10.307,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9984,0.0016
+W2898065209,Pixel-Based LSTM Generative Model,10.1007/978-3-030-03302-6_18,2018-10-18,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9913,0.0087
+W2911003535,Improving the Performance of Unitary Recurrent Neural Networks and Their Application in Real-life Tasks,10.1145/3274005.3274027,2018-09-13,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9963,0.0037
+W2945261973,Long Short-Term Memory in Recognizing Behavior Sequences on Humanoid Robot,10.1109/scis-isis.2018.00142,2018-12-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9935,0.0064999999999999
+W2963580443,Learning to Compose Task-Specific Tree Structures,10.1609/aaai.v32i1.11975,2018-04-27,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9911,0.0089
+W2963929227,Advanced LSTM: A Study About Better Time Dependency Modeling in Emotion Recognition,10.1109/icassp.2018.8461750,2018-04-01,2018,Tlate,2018,2002.0,2018.0,0.0,328.0,1189.0,0.9885,0.0114999999999999
+W2901272733,Perceptual Generalization and Context in a Network Memory Inspired Long-Term Memory for Artificial Cognition,10.1142/s0129065718500533,2019-07-29,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9699,0.0301
+W2901663942,Learning to Skip Ineffectual Recurrent Computations in LSTMs,10.23919/date.2019.8714765,2019-03-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9977,0.0022999999999999
+W2946610455,E-LSTM,10.1145/3316781.3317813,2019-06-02,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9976,0.0023999999999999
+W2952756537,Recurrent Neural Network for Classifying of Hpc Applications,10.23919/springsim.2019.8732923,2019-04-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9887,0.0112999999999999
+W2955468701,Overview of Long Short-Term Memory Neural Networks,10.1007/978-3-030-14524-8_11,2019-04-09,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9998,0.0001999999999999
+W2963660156,Bidirectional Quaternion Long Short-term Memory Recurrent Neural Networks for Speech Recognition,10.1109/icassp.2019.8683583,2019-05-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9991,0.0009
+W2973122905,LSTM Networks Can Perform Dynamic Counting,10.18653/v1/w19-3905,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9965,0.0034999999999999
+W2977242774,Response Characterization for Auditing Cell Dynamics in Long Short-term Memory Networks,10.1109/ijcnn.2019.8851954,2019-07-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9993,0.0007
+W2982408358,Performance of Three Slim Variants of The Long Short-Term Memory (LSTM) Layer,10.1109/mwscas.2019.8885035,2019-08-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9984,0.0016
+W2993636391,Evaluation on Neural Network Models for Video-Based Stress Recognition,10.1007/978-3-030-36802-9_47,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9936,0.0063999999999999
+W2999629819,A Comparison of Quantized Convolutional and LSTM Recurrent Neural Network Models Using MNIST,10.1109/icecta48151.2019.8959793,2019-11-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9993,0.0007
+W3015238143,Long Short-Term Memory with Smooth Adaptation,10.1109/ropec48299.2019.9057098,2019-11-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9958,0.0041999999999999
+W3080549171,Slim LSTMs: parameter-reductions within gating signals,10.1109/mwscas.2019.8885213,2019-08-01,2019,Tlate,2019,2002.0,2019.0,0.0,328.0,1189.0,0.9997,0.0002999999999999
+W2885195348,Fundamentals of Recurrent Neural Network (RNN) and Long Short-Term Memory (LSTM) network,10.1016/j.physd.2019.132306,2020-03-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9997,0.0002999999999999
+W2972397192,Energy-Efficient LSTM Networks for Online Learning,10.1109/tnnls.2019.2935796,2020-08-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9995,0.0004999999999999
+W2997953959,Bivariate Beta-LSTM,10.1609/aaai.v34i04.6039,2020-04-03,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9904,0.0096
+W3012499179,An efficient Long Short-Term Memory model based on Laplacian Eigenmap in artificial neural networks,10.1016/j.asoc.2020.106218,2020-06-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9997,0.0002999999999999
+W3016750620,Efficient online learning with improved LSTM neural networks,10.1016/j.dsp.2020.102742,2020-07-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9992,0.0008
+W3022336006,Investigating Relational Recurrent Neural Networks with Variable Length Memory Pointer,10.1007/978-3-030-47358-7_3,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9949,0.0050999999999999
+W3024761859,A review on the long short-term memory model,10.1007/s10462-020-09838-1,2020-05-13,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9981,0.0019
+W3088709138,Long Short Term Memory (LSTM) based Deep Learning for Sentiment Analysis of English and Spanish Data,10.1109/compe49325.2020.9200054,2020-07-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9195,0.0805
+W3092179990,LSTM Classification under Changes in Sequences Order,10.1007/978-3-030-60884-2_1,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9996,0.0003999999999999
+W3097585490,The LSTM Neural Network Based on Memristor,10.1088/1742-6596/1634/1/012017,2020-09-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9981,0.0019
+W3105234369,Latent Tree Learning with Ordered Neurons: What Parses Does It Produce?,10.18653/v1/2020.blackboxnlp-1.11,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,328.0,1189.0,0.9801,0.0199
+W3133511849,Deep Learning for Subtyping and Prediction of Diseases: Long-Short Term Memory,10.5772/intechopen.96180,2021-07-14,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9648,0.0352
+W3171045404,Bidirectional Octonion Long-Short Term Memory Recurrent Neural Networks for Speech Recognition,10.1007/978-3-030-77246-8_6,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9865,0.0134999999999999
+W3189371322,Two-Stage Genetic Algorithm for Designing Long Short Term Memory (LSTM) Ensembles,10.1109/cec45853.2021.9504788,2021-06-28,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.999,0.001
+W3199372973,Initializing LSTM internal states via manifold learning,10.1063/5.0055371,2021-09-01,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9919,0.0080999999999999
+W3200447851,Memory augmented convolutional neural network and its application in bioimages,10.1016/j.neucom.2021.09.012,2021-11-01,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9966,0.0033999999999999
+W3212959316,Using Luong and Bahdanau Attention Mechanism on the Long Short-Term Memory Networks,10.1201/9781003156123-1,2021-11-17,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9801,0.0199
+W3213280554,Improving Classification Performance of Deep Learning Models Using Bio-Inspired Computing,10.1145/3474124.3474174,2021-08-05,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9831,0.0169
+W4211243791,Enhancing LSTM for sequential image classification by modifying data aggregation,10.1109/icecet52533.2021.9698795,2021-12-09,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9994,0.0006
+W4394476503,Additional file 1 of A stack LSTM structure for decoding continuous force from local field potential signal of primary motor cortex (M1),10.6084/m9.figshare.13632759,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,328.0,1189.0,0.9674,0.0325999999999999
+W3211214165,Knowledge extraction from the learning of sequences in a long short term memory (LSTM) architecture,10.1016/j.knosys.2021.107657,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.996,0.004
+W4213103469,Evolving Long Short-Term Memory Network-Based Text Classification,10.1155/2022/4725639,2022-02-21,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9588,0.0412
+W4226102466,An Interpretation of Long Short-Term Memory Recurrent Neural Network for Approximating Roots of Polynomials,10.1109/access.2022.3157306,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9843,0.0157
+W4285503423,A Performance Review of Recurrent Neural Networks Long Short-Term Memory (LSTM),10.1109/incet54531.2022.9824567,2022-05-27,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9991,0.0009
+W4286306144,Realization of Long Short-Term Memory Networks on Quantum Circuits,10.23919/ascc56756.2022.9828335,2022-05-04,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9936,0.0063999999999999
+W4301373591,Large Margin Training for Long Short-Term Memory Neural Networks in Neural Language Modeling,10.1109/prai55851.2022.9904150,2022-08-19,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9952,0.0048
+W4311445067,Long Short-Term Memory with Slower Information Decay,10.52591/2021072418,2022-12-14,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9856,0.0143999999999999
+W4312628618,LiteLSTM Architecture for Deep Recurrent Neural Networks,10.1109/iscas48785.2022.9937585,2022-05-28,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9912,0.0088
+W4313016919,E-LSTM: An extension to the LSTM architecture for incorporating long lag dependencies,10.1109/ijcnn55064.2022.9892810,2022-07-18,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9988,0.0011999999999999
+W4324269592,Overview of Incorporating Nonlinear Functions into Recurrent Neural Network Models,10.1007/978-981-19-6406-0_9,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9984,0.0016
+W4389276511,Using Neural Networks to Model Complex Mathematical Functions,10.58496/mjbd/2022/007,2022-12-02,2022,Tlate,2022,2002.0,2022.0,0.0,328.0,1189.0,0.9757,0.0242999999999999
+W4366149782,Job Recommendation Based on Recurrent Neural Network Approach,10.1016/j.procs.2023.03.145,2023-01-01,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.9822,0.0178
+W4388193058,Memristive Complex Functions for Design of Deep Neural Network,10.1109/dcna59899.2023.10290538,2023-09-18,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.9977,0.0022999999999999
+W4389471969,Algebraic reconfiguration of LSTM network for automated video data stream analytics using applied machine learning,10.1051/e3sconf/202345809023,2023-01-01,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.998,0.002
+W4389893284,A Deep Understanding of Long Short-Term Memory for Solving Vanishing Error Problem,10.4018/978-1-6684-8531-6.ch004,2023-12-18,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.9986,0.0013999999999999
+W4390098972,Channel Impulse Response Peak Clustering Using Neural Networks,10.1109/commnet60167.2023.10365265,2023-12-11,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.9888,0.0111999999999999
+W4390187943,Enhancing Convolutional Neural Network Architectures with Long Short-Term Memory for Improved Image Classification,10.1109/atigb59969.2023.10364368,2023-11-10,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.9615,0.0384999999999999
+W4391129276,A Novel Approach to Learning Motivation Classification: Fusion of LSTM and Neural Ordinary Differential Equations,10.1109/icdsca59871.2023.10393741,2023-10-27,2023,Tlate,2023,2002.0,2023.0,0.0,328.0,1189.0,0.9315,0.0685
+W4391468690,Inductive Conformal Prediction Enhanced LSTM-SNN Network: Applications to Birds and UAVs Recognition,10.1109/lgrs.2024.3361481,2024-01-01,2024,Tlate,2024,2002.0,2024.0,0.0,328.0,1189.0,0.9716,0.0283999999999999
+W4394779442,Enhancing continuous time series modelling with a latent ODE-LSTM approach,10.1016/j.amc.2024.128727,2024-08-01,2024,Tlate,2024,2002.0,2024.0,0.0,328.0,1189.0,0.9984,0.0016
+W4398174014,RNN-LSTM: From applications to modeling techniques and beyond—Systematic review,10.1016/j.jksuci.2024.102068,2024-06-01,2024,Tlate,2024,2002.0,2024.0,0.0,328.0,1189.0,0.996,0.004
+W4400425480,"Improving the classification of a nanocomposite using nanoparticles based on a meta-analysis study, recurrent neural network and recurrent neural network Monte-Carlo algorithms",10.1080/20550324.2024.2367181,2024-07-08,2024,Tlate,2024,2002.0,2024.0,0.0,328.0,1189.0,0.9245,0.0755

@@ -1,0 +1,12 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2135478427,Prediction of protein solvent accessibility using support vector machines,10.1002/prot.10176,2002-06-25,2002,TOAfirst,2002,2005.0,2005.0,3.0,381.0,1349.0,0.9977,0.0022999999999999
+W2161628345,NETASA: neural network based prediction of solvent accessibility,10.1093/bioinformatics/18.6.819,2002-06-01,2002,TOAfirst,2002,2005.0,2005.0,3.0,381.0,1349.0,0.9945,0.0054999999999999
+W1965927885,Design and training of a neural network for predicting the solvent accessibility of proteins,10.1002/jcc.10298,2003-06-17,2003,TOAfirst,2003,2005.0,2005.0,2.0,381.0,1349.0,0.9983,0.0017
+W2111705855,Real value prediction of solvent accessibility from amino acid sequence,10.1002/prot.10328,2003-02-06,2003,TOAfirst,2003,2005.0,2005.0,2.0,381.0,1349.0,0.9992,0.0008
+W2123957843,Prediction of protein relative solvent accessibility with support vector machines and long‐range interaction 3D local descriptor,10.1002/prot.10602,2003-12-12,2003,TOAfirst,2003,2005.0,2005.0,2.0,381.0,1349.0,0.9999,9.9999999999989e-05
+W2099886875,Accurate prediction of solvent accessibility using neural networks–based regression,10.1002/prot.20176,2004-05-20,2004,TOAfirst,2004,2005.0,2005.0,1.0,381.0,1349.0,0.9986,0.0013999999999999
+W1525442921,Two-stage support vector machines to protein relative solvent accessibility prediction,10.1109/cibcb.2004.1393934,2005-03-21,2005,Tfirst,2005,2005.0,2005.0,0.0,381.0,1349.0,0.9999,9.9999999999989e-05
+W1976521702,Linear Regression Models for Solvent Accessibility Prediction in Proteins,10.1089/cmb.2005.12.355,2005-04-01,2005,Tfirst,2005,2005.0,2005.0,0.0,381.0,1349.0,0.9987,0.0012999999999999
+W2071989882,Prediction of protein relative solvent accessibility with a two‐stage SVM approach,10.1002/prot.20404,2005-02-04,2005,Tfirst,2005,2005.0,2005.0,0.0,381.0,1349.0,0.9997,0.0002999999999999
+W2128941049,Prediction of protein solvent accessibility using fuzzy k-nearest neighbor method,10.1093/bioinformatics/bti423,2005-04-06,2005,Tfirst,2005,2005.0,2005.0,0.0,381.0,1349.0,0.9919,0.0080999999999999
+W2161005920,Real value prediction of solvent accessibility in proteins using multiple sequence alignment and secondary structure,10.1002/prot.20630,2005-08-16,2005,Tfirst,2005,2005.0,2005.0,0.0,381.0,1349.0,0.999,0.001

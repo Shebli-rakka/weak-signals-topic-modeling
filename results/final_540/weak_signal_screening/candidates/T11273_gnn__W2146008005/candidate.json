@@ -1,0 +1,47 @@
+{
+  "TA": "2006",
+  "candidate_id": "T11273_gnn__W2146008005",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 88
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 99,
+    "articles_integrated_after_creation": 88,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 7,
+      "Tfirst": 4
+    }
+  },
+  "date": "2006-08-20",
+  "doi": "10.1145/1150402.1150479",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2006,
+    "TI": 2012.0,
+    "TT": 2012.0,
+    "final_global_topic_id": 39.0,
+    "global_topic_id_at_TI": 39.0,
+    "integration_delay_years": 6.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Sampling from large graphs",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2146008005",
+  "year": 2006
+}

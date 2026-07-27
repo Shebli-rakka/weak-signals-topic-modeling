@@ -1,0 +1,45 @@
+{
+  "TA": "1984",
+  "candidate_id": "T10211_drug_discovery__W2612500909",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 5
+    }
+  },
+  "date": "1984-10-01",
+  "doi": "10.1016/0143-6236(84)90009-7",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 6,
+  "n_supporting_settings": 10,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 1984,
+    "TI": 1996.0,
+    "TT": 1996.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 380.0,
+    "integration_delay_years": 12.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Library automation at the polytechnic of the South Bank",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2612500909",
+  "year": 1984
+}

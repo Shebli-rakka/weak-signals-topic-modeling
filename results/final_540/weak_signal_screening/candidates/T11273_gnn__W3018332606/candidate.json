@@ -1,0 +1,48 @@
+{
+  "TA": "2020",
+  "candidate_id": "T11273_gnn__W3018332606",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAlate": 3,
+      "Tlate": 3
+    },
+    "articles_at_topic_creation": 16,
+    "articles_in_same_final_topic": 22,
+    "articles_integrated_after_creation": 6,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 6
+    }
+  },
+  "date": "2020-03-01",
+  "doi": "10.1109/iccmc48092.2020.iccmc-00022",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2020,
+    "TI": 2022.0,
+    "TT": 2022.0,
+    "final_global_topic_id": 294.0,
+    "global_topic_id_at_TI": 294.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Tourism Recommendation System based on Knowledge Graph Feature Learning",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W3018332606",
+  "year": 2020
+}

@@ -1,0 +1,16 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2003513300,Restricted relativizations of probabilistic polynomial time,10.1016/0304-3975(92)90333-b,1992-02-01,1992,TOAfirst,1992,2010.0,2010.0,18.0,17.0,55.0,0.9977,0.0022999999999999
+W2117831564,SimRank,10.1145/775047.775126,2002-07-23,2002,TOAfirst,2002,2010.0,2010.0,8.0,17.0,17.0,0.9997,0.0002999999999999
+W1684476672,A Scalable Randomized Method to Compute Link-Based Similarity Rank on the Web Graph,10.1007/978-3-540-30192-9_55,2004-01-01,2004,TOAfirst,2004,2010.0,2010.0,6.0,17.0,17.0,0.9965,0.0034999999999999
+W1537649192,Calculating Similarity Efficiently in a Small World,10.1007/978-3-642-03348-3_19,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,17.0,17.0,0.9964,0.0036
+W1594224465,Exploiting the Block Structure of Link Graph for Efficient Similarity Computation,10.1007/978-3-642-01307-2_36,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,17.0,17.0,0.9998,0.0001999999999999
+W2085541091,BinRank: Scaling Dynamic Authority-Based Search Using Materialized SubGraphs,10.1109/icde.2009.94,2009-03-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,17.0,17.0,0.997,0.003
+W2107386580,Efficient Algorithm for Computing Link-Based Similarity in Real World Networks,10.1109/icdm.2009.136,2009-12-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,17.0,17.0,0.9991,0.0009
+W2152407760,P-Rank,10.1145/1645953.1646025,2009-11-02,2009,TOAfirst,2009,2010.0,2010.0,1.0,17.0,17.0,0.9998,0.0001999999999999
+W1564491517,Taming Computational Complexity: Efficient and Parallel SimRank Optimizations on Undirected Graphs,10.1007/978-3-642-14246-8_29,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.9966,0.0033999999999999
+W1996584335,Enhancing link-based similarity through the use of non-numerical labels and prior information,10.1145/1830252.1830256,2010-07-24,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.9962,0.0038
+W1999987211,Local Methods for Estimating SimRank Score,10.1109/apweb.2010.47,2010-04-01,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.9936,0.0063999999999999
+W2070109133,A Space and Time Efficient Algorithm for SimRank Computation,10.1109/apweb.2010.42,2010-04-01,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.9987,0.0012999999999999
+W2073699560,A space and time efficient algorithm for SimRank computation,10.1007/s11280-010-0100-6,2010-12-07,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.9994,0.0006
+W2083257370,Parallel SimRank computation on large graphs with iterative aggregation,10.1145/1835804.1835874,2010-07-25,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.9825,0.0174999999999999
+W2159732209,Fast computation of SimRank for static and dynamic information networks,10.1145/1739041.1739098,2010-03-22,2010,Tfirst,2010,2010.0,2010.0,0.0,17.0,17.0,0.998,0.002

@@ -1,0 +1,45 @@
+{
+  "TA": "1989",
+  "candidate_id": "T11273_gnn__W1992552645",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 2
+    }
+  },
+  "date": "1989-01-01",
+  "doi": "10.1016/0167-8191(89)90124-5",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 20,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1989,
+    "TI": 1991.0,
+    "TT": 1991.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 0.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Computations in massively parallel networks based on the Boltzmann machine: A review",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W1992552645",
+  "year": 1989
+}

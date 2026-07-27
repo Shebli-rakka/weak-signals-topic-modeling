@@ -1,0 +1,48 @@
+{
+  "TA": "1997",
+  "candidate_id": "T10320_neural_networks__W1552157713",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 5
+    },
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 12,
+    "articles_integrated_after_creation": 6,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 1
+    }
+  },
+  "date": "1997-07-01",
+  "doi": "10.23919/ecc.1997.7082483",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p7_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p7_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1997,
+    "TI": 2007.0,
+    "TT": 2007.0,
+    "final_global_topic_id": 1737.0,
+    "global_topic_id_at_TI": 1737.0,
+    "integration_delay_years": 10.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Symbolic computation of fisher information matrices",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W1552157713",
+  "year": 1997
+}

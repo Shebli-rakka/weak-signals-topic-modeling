@@ -1,0 +1,47 @@
+{
+  "TA": "2018",
+  "candidate_id": "T11273_gnn__W2891563063",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 7
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 17,
+    "articles_integrated_after_creation": 7,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 6,
+      "Tfirst": 5
+    }
+  },
+  "date": "2018-01-01",
+  "doi": "10.1007/978-981-13-2206-8_19",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 6,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2018,
+    "TI": 2021.0,
+    "TT": 2021.0,
+    "final_global_topic_id": 207.0,
+    "global_topic_id_at_TI": 435.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Travel Attractions Recommendation with Travel Spatial-Temporal Knowledge Graphs",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2891563063",
+  "year": 2018
+}

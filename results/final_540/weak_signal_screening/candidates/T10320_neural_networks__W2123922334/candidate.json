@@ -1,0 +1,47 @@
+{
+  "TA": "2005",
+  "candidate_id": "T10320_neural_networks__W2123922334",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 8
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 20,
+    "articles_integrated_after_creation": 8,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 2
+    }
+  },
+  "date": "2005-07-28",
+  "doi": "10.1109/fuzzy.2005.1452497",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2005,
+    "TI": 2009.0,
+    "TT": 2009.0,
+    "final_global_topic_id": 863.0,
+    "global_topic_id_at_TI": 863.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A Study on the Real-Time Modeling Capabilities of the IDS Method",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2123922334",
+  "year": 2005
+}

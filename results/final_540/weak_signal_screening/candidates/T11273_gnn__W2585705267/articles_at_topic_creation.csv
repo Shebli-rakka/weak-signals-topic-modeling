@@ -1,0 +1,13 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2147713365,Hierarchical Graph Embedding for Efficient Query Processing in Very Large Traffic Networks,10.1007/978-3-540-69497-7_12,2008-08-12,2008,TOAfirst,2008,2019.0,2019.0,11.0,156.0,156.0,0.9893,0.0107
+W4255395372,Nearest neighbor search in metric spaces through Content-Addressable Networks,10.1016/j.ipm.2007.03.002,2008-01-01,2008,TOAfirst,2008,2019.0,2019.0,11.0,156.0,156.0,0.9722,0.0278
+W2098636939,Fast and accurate estimation of shortest paths in large graphs,10.1145/1871437.1871503,2010-10-26,2010,TOAfirst,2010,2019.0,2019.0,9.0,156.0,156.0,0.9975,0.0024999999999999
+W2008570937,Approximate Shortest Distance Computing: A Query-Dependent Local Landmark Scheme,10.1109/icde.2012.53,2012-04-01,2012,TOAfirst,2012,2019.0,2019.0,7.0,156.0,156.0,0.9937,0.0062999999999999
+W2023015232,Approximate Shortest Distance Computing: A Query-Dependent Local Landmark Scheme,10.1109/tkde.2012.253,2014-01-01,2014,TOAfirst,2014,2019.0,2019.0,5.0,156.0,156.0,0.9969,0.0030999999999999
+W2054104589,Estimating pairwise distances in large graphs,10.1109/bigdata.2014.7004250,2014-10-01,2014,TOAfirst,2014,2019.0,2019.0,5.0,156.0,156.0,0.9979,0.0020999999999999
+W2188992825,Shortest Path Computing Using Sketch Structure,10.17148/ijarcce.2015.44126,2015-04-30,2015,TOAfirst,2015,2019.0,2019.0,4.0,156.0,156.0,0.9953,0.0047
+W2538876901,Fully Dynamic Shortest-Path Distance Query Acceleration on Massive Networks,10.1145/2983323.2983731,2016-10-24,2016,TOAfirst,2016,2019.0,2019.0,3.0,156.0,156.0,0.9943,0.0057
+W2585393622,Three-hop distance estimation in social graphs,10.1109/bigdata.2016.7840706,2016-12-01,2016,TOAfirst,2016,2019.0,2019.0,3.0,156.0,156.0,0.9911,0.0089
+W2585705267,Fast reachability query computation on big attributed graphs,10.1109/bigdata.2016.7840997,2016-12-01,2016,TOAfirst,2016,2019.0,2019.0,3.0,156.0,303.0,0.9912,0.0088
+W2904262191,More Accurate Estimation of Shortest Paths in Social Networks,10.1109/dcabes.2018.00087,2018-10-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,156.0,156.0,0.9985,0.0014999999999999
+W2963377033,Distributed Landmark Selection for Lower Bound Estimation of Distances in Large Graphs,10.1007/978-3-030-26072-9_16,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,156.0,156.0,0.999,0.001

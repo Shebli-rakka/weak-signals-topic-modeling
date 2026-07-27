@@ -1,0 +1,47 @@
+{
+  "TA": "2009",
+  "candidate_id": "T10320_neural_networks__W2160565393",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 8
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 20,
+    "articles_integrated_after_creation": 8,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 2
+    }
+  },
+  "date": "2009-01-01",
+  "doi": "10.1016/j.eswa.2007.10.029",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 3,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2009,
+    "TI": 2017.0,
+    "TT": 2017.0,
+    "final_global_topic_id": 1177.0,
+    "global_topic_id_at_TI": 1177.0,
+    "integration_delay_years": 8.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A non-linearly virtual sample generation technique using group discovery and parametric equations of hypersphere",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2160565393",
+  "year": 2009
+}

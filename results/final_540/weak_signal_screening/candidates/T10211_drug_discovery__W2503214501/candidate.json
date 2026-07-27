@@ -1,0 +1,47 @@
+{
+  "TA": "1996",
+  "candidate_id": "T10211_drug_discovery__W2503214501",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 4
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 15,
+    "articles_integrated_after_creation": 4,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 1
+    }
+  },
+  "date": "1996-05-05",
+  "doi": "10.1021/bk-1996-0640.ch005",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 6,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "hdbscan_min_cluster_size": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1996,
+    "TI": 2008.0,
+    "TT": 2008.0,
+    "final_global_topic_id": 623.0,
+    "global_topic_id_at_TI": 344.0,
+    "integration_delay_years": 12.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Design of Biologically Safer Chemicals Based on Retrometabolic Concepts",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2503214501",
+  "year": 1996
+}

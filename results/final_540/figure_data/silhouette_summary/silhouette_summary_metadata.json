@@ -1,0 +1,59 @@
+{
+  "source": {
+    "path": "results/final_540/summaries/topic_modeling_all_runs_summary.csv",
+    "rows": 540,
+    "unique_full_grid_configurations": 540,
+    "silhouette_column": "silhouette_sampled_final_window",
+    "missing_silhouette_values": 0
+  },
+  "grid": {
+    "topics": [
+      "T10211_drug_discovery",
+      "T10320_neural_networks",
+      "T11273_gnn"
+    ],
+    "models": [
+      "all_mpnet_base_v2",
+      "bge_m3",
+      "bge_small_en_v1_5",
+      "labse",
+      "multilingual_e5_large",
+      "paraphrase_multilingual_minilm_l12_v2",
+      "paraphrase_multilingual_mpnet_base_v2",
+      "qwen3_embedding_0_6b",
+      "snowflake_arctic_embed_l_v2"
+    ],
+    "umap_dimensions": [
+      2,
+      5,
+      10,
+      20,
+      30
+    ],
+    "alignment_thresholds": [
+      0.5,
+      0.7
+    ],
+    "hdbscan_min_cluster_sizes": [
+      5,
+      10
+    ],
+    "configurations_per_topic": 180,
+    "configurations_per_dimension": 108,
+    "configurations_per_topic_model": 20
+  },
+  "palette": {
+    "name": "cividis",
+    "note": "The cividis visual family is used consistently with the other final-result figure families."
+  },
+  "aggregations": {
+    "distribution_by_topic": "All 180 configurations for each topic.",
+    "mean_by_topic_umap": "36 configurations per topic and UMAP dimension.",
+    "mean_by_topic_model": "20 configurations per topic and model.",
+    "top15_by_topic": "Fifteen highest silhouette scores selected independently for each dataset."
+  },
+  "excluded_runs": {
+    "alignment_0_3_sensitivity_runs": "Not included. The source contains only alignment thresholds 0.5 and 0.7."
+  },
+  "script": "scripts/generate_silhouette_summary_figures.py"
+}

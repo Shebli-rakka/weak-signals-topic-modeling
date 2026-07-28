@@ -45,7 +45,7 @@
     "minimum_toa_votes": 8,
     "required_models_per_setting": 9
   },
-  "summary_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/reports/topic_modeling_all_runs_summary.csv",
+  "summary_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
   "summary_sha256": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
   "supporting_configuration_count": 5656,
   "topics": [

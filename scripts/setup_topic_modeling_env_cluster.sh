@@ -15,6 +15,7 @@ fi
 CONDA_BIN="$(conda info --base)/bin/conda"
 "${CONDA_BIN}" run -n "${ENV_NAME}" python -m pip install --upgrade pip
 "${CONDA_BIN}" run -n "${ENV_NAME}" python -m pip install -r requirements_topic_modeling.txt
+"${CONDA_BIN}" run -n "${ENV_NAME}" python -m pip check
 "${CONDA_BIN}" run -n "${ENV_NAME}" python - <<'PY'
 import sys
 print(sys.executable)

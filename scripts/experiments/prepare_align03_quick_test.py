@@ -15,8 +15,8 @@ BACKUP = PROJECT / "configs" / f"experiment_grid.backup_before_align03_quick_{ti
 FULL_GRID = PROJECT / "configs" / "experiment_grid_all_dims_540_for_align03_template.csv"
 QUICK_GRID = PROJECT / "configs" / "experiment_grid_align03_quick.csv"
 
-BUILD_SCRIPT = PROJECT / "scripts" / "build_experiment_grid.py"
-TMP_BUILD = PROJECT / "scripts" / "_tmp_build_experiment_grid_all_dims.py"
+BUILD_SCRIPT = PROJECT / "scripts" / "pipeline" / "build_experiment_grid.py"
+TMP_BUILD = PROJECT / "scripts" / "experiments" / "_tmp_build_experiment_grid_all_dims.py"
 
 # Quick sensitivity test:
 # 3 datasets × 2 representative strong models × 3 dims × mcs=10 = 18 configs
@@ -61,7 +61,14 @@ def main():
     TMP_BUILD.write_text(s)
 
     print("Building temporary full grid with UMAP_DIMS = [2, 5, 10, 20, 30] ...")
-    subprocess.run([PYTHON, str(TMP_BUILD)], cwd=PROJECT, check=True)
+    try:
+        subprocess.run(
+            [PYTHON, str(TMP_BUILD)],
+            cwd=PROJECT,
+            check=True,
+        )
+    finally:
+        TMP_BUILD.unlink(missing_ok=True)
 
     df = pd.read_csv(GRID)
     print(f"Full grid rows: {len(df)}")

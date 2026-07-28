@@ -18,6 +18,22 @@ The final experimental grid contains:
 
 Total: 540 configurations.
 
+## Re-execution
+
+The pipeline is relocatable. From a fresh clone, set the Python interpreter and
+the external filtered-data directory, then submit the complete dependency
+chain:
+
+```bash
+export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
+export FILTERED_DIR="/path/to/02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic"
+bash scripts/submit_topic_modeling_pipeline_cluster.sh
+```
+
+The final collection stage intentionally fails unless it finds exactly 540
+unique configuration summaries (`config_id` 0 through 539). See
+`docs/README_TOPIC_MODELING.md` for cluster setup and monitoring details.
+
 ## Main pipeline
 
 1. Dataset filtering and preparation

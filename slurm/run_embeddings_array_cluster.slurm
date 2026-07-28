@@ -9,11 +9,8 @@
 #SBATCH --array=0-26
 
 set -euo pipefail
-PROJECT_DIR="/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING"
-PYTHON_BIN="/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python"
-export HF_HOME="${PROJECT_DIR}/cache/huggingface"
-export TRANSFORMERS_CACHE="${HF_HOME}"
-export SENTENCE_TRANSFORMERS_HOME="${HF_HOME}/sentence_transformers"
+SLURM_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+source "${SLURM_DIR}/../scripts/project_env.sh"
 cd "${PROJECT_DIR}"
 echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"

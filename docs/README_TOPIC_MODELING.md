@@ -90,18 +90,23 @@ See `docs/RESULTS_INVENTORY.md` for the canonical result structure.
 ## Cluster setup
 
 ```bash
-cd /home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+cd /path/to/03_SEPARATE_TOPIC_MODELING
 chmod +x scripts/*.sh slurm/*.slurm
 bash scripts/setup_topic_modeling_env_cluster.sh
 ```
 
-The topic-modeling SLURM scripts use this interpreter directly:
+All entry points derive the repository root from their own location. By
+default, they use the first `python3` found in `PATH`. Override the defaults
+when needed:
 
-```text
-/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
+```bash
+export PROJECT_DIR="$PWD"
+export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
+export FILTERED_DIR="/path/to/02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic"
 ```
 
-They therefore do not depend on an interactive `conda activate`.
+The same variables are propagated to all Python and SLURM stages, so the
+repository can be cloned at another location without editing source files.
 
 Check the cluster environment:
 
@@ -112,19 +117,16 @@ sbatch slurm/check_topic_modeling_env.slurm
 ## Build and run the complete grid
 
 ```bash
-cd /home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
-
-PYTHON=/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
-
-"$PYTHON" scripts/build_embedding_tasks.py
-"$PYTHON" scripts/build_experiment_grid.py
+cd /path/to/03_SEPARATE_TOPIC_MODELING
+export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
 
 bash scripts/submit_topic_modeling_pipeline_cluster.sh
 ```
 
-The submission script handles the pipeline dependencies. Do not also submit the
-individual SLURM stages unless intentionally running the manual alternative
-documented in `docs/TRANSFER_TO_CLUSTER_TOPIC_MODELING.md`.
+The submission script creates `logs/`, rebuilds both task grids, and enforces
+the dependency chain `environment check → model download → embeddings → 540
+topic-modeling configurations → collection and figures`. Do not also submit
+the individual stages unless intentionally running the manual alternative.
 
 Monitor jobs and inspect logs:
 
@@ -150,4 +152,3 @@ Dataset-dependent quantities, including the integration-delay threshold, must
 be recomputed. Check for assumptions tied to the three topic slugs, 540 runs,
 input paths, plotting labels, and colors before calling the pipeline
 dataset-agnostic.
-

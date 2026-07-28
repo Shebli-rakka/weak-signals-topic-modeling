@@ -9,7 +9,9 @@
 
 set -euo pipefail
 
-cd /home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+SLURM_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+source "${SLURM_DIR}/../scripts/project_env.sh"
+cd "${PROJECT_DIR}"
 
 mkdir -p logs
 
@@ -19,6 +21,6 @@ echo "Working dir: $(pwd)"
 
 module load python/anaconda3 || true
 
-/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python scripts/run_topic_modeling_internal_parallel3.py
+"${PYTHON_BIN}" scripts/run_topic_modeling_internal_parallel3.py
 
 echo "Job finished at $(date)"

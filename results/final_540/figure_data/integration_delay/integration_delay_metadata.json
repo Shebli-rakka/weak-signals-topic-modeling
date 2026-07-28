@@ -52,7 +52,7 @@
     "selection_rule": "Only run_output_dir values listed in the validated final 540 summary were processed."
   },
   "best_configuration_selection": {
-    "source": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/reports/topic_modeling_best_configs.csv",
+    "source": "results/final_540/figure_data/integration_delay/integration_delay_best_configs.csv",
     "selection_columns": [
       "topic_slug",
       "model_slug",
@@ -86,6 +86,6 @@
   ],
   "source_checksums_sha256": {
     "topic_modeling_all_runs_summary.csv": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
-    "topic_modeling_best_configs.csv": "1c3a286a3d348221421ad8e4f88148b5df20e4ccc18bc3a8bf11c685885c9854"
+    "integration_delay_best_configs.csv": "1990611592a152fd37ca9a99bdc7d0d25f66aebf92b3b3e2b6db542726a81503"
   }
 }

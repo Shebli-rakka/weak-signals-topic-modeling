@@ -61,7 +61,12 @@ def run_config(row):
 
     cmd = [
         PYTHON,
-        str(PROJECT / "scripts" / "run_topic_modeling_config.py"),
+        str(
+            PROJECT
+            / "scripts"
+            / "pipeline"
+            / "run_topic_modeling_config.py"
+        ),
         "--config-id",
         str(config_id),
     ]

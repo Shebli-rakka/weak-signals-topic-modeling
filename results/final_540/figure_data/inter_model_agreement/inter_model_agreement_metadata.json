@@ -1,5 +1,5 @@
 {
-  "script": "scripts/generate_inter_model_agreement_figures.py",
+  "script": "scripts/figures/generate_inter_model_agreement_figures.py",
   "source_experiment_grid": "540 configurations",
   "input_files": [
     "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_summary.csv",

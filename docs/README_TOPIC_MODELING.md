@@ -95,6 +95,11 @@ chmod +x scripts/*.sh slurm/*.slurm
 bash scripts/setup_topic_modeling_env_cluster.sh
 ```
 
+`requirements_topic_modeling.txt` contains exact Python 3.10 package
+versions. The setup script installs those versions and runs `pip check`.
+The environment-check job also verifies every installed version and compiles
+all Python files recursively under `scripts/`.
+
 All entry points derive the repository root from their own location. By
 default, they use the first `python3` found in `PATH`. Override the defaults
 when needed:

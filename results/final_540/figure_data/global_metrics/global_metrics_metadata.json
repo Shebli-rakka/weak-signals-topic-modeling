@@ -71,7 +71,7 @@
     "theta_integrat_p90": "Handled in the dedicated integration_delay result family."
   },
   "source": {
-    "path": "results/final_540/summaries/topic_modeling_all_runs_summary.csv",
+    "path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
     "rows": 540,
     "sha256": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
     "unique_full_grid_configurations": 540

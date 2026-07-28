@@ -2,7 +2,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-source "${SCRIPT_DIR}/project_env.sh"
+source "${SCRIPT_DIR}/../project_env.sh"
 cd "$PROJECT_DIR"
 
 MAX_ACTIVE=3

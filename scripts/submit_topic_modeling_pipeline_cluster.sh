@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_DIR="/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING"
-PYTHON_BIN="/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python"
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+source "${SCRIPT_DIR}/project_env.sh"
 
 cd "${PROJECT_DIR}"
+mkdir -p logs outputs/reports
 echo "Submitting environment check..."
 check_job=$(sbatch --parsable slurm/check_topic_modeling_env.slurm)
 echo "check_job=${check_job}"
@@ -12,7 +13,7 @@ echo "check_job=${check_job}"
 "${PYTHON_BIN}" scripts/build_embedding_tasks.py
 "${PYTHON_BIN}" scripts/build_experiment_grid.py
 
-download_job=$(sbatch --parsable slurm/download_embedding_models_cluster.slurm)
+download_job=$(sbatch --parsable --dependency=afterok:${check_job} slurm/download_embedding_models_cluster.slurm)
 echo "download_job=${download_job}"
 embed_job=$(sbatch --parsable --dependency=afterok:${download_job} slurm/run_embeddings_array_cluster.slurm)
 echo "embed_job=${embed_job}"

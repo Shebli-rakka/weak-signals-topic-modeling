@@ -31,6 +31,7 @@ def main() -> None:
                                 "topic_slug": info["topic_slug"],
                                 "model_id": model["model_id"],
                                 "model_slug": model["model_slug"],
+                                "model_revision": model["revision"],
                                 "embedding_dim_expected": model["expected_dimension"],
                                 "umap_dim": dim,
                                 "alignment_threshold": align,
@@ -45,7 +46,11 @@ def main() -> None:
     out = PROJECT_DIR / "configs/experiment_grid.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=list(rows[0]),
+            lineterminator="\n",
+        )
         writer.writeheader()
         writer.writerows(rows)
     print(f"Wrote {len(rows)} configs to {out}")

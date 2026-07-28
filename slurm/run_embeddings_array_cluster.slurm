@@ -15,5 +15,11 @@ cd "${PROJECT_DIR}"
 echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"
 echo "task=${SLURM_ARRAY_TASK_ID}"
+echo "extra_args=${EMBED_EXTRA_ARGS:-}"
 "${PYTHON_BIN}" --version
-"${PYTHON_BIN}" scripts/pipeline/compute_embeddings.py --task-id "${SLURM_ARRAY_TASK_ID}"
+extra_args=()
+if [[ -n "${EMBED_EXTRA_ARGS:-}" ]]; then
+    read -r -a extra_args <<< "${EMBED_EXTRA_ARGS}"
+fi
+"${PYTHON_BIN}" scripts/pipeline/compute_embeddings.py \
+    --task-id "${SLURM_ARRAY_TASK_ID}" "${extra_args[@]}"

@@ -16,7 +16,9 @@ Outputs:
 
 from __future__ import annotations
 
+import io
 import json
+import os
 from pathlib import Path
 
 import matplotlib
@@ -29,10 +31,18 @@ from matplotlib.ticker import FormatStrFormatter, MaxNLocator
 
 
 PROJECT = Path(__file__).resolve().parents[2]
+FINAL_ROOT = Path(
+    os.environ.get(
+        "FINAL_540_ROOT",
+        PROJECT / "results/final_540",
+    )
+)
+if not FINAL_ROOT.is_absolute():
+    FINAL_ROOT = PROJECT / FINAL_ROOT
 
-DATA_DIR = PROJECT / "results/final_540/figure_data/inter_model_agreement"
-PNG_DIR = PROJECT / "results/final_540/figures/inter_model_agreement/png"
-PDF_DIR = PROJECT / "results/final_540/figures/inter_model_agreement/pdf"
+DATA_DIR = FINAL_ROOT / "figure_data/inter_model_agreement"
+PNG_DIR = FINAL_ROOT / "figures/inter_model_agreement/png"
+PDF_DIR = FINAL_ROOT / "figures/inter_model_agreement/pdf"
 
 SUMMARY_CSV = DATA_DIR / "inter_model_agreement_summary.csv"
 MODEL_LEVEL_CSV = DATA_DIR / "inter_model_agreement_model_level_stats.csv"
@@ -134,8 +144,31 @@ def save_figure(fig: plt.Figure, name: str) -> None:
     PNG_DIR.mkdir(parents=True, exist_ok=True)
     PDF_DIR.mkdir(parents=True, exist_ok=True)
 
-    fig.savefig(PNG_DIR / f"{name}.png", dpi=400, bbox_inches="tight")
-    fig.savefig(PDF_DIR / f"{name}.pdf", bbox_inches="tight")
+    png_path = PNG_DIR / f"{name}.png"
+    pdf_path = PDF_DIR / f"{name}.pdf"
+    png_buffer = io.BytesIO()
+    pdf_buffer = io.BytesIO()
+    fig.savefig(
+        png_buffer,
+        format="png",
+        dpi=400,
+        bbox_inches="tight",
+    )
+    fig.savefig(
+        pdf_buffer,
+        format="pdf",
+        bbox_inches="tight",
+    )
+    for path, payload in (
+        (png_path, png_buffer.getvalue()),
+        (pdf_path, pdf_buffer.getvalue()),
+    ):
+        temporary = path.with_name(f".{path.name}.tmp")
+        with temporary.open("wb") as handle:
+            handle.write(payload)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
     plt.close(fig)
 
 
@@ -336,7 +369,11 @@ def load_data() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame,
 
     dataset_summary.to_csv(DATA_DIR / "inter_model_agreement_dataset_summary.csv", index=False)
 
-    metadata = {
+    metadata_path = DATA_DIR / "inter_model_agreement_metadata.json"
+    metadata = {}
+    if metadata_path.is_file():
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    metadata.update({
         "script": "scripts/figures/generate_inter_model_agreement_figures.py",
         "source_experiment_grid": "540 configurations",
         "input_files": [
@@ -352,9 +389,9 @@ def load_data() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame,
         "hdbscan_min_cluster_size": MCS_VALUES,
         "color_map": CMAP_NAME,
         "note": "All agreement figures use the cividis visual family, consistent with the silhouette heatmaps.",
-    }
+    })
 
-    with open(DATA_DIR / "inter_model_agreement_metadata.json", "w", encoding="utf-8") as f:
+    with metadata_path.open("w", encoding="utf-8") as f:
         json.dump(metadata, f, indent=2)
 
     return summary, model_level, cumulative, best, order

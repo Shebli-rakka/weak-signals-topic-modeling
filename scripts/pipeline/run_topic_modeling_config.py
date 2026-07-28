@@ -373,8 +373,28 @@ def main() -> None:
     out_dir = ensure_dir(Path(cfg["run_output_dir"]))
     summary_path = out_dir / "topic_modeling_summary.json"
     if summary_path.exists() and not args.overwrite:
-        print(f"Skipping existing run because summary exists: {summary_path}")
-        print("Use --overwrite to recompute this configuration.")
+        existing = json.loads(summary_path.read_text(encoding="utf-8"))
+        requested_revision = str(cfg.get("model_revision", ""))
+        if (
+            str(existing.get("model_revision", ""))
+            != requested_revision
+            or str(
+                existing.get(
+                    "embedding_model_revision_resolved",
+                    "",
+                )
+            )
+            != requested_revision
+        ):
+            raise ValueError(
+                "Existing run lacks matching immutable model revision "
+                f"provenance: {summary_path}. Use --overwrite to recompute "
+                "this configuration."
+            )
+        print(
+            "Run already exists with the pinned model revision, skipping: "
+            f"{summary_path}"
+        )
         return
 
     ensure_dir(out_dir / "figures/png")
@@ -383,6 +403,32 @@ def main() -> None:
     started = time.time()
 
     emb_dir = Path(cfg["embedding_output_dir"])
+    embedding_metadata_path = emb_dir / "embedding_metadata.json"
+    if not embedding_metadata_path.is_file():
+        raise FileNotFoundError(
+            f"Missing embedding metadata: {embedding_metadata_path}"
+        )
+    embedding_metadata = json.loads(
+        embedding_metadata_path.read_text(encoding="utf-8")
+    )
+    requested_revision = str(cfg.get("model_revision", ""))
+    resolved_revision = str(
+        embedding_metadata.get("model_revision_resolved", "")
+    )
+    metadata_requested_revision = str(
+        embedding_metadata.get("model_revision_requested", "")
+    )
+    if (
+        not requested_revision
+        or metadata_requested_revision != requested_revision
+        or resolved_revision != requested_revision
+    ):
+        raise ValueError(
+            "Embedding revision mismatch for "
+            f"config_id={config_id}: grid={requested_revision!r}, "
+            f"metadata_requested={metadata_requested_revision!r}, "
+            f"metadata_resolved={resolved_revision!r}"
+        )
     embeddings = np.load(emb_dir / "embeddings.npy")
     ids = pd.read_parquet(emb_dir / "article_ids.parquet")
     meta = pd.read_parquet(cfg["input_dataset_path"])
@@ -454,6 +500,7 @@ def main() -> None:
         )
     summary = {
         **cfg,
+        "embedding_model_revision_resolved": resolved_revision,
         "run_type": "cumulative_temporal_topic_modeling",
         "time_granularity": args.time_granularity,
         "n_articles": int(len(clusters)),

@@ -1,9 +1,19 @@
 from pathlib import Path
+import sys
 import pandas as pd
 import numpy as np
 from datetime import datetime
 
 BASE = Path(".")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.final_540 import (
+    EXPECTED_CONFIGURATIONS,
+    REQUIRED_RUN_FILES,
+    validate_final_source,
+    validate_run_files,
+)
+
 REPORTS = BASE / "outputs/reports"
 FIGURES = BASE / "outputs/figures"
 OUT = REPORTS / "FINAL_TOPIC_MODELING_DECISION_SUMMARY.md"
@@ -111,13 +121,18 @@ lines.append(f"Generated on: `{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}`\n\
 lines.append("## 1. Current Status\n\n")
 
 if not all_runs.empty:
+    validation = validate_final_source(all_runs)
+    run_dirs = validate_run_files(all_runs)
     n_configs = len(all_runs)
     topics = sorted(all_runs["topic_slug"].unique()) if "topic_slug" in all_runs.columns else []
     n_topics = len(topics)
     models = sorted(all_runs["model_slug"].unique()) if "model_slug" in all_runs.columns else []
     n_models = len(models)
 
-    lines.append(f"- Completed configurations: **{n_configs} / 324**\n")
+    lines.append(
+        f"- Completed configurations: "
+        f"**{n_configs} / {EXPECTED_CONFIGURATIONS}**\n"
+    )
     lines.append(f"- Number of topics: **{n_topics}**\n")
     lines.append(f"- Number of embedding models: **{n_models}**\n")
 
@@ -128,9 +143,27 @@ if not all_runs.empty:
     if "hdbscan_min_cluster_size" in all_runs.columns:
         lines.append(f"- HDBSCAN min cluster sizes tested: `{sorted(all_runs['hdbscan_min_cluster_size'].dropna().unique())}`\n")
 
-    lines.append("- Detailed output files validated: **324 summaries, 324 trajectories, 324 lineages, 324 window summaries**\n")
+    validated_counts = {
+        filename: sum(
+            (run_dir / filename).is_file()
+            and (run_dir / filename).stat().st_size > 0
+            for run_dir in run_dirs
+        )
+        for filename in REQUIRED_RUN_FILES
+    }
+    lines.append("- Detailed output files validated:\n")
+    for filename, count in validated_counts.items():
+        lines.append(f"  - `{filename}`: **{count}**\n")
     lines.append("- Heavy text columns removed from run outputs: **text** and **concat_text**\n")
-    lines.append("- Final run storage after cleaning: around **11 GB**\n\n")
+    lines.append(
+        "- Validated grid domains: "
+        f"{len(validation['topics'])} topics, "
+        f"{len(validation['models'])} models, "
+        f"{len(validation['umap_dimensions'])} UMAP dimensions, "
+        f"{len(validation['alignment_thresholds'])} alignment thresholds, "
+        f"and {len(validation['hdbscan_min_cluster_sizes'])} "
+        "HDBSCAN minimum cluster sizes.\n\n"
+    )
 else:
     lines.append("_Could not read topic_modeling_all_runs_summary.csv._\n\n")
 
@@ -220,7 +253,7 @@ if not best_configs.empty:
         "hdbscan_min_cluster_size", "n_articles", "n_final_clusters", "final_noise_ratio",
         "silhouette_sampled_final_window", "theta_integrat_p90", "n_TOA", "rank_score"
     ]
-    lines.append(md_table(view.sort_values(["topic_label", "rank_score"], ascending=[True, False]), cols=cols, max_rows=30))
+    lines.append(md_table(view.sort_values(["topic_label", "rank_score"], ascending=[True, True]), cols=cols, max_rows=30))
     lines.append("\n")
 
 lines.append("## 4. Inter-model Agreement\n\n")
@@ -315,8 +348,8 @@ lines.append("## 9. Do We Need More Runs?\n\n")
 lines.append("### Short answer\n\n")
 lines.append("No additional full grid run is needed immediately.\n\n")
 lines.append("### Why\n\n")
-lines.append("- The full planned grid is complete: 324/324 configurations.\n")
-lines.append("- The results already cover 3 topics, 9 embedding models, 3 UMAP dimensions, 2 alignment thresholds, and 2 HDBSCAN min cluster sizes.\n")
+lines.append("- The full planned grid is complete: 540/540 configurations.\n")
+lines.append("- The results already cover 3 topics, 9 embedding models, 5 UMAP dimensions, 2 alignment thresholds, and 2 HDBSCAN min cluster sizes.\n")
 lines.append("- The next bottleneck is not computation, but qualitative validation of the TOAfirst candidates.\n\n")
 lines.append("### When extra runs might be useful\n\n")
 lines.append("Run additional experiments only if one of these happens:\n")

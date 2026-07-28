@@ -37,7 +37,30 @@ def slugify(value: str) -> str:
 def load_models(path: Path | None = None) -> list[dict[str, Any]]:
     path = path or PROJECT_DIR / "configs/embedding_models.yaml"
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
-    return data["models"]
+    models = data["models"]
+    required = {
+        "model_id",
+        "model_slug",
+        "revision",
+        "expected_dimension",
+    }
+    for index, model in enumerate(models):
+        missing = sorted(required - set(model))
+        if missing:
+            raise ValueError(
+                f"Embedding model {index} is missing fields: {missing}"
+            )
+        revision = str(model["revision"])
+        if not re.fullmatch(r"[0-9a-f]{40}", revision):
+            raise ValueError(
+                f"{model['model_slug']} revision must be a full immutable "
+                f"40-character commit SHA, found {revision!r}"
+            )
+    for field in ("model_id", "model_slug"):
+        values = [str(model[field]) for model in models]
+        if len(values) != len(set(values)):
+            raise ValueError(f"Duplicate embedding-model {field} values")
+    return models
 
 
 def topic_dataset_path(topic_slug: str) -> Path:

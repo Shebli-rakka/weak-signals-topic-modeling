@@ -1,6 +1,7 @@
 models:
   - model_id: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
     model_slug: paraphrase_multilingual_minilm_l12_v2
+    revision: e8f8c211226b894fcb81acc59f3b34ba3efd5f42
     expected_dimension: 384
     language: multilingual
     normalize_embeddings: true
@@ -9,6 +10,7 @@ models:
     batch_size: 64
   - model_id: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
     model_slug: paraphrase_multilingual_mpnet_base_v2
+    revision: 4328cf26390c98c5e3c738b4460a05b95f4911f5
     expected_dimension: 768
     language: multilingual
     normalize_embeddings: true
@@ -17,6 +19,7 @@ models:
     batch_size: 64
   - model_id: sentence-transformers/LaBSE
     model_slug: labse
+    revision: 836121a0533e5664b21c7aacc5d22951f2b8b25b
     expected_dimension: 768
     language: multilingual
     normalize_embeddings: true
@@ -25,6 +28,7 @@ models:
     batch_size: 64
   - model_id: intfloat/multilingual-e5-large
     model_slug: multilingual_e5_large
+    revision: 3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3
     expected_dimension: 1024
     language: multilingual
     normalize_embeddings: true
@@ -33,6 +37,7 @@ models:
     batch_size: 64
   - model_id: Snowflake/snowflake-arctic-embed-l-v2.0
     model_slug: snowflake_arctic_embed_l_v2
+    revision: 0e9d59f2885649c6c1e6bd6cdb2d2e79c5b27f3b
     expected_dimension: 1024
     language: multilingual
     normalize_embeddings: true
@@ -41,6 +46,7 @@ models:
     batch_size: 64
   - model_id: BAAI/bge-m3
     model_slug: bge_m3
+    revision: 5617a9f61b028005a4858fdac845db406aefb181
     expected_dimension: 1024
     language: multilingual
     normalize_embeddings: true
@@ -49,6 +55,7 @@ models:
     batch_size: 64
   - model_id: Qwen/Qwen3-Embedding-0.6B
     model_slug: qwen3_embedding_0_6b
+    revision: 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3
     expected_dimension: 1024
     language: multilingual
     normalize_embeddings: true
@@ -57,6 +64,7 @@ models:
     batch_size: 64
   - model_id: BAAI/bge-small-en-v1.5
     model_slug: bge_small_en_v1_5
+    revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
     expected_dimension: 384
     language: English
     normalize_embeddings: true
@@ -65,6 +73,7 @@ models:
     batch_size: 64
   - model_id: sentence-transformers/all-mpnet-base-v2
     model_slug: all_mpnet_base_v2
+    revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
     expected_dimension: 768
     language: English
     normalize_embeddings: true

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 from pathlib import Path
 
@@ -16,19 +17,23 @@ import pandas as pd
 
 
 PROJECT = Path(__file__).resolve().parents[2]
+FINAL_ROOT = Path(
+    os.environ.get(
+        "FINAL_540_ROOT",
+        PROJECT / "results/final_540",
+    )
+)
+if not FINAL_ROOT.is_absolute():
+    FINAL_ROOT = PROJECT / FINAL_ROOT
 
 DATA_DIR = (
-    PROJECT
-    / "results"
-    / "final_540"
+    FINAL_ROOT
     / "figure_data"
     / "integration_delay"
 )
 
 FIGURE_DIR = (
-    PROJECT
-    / "results"
-    / "final_540"
+    FINAL_ROOT
     / "figures"
     / "integration_delay"
 )

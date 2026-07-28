@@ -23,6 +23,7 @@ def main() -> None:
                     "topic_label": info["topic_label"],
                     "model_id": model["model_id"],
                     "model_slug": model["model_slug"],
+                    "model_revision": model["revision"],
                     "embedding_dim_expected": model["expected_dimension"],
                     "input_dataset_path": topic_dataset_path(info["topic_slug"]),
                     "embedding_output_dir": PROJECT_DIR / "outputs/embeddings" / info["topic_slug"] / model["model_slug"],
@@ -32,7 +33,11 @@ def main() -> None:
     out = PROJECT_DIR / "configs/embedding_tasks.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=list(rows[0]),
+            lineterminator="\n",
+        )
         writer.writeheader()
         writer.writerows(rows)
     print(f"Wrote {len(rows)} embedding tasks to {out}")

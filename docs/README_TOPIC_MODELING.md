@@ -28,9 +28,12 @@ The nine embedding models and their exact identifiers are defined in:
 configs/embedding_models.yaml
 ```
 
-The configuration file is the authoritative source for model names. Embeddings
-are computed once for each corpus/model pair and reused by all corresponding
-UMAP/HDBSCAN configurations.
+The configuration file is the authoritative source for model names and
+immutable Hugging Face commit revisions. Embeddings are computed once for each
+corpus/model pair and reused by all corresponding UMAP/HDBSCAN configurations.
+The requested and resolved revisions are recorded in the embedding and run
+metadata. Existing embeddings or runs without matching revision provenance are
+not silently reused. See `docs/MODEL_REVISION_BASELINE.md`.
 
 ## Experiment grid
 
@@ -87,6 +90,32 @@ results/final_540/
 
 See `docs/RESULTS_INVENTORY.md` for the canonical result structure.
 
+The final artifact flow is:
+
+```text
+outputs/runs/ (exact 540 grid-selected runs)
+  -> outputs/reports/topic_modeling_all_runs_summary.csv
+  -> results/final_540/source_data/topic_modeling_configurations_540.csv
+  -> results/final_540/figure_data/<family>/
+  -> results/final_540/figures/<family>/{png,pdf}/
+```
+
+The final stage builds into a temporary staging tree, validates the canonical
+source, all derived CSV/JSON files, and the complete 44-PNG/44-PDF inventory,
+then promotes the result with rollback protection. It never scans unrelated
+historical or align-0.3 sensitivity runs and never falls back to archived
+figure data.
+
+To rebuild only the final artifact stage after all 540 canonical runs are
+complete:
+
+```bash
+python scripts/pipeline/build_final_540_artifacts.py
+```
+
+Use `--validate-only` to perform the complete staged build without replacing
+the current final artifact tree.
+
 ## Cluster setup
 
 ```bash
@@ -139,6 +168,12 @@ The submission script creates `logs/`, rebuilds both task grids, and enforces
 the dependency chain `environment check → model download → embeddings → 540
 topic-modeling configurations → collection and figures`. Do not also submit
 the individual stages unless intentionally running the manual alternative.
+
+After adopting a new model-revision baseline in a checkout containing older
+embeddings or runs, explicitly opt into recomputation; stale files without
+matching revision metadata are rejected. `EMBED_EXTRA_ARGS=--overwrite` and
+`TM_EXTRA_ARGS=--overwrite` can be set for the corresponding SLURM stages when
+a deliberate rebuild is required.
 
 Monitor jobs and inspect logs:
 

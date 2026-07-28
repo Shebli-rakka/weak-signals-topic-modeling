@@ -49,10 +49,40 @@ def main() -> None:
     args = parser.parse_args()
     task = read_task(args.task_id) if args.task_id is not None else find_task(args.topic_slug, args.model_slug)
     model = next(m for m in load_models() if m["model_slug"] == task["model_slug"])
+    requested_revision = str(model["revision"])
+    if str(task.get("model_revision", "")) != requested_revision:
+        raise ValueError(
+            "Embedding task model_revision does not match "
+            f"configs/embedding_models.yaml for {model['model_slug']}"
+        )
     out_dir = ensure_dir(Path(task["embedding_output_dir"]))
     emb_path = out_dir / "embeddings.npy"
     if emb_path.exists() and not args.overwrite:
-        print(f"Embeddings already exist, skipping: {emb_path}")
+        metadata_path = out_dir / "embedding_metadata.json"
+        if not metadata_path.is_file():
+            raise ValueError(
+                f"Embeddings exist without revision metadata: {emb_path}. "
+                "Use --overwrite to rebuild them from the pinned revision."
+            )
+        existing = json.loads(metadata_path.read_text(encoding="utf-8"))
+        existing_requested = str(
+            existing.get("model_revision_requested", "")
+        )
+        existing_resolved = str(
+            existing.get("model_revision_resolved", "")
+        )
+        if (
+            existing_requested != requested_revision
+            or existing_resolved != requested_revision
+        ):
+            raise ValueError(
+                f"Existing embeddings for {model['model_slug']} do not "
+                "match the pinned revision. Use --overwrite to rebuild."
+            )
+        print(
+            "Embeddings already exist with the pinned revision, skipping: "
+            f"{emb_path}"
+        )
         return
     started = time.time()
     df = pd.read_parquet(task["input_dataset_path"])
@@ -70,7 +100,12 @@ def main() -> None:
         docs = [model["document_prefix"] + doc for doc in docs]
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"Device={device}; cuda_available={torch.cuda.is_available()}; n_docs={len(docs)}")
-    st = SentenceTransformer(model["model_id"], trust_remote_code=bool(model.get("trust_remote_code", False)), device=device)
+    st = SentenceTransformer(
+        model["model_id"],
+        revision=requested_revision,
+        trust_remote_code=bool(model.get("trust_remote_code", False)),
+        device=device,
+    )
     batch_size = args.batch_size or int(model.get("batch_size", 64))
     embeddings = st.encode(docs, batch_size=batch_size, show_progress_bar=True, convert_to_numpy=True, normalize_embeddings=bool(model.get("normalize_embeddings", True)))
     embeddings = embeddings.astype("float32")
@@ -78,7 +113,19 @@ def main() -> None:
         raise ValueError(f"Dimension mismatch for {model['model_slug']}: expected {model['expected_dimension']} got {embeddings.shape[1]}")
     np.save(emb_path, embeddings)
     pd.DataFrame({"work_id": df[id_col].astype(str).values}).to_parquet(out_dir / "article_ids.parquet", index=False)
-    write_json(out_dir / "embedding_metadata.json", {"task": task, "model": model, "n_documents": len(docs), "embedding_shape": list(embeddings.shape), "device": device, "seconds": time.time() - started})
+    write_json(
+        out_dir / "embedding_metadata.json",
+        {
+            "task": task,
+            "model": model,
+            "model_revision_requested": requested_revision,
+            "model_revision_resolved": requested_revision,
+            "n_documents": len(docs),
+            "embedding_shape": list(embeddings.shape),
+            "device": device,
+            "seconds": time.time() - started,
+        },
+    )
     (out_dir / "embedding_status.txt").write_text("ok\n", encoding="utf-8")
     print(f"Wrote embeddings to {emb_path}")
 

@@ -16,6 +16,7 @@ results/final_540/figures/silhouette_heatmaps/pdf/
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -23,11 +24,23 @@ import numpy as np
 import pandas as pd
 
 
-INPUT_CSV = Path("results/final_540/source_data/topic_modeling_configurations_540.csv")
+PROJECT = Path(__file__).resolve().parents[2]
+FINAL_ROOT = Path(
+    os.environ.get(
+        "FINAL_540_ROOT",
+        PROJECT / "results/final_540",
+    )
+)
+if not FINAL_ROOT.is_absolute():
+    FINAL_ROOT = PROJECT / FINAL_ROOT
 
-DATA_DIR = Path("results/final_540/figure_data/silhouette_heatmaps")
-PNG_DIR = Path("results/final_540/figures/silhouette_heatmaps/png")
-PDF_DIR = Path("results/final_540/figures/silhouette_heatmaps/pdf")
+INPUT_CSV = (
+    FINAL_ROOT
+    / "source_data/topic_modeling_configurations_540.csv"
+)
+DATA_DIR = FINAL_ROOT / "figure_data/silhouette_heatmaps"
+PNG_DIR = FINAL_ROOT / "figures/silhouette_heatmaps/png"
+PDF_DIR = FINAL_ROOT / "figures/silhouette_heatmaps/pdf"
 
 
 TOPIC_LABELS = {

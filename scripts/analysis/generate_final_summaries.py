@@ -6,9 +6,17 @@ import argparse
 import hashlib
 import json
 import shutil
+import sys
 from pathlib import Path
 
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.final_540 import (
+    EXPECTED_CONFIG_IDS,
+    validate_final_source,
+)
 
 
 DEFAULT_SOURCE = Path(
@@ -91,6 +99,7 @@ def normalized_values(series: pd.Series) -> set:
 
 
 def validate_source(df: pd.DataFrame) -> dict:
+    validate_final_source(df)
     required = set(
         CONFIGURATION_KEY
         + CATEGORY_COLUMNS
@@ -116,7 +125,12 @@ def validate_source(df: pd.DataFrame) -> dict:
     checks = {}
 
     checks["row_count_540"] = len(df) == 540
-    checks["column_count_34"] = len(df.columns) == 34
+    config_ids = pd.to_numeric(df["config_id"], errors="coerce")
+    checks["config_id_0_through_539"] = (
+        not config_ids.isna().any()
+        and not config_ids.duplicated().any()
+        and set(config_ids.astype(int)) == EXPECTED_CONFIG_IDS
+    )
 
     checks["configuration_keys_complete"] = (
         df[CONFIGURATION_KEY].isna().sum().sum() == 0

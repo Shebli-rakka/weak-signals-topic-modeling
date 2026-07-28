@@ -13,9 +13,4 @@ cd "${PROJECT_DIR}"
 echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"
 "${PYTHON_BIN}" --version
-"${PYTHON_BIN}" scripts/pipeline/collect_topic_modeling_results.py
-"${PYTHON_BIN}" scripts/figures/generate_silhouette_heatmaps.py
-"${PYTHON_BIN}" scripts/figures/generate_silhouette_summary_figures.py
-"${PYTHON_BIN}" scripts/figures/generate_integration_delay_figures.py
-"${PYTHON_BIN}" scripts/figures/generate_inter_model_agreement_figures.py
-"${PYTHON_BIN}" scripts/figures/generate_global_metrics_figures.py
+"${PYTHON_BIN}" scripts/pipeline/build_final_540_artifacts.py

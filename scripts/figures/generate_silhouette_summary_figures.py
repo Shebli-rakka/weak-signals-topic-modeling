@@ -15,6 +15,7 @@ results/final_540/figures/silhouette_summary/pdf/
 
 from __future__ import annotations
 
+import io
 import json
 import os
 import shutil
@@ -25,24 +26,38 @@ import numpy as np
 import pandas as pd
 
 
-INPUT_CSV = Path(
-    "results/final_540/source_data/"
-    "topic_modeling_configurations_540.csv"
+PROJECT = Path(__file__).resolve().parents[2]
+FINAL_ROOT = Path(
+    os.environ.get(
+        "FINAL_540_ROOT",
+        PROJECT / "results/final_540",
+    )
+)
+if not FINAL_ROOT.is_absolute():
+    FINAL_ROOT = PROJECT / FINAL_ROOT
+
+INPUT_CSV = (
+    FINAL_ROOT
+    / "source_data/topic_modeling_configurations_540.csv"
 )
 
 FIGURE_ROOT = Path(
     os.environ.get(
         "SILHOUETTE_FIGURE_DIR",
-        "results/final_540/figures/silhouette_summary",
+        FINAL_ROOT / "figures/silhouette_summary",
     )
 )
+if not FIGURE_ROOT.is_absolute():
+    FIGURE_ROOT = PROJECT / FIGURE_ROOT
 
 DATA_DIR = Path(
     os.environ.get(
         "SILHOUETTE_DATA_DIR",
-        "results/final_540/figure_data/silhouette_summary",
+        FINAL_ROOT / "figure_data/silhouette_summary",
     )
 )
+if not DATA_DIR.is_absolute():
+    DATA_DIR = PROJECT / DATA_DIR
 
 PNG_DIR = FIGURE_ROOT / "png"
 PDF_DIR = FIGURE_ROOT / "pdf"
@@ -233,15 +248,31 @@ def save_figure(
     fig: plt.Figure,
     basename: str,
 ) -> None:
+    png_path = PNG_DIR / f"{basename}.png"
+    pdf_path = PDF_DIR / f"{basename}.pdf"
+    png_buffer = io.BytesIO()
+    pdf_buffer = io.BytesIO()
     fig.savefig(
-        PNG_DIR / f"{basename}.png",
+        png_buffer,
+        format="png",
         dpi=400,
         bbox_inches="tight",
     )
     fig.savefig(
-        PDF_DIR / f"{basename}.pdf",
+        pdf_buffer,
+        format="pdf",
         bbox_inches="tight",
     )
+    for path, payload in (
+        (png_path, png_buffer.getvalue()),
+        (pdf_path, pdf_buffer.getvalue()),
+    ):
+        temporary = path.with_name(f".{path.name}.tmp")
+        with temporary.open("wb") as handle:
+            handle.write(payload)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
     plt.close(fig)
 
 

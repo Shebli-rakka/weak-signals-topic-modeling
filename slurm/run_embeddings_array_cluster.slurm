@@ -16,4 +16,4 @@ echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"
 echo "task=${SLURM_ARRAY_TASK_ID}"
 "${PYTHON_BIN}" --version
-"${PYTHON_BIN}" scripts/compute_embeddings.py --task-id "${SLURM_ARRAY_TASK_ID}"
+"${PYTHON_BIN}" scripts/pipeline/compute_embeddings.py --task-id "${SLURM_ARRAY_TASK_ID}"

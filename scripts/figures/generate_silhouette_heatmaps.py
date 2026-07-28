@@ -273,7 +273,7 @@ def main() -> None:
         make_heatmap(matrix, topic_slug, vmin=vmin, vmax=vmax)
 
     metadata = {
-        "script": "scripts/generate_silhouette_heatmaps.py",
+        "script": "scripts/figures/generate_silhouette_heatmaps.py",
         "input_file": str(INPUT_CSV),
         "data_output_dir": str(DATA_DIR),
         "png_output_dir": str(PNG_DIR),

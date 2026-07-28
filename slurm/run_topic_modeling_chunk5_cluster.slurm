@@ -74,7 +74,7 @@ PY
     fi
 
     echo "Running config $CONFIG_ID"
-    "$PYTHON_BIN" scripts/run_topic_modeling_config.py --config-id "$CONFIG_ID"
+    "$PYTHON_BIN" scripts/pipeline/run_topic_modeling_config.py --config-id "$CONFIG_ID"
 
     echo "Finished config $CONFIG_ID at $(date)"
 done

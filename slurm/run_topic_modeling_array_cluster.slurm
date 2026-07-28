@@ -20,5 +20,5 @@ extra_args=()
 if [[ -n "${TM_EXTRA_ARGS:-}" ]]; then
     read -r -a extra_args <<< "${TM_EXTRA_ARGS}"
 fi
-"${PYTHON_BIN}" scripts/run_topic_modeling_config.py \
+"${PYTHON_BIN}" scripts/pipeline/run_topic_modeling_config.py \
     --task-id "${SLURM_ARRAY_TASK_ID}" "${extra_args[@]}"

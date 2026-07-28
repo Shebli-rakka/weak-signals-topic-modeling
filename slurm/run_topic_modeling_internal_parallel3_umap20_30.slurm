@@ -21,6 +21,6 @@ echo "Working dir: $(pwd)"
 
 module load python/anaconda3 || true
 
-"${PYTHON_BIN}" scripts/run_topic_modeling_internal_parallel3.py
+"${PYTHON_BIN}" scripts/experiments/run_topic_modeling_internal_parallel3.py
 
 echo "Job finished at $(date)"

@@ -15,4 +15,4 @@ echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"
 echo "PYTHON_BIN=${PYTHON_BIN}"
 "${PYTHON_BIN}" --version
-"${PYTHON_BIN}" scripts/download_embedding_models.py
+"${PYTHON_BIN}" scripts/pipeline/download_embedding_models.py

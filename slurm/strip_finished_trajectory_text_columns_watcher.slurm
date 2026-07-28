@@ -16,6 +16,6 @@ cd "${PROJECT_DIR}"
 echo "Cleaner watcher started at $(date)"
 echo "Host: $(hostname)"
 
-"${PYTHON_BIN}" scripts/strip_finished_trajectory_text_columns_watcher.py
+"${PYTHON_BIN}" scripts/maintenance/strip_finished_trajectory_text_columns_watcher.py
 
 echo "Cleaner watcher finished at $(date)"

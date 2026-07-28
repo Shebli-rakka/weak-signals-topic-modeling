@@ -666,7 +666,7 @@ def write_metadata(df: pd.DataFrame) -> None:
             ),
         },
         "script": (
-            "scripts/"
+            "scripts/figures/"
             "generate_silhouette_summary_figures.py"
         ),
     }

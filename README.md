@@ -48,10 +48,28 @@ unique configuration summaries (`config_id` 0 through 539). See
 ## Repository structure
 
 - configs/: experiment configuration files
-- scripts/: Python and shell scripts used for experiments and analysis
+- scripts/: stable entry points plus functionally grouped implementations
+  - pipeline/: task generation, embeddings, topic modeling, and collection
+  - figures/: reproducible final-figure generators
+  - analysis/: audits, comparisons, and final summaries
+  - case_studies/: reusable and article-specific case studies
+  - screening/: weak-signal candidate selection and validation
+  - experiments/: optional and quick-test experiment runners
+  - maintenance/: output-cleaning and storage utilities
+  - preprocessing/: dataset preparation and validation
+  - lib/: shared Python helpers
 - slurm/: Slurm job scripts for the LIP6 cluster
 - docs/: documentation and result inventory
 - results/: lightweight final results, figures, tables, and selected case-study outputs
+
+The stable full-pipeline entry point remains:
+
+```bash
+bash scripts/submit_topic_modeling_pipeline_cluster.sh
+```
+
+SLURM jobs call the grouped implementation paths directly. When moving a
+script again, update both its SLURM caller and every documentation reference.
 
 ## Large files
 

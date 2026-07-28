@@ -18,6 +18,6 @@ echo "Job started at $(date)"
 echo "Host: $(hostname)"
 echo "PWD: $(pwd)"
 
-"$PYTHON_BIN" scripts/run_align03_quick_internal3.py
+"$PYTHON_BIN" scripts/experiments/run_align03_quick_internal3.py
 
 echo "Job finished at $(date)"

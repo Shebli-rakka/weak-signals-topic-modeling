@@ -108,6 +108,13 @@ export FILTERED_DIR="/path/to/02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic"
 The same variables are propagated to all Python and SLURM stages, so the
 repository can be cloned at another location without editing source files.
 
+The top-level launch command is intentionally stable. Implementation scripts
+are grouped by function under `scripts/pipeline/`, `scripts/figures/`,
+`scripts/analysis/`, `scripts/case_studies/`, `scripts/screening/`,
+`scripts/experiments/`, `scripts/maintenance/`, and `scripts/lib/`. SLURM
+files remain under `slurm/` because they define cluster jobs rather than
+scientific processing.
+
 Check the cluster environment:
 
 ```bash

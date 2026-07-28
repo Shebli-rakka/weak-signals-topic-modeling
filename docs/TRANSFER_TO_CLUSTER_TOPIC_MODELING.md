@@ -80,8 +80,8 @@ find logs -maxdepth 1 -type f \( -name '*.out' -o -name '*.err' \) -printf '%f\n
 ```bash
 PYTHON=/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
 
-"$PYTHON" scripts/build_embedding_tasks.py
-"$PYTHON" scripts/build_experiment_grid.py
+"$PYTHON" scripts/pipeline/build_embedding_tasks.py
+"$PYTHON" scripts/pipeline/build_experiment_grid.py
 ```
 
 The expected experiment contains 27 embedding tasks and 540 topic-modeling

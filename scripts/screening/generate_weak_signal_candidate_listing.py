@@ -692,8 +692,8 @@ top-N rule. Candidate rows and folders use stable dataset/work identifiers.
 {context_text}
 ## Regeneration
 
-Run `scripts/generate_weak_signal_candidate_listing.py` on the LIP6 cluster,
-then validate the preview with `scripts/validate_weak_signal_candidate_listing.py`.
+Run `scripts/screening/generate_weak_signal_candidate_listing.py` on the LIP6 cluster,
+then validate the preview with `scripts/screening/validate_weak_signal_candidate_listing.py`.
 """
     (output / "README.md").write_text(text, encoding="utf-8")
 

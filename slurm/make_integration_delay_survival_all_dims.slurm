@@ -18,6 +18,6 @@ echo "Job started at $(date)"
 echo "Host: $(hostname)"
 echo "PWD: $(pwd)"
 
-"$PYTHON_BIN" scripts/generate_integration_delay_figures.py
+"$PYTHON_BIN" scripts/figures/generate_integration_delay_figures.py
 
 echo "Job finished at $(date)"

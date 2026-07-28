@@ -7,7 +7,7 @@ import os
 import pandas as pd
 import pyarrow.parquet as pq
 
-PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[2])).resolve()
 PYTHON = os.environ.get("PYTHON_BIN", sys.executable)
 GRID = PROJECT / "configs" / "experiment_grid.csv"
 LOG_DIR = PROJECT / "logs" / "align03_quick_internal3"

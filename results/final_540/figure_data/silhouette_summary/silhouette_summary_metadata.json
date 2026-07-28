@@ -1,6 +1,6 @@
 {
   "source": {
-    "path": "results/final_540/summaries/topic_modeling_all_runs_summary.csv",
+    "path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
     "rows": 540,
     "unique_full_grid_configurations": 540,
     "silhouette_column": "silhouette_sampled_final_window",
@@ -55,5 +55,5 @@
   "excluded_runs": {
     "alignment_0_3_sensitivity_runs": "Not included. The source contains only alignment thresholds 0.5 and 0.7."
   },
-  "script": "scripts/generate_silhouette_summary_figures.py"
+  "script": "scripts/figures/generate_silhouette_summary_figures.py"
 }

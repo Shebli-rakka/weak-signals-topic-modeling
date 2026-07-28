@@ -28,7 +28,7 @@ import pandas as pd
 from matplotlib.ticker import FormatStrFormatter, MaxNLocator
 
 
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(__file__).resolve().parents[2]
 
 DATA_DIR = PROJECT / "results/final_540/figure_data/inter_model_agreement"
 PNG_DIR = PROJECT / "results/final_540/figures/inter_model_agreement/png"
@@ -337,7 +337,7 @@ def load_data() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame,
     dataset_summary.to_csv(DATA_DIR / "inter_model_agreement_dataset_summary.csv", index=False)
 
     metadata = {
-        "script": "scripts/generate_inter_model_agreement_figures.py",
+        "script": "scripts/figures/generate_inter_model_agreement_figures.py",
         "source_experiment_grid": "540 configurations",
         "input_files": [
             str(SUMMARY_CSV.relative_to(PROJECT)),

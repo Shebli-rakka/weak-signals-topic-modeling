@@ -8,7 +8,7 @@ import pandas as pd
 import pyarrow.parquet as pq
 import matplotlib.pyplot as plt
 
-PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[2])).resolve()
 
 CANDIDATE_FILES = [
     PROJECT / "outputs/case_studies/high_agreement_TOA_candidates/stable_high_agreement_TOA_candidates_by_article.csv",

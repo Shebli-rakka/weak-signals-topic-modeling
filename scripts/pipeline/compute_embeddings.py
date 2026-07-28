@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 import time
 from pathlib import Path
 
@@ -11,7 +12,18 @@ import pandas as pd
 import torch
 from sentence_transformers import SentenceTransformer
 
-from common import ID_CANDIDATES, PROJECT_DIR, TEXT_CANDIDATES, TITLE_CANDIDATES, ensure_dir, first_existing, load_models, write_json
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.common import (
+    ID_CANDIDATES,
+    PROJECT_DIR,
+    TEXT_CANDIDATES,
+    TITLE_CANDIDATES,
+    ensure_dir,
+    first_existing,
+    load_models,
+    write_json,
+)
 
 
 def read_task(task_id: int) -> dict:

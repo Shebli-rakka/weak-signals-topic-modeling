@@ -10,7 +10,7 @@ import pandas as pd
 import yaml
 
 PROJECT_DIR = Path(
-    os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])
+    os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[2])
 ).expanduser().resolve()
 FILTERED_DIR = Path(
     os.environ.get(

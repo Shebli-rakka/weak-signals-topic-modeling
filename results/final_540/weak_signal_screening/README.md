@@ -25,5 +25,6 @@ and evolution tables by appearance and integration year.
 
 ## Regeneration
 
-Run `scripts/generate_weak_signal_candidate_listing.py` on the LIP6 cluster,
-then validate the preview with `scripts/validate_weak_signal_candidate_listing.py`.
+Run `scripts/screening/generate_weak_signal_candidate_listing.py` on the LIP6
+cluster, then validate the preview with
+`scripts/screening/validate_weak_signal_candidate_listing.py`.

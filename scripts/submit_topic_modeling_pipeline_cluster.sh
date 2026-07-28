@@ -10,8 +10,8 @@ echo "Submitting environment check..."
 check_job=$(sbatch --parsable slurm/check_topic_modeling_env.slurm)
 echo "check_job=${check_job}"
 
-"${PYTHON_BIN}" scripts/build_embedding_tasks.py
-"${PYTHON_BIN}" scripts/build_experiment_grid.py
+"${PYTHON_BIN}" scripts/pipeline/build_embedding_tasks.py
+"${PYTHON_BIN}" scripts/pipeline/build_experiment_grid.py
 
 download_job=$(sbatch --parsable --dependency=afterok:${check_job} slurm/download_embedding_models_cluster.slurm)
 echo "download_job=${download_job}"

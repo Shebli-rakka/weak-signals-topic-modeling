@@ -2,8 +2,12 @@
 from __future__ import annotations
 
 import csv
+import sys
+from pathlib import Path
 
-from common import PROJECT_DIR, TOPICS, load_models, topic_dataset_path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.common import PROJECT_DIR, TOPICS, load_models, topic_dataset_path
 
 
 UMAP_DIMS = [2, 5, 10, 20, 30]

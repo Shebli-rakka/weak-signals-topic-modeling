@@ -18,7 +18,7 @@ echo "Job started at $(date)"
 echo "Host: $(hostname)"
 echo "PWD: $(pwd)"
 
-"$PYTHON_BIN" scripts/generate_inter_model_agreement_figures.py
-"$PYTHON_BIN" scripts/generate_global_metrics_figures.py
+"$PYTHON_BIN" scripts/figures/generate_inter_model_agreement_figures.py
+"$PYTHON_BIN" scripts/figures/generate_global_metrics_figures.py
 
 echo "Job finished at $(date)"

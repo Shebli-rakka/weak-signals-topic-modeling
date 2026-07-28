@@ -7,7 +7,7 @@ import re
 import shutil
 import time
 
-PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[2])).resolve()
 PYTHON = os.environ.get("PYTHON_BIN", sys.executable)
 
 GRID = PROJECT / "configs" / "experiment_grid.csv"

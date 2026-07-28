@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import sys
 import time
 from pathlib import Path
 
@@ -14,7 +15,9 @@ import umap
 from scipy.optimize import linear_sum_assignment
 from sklearn.metrics import silhouette_score
 
-from common import PROJECT_DIR, ensure_dir, first_existing, write_json
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.common import PROJECT_DIR, ensure_dir, first_existing, write_json
 
 
 DATE_CANDIDATES = ["date", "publication_date", "published_date", "publication_year_date"]

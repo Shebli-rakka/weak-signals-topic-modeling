@@ -2,12 +2,16 @@
 from __future__ import annotations
 
 import traceback
+import sys
 from datetime import datetime
+from pathlib import Path
 
 import pandas as pd
 from sentence_transformers import SentenceTransformer
 
-from common import PROJECT_DIR, ensure_dir, load_models
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.common import PROJECT_DIR, ensure_dir, load_models
 
 
 def main() -> None:

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 from typing import Any
@@ -8,8 +9,15 @@ from typing import Any
 import pandas as pd
 import yaml
 
-PROJECT_DIR = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING")
-FILTERED_DIR = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic")
+PROJECT_DIR = Path(
+    os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])
+).expanduser().resolve()
+FILTERED_DIR = Path(
+    os.environ.get(
+        "FILTERED_DIR",
+        PROJECT_DIR.parent / "02_SEPARATE_TOPIC_ANALYSIS" / "outputs" / "by_topic",
+    )
+).expanduser().resolve()
 
 TOPICS = {
     "T10320": {"topic_slug": "T10320_neural_networks", "topic_label": "Neural Networks"},

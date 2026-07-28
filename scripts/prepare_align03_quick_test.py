@@ -1,12 +1,14 @@
 from pathlib import Path
+import os
+import sys
 import pandas as pd
 import subprocess
 import re
 import shutil
 import time
 
-PROJECT = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING")
-PYTHON = "/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python"
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
+PYTHON = os.environ.get("PYTHON_BIN", sys.executable)
 
 GRID = PROJECT / "configs" / "experiment_grid.csv"
 BACKUP = PROJECT / "configs" / f"experiment_grid.backup_before_align03_quick_{time.strftime('%Y%m%d_%H%M%S')}.csv"

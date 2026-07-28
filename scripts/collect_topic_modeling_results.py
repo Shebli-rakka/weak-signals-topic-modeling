@@ -7,6 +7,8 @@ import pandas as pd
 
 from common import PROJECT_DIR
 
+EXPECTED_RUNS = 540
+
 
 def main() -> None:
     reports = PROJECT_DIR / "outputs/reports"
@@ -22,6 +24,32 @@ def main() -> None:
         except Exception as exc:
             failures.append({"path": str(path), "error": repr(exc)})
     all_df = pd.concat(rows, ignore_index=True) if rows else pd.DataFrame()
+    if failures:
+        failure_preview = "; ".join(item["path"] for item in failures[:5])
+        raise RuntimeError(
+            f"Could not read {len(failures)} run summary file(s): {failure_preview}"
+        )
+    if len(all_df) != EXPECTED_RUNS:
+        raise RuntimeError(
+            f"Expected exactly {EXPECTED_RUNS} run summaries, found {len(all_df)}. "
+            "Collection stopped to avoid publishing incomplete results."
+        )
+    if "config_id" not in all_df.columns:
+        raise RuntimeError("Collected summaries do not contain required column: config_id")
+    config_ids = pd.to_numeric(all_df["config_id"], errors="coerce")
+    if config_ids.isna().any() or config_ids.nunique() != EXPECTED_RUNS:
+        raise RuntimeError(
+            "Expected 540 unique numeric config_id values in collected summaries."
+        )
+    expected_ids = set(range(EXPECTED_RUNS))
+    actual_ids = set(config_ids.astype(int))
+    if actual_ids != expected_ids:
+        missing = sorted(expected_ids - actual_ids)
+        unexpected = sorted(actual_ids - expected_ids)
+        raise RuntimeError(
+            f"Invalid configuration coverage; missing={missing[:20]}, "
+            f"unexpected={unexpected[:20]}"
+        )
     if len(all_df):
         if "n_final_clusters" not in all_df.columns and "n_clusters" in all_df.columns:
             all_df["n_final_clusters"] = all_df["n_clusters"]

@@ -37,6 +37,12 @@ def main() -> None:
     df.to_csv(csv_path, index=False)
     md_path.write_text("# Model Download Status\n\n```csv\n" + df[["model_slug", "model_id", "status", "actual_dimension", "error"]].to_csv(index=False) + "```\n", encoding="utf-8")
     print(f"Wrote {csv_path} and {md_path}")
+    failed = df[df["status"] != "ok"]
+    if not failed.empty:
+        failed_models = ", ".join(failed["model_slug"].astype(str))
+        raise SystemExit(
+            f"Model validation failed for {len(failed)} model(s): {failed_models}"
+        )
 
 
 if __name__ == "__main__":

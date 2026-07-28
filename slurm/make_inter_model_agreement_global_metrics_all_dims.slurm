@@ -9,8 +9,8 @@
 
 set -euo pipefail
 
-PROJECT_DIR="/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING"
-PYTHON_BIN="/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python"
+SLURM_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+source "${SLURM_DIR}/../scripts/project_env.sh"
 
 cd "$PROJECT_DIR"
 
@@ -18,6 +18,7 @@ echo "Job started at $(date)"
 echo "Host: $(hostname)"
 echo "PWD: $(pwd)"
 
-"$PYTHON_BIN" scripts/make_inter_model_agreement_global_metrics_all_dims.py
+"$PYTHON_BIN" scripts/generate_inter_model_agreement_figures.py
+"$PYTHON_BIN" scripts/generate_global_metrics_figures.py
 
 echo "Job finished at $(date)"

@@ -5,7 +5,7 @@
 The canonical experiment is the 540-configuration grid summarized in:
 
 ```text
-results/final_540/summaries/topic_modeling_all_runs_summary.csv
+results/final_540/source_data/topic_modeling_configurations_540.csv
 ```
 
 Expected content:
@@ -130,4 +130,3 @@ the final analysis uses dimensions `2`, `5`, `10`, `20`, and `30`.
 
 Historical versions remain recoverable from Git history and from the original
 working environments if needed.
-

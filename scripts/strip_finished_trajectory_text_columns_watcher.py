@@ -4,7 +4,7 @@ import os
 import pandas as pd
 import pyarrow.parquet as pq
 
-PROJECT = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING")
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
 GRID = PROJECT / "configs" / "experiment_grid.csv"
 LOG_DIR = PROJECT / "logs"
 LOG_DIR.mkdir(exist_ok=True)

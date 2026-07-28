@@ -1,12 +1,13 @@
 from pathlib import Path
 import csv
 import subprocess
+import sys
 import time
 import os
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-PROJECT = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING")
-PYTHON = "/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python"
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
+PYTHON = os.environ.get("PYTHON_BIN", sys.executable)
 GRID = PROJECT / "configs" / "experiment_grid.csv"
 LOG_DIR = PROJECT / "logs" / "internal_parallel3_umap20_30"
 LOG_DIR.mkdir(parents=True, exist_ok=True)

@@ -1,9 +1,10 @@
 from pathlib import Path
+import os
 import pandas as pd
 import re
 import numpy as np
 
-PROJECT = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING")
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
 RUNS = PROJECT / "outputs" / "runs"
 REPORTS = PROJECT / "outputs" / "reports"
 REPORTS.mkdir(parents=True, exist_ok=True)

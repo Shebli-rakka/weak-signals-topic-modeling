@@ -19,6 +19,8 @@ env/
 
 # Logs
 logs/
+!logs/
+!logs/.gitkeep
 *.log
 *.out
 *.err
@@ -65,3 +67,7 @@ results/preprocessing/by_topic/*/intermediate/
 results/preprocessing/by_topic/*/final/
 *.pyc
 __pycache__/
+
+# Keep the directory required by Slurm while ignoring generated log files.
+!logs/
+!logs/.gitkeep

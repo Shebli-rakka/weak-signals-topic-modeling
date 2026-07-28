@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 import textwrap
 import pandas as pd
 import numpy as np
@@ -8,7 +9,7 @@ import matplotlib.pyplot as plt
 # Configuration
 # ============================================================
 
-PROJECT = Path("/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING")
+PROJECT = Path(os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[1])).resolve()
 
 WORK_ID = "W1983220355"
 

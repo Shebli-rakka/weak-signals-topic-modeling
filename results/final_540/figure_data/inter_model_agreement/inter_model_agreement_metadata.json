@@ -3,13 +3,17 @@
     0.5,
     0.7
   ],
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "color_map": "cividis",
   "generating_scripts": [
     "scripts/analysis/build_inter_model_agreement_figure_data.py",
     "scripts/figures/generate_inter_model_agreement_figures.py"
   ],
   "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
-  "git_commit": "abe932adf782febf42ae0291efdcd006392f90b3",
   "hdbscan_min_cluster_size": [
     5,
     10
@@ -103,12 +107,11 @@
   },
   "pdf_output_dir": "results/final_540/figures/inter_model_agreement/pdf",
   "png_output_dir": "results/final_540/figures/inter_model_agreement/png",
-  "project_relative_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "provenance_schema_version": 2,
   "script": "scripts/figures/generate_inter_model_agreement_figures.py",
   "selected_per_run_input_files": 540,
   "selected_run_count": 540,
   "source_experiment_grid": "540 configurations",
-  "source_summary_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
   "umap_dimensions": [
     2,
     5,

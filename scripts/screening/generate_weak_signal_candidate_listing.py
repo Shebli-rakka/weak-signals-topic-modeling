@@ -4,50 +4,64 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
-import json
 import re
-from datetime import datetime, timezone
+import shutil
+import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.parquet as pq
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from scripts.lib.final_540 import (
+    CONFIGURATION_KEY,
+    FULL_SHA_PATTERN,
+    canonicalize_source_paths,
+    git_commit,
+    project_relative_path,
+    resolve_project_path,
+    sha256_file,
+    validate_final_source,
+    write_json,
+)
+from scripts.screening.weak_signal_schema import (
+    APPEARANCE_EVOLUTION_COLUMNS,
+    CANDIDATE_COLUMNS,
+    CANONICAL_SOURCE_RELATIVE,
+    CODE_COMMIT_SEMANTICS,
+    CONTEXT_COLUMNS,
+    EXPECTED_ALIGNMENTS,
+    EXPECTED_CANDIDATES,
+    EXPECTED_DIMS,
+    EXPECTED_MODEL_VOTES,
+    EXPECTED_MODELS,
+    EXPECTED_RUNS,
+    EXPECTED_SETTINGS,
+    EXPECTED_SUPPORTING_CONFIGURATIONS,
+    EXPECTED_TOPICS,
+    INTEGRATION_EVOLUTION_COLUMNS,
+    MIN_TOA_VOTES,
+    PROVENANCE_SCHEMA_VERSION,
+    RUN_KEY,
+    SETTING_KEY,
+    SOURCE_HASH_SEMANTICS,
+    SOURCE_RUN_COLUMNS,
+    SUPPORT_COLUMNS,
+    TAXONOMY_CASES,
+    TOA_CASES,
+    TOPIC_LABELS,
+    VOTE_COLUMNS,
+    setting_id,
+)
 
 
-DIMS = [2, 5, 10, 20, 30]
-ALIGNMENTS = [0.5, 0.7]
+DIMS = sorted(EXPECTED_DIMS)
+ALIGNMENTS = sorted(EXPECTED_ALIGNMENTS)
 MIN_CLUSTER_SIZES = [5, 10]
-EXPECTED_TOPICS = [
-    "T10211_drug_discovery",
-    "T10320_neural_networks",
-    "T11273_gnn",
-]
-EXPECTED_MODELS_PER_SETTING = 9
-EXPECTED_SETTING_GROUPS = 60
-EXPECTED_RUNS = 540
-TOA_CASES = {"TOAfirst", "TOAlate"}
-MIN_TOA_VOTES = 8
-
-TOPIC_LABELS = {
-    "T10211_drug_discovery": "Drug Discovery",
-    "T10320_neural_networks": "Neural Networks",
-    "T11273_gnn": "Graph Neural Networks / GNN",
-}
-
-RUN_KEY = [
-    "topic_slug",
-    "model_slug",
-    "umap_dim",
-    "alignment_threshold",
-    "hdbscan_min_cluster_size",
-]
-SETTING_KEY = [
-    "topic_slug",
-    "umap_dim",
-    "alignment_threshold",
-    "hdbscan_min_cluster_size",
-]
+EXPECTED_MODELS_PER_SETTING = EXPECTED_MODELS
+EXPECTED_SETTING_GROUPS = EXPECTED_SETTINGS
 IDENTITY_COLUMNS = ["work_id", "title", "doi", "date", "year", "TA"]
 MODEL_COLUMNS = [
     "taxonomy_case",
@@ -57,24 +71,6 @@ MODEL_COLUMNS = [
     "global_topic_id_at_TI",
     "final_global_topic_id",
 ]
-CONTEXT_COLUMNS = [
-    "work_id",
-    "title",
-    "doi",
-    "date",
-    "year",
-    "taxonomy_case",
-    "TA",
-    "TT",
-    "TI",
-    "integration_delay_years",
-    "global_topic_id_at_TI",
-    "final_global_topic_id",
-    "topic_score",
-    "topic_distance",
-]
-
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
@@ -85,16 +81,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--project",
         type=Path,
-        required=True,
-        help="Root of 03_SEPARATE_TOPIC_MODELING on the cluster.",
+        default=Path(__file__).resolve().parents[2],
+        help="Project root. Defaults to the current repository.",
     )
     parser.add_argument(
-        "--summary",
+        "--source",
         type=Path,
         default=None,
         help=(
-            "Run-summary CSV. Default: "
-            "<project>/outputs/reports/topic_modeling_all_runs_summary.csv"
+            "Validated canonical 540-row source CSV. Default: "
+            "<project>/results/final_540/source_data/"
+            "topic_modeling_configurations_540.csv"
         ),
     )
     parser.add_argument(
@@ -102,24 +99,27 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         default=None,
         help=(
-            "New preview directory. Default: "
-            "<project>/results/final_540/weak_signal_screening_preview"
+            "Final screening directory. Default: "
+            "<project>/results/final_540/weak_signal_screening"
         ),
     )
     parser.add_argument(
-        "--skip-context",
+        "--replace",
         action="store_true",
-        help="Generate the global listing without per-candidate context folders.",
+        help=(
+            "Atomically replace an existing output after the staged build "
+            "passes deep validation."
+        ),
+    )
+    parser.add_argument(
+        "--code-source-commit",
+        default=None,
+        help=(
+            "Full commit containing the generator code. Defaults to the "
+            "current Git HEAD."
+        ),
     )
     return parser.parse_args()
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for block in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def json_value(value):
@@ -139,13 +139,6 @@ def json_value(value):
     return value
 
 
-def write_json(path: Path, data: dict) -> None:
-    path.write_text(
-        json.dumps(json_value(data), ensure_ascii=False, indent=2, sort_keys=True),
-        encoding="utf-8",
-    )
-
-
 def clean_text(value) -> str:
     if pd.isna(value):
         return ""
@@ -157,66 +150,67 @@ def numeric(series: pd.Series) -> pd.Series:
     return pd.to_numeric(series, errors="coerce")
 
 
-def setting_id(dim, alignment, min_cluster_size) -> str:
-    alignment_text = f"{float(alignment):g}".replace(".", "p")
-    return f"d{int(dim)}_align{alignment_text}_mcs{int(min_cluster_size)}"
-
-
 def candidate_id(topic_slug, work_id) -> str:
     safe_work_id = re.sub(r"[^A-Za-z0-9_.-]+", "_", str(work_id)).strip("_")
     return f"{topic_slug}__{safe_work_id}"
 
 
-def trajectory_path(run_row: pd.Series) -> Path:
+def trajectory_path(run_row: pd.Series, project: Path) -> Path:
     if "run_output_dir" not in run_row or pd.isna(run_row["run_output_dir"]):
         raise ValueError("Run summary has no usable run_output_dir.")
-    return Path(str(run_row["run_output_dir"])) / "document_trajectories.parquet"
+    return (
+        resolve_project_path(str(run_row["run_output_dir"]), project)
+        / "document_trajectories.parquet"
+    )
 
 
-def read_columns(path: Path, wanted: list[str]) -> pd.DataFrame:
+def read_columns(
+    path: Path,
+    wanted: list[str],
+    *,
+    required: set[str] | None = None,
+) -> pd.DataFrame:
+    import pyarrow.parquet as pq
+
     if not path.is_file():
         raise FileNotFoundError(path)
     available = set(pq.read_schema(path).names)
-    required = {"work_id", "taxonomy_case"}
-    missing = sorted(required - available)
+    mandatory = required or {"work_id", "taxonomy_case"}
+    missing = sorted(mandatory - available)
     if missing:
         raise ValueError(f"{path} is missing required columns: {missing}")
     columns = [column for column in wanted if column in available]
     frame = pq.read_table(path, columns=columns).to_pandas()
     frame["work_id"] = frame["work_id"].astype(str)
-    return frame.drop_duplicates(subset=["work_id"], keep="first")
-
-
-def validate_grid(summary_path: Path) -> tuple[pd.DataFrame, list[str]]:
-    summary = pd.read_csv(summary_path)
-    missing = sorted(set(RUN_KEY + ["run_output_dir"]) - set(summary.columns))
-    if missing:
-        raise SystemExit(f"Run summary is missing columns: {missing}")
-
-    for column in ["umap_dim", "alignment_threshold", "hdbscan_min_cluster_size"]:
-        summary[column] = numeric(summary[column])
-
-    grid = summary[
-        summary["topic_slug"].isin(EXPECTED_TOPICS)
-        & summary["umap_dim"].isin(DIMS)
-        & summary["alignment_threshold"].isin(ALIGNMENTS)
-        & summary["hdbscan_min_cluster_size"].isin(MIN_CLUSTER_SIZES)
-    ].copy()
-
-    duplicate_mask = grid.duplicated(RUN_KEY, keep=False)
-    if duplicate_mask.any():
-        sample = grid.loc[duplicate_mask, RUN_KEY].head(20)
-        raise SystemExit(
-            "Duplicate run keys found in the canonical grid:\n"
-            + sample.to_string(index=False)
+    if frame["work_id"].duplicated().any():
+        duplicates = (
+            frame.loc[frame["work_id"].duplicated(keep=False), "work_id"]
+            .drop_duplicates()
+            .head(10)
+            .tolist()
         )
+        raise ValueError(
+            f"{path} contains duplicate work_id values: {duplicates}"
+        )
+    return frame
 
-    topics = sorted(grid["topic_slug"].astype(str).unique())
-    if topics != sorted(EXPECTED_TOPICS):
-        raise SystemExit(f"Unexpected topic grid: {topics}")
+
+def validate_grid(
+    source_path: Path,
+    project: Path,
+) -> tuple[pd.DataFrame, list[str]]:
+    grid = canonicalize_source_paths(
+        pd.read_csv(source_path),
+        project_dir=project,
+    )
+    validate_final_source(
+        grid,
+        require_run_files=True,
+        project_dir=project,
+    )
 
     model_sets = (
-        grid.groupby(SETTING_KEY)["model_slug"]
+        grid.groupby(list(SETTING_KEY))["model_slug"]
         .agg(lambda values: tuple(sorted(set(map(str, values)))))
     )
     if len(model_sets) != EXPECTED_SETTING_GROUPS:
@@ -235,13 +229,10 @@ def validate_grid(summary_path: Path) -> tuple[pd.DataFrame, list[str]]:
         raise SystemExit("The same nine model slugs are not present in every setting.")
     model_slugs = list(next(iter(distinct_model_sets)))
 
-    if len(grid) != EXPECTED_RUNS:
-        raise SystemExit(f"Expected {EXPECTED_RUNS} unique runs, found {len(grid)}.")
-
     missing_trajectories = [
-        str(trajectory_path(row))
+        str(trajectory_path(row, project))
         for _, row in grid.iterrows()
-        if not trajectory_path(row).is_file()
+        if not trajectory_path(row, project).is_file()
     ]
     if missing_trajectories:
         preview = "\n".join(missing_trajectories[:30])
@@ -250,16 +241,20 @@ def validate_grid(summary_path: Path) -> tuple[pd.DataFrame, list[str]]:
             f"{preview}"
         )
 
-    return grid.sort_values(RUN_KEY).reset_index(drop=True), model_slugs
+    return (
+        grid.sort_values("config_id", kind="stable").reset_index(drop=True),
+        model_slugs,
+    )
 
 
 def build_candidate_tables(
     grid: pd.DataFrame,
+    project: Path,
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     support_frames: list[pd.DataFrame] = []
     vote_frames: list[pd.DataFrame] = []
 
-    grouped = grid.groupby(SETTING_KEY, sort=True, dropna=False)
+    grouped = grid.groupby(list(SETTING_KEY), sort=True, dropna=False)
     total_groups = len(grouped)
 
     for group_number, (key, runs) in enumerate(grouped, start=1):
@@ -277,10 +272,24 @@ def build_candidate_tables(
         for _, run in runs.iterrows():
             model_slug = str(run["model_slug"])
             frame = read_columns(
-                trajectory_path(run),
+                trajectory_path(run, project),
                 ["work_id", *IDENTITY_COLUMNS[1:], *MODEL_COLUMNS],
+                required={"work_id", *IDENTITY_COLUMNS[1:], *MODEL_COLUMNS},
             )
             per_model[model_slug] = frame
+
+            if per_model:
+                expected_work_ids = set(
+                    next(iter(per_model.values()))["work_id"]
+                )
+                observed_work_ids = set(frame["work_id"])
+                if observed_work_ids != expected_work_ids:
+                    raise ValueError(
+                        "Trajectory work_id coverage differs across models "
+                        f"for {topic_slug}/{this_setting}/{model_slug}: "
+                        f"missing={len(expected_work_ids - observed_work_ids)}, "
+                        f"foreign={len(observed_work_ids - expected_work_ids)}"
+                    )
 
             if merged is None:
                 metadata = [
@@ -330,23 +339,7 @@ def build_candidate_tables(
         selected["setting_id"] = this_setting
         selected["agreement_ratio"] = selected["toa_votes"] / selected["n_models"]
 
-        support_columns = [
-            "candidate_id",
-            "topic_slug",
-            "topic_label",
-            "work_id",
-            *[column for column in IDENTITY_COLUMNS[1:] if column in selected.columns],
-            "setting_id",
-            "umap_dim",
-            "alignment_threshold",
-            "hdbscan_min_cluster_size",
-            "n_models",
-            "toa_votes",
-            "toafirst_votes",
-            "toalate_votes",
-            "agreement_ratio",
-        ]
-        support_frames.append(selected[support_columns].copy())
+        support_frames.append(selected[list(SUPPORT_COLUMNS)].copy())
 
         selected_ids = set(selected["work_id"].astype(str))
         for _, run in runs.iterrows():
@@ -363,24 +356,7 @@ def build_candidate_tables(
             frame["hdbscan_min_cluster_size"] = int(min_cluster_size)
             frame["model_slug"] = model_slug
             frame["is_toa_vote"] = frame["taxonomy_case"].isin(TOA_CASES)
-            vote_columns = [
-                "candidate_id",
-                "topic_slug",
-                "work_id",
-                "setting_id",
-                "umap_dim",
-                "alignment_threshold",
-                "hdbscan_min_cluster_size",
-                "model_slug",
-                "taxonomy_case",
-                "is_toa_vote",
-                *[
-                    column
-                    for column in MODEL_COLUMNS[1:]
-                    if column in frame.columns
-                ],
-            ]
-            vote_frames.append(frame[vote_columns])
+            vote_frames.append(frame[list(VOTE_COLUMNS)])
 
     if not support_frames:
         raise SystemExit("No candidate met the 8/9 TOA-vote rule.")
@@ -419,7 +395,7 @@ def build_candidate_tables(
         .sort_values(["topic_slug", "work_id"])
         .reset_index(drop=True)
     )
-    return summary, support, votes
+    return summary[list(CANDIDATE_COLUMNS)], support, votes
 
 
 def representative_support(
@@ -476,7 +452,7 @@ def trajectory_for_reference(
     grid: pd.DataFrame,
     support_row: pd.Series,
     vote_row: pd.Series,
-) -> Path:
+) -> pd.Series:
     mask = (
         (grid["topic_slug"] == support_row["topic_slug"])
         & (grid["model_slug"].astype(str) == str(vote_row["model_slug"]))
@@ -493,16 +469,32 @@ def trajectory_for_reference(
             f"Expected one reference run, found {len(matching)} for "
             f"{support_row['candidate_id']}."
         )
-    return trajectory_path(matching.iloc[0])
+    return matching.iloc[0]
 
 
 def evolution(frame: pd.DataFrame, time_column: str, count_name: str) -> pd.DataFrame:
+    expected_columns = (
+        APPEARANCE_EVOLUTION_COLUMNS
+        if time_column == "TA"
+        else INTEGRATION_EVOLUTION_COLUMNS
+    )
     if frame.empty or time_column not in frame.columns:
-        return pd.DataFrame()
+        return pd.DataFrame(columns=expected_columns)
     usable = frame.dropna(subset=[time_column]).copy()
     if usable.empty:
-        return pd.DataFrame()
-    cases = ["TOAfirst", "TOAlate", "TODlate", "Tfirst", "Tlate", "Orecent", "Oold"]
+        return pd.DataFrame(columns=expected_columns)
+    cases = sorted(
+        TAXONOMY_CASES,
+        key=(
+            "TOAfirst",
+            "TOAlate",
+            "TODlate",
+            "Tfirst",
+            "Tlate",
+            "Orecent",
+            "Oold",
+        ).index,
+    )
     result = (
         usable.groupby(time_column)
         .agg(**{count_name: ("work_id", "count")})
@@ -515,11 +507,16 @@ def evolution(frame: pd.DataFrame, time_column: str, count_name: str) -> pd.Data
             .sum()
         )
         result[f"n_{case}"] = result[time_column].map(counts).fillna(0).astype(int)
-    return result.sort_values(time_column).reset_index(drop=True)
+    return (
+        result[list(expected_columns)]
+        .sort_values(time_column)
+        .reset_index(drop=True)
+    )
 
 
 def create_candidate_contexts(
     output: Path,
+    project: Path,
     grid: pd.DataFrame,
     candidates: pd.DataFrame,
     support: pd.DataFrame,
@@ -540,12 +537,23 @@ def create_candidate_contexts(
         chosen_support, chosen_vote = representative_support(
             candidate_support, candidate_votes
         )
-        path = trajectory_for_reference(grid, chosen_support, chosen_vote)
+        reference_run = trajectory_for_reference(
+            grid,
+            chosen_support,
+            chosen_vote,
+        )
+        path = trajectory_path(reference_run, project)
         cache_key = str(path)
         if cache_key in trajectory_cache:
             frame = trajectory_cache[cache_key]
         else:
-            frame = clean_context_frame(read_columns(path, CONTEXT_COLUMNS))
+            frame = clean_context_frame(
+                read_columns(
+                    path,
+                    list(CONTEXT_COLUMNS),
+                    required=set(CONTEXT_COLUMNS),
+                )
+            )
             trajectory_cache[cache_key] = frame
 
         target_rows = frame[frame["work_id"] == str(candidate["work_id"])]
@@ -624,15 +632,19 @@ def create_candidate_contexts(
         metadata = {
             **candidate.to_dict(),
             "reference_configuration": {
+                "config_id": int(reference_run["config_id"]),
                 "setting_id": chosen_support["setting_id"],
                 "umap_dim": chosen_support["umap_dim"],
                 "alignment_threshold": chosen_support["alignment_threshold"],
                 "hdbscan_min_cluster_size": chosen_support[
                     "hdbscan_min_cluster_size"
                 ],
+                "hdbscan_min_samples": int(
+                    reference_run["hdbscan_min_samples"]
+                ),
                 "model_slug": chosen_vote["model_slug"],
                 "taxonomy_case": chosen_vote["taxonomy_case"],
-                "trajectory_path": str(path),
+                "trajectory_path": project_relative_path(path, project),
                 "selection": (
                     "Highest TOA vote count, then highest TOAfirst count, "
                     "then deterministic parameter/model order. This selects "
@@ -656,24 +668,21 @@ def create_candidate_contexts(
                 "after_creation_taxonomy_counts": case_counts_after,
             },
         }
-        write_json(folder / "candidate.json", metadata)
+        write_json(folder / "candidate.json", json_value(metadata))
 
 
-def write_readme(output: Path, include_context: bool) -> None:
-    context_text = (
-        """
+def write_readme(output: Path) -> None:
+    context_text = """
 `candidates/` contains one stable folder per candidate. Each folder contains
 candidate metadata, all supporting parameter settings, all nine model votes for
 each supporting setting, topic-creation articles, later integrated articles,
 and evolution tables by appearance and integration year.
 """
-        if include_context
-        else "\nPer-candidate context generation was skipped for this run.\n"
-    )
     text = f"""# Weak-signal candidate listing
 
 This directory contains an unordered listing of high-agreement TOA candidates
-derived from the validated 540-run experiment.
+derived from the same validated canonical 540-row source used for the final
+summaries, figure data, and figures.
 
 Selection rule: an article is included when at least {MIN_TOA_VOTES} of the
 {EXPECTED_MODELS_PER_SETTING} embedding models classify it as `TOAfirst` or
@@ -688,109 +697,251 @@ top-N rule. Candidate rows and folders use stable dataset/work identifiers.
 - `supporting_configurations.csv`: one row per candidate and qualifying setting.
 - `model_votes.csv`: the nine model classifications behind each qualifying setting.
 - `source_runs.csv`: the exact 540 validated runs used for generation.
-- `provenance.json`: grid validation, selection rule, counts, and source checksum.
+- `provenance.json`: canonical source hash, code revision, selection rule,
+  schemas, and validated counts.
 {context_text}
 ## Regeneration
 
-Run `scripts/screening/generate_weak_signal_candidate_listing.py` on the LIP6 cluster,
-then validate the preview with `scripts/screening/validate_weak_signal_candidate_listing.py`.
+The central `scripts/pipeline/build_final_540_artifacts.py` workflow regenerates
+this directory from the fresh 540 run trajectories in a staging tree, validates
+every CSV and JSON file, and promotes it atomically with the other final
+artifacts. It never reuses this checked-in directory as an input.
 """
     (output / "README.md").write_text(text, encoding="utf-8")
+
+
+def make_provenance(
+    *,
+    source_path: Path,
+    code_source_commit: str,
+    grid: pd.DataFrame,
+    model_slugs: list[str],
+    candidates: pd.DataFrame,
+    support: pd.DataFrame,
+    votes: pd.DataFrame,
+    generator: str = (
+        "scripts/screening/generate_weak_signal_candidate_listing.py"
+    ),
+) -> dict:
+    topic_counts = (
+        candidates["topic_slug"].value_counts().sort_index().to_dict()
+    )
+    return {
+        "provenance_schema_version": PROVENANCE_SCHEMA_VERSION,
+        "generator": generator,
+        "validator": (
+            "scripts/screening/"
+            "validate_weak_signal_candidate_listing.py"
+        ),
+        "canonical_source_path": CANONICAL_SOURCE_RELATIVE.as_posix(),
+        "canonical_source_sha256": sha256_file(source_path),
+        "canonical_source_sha256_semantics": SOURCE_HASH_SEMANTICS,
+        "code_source_commit": code_source_commit,
+        "code_source_commit_semantics": CODE_COMMIT_SEMANTICS,
+        "validated_run_count": len(grid),
+        "validated_setting_group_count": EXPECTED_SETTING_GROUPS,
+        "models_per_setting": EXPECTED_MODELS_PER_SETTING,
+        "model_slugs": model_slugs,
+        "topics": sorted(EXPECTED_TOPICS),
+        "umap_dimensions": DIMS,
+        "alignment_thresholds": ALIGNMENTS,
+        "hdbscan_min_cluster_sizes": MIN_CLUSTER_SIZES,
+        "run_key_columns": list(RUN_KEY),
+        "selection": {
+            "accepted_taxonomy_cases": sorted(TOA_CASES),
+            "minimum_toa_votes": MIN_TOA_VOTES,
+            "required_models_per_setting": EXPECTED_MODELS_PER_SETTING,
+            "candidate_scope": "all qualifying candidates; no truncation",
+        },
+        "candidate_count": len(candidates),
+        "candidate_count_by_topic": topic_counts,
+        "supporting_configuration_count": len(support),
+        "model_vote_row_count": len(votes),
+        "per_candidate_context_generated": True,
+        "csv_schemas": {
+            "candidates.csv": list(CANDIDATE_COLUMNS),
+            "supporting_configurations.csv": list(SUPPORT_COLUMNS),
+            "model_votes.csv": list(VOTE_COLUMNS),
+            "source_runs.csv": list(SOURCE_RUN_COLUMNS),
+            "candidate_context": {
+                "articles": list(CONTEXT_COLUMNS),
+                "evolution_by_appearance_year": list(
+                    APPEARANCE_EVOLUTION_COLUMNS
+                ),
+                "evolution_by_integration_year": list(
+                    INTEGRATION_EVOLUTION_COLUMNS
+                ),
+            },
+        },
+    }
+
+
+def resolve_code_source_commit(
+    project: Path,
+    explicit: str | None,
+) -> str:
+    value = explicit or git_commit(project)
+    if value is None or not FULL_SHA_PATTERN.fullmatch(value):
+        raise ValueError(
+            "A full 40-character code source commit is required for "
+            "screening provenance."
+        )
+    return value
+
+
+def promote_screening(staged: Path, output: Path) -> None:
+    backup = output.parent / f".{output.name}.backup"
+    if backup.exists():
+        raise FileExistsError(
+            f"Refusing to overwrite leftover screening backup: {backup}"
+        )
+    moved_old = False
+    try:
+        if output.exists():
+            output.rename(backup)
+            moved_old = True
+        staged.rename(output)
+    except Exception:
+        if output.exists() and not staged.exists():
+            output.rename(staged)
+        if moved_old and backup.exists() and not output.exists():
+            backup.rename(output)
+        raise
+    else:
+        if backup.exists():
+            shutil.rmtree(backup)
+
+
+def build_screening(
+    *,
+    project: Path,
+    source_path: Path,
+    output: Path,
+    code_source_commit: str,
+    replace: bool,
+) -> Path:
+    if not source_path.is_file():
+        raise FileNotFoundError(f"Missing canonical source: {source_path}")
+    if output.exists() and not replace:
+        raise FileExistsError(
+            f"Output already exists: {output}. Pass --replace to replace it "
+            "only after a staged build passes validation."
+        )
+
+    output.parent.mkdir(parents=True, exist_ok=True)
+    staging_parent = Path(
+        tempfile.mkdtemp(
+            prefix=f".{output.name}.staging.",
+            dir=output.parent,
+        )
+    )
+    staged = staging_parent / output.name
+    staged.mkdir()
+
+    try:
+        grid, model_slugs = validate_grid(source_path, project)
+        print(
+            f"Validated {len(grid)} unique runs, "
+            f"{EXPECTED_SETTING_GROUPS} settings, {len(model_slugs)} models."
+        )
+        candidates, support, votes = build_candidate_tables(grid, project)
+        counts = {
+            "candidates": len(candidates),
+            "supporting_configurations": len(support),
+            "model_votes": len(votes),
+        }
+        expected_counts = {
+            "candidates": EXPECTED_CANDIDATES,
+            "supporting_configurations": (
+                EXPECTED_SUPPORTING_CONFIGURATIONS
+            ),
+            "model_votes": EXPECTED_MODEL_VOTES,
+        }
+        if counts != expected_counts:
+            raise ValueError(
+                "Screening scientific counts changed. Investigate the run "
+                f"inputs and selection logic before accepting: observed="
+                f"{counts}, expected={expected_counts}"
+            )
+
+        candidates.to_csv(staged / "candidates.csv", index=False)
+        support.to_csv(staged / "supporting_configurations.csv", index=False)
+        votes.to_csv(staged / "model_votes.csv", index=False)
+
+        grid[list(SOURCE_RUN_COLUMNS)].to_csv(
+            staged / "source_runs.csv",
+            index=False,
+        )
+
+        create_candidate_contexts(
+            staged,
+            project,
+            grid,
+            candidates,
+            support,
+            votes,
+        )
+
+        provenance = make_provenance(
+            source_path=source_path,
+            code_source_commit=code_source_commit,
+            grid=grid,
+            model_slugs=model_slugs,
+            candidates=candidates,
+            support=support,
+            votes=votes,
+        )
+        write_json(staged / "provenance.json", json_value(provenance))
+        write_readme(staged)
+
+        from scripts.screening.validate_weak_signal_candidate_listing import (
+            validate_screening,
+        )
+
+        validate_screening(
+            staged,
+            source_path=source_path,
+            project=project,
+            expected_code_source_commit=code_source_commit,
+        )
+        promote_screening(staged, output)
+    except Exception:
+        shutil.rmtree(staging_parent, ignore_errors=True)
+        raise
+    else:
+        shutil.rmtree(staging_parent, ignore_errors=True)
+
+    print("\nGeneration completed.")
+    print("Screening:", output)
+    print("Candidates:", len(candidates))
+    print(candidates["topic_slug"].value_counts().sort_index().to_string())
+    return output
 
 
 def main() -> None:
     args = parse_args()
     project = args.project.expanduser().resolve()
-    summary_path = (
-        args.summary.expanduser().resolve()
-        if args.summary
-        else project / "outputs/reports/topic_modeling_all_runs_summary.csv"
+    source_path = (
+        args.source.expanduser().resolve()
+        if args.source
+        else project / CANONICAL_SOURCE_RELATIVE
     )
     output = (
         args.output.expanduser().resolve()
         if args.output
-        else project / "results/final_540/weak_signal_screening_preview"
+        else project / "results/final_540/weak_signal_screening"
     )
-
-    if not summary_path.is_file():
-        raise SystemExit(f"Missing run summary: {summary_path}")
-    if output.exists():
-        raise SystemExit(
-            f"Output already exists: {output}\n"
-            "Choose a new preview path or move the existing preview aside."
-        )
-    output.mkdir(parents=True)
-
-    try:
-        grid, model_slugs = validate_grid(summary_path)
-        print(
-            f"Validated {len(grid)} unique runs, "
-            f"{EXPECTED_SETTING_GROUPS} settings, {len(model_slugs)} models."
-        )
-        candidates, support, votes = build_candidate_tables(grid)
-
-        candidates.to_csv(output / "candidates.csv", index=False)
-        support.to_csv(output / "supporting_configurations.csv", index=False)
-        votes.to_csv(output / "model_votes.csv", index=False)
-
-        source_columns = [
-            *RUN_KEY,
-            *[
-                column
-                for column in ["config_id", "setting", "run_output_dir"]
-                if column in grid.columns
-            ],
-        ]
-        grid[source_columns].to_csv(output / "source_runs.csv", index=False)
-
-        if not args.skip_context:
-            create_candidate_contexts(
-                output, grid, candidates, support, votes
-            )
-
-        topic_counts = (
-            candidates["topic_slug"].value_counts().sort_index().to_dict()
-        )
-        provenance = {
-            "generated_at_utc": datetime.now(timezone.utc).isoformat(),
-            "generator": Path(__file__).name,
-            "summary_path": str(summary_path),
-            "summary_sha256": sha256(summary_path),
-            "validated_run_count": len(grid),
-            "validated_setting_group_count": EXPECTED_SETTING_GROUPS,
-            "models_per_setting": EXPECTED_MODELS_PER_SETTING,
-            "model_slugs": model_slugs,
-            "topics": EXPECTED_TOPICS,
-            "umap_dimensions": DIMS,
-            "alignment_thresholds": ALIGNMENTS,
-            "hdbscan_min_cluster_sizes": MIN_CLUSTER_SIZES,
-            "run_key_columns": RUN_KEY,
-            "selection": {
-                "accepted_taxonomy_cases": sorted(TOA_CASES),
-                "minimum_toa_votes": MIN_TOA_VOTES,
-                "required_models_per_setting": EXPECTED_MODELS_PER_SETTING,
-                "candidate_scope": "all qualifying candidates; no truncation",
-            },
-            "candidate_count": len(candidates),
-            "candidate_count_by_topic": topic_counts,
-            "supporting_configuration_count": len(support),
-            "model_vote_row_count": len(votes),
-            "per_candidate_context_generated": not args.skip_context,
-        }
-        write_json(output / "provenance.json", provenance)
-        write_readme(output, include_context=not args.skip_context)
-    except Exception:
-        marker = output / "GENERATION_INCOMPLETE.txt"
-        marker.write_text(
-            "Generation failed. Do not install this preview.\n",
-            encoding="utf-8",
-        )
-        raise
-
-    print("\nGeneration completed.")
-    print("Preview:", output)
-    print("Candidates:", len(candidates))
-    print(candidates["topic_slug"].value_counts().sort_index().to_string())
+    code_source_commit = resolve_code_source_commit(
+        project,
+        args.code_source_commit,
+    )
+    build_screening(
+        project=project,
+        source_path=source_path,
+        output=output,
+        code_source_commit=code_source_commit,
+        replace=args.replace,
+    )
 
 
 if __name__ == "__main__":

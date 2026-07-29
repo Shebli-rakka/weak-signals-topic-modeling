@@ -23,12 +23,14 @@
   "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
+    "config_id": 157,
     "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
     "model_slug": "bge_small_en_v1_5",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d30_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d30_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 30
   },
   "reference_temporal_information": {

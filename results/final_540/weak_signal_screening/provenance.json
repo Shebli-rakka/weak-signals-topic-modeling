@@ -9,8 +9,120 @@
     "T10320_neural_networks": 479,
     "T11273_gnn": 219
   },
-  "generated_at_utc": "2026-07-27T12:30:21.680224+00:00",
-  "generator": "generate_weak_signal_candidate_listing.py",
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cfb276dd785d3e3bb662e0335c91d032b39203f8",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
+  "csv_schemas": {
+    "candidate_context": {
+      "articles": [
+        "work_id",
+        "title",
+        "doi",
+        "date",
+        "year",
+        "taxonomy_case",
+        "TA",
+        "TT",
+        "TI",
+        "integration_delay_years",
+        "global_topic_id_at_TI",
+        "final_global_topic_id",
+        "topic_score",
+        "topic_distance"
+      ],
+      "evolution_by_appearance_year": [
+        "TA",
+        "n_articles",
+        "n_TOAfirst",
+        "n_TOAlate",
+        "n_TODlate",
+        "n_Tfirst",
+        "n_Tlate",
+        "n_Orecent",
+        "n_Oold"
+      ],
+      "evolution_by_integration_year": [
+        "TI",
+        "n_integrated_articles",
+        "n_TOAfirst",
+        "n_TOAlate",
+        "n_TODlate",
+        "n_Tfirst",
+        "n_Tlate",
+        "n_Orecent",
+        "n_Oold"
+      ]
+    },
+    "candidates.csv": [
+      "candidate_id",
+      "topic_slug",
+      "topic_label",
+      "work_id",
+      "title",
+      "doi",
+      "date",
+      "year",
+      "TA",
+      "max_toa_votes",
+      "max_toafirst_votes",
+      "max_toalate_votes",
+      "max_agreement_ratio",
+      "n_supporting_settings"
+    ],
+    "model_votes.csv": [
+      "candidate_id",
+      "topic_slug",
+      "work_id",
+      "setting_id",
+      "umap_dim",
+      "alignment_threshold",
+      "hdbscan_min_cluster_size",
+      "model_slug",
+      "taxonomy_case",
+      "is_toa_vote",
+      "TT",
+      "TI",
+      "integration_delay_years",
+      "global_topic_id_at_TI",
+      "final_global_topic_id"
+    ],
+    "source_runs.csv": [
+      "config_id",
+      "topic_id",
+      "topic_slug",
+      "model_id",
+      "model_slug",
+      "umap_dim",
+      "alignment_threshold",
+      "hdbscan_min_cluster_size",
+      "hdbscan_min_samples",
+      "run_output_dir",
+      "summary_path"
+    ],
+    "supporting_configurations.csv": [
+      "candidate_id",
+      "topic_slug",
+      "topic_label",
+      "work_id",
+      "title",
+      "doi",
+      "date",
+      "year",
+      "TA",
+      "setting_id",
+      "umap_dim",
+      "alignment_threshold",
+      "hdbscan_min_cluster_size",
+      "n_models",
+      "toa_votes",
+      "toafirst_votes",
+      "toalate_votes",
+      "agreement_ratio"
+    ]
+  },
+  "generator": "scripts/screening/resynchronize_checked_in_screening.py",
   "hdbscan_min_cluster_sizes": [
     5,
     10
@@ -29,13 +141,16 @@
   "model_vote_row_count": 50904,
   "models_per_setting": 9,
   "per_candidate_context_generated": true,
+  "provenance_schema_version": 2,
   "run_key_columns": [
     "topic_slug",
     "model_slug",
     "umap_dim",
     "alignment_threshold",
-    "hdbscan_min_cluster_size"
+    "hdbscan_min_cluster_size",
+    "hdbscan_min_samples"
   ],
+  "scientific_payload_origin": "Audited PR4 screening tables; IDs, paths, empty-table schemas, and provenance resynchronized against the canonical source. Fresh pipeline runs use all 540 trajectories instead.",
   "selection": {
     "accepted_taxonomy_cases": [
       "TOAfirst",
@@ -45,8 +160,6 @@
     "minimum_toa_votes": 8,
     "required_models_per_setting": 9
   },
-  "summary_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "summary_sha256": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174",
   "supporting_configuration_count": 5656,
   "topics": [
     "T10211_drug_discovery",
@@ -61,5 +174,6 @@
     30
   ],
   "validated_run_count": 540,
-  "validated_setting_group_count": 60
+  "validated_setting_group_count": 60,
+  "validator": "scripts/screening/validate_weak_signal_candidate_listing.py"
 }

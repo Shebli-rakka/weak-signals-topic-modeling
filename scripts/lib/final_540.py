@@ -85,6 +85,15 @@ PATH_COLUMNS = (
 )
 
 FULL_SHA_PATTERN = re.compile(r"^[0-9a-f]{40}$")
+PROVENANCE_SCHEMA_VERSION = 2
+CANONICAL_SOURCE_SHA256_SEMANTICS = (
+    "SHA-256 of the exact canonical 540-row scientific source CSV consumed "
+    "by the builder."
+)
+CODE_SOURCE_COMMIT_SEMANTICS = (
+    "Full Git commit containing the committed builder and validator code used "
+    "for generation. Generated artifacts may be committed in a later commit."
+)
 
 
 def sha256_file(path: Path) -> str:
@@ -159,6 +168,108 @@ def canonicalize_source_paths(
     return result
 
 
+def validate_canonical_configuration_mapping(
+    frame: pd.DataFrame,
+    *,
+    project_dir: Path = PROJECT_DIR,
+    grid_path: Path | None = None,
+) -> None:
+    """Verify that every scientific key maps to its canonical ID.
+
+    Configuration IDs are provenance identifiers, not row positions.  This
+    check deliberately joins on the stable scientific key so reordered source
+    rows cannot alter the mapping and legacy reused IDs cannot pass.
+    """
+
+    expected_path = (
+        grid_path
+        if grid_path is not None
+        else project_dir / "configs/experiment_grid.csv"
+    )
+    if not expected_path.is_file():
+        raise FileNotFoundError(
+            f"Canonical experiment grid is missing: {expected_path}"
+        )
+    expected = pd.read_csv(expected_path)
+    required = {"config_id", *CONFIGURATION_KEY}
+    for label, candidate in (
+        ("final source", frame),
+        ("canonical experiment grid", expected),
+    ):
+        missing = sorted(required - set(candidate.columns))
+        if missing:
+            raise ValueError(f"{label} is missing mapping columns: {missing}")
+        if candidate.duplicated(CONFIGURATION_KEY).any():
+            raise ValueError(
+                f"{label} contains duplicate scientific configuration keys"
+            )
+
+    scientific = frame[list(required)].copy()
+    canonical = expected[list(required)].copy()
+    integer_columns = (
+        "config_id",
+        "umap_dim",
+        "hdbscan_min_cluster_size",
+        "hdbscan_min_samples",
+    )
+    for candidate in (scientific, canonical):
+        for column in integer_columns:
+            values = pd.to_numeric(candidate[column], errors="coerce")
+            if values.isna().any() or not np.allclose(
+                values,
+                np.round(values),
+                rtol=0,
+                atol=0,
+            ):
+                raise ValueError(
+                    f"Invalid integer values in mapping column {column}"
+                )
+            candidate[column] = values.astype(int)
+        candidate["alignment_threshold"] = pd.to_numeric(
+            candidate["alignment_threshold"],
+            errors="coerce",
+        )
+        if candidate["alignment_threshold"].isna().any():
+            raise ValueError(
+                "Invalid alignment_threshold values in configuration mapping"
+            )
+        for column in ("topic_slug", "model_slug"):
+            candidate[column] = candidate[column].astype(str)
+
+    merged = scientific.merge(
+        canonical,
+        on=CONFIGURATION_KEY,
+        how="outer",
+        suffixes=("_source", "_canonical"),
+        indicator=True,
+        validate="one_to_one",
+    )
+    foreign = merged[merged["_merge"] == "left_only"]
+    missing = merged[merged["_merge"] == "right_only"]
+    matched = merged[merged["_merge"] == "both"]
+    mismatched = matched[
+        matched["config_id_source"] != matched["config_id_canonical"]
+    ]
+    if not foreign.empty or not missing.empty or not mismatched.empty:
+        mismatch_preview = mismatched[
+            [
+                *CONFIGURATION_KEY,
+                "config_id_source",
+                "config_id_canonical",
+            ]
+        ].head(10)
+        raise ValueError(
+            "Canonical configuration mapping mismatch: "
+            f"foreign={len(foreign)}, missing={len(missing)}, "
+            f"wrong_ids={len(mismatched)}"
+            + (
+                "\n" + mismatch_preview.to_string(index=False)
+                if not mismatch_preview.empty
+                else ""
+            )
+        )
+
+
 def _numeric_set(series: pd.Series, integer: bool = False) -> set:
     values = pd.to_numeric(series, errors="coerce")
     if values.isna().any():
@@ -175,6 +286,7 @@ def validate_final_source(
     *,
     require_run_files: bool = False,
     project_dir: Path = PROJECT_DIR,
+    verify_canonical_mapping: bool = True,
 ) -> dict[str, Any]:
     missing_columns = sorted(REQUIRED_SOURCE_COLUMNS - set(frame.columns))
     if missing_columns:
@@ -352,6 +464,15 @@ def validate_final_source(
                     "resolved embedding revisions do not match requested "
                     "model_revision values"
                 )
+
+    if not errors and verify_canonical_mapping:
+        try:
+            validate_canonical_configuration_mapping(
+                frame,
+                project_dir=project_dir,
+            )
+        except (FileNotFoundError, ValueError) as exc:
+            errors.append(str(exc))
 
     run_dirs: list[Path] = []
     if require_run_files and not errors:

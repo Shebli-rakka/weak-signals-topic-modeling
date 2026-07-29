@@ -3,6 +3,11 @@
     "model_level": "Mean, median, minimum, and maximum across 20 configurations per topic/model pair.",
     "topic_level": "Mean, median, minimum, and maximum across 180 configurations per topic."
   },
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "figures": [
     "global_final_clusters_by_model",
     "global_final_clusters_by_topic",
@@ -16,7 +21,6 @@
     "scripts/figures/generate_global_metrics_figures.py"
   ],
   "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
-  "git_commit": "abe932adf782febf42ae0291efdcd006392f90b3",
   "grid": {
     "alignment_thresholds": [
       0.5,
@@ -123,7 +127,7 @@
       30
     ]
   },
-  "project_relative_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "provenance_schema_version": 2,
   "redundancy_policy": {
     "comparison_dashboard": "Removed because it duplicates individual topic-level figures.",
     "silhouette_figures": "Handled in a dedicated silhouette result family, not global_metrics.",
@@ -137,7 +141,6 @@
     "sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
     "unique_full_grid_configurations": 540
   },
-  "source_summary_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
   "validated_configuration_count": 540,
   "validation_notes": {
     "n_outlier_phase_documents": "Number of documents whose first_outlier_index is non-null, meaning they were observed as an outlier at least once in any cumulative window. This metric is bounded by n_integrated_outliers and n_articles, but is not required to equal the sum of final taxonomy outlier categories."

@@ -149,6 +149,12 @@ are grouped by function under `scripts/pipeline/`, `scripts/figures/`,
 files remain under `slurm/` because they define cluster jobs rather than
 scientific processing.
 
+The final artifact command also rebuilds `weak_signal_screening` from the same
+validated canonical 540-row source. It stages and deeply validates every
+screening CSV and JSON file before atomically promoting screening together with
+the source, summaries, figure data, and figures. Existing checked-in screening
+artifacts are outputs only and are never accepted as inputs to a fresh build.
+
 Check the cluster environment:
 
 ```bash

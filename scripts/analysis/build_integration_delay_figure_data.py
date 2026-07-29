@@ -12,7 +12,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scripts.lib.common import PROJECT_DIR
 from scripts.lib.final_540 import (
+    CODE_SOURCE_COMMIT_SEMANTICS,
     EXPECTED_CONFIGURATIONS,
+    PROVENANCE_SCHEMA_VERSION,
     canonicalize_source_paths,
     git_commit,
     project_relative_path,
@@ -377,7 +379,9 @@ def build(
 
     metadata = {
         "generated_at_utc": utc_now(),
-        "git_commit": git_commit(project_dir),
+        "provenance_schema_version": PROVENANCE_SCHEMA_VERSION,
+        "code_source_commit": git_commit(project_dir),
+        "code_source_commit_semantics": CODE_SOURCE_COMMIT_SEMANTICS,
         "generating_script": (
             "scripts/analysis/build_integration_delay_figure_data.py"
         ),

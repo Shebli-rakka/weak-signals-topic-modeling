@@ -1,12 +1,16 @@
 {
   "aggregation": "mean silhouette over alignment thresholds and HDBSCAN min_cluster_size for each dataset/model/UMAP dimension",
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "color_map": "cividis",
   "data_output_dir": "results/final_540/figure_data/silhouette_heatmaps",
   "generating_scripts": [
     "scripts/figures/generate_silhouette_heatmaps.py"
   ],
   "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
-  "git_commit": "abe932adf782febf42ae0291efdcd006392f90b3",
   "input_file": "results/final_540/source_data/topic_modeling_configurations_540.csv",
   "model_column": "model_slug",
   "output_file_inventory": [
@@ -57,13 +61,12 @@
   },
   "pdf_output_dir": "results/final_540/figures/silhouette_heatmaps/pdf",
   "png_output_dir": "results/final_540/figures/silhouette_heatmaps/png",
-  "project_relative_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "provenance_schema_version": 2,
   "rows_in_input": 540,
   "script": "scripts/figures/generate_silhouette_heatmaps.py",
   "selected_per_run_input_files": 0,
   "selected_run_count": 540,
   "silhouette_column": "silhouette_sampled_final_window",
-  "source_summary_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
   "topic_column": "topic_slug",
   "umap_column": "umap_dim",
   "umap_dimensions": [

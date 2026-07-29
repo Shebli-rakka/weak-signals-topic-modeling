@@ -88,7 +88,9 @@ Validated totals:
 - distinct candidates: 1,123;
 - supporting-configuration rows: 5,656;
 - model-vote rows: 50,904;
-- candidate detail folders: 1,123.
+- candidate detail folders: 1,123;
+- parseable screening CSV files: 6,742;
+- parseable screening JSON files: 1,124.
 
 Candidates by corpus:
 
@@ -100,6 +102,31 @@ This listing is exhaustive and unranked. It records candidate evidence across
 the 540 runs but does not assign a quality score, a `strong/probable` label, or
 an automatic scientific ranking. Scientific interpretation and case-study
 selection remain separate steps.
+
+Every zero-row screening table is still a schema-valid CSV with headers.
+`source_runs.csv` uses the canonical configuration IDs `0–539`, joined by the
+stable scientific key rather than by row position.
+
+### Screening and figure provenance
+
+The primary reproducibility identifier is `canonical_source_sha256`: the
+SHA-256 of the exact canonical 540-row CSV consumed by the builder.
+`canonical_source_path` is its project-relative location.
+
+`code_source_commit` is a full Git commit containing the committed builder and
+validator code used to generate the artifact. Generated artifacts may be
+committed later, so this definition avoids asking a file to contain the hash of
+the commit that contains that same file. `code_source_commit_semantics` and
+`canonical_source_sha256_semantics` record these definitions directly in every
+metadata file. The obsolete ambiguous `git_commit` field is not valid final
+provenance.
+
+The one-time
+`scripts/screening/resynchronize_checked_in_screening.py` migration repairs the
+audited PR4 snapshot's legacy IDs, paths, empty-table headers, and provenance.
+It is not part of normal pipeline execution. Fresh runs always invoke
+`generate_weak_signal_candidate_listing.py` from the central final-artifact
+builder and recompute screening from the 540 trajectory files.
 
 The deleted legacy files
 `weak_signal_candidates_ranked.csv`,

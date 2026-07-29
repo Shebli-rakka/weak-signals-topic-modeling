@@ -5,6 +5,11 @@
     "mean_by_topic_umap": "36 configurations per topic and UMAP dimension.",
     "top15_by_topic": "Fifteen highest silhouette scores selected independently for each dataset."
   },
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "excluded_runs": {
     "alignment_0_3_sensitivity_runs": "Not included. The source contains only alignment thresholds 0.5 and 0.7."
   },
@@ -12,7 +17,6 @@
     "scripts/figures/generate_silhouette_summary_figures.py"
   ],
   "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
-  "git_commit": "abe932adf782febf42ae0291efdcd006392f90b3",
   "grid": {
     "alignment_thresholds": [
       0.5,
@@ -111,7 +115,7 @@
       30
     ]
   },
-  "project_relative_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "provenance_schema_version": 2,
   "script": "scripts/figures/generate_silhouette_summary_figures.py",
   "selected_per_run_input_files": 0,
   "selected_run_count": 540,
@@ -122,6 +126,5 @@
     "silhouette_column": "silhouette_sampled_final_window",
     "unique_full_grid_configurations": 540
   },
-  "source_summary_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
   "validated_configuration_count": 540
 }

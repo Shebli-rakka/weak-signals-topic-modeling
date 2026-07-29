@@ -18,7 +18,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scripts.lib.common import PROJECT_DIR
 from scripts.lib.final_540 import (
+    CANONICAL_SOURCE_SHA256_SEMANTICS,
+    CODE_SOURCE_COMMIT_SEMANTICS,
     EXPECTED_CONFIGURATIONS,
+    FULL_SHA_PATTERN,
+    PROVENANCE_SCHEMA_VERSION,
     canonicalize_source_paths,
     git_commit,
     project_relative_path,
@@ -26,6 +30,9 @@ from scripts.lib.final_540 import (
     utc_now,
     validate_final_source,
     write_json,
+)
+from scripts.screening.validate_weak_signal_candidate_listing import (
+    validate_screening,
 )
 
 
@@ -38,7 +45,13 @@ COLLECTED_SOURCE = (
     / "outputs/reports/topic_modeling_all_runs_summary.csv"
 )
 FINAL_ROOT = PROJECT_DIR / "results/final_540"
-PUBLISH_DIRECTORIES = ("source_data", "figure_data", "figures", "summaries")
+PUBLISH_DIRECTORIES = (
+    "source_data",
+    "figure_data",
+    "figures",
+    "summaries",
+    "weak_signal_screening",
+)
 FAMILIES = (
     "global_metrics",
     "silhouette_heatmaps",
@@ -161,9 +174,10 @@ def enrich_metadata(
     source_path: Path,
     source: pd.DataFrame,
     validation: dict[str, Any],
+    *,
+    code_source_commit: str,
 ) -> None:
     fingerprint = sha256_file(source_path)
-    commit = git_commit(PROJECT_DIR)
     generation_time = utc_now()
 
     for family in FAMILIES:
@@ -180,12 +194,30 @@ def enrich_metadata(
             payload,
             staging_root=staging_root,
         )
+        for obsolete in (
+            "git_commit",
+            "project_relative_source_path",
+            "source_summary_sha256",
+        ):
+            payload.pop(obsolete, None)
+        checksums = payload.get("source_checksums_sha256")
+        if isinstance(checksums, dict):
+            checksums.pop("topic_modeling_all_runs_summary.csv", None)
+            checksums[CANONICAL_SOURCE_RELATIVE.as_posix()] = fingerprint
         payload.update(
             {
-                "project_relative_source_path": (
+                "provenance_schema_version": PROVENANCE_SCHEMA_VERSION,
+                "canonical_source_path": (
                     CANONICAL_SOURCE_RELATIVE.as_posix()
                 ),
-                "source_summary_sha256": fingerprint,
+                "canonical_source_sha256": fingerprint,
+                "canonical_source_sha256_semantics": (
+                    CANONICAL_SOURCE_SHA256_SEMANTICS
+                ),
+                "code_source_commit": code_source_commit,
+                "code_source_commit_semantics": (
+                    CODE_SOURCE_COMMIT_SEMANTICS
+                ),
                 "validated_configuration_count": EXPECTED_CONFIGURATIONS,
                 "selected_run_count": EXPECTED_CONFIGURATIONS,
                 "parameter_domains": {
@@ -205,7 +237,6 @@ def enrich_metadata(
                     family,
                 ),
                 "generation_time_utc": generation_time,
-                "git_commit": commit,
             }
         )
         payload.setdefault(
@@ -227,7 +258,7 @@ def enrich_metadata(
             / METADATA_FILENAMES[family]
         )
         payload = json.loads(path.read_text(encoding="utf-8"))
-        observed.add(payload.get("source_summary_sha256"))
+        observed.add(payload.get("canonical_source_sha256"))
     if observed != {fingerprint}:
         raise ValueError(
             "Final families do not share one source summary fingerprint: "
@@ -252,11 +283,132 @@ def enrich_metadata(
         write_json(summary_metadata_path, summary_metadata)
 
 
+def validate_final_provenance(
+    staging_root: Path,
+    source_path: Path,
+    *,
+    expected_code_source_commit: str | None = None,
+) -> None:
+    fingerprint = sha256_file(source_path)
+    observed_hashes: set[str | None] = set()
+    observed_commits: set[str | None] = set()
+    for family in FAMILIES:
+        metadata_path = (
+            staging_root
+            / "figure_data"
+            / family
+            / METADATA_FILENAMES[family]
+        )
+        payload = json.loads(metadata_path.read_text(encoding="utf-8"))
+        obsolete = {
+            "git_commit",
+            "project_relative_source_path",
+            "source_summary_sha256",
+        } & set(payload)
+        if obsolete:
+            raise ValueError(
+                f"{metadata_path} contains obsolete provenance fields: "
+                f"{sorted(obsolete)}"
+            )
+        expected_values = {
+            "provenance_schema_version": PROVENANCE_SCHEMA_VERSION,
+            "canonical_source_path": CANONICAL_SOURCE_RELATIVE.as_posix(),
+            "canonical_source_sha256": fingerprint,
+            "canonical_source_sha256_semantics": (
+                CANONICAL_SOURCE_SHA256_SEMANTICS
+            ),
+            "code_source_commit_semantics": (
+                CODE_SOURCE_COMMIT_SEMANTICS
+            ),
+            "validated_configuration_count": EXPECTED_CONFIGURATIONS,
+            "selected_run_count": EXPECTED_CONFIGURATIONS,
+        }
+        for key, expected in expected_values.items():
+            if payload.get(key) != expected:
+                raise ValueError(
+                    f"{metadata_path} {key} mismatch: "
+                    f"{payload.get(key)!r} != {expected!r}"
+                )
+        checksums = payload.get("source_checksums_sha256")
+        if isinstance(checksums, dict):
+            if "topic_modeling_all_runs_summary.csv" in checksums:
+                raise ValueError(
+                    f"{metadata_path} retains an archived source checksum"
+                )
+            if (
+                checksums.get(CANONICAL_SOURCE_RELATIVE.as_posix())
+                != fingerprint
+            ):
+                raise ValueError(
+                    f"{metadata_path} nested source checksum does not match "
+                    "the canonical source"
+                )
+        commit = payload.get("code_source_commit")
+        if not isinstance(commit, str) or not FULL_SHA_PATTERN.fullmatch(
+            commit
+        ):
+            raise ValueError(
+                f"{metadata_path} has no full code_source_commit"
+            )
+        if commit == "abe932adf782febf42ae0291efdcd006392f90b3":
+            raise ValueError(
+                f"{metadata_path} retains obsolete abe932a provenance"
+            )
+        if (
+            expected_code_source_commit is not None
+            and commit != expected_code_source_commit
+        ):
+            raise ValueError(
+                f"{metadata_path} has stale or foreign code provenance: "
+                f"{commit} != {expected_code_source_commit}"
+            )
+        observed_hashes.add(payload.get("canonical_source_sha256"))
+        observed_commits.add(commit)
+
+    if observed_hashes != {fingerprint}:
+        raise ValueError(
+            "The five figure families do not share the canonical source hash"
+        )
+    if expected_code_source_commit is not None and observed_commits != {
+        expected_code_source_commit
+    }:
+        raise ValueError(
+            "Fresh figure families do not share one code source commit"
+        )
+
+    summary_metadata_path = (
+        staging_root / "summaries/generation_metadata.json"
+    )
+    summary_metadata = json.loads(
+        summary_metadata_path.read_text(encoding="utf-8")
+    )
+    if (
+        summary_metadata.get("source_file")
+        != CANONICAL_SOURCE_RELATIVE.as_posix()
+        or summary_metadata.get("source_sha256") != fingerprint
+    ):
+        raise ValueError(
+            "Summary provenance does not match the canonical source"
+        )
+
+    screening_audit = validate_screening(
+        staging_root / "weak_signal_screening",
+        source_path=source_path,
+        project=PROJECT_DIR,
+        expected_code_source_commit=expected_code_source_commit,
+    )
+    if screening_audit["canonical_source_sha256"] != fingerprint:
+        raise ValueError(
+            "Screening provenance does not match the canonical source"
+        )
+
+
 def validate_tabular_files(staging_root: Path) -> None:
     roots = [
         staging_root / "source_data",
         staging_root / "figure_data",
         staging_root / "summaries",
+        staging_root / "weak_signal_screening",
     ]
     for root in roots:
         for path in sorted(root.rglob("*.csv")):
@@ -398,6 +550,15 @@ def promote(staging_root: Path, final_root: Path) -> None:
 
 def build(*, publish: bool = True, keep_staging: bool = False) -> Path:
     source = collect_source()
+    code_source_commit = git_commit(PROJECT_DIR)
+    if (
+        code_source_commit is None
+        or not FULL_SHA_PATTERN.fullmatch(code_source_commit)
+    ):
+        raise ValueError(
+            "Final artifact generation requires a full committed code "
+            "source revision."
+        )
     results_dir = PROJECT_DIR / "results"
     staging_root = Path(
         tempfile.mkdtemp(
@@ -440,6 +601,17 @@ def build(*, publish: bool = True, keep_staging: bool = False) -> Path:
             "--output-dir",
             str(staging_root / "summaries"),
         )
+        run_python(
+            "scripts/screening/generate_weak_signal_candidate_listing.py",
+            "--project",
+            str(PROJECT_DIR),
+            "--source",
+            str(canonical_source),
+            "--output",
+            str(staging_root / "weak_signal_screening"),
+            "--code-source-commit",
+            code_source_commit,
+        )
 
         figure_env = os.environ.copy()
         figure_env["FINAL_540_ROOT"] = str(staging_root)
@@ -457,9 +629,15 @@ def build(*, publish: bool = True, keep_staging: bool = False) -> Path:
             canonical_source,
             source,
             validation,
+            code_source_commit=code_source_commit,
         )
         validate_tabular_files(staging_root)
         validate_figure_files(staging_root)
+        validate_final_provenance(
+            staging_root,
+            canonical_source,
+            expected_code_source_commit=code_source_commit,
+        )
 
         if publish:
             promote(staging_root, FINAL_ROOT)

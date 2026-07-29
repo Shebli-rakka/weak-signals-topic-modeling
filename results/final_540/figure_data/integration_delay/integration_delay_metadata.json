@@ -15,6 +15,11 @@
     ],
     "source": "results/final_540/figure_data/integration_delay/integration_delay_best_configs.csv"
   },
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "data_definition": "Integration delay is ΔT = TI - TA in years.",
   "delay_observations_all_540_configs": {
     "T10211_drug_discovery": 4111960,
@@ -67,7 +72,6 @@
     "scripts/figures/generate_integration_delay_figures.py"
   ],
   "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
-  "git_commit": "abe932adf782febf42ae0291efdcd006392f90b3",
   "output_file_inventory": [
     "results/final_540/figure_data/integration_delay/integration_delay_best_configs.csv",
     "results/final_540/figure_data/integration_delay/integration_delay_dataset_summary.csv",
@@ -139,7 +143,7 @@
     "files_selected_from_final_summary": 540,
     "selection_rule": "Only run_output_dir values listed in the validated final 540 summary were processed."
   },
-  "project_relative_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "provenance_schema_version": 2,
   "selected_per_run_input_files": 540,
   "selected_run_count": 540,
   "source_checksums_sha256": {
@@ -147,7 +151,6 @@
     "topic_modeling_all_runs_summary.csv": "0143a14528467aa6a3abeb0105717b7207f64671f419f5abe742f56383a43174"
   },
   "source_row_semantics": "Rows come from each run's dedicated integration_delays.parquet table and represent documents with an observed outlier phase before integration into a topic.",
-  "source_summary_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
   "validated_conditions": [
     "integration_delay_years equals TI - TA",
     "integration_delay_years is strictly positive",

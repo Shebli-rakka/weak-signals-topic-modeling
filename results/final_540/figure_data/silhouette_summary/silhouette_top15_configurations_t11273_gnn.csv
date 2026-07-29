@@ -1,0 +1,16 @@
+rank,config_id,topic_slug,topic_label,model_slug,model_label,umap_dim,alignment_threshold,hdbscan_min_cluster_size,silhouette_sampled_final_window,final_noise_ratio,n_TOAfirst,n_TOAlate,n_TODlate
+1,317,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.5,10,0.6597570776939392,0.3569976129431527,1638,364,1794
+2,319,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.7,10,0.6597570776939392,0.3569976129431527,1638,364,1794
+3,265,T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,5,0.5,10,0.6568059921264648,0.4013497185630507,1645,340,1764
+4,267,T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,5,0.7,10,0.6568059921264648,0.4013497185630507,1645,340,1764
+5,309,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,10,0.5,10,0.6502079367637634,0.3375769899507854,1793,319,1592
+6,311,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,10,0.7,10,0.6502079367637634,0.3375769899507854,1793,319,1592
+7,209,T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,10,0.5,10,0.6448832750320435,0.4129903044234226,1482,321,1727
+8,211,T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,10,0.7,10,0.6448832750320435,0.4129903044234226,1482,321,1727
+9,345,T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,5,0.5,10,0.6396012902259827,0.3467715792885981,1744,300,1297
+10,347,T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,5,0.7,10,0.6396012902259827,0.3467715792885981,1744,300,1297
+11,269,T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,10,0.5,10,0.636107325553894,0.3963398461674476,1574,346,1763
+12,271,T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,10,0.7,10,0.636107325553894,0.3963398461674476,1574,346,1763
+13,305,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,5,0.5,10,0.6324439644813538,0.2978516488374149,1763,362,1623
+14,307,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,5,0.7,10,0.6324439644813538,0.2978516488374149,1763,362,1623
+15,313,T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,20,0.5,10,0.6311714053153992,0.3261132231161406,1628,327,1847

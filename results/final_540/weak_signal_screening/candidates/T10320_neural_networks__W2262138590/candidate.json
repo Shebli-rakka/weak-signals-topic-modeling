@@ -1,0 +1,47 @@
+{
+  "TA": "1982",
+  "candidate_id": "T10320_neural_networks__W2262138590",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 7,
+      "Tfirst": 2
+    }
+  },
+  "date": "1982-07-01",
+  "doi": "10.1016/0005-1098(82)90082-6",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 7,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "config_id": 163,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p7_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p7_mcs10/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1982,
+    "TI": 1992.0,
+    "TT": 1992.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 122.0,
+    "integration_delay_years": 10.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Linear systems",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2262138590",
+  "year": 1982
+}

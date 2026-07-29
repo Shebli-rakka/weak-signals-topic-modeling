@@ -1,0 +1,49 @@
+{
+  "TA": "1992",
+  "candidate_id": "T10320_neural_networks__W2110553234",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 16
+    },
+    "articles_at_topic_creation": 5,
+    "articles_in_same_final_topic": 22,
+    "articles_integrated_after_creation": 16,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 1
+    }
+  },
+  "date": "1992-01-01",
+  "doi": "10.1269/jrr.33.supplement_250",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 1,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "config_id": 170,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p7_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p7_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1992,
+    "TI": 1995.0,
+    "TT": 1995.0,
+    "final_global_topic_id": 937.0,
+    "global_topic_id_at_TI": 456.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A Neural Network Chromosome Classifier",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2110553234",
+  "year": 1992
+}

@@ -1,0 +1,49 @@
+{
+  "TA": "2020",
+  "candidate_id": "T11273_gnn__W3045672834",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 37
+    },
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 50,
+    "articles_integrated_after_creation": 37,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 8
+    }
+  },
+  "date": "2020-11-01",
+  "doi": "10.1016/j.neucom.2020.07.048",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 8,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 345,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2020,
+    "TI": 2021.0,
+    "TT": 2021.0,
+    "final_global_topic_id": 218.0,
+    "global_topic_id_at_TI": 218.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Adaptive multi-teacher multi-level knowledge distillation",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W3045672834",
+  "year": 2020
+}

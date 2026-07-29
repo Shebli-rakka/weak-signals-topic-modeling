@@ -1,0 +1,49 @@
+{
+  "TA": "1992",
+  "candidate_id": "T10211_drug_discovery__W2329005818",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 1
+    },
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 7,
+    "articles_integrated_after_creation": 1,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 1
+    }
+  },
+  "date": "1992-01-01",
+  "doi": "10.2745/dds.7.157",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 464,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1992,
+    "TI": 2022.0,
+    "TT": 2022.0,
+    "final_global_topic_id": 2272.0,
+    "global_topic_id_at_TI": 2272.0,
+    "integration_delay_years": 30.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Chronopharmacodynamics and DDS.",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2329005818",
+  "year": 1992
+}

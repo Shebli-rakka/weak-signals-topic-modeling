@@ -1,0 +1,28 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2003041403,Constructing a SenseCam visual diary as a media process,10.1007/s00530-008-0129-x,2008-07-12,2008,TOAfirst,2008,2019.0,2019.0,11.0,140.0,,0.9271,0.0728999999999999
+W313590095,MSEE: Stochastic Cognitive Linguistic Behavior Models for Semantic Sensing,10.21236/ada589989,2013-09-01,2013,TOAfirst,2013,2019.0,2019.0,6.0,140.0,,0.9535,0.0464999999999999
+W2218148187,Reachability Analysis of Graph Modelled Collections,10.1007/978-3-319-16354-3_41,2015-01-01,2015,TOAfirst,2015,2019.0,2019.0,4.0,140.0,168.0,0.9985,0.0014999999999999
+W2514193701,Image and tag retrieval by leveraging image-group links with multi-domain graph embedding,10.1109/icip.2016.7532351,2016-09-01,2016,TOAfirst,2016,2019.0,2019.0,3.0,140.0,,0.9932,0.0068
+W2526174222,Image-embodied Knowledge Representation Learning,10.24963/ijcai.2017/438,2017-08-01,2017,TOAfirst,2017,2019.0,2019.0,2.0,140.0,168.0,0.9962,0.0038
+W2581887665,The More You Know: Using Knowledge Graphs for Image Classification,10.1109/cvpr.2017.10,2017-07-01,2017,TOAfirst,2017,2019.0,2019.0,2.0,140.0,140.0,0.9969,0.0030999999999999
+W2598967697,Scene boundary detection with graph embedding,10.23919/icact.2017.7890129,2017-01-01,2017,TOAfirst,2017,2019.0,2019.0,2.0,140.0,,0.9968,0.0031999999999999
+W2807480793,A Multimodal Translation-Based Approach for Knowledge Graph Representation Learning,10.18653/v1/s18-2027,2018-01-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,168.0,0.9998,0.0001999999999999
+W2808399177,Representation Learning for Scene Graph Completion via Jointly Structural and Visual Embedding,10.24963/ijcai.2018/132,2018-07-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,140.0,0.9998,0.0001999999999999
+W2810123824,Natural Language Description of Surveillance Events,10.1007/978-981-10-7590-2_10,2018-05-09,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,140.0,0.9823,0.0177
+W2889341259,AutoNet: Knowledge Graphs for Occasions Object Recognition,10.12783/dtcse/ccnt2018/24744,2018-08-31,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,140.0,0.9783,0.0217
+W2893985598,Improving Semantic Annotation Using Semantic Modeling of Knowledge Embedding,10.1007/978-3-030-00021-9_51,2018-01-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,140.0,0.999,0.001
+W2897586972,Representation Learning of Knowledge Graphs with Entity Attributes and Multimedia Descriptions,10.1109/bigmm.2018.8499179,2018-09-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,168.0,0.9999,9.9999999999989e-05
+W2902415550,Modeling Abstract Concepts For Internet of Everything: A Cognitive Artificial System,10.1109/controlo.2018.8514540,2018-06-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,,0.9891,0.0109
+W2963606508,Embedding Multimodal Relational Data for Knowledge Base Completion,10.18653/v1/d18-1359,2018-01-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,140.0,168.0,0.9999,9.9999999999989e-05
+W2914775340,Adversarial Adaptation of Scene Graph Models for Understanding Civic Issues,10.1145/3308558.3313681,2019-05-13,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,,0.985,0.015
+W2945922950,Dynamic Gated Graph Neural Networks for Scene Graph Generation,10.1007/978-3-030-20876-9_42,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9955,0.0044999999999999
+W2950096400,Scene Graph Generation With External Knowledge and Image Reconstruction,10.1109/cvpr.2019.00207,2019-06-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9949,0.0050999999999999
+W2963902384,Attentive Relational Networks for Mapping Images to Scene Graphs,10.1109/cvpr.2019.00408,2019-06-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9921,0.0079
+W2965005892,From Vision to Content: Construction of Domain-Specific Multi-Modal Knowledge Graph,10.1109/access.2019.2933370,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,168.0,0.9992,0.0008
+W2979129662,Multimodal Data Enhanced Representation Learning for Knowledge Graphs,10.1109/ijcnn.2019.8852079,2019-07-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,168.0,0.9999,9.9999999999989e-05
+W2981406356,HyperLearn,10.1145/3343031.3350572,2019-10-15,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,168.0,0.9999,9.9999999999989e-05
+W2981967134,TGG,10.1145/3343031.3351000,2019-10-15,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9904,0.0096
+W2982598795,An End-To-End Network for Generating Social Relationship Graphs,10.1109/cvpr.2019.01144,2019-06-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9982,0.0018
+W2985532129,Bootstrapping Knowledge Graphs From Images and Text,10.3389/fnbot.2019.00093,2019-11-12,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9991,0.0009
+W2989786123,Visual Relationships as Functions:Enabling Few-Shot Scene Graph Prediction,10.1109/iccvw.2019.00214,2019-10-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9989,0.0010999999999999
+W2995775106,SynthRel0: Towards a Diagnostic Dataset for Relational Representation Learning,10.1109/iccvw.2019.00219,2019-10-01,2019,Tfirst,2019,2019.0,2019.0,0.0,140.0,140.0,0.9998,0.0001999999999999

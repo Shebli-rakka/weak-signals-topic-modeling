@@ -1,0 +1,28 @@
+topic_id,topic_label,step,rows_before,rows_after,rows_removed,percent_removed,unique_articles_after,notes
+T10320,Neural Networks,step_00_topic_selected_raw,481747,481747,0,0.0,364845,T10320 Neural Networks
+T10320,Neural Networks,step_01_distance_filtered,481747,409489,72258,14.999159309762176,292587,topic_distance < 0.1
+T10320,Neural Networks,step_02_year_filtered,409489,398861,10628,2.5954299138682604,285041,year >= 1980
+T10320,Neural Networks,step_03_doi_filtered,398861,278203,120658,30.25063869368025,200573,DOI available
+T10320,Neural Networks,step_04_title_filtered,278203,277160,1043,0.3749060937516849,199892,title available
+T10320,Neural Networks,step_05_text_filtered,277160,242024,35136,12.677153990474816,175233,text available
+T10320,Neural Networks,step_06_english_filtered,242024,239931,2093,0.8647902687336793,173820,English only
+T10320,Neural Networks,step_07_min_words_filtered,239931,239395,536,0.2233975601318712,173453,word_count > 20
+T10320,Neural Networks,step_08_q995_filtered,239395,238200,1195,0.4991750036550471,172536,topic-specific Q99.5 <= 520.00
+T11273,Graph Neural Networks / GNN,step_00_topic_selected_raw,79388,79388,0,0.0,58055,T11273 Graph Neural Networks / GNN
+T11273,Graph Neural Networks / GNN,step_01_distance_filtered,79388,78776,612,0.7708973648410339,57443,topic_distance < 0.1
+T11273,Graph Neural Networks / GNN,step_02_year_filtered,78776,78752,24,0.0304661318167969,57423,year >= 1980
+T11273,Graph Neural Networks / GNN,step_03_doi_filtered,78752,50663,28089,35.6676655830963,37961,DOI available
+T11273,Graph Neural Networks / GNN,step_04_title_filtered,50663,50656,7,0.0138167893729151,37955,title available
+T11273,Graph Neural Networks / GNN,step_05_text_filtered,50656,45736,4920,9.712571067593178,34244,text available
+T11273,Graph Neural Networks / GNN,step_06_english_filtered,45736,45649,87,0.1902221444813713,34177,English only
+T11273,Graph Neural Networks / GNN,step_07_min_words_filtered,45649,45567,82,0.1796315362877609,34113,word_count > 20
+T11273,Graph Neural Networks / GNN,step_08_q995_filtered,45567,45340,227,0.4981675335220664,33933,topic-specific Q99.5 <= 435.00
+T10211,Drug Discovery,step_00_topic_selected_raw,381298,381298,0,0.0,283440,T10211 Drug Discovery
+T10211,Drug Discovery,step_01_distance_filtered,381298,359772,21526,5.645453162618215,261914,topic_distance < 0.1
+T10211,Drug Discovery,step_02_year_filtered,359772,348619,11153,3.100018900859433,253149,year >= 1980
+T10211,Drug Discovery,step_03_doi_filtered,348619,265678,82941,23.79130225260241,194657,DOI available
+T10211,Drug Discovery,step_04_title_filtered,265678,265381,297,0.1117894594208026,194420,title available
+T10211,Drug Discovery,step_05_text_filtered,265381,232657,32724,12.330950595558836,170789,text available
+T10211,Drug Discovery,step_06_english_filtered,232657,229852,2805,1.2056374835057615,168752,English only
+T10211,Drug Discovery,step_07_min_words_filtered,229852,228901,951,0.4137444964585907,168086,word_count > 20
+T10211,Drug Discovery,step_08_q995_filtered,228901,227758,1143,0.4993425105176474,167125,topic-specific Q99.5 <= 1168.00

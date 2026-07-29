@@ -1,0 +1,2 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W2110371102,T10320_neural_networks,Neural Networks,W2110371102,Cooperative coevolution of Elman recurrent neural networks for chaotic time series prediction,10.1016/j.neucom.2012.01.014,2012-06-01,2012,2012,d10_align0p5_mcs10,10,0.5,10,9,8,5,3,0.8888888888888888

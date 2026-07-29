@@ -1,0 +1,61 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W3012379367,Graph Filtering for Recommendation on Heterogeneous Information Networks,10.1109/access.2020.2981253,2020-01-01,2020,Tlate,2020,2013.0,2020.0,0.0,85.0,85.0,0.9987,0.0012999999999999
+W3022124452,GAMMA: A Graph and Multi-view Memory Attention Mechanism for Top-N Heterogeneous Recommendation,10.1007/978-3-030-47426-3_3,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,292.0,85.0,0.9983,0.0017
+W3040963377,HetNERec: Heterogeneous network embedding based recommendation,10.1016/j.knosys.2020.106218,2020-09-01,2020,Tlate,2020,2013.0,2020.0,0.0,85.0,85.0,0.9867,0.0132999999999999
+W3080152140,An Efficient Neighborhood-based Interaction Model for Recommendation on Heterogeneous Graph,10.1145/3394486.3403050,2020-08-20,2020,Tlate,2020,2019.0,2020.0,0.0,292.0,85.0,0.9999,9.9999999999989e-05
+W3085497519,Network Representation Learning Based Extended Matrix Factorization for Recommendation,10.1007/978-981-15-8101-4_41,2020-01-01,2020,Tlate,2020,2013.0,2020.0,0.0,85.0,85.0,0.9966,0.0033999999999999
+W3088542417,Recommendation on Heterogeneous Information Network with Type-Sensitive Sampling,10.1007/978-3-030-59419-0_41,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,281.0,85.0,0.9922,0.0078
+W3092049809,A Tri-Attention Neural Network Model-BasedRecommendation,10.1155/2020/3857871,2020-10-09,2020,Tlate,2020,2019.0,2020.0,0.0,292.0,85.0,0.98,0.02
+W3113722882,Meta-path Embedding based Recommendation over Heterogeneous Information Network,10.1109/ictai50040.2020.00042,2020-11-01,2020,Tlate,2020,2019.0,2020.0,0.0,292.0,85.0,0.996,0.004
+W3138421918,Personalized Travel Product Recommendation Based on Embedding of Multi-Behavior Interaction Network and Product Information Knowledge Graph,10.1109/taai51410.2020.00031,2020-12-01,2020,Tlate,2020,2013.0,2020.0,0.0,85.0,85.0,0.9984,0.0016
+W3093482530,Attentive Meta-graph Embedding for item Recommendation in heterogeneous information networks,10.1016/j.knosys.2020.106524,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9996,0.0003999999999999
+W3107756359,Outer product enhanced heterogeneous information network embedding for recommendation,10.1016/j.eswa.2020.114359,2021-05-01,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9998,0.0001999999999999
+W3112253151,Similar but foreign: Link recommendation across communities,10.1016/j.ins.2020.11.049,2021-04-01,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9996,0.0003999999999999
+W3118592267,A Nonlinear Feature Fusion-Based Rating Prediction Algorithm in Heterogeneous Network,10.1109/tcss.2020.3046772,2021-06-01,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.994,0.006
+W3123332422,Attention-aware metapath-based network embedding for HIN based recommendation,10.1016/j.eswa.2021.114601,2021-07-01,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.996,0.004
+W3126586411,Recommendation Model Based on a Heterogeneous Personalized Spacey Embedding Method,10.3390/sym13020290,2021-02-08,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9991,0.0009
+W3134999423,An Efficient Recommendation Algorithm Based on Heterogeneous Information Network,10.1155/2021/6689323,2021-03-04,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9915,0.0084999999999999
+W3144566064,Combining Meta-path Instances into Layer-Wise Graphs for Recommendation,10.1007/978-3-030-73200-4_22,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9958,0.0041999999999999
+W3171127484,First-order and High-order Information Fusion over Heterogeneous Information Network for Top-N Recommendation System,10.1109/cscwd49262.2021.9437779,2021-05-05,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9995,0.0004999999999999
+W3171643380,Side Information Fusion for Recommender Systems over Heterogeneous Information Network,10.1145/3441446,2021-06-10,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9957,0.0042999999999999
+W3201455680,Meta-graph Embedding in Heterogeneous Information Network for Top-N Recommendation,10.1109/ijcnn52387.2021.9534101,2021-07-18,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9961,0.0039
+W3205185363,Learning Unified Embeddings for Recommendation via Meta-path Semantics,10.1145/3474085.3475407,2021-10-17,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9991,0.0009
+W4200214432,Recommendation algorithm based on attributed multiplex heterogeneous network,10.7717/peerj-cs.822,2021-12-20,2021,Tlate,2021,2019.0,2021.0,0.0,292.0,85.0,0.9974,0.0026
+W4210450613,Heterogeneous Graph Representation for Industry Application,10.1007/978-981-16-6166-2_9,2021-11-05,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9999,9.9999999999989e-05
+W4210545804,Heterogeneous Graph Representation for Recommendation,10.1007/978-981-16-6166-2_7,2021-11-05,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9994,0.0006
+W4211178054,A Recommendation Model Based on Heterogeneous Information Network Interaction,10.1109/cis54983.2021.00041,2021-11-01,2021,Tlate,2021,2013.0,2021.0,0.0,85.0,85.0,0.9986,0.0013999999999999
+W3134067704,Heterogeneous information network-based interest composition with graph neural network for recommendation,10.1007/s10489-021-03018-6,2022-01-21,2022,Tlate,2022,2019.0,2022.0,0.0,292.0,85.0,0.998,0.002
+W4213074633,Meta-Graph-Based Embedding for Recommendation over Heterogeneous Information Networks,10.1007/978-981-16-8048-9_36,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,292.0,85.0,0.9991,0.0009
+W4226210911,"A survey on heterogeneous information network based recommender systems: Concepts, methods, applications and resources",10.1016/j.aiopen.2022.03.002,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,85.0,85.0,0.9957,0.0042999999999999
+W4283369234,An Effective Two-way Metapath Encoder over Heterogeneous Information Network for Recommendation,10.1145/3512527.3531402,2022-06-27,2022,Tlate,2022,2019.0,2022.0,0.0,292.0,85.0,0.9998,0.0001999999999999
+W4283773253,Self-attention Mechanism Fusion for Recommendation in Heterogeneous Information Network,10.1007/978-981-19-3387-5_137,2022-07-02,2022,Tlate,2022,2019.0,2022.0,0.0,292.0,85.0,0.9994,0.0006
+W4291511770,Heterogeneous Information Network-Based Recommendation with Metapath Search and Memory Network Architecture Search,10.3390/math10162895,2022-08-12,2022,Tlate,2022,2013.0,2022.0,0.0,85.0,85.0,0.9983,0.0017
+W4292721606,Using Meta Path Information to Adjust Embedded Recommendation System,10.1007/978-981-19-2452-1_6,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,85.0,85.0,0.9978,0.0021999999999999
+W4293083210,An Overview of Heterogeneous Information Networks based on Recommendation System,10.46647/ijetms.2022.v06i05.096,2022-09-28,2022,Tlate,2022,2013.0,2022.0,0.0,85.0,85.0,0.9984,0.0016
+W4297682444,Automatic Meta-Path Discovery for Effective Graph-Based Recommendation,10.1145/3511808.3557244,2022-10-17,2022,Tlate,2022,2019.0,2022.0,0.0,292.0,85.0,0.9993,0.0007
+W4312955704,Heterogeneous Adaptive Denoising Networks for Recommendation,10.1007/978-981-19-6142-7_3,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,292.0,85.0,0.9991,0.0009
+W4315777950,A Recommendation Method For Fusion of Multiple HIN Meta-Paths,10.1109/iciea54703.2022.10005977,2022-12-16,2022,Tlate,2022,2013.0,2022.0,0.0,85.0,85.0,0.9973,0.0027
+W3189720500,WSHE: User feedback-based weighted signed heterogeneous information network embedding,10.1016/j.ins.2021.08.002,2021-11-01,2021,TODlate,2021,2013.0,2023.0,2.0,85.0,85.0,0.9987,0.0012999999999999
+W3205700166,Incorporating heterogeneous information in deep learning with informative meta-paths for community recommendations,10.1177/01655515211047423,2021-10-13,2021,TODlate,2021,2013.0,2023.0,2.0,85.0,85.0,0.9974,0.0026
+W4206717204,DiffGNN: Capturing Different Behaviors in Multiplex Heterogeneous Networks for Recommendation,10.1007/978-3-030-93046-2_2,2021-01-01,2021,TODlate,2021,2013.0,2023.0,2.0,85.0,85.0,0.9996,0.0003999999999999
+W3175976391,GraphHINGE: Learning Interaction Models of Structured Neighborhood on Heterogeneous Information Network,10.1145/3472956,2022-03-24,2022,TODlate,2022,2013.0,2023.0,1.0,85.0,85.0,1.0,0.0
+W4212874631,Double attention based recommendation for heterogeneous information,10.1002/cpe.6885,2022-02-13,2022,TODlate,2022,2013.0,2023.0,1.0,85.0,85.0,0.9984,0.0016
+W4226096109,Composite Recommendations with Heterogeneous Graphs,10.1007/978-3-031-04447-2_8,2022-01-01,2022,TODlate,2022,2013.0,2023.0,1.0,85.0,85.0,0.9966,0.0033999999999999
+W4292968580,HRET: Heterogeneous Information Network for Recommendation in testing and inspection,10.1109/icss55994.2022.00038,2022-05-01,2022,TODlate,2022,2013.0,2023.0,1.0,85.0,85.0,0.999,0.001
+W3172632637,Curriculum Pre-training Heterogeneous Subgraph Transformer for Top- N Recommendation,10.1145/3528667,2023-01-10,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9996,0.0003999999999999
+W4318960946,Meta-path fusion based neural recommendation in heterogeneous information networks,10.1016/j.neucom.2023.01.070,2023-04-01,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9985,0.0014999999999999
+W4319990409,An Approach to Semantic-Aware Heterogeneous Network Embedding for Recommender Systems,10.1109/tcyb.2022.3233819,2023-09-01,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9996,0.0003999999999999
+W4362472154,A selection-pattern-aware recommendation model with colored-motif attention network,10.1016/j.neucom.2023.03.039,2023-06-01,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9979,0.0020999999999999
+W4379931871,A new method for recommendation based on embedding spectral clustering in heterogeneous networks (RESCHet),10.1016/j.eswa.2023.120699,2023-11-01,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9983,0.0017
+W4382021450,A recommendation model with multi-scale semantic fusion on heterogeneous information network,10.1117/12.2684834,2023-07-21,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9971,0.0029
+W4382052994,Research on Recommendation Methods Based on Data Augmentation in a Heterogeneous View,10.1109/icccbda56900.2023.10154852,2023-04-26,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9989,0.0010999999999999
+W4383373176,Cold-start item recommendation for representation learning based on heterogeneous information networks with fusion side information,10.1016/j.future.2023.07.003,2023-12-01,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9996,0.0003999999999999
+W4385525394,Self-Supervised Meta-Path-Based Heterogeneous Graph Embedding for Recommender Systems,10.1109/ccai57533.2023.10201255,2023-05-26,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9998,0.0001999999999999
+W4386996143,MDBF: Meta-Path-Based Depth and Breadth Feature Fusion for Recommendation in Heterogeneous Network,10.3390/electronics12194017,2023-09-24,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9992,0.0008
+W4387337508,Collaborative information and semantic information Fusion over Heterogeneous information Network for Top-N Recommendation System,10.1145/3622896.3622904,2023-08-25,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9985,0.0014999999999999
+W4390467374,Recommendation Algorithm Based on Heterogeneous Information Network and Attention Mechanism,10.3390/app14010353,2023-12-30,2023,Tlate,2023,2013.0,2023.0,0.0,85.0,85.0,0.9978,0.0021999999999999
+W4391037010,Graph Representation Learning for Recommendation Systems: A Short Review,10.1007/978-3-031-51664-1_3,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,431.0,85.0,0.9986,0.0013999999999999
+W4392939863,REHREC: Review Effected Heterogeneous Information Network Recommendation System,10.1109/access.2024.3379271,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,431.0,85.0,0.9958,0.0041999999999999
+W4399143630,Social domain integrated semantic self-discovery method for recommendation,10.1016/j.patrec.2024.05.015,2024-05-01,2024,Tlate,2024,2021.0,2024.0,0.0,431.0,85.0,0.9944,0.0056
+W4399927016,Innovative Application of Heterogeneous Information Network Embedding Technology in Recommender Systems,10.2478/amns-2024-1724,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,431.0,85.0,0.9777,0.0222999999999999
+W4401068111,MIMA: Multi-Feature Interaction Meta-Path Aggregation Heterogeneous Graph Neural Network for Recommendations,10.3390/fi16080270,2024-07-29,2024,Tlate,2024,2021.0,2024.0,0.0,431.0,85.0,0.9999,9.9999999999989e-05

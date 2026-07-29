@@ -1,0 +1,119 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2104993043,A neural network-based spike discriminator,10.1016/0165-0270(94)90155-4,1994-09-01,1994,Tlate,1994,1981.0,1994.0,0.0,13.0,155.0,0.9732,0.0268
+W2134345866,"Optimal discrimination and classification of neuronal action potential waveforms from multiunit, multichannel recordings using software-based linear filters",10.1109/10.284964,1994-04-01,1994,Tlate,1994,1981.0,1994.0,0.0,13.0,155.0,0.9901,0.0099
+W2059214854,Performance of real time separation of multineuron recordings with a DSP32C microprocessor,10.1016/s0165-0270(97)00071-x,1997-08-01,1997,Tlate,1997,1980.0,1997.0,0.0,5.0,155.0,0.995,0.005
+W2139801855,"Detection, classification, and superposition resolution of action potentials in multiunit single-channel recordings by an on-line real-time neural network",10.1109/10.568916,1997-05-01,1997,Tlate,1997,1980.0,1997.0,0.0,5.0,155.0,0.999,0.001
+W1972749840,Classification of non-stationary neural signals,10.1016/s0165-0270(98)00110-1,1998-10-01,1998,Tlate,1998,1992.0,1998.0,0.0,155.0,155.0,0.9941,0.0059
+W2171406132,A review of methods for spike sorting: the detection and classification of neural action potentials,10.1088/0954-898x_9_4_001,1998-01-01,1998,Tlate,1998,1992.0,1998.0,0.0,155.0,155.0,0.9929,0.0070999999999999
+W4239719188,A review of methods for spike sorting: the detection and classification of neural action potentials,10.1088/0954-898x/9/4/001,1998-11-01,1998,Tlate,1998,1992.0,1998.0,0.0,155.0,155.0,0.9758,0.0242
+W2058623277,Identification of reliable spike templates in multi-unit extracellular recordings using fuzzy clustering,10.1016/s0169-2607(99)00032-2,2000-02-01,2000,Tlate,2000,1992.0,2000.0,0.0,155.0,155.0,0.9966,0.0033999999999999
+W2147636049,Neural spike sorting under nearly 0-dB signal-to-noise ratio using nonlinear energy operator and artificial neural-network classifier,10.1109/10.871415,2000-01-01,2000,Tlate,2000,1992.0,2000.0,0.0,155.0,155.0,0.9981,0.0019
+W1525429889,A comparison of neural spike classification techniques [caterpillar taste organs application],10.1109/iembs.1997.756540,2002-11-23,2002,Tlate,2002,1992.0,2002.0,0.0,155.0,155.0,0.9175,0.0825
+W1527884739,Template generation for neural waveform analysis in extracellular recordings,10.1109/iembs.1994.415410,2002-12-17,2002,Tlate,2002,1992.0,2002.0,0.0,155.0,155.0,0.9876,0.0123999999999999
+W1584864149,A comparison of methods for clustering electrophysiological multineuron recordings,10.1109/iembs.1998.747138,2002-11-28,2002,Tlate,2002,1992.0,2002.0,0.0,155.0,155.0,0.9983,0.0017
+W2039307446,Using noise signature to optimize spike-sorting and to assess neuronal classification quality,10.1016/s0165-0270(02)00276-5,2002-12-01,2002,Tlate,2002,1992.0,2002.0,0.0,155.0,155.0,0.9978,0.0021999999999999
+W2129074117,Classifying neuronal spikes from multiunit recording by using a triode,10.1109/iembs.1995.579445,2002-11-19,2002,Tlate,2002,1992.0,2002.0,0.0,155.0,155.0,0.9731,0.0269
+W1982518252,Spike sorting in networks of cultured neurons on multi-electrode arrays,10.1117/12.546560,2003-12-10,2003,Tlate,2003,1992.0,2003.0,0.0,155.0,155.0,0.9849,0.0151
+W2071062621,Spike sorting the other way,10.1016/s0925-2312(02)00755-5,2003-06-01,2003,Tlate,2003,1992.0,2003.0,0.0,155.0,155.0,0.992,0.008
+W2113331725,Method for unsupervised classification of multiunit neural signal recording under low signal-to-noise ratio,10.1109/tbme.2003.809503,2003-04-01,2003,Tlate,2003,1992.0,2003.0,0.0,155.0,155.0,0.9983,0.0017
+W2114020078,Classification of neural spike under nearly 0 dB signal-to-noise ratio,10.1109/iembs.1999.802487,2003-01-20,2003,Tlate,2003,1992.0,2003.0,0.0,155.0,155.0,0.9988,0.0011999999999999
+W2114652450,"Robust, automatic spike sorting using mixtures of multivariate t-distributions",10.1016/s0165-0270(03)00120-1,2003-08-01,2003,Tlate,2003,1992.0,2003.0,0.0,155.0,155.0,0.996,0.004
+W1994498359,Spike sorting based on automatic template reconstruction with a partial solution to the overlapping problem,10.1016/j.jneumeth.2003.12.001,2004-05-01,2004,Tlate,2004,1992.0,2004.0,0.0,155.0,155.0,0.9976,0.0023999999999999
+W2033363911,Neural spike classification using parallel selection of all algorithm parameters,10.1016/j.jneumeth.2004.02.030,2004-08-01,2004,Tlate,2004,1992.0,2004.0,0.0,155.0,155.0,0.9947,0.0052999999999999
+W2114548040,Modelling Spikes with Mixtures of Factor Analysers,10.1007/978-3-540-28649-3_48,2004-01-01,2004,Tlate,2004,1992.0,2004.0,0.0,155.0,155.0,0.9973,0.0027
+W2136104104,Unsupervised Spike Detection and Sorting with Wavelets and Superparamagnetic Clustering,10.1162/089976604774201631,2004-08-01,2004,Tlate,2004,1992.0,2004.0,0.0,155.0,155.0,0.9875,0.0124999999999999
+W1482464774,ANN-Based System for Sorting Spike Waveforms Employing Refractory Periods,10.1007/11550822_20,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.997,0.003
+W1977489499,Spike source localization with tetrodes,10.1016/j.jneumeth.2004.09.004,2005-03-01,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9962,0.0038
+W2098337390,A New Overlapping Resolution Method for Multi-channel Spike Sorting,10.1109/cne.2005.1419717,2005-04-19,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9991,0.0009
+W2099165195,Optimal Recognition Of Neural Waveforms,10.1109/iembs.1991.684000,2005-08-24,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.998,0.002
+W2132165535,A Fully-Automated Neural Spike Sorting Based on Projection Pursuit and Gaussian Mixture Model,10.1109/cne.2005.1419576,2005-04-19,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9976,0.0023999999999999
+W2138883497,Nonlinear oscillation models for the spike sorting of single units recorded extracellularly,10.1109/ijcnn.2004.1381150,2005-02-28,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9942,0.0058
+W2144354372,A New Template Matching Method using Variance Estimation for Spike Sorting.,10.1109/cne.2005.1419597,2005-04-19,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9966,0.0033999999999999
+W2159904185,Method for Robust Spike Sorting with Overlap Decomposition,10.1109/iembs.2005.1616851,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9973,0.0027
+W2546328145,Spike sorting with support vector machines,10.1109/iembs.2004.1403215,2005-03-21,2005,Tlate,2005,1992.0,2005.0,0.0,155.0,155.0,0.9994,0.0006
+W1963675971,"Statistically robust detection of spontaneous, non-stereotypical neural signals",10.1016/j.jneumeth.2005.11.010,2006-06-01,2006,Tlate,2006,1992.0,2006.0,0.0,155.0,155.0,0.9944,0.0056
+W2009528759,Solving alignment problems in neural spike sorting using frequency domain PCA,10.1016/j.neucom.2005.06.006,2006-03-01,2006,Tlate,2006,1992.0,2006.0,0.0,155.0,155.0,0.999,0.001
+W2049210328,Spike sorting: Bayesian clustering of non-stationary data,10.1016/j.jneumeth.2006.04.023,2006-10-01,2006,Tlate,2006,1992.0,2006.0,0.0,155.0,155.0,0.9882,0.0118
+W2111815742,Spike Sorting Using non Parametric Clustering VIA Cauchy Schwartz PDF Divergence,10.1109/icassp.2006.1661417,2006-08-02,2006,Tlate,2006,1992.0,2006.0,0.0,155.0,155.0,0.9972,0.0028
+W2113948830,A Robust Method for Spike Sorting With Automatic Overlap Decomposition,10.1109/tbme.2006.873397,2006-06-01,2006,Tlate,2006,1992.0,2006.0,0.0,155.0,155.0,0.997,0.003
+W2069050320,Fundamental Detection and Estimation Limits in Spike Sorting,10.1109/icassp.2007.366683,2007-01-01,2007,Tlate,2007,1992.0,2007.0,0.0,155.0,155.0,0.9969,0.0030999999999999
+W2099908641,Fast Automatic Template Matching for Spike Sorting Based on Davies-Bouldin Validation Indices,10.1109/iembs.2007.4353010,2007-08-01,2007,Tlate,2007,1992.0,2007.0,0.0,155.0,155.0,0.9886,0.0113999999999999
+W2103868799,Spike Clustering and Neuron Tracking over Successive Time Windows,10.1109/cne.2007.369759,2007-05-01,2007,Tlate,2007,1992.0,2007.0,0.0,155.0,155.0,0.978,0.022
+W2111123770,Automated optimal detection and classification of neural action potentials in extra-cellular recordings,10.1016/j.jneumeth.2007.01.023,2007-05-01,2007,Tlate,2007,1992.0,2007.0,0.0,155.0,155.0,0.9965,0.0034999999999999
+W1968546139,A new action potential classifier using 3-Gaussian model fitting,10.1016/j.neucom.2008.04.002,2008-10-01,2008,Tlate,2008,1992.0,2008.0,0.0,155.0,155.0,0.9979,0.0020999999999999
+W2106321795,Neuronal Spike Sorting Based on 2-Stage RBF Networks,10.1109/fgcn.2008.183,2008-12-01,2008,Tlate,2008,1992.0,2008.0,0.0,155.0,155.0,0.9996,0.0003999999999999
+W2164760695,Spike sorting by a minimax reduced feature set based on finite differences,10.1007/s12576-008-0010-x,2008-12-25,2008,Tlate,2008,1992.0,2008.0,0.0,155.0,155.0,0.9866,0.0133999999999999
+W1995179821,Neural signal classification using a simplified feature set with nonparametric clustering,10.1016/j.neucom.2009.07.013,2009-12-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.999,0.001
+W2058365079,Comparison of valley seeking and T-distributed EM algorithm for spike sorting,10.1186/1471-2202-10-s1-p47,2009-07-13,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9975,0.0024999999999999
+W2069235173,Improving spike separation using waveform derivatives,10.1088/1741-2560/6/4/046006,2009-07-09,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9969,0.0030999999999999
+W2105805384,Nonparametric mixtures of factor analyzers,10.1109/siu.2009.5136494,2009-04-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9638,0.0362
+W2113560950,Spike Sorting Using a Cognitive Method Based on Fuzzy Concepts,10.1109/icbbe.2009.5163419,2009-06-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9929,0.0070999999999999
+W2116319575,Identifying number of neurons in extracellular recording,10.1109/ner.2009.5109403,2009-04-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9965,0.0034999999999999
+W2162977884,A Method for Solving Overlap Problem in Spike Sorting Based on Genetic Algorithm,10.1109/cisp.2009.5304015,2009-10-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9817,0.0182999999999999
+W2257039281,Spike Detection and Sorting: Combining Algebraic Differentiations with ICA,10.1007/978-3-642-00599-2_60,2009-01-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9968,0.0031999999999999
+W4230203843,A Robust Method for Spike Sorting With Automatic Overlap Decomposition,10.1109/tbme.2006.871882,2009-01-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9875,0.0124999999999999
+W70710386,Spike Sorting Method Based on Two-Stage Radial Basis Function Networks,10.1007/978-3-642-10238-7_8,2009-01-01,2009,Tlate,2009,1992.0,2009.0,0.0,155.0,155.0,0.9997,0.0002999999999999
+W1995301453,Spike sorting based on radial basis function network with overlap decomposition,10.1109/icnc.2010.5582921,2010-08-01,2010,Tlate,2010,1992.0,2010.0,0.0,155.0,155.0,0.9992,0.0008
+W2037099207,"Neural spike sorting using mathematical morphology, multiwavelets transform and hierarchical clustering",10.1016/j.neucom.2008.11.034,2010-01-01,2010,Tlate,2010,1992.0,2010.0,0.0,155.0,155.0,0.9947,0.0052999999999999
+W2325998567,Convergent synaptic synchronization in active networks,10.1016/j.neures.2010.07.470,2010-01-01,2010,Tlate,2010,1992.0,2010.0,0.0,155.0,155.0,0.9941,0.0059
+W1970126158,Spike sorting based on radial basis function network with overlap decomposition,10.1016/j.camwa.2011.06.062,2011-10-01,2011,Tlate,2011,1992.0,2011.0,0.0,155.0,155.0,0.9992,0.0008
+W2034769411,A grid-based valley seeking method for spike sorting,10.1109/bmei.2011.6098452,2011-10-01,2011,Tlate,2011,1992.0,2011.0,0.0,155.0,155.0,0.9693,0.0306999999999999
+W2059684700,A non-parametric method for automatic neural spike clustering based on the non-uniform distribution of the data,10.1088/1741-2560/8/6/066014,2011-10-01,2011,Tlate,2011,1992.0,2011.0,0.0,155.0,155.0,0.998,0.002
+W2962699630,A nonparametric frequency domain EM algorithm for time series classification with applications to spike sorting and macro-economics,10.1002/sam.10144,2011-11-22,2011,Tlate,2011,1992.0,2011.0,0.0,155.0,155.0,0.9964,0.0036
+W2050539458,An efficient spike-sorting for implantable neural recording microsystem using hybrid neural network,10.1109/embc.2012.6347184,2012-08-01,2012,Tlate,2012,1992.0,2012.0,0.0,155.0,155.0,0.9981,0.0019
+W1966370272,Neuronal cell spike sorting using signal features extracted by PARAFAC,10.1109/ner.2013.6695974,2013-11-01,2013,Tlate,2013,1992.0,2013.0,0.0,155.0,155.0,0.9959,0.0040999999999999
+W1990674010,Cepstrum Based Unsupervised Spike Classification,10.1109/smc.2013.633,2013-10-01,2013,Tlate,2013,1992.0,2013.0,0.0,155.0,155.0,0.9986,0.0013999999999999
+W2003848838,ICA feature extraction for spike sorting of single-channel records,10.1109/brc.2013.6487468,2013-02-01,2013,Tlate,2013,1992.0,2013.0,0.0,155.0,155.0,0.9973,0.0027
+W2003301250,Classification of neural action potentials using mean shift clustering,10.1109/smc.2014.6974085,2014-10-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9979,0.0020999999999999
+W2065117713,Unsupervised spike sorting based on discriminative subspace learning,10.1109/embc.2014.6944447,2014-08-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9957,0.0042999999999999
+W2069045634,Hidden Markov model neurons classification based on Mel-frequency cepstral coefficients,10.1109/sysose.2014.6892482,2014-06-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9962,0.0038
+W2098911684,A Robust Method for Spike Sorting with Overlap Decomposition,10.4304/jcp.9.3.733-740,2014-03-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9991,0.0009
+W2122843154,Sparse Data Analysis Strategy for Neural Spike Classification,10.1155/2014/757068,2014-01-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9984,0.0016
+W2153886236,High-Dimensional Cluster Analysis with the Masked EM Algorithm,10.1162/neco_a_00661,2014-11-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9993,0.0007
+W2178261264,Spike Sorting Based upon PCA over DWT Frequency Band Selection,10.1007/978-3-319-08326-1_16,2014-01-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9956,0.0043999999999999
+W281393646,A Novel Extracellular Spike Detection Approach for Noisy Neuronal Data,10.1007/978-3-319-10849-0_33,2014-01-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.9969,0.0030999999999999
+W284002433,Neuron’s Spikes Noise Level Classification Using Hidden Markov Models,10.1007/978-3-319-12643-2_61,2014-01-01,2014,Tlate,2014,1992.0,2014.0,0.0,155.0,155.0,0.996,0.004
+W1985387745,Automatic spike sorting by unsupervised clustering with diffusion maps and silhouettes,10.1016/j.neucom.2014.11.036,2015-04-01,2015,Tlate,2015,1992.0,2015.0,0.0,155.0,155.0,0.998,0.002
+W2138550239,Genetic Algorithm Framework for Spike Sorting,10.5815/ijigsp.2015.04.05,2015-03-08,2015,Tlate,2015,1992.0,2015.0,0.0,155.0,155.0,0.9986,0.0013999999999999
+W2207974258,"Dataset From ""Matthieu Delescluse And Christophe Pouzat (2006) Efficient Spike-Sorting Of Multi-State Neurons Using Inter-Spike Intervals Information Journal Of Neuroscience Methods 150: 16-29.""",10.5281/zenodo.15228,2015-02-14,2015,Tlate,2015,1992.0,2015.0,0.0,155.0,155.0,0.9833,0.0167
+W2408432671,Optimal Feature Subset Selection for Neuron Spike Sorting Using the Genetic Algorithm,10.1007/978-3-319-26535-3_42,2015-01-01,2015,Tlate,2015,1992.0,2015.0,0.0,155.0,155.0,0.9888,0.0111999999999999
+W2302265819,"Clockless continuous-time neural spike sorting: Method, implementation and evaluation",10.1109/iscas.2016.7527296,2016-05-01,2016,Tlate,2016,1992.0,2016.0,0.0,155.0,155.0,0.9989,0.0010999999999999
+W2519523033,Spike Sorting via Multi Cluster Feature Selection,10.1115/detc2016-60456,2016-08-21,2016,Tlate,2016,1992.0,2016.0,0.0,155.0,155.0,0.981,0.019
+W2582207430,Improving neural spike sorting performance using template enhancement,10.1109/biocas.2016.7833847,2016-10-01,2016,Tlate,2016,1992.0,2016.0,0.0,155.0,155.0,0.9984,0.0016
+W2593286352,Sparse coding approaches for neuron spike sorting,10.1109/imcec.2016.7867280,2016-10-01,2016,Tlate,2016,1992.0,2016.0,0.0,155.0,155.0,0.996,0.004
+W2736423960,Spike sorting: Which clustering method should be chosen? Which circumstances affect this selection?,10.1109/iraniancee.2017.7985109,2017-05-01,2017,Tlate,2017,1992.0,2017.0,0.0,155.0,155.0,0.9955,0.0044999999999999
+W2781584289,Clustering algorithm analysis and FPGA implementation of neural electrical signal,10.1109/cac.2017.8243747,2017-10-01,2017,Tlate,2017,1992.0,2017.0,0.0,155.0,155.0,0.9955,0.0044999999999999
+W3214856529,MB2017: Artificial spiking neural data with ground truth,10.5281/zenodo.888977,2017-09-11,2017,Tlate,2017,1992.0,2017.0,0.0,155.0,155.0,0.9886,0.0113999999999999
+W4393603632,MB2017: Artificial spiking neural data with ground truth,10.5281/zenodo.888976,2017-09-11,2017,Tlate,2017,1992.0,2017.0,0.0,155.0,155.0,0.9894,0.0106
+W2895947500,Accuracy Optimization of the Spike Sorting Algorithm for Classification of Neural Signals,10.1109/biorob.2018.8487665,2018-08-01,2018,Tlate,2018,1992.0,2018.0,0.0,155.0,155.0,0.9958,0.0041999999999999
+W2905862877,Real- Time Spike Sorting for Multi-Electrode Arrays with Online Independent Component Analysis,10.1109/biocas.2018.8584797,2018-10-01,2018,Tlate,2018,1992.0,2018.0,0.0,155.0,155.0,0.9932,0.0068
+W2925233295,Spike Sorting Based on Window-Gradient Feature,10.1088/1742-6596/1176/2/022035,2019-03-01,2019,Tlate,2019,1992.0,2019.0,0.0,155.0,155.0,0.9866,0.0133999999999999
+W2972880001,Spike Sorting with Locally Weighted Co-association Matrix-Based Spectral Clustering,10.1007/978-3-030-26142-9_18,2019-01-01,2019,Tlate,2019,1992.0,2019.0,0.0,155.0,155.0,0.9956,0.0043999999999999
+W2974378704,Correlation-based spike sorting of multivariate data,10.1515/cdbme-2019-0029,2019-09-01,2019,Tlate,2019,1992.0,2019.0,0.0,155.0,155.0,0.9897,0.0102999999999999
+W2980293974,Learning to Sort: Few-shot Spike Sorting with Adversarial Representation Learning,10.1109/embc.2019.8856938,2019-07-01,2019,Tlate,2019,1992.0,2019.0,0.0,155.0,155.0,0.9965,0.0034999999999999
+W2980301651,Parallel GPU-Accelerated Spike Sorting,10.1109/ccece.2019.8861978,2019-05-05,2019,Tlate,2019,1992.0,2019.0,0.0,155.0,155.0,0.9948,0.0051999999999999
+W3005488621,Comparison of Different Spike Sorting Subtechniques Based on Rat Brain Basolateral Amygdala Neuronal Activity,10.1109/bibm47256.2019.8982994,2019-11-01,2019,Tlate,2019,1992.0,2019.0,0.0,155.0,155.0,0.9983,0.0017
+W3016006363,A Neural Network-Based Spike Sorting Feature Map That Resolves Spike Overlap in the Feature Space,10.1109/icassp40776.2020.9053530,2020-05-01,2020,Tlate,2020,1992.0,2020.0,0.0,155.0,155.0,0.9984,0.0016
+W3038842541,Compatibility Evaluation of Clustering Algorithms for Contemporary Extracellular Neural Spike Sorting,10.3389/fnsys.2020.00034,2020-06-30,2020,Tlate,2020,1992.0,2020.0,0.0,155.0,155.0,0.9983,0.0017
+W3097312182,Multi-Pattern Recognition Through Maximization of Signal-to-Peak-Interference Ratio With Application to Neural Spike Sorting,10.1109/tsp.2020.3033973,2020-01-01,2020,Tlate,2020,1992.0,2020.0,0.0,155.0,155.0,0.9997,0.0002999999999999
+W3111952462,Robust Optimal Parameter Estimation (OPE) for Unsupervised Clustering of Spikes Using Neural Networks,10.1109/smc42975.2020.9283347,2020-10-11,2020,Tlate,2020,1992.0,2020.0,0.0,155.0,155.0,0.9942,0.0058
+W3136143059,Neural Spike Sorting And Classification,10.26682/sjuod.2020.23.2.18,2020-12-09,2020,Tlate,2020,1992.0,2020.0,0.0,155.0,155.0,0.9966,0.0033999999999999
+W3196466997,"ELVISort: Encoding Latent Variables for Instant Sorting, an Artificial Intelligence-Based End-to-End Solution",10.2139/ssrn.3699796,2020-01-01,2020,Tlate,2020,1992.0,2020.0,0.0,155.0,155.0,0.9945,0.0054999999999999
+W3153898420,A Unified Optimization Model of Feature Extraction and Clustering for Spike Sorting,10.1109/tnsre.2021.3074162,2021-01-01,2021,Tlate,2021,1992.0,2021.0,0.0,155.0,155.0,0.997,0.003
+W3175862064,A data-driven spike sorting feature map for resolving spike overlap in the feature space,10.1088/1741-2552/ac0f4a,2021-07-19,2021,Tlate,2021,1992.0,2021.0,0.0,155.0,155.0,0.9967,0.0032999999999999
+W3190920904,Online Spectral Classification for Long-Term Spike Sorting,10.1145/3472813.3472830,2021-05-14,2021,Tlate,2021,1992.0,2021.0,0.0,155.0,155.0,0.9972,0.0028
+W3210190780,An Investigation on Neural Spike Sorting Algorithms,10.1109/icict52195.2021.9568486,2021-06-05,2021,Tlate,2021,1992.0,2021.0,0.0,155.0,155.0,0.9972,0.0028
+W4255684709,Weighted Principal Component Analysis based on statistical properties of features for Spike Sorting,10.1109/iccp53602.2021.9733683,2021-10-28,2021,Tlate,2021,1992.0,2021.0,0.0,155.0,155.0,0.9972,0.0028
+W4295423182,Efficient Approximation of Action Potentials with High-Order Shape Preservation in Unsupervised Spike Sorting,10.1109/embc48229.2022.9871487,2022-07-11,2022,Tlate,2022,1992.0,2022.0,0.0,155.0,155.0,0.9891,0.0109
+W4313048411,Windowed State Space Filters for Peak Interference Suppression in Neural Spike Sorting,10.23919/eusipco55093.2022.9909862,2022-08-29,2022,Tlate,2022,1992.0,2022.0,0.0,155.0,155.0,0.999,0.001
+W4323653672,A study of autoencoders as a feature extraction technique for spike sorting,10.1371/journal.pone.0282810,2023-03-09,2023,Tlate,2023,1992.0,2023.0,0.0,155.0,155.0,0.99,0.01
+W4385731191,Sorting Overlapping Spikes Based on Log-Mel Spectrogram and Convolutional Neural Networks,10.1109/icaibd57115.2023.10206228,2023-05-26,2023,Tlate,2023,1992.0,2023.0,0.0,155.0,155.0,0.9932,0.0068
+W4386233845,An Online-Spike-Sorting IC Using Unsupervised Geometry-Aware OSort Clustering for Efficient Embedded Neural-Signal Processing,10.1109/jssc.2023.3303675,2023-11-01,2023,Tlate,2023,1992.0,2023.0,0.0,155.0,155.0,0.9974,0.0026
+W4387491771,Functional clustering of neuronal signals with FMM mixture models,10.1016/j.heliyon.2023.e20639,2023-10-01,2023,Tlate,2023,1992.0,2023.0,0.0,155.0,155.0,0.99,0.01
+W4389933551,An Unsupervised and Refractoriness-supported Algorithm Design for Spike Sorting,10.1109/tiptekno59875.2023.10359224,2023-11-10,2023,Tlate,2023,1992.0,2023.0,0.0,155.0,155.0,0.9987,0.0012999999999999
+W4391129702,Exploiting the Self-Organizing Map for Spike Sorting,10.1109/iccp60212.2023.10398692,2023-10-26,2023,Tlate,2023,1992.0,2023.0,0.0,155.0,155.0,0.9992,0.0008
+W4390224601,Automatical Spike Sorting With Low-Rank and Sparse Representation,10.1109/tbme.2023.3347137,2024-05-01,2024,Tlate,2024,1992.0,2024.0,0.0,155.0,155.0,0.9878,0.0121999999999999
+W4393357534,Improving the Accuracy of Neurons Spike Sorting by Using Supervised Machine Learning,10.25007/ajnu.v13n1a1798,2024-03-31,2024,Tlate,2024,1992.0,2024.0,0.0,155.0,155.0,0.9176,0.0824
+W4399172383,A Comprehensive Exploration of Unsupervised Classification in Spike Sorting: A Case Study on Macaque Monkey and Human Pancreatic Signals,10.3390/a17060235,2024-05-30,2024,Tlate,2024,1992.0,2024.0,0.0,155.0,155.0,0.9993,0.0007
+W4399364937,A Novel Clustering Algorithm Integrating Gershgorin Circle Theorem and Nonmaximum Suppression for Neural Spike Data Analysis,10.3390/signals5020020,2024-06-04,2024,Tlate,2024,1992.0,2024.0,0.0,155.0,155.0,0.9987,0.0012999999999999
+W4400720550,A fully automatic multichannel neural spike sorting algorithm with spike reduction and positional feature,10.1088/1741-2552/ad647d,2024-07-17,2024,Tlate,2024,1992.0,2024.0,0.0,155.0,155.0,0.9908,0.0091999999999999

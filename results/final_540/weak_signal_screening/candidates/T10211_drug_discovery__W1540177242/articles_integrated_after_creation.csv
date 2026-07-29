@@ -1,0 +1,34 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2126311442,Prediction of physical protein–protein interactions,10.1088/1478-3975/2/2/s01,2005-04-19,2005,Tlate,2005,2003.0,2005.0,0.0,314.0,544.0,0.9983,0.0017
+W2147736120,Prediction of protein-protein interactions using distant conservation of sequence patterns and structure relationships,10.1093/bioinformatics/bti522,2005-06-16,2005,Tlate,2005,2003.0,2005.0,0.0,314.0,544.0,0.9953,0.0047
+W2065884148,Biological Units and their Effect upon the Properties and Prediction of Protein–Protein Interactions,10.1016/j.jmb.2006.09.042,2006-12-01,2006,Tlate,2006,2003.0,2006.0,0.0,314.0,544.0,0.9921,0.0079
+W2502050494,In Silico Recognition of Protein-Protein Interaction,10.4018/978-1-59140-863-5.ch013,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,314.0,544.0,0.9994,0.0006
+W1756084324,Predicting Functional Protein-Protein Interactions Based on Computational Methods,10.1007/978-3-540-74771-0_40,2007-08-24,2007,Tlate,2007,2003.0,2007.0,0.0,314.0,544.0,0.9964,0.0036
+W2010825547,Reuse of structural domain–domain interactions in protein networks,10.1186/1471-2105-8-259,2007-07-18,2007,Tlate,2007,2003.0,2007.0,0.0,314.0,544.0,0.9864,0.0135999999999999
+W2151311229,meta-PPISP: a meta web server for protein-protein interaction site prediction,10.1093/bioinformatics/btm434,2007-09-25,2007,Tlate,2007,2003.0,2007.0,0.0,314.0,544.0,0.9995,0.0004999999999999
+W1641053118,Protein Interaction Network Based Prediction of Domain-Domain and Domain-Peptide Interactions,10.1007/978-1-84800-125-1_5,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,314.0,544.0,0.9955,0.0044999999999999
+W2108685639,Protein interaction predictions from diverse sources,10.1016/j.drudis.2008.01.005,2008-05-01,2008,Tlate,2008,2003.0,2008.0,0.0,314.0,544.0,0.9891,0.0109
+W2156583650,Protein-protein interactions: analysis and prediction,10.1007/978-3-211-75123-7_17,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,314.0,544.0,0.9952,0.0048
+W2110680515,Comparative analysis and unification of domain–domain interaction networks,10.1093/bioinformatics/btp522,2009-08-31,2009,Tlate,2009,2003.0,2009.0,0.0,314.0,544.0,0.9949,0.0050999999999999
+W2143973712,Knowledge-guided inference of domain–domain interactions from incomplete protein–protein interaction networks,10.1093/bioinformatics/btp480,2009-08-10,2009,Tlate,2009,2003.0,2009.0,0.0,314.0,544.0,0.994,0.006
+W2506395609,Computational Methods for the Prediction of PPIs,10.1017/cbo9780511626593.004,2009-04-06,2009,Tlate,2009,2003.0,2009.0,0.0,314.0,544.0,0.9429,0.0571
+W2129226383,Construction and analysis of protein–protein interaction networks,10.1186/1759-4499-2-2,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,314.0,544.0,0.9921,0.0079
+W2144771278,Preferential use of protein domain pairs as interaction mediators: order and transitivity,10.1093/bioinformatics/btq495,2010-08-27,2010,Tlate,2010,2003.0,2010.0,0.0,314.0,544.0,0.9656,0.0343999999999999
+W1557750136,The Prediction and Analysis of Inter- and Intra-Species Protein-Protein Interaction,10.5772/23169,2011-09-15,2011,Tlate,2011,2003.0,2011.0,0.0,314.0,544.0,0.9683,0.0316999999999999
+W2021788342,IDDI: The Integrated Domain-Domain Interaction Analysis System,10.1109/bibm.2011.88,2011-11-01,2011,Tlate,2011,2003.0,2011.0,0.0,314.0,544.0,0.9935,0.0064999999999999
+W2136305715,Recent advances in protein–protein interaction prediction: experimental and computational methods,10.1517/17460441.2011.603722,2011-07-29,2011,Tlate,2011,2003.0,2011.0,0.0,314.0,544.0,0.9931,0.0069
+W4230429109,In Silico Recognition of Protein-Protein Interaction,10.4018/9781591408635.ch013.ch000,2011-01-18,2011,Tlate,2011,2003.0,2011.0,0.0,314.0,544.0,0.9994,0.0006
+W2104321823,IDDI: integrated domain-domain interaction and protein interaction analysis system,10.1186/1477-5956-10-s1-s9,2012-06-21,2012,Tlate,2012,2003.0,2012.0,0.0,314.0,544.0,0.9937,0.0062999999999999
+W2021502006,Discovering Domains Mediating Protein Interactions,10.5812/ijb.9309,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,314.0,544.0,0.9422,0.0577999999999999
+W2027388586,Real-Time Monitoring of Relative Peptide–Protein Interaction Strengths in the Yeast Two-Hybrid System,10.1089/adt.2012.496,2013-05-01,2013,Tlate,2013,2003.0,2013.0,0.0,314.0,544.0,0.9792,0.0208
+W2287383879,Computational Prediction of Protein–Protein Interaction Networks: Algorithms and Resources,10.2174/1389202911314060004,2013-09-01,2013,Tlate,2013,2003.0,2013.0,0.0,314.0,544.0,0.9891,0.0109
+W2313677581,Protein-Protein Interactions and Prediction: A Comprehensive Overview,10.2174/09298665113209990056,2013-07-08,2013,Tlate,2013,2003.0,2013.0,0.0,314.0,544.0,0.9979,0.0020999999999999
+W1990315216,Protein-Protein Interaction Detection: Methods and Analysis,10.1155/2014/147648,2014-02-17,2014,Tlate,2014,2003.0,2014.0,0.0,314.0,544.0,0.9912,0.0088
+W2036145061,Inferring Domain-Domain Interactions from Protein-Protein Interactions with Formal Concept Analysis,10.1371/journal.pone.0088943,2014-02-19,2014,Tlate,2014,2003.0,2014.0,0.0,314.0,544.0,0.9781,0.0219
+W2017334119,Prediction of Scaffold Proteins based on Protein Interaction and Domain Architectures,10.1145/2811163.2811186,2015-10-22,2015,Tlate,2015,2003.0,2015.0,0.0,314.0,544.0,0.9743,0.0256999999999999
+W2483001990,Review of Recent Protein-Protein Interaction Techniques,10.1016/b978-0-12-802508-6.00006-5,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,314.0,544.0,0.9997,0.0002999999999999
+W2461435273,Comparison of sequence- and structure-based protein-protein interaction sites,10.1109/embsisc.2016.7508605,2016-05-01,2016,Tlate,2016,2003.0,2016.0,0.0,314.0,544.0,0.9939,0.0060999999999999
+W2778072166,Prediction of Protein-Protein Interactions: Looking Through the Kaleidoscope,10.1016/b978-0-12-809633-8.20470-6,2019-01-01,2019,Tlate,2019,2009.0,2019.0,0.0,544.0,544.0,0.9986,0.0013999999999999
+W3019366399,SMISS: a protein function prediction server by integrating multiple sources,10.1504/ijcibsb.2020.10028686,2020-01-01,2020,Tlate,2020,2009.0,2020.0,0.0,544.0,544.0,0.9877,0.0122999999999999
+W3176012025,A Survey on Prediction of Protein-Protein Interactions,10.1088/1742-6596/1937/1/012011,2021-06-01,2021,TODlate,2021,2009.0,2022.0,1.0,544.0,544.0,0.9994,0.0006
+W4385618096,A review of computational models for predicting protein-protein interaction and non-interaction,10.4310/cis.2023.v23.n2.a1,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,544.0,544.0,0.9064,0.0936

@@ -1,0 +1,5 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T11273_gnn__W3093862905,T11273_gnn,Graph Neural Networks / GNN,W3093862905,Multiplex Graph Neural Networks for Multi-behavior Recommendation,10.1145/3340531.3412119,2020-10-19,2020,2020,d5_align0p5_mcs10,5,0.5,10,9,8,7,1,0.8888888888888888
+T11273_gnn__W3093862905,T11273_gnn,Graph Neural Networks / GNN,W3093862905,Multiplex Graph Neural Networks for Multi-behavior Recommendation,10.1145/3340531.3412119,2020-10-19,2020,2020,d5_align0p7_mcs10,5,0.7,10,9,8,7,1,0.8888888888888888
+T11273_gnn__W3093862905,T11273_gnn,Graph Neural Networks / GNN,W3093862905,Multiplex Graph Neural Networks for Multi-behavior Recommendation,10.1145/3340531.3412119,2020-10-19,2020,2020,d30_align0p5_mcs10,30,0.5,10,9,8,7,1,0.8888888888888888
+T11273_gnn__W3093862905,T11273_gnn,Graph Neural Networks / GNN,W3093862905,Multiplex Graph Neural Networks for Multi-behavior Recommendation,10.1145/3340531.3412119,2020-10-19,2020,2020,d30_align0p7_mcs10,30,0.7,10,9,8,7,1,0.8888888888888888

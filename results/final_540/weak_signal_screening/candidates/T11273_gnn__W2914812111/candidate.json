@@ -1,0 +1,49 @@
+{
+  "TA": "2019",
+  "candidate_id": "T11273_gnn__W2914812111",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 1
+    },
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 8,
+    "articles_integrated_after_creation": 1,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 4,
+      "Tfirst": 5
+    }
+  },
+  "date": "2019-05-13",
+  "doi": "10.1145/3308558.3313414",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 4,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 332,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T11273_gnn/bge_small_en_v1_5/d20_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2019,
+    "TI": 2021.0,
+    "TT": 2021.0,
+    "final_global_topic_id": 468.0,
+    "global_topic_id_at_TI": 468.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Link Prediction on N-ary Relational Data",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2914812111",
+  "year": 2019
+}

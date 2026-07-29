@@ -1,0 +1,10 @@
+step,rows_before,rows_after,rows_removed,percent_removed,unique_articles_after,notes
+step_00_topic_selected_raw,79388,79388,0,0.0,58055,T11273 Graph Neural Networks / GNN
+step_01_distance_filtered,79388,78776,612,0.7708973648410339,57443,topic_distance < 0.1
+step_02_year_filtered,78776,78752,24,0.030466131816796995,57423,year >= 1980
+step_03_doi_filtered,78752,50663,28089,35.6676655830963,37961,DOI available
+step_04_title_filtered,50663,50656,7,0.013816789372915144,37955,title available
+step_05_text_filtered,50656,45736,4920,9.712571067593178,34244,text available
+step_06_english_filtered,45736,45649,87,0.19022214448137134,34177,English only
+step_07_min_words_filtered,45649,45567,82,0.17963153628776096,34113,word_count > 20
+step_08_q995_filtered,45567,45340,227,0.4981675335220664,33933,topic-specific Q99.5 <= 435.00

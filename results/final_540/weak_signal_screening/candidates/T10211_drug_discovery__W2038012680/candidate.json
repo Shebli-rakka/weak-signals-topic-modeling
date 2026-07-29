@@ -1,0 +1,51 @@
+{
+  "TA": "1996",
+  "candidate_id": "T10211_drug_discovery__W2038012680",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAfirst": 1,
+      "Tfirst": 4,
+      "Tlate": 22
+    },
+    "articles_at_topic_creation": 21,
+    "articles_in_same_final_topic": 36,
+    "articles_integrated_after_creation": 27,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 11
+    }
+  },
+  "date": "1996-09-01",
+  "doi": "10.1006/neur.1996.0028",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 6,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 525,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1996,
+    "TI": 1998.0,
+    "TT": 1998.0,
+    "final_global_topic_id": 239.0,
+    "global_topic_id_at_TI": 216.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A Further Presenilin 1 Mutation in the Exon 8 Cluster in Familial Alzheimer's Disease",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2038012680",
+  "year": 1996
+}

@@ -1,0 +1,11 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2016515835,Matrix completion incorporating auxiliary information for recommender system design,10.1016/j.eswa.2015.04.012,2015-08-01,2015,TOAfirst,2015,2020.0,2020.0,5.0,353.0,353.0,0.9649,0.0351
+W2396234481,Diffusion filtering of graph signals and its use in recommendation systems,10.1109/icassp.2016.7472541,2016-03-01,2016,TOAfirst,2016,2020.0,2020.0,4.0,353.0,353.0,0.9928,0.0071999999999999
+W2766953000,Collaborative filtering via graph signal processing,10.23919/eusipco.2017.8081498,2017-08-01,2017,TOAfirst,2017,2020.0,2020.0,3.0,353.0,353.0,0.9989,0.0010999999999999
+W2885647718,Rating Prediction via Graph Signal Processing,10.1109/tsp.2018.2864654,2018-10-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,353.0,353.0,0.999,0.001
+W2890538783,Matrix Completion as Graph Bandlimited Reconstruction,10.1109/icassp.2018.8461961,2018-04-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,353.0,353.0,0.9998,0.0001999999999999
+W2922071957,Parallel Multi-View Graph Matrix Completion for Large Input Matrix,10.1109/ccwc.2019.8666532,2019-01-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,353.0,353.0,0.9752,0.0248
+W2983044386,Convolution-Consistent Collective Matrix Completion,10.1145/3357384.3358111,2019-11-03,2019,TOAfirst,2019,2020.0,2020.0,1.0,353.0,353.0,0.9937,0.0062999999999999
+W2991423131,Destructure-and-restructure matrix approximation,10.1016/j.ins.2019.11.025,2020-04-01,2020,Tfirst,2020,2020.0,2020.0,0.0,353.0,,0.9848,0.0151999999999999
+W2998122921,Scalable Probabilistic Matrix Factorization with Graph-Based Priors,10.1609/aaai.v34i04.6043,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,353.0,353.0,0.9833,0.0167
+W3100030317,Deep Matrix Factorization on Graphs: Application to Collaborative Filtering,10.1007/978-3-030-63820-7_86,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,353.0,353.0,0.9757,0.0242999999999999

@@ -1,0 +1,51 @@
+{
+  "TA": "1994",
+  "candidate_id": "T11273_gnn__W1805220623",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 2,
+      "Tfirst": 2,
+      "Tlate": 110
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 119,
+    "articles_integrated_after_creation": 114,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 11,
+      "Tfirst": 1
+    }
+  },
+  "date": "1994-01-01",
+  "doi": "10.1007/978-1-4612-2660-4_21",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 8,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 345,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1994,
+    "TI": 1996.0,
+    "TT": 1996.0,
+    "final_global_topic_id": 20.0,
+    "global_topic_id_at_TI": 1.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "When can association graphs admit a causal interpretation?",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W1805220623",
+  "year": 1994
+}

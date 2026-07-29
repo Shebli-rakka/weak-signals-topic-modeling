@@ -1,0 +1,4 @@
+topic_slug,n_configs,n_articles,n_final_clusters_mean,n_final_clusters_median,n_final_clusters_min,n_final_clusters_max,n_final_outliers_mean,n_final_outliers_median,n_final_outliers_min,n_final_outliers_max,final_noise_ratio_mean,final_noise_ratio_median,final_noise_ratio_min,final_noise_ratio_max,n_global_topics_mean,n_global_topics_median,n_global_topics_min,n_global_topics_max,topic_label
+T10211_drug_discovery,180,167125,2306.777778,1888.5,700,5240,72385.87778,72579.5,51945,94075,0.4331241752,0.4342827225,0.310815258,0.5629020194,2321.344444,1907.5,714,5245,Drug Discovery
+T11273_gnn,180,33933,528.9444444,454.5,181,989,12910.15556,12840,9079,20061,0.3804601879,0.3783927151,0.2675566558,0.5911944125,532.4333333,463.5,185,998,Graph Neural Networks / GNN
+T10320_neural_networks,180,172536,2376.033333,1858.5,580,6000,81748.48333,81645,57481,111537,0.4738053701,0.4732055919,0.3331536607,0.6464563917,2390.388889,1882,590,6000,Neural Networks

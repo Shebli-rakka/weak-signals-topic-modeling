@@ -1,0 +1,3 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W1979889176,T10320_neural_networks,Neural Networks,W1979889176,Non-linear ESS-models and frequency dependent selection,10.1016/0303-2647(83)90030-8,1983-01-01,1983,1983,d30_align0p5_mcs5,30,0.5,5,9,8,5,3,0.8888888888888888
+T10320_neural_networks__W1979889176,T10320_neural_networks,Neural Networks,W1979889176,Non-linear ESS-models and frequency dependent selection,10.1016/0303-2647(83)90030-8,1983-01-01,1983,1983,d30_align0p7_mcs5,30,0.7,5,9,8,5,3,0.8888888888888888

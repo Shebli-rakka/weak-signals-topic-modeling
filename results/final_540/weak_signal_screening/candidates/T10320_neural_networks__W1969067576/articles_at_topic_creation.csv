@@ -1,0 +1,14 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2142354294,Parallel neural network training on Multi-Spert,10.1109/icapp.1997.651531,2002-11-23,2002,TOAfirst,2002,2010.0,2010.0,8.0,922.0,,0.9992,0.0008
+W1969067576,GPU implementation of neural networks,10.1016/j.patcog.2004.01.013,2004-06-01,2004,TOAfirst,2004,2010.0,2010.0,6.0,922.0,221.0,0.9213,0.0786999999999999
+W1967414542,Trade-offs in the Distribution of Neural Networks in a Wireless Sensor Network,10.1109/issnip.2005.1595589,2005-01-01,2005,TOAfirst,2005,2010.0,2010.0,5.0,922.0,,0.9953,0.0047
+W1593564458,Artificial neural network computation on graphic process unit,10.1109/ijcnn.2005.1555903,2006-01-05,2006,TOAfirst,2006,2010.0,2010.0,4.0,922.0,221.0,0.9438,0.0562
+W2148309156,A Survey of Neural Computation on Graphics Processing Hardware,10.1109/isic.2007.4450940,2007-01-01,2007,TOAfirst,2007,2010.0,2010.0,3.0,922.0,,0.9802,0.0198
+W1490353925,Multifold Acceleration of Neural Network Computations Using GPU,10.1007/978-3-642-04274-4_39,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,922.0,221.0,0.9643,0.0356999999999999
+W1510402688,GPU Implementation of the Multiple Back-Propagation Algorithm,10.1007/978-3-642-04394-9_55,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,922.0,221.0,0.9976,0.0023999999999999
+W1559401186,Parallel Training of Neural Networks for Speech Recognition,10.1007/978-3-642-15760-8_56,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,922.0,,0.9975,0.0024999999999999
+W2026883296,Performance and Scalability of GPU-Based Convolutional Neural Networks,10.1109/pdp.2010.43,2010-02-01,2010,Tfirst,2010,2010.0,2010.0,0.0,922.0,922.0,0.9992,0.0008
+W2085340984,Parallel implementation of Artificial Neural Network training for speech recognition,10.1016/j.patrec.2010.02.003,2010-08-01,2010,Tfirst,2010,2010.0,2010.0,0.0,922.0,221.0,0.9986,0.0013999999999999
+W2104921946,Parallel implementation of artificial neural network training,10.1109/icassp.2010.5495108,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,922.0,221.0,0.9989,0.0010999999999999
+W2168976537,Parallel Training of a Back-Propagation Neural Network Using CUDA,10.1109/icmla.2010.52,2010-12-01,2010,Tfirst,2010,2010.0,2010.0,0.0,922.0,221.0,0.9996,0.0003999999999999
+W2395981916,Parallel training of neural networks for speech recognition,10.21437/interspeech.2010-22,2010-09-26,2010,Tfirst,2010,2010.0,2010.0,0.0,922.0,,0.9877,0.0122999999999999

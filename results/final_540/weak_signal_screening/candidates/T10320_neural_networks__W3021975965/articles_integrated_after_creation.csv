@@ -1,0 +1,23 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1537117060,An adaptive reject option for LVQ classifiers,10.1007/3-540-60298-4_238,1995-01-01,1995,Tlate,1995,1993.0,1995.0,0.0,292.0,1602.0,0.9986,0.0013999999999999
+W2169413195,A method for improving classification reliability of multilayer perceptrons,10.1109/72.410358,1995-01-01,1995,Tlate,1995,1993.0,1995.0,0.0,292.0,1602.0,0.9997,0.0002999999999999
+W1603592462,Optimizing the error/reject trade-off for a multi-expert system using the Bayesian combining rule,10.1007/bfb0033296,1998-01-01,1998,Tlate,1998,1993.0,1998.0,0.0,292.0,1602.0,0.9941,0.0059
+W2059434321,Multiclassification: reject criteria for the Bayesian combiner,10.1016/s0031-3203(98)00169-1,1999-08-01,1999,Tlate,1999,1993.0,1999.0,0.0,292.0,1602.0,0.9962,0.0038
+W1547663564,Multiple Reject Thresholds for Improving Classification Reliability,10.1007/3-540-44522-6_89,2000-01-01,2000,Tlate,2000,1993.0,2000.0,0.0,292.0,1602.0,0.9902,0.0098
+W2137560901,To reject or not to reject: that is the question-an answer in case of neural classifiers,10.1109/5326.827457,2000-01-01,2000,Tlate,2000,1993.0,2000.0,0.0,292.0,1602.0,0.9992,0.0008
+W1867190248,Optimizing error-reject trade off in recognition systems,10.1109/icdar.1997.620677,2002-11-22,2002,Tlate,2002,1993.0,2002.0,0.0,292.0,1602.0,0.9952,0.0048
+W2159159564,Discriminative learning for minimum error and minimum reject classification,10.1109/icpr.1998.711099,2002-11-27,2002,Tlate,2002,1993.0,2002.0,0.0,292.0,1602.0,0.9989,0.0010999999999999
+W2162420716,Combining rejection-based pattern classifiers,10.1109/nafips.2000.877400,2002-11-07,2002,Tlate,2002,1993.0,2002.0,0.0,292.0,1602.0,0.9955,0.0044999999999999
+W2165518069,Another look at combining rejection-based pattern classifiers,10.1109/icpr.2000.906038,2002-11-11,2002,Tlate,2002,1993.0,2002.0,0.0,292.0,1602.0,0.9856,0.0143999999999999
+W2168137864,Theoretical and experimental analysis of a two-stage system for classification,10.1109/tpami.2002.1017617,2002-07-01,2002,Tlate,2002,1993.0,2002.0,0.0,292.0,1602.0,0.9993,0.0007
+W1499782308,Multistage pattern recognition with reject option,10.1109/icpr.1992.201729,2003-01-02,2003,Tlate,2003,1993.0,2003.0,0.0,292.0,1602.0,0.9979,0.0020999999999999
+W1634906988,Combining: an alternative for choosing between reject-first and accept-first classifiers,10.1109/nafips.1999.781693,2003-01-20,2003,Tlate,2003,1993.0,2003.0,0.0,292.0,1602.0,0.9906,0.0093999999999999
+W2006908074,A Rejection Option for the Multilayer Perceptron Using Hyperplanes,10.1007/978-3-642-20282-7_6,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,1602.0,1602.0,0.9994,0.0006
+W178408674,Rejection Strategies for Learning Vector Quantization – A Comparison of Probabilistic and Deterministic Approaches,10.1007/978-3-319-07695-9_10,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,1602.0,1602.0,0.9958,0.0041999999999999
+W335453456,Local Rejection Strategies for Learning Vector Quantization,10.1007/978-3-319-11179-7_71,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,1602.0,1602.0,0.9883,0.0117
+W39344186,Classification with Reject Option Using the Self-Organizing Map,10.1007/978-3-319-11179-7_14,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,1602.0,1602.0,0.9992,0.0008
+W2162812155,Efficient rejection strategies for prototype-based classification,10.1016/j.neucom.2014.10.092,2015-12-01,2015,Tlate,2015,2007.0,2015.0,0.0,1602.0,1602.0,0.9977,0.0022999999999999
+W2410782047,Dealing with contaminated datasets: An approach to classifier training,10.1063/1.4951952,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,1602.0,1602.0,0.9892,0.0108
+W2917591040,Bio-sensor based on multiclass support vector machine with a reject option,10.1117/12.2507428,2019-02-27,2019,Tlate,2019,2007.0,2019.0,0.0,1602.0,1602.0,0.9695,0.0304999999999999
+W4285222567,Comparison of Classification with Reject Option Approaches on MIMIC-IV Dataset,10.1007/978-3-031-09342-5_20,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,1602.0,1602.0,0.9551,0.0449
+W4365802430,Classification by Components Including Chow’s Reject Option,10.1007/978-981-99-1639-9_49,2023-01-01,2023,Tlate,2023,2007.0,2023.0,0.0,1602.0,1602.0,0.9989,0.0010999999999999

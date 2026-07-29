@@ -1,0 +1,23 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2115316223,Building MLP networks by construction,10.1109/ijcnn.2000.860829,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,331.0,836.0,0.9992,0.0008
+W2153481865,Modified cascade-correlation learning for classification,10.1109/72.846749,2000-05-01,2000,Tlate,2000,1999.0,2000.0,0.0,331.0,836.0,0.9991,0.0009
+W2157093035,Knowledge-based cascade-correlation,10.1109/ijcnn.2000.861541,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,331.0,836.0,0.9999,9.9999999999989e-05
+W2160003106,Two-dimensional extensions of cascade correlation networks,10.1109/hpc.2000.846534,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,331.0,836.0,0.9999,9.9999999999989e-05
+W1979262778,Knowledge-based cascade-correlation: Using knowledge to speed learning,10.1080/09540090110047767,2001-03-01,2001,Tlate,2001,1999.0,2001.0,0.0,331.0,836.0,0.9996,0.0003999999999999
+W2050961778,Growing Cascade Correlation Networks in Two Dimensions: A Heuristic Approach,10.1515/jisys.2001.11.4.249,2001-01-01,2001,Tlate,2001,1999.0,2001.0,0.0,331.0,836.0,0.9974,0.0026
+W1482318729,Function evaluation and the cascade-correlation architecture,10.1109/icnn.1995.487546,2002-11-19,2002,Tlate,2002,1999.0,2002.0,0.0,331.0,836.0,0.9988,0.0011999999999999
+W1537680091,Cascade correlation: derivation of a more numerically stable update rule,10.1109/icnn.1995.487581,2002-11-19,2002,Tlate,2002,1999.0,2002.0,0.0,331.0,836.0,0.9999,9.9999999999989e-05
+W2102643973,Avoiding weight-illgrowth: cascade correlation algorithm with local regularization,10.1109/icnn.1997.614198,2002-11-22,2002,Tlate,2002,1999.0,2002.0,0.0,331.0,836.0,0.9986,0.0013999999999999
+W2104289212,Generalization in feed forward neural networks,10.1109/ijcnn.1991.155316,2002-12-09,2002,Tlate,2002,1999.0,2002.0,0.0,331.0,836.0,0.9999,9.9999999999989e-05
+W2165180429,A comparative study of the cascade-correlation architecture in pattern recognition applications,10.1109/sbrn.1997.645846,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,331.0,836.0,0.9994,0.0006
+W1574418902,On weight initialization in cascade-correlation learning,10.1109/ijcnn.1999.832585,2003-01-22,2003,Tlate,2003,1999.0,2003.0,0.0,331.0,836.0,0.9986,0.0013999999999999
+W1912833808,Using multiplicative algorithms to build cascade correlation networks,10.1109/ijcnn.1999.832663,2003-01-22,2003,Tlate,2003,1999.0,2003.0,0.0,331.0,836.0,0.9995,0.0004999999999999
+W2540560355,Generalization in cascade-correlation networks,10.1109/nnsp.1992.253707,2003-01-02,2003,Tlate,2003,1999.0,2003.0,0.0,331.0,836.0,0.9991,0.0009
+W2109607373,Learning by Back-Propagating Output Correlation in Winner-takes-all and Auto-associative Networks,10.1007/978-3-540-30133-2_128,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,331.0,836.0,0.9994,0.0006
+W52748566,Family of Cascade-correlation Learning Algorithm,10.5391/jkiis.2005.15.1.087,2005-02-01,2005,Tlate,2005,1999.0,2005.0,0.0,331.0,836.0,0.9981,0.0019
+W2099141349,A systematic comparison of flat and standard cascade-correlation using a student–teacher network approximation task,10.1080/09540090701528951,2007-08-28,2007,Tlate,2007,1999.0,2007.0,0.0,331.0,836.0,0.9998,0.0001999999999999
+W2064759198,Improvement of Learning Capability with Combination of the Generalized Cascade Correlation and Generalized Recurrent Cascade Correlation Algorithms,10.5392/jkca.2009.9.2.097,2009-02-28,2009,Tlate,2009,2008.0,2009.0,0.0,836.0,836.0,0.9602,0.0397999999999999
+W2089264699,Optimization of Sigmoid Activation Function Parameters using Genetic Algorithms and Pattern Recognition Analysis in Input Space of Two Spirals Problem,10.5392/jkca.2010.10.4.010,2010-04-28,2010,Tlate,2010,2008.0,2010.0,0.0,836.0,836.0,0.9865,0.0134999999999999
+W2119485531,Cascade-Correlation Algorithm with Trainable Activation Functions,10.5539/cis.v4n6p28,2011-10-27,2011,Tlate,2011,2008.0,2011.0,0.0,836.0,836.0,0.9995,0.0004999999999999
+W2036725109,Optimisation of the cascade correlation algorithm to solve the two-spiral problem by using CosGauss and Sigmoid activation functions,10.1504/ijiids.2014.063255,2014-01-01,2014,Tlate,2014,2008.0,2014.0,0.0,836.0,836.0,0.9987,0.0012999999999999
+W2955635990,Cascade Principal Component Least Squares Neural Network Learning Algorithm,10.23919/iconac.2018.8748964,2018-09-01,2018,Tlate,2018,2008.0,2018.0,0.0,836.0,836.0,0.9999,9.9999999999989e-05

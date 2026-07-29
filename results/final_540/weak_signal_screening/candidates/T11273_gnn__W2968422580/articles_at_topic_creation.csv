@@ -1,0 +1,8 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2947364548,Dynamic Network Latency Prediction with Adaptive Matrix Completion,10.1109/spcom.2018.8724422,2018-07-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,355.0,355.0,0.9921,0.0079
+W2968422580,Challenging the generalization capabilities of Graph Neural Networks for network modeling,10.1145/3342280.3342327,2019-08-19,2019,TOAfirst,2019,2020.0,2020.0,1.0,355.0,355.0,0.994,0.006
+W2981451208,Performance Analytics by Means of the M5P Machine Learning Algorithm,10.1109/itc31.2019.00023,2019-08-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,355.0,554.0,0.9878,0.0121999999999999
+W3009819530,On Estimating Communication Delays using Graph Convolutional Networks with Semi-Supervised Learning,10.1109/icoin48656.2020.9016603,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,355.0,355.0,0.9989,0.0010999999999999
+W3107756477,Graph Neural Network-based Virtual Network Function Deployment Prediction,10.23919/cnsm50824.2020.9269085,2020-11-02,2020,Tfirst,2020,2020.0,2020.0,0.0,355.0,355.0,0.9958,0.0041999999999999
+W3130667054,Network Latency Estimation with Graph-Laplacian Regularization Tensor Completion,10.1109/globecom42002.2020.9348071,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,355.0,355.0,0.9944,0.0056
+W3159364886,Cooperative learning for end-to-end delay modeling in multi-domain networks [Dataset],10.5821/data-2117-333712-1,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,355.0,355.0,0.9296,0.0704

@@ -1,0 +1,16 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1920489833,Document Mining Using Graph Neural Network,10.1007/978-3-540-73888-6_43,2007-08-18,2007,TOAfirst,2007,2019.0,2019.0,12.0,149.0,,0.9835,0.0164999999999999
+W2735124244,Graph-Based Representations for Computational Linguistics Tasks,10.13053/rcs-71-1-8,2014-12-31,2014,TOAfirst,2014,2019.0,2019.0,5.0,149.0,,0.9973,0.0027
+W381414789,Using Graphs and Semantic Information to Improve Text Classifiers,10.1007/978-3-319-10888-9_33,2014-01-01,2014,TOAfirst,2014,2019.0,2019.0,5.0,149.0,,0.9917,0.0082999999999999
+W2399101711,A survey of graphs in natural language processing,10.1017/s1351324915000340,2015-10-12,2015,TOAfirst,2015,2019.0,2019.0,4.0,149.0,,0.9985,0.0014999999999999
+W2740453881,Deep Context: A Neural Language Model for Large-scale Networked Documents,10.24963/ijcai.2017/431,2017-08-01,2017,TOAfirst,2017,2019.0,2019.0,2.0,149.0,,0.9978,0.0021999999999999
+W2743763476,End-to-end Learning for Short Text Expansion,10.1145/3097983.3098166,2017-08-13,2017,TOAfirst,2017,2019.0,2019.0,2.0,149.0,149.0,0.988,0.012
+W2766945834,Graph-Based Text Representation: A Survey of Current Approaches,10.19026/rjaset.14.5073,2017-09-15,2017,TOAfirst,2017,2019.0,2019.0,2.0,149.0,,0.9111,0.0888999999999999
+W2788667846,Large-Scale Hierarchical Text Classification with Recursively Regularized Deep Graph-CNN,10.1145/3178876.3186005,2018-01-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,149.0,149.0,0.9927,0.0072999999999999
+W2952086628,Graph Clustering for Natural Language Processing,10.5281/zenodo.1161505,2018-10-19,2018,TOAfirst,2018,2019.0,2019.0,1.0,149.0,,0.9929,0.0070999999999999
+W2908641552,Bag of textual graphs (BoTG): A general graph‐based text representation model,10.1002/asi.24167,2019-01-13,2019,Tfirst,2019,2019.0,2019.0,0.0,149.0,,0.9983,0.0017
+W2964251001,Learning Graph Pooling and Hybrid Convolutional Operations for Text Representations,10.1145/3308558.3313395,2019-05-13,2019,Tfirst,2019,2019.0,2019.0,0.0,149.0,149.0,0.9997,0.0002999999999999
+W2964633342,Graph neural network for website element detection,10.1109/tsp.2019.8769036,2019-07-01,2019,Tfirst,2019,2019.0,2019.0,0.0,149.0,149.0,0.9965,0.0034999999999999
+W2970183009,Text Level Graph Neural Network for Text Classification,10.18653/v1/d19-1345,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,149.0,149.0,0.9983,0.0017
+W2980362870,A Text Categorization Method Using Graph Convolutional Network based on Sparse Representation,10.23919/chicc.2019.8865940,2019-07-01,2019,Tfirst,2019,2019.0,2019.0,0.0,149.0,149.0,0.9945,0.0054999999999999
+W3012304049,An empirical comparison of distance/similarity measures for Natural Language Processing,10.5753/eniac.2019.9328,2019-10-15,2019,Tfirst,2019,2019.0,2019.0,0.0,149.0,,0.9893,0.0107

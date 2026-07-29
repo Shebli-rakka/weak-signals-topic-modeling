@@ -1,0 +1,12 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2151857587,Fast stochastic neighbor embedding: a trust-region algorithm,10.1109/ijcnn.2004.1379883,2005-02-22,2005,TOAfirst,2005,2018.0,2018.0,13.0,1012.0,1012.0,0.9905,0.0094999999999999
+W1546266037,Dimensionality Reduction for Classification through Visualisation Using L1SNE,10.1007/978-3-642-17432-2_21,2010-01-01,2010,TOAfirst,2010,2018.0,2018.0,8.0,1012.0,1012.0,0.999,0.001
+W2030316465,Multiplicative updates for t-SNE,10.1109/mlsp.2010.5589214,2010-08-01,2010,TOAfirst,2010,2018.0,2018.0,8.0,1012.0,1012.0,0.9968,0.0031999999999999
+W2136550142,On the Role and Impact of the Metaparameters in t-distributed Stochastic Neighbor Embedding,10.1007/978-3-7908-2604-3_31,2010-01-01,2010,TOAfirst,2010,2018.0,2018.0,8.0,1012.0,1012.0,0.9948,0.0051999999999999
+W2118804324,Stochastic neighbor embedding (SNE) for dimension reduction and visualization using arbitrary divergences,10.1016/j.neucom.2012.02.034,2012-08-01,2012,TOAfirst,2012,2018.0,2018.0,6.0,1012.0,1012.0,0.9891,0.0109
+W1800302336,An Enhanced Data Visualization Method for Diesel Engine Malfunction Classification Using Multi-Sensor Signals,10.3390/s151026675,2015-10-21,2015,TOAfirst,2015,2018.0,2018.0,3.0,1012.0,1012.0,0.9898,0.0101999999999999
+W2020984122,Parametric nonlinear dimensionality reduction using kernel t-SNE,10.1016/j.neucom.2013.11.045,2015-01-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,1012.0,1012.0,0.9922,0.0078
+W2662551090,Power-law stochastic neighbor embedding,10.1109/icassp.2017.7952576,2017-03-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,1012.0,1012.0,0.9988,0.0011999999999999
+W2799007077,t-SNE based feature extraction technique for multi-layer perceptron neural network classifier,10.1109/icicict1.2017.8342641,2017-07-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,1012.0,1012.0,0.9983,0.0017
+W2885520603,T-SNE-CUDA: GPU-Accelerated T-SNE and its Applications to Modern Data,10.1109/cahpc.2018.8645912,2018-09-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1012.0,1012.0,0.9789,0.0211
+W2940384909,A New Way of Visualizing Curricula Using Competencies: Cosine Similarity and t-SNE,10.1109/iiai-aai.2018.00084,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1012.0,1012.0,0.9766,0.0233999999999999

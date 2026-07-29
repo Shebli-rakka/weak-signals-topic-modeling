@@ -1,0 +1,14 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2096057872,Using Decision Trees as the Answer Networks in Temporal Difference-Networks,10.3233/978-1-58603-891-5-847,2008-06-27,2008,TOAfirst,2008,2018.0,2018.0,10.0,212.0,345.0,0.9975,0.0024999999999999
+W2434080373,Fusing time-dependent web table data,10.1145/2932194.2932197,2016-06-26,2016,TOAfirst,2016,2018.0,2018.0,2.0,212.0,212.0,0.9911,0.0089
+W2526076264,A Time Machine for Information,10.1145/3003665.3003671,2016-09-28,2016,TOAfirst,2016,2018.0,2018.0,2.0,212.0,212.0,0.9958,0.0041999999999999
+W2565935264,Encoding Temporal Information for Time-Aware Link Prediction,10.18653/v1/d16-1260,2016-01-01,2016,TOAfirst,2016,2018.0,2018.0,2.0,212.0,345.0,0.9992,0.0008
+W2767517922,Scaling Probabilistic Temporal Query Evaluation,10.1145/3132847.3133038,2017-11-06,2017,TOAfirst,2017,2018.0,2018.0,1.0,212.0,212.0,0.9975,0.0024999999999999
+W2780770411,Rule Based Temporal Inference,10.4230/oasics.iclp.2017.4,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,212.0,0.9981,0.0019
+W2798326216,Towards Probabilistic Bitemporal Knowledge Graphs,10.1145/3184558.3191637,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,212.0,0.9972,0.0028
+W2798533386,Identifying Time Intervals for Knowledge Graph Facts,10.1145/3184558.3186917,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,212.0,0.9986,0.0013999999999999
+W2798864014,Deriving Validity Time in Knowledge Graph,10.1145/3184558.3191639,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,,0.9999,9.9999999999989e-05
+W2889782235,Learning Sequence Encoders for Temporal Knowledge Graph Completion,10.18653/v1/d18-1516,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,345.0,0.9999,9.9999999999989e-05
+W2890410208,HyTE: Hyperplane-based Temporally aware Knowledge Graph Embedding,10.18653/v1/d18-1225,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,345.0,1.0,0.0
+W2891171825,Towards Encoding Time in Text-Based Entity Embeddings,10.1007/978-3-030-00671-6_4,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,345.0,0.9998,0.0001999999999999
+W2896766406,Eliminating Temporal Conflicts in Uncertain Temporal Knowledge Graphs,10.1007/978-3-030-02922-7_23,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,212.0,212.0,0.9991,0.0009

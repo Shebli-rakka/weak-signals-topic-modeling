@@ -1,0 +1,49 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2126700264,Recommendation on Item Graphs,10.1109/icdm.2006.133,2006-12-01,2006,Tlate,2006,2005.0,2006.0,0.0,6.0,36.0,0.9918,0.0081999999999999
+W2084222143,"Scouts, promoters, and connectors",10.1145/1255438.1255440,2007-08-01,2007,Tlate,2007,2005.0,2007.0,0.0,6.0,36.0,0.9883,0.0117
+W2116670633,"Third IEEE International Symposium on Dependable, Autonomic and Secure Computing-Copyright",10.1109/dasc.2007.3,2007-09-01,2007,Tlate,2007,2005.0,2007.0,0.0,6.0,36.0,0.9922,0.0078
+W2165888085,An Optimized Collaborative Filtering Approach Combining with Item-Based Prediction,10.1109/cscwd.2007.4281427,2007-04-01,2007,Tlate,2007,2005.0,2007.0,0.0,6.0,36.0,0.99,0.01
+W2115874590,Iterative Neighbourhood Similarity Computation for Collaborative Filtering,10.1109/wiiat.2008.222,2008-12-01,2008,Tlate,2008,2005.0,2008.0,0.0,6.0,36.0,0.9689,0.0311
+W1592017920,Item Weighting Techniques for Collaborative Filtering,10.1007/978-3-642-01891-6_7,2009-01-01,2009,Tlate,2009,2005.0,2009.0,0.0,6.0,36.0,0.9558,0.0442
+W2070481445,Exploiting user similarity based on rated-item pools for improved user-based collaborative filtering,10.1145/1639714.1639736,2009-10-23,2009,Tlate,2009,2005.0,2009.0,0.0,6.0,36.0,0.9621,0.0379
+W1507822964,SimRate: Improve Collaborative Recommendation Based on Rating Graph for Sparsity,10.1007/978-3-642-17313-4_17,2010-01-01,2010,Tlate,2010,2005.0,2010.0,0.0,6.0,36.0,0.9617,0.0383
+W2072644491,Identifying users from their rating patterns,10.1145/2096112.2096120,2011-10-23,2011,Tlate,2011,2005.0,2011.0,0.0,6.0,36.0,0.9814,0.0185999999999999
+W1967745000,An Improved Collaborative Filtering Based on Item Similarity Modified and Common Ratings,10.1109/cw.2012.40,2012-09-01,2012,Tlate,2012,2005.0,2012.0,0.0,6.0,36.0,0.9511,0.0489
+W2013418341,Item-Based Collaborative Filtering Recommendation Algorithm Combining Item Category with Interestingness Measure,10.1109/csss.2012.507,2012-08-01,2012,Tlate,2012,2005.0,2012.0,0.0,6.0,36.0,0.9558,0.0442
+W2063228777,Scalable collaborative filtering using incremental update and local link prediction,10.1145/2396761.2398643,2012-10-29,2012,Tlate,2012,2005.0,2012.0,0.0,6.0,36.0,0.9739,0.0261
+W2080887339,Scalable Hybrid Recommender System with Temporal Information,10.7236/jiwit.2012.12.2.61,2012-04-30,2012,Tlate,2012,2005.0,2012.0,0.0,6.0,36.0,0.9608,0.0392
+W2121853327,A study of Top-N recommendation on user behavior data,10.1109/csae.2012.6272839,2012-05-01,2012,Tlate,2012,2005.0,2012.0,0.0,6.0,36.0,0.9717,0.0282999999999999
+W2129327791,RBRA: A Simple and Efficient Rating-Based Recommender Algorithm to Cope with Sparsity in Recommender Systems,10.1109/waina.2012.11,2012-03-01,2012,Tlate,2012,2005.0,2012.0,0.0,6.0,36.0,0.9546,0.0453999999999999
+W2079105413,An improved slope one algorithm for collaborative filtering,10.1109/icnc.2013.6818145,2013-07-01,2013,Tlate,2013,2012.0,2013.0,0.0,36.0,36.0,0.9453,0.0546999999999999
+W2396074136,Caching Strategies for In-memory Neighborhood-based Recommender Systems,10.5220/0004351704350440,2013-01-01,2013,Tlate,2013,2012.0,2013.0,0.0,36.0,36.0,0.9829,0.0171
+W3102540372,Personalized recommendation with corrected similarity,10.1088/1742-5468/2014/07/p07004,2014-07-02,2014,Tlate,2014,2012.0,2014.0,0.0,36.0,36.0,0.9963,0.0037
+W1134280372,Latency of Neighborhood Based Recommender Systems,10.3233/fi-2015-1233,2015-07-08,2015,Tlate,2015,2012.0,2015.0,0.0,36.0,36.0,0.9707,0.0292999999999999
+W2324372434,Research on User-item Rating based on Collaborative Filtering Algorithm,10.14257/ijunesst.2016.9.2.19,2016-02-28,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9292,0.0707999999999999
+W2342173888,Fast Recommendations With the M-Distance,10.1109/access.2016.2549182,2016-01-01,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9178,0.0822
+W2402720608,A Novel Evidence-Based Bayesian Similarity Measure for Recommender Systems,10.1145/2856037,2016-05-25,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9695,0.0304999999999999
+W2440418389,Effect of Collaborative Recommender System Parameters: Common Set Cardinality and the Similarity Measure,10.1155/2016/9386368,2016-06-19,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9205,0.0795
+W2474864189,A novel recommendation model with Google similarity,10.1016/j.dss.2016.06.005,2016-09-01,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9702,0.0298
+W2528467704,Research of improved recommendation algorithm based on collaborative filtering and content prediction,10.1109/iccse.2016.7581648,2016-08-01,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9481,0.0518999999999999
+W2558539717,An Enhanced Distance Based Similarity Measure for User Based Recommendations,10.1007/978-3-319-48308-5_5,2016-10-18,2016,Tlate,2016,2012.0,2016.0,0.0,36.0,36.0,0.9593,0.0406999999999999
+W2582035677,A Novel Distributed Recommendation Framework Using Big Data in Social Context,10.1142/s0218001417590157,2017-05-09,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.993,0.007
+W2595881850,Research on recommendation system based on interest clustering,10.1063/1.4977377,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.9098,0.0901999999999999
+W2617418148,An Improved and More Accurate Hybrid Recommendation Algorithm,10.12677/aam.2017.63032,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.9902,0.0098
+W2620699079,Collaborative Filtering Algorithm Based Bhattacharyya Coefficient,10.12677/csa.2017.75058,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.929,0.0709999999999999
+W2768868040,Research of Slope One Cooperative Filtering Algorithm Based on Cosine Similarity Weighting,10.12677/csa.2017.710117,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.9642,0.0358
+W2778254598,Preferences Discriminant Analysis Based on Implicit Feedback Information While Web Browsing,10.12677/sea.2017.66026,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.9599,0.0401
+W2790377361,Exploring semantic content to user profiling for user cluster-based collaborative point-of-interest recommender system,10.1109/ialp.2017.8300595,2017-12-01,2017,Tlate,2017,2012.0,2017.0,0.0,36.0,36.0,0.9247,0.0753
+W2785063133,Revisiting tendency based collaborative filtering for personalized recommendations,10.1145/3152494.3152523,2018-01-11,2018,Tlate,2018,2012.0,2018.0,0.0,36.0,36.0,0.9367,0.0633
+W2804923839,Tag-Based User Fuzzy Fingerprints for Recommender Systems,10.1007/978-3-319-91479-4_62,2018-01-01,2018,Tlate,2018,2012.0,2018.0,0.0,36.0,36.0,0.9875,0.0124999999999999
+W2905459077,Enhancing GLSLIM Using User Preference Change Marking Algorithm,10.1145/3291280.3291798,2018-12-10,2018,Tlate,2018,2012.0,2018.0,0.0,36.0,36.0,0.9815,0.0184999999999999
+W2952263091,A Collaborative Filtering Recommendation Algorithm Based on User Confidence and Time Context,10.1155/2019/7070487,2019-06-17,2019,Tlate,2019,2012.0,2019.0,0.0,36.0,36.0,0.9527,0.0473
+W2965684898,A Collaborative Filtering Approach Based on Naïve Bayes Classifier,10.1109/access.2019.2933048,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,36.0,36.0,0.9758,0.0242
+W2978182787,Enhancing the Performance of Library Book Recommendation System by Employing the Probabilistic-Keyword Model on a Collaborative Filtering Approach,10.1016/j.procs.2019.08.176,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,36.0,36.0,0.9143,0.0857
+W3095543650,A Novel Time-Aware Hybrid Recommendation Scheme Combining User Feedback and Collaborative Filtering,10.1109/jsyst.2020.3030035,2021-12-01,2021,Tlate,2021,2012.0,2021.0,0.0,36.0,36.0,0.922,0.0779999999999999
+W3204418613,Effects of Binary Vectors Similarities on the Accuracy of Multi-Criteria Collaborative Filtering,10.35377/saucis...953348,2021-12-31,2021,Tlate,2021,2012.0,2021.0,0.0,36.0,36.0,0.9483,0.0516999999999999
+W4200485956,Exploring Set-Inspired Similarity Measures for Collaborative Filtering Recommendation,10.1109/kse53942.2021.9648825,2021-11-10,2021,Tlate,2021,2012.0,2021.0,0.0,36.0,36.0,0.9351,0.0648999999999999
+W4206116415,Towards comprehensive approaches for the rating prediction phase in memory-based collaborative filtering recommender systems,10.1016/j.ins.2021.12.123,2022-04-01,2022,Tlate,2022,2012.0,2022.0,0.0,36.0,36.0,0.9472,0.0527999999999999
+W4293708201,A New Collaborative Filtering Algorithm Integrating Time and Multisimilarity,10.1155/2022/2340671,2022-08-30,2022,Tlate,2022,2012.0,2022.0,0.0,36.0,36.0,0.9897,0.0102999999999999
+W4296188029,Research on Personalized Book Recommendation Based on Improved Similarity Calculation and Data Filling Collaborative Filtering Algorithm,10.1155/2022/1900209,2022-09-17,2022,Tlate,2022,2012.0,2022.0,0.0,36.0,36.0,0.9898,0.0101999999999999
+W4361759032,Research on Hybrid Recommendation Algorithm Based on Incremental Clustering,10.1007/978-981-99-0923-0_98,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,36.0,36.0,0.9611,0.0389
+W4387162190,A Collaborative Filtering Algorithm with Improved User Similarity Calculation for Enhanced Recommendation Accuracy and Personalization,10.1109/ictech58362.2023.00021,2023-04-01,2023,Tlate,2023,2012.0,2023.0,0.0,36.0,36.0,0.9475,0.0524999999999999
+W4399855289,UICF: a new user-item composite filtering recommendation framework by leveraging temporal semantics,10.1108/ijicc-01-2024-0016,2024-06-24,2024,Tlate,2024,2012.0,2024.0,0.0,36.0,36.0,0.916,0.0839999999999999

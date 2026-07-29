@@ -1,0 +1,11 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2094534792,How accurate does a force field need to be?,10.1016/0097-8485(89)80007-5,1989-01-01,1989,TOAfirst,1989,2019.0,2019.0,30.0,875.0,875.0,0.9989,0.0010999999999999
+W1987591874,ICFF: A new method to incorporate implicit flexibility into an internal coordinate force field,10.1002/jcc.10091,2002-12-19,2002,TOAfirst,2002,2019.0,2019.0,17.0,875.0,,0.9975,0.0024999999999999
+W2111131931,MATCH: An atom‐typing toolset for molecular mechanics force fields,10.1002/jcc.21963,2011-11-01,2011,TOAfirst,2011,2019.0,2019.0,8.0,875.0,875.0,0.9998,0.0001999999999999
+W2060433756,Automation of the CHARMM General Force Field (CGenFF) I: Bond Perception and Atom Typing,10.1021/ci300363c,2012-11-28,2012,TOAfirst,2012,2019.0,2019.0,7.0,875.0,875.0,0.9996,0.0003999999999999
+W2762497394,Fast and Reasonable Geometry Optimization of Lanthanoid Complexes with an Extended Tight Binding Quantum Chemical Method,10.1021/acs.inorgchem.7b01950,2017-10-05,2017,TOAfirst,2017,2019.0,2019.0,2.0,875.0,,0.9984,0.0016
+W2799836947,Reliable and Performant Identification of Low-Energy Conformers in the Gas Phase and Water,10.1021/acs.jcim.8b00151,2018-05-02,2018,TOAfirst,2018,2019.0,2019.0,1.0,875.0,,0.9997,0.0002999999999999
+W2898021236,Escaping Atom Types in Force Fields Using Direct Chemical Perception,10.1021/acs.jctc.8b00640,2018-10-11,2018,TOAfirst,2018,2019.0,2019.0,1.0,875.0,875.0,0.9999,9.9999999999989e-05
+W2903196289,Toward Learned Chemical Perception of Force Field Typing Rules,10.1021/acs.jctc.8b00821,2018-12-04,2018,TOAfirst,2018,2019.0,2019.0,1.0,875.0,875.0,0.9995,0.0004999999999999
+W2914203423,Automatic Assignment of Bonded Force Field Parameters for Small Molecules Using Machine Learning,10.1016/j.bpj.2018.11.1563,2019-02-01,2019,Tfirst,2019,2019.0,2019.0,0.0,875.0,875.0,0.999,0.001
+W2914836637,Optimized Parameters for the Drude Polarizable Force Field for Small Organic Molecules,10.1016/j.bpj.2018.11.787,2019-02-01,2019,Tfirst,2019,2019.0,2019.0,0.0,875.0,875.0,0.999,0.001

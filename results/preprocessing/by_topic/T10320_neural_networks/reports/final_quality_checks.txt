@@ -1,0 +1,7 @@
+PASS | topic_distance < threshold
+PASS | year >= min-year
+PASS | DOI available
+PASS | title available
+PASS | text available
+PASS | word_count > min_words
+PASS | word_count <= topic Q99.5

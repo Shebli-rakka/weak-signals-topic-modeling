@@ -1,0 +1,50 @@
+{
+  "TA": "2007",
+  "candidate_id": "T11273_gnn__W2129117219",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 142
+    },
+    "articles_at_topic_creation": 17,
+    "articles_in_same_final_topic": 148,
+    "articles_integrated_after_creation": 143,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 11,
+      "Tfirst": 6
+    }
+  },
+  "date": "2007-05-01",
+  "doi": "10.1109/isi.2007.379473",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 10,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 349,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2007,
+    "TI": 2013.0,
+    "TT": 2013.0,
+    "final_global_topic_id": 42.0,
+    "global_topic_id_at_TI": 42.0,
+    "integration_delay_years": 6.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Detecting Anomalies in Graphs",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2129117219",
+  "year": 2007
+}

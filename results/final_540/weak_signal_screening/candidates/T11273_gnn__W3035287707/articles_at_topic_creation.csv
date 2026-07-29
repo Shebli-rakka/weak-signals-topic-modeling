@@ -1,0 +1,19 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2809441541,Multi-Type Itemset Embedding for Learning Behavior Success,10.1145/3219819.3219949,2018-07-19,2018,TOAfirst,2018,2021.0,2021.0,3.0,236.0,236.0,0.988,0.012
+W3031029974,BasConv: Aggregating Heterogeneous Interactions for Basket Recommendation with Graph Convolutional Neural Network,10.1137/1.9781611976236.8,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.9889,0.0110999999999999
+W3035287707,Multi-behavior Recommendation with Graph Convolutional Networks,10.1145/3397271.3401072,2020-07-25,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.9984,0.0016
+W3093862905,Multiplex Graph Neural Networks for Multi-behavior Recommendation,10.1145/3340531.3412119,2020-10-19,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.9998,0.0001999999999999
+W3104944987,AMBR: Boosting the Performance of Personalized Recommendation via Learning from Multi-behavior Data,10.1007/978-3-030-63836-8_33,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,,0.9571,0.0429
+W3114914344,Improving Dynamic Recommendation using Network Embedding for Context Inference,10.1109/ictai50040.2020.00041,2020-11-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,365.0,0.9975,0.0024999999999999
+W3129178271,Dynamic Graph Collaborative Filtering,10.1109/icdm50108.2020.00041,2020-11-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,,0.9976,0.0023999999999999
+W3139159537,Basket Recommendation with Multi-Intent Translation Graph Neural Network,10.1109/bigdata50022.2020.9377917,2020-12-10,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,,0.9996,0.0003999999999999
+W3173280177,Modeling Complementarity in Behavior Data with Multi-Type Itemset Embedding,10.1145/3458724,2021-06-28,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9885,0.0114999999999999
+W3175164614,Multi-behavior Recommendation Based on Simplified Graph Convolutional Networks,10.1109/icaibd51990.2021.9459005,2021-05-28,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9777,0.0222999999999999
+W3175450343,Multi-Behavior Enhanced Recommendation with Cross-Interaction Collaborative Relation Modeling,10.1109/icde51399.2021.00179,2021-04-01,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,,0.9905,0.0094999999999999
+W3196852145,Variational Bayesian representation learning for grocery recommendation,10.1007/s10791-021-09397-1,2021-08-27,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,,0.9959,0.0040999999999999
+W3201028280,ARGO: Modeling Heterogeneity in E-commerce Recommendation,10.1109/ijcnn52387.2021.9533645,2021-07-18,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,,0.9535,0.0464999999999999
+W3207257408,Knowledge-Enhanced Hierarchical Graph Transformer Network for Multi-Behavior Recommendation,10.1609/aaai.v35i5.16576,2021-05-18,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9969,0.0030999999999999
+W3207682456,Graph Meta Network for Multi-Behavior Recommendation,10.1145/3404835.3462972,2021-07-11,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9903,0.0097
+W3208155237,Structure Aware Experience Replay for Incremental Learning in Graph-based Recommender Systems,10.1145/3459637.3482193,2021-10-26,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,365.0,0.996,0.004
+W4206966328,Composition-Enhanced Graph Collaborative Filtering for Multi-behavior Recommendation,10.1109/icdm51629.2021.00183,2021-12-01,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,,0.9923,0.0077
+W4226110810,Hyper Meta-Path Contrastive Learning for Multi-Behavior Recommendation,10.1109/icdm51629.2021.00090,2021-12-01,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9984,0.0016

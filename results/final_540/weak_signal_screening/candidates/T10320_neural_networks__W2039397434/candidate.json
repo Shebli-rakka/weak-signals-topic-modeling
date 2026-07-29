@@ -1,0 +1,49 @@
+{
+  "TA": "1995",
+  "candidate_id": "T10320_neural_networks__W2039397434",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 1
+    },
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 9,
+    "articles_integrated_after_creation": 1,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 8,
+      "Tfirst": 1
+    }
+  },
+  "date": "1995-01-01",
+  "doi": "10.1002/int.4550101102",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 3,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "config_id": 170,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p7_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p7_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1995,
+    "TI": 2007.0,
+    "TT": 2007.0,
+    "final_global_topic_id": 414.0,
+    "global_topic_id_at_TI": 1865.0,
+    "integration_delay_years": 12.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Conceptual fuzzy sets as a meaning representation and their inductive construction",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2039397434",
+  "year": 1995
+}

@@ -1,0 +1,75 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2808527051,LSTM Networks for Online Cross-Network Recommendations,10.24963/ijcai.2018/532,2018-07-01,2018,Tlate,2018,2017.0,2018.0,0.0,92.0,236.0,0.9657,0.0343
+W2955162038,Gated Spectral Units,10.1145/3331184.3331329,2019-07-18,2019,TOAfirst,2019,2021.0,2021.0,2.0,236.0,236.0,0.9952,0.0048
+W2997261254,Memory Augmented Graph Neural Networks for Sequential Recommendation,10.1609/aaai.v34i04.5945,2020-04-03,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.9962,0.0038
+W3035666843,Next-item Recommendation with Sequential Hypergraphs,10.1145/3397271.3401133,2020-07-25,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.992,0.008
+W3088611790,Modeling Periodic Pattern with Self-Attention Network for Sequential Recommendation,10.1007/978-3-030-59419-0_34,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.9932,0.0068
+W3106041987,Correlation-Aware Next Basket Recommendation Using Graph Attention Networks,10.1007/978-3-030-63820-7_85,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.9965,0.0034999999999999
+W3111596367,MGCN4REC: Multi-graph Convolutional Network for Next Basket Recommendation with Instant Interest,10.1007/978-3-030-64243-3_14,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,236.0,236.0,0.994,0.006
+W3145843026,Sirius: Sequential Recommendation with Feature Augmented Graph Neural Networks,10.1007/978-3-030-73200-4_21,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9961,0.0039
+W3154760249,Learning Dynamic User Behavior Based on Error-driven Event Representation,10.1145/3442381.3450012,2021-04-19,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9984,0.0016
+W3155208531,RetaGNN: Relational Temporal Attentive Graph Neural Networks for Holistic Sequential Recommendation,10.1145/3442381.3449957,2021-04-19,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9967,0.0032999999999999
+W3164795807,Improving Sequential Recommendation with Attribute-Augmented Graph Neural Networks,10.1007/978-3-030-75765-6_30,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9976,0.0023999999999999
+W3178835722,Sequential Recommendation with Graph Neural Networks,10.1145/3404835.3462968,2021-07-11,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9965,0.0034999999999999
+W3196999283,Sequential Recommendation through Graph Neural Networks and Transformer Encoder with Degree Encoding,10.3390/a14090263,2021-08-31,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9968,0.0031999999999999
+W3201031850,Sequential Recommendation with Context-Aware Collaborative Graph Attention Networks,10.1109/ijcnn52387.2021.9533739,2021-07-18,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9961,0.0039
+W3204210724,Learning from Substitutable and Complementary Relations for Graph-based Sequential Product Recommendation,10.1145/3464302,2021-09-27,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9982,0.0018
+W3204783913,Dual Sequential Recommendation Integrating High-order Collaborative Relations via Graph Attention Networks,10.1109/ijcnn52387.2021.9534216,2021-07-18,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9278,0.0722
+W3209048663,Continuous-Time Sequential Recommendation with Temporal Graph Collaborative Transformer,10.1145/3459637.3482242,2021-10-26,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9881,0.0119
+W3213484722,Learning Dual Dynamic Representations on Time-Sliced User-Item Interaction Graphs for Sequential Recommendation,10.1145/3459637.3482443,2021-10-26,2021,Tfirst,2021,2021.0,2021.0,0.0,236.0,236.0,0.9931,0.0069
+W4206586381,Self-adaptive Graph Neural Networks for Personalized Sequential Recommendation,10.1007/978-3-030-92270-2_52,2021-01-01,2021,TODlate,2021,2021.0,2022.0,1.0,236.0,236.0,0.9998,0.0001999999999999
+W3190794503,Dynamic Graph Neural Networks for Sequential Recommendation,10.1109/tkde.2022.3151618,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.999,0.001
+W4210264905,Sequential graph collaborative filtering,10.1016/j.ins.2022.01.064,2022-05-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9987,0.0012999999999999
+W4210827199,Meta-Path Based Neighbors for Behavioral Target Generalization in Sequential Recommendation,10.1109/tnse.2022.3149328,2022-05-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9992,0.0008
+W4224310030,Element-guided Temporal Graph Representation Learning for Temporal Sets Prediction,10.1145/3485447.3512064,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9996,0.0003999999999999
+W4226179972,GISDCN: A Graph-Based Interpolation Sequential Recommender with Deformable Convolutional Network,10.1007/978-3-031-00126-0_21,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9922,0.0078
+W4284668205,Multi-Behavior Sequential Transformer Recommender,10.1145/3477495.3532023,2022-07-06,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9816,0.0183999999999999
+W4285428788,Multi-Behavior Hypergraph-Enhanced Transformer for Sequential Recommendation,10.1145/3534678.3539342,2022-08-14,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9981,0.0019
+W4285604184,Enhancing Sequential Recommendation with Graph Contrastive Learning,10.24963/ijcai.2022/333,2022-07-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9842,0.0158
+W4288056743,Next basket recommendation based on graph attention network and transformer,10.1088/1742-6596/2303/1/012023,2022-07-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9701,0.0299
+W4293519289,Factorial User Modeling with Hierarchical Graph Neural Network for Enhanced Sequential Recommendation,10.1109/icme52920.2022.9859593,2022-07-18,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9878,0.0121999999999999
+W4312760026,A Sequential Recommender System with Embeddings Based on GraphSage Aggregators,10.1007/978-3-031-21689-3_1,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.9967,0.0032999999999999
+W4324266589,Time interval-aware graph with self-attention for sequential recommendation,10.1145/3579654.3579729,2022-12-23,2022,Tlate,2022,2021.0,2022.0,0.0,236.0,236.0,0.997,0.003
+W3034714642,Group-Aware Long- and Short-Term Graph Representation Learning for Sequential Group Recommendation,10.1145/3397271.3401136,2020-07-25,2020,TOAlate,2020,2021.0,2023.0,3.0,236.0,236.0,0.9973,0.0027
+W4285136776,Order-Aware Graph Neural Network for Sequential Recommendation,10.1007/978-3-031-05933-9_23,2022-01-01,2022,TODlate,2022,2021.0,2023.0,1.0,236.0,236.0,0.9977,0.0022999999999999
+W4313203308,Modeling Sequential Representation with Interaction Dynamics for Social Prediction,10.1109/besc57393.2022.9995128,2022-10-29,2022,TODlate,2022,2021.0,2023.0,1.0,236.0,236.0,0.9936,0.0063999999999999
+W3178564468,Position-Enhanced and Time-aware Graph Convolutional Network for Sequential Recommendations,10.1145/3511700,2023-01-09,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9817,0.0182999999999999
+W4310333559,Learning From the Future: Light Cone Modeling for Sequential Recommendation,10.1109/tcyb.2022.3222259,2023-08-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.997,0.003
+W4315647008,Poincaré Heterogeneous Graph Neural Networks for Sequential Recommendation,10.1145/3568395,2023-02-07,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9977,0.0022999999999999
+W4319302606,Graph-Augmented Social Translation Model for Next-Item Recommendation,10.1109/tii.2023.3242809,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.987,0.013
+W4319984020,Graph-Based Sequential Interpolation Recommender for Cold-Start Users,10.1007/978-3-031-25201-3_5,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9917,0.0082999999999999
+W4319984046,Time Interval Aware Collaborative Sequential Recommendation with Self-supervised Learning,10.1007/978-3-031-25201-3_7,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9614,0.0385999999999999
+W4323321891,Multi-dimensional Graph Neural Network for Sequential Recommendation,10.1016/j.patcog.2023.109504,2023-07-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9992,0.0008
+W4365790645,Sequential Recommendation Based on Multi-View Graph Neural Networks,10.1007/978-981-99-1645-0_52,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9972,0.0028
+W4366572482,GUESR: A Global Unsupervised Data-Enhancement with Bucket-Cluster Sampling for Sequential Recommendation,10.1007/978-3-031-30672-3_19,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9977,0.0022999999999999
+W4377693105,Filter-enhance temporal graph neural network for continuous-time sequential recommendation,10.1117/12.2681024,2023-05-23,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9931,0.0069
+W4380998137,Graph Neural Network-Guided Contrastive Learning for Sequential Recommendation,10.3390/s23125572,2023-06-14,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9925,0.0074999999999999
+W4382240187,Predicting Temporal Sets with Simplified Fully Connected Networks,10.1609/aaai.v37i4.25609,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9991,0.0009
+W4384659778,Next Basket Recommendation with Intent-aware Hypergraph Adversarial Network,10.1145/3539618.3591742,2023-07-18,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9929,0.0070999999999999
+W4385190363,Node representation learning with graph augmentation for sequential recommendation,10.1016/j.ins.2023.119405,2023-10-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9905,0.0094999999999999
+W4385488688,Sequential Recommendation with Latent Relation Information,10.1109/ijcnn54540.2023.10191450,2023-06-18,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9848,0.0151999999999999
+W4385814211,Graph-coupled time interval network for sequential recommendation,10.1016/j.ins.2023.119510,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9985,0.0014999999999999
+W4386728829,Ti-DC-GNN: Incorporating Time-Interval Dual Graphs for Recommender Systems,10.1145/3604915.3608849,2023-09-14,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9999,9.9999999999989e-05
+W4386729701,Sequential Recommendation Models: A Graph-based Perspective,10.1145/3604915.3608776,2023-09-14,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9989,0.0010999999999999
+W4387469115,MC-RGN: Residual Graph Neural Networks based on Markov Chain for sequential recommendation,10.1016/j.ipm.2023.103519,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9933,0.0067
+W4387846672,DPGN: Denoising Periodic Graph Network for Life Service Recommendation,10.1145/3583780.3614850,2023-10-21,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9943,0.0057
+W4389001579,Modeling Both Collaborative and Temporal Information for Sequential Recommendation,10.1007/978-981-99-8138-0_42,2023-11-26,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.985,0.015
+W4389272628,Graph convolutional network and self-attentive for sequential recommendation,10.7717/peerj-cs.1701,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9949,0.0050999999999999
+W4389938761,Sequential recommendation based on graph transformer,10.54254/2755-2721/28/20230190,2023-12-06,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.999,0.001
+W4390345389,Online Distillation and Preferences Fusion for Graph Convolutional Network-Based Sequential Recommendation,10.1007/978-981-99-8543-2_14,2023-12-29,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9957,0.0042999999999999
+W4390484007,Global-Local GraphFormer: Towards Better Understanding of User Intentions in Sequential Recommendation,10.1145/3595916.3626377,2023-12-06,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9884,0.0116
+W4391528772,Graph Collaborative Optimization for Sequential Recommendation,10.1109/icdm58522.2023.00186,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,236.0,236.0,0.9298,0.0702
+W3201939697,HyperTeNet: Hypergraph and Transformer-based Neural Network for Personalized List Continuation,10.1109/icdm51629.2021.00146,2021-12-01,2021,TODlate,2021,2021.0,2024.0,3.0,236.0,236.0,0.9968,0.0031999999999999
+W4285252216,Multi-Behavior Sequential Recommendation with Temporal Graph Transformer,10.1109/tkde.2022.3175094,2022-01-01,2022,TODlate,2022,2021.0,2024.0,2.0,236.0,236.0,0.9913,0.0087
+W4376122444,Graph Masked Autoencoder for Sequential Recommendation,10.1145/3539618.3591692,2023-07-18,2023,TODlate,2023,2021.0,2024.0,1.0,236.0,236.0,0.9978,0.0021999999999999
+W4380151416,Multi-feature fused collaborative attention network for sequential recommendation with semantic-enriched contrastive learning,10.1016/j.ipm.2023.103416,2023-09-01,2023,TODlate,2023,2021.0,2024.0,1.0,236.0,236.0,0.9728,0.0272
+W4379473526,Hierarchical Alignment With Polar Contrastive Learning for Next-Basket Recommendation,10.1109/tkde.2023.3282914,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9867,0.0132999999999999
+W4385804266,Personalized recommendation via inductive spatiotemporal graph neural network,10.1016/j.patcog.2023.109884,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.998,0.002
+W4390450325,Dynamic Bi-layer Graph Learning for Context-aware Sequential Recommendation,10.1145/3638535,2024-04-10,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9934,0.0066
+W4390534655,Learning Graph ODE for Continuous-Time Sequential Recommendation,10.1109/tkde.2024.3349397,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9765,0.0234999999999999
+W4390589961,GSRec: A Graph-Sequence Recommendation System Based on Reverse-Order Graph and User Embedding,10.3390/math12010164,2024-01-04,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9963,0.0037
+W4390660345,Self-Attention based Sequential Recommendation with Graph Convolutional Networks,10.1109/access.2024.3350782,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9975,0.0024999999999999
+W4392904403,SEA-GNN: Sequence Extension Augmented Graph Neural Network for Sequential Recommendation,10.1109/icassp48485.2024.10446590,2024-04-14,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9408,0.0592
+W4393153621,Temporal Graph Contrastive Learning for Sequential Recommendation,10.1609/aaai.v38i8.28789,2024-03-24,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9842,0.0158
+W4394858115,Group-aware Graph Neural Networks for Sequential Recommendation,10.1016/j.ins.2024.120623,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9988,0.0011999999999999
+W4396844113,End-to-End Graph-Sequential Representation Learning for Accurate Recommendations,10.1145/3589335.3651499,2024-05-13,2024,Tlate,2024,2021.0,2024.0,0.0,236.0,236.0,0.9971,0.0029

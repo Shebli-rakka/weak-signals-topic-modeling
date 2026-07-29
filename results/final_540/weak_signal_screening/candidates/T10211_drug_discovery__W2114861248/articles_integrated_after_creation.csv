@@ -1,0 +1,13 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2170973067,Towards a Universal SMILES representation - A standard method to generate canonical SMILES based on the InChI,10.1186/1758-2946-4-22,2012-09-18,2012,Tlate,2012,2010.0,2012.0,0.0,1103.0,2515.0,0.9998,0.0001999999999999
+W1185328029,The Functional SMILES Perspective,10.15200/winn.143518.87488,2015-06-24,2015,Tlate,2015,2006.0,2015.0,0.0,816.0,2515.0,0.9987,0.0012999999999999
+W2524455268,Jmol SMILES and Jmol SMARTS: specifications and applications,10.1186/s13321-016-0160-4,2016-09-26,2016,Tlate,2016,1991.0,2016.0,0.0,197.0,2515.0,0.9896,0.0103999999999999
+W2779144909,SmilesDrawer: Parsing and Drawing SMILES-Encoded Molecular Structures Using Client-Side JavaScript,10.1021/acs.jcim.7b00425,2018-01-11,2018,Tlate,2018,1991.0,2018.0,0.0,197.0,2515.0,0.9743,0.0256999999999999
+W2803462582,Using SMILES strings for the description of chemical connectivity in the Crystallography Open Database,10.1186/s13321-018-0279-6,2018-05-18,2018,Tlate,2018,1991.0,2018.0,0.0,197.0,2515.0,0.9992,0.0008
+W4200568784,SMILES Testing in Chemoinformatics software for prediction of&amp;lt;em&amp;gt; intermolecular &amp;lt;/em&amp;gt;a&amp;lt;em&amp;gt;-amidoalkylation reactions&amp;lt;/em&amp;gt;,10.3390/mol2net-07-11201,2021-10-19,2021,Tlate,2021,1991.0,2021.0,0.0,197.0,2515.0,0.949,0.051
+W4394324990,ChEMBL25 dataset dictionnary of CNOFS molecules with SMILES and sillywalk score,10.6084/m9.figshare.20054381.v1,2022-01-01,2022,Tlate,2022,1991.0,2022.0,0.0,197.0,2515.0,0.946,0.054
+W4394377010,ChEMBL25 subset dictionnary of CNOFS molecules with SMILES and sillywalk score,10.6084/m9.figshare.20054381.v2,2022-01-01,2022,Tlate,2022,1991.0,2022.0,0.0,197.0,2515.0,0.9647,0.0353
+W4394541679,ZINC sub set dictionnary of CNOFS molecules with SMILES and sillywalk scores,10.6084/m9.figshare.20059400.v1,2022-01-01,2022,Tlate,2022,1991.0,2022.0,0.0,197.0,2515.0,0.9369,0.0631
+W4379031426,Extracting Knowledge from Recombinations of SMILES Representations,10.1007/978-3-031-34171-7_26,2023-01-01,2023,Tlate,2023,1991.0,2023.0,0.0,197.0,2515.0,0.9997,0.0002999999999999
+W4394529447,ZINC sub set dictionnary of CNOFS molecules with SMILES and ECFP4 connectivity scores,10.6084/m9.figshare.20059400,2023-01-01,2023,Tlate,2023,1991.0,2023.0,0.0,197.0,2515.0,0.979,0.021
+W4394187291,mol2vec,10.6084/m9.figshare.11589870,2020-01-01,2020,TODlate,2020,2020.0,2025.0,5.0,2515.0,2515.0,0.9619,0.0381

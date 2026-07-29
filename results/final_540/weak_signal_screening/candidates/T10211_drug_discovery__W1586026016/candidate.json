@@ -1,0 +1,49 @@
+{
+  "TA": "1983",
+  "candidate_id": "T10211_drug_discovery__W1586026016",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 67
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 75,
+    "articles_integrated_after_creation": 67,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 3
+    }
+  },
+  "date": "1983-12-01",
+  "doi": "10.1016/0006-2952(83)90153-3",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 525,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1983,
+    "TI": 1989.0,
+    "TT": 1989.0,
+    "final_global_topic_id": 519.0,
+    "global_topic_id_at_TI": 94.0,
+    "integration_delay_years": 6.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Competitive binding to the cytosolic 2,3,7,8-tetrachlorodibenzo-p-dioxin receptor",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W1586026016",
+  "year": 1983
+}

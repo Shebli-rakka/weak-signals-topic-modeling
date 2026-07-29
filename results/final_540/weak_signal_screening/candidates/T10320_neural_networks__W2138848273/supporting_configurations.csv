@@ -1,0 +1,4 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W2138848273,T10320_neural_networks,Neural Networks,W2138848273,SIRMs connected fuzzy inference model tuning using genetic algorithm,10.1109/fuzzy.1998.686302,2002-11-27,2002,2002,d10_align0p7_mcs5,10,0.7,5,9,8,5,3,0.8888888888888888
+T10320_neural_networks__W2138848273,T10320_neural_networks,Neural Networks,W2138848273,SIRMs connected fuzzy inference model tuning using genetic algorithm,10.1109/fuzzy.1998.686302,2002-11-27,2002,2002,d30_align0p5_mcs5,30,0.5,5,9,8,8,0,0.8888888888888888
+T10320_neural_networks__W2138848273,T10320_neural_networks,Neural Networks,W2138848273,SIRMs connected fuzzy inference model tuning using genetic algorithm,10.1109/fuzzy.1998.686302,2002-11-27,2002,2002,d30_align0p7_mcs5,30,0.7,5,9,8,8,0,0.8888888888888888

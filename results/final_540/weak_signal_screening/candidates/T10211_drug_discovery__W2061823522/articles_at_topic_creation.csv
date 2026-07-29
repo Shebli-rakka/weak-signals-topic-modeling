@@ -1,0 +1,12 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2321163872,Docker: automatic algorithms for simulating protein receptor and substrate interactions,10.1107/s0108767384097312,1984-08-09,1984,TOAfirst,1984,1993.0,1993.0,9.0,138.0,,0.9378,0.0622
+W1978878503,TOM: a FRODO subpackage for protein-ligand fitting with interactive energy minimization,10.1016/0263-7855(87)80024-3,1987-12-01,1987,TOAfirst,1987,1993.0,1993.0,6.0,138.0,772.0,0.9991,0.0009
+W2061823522,A new approach to the problem of docking two molecules: The ellipsoid algorithm,10.1002/bip.360260602,1987-06-01,1987,TOAfirst,1987,1993.0,1993.0,6.0,138.0,,0.9986,0.0013999999999999
+W1974977468,“Soft docking”: Matching of molecular surface cubes,10.1016/0022-2836(91)90859-5,1991-05-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,138.0,770.0,0.9999,9.9999999999989e-05
+W2059038634,Solution of a Fab (26-10)/digoxin complex by generalized molecular replacement,10.1107/s0108767390011795,1991-05-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,138.0,,0.9803,0.0197
+W1990806874,Docking by least-squares fitting of molecular surface patterns,10.1016/0022-2836(92)90405-9,1992-06-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,138.0,770.0,0.9941,0.0059
+W2063908367,Molecular docking using shape descriptors,10.1002/jcc.540130311,1992-04-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,138.0,770.0,0.9999,9.9999999999989e-05
+W2171234651,Automated docking with grid‐based energy evaluation,10.1002/jcc.540130412,1992-05-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,138.0,,0.9999,9.9999999999989e-05
+W1504346303,Application and evaluation of the automated docking method.,10.1248/cpb.41.1203,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,138.0,772.0,0.9858,0.0141999999999999
+W2025817850,A new approach to the automatic identification of candidates for ligand receptor sites in proteins: (I) Search for pocket regions,10.1016/0263-7855(93)85003-9,1993-03-01,1993,Tfirst,1993,1993.0,1993.0,0.0,138.0,,0.9972,0.0028
+W2027640169,Matching chemistry and shape in molecular docking,10.1093/protein/6.7.723,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,138.0,772.0,0.9977,0.0022999999999999

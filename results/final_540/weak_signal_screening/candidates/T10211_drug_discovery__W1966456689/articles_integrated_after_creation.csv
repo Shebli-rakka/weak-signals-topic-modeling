@@ -1,0 +1,43 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W3007750971,ChemGrapher: Optical Graph Recognition of Chemical Compounds by Deep Learning,10.1021/acs.jcim.0c00459,2020-09-14,2020,Tlate,2020,2019.0,2020.0,0.0,2278.0,2278.0,0.9992,0.0008
+W3092396754,A review of optical chemical structure recognition tools,10.1186/s13321-020-00465-0,2020-10-07,2020,Tlate,2020,2019.0,2020.0,0.0,2278.0,2278.0,0.9989,0.0010999999999999
+W3097598035,DECIMER: towards deep learning for chemical image recognition,10.1186/s13321-020-00469-w,2020-10-27,2020,Tlate,2020,2019.0,2020.0,0.0,2278.0,2278.0,0.9994,0.0006
+W3130247384,DECIMER-Segmentation: Automated extraction of chemical structure depictions from scientific literature,10.1186/s13321-021-00496-1,2021-03-08,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.9778,0.0221999999999999
+W3138074128,ChemPix: automated recognition of hand-drawn hydrocarbon structures using deep learning,10.1039/d1sc02957f,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.996,0.004
+W3159789740,DECIMER 1.0: deep learning for chemical image recognition using transformers,10.1186/s13321-021-00538-8,2021-08-17,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.9991,0.0009
+W3203895579,Img2Mol – accurate SMILES recognition from molecular graphical depictions,10.1039/d1sc01839f,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.9995,0.0004999999999999
+W4200319408,Preparation of Simplified Molecular Input Line Entry System Notation Datasets for use in Convolutional Neural Networks,10.1109/bibe52308.2021.9635320,2021-10-25,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.9954,0.0046
+W4393517527,Molecule OCR Real images Dataset,10.5281/zenodo.5356500,2021-09-01,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.938,0.062
+W4393525006,Molecule OCR Real images Dataset,10.5281/zenodo.5356499,2021-09-01,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.938,0.062
+W4393815834,Performance of chemical structure string representations for chemical image recognition using transformers dataset,10.5281/zenodo.5155036,2021-08-03,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.9642,0.0358
+W4393893120,Performance of chemical structure string representations for chemical image recognition using transformers dataset,10.5281/zenodo.5155037,2021-08-03,2021,Tlate,2021,2019.0,2021.0,0.0,2278.0,2278.0,0.9642,0.0358
+W4206029367,Image2SMILES: Transformer‐Based Molecular Optical Recognition Engine**,10.1002/cmtd.202100069,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9993,0.0007
+W4210416489,ABC-Net: a divide-and-conquer based deep learning architecture for SMILES recognition from molecular images,10.1093/bib/bbac033,2022-02-25,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9995,0.0004999999999999
+W4224926211,Image-to-Graph Transformers for Chemical Structure Recognition,10.1109/icassp43922.2022.9746088,2022-05-23,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9985,0.0014999999999999
+W4225764472,Performance of chemical structure string representations for chemical image recognition using transformers,10.1039/d1dd00013f,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9998,0.0001999999999999
+W4281484410,MolMiner: You Only Look Once for Chemical Structure Recognition,10.1021/acs.jcim.2c00733,2022-09-15,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9984,0.0016
+W4281807419,RanDepict: Random chemical structure depiction generator,10.1186/s13321-022-00609-4,2022-06-06,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9997,0.0002999999999999
+W4281960294,Identifying Chirality in Line Drawings of Molecules Using Imbalanced Dataset Sampler for a Multilabel Classification Task,10.1002/minf.202200068,2022-06-30,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9998,0.0001999999999999
+W4282936206,DECIMER—hand-drawn molecule images dataset,10.1186/s13321-022-00620-9,2022-06-09,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9864,0.0135999999999999
+W4283761122,SwinOCSR: end-to-end optical chemical structure recognition using a Swin Transformer,10.1186/s13321-022-00624-5,2022-07-01,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9981,0.0019
+W4285170639,Accessible Chemical Structural Formulas Through Interactive Document Labeling,10.1007/978-3-031-08648-9_6,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9119,0.0880999999999999
+W4289936378,MICER: a pre-trained encoder–decoder architecture for molecular image captioning,10.1093/bioinformatics/btac545,2022-08-05,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9474,0.0525999999999999
+W4295078934,Review of techniques and models used in optical chemical structure recognition in images and scanned documents,10.1186/s13321-022-00642-3,2022-09-09,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9941,0.0059
+W4312694852,A Large-Scale Database for Chemical Structure Recognition and Preliminary Evaluation,10.1109/icpr56361.2022.9956654,2022-08-21,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9998,0.0001999999999999
+W4313526984,Molecular Formula Image Segmentation with Shape Constraint Loss and Data Augmentation,10.1109/bibm55620.2022.9995506,2022-12-06,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9959,0.0040999999999999
+W4393465675,DECIMER - Hand-drawn molecule images dataset,10.5281/zenodo.6631818,2022-04-13,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9743,0.0256999999999999
+W4393466578,DECIMER - Hand-drawn molecule images dataset,10.5281/zenodo.6456305,2022-04-13,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9743,0.0256999999999999
+W4393508496,DECIMER - Hand-drawn molecule images dataset,10.5281/zenodo.7617107,2022-04-13,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9743,0.0256999999999999
+W4393739031,DECIMER - Hand-drawn molecule images dataset,10.5281/zenodo.6456306,2022-04-13,2022,Tlate,2022,2019.0,2022.0,0.0,2278.0,2278.0,0.9743,0.0256999999999999
+W4353112191,MolScribe: Robust Molecular Structure Recognition with Image-to-Graph Generation,10.1021/acs.jcim.2c01480,2023-03-27,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.9994,0.0006
+W4382199684,OCMR: A comprehensive framework for optical chemical molecular recognition,10.1016/j.compbiomed.2023.107187,2023-09-01,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.9995,0.0004999999999999
+W4386001223,"DECIMER.ai: an open platform for automated optical chemical structure identification, segmentation and recognition in scientific publications",10.1038/s41467-023-40782-0,2023-08-19,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.9993,0.0007
+W4387969597,Handwritten Chemical Structure Image to Structure-Specific Markup Using Random Conditional Guided Decoder,10.1145/3581783.3612573,2023-10-26,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.9863,0.0137
+W4388819251,YoDe-Segmentation: automated noise-free retrieval of molecular structures from scientific publications,10.1186/s13321-023-00783-z,2023-11-20,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.9976,0.0023999999999999
+W4390222448,MatGD: Materials Graph Digitizer,10.1021/acsami.3c14781,2023-12-26,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.9735,0.0264999999999999
+W4390872067,MolGrapher: Graph-based Visual Recognition of Chemical Structures,10.1109/iccv51070.2023.01791,2023-10-01,2023,Tlate,2023,2019.0,2023.0,0.0,2278.0,2278.0,0.999,0.001
+W4391838465,Image2InChI: Automated Molecular Optical Image Recognition,10.1021/acs.jcim.3c02082,2024-02-15,2024,Tlate,2024,2019.0,2024.0,0.0,2278.0,2278.0,0.9979,0.0020999999999999
+W4392549731,Comparing software tools for optical chemical structure recognition,10.1039/d3dd00228d,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,2278.0,2278.0,0.9862,0.0138
+W4394740965,Automated molecular structure segmentation from documents using ChemSAM,10.1186/s13321-024-00823-2,2024-03-12,2024,Tlate,2024,2019.0,2024.0,0.0,2278.0,2278.0,0.9985,0.0014999999999999
+W4399516283,A COMPREHENSIVE REVIEW ON MOLECULAR STRUCTURE RECOGNITION USING DEEP LEARNING METHODS,10.58532/v3bfai1p2ch10,2024-03-05,2024,Tlate,2024,2019.0,2024.0,0.0,2278.0,2278.0,0.9977,0.0022999999999999
+W4400986109,ChemReco: automated recognition of hand-drawn carbon–hydrogen–oxygen structures using deep learning,10.1038/s41598-024-67496-7,2024-07-25,2024,Tlate,2024,2019.0,2024.0,0.0,2278.0,2278.0,0.9875,0.0124999999999999

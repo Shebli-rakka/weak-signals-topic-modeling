@@ -1,0 +1,50 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2163872376,Mapping of Reed-Muller coefficients and the minimisation of exclusive OR-switching functions,10.1049/ip-e:19820004,1982-01-01,1982,Tlate,1982,1981.0,1982.0,0.0,20.0,2909.0,0.9202,0.0797999999999999
+W1970204931,Parameter spectrum in spectral multiple-valued logic design,10.1049/el:19830138,1983-01-01,1983,Tlate,1983,1981.0,1983.0,0.0,20.0,2909.0,0.9522,0.0477999999999999
+W2073078101,Testing threshold functions using implied minterm structure,10.1080/00207728308926474,1983-05-01,1983,Tlate,1983,1981.0,1983.0,0.0,20.0,2909.0,0.9984,0.0016
+W2007809499,On some applications of the chrestenson functions in logic design and data processing,10.1016/0378-4754(85)90062-x,1985-10-01,1985,Tlate,1985,1983.0,1985.0,0.0,45.0,2909.0,0.9286,0.0714
+W2035087559,A multiple valued logic: a tutorial and appreciation,10.1109/2.48,1988-04-01,1988,Tlate,1988,1984.0,1988.0,0.0,67.0,2909.0,0.9747,0.0252999999999999
+W2009642296,Adaptive network for optimal linear feature extraction,10.1109/ijcnn.1989.118615,1989-01-01,1989,Tlate,1989,1984.0,1989.0,0.0,67.0,2909.0,0.9999,9.9999999999989e-05
+W1989691430,"Mean Field Theory Neural Networks for Feature Recognition, Content Addressable Memory and Optimization",10.1080/09540099108946571,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,45.0,2909.0,0.9973,0.0027
+W1998676502,Minimal synthesis of multivalued functions with new operators,10.1049/ip-e.1991.0058,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,45.0,2909.0,0.919,0.0809999999999999
+W2106501603,Analysis and synthesis of discrete-time neural networks with multilevel threshold functions,10.1109/iscas.1991.176650,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,79.0,2909.0,0.9999,9.9999999999989e-05
+W370847811,Neural Networks in Vision and Pattern Recognition,10.1142/1695,1992-07-01,1992,Tlate,1992,1984.0,1992.0,0.0,67.0,2909.0,0.9741,0.0259
+W2116725647,Identification of incompletely specified multiple-valued Kleenean functions,10.1109/3468.709609,1998-01-01,1998,Tlate,1998,1984.0,1998.0,0.0,67.0,2909.0,0.9932,0.0068
+W203446784,A Neural Network for Hyphenation,10.1016/b978-0-444-89488-5.50176-7,1992-01-01,1992,TOAlate,1992,1997.0,1999.0,7.0,690.0,2909.0,0.9988,0.0011999999999999
+W2163514362,Part-of-speech induction from scratch,10.3115/981574.981608,1993-01-01,1993,TOAlate,1993,1997.0,1999.0,6.0,690.0,2909.0,0.9628,0.0372
+W4249335423,Threshold Logic,10.1007/978-1-349-13530-1_9,1994-01-01,1994,TOAlate,1994,1997.0,1999.0,5.0,690.0,2909.0,0.9864,0.0135999999999999
+W2032496386,"Using single layer networks for discrete, sequential data: An example from Natural Language Processing",10.1007/bf01424225,1997-12-01,1997,TODlate,1997,1997.0,1999.0,2.0,690.0,2909.0,0.9998,0.0001999999999999
+W2514687746,A Learning Multiple-Valued Logic Network that can Explain Reasoning,10.1541/ieejeiss1987.119.8-9_970,1999-01-01,1999,Tlate,1999,1997.0,1999.0,0.0,690.0,2909.0,0.9986,0.0013999999999999
+W2120514998,"A learning multiple-valued logic network: algebra, algorithm, and applications",10.1109/12.663773,1998-01-01,1998,TODlate,1998,1988.0,2002.0,4.0,133.0,2909.0,0.9983,0.0017
+W2154338144,STRIP - a strip-based neural-network growth algorithm for learning multiple-valued functions,10.1109/72.914519,2001-03-01,2001,TODlate,2001,1988.0,2002.0,1.0,133.0,2909.0,0.9966,0.0033999999999999
+W1577896647,Neural network for syntactic categorisation of words,10.1109/icnn.1995.488188,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9996,0.0003999999999999
+W1937089261,Identification of linear ternary logic functions and its algorithms,10.1109/ismvl.1994.302183,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9878,0.0121999999999999
+W2112845775,Logical not polynomial forms to represent multiple-valued functions,10.1109/ismvl.1996.508378,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9931,0.0069
+W2117918717,A neural network that learns to do hyphenation,10.1109/ijcnn.1991.155602,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9975,0.0024999999999999
+W2126686664,Algebraic properties of a learning multiple-valued logic network,10.1109/ismvl.1993.289560,2002-12-31,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9952,0.0048
+W2138796593,Some properties of discrete interval truth valued logic,10.1109/ismvl.2000.848606,2002-11-07,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9929,0.0070999999999999
+W2149403468,Some results on the decision and construction for Sheffer functions in partial k-valued logic,10.1109/ismvl.1993.289572,2002-12-31,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9685,0.0314999999999999
+W2155154213,Uniqueness of partially specified multiple-valued Kleenean function,10.1109/ismvl.1995.513538,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9465,0.0534999999999999
+W2164619907,Multiple-valued logic design using multiple-valued EXOR,10.1109/ismvl.1995.513545,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,133.0,2909.0,0.9993,0.0007
+W1899957707,"""New lamps for old!"" (generalized multiple-valued neurons)",10.1109/ismvl.1999.779692,2003-01-20,2003,Tfirst,2003,2003.0,2003.0,0.0,1638.0,2909.0,0.9995,0.0004999999999999
+W2127643714,Improving the characterization of p-valued threshold functions,10.1109/ismvl.2002.1011066,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,1638.0,2909.0,0.9973,0.0027
+W2112626954,Evolutionary strategy for learning multiple-valued logic functions,10.1109/ismvl.2004.1319935,2004-09-28,2004,Tlate,2004,1992.0,2004.0,0.0,367.0,2909.0,0.9928,0.0071999999999999
+W2113043364,An extension of ternary majority function and its application to evolvable system,10.1109/ismvl.2003.1201379,2004-06-22,2004,Tlate,2004,1992.0,2004.0,0.0,367.0,2909.0,0.9399,0.0601
+W2124884284,Minimization of multivalued multithreshold perceptrons using genetic algorithms,10.1109/ismvl.1998.679434,2002-11-27,2002,TODlate,2002,2002.0,2005.0,3.0,1381.0,2909.0,0.9992,0.0008
+W1526519454,Distinguish true threshold function from false,10.1109/ijcnn.1993.716818,2005-08-24,2005,Tlate,2005,2002.0,2005.0,0.0,1381.0,2909.0,0.9252,0.0747999999999999
+W2130745788,Implementation of Multi-valued Logic Based on Bi-threshold Neural Networks,10.1007/978-3-540-72393-6_69,2007-07-16,2007,Tlate,2007,2002.0,2007.0,0.0,1233.0,2909.0,0.9994,0.0006
+W2148159913,Hybrid Reed-Muller Haar Transform and its Application in Reduction the Spectral Representations of Logic Functions,10.1109/ismvl.2008.8,2008-05-01,2008,Tlate,2008,1992.0,2008.0,0.0,364.0,2909.0,0.9977,0.0022999999999999
+W2154312745,Multi-valued logical method for knowledge extraction and updating in real time,10.1109/is.2008.4670545,2008-09-01,2008,Tlate,2008,1992.0,2008.0,0.0,364.0,2909.0,0.9413,0.0586999999999999
+W2130982444,Learning multiple-valued logic networks based on backpropagation,10.1109/ismvl.1995.513542,2002-11-19,2002,TODlate,2002,2002.0,2009.0,7.0,1419.0,2909.0,0.9998,0.0001999999999999
+W2092886720,An Improved Local Search Learning Method for Multiple-Valued Logic Network Minimization with Bi-objectives,10.1587/transfun.e92.a.594,2009-01-01,2009,Tlate,2009,2002.0,2009.0,0.0,1419.0,2909.0,0.9969,0.0030999999999999
+W2084855067,Local Search with Probabilistic Modeling for Learning Multiple-Valued Logic Networks,10.1587/transfun.e94.a.795,2011-01-01,2011,Tlate,2011,1992.0,2011.0,0.0,364.0,2909.0,0.9984,0.0016
+W2095708000,Perceptron Implementation of Triple-Valued Logic Operations,10.1109/tcsii.2011.2161171,2011-09-01,2011,Tlate,2011,1992.0,2011.0,0.0,364.0,2909.0,0.9967,0.0032999999999999
+W2110872231,Mapping Decision Diagrams for Multiple-Valued Logic Functions into Threshold Logic Networks,10.1109/ismvl.2011.28,2011-05-01,2011,Tlate,2011,1992.0,2011.0,0.0,364.0,2909.0,0.9894,0.0106
+W2398056994,Modeling Temporal Dynamics with Function Approximation in Deep Spatio-Temporal Inference Network.,10.3233/978-1-60750-959-2-174,2011-01-01,2011,Tlate,2011,1992.0,2011.0,0.0,364.0,2909.0,0.9975,0.0024999999999999
+W4211219479,Representation of Multiple-Valued Logic Functions,10.2200/s00420ed1v01y201205dcs037,2012-06-23,2012,Tlate,2012,2003.0,2012.0,0.0,1638.0,2909.0,0.995,0.005
+W1557019369,Multi-valued Neural Network Trained by Differential Evolution for Synthesizing Multiple-Valued Functions,10.1109/icisce.2015.80,2015-04-01,2015,Tlate,2015,2003.0,2015.0,0.0,1514.0,2909.0,0.9977,0.0022999999999999
+W2915482658,Machine Learning Algorithm for Learning Natural Languages,10.20431/2349-0349.0402007,2016-01-01,2016,Tlate,2016,1983.0,2016.0,0.0,45.0,2909.0,0.9739,0.0261
+W1964225127,Efficient learning from explanation of prediction errors in streaming data,10.1109/bigdata.2013.6691728,2013-10-01,2013,TODlate,2013,2002.0,2019.0,6.0,1419.0,2909.0,0.9885,0.0114999999999999
+W2959247405,Quasi-Postan Logic Hazard of Postan Signals,10.1109/ismvl.2019.00034,2019-05-01,2019,Tlate,2019,2002.0,2019.0,0.0,1419.0,2909.0,0.9471,0.0528999999999999
+W2974690916,Multilayer Neural Network Technique for Parsing the Natural Language Sentences,10.4018/ijaiml.2019070102,2019-07-01,2019,Tlate,2019,2002.0,2019.0,0.0,1419.0,2909.0,0.9995,0.0004999999999999
+W4225711358,Multilayer Neural Network Technique for Parsing the Natural Language Sentences,10.4018/978-1-6684-5682-8.ch028,2022-04-01,2022,Tlate,2022,1992.0,2022.0,0.0,364.0,2909.0,0.9994,0.0006

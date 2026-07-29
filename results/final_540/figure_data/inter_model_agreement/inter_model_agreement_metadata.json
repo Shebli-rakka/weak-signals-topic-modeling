@@ -1,0 +1,123 @@
+{
+  "alignment_thresholds": [
+    0.5,
+    0.7
+  ],
+  "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
+  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
+  "color_map": "cividis",
+  "generating_scripts": [
+    "scripts/analysis/build_inter_model_agreement_figure_data.py",
+    "scripts/figures/generate_inter_model_agreement_figures.py"
+  ],
+  "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
+  "hdbscan_min_cluster_size": [
+    5,
+    10
+  ],
+  "input_files": [
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_summary.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_model_level_stats.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_cumulative_thresholds.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_best_settings_by_topic.csv"
+  ],
+  "note": "All agreement figures use the cividis visual family, consistent with the silhouette heatmaps.",
+  "output_file_inventory": [
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_best_settings_by_topic.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_cumulative_best_plot_data.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_cumulative_thresholds.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_dataset_summary.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_global_plot_data.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_metadata.json",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_model_level_stats.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_parameter_order.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_summary.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_taxonomy_best_plot_data.csv",
+    "results/final_540/figure_data/inter_model_agreement/inter_model_agreement_toa_share_best_plot_data.csv",
+    "results/final_540/figures/inter_model_agreement/pdf/cumulative_agreement_T10211_drug_discovery.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/cumulative_agreement_T10320_neural_networks.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/cumulative_agreement_T11273_gnn.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/fleiss_kappa_delay_global.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/fleiss_kappa_toa_global.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/inter_model_agreement_T10211_drug_discovery.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/inter_model_agreement_T10320_neural_networks.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/inter_model_agreement_T11273_gnn.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/inter_model_agreement_global_metrics.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/majority_agreement_delay_global.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/majority_agreement_toa_global.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/taxonomy_distribution_T10211_drug_discovery.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/taxonomy_distribution_T10320_neural_networks.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/taxonomy_distribution_T11273_gnn.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/toa_share_outliers_T10211_drug_discovery.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/toa_share_outliers_T10320_neural_networks.pdf",
+    "results/final_540/figures/inter_model_agreement/pdf/toa_share_outliers_T11273_gnn.pdf",
+    "results/final_540/figures/inter_model_agreement/png/cumulative_agreement_T10211_drug_discovery.png",
+    "results/final_540/figures/inter_model_agreement/png/cumulative_agreement_T10320_neural_networks.png",
+    "results/final_540/figures/inter_model_agreement/png/cumulative_agreement_T11273_gnn.png",
+    "results/final_540/figures/inter_model_agreement/png/fleiss_kappa_delay_global.png",
+    "results/final_540/figures/inter_model_agreement/png/fleiss_kappa_toa_global.png",
+    "results/final_540/figures/inter_model_agreement/png/inter_model_agreement_T10211_drug_discovery.png",
+    "results/final_540/figures/inter_model_agreement/png/inter_model_agreement_T10320_neural_networks.png",
+    "results/final_540/figures/inter_model_agreement/png/inter_model_agreement_T11273_gnn.png",
+    "results/final_540/figures/inter_model_agreement/png/inter_model_agreement_global_metrics.png",
+    "results/final_540/figures/inter_model_agreement/png/majority_agreement_delay_global.png",
+    "results/final_540/figures/inter_model_agreement/png/majority_agreement_toa_global.png",
+    "results/final_540/figures/inter_model_agreement/png/taxonomy_distribution_T10211_drug_discovery.png",
+    "results/final_540/figures/inter_model_agreement/png/taxonomy_distribution_T10320_neural_networks.png",
+    "results/final_540/figures/inter_model_agreement/png/taxonomy_distribution_T11273_gnn.png",
+    "results/final_540/figures/inter_model_agreement/png/toa_share_outliers_T10211_drug_discovery.png",
+    "results/final_540/figures/inter_model_agreement/png/toa_share_outliers_T10320_neural_networks.png",
+    "results/final_540/figures/inter_model_agreement/png/toa_share_outliers_T11273_gnn.png"
+  ],
+  "parameter_domains": {
+    "alignment_thresholds": [
+      0.5,
+      0.7
+    ],
+    "hdbscan_min_cluster_sizes": [
+      5,
+      10
+    ],
+    "models": [
+      "all_mpnet_base_v2",
+      "bge_m3",
+      "bge_small_en_v1_5",
+      "labse",
+      "multilingual_e5_large",
+      "paraphrase_multilingual_minilm_l12_v2",
+      "paraphrase_multilingual_mpnet_base_v2",
+      "qwen3_embedding_0_6b",
+      "snowflake_arctic_embed_l_v2"
+    ],
+    "topics": [
+      "T10211_drug_discovery",
+      "T10320_neural_networks",
+      "T11273_gnn"
+    ],
+    "umap_dimensions": [
+      2,
+      5,
+      10,
+      20,
+      30
+    ]
+  },
+  "pdf_output_dir": "results/final_540/figures/inter_model_agreement/pdf",
+  "png_output_dir": "results/final_540/figures/inter_model_agreement/png",
+  "provenance_schema_version": 2,
+  "script": "scripts/figures/generate_inter_model_agreement_figures.py",
+  "selected_per_run_input_files": 540,
+  "selected_run_count": 540,
+  "source_experiment_grid": "540 configurations",
+  "umap_dimensions": [
+    2,
+    5,
+    10,
+    20,
+    30
+  ],
+  "validated_configuration_count": 540
+}

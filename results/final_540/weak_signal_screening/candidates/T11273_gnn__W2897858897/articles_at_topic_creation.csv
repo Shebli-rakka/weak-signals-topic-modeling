@@ -1,0 +1,16 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2103263975,A Hierarchical Graph Neuron Scheme for Real-Time Pattern Recognition,10.1109/tnn.2007.905857,2008-02-01,2008,TOAfirst,2008,2019.0,2019.0,11.0,146.0,146.0,0.9964,0.0036
+W2076246374,Stochastic gradient descent on GPUs,10.1145/2716282.2716289,2015-02-07,2015,TOAfirst,2015,2019.0,2019.0,4.0,146.0,146.0,0.9958,0.0041999999999999
+W2585004084,Learning Convolutional Neural Networks for Data-Flow Graph Mapping on Spatial Programmable Architectures (Abstract Only),10.1145/3020078.3021801,2017-02-22,2017,TOAfirst,2017,2019.0,2019.0,2.0,146.0,146.0,0.9242,0.0757999999999999
+W2887300277,Very Large-Scale and Node-Heavy Graph Analytics with Heterogeneous FPGA+CPU Computing Platform,10.1109/isvlsi.2018.00121,2018-07-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,146.0,146.0,0.9939,0.0060999999999999
+W2897858897,Efficient Scheduling in Training Deep Convolutional Networks at Large Scale,10.1109/access.2018.2875407,2018-01-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,146.0,146.0,0.9975,0.0024999999999999
+W2898565872,"Accurate, Efficient and Scalable Graph Embedding",10.1109/ipdps.2019.00056,2019-05-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9983,0.0017
+W2917604311,DNNVM,10.1145/3289602.3293972,2019-02-20,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9976,0.0023999999999999
+W2925255467,Batched Sparse Matrix Multiplication for Accelerating Graph Convolutional Networks,10.1109/ccgrid.2019.00037,2019-05-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9985,0.0014999999999999
+W2954698599,Automatic GPU memory management for large neural models in TensorFlow,10.1145/3315573.3329984,2019-06-23,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.993,0.007
+W2971709192,Accelerating DNN Inference with GraphBLAS and the GPU,10.1109/hpec.2019.8916498,2019-09-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9992,0.0008
+W2981758446,TASO,10.1145/3341301.3359630,2019-10-27,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9919,0.0080999999999999
+W2990689488,"Write Quick, Run Fast: Sparse Deep Neural Network in 20 Minutes of Development Time via SuiteSparse:GraphBLAS",10.1109/hpec.2019.8916550,2019-09-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9972,0.0028
+W3002922700,Vertex Degree Aware Two-Stage Graph Partitioning for Distributed Data-Flow Computing of Deep Learning,10.1109/iccsnt47585.2019.8962442,2019-10-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9951,0.0049
+W3004119003,Fast LSTM Inference by Dynamic Decomposition on Cloud Systems,10.1109/icdm.2019.00085,2019-11-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9889,0.0110999999999999
+W3004884952,An FPGA Implementation of GCN with Sparse Adjacency Matrix,10.1109/asicon47005.2019.8983647,2019-10-01,2019,Tfirst,2019,2019.0,2019.0,0.0,146.0,146.0,0.9836,0.0163999999999999

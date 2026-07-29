@@ -1,0 +1,13 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1571413273,Minimally disturbing learning,10.1007/bfb0035891,1991-01-01,1991,TOAlate,1991,2002.0,2004.0,13.0,531.0,539.0,0.9995,0.0004999999999999
+W2005477044,Reassessment of catastrophic interference,10.1097/00001756-200410250-00024,2004-10-01,2004,Tlate,2004,2002.0,2004.0,0.0,531.0,539.0,0.9782,0.0218
+W2094045709,Are multi-layer backpropagation networks catastrophically amnesic?,10.1111/j.1467-9450.2004.00417.x,2004-11-01,2004,Tlate,2004,2002.0,2004.0,0.0,531.0,539.0,0.992,0.008
+W2127104373,Sequential learning in neural networks: A review and a discussion of pseudorehearsal based methods,10.3233/ida-2004-8306,2004-08-13,2004,Tlate,2004,2002.0,2004.0,0.0,531.0,539.0,0.9882,0.0118
+W1971697411,Mitigation of catastrophic interference in neural networks using a fixed expansion layer,10.1109/mwscas.2012.6292123,2012-08-01,2012,Tlate,2012,2002.0,2012.0,0.0,531.0,539.0,0.9999,9.9999999999989e-05
+W1980326979,Neuron clustering for mitigating catastrophic forgetting in feedforward neural networks,10.1109/cidue.2014.7007868,2014-12-01,2014,Tlate,2014,2002.0,2014.0,0.0,531.0,539.0,0.9997,0.0002999999999999
+W1996340400,Unsupervised neuron selection for mitigating catastrophic forgetting in neural networks,10.1109/mwscas.2014.6908585,2014-08-01,2014,Tlate,2014,2002.0,2014.0,0.0,531.0,539.0,0.9991,0.0009
+W2296394872,Sequential Covariance-Matrix Estimation with Application to Mitigating Catastrophic Forgetting,10.1109/icmla.2015.109,2015-12-01,2015,Tlate,2015,2002.0,2015.0,0.0,531.0,539.0,0.9965,0.0034999999999999
+W2607273677,Avoiding Catastrophic Forgetting,10.1016/j.tics.2017.04.001,2017-06-01,2017,Tlate,2017,2002.0,2017.0,0.0,539.0,539.0,0.9709,0.0291
+W2798692738,Reduction of catastrophic forgetting for multilayer neural networks trained by no-prop algorithm,10.1109/icoiact.2018.8350665,2018-03-01,2018,Tlate,2018,2002.0,2018.0,0.0,539.0,539.0,0.9979,0.0020999999999999
+W3162882561,Implementation of Genetic Pseudo Rehearsal,10.1007/978-3-030-76423-4_13,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,539.0,539.0,0.9926,0.0073999999999999
+W4200019856,The Role Weights Play in Catastrophic Forgetting,10.1109/iscmi53840.2021.9654815,2021-11-26,2021,Tlate,2021,2002.0,2021.0,0.0,539.0,539.0,0.9877,0.0122999999999999

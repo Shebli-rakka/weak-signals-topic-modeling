@@ -1,0 +1,16 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W224176798,Neural computers,10.1016/0893-6080(89)90007-5,1989-01-01,1989,TOAfirst,1989,2002.0,2002.0,13.0,446.0,,0.9923,0.0077
+W2040399713,Combining Neural Network Forecasts on Wavelet-transformed Time Series,10.1080/095400997116766,1997-03-01,1997,TOAfirst,1997,2002.0,2002.0,5.0,446.0,109.0,0.9828,0.0171999999999999
+W2137076380,ScaleNet-multiscale neural-network architecture for time series prediction,10.1109/72.728396,1998-01-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,446.0,109.0,0.9997,0.0002999999999999
+W1497414364,Wavelet Packet Multi-layer Perceptron for Chaotic Time Series Prediction: Effects of Weight Initialization,10.1007/3-540-45718-6_35,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,446.0,446.0,0.9999,9.9999999999989e-05
+W2103400745,Mixed time scale recursive algorithms,10.1109/78.934153,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,446.0,,0.9993,0.0007
+W79405556,Wavelet Based Smoothing in Time Series Prediction with Neural Networks,10.1007/978-3-7091-6230-9_9,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,446.0,109.0,0.9801,0.0199
+W158273615,Nonlinear Prediction of Time Series Using Wavelet Network Method,10.1007/978-1-4615-0931-8_9,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,109.0,0.9968,0.0031999999999999
+W1934533992,Measuring predictability using multiscale embedding,10.1109/nnsp.1996.548345,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,,0.9924,0.0076
+W1955031778,ScaleNet-multiscale neural network architecture for time series prediction,10.1109/eeis.1996.566940,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,109.0,0.9997,0.0002999999999999
+W2052429958,On the use of the wavelet decomposition for time series prediction,10.1016/s0925-2312(01)00648-8,2002-10-01,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,109.0,0.9921,0.0079
+W2109099170,Predicting time series with wavelet packet neural networks,10.1109/ijcnn.2001.938397,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,446.0,0.9992,0.0008
+W2137285593,Prediction of chaotic time series based on wavelet neural network,10.1109/oceans.2001.968312,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,446.0,0.9869,0.0131
+W2151889247,Time series prediction with wavelet neural networks,10.1109/neurel.2000.902374,2002-11-11,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,446.0,0.9983,0.0017
+W2164946555,Hierarchical wavelet neural networks,10.1109/nnsp.1993.471883,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,,0.9994,0.0006
+W2166923909,Measuring predictability using multiresolution embedding,10.1109/cifer.1997.618916,2002-11-22,2002,Tfirst,2002,2002.0,2002.0,0.0,446.0,,0.9738,0.0262

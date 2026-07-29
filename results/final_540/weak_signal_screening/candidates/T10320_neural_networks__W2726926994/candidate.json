@@ -1,0 +1,47 @@
+{
+  "TA": "1981",
+  "candidate_id": "T10320_neural_networks__W2726926994",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 14,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 4
+    }
+  },
+  "date": "1981-08-01",
+  "doi": "10.1016/s1474-6670(17)63927-2",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 5,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "config_id": 163,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p7_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p7_mcs10/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1981,
+    "TI": 1989.0,
+    "TT": 1989.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 58.0,
+    "integration_delay_years": 8.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "One-Day-Ahead Load Forecasting by Kalman Filter Using Atmospheric Temperature Information",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2726926994",
+  "year": 1981
+}

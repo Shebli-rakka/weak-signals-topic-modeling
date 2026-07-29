@@ -1,0 +1,38 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1503515318,Constructing error correcting output coding classifiers,10.1109/iconip.2002.1201973,2002-01-01,2002,Tlate,2002,2001.0,2002.0,0.0,908.0,2256.0,0.9954,0.0046
+W2102619809,Circular ECOC. A theoretical and experimental analysis,10.1109/icpr.2000.906048,2002-11-11,2002,Tlate,2002,2001.0,2002.0,0.0,908.0,2256.0,0.9961,0.0039
+W2109927770,Quantitative evaluation of dependence among outputs in ECOC classifiers using mutual information based measures,10.1109/ijcnn.2001.939459,2002-11-13,2002,Tlate,2002,2001.0,2002.0,0.0,908.0,2256.0,0.9992,0.0008
+W2157244383,Comparing decomposition methods for classification,10.1109/kes.2000.884164,2002-11-07,2002,Tlate,2002,2001.0,2002.0,0.0,908.0,2256.0,0.9987,0.0012999999999999
+W1495538313,Polychotomous Classification with Pairwise Classifiers: A New Voting Principle,10.1007/3-540-44938-8_12,2003-01-01,2003,Tlate,2003,2001.0,2003.0,0.0,908.0,2256.0,0.9179,0.0820999999999999
+W1524639015,Fast recognition of handwritten digits using pairwise coupling support vector machine,10.1109/ijcnn.2002.1005590,2003-06-25,2003,Tlate,2003,2001.0,2003.0,0.0,908.0,2256.0,0.9847,0.0152999999999999
+W1558358760,Binary Classifier Fusion Based on the Basic Decomposition Methods,10.1007/3-540-44938-8_15,2003-01-01,2003,Tlate,2003,2001.0,2003.0,0.0,908.0,2256.0,0.993,0.007
+W1797153894,A General Coding Method for Error-Correcting Output Codes,10.1007/978-3-540-24775-3_76,2004-01-01,2004,Tlate,2004,2001.0,2004.0,0.0,908.0,2256.0,0.9891,0.0109
+W4245888457,Combining classifiers in error correcting output coding,10.1002/scj.10549,2004-03-17,2004,Tlate,2004,2001.0,2004.0,0.0,908.0,2256.0,0.999,0.001
+W1497015193,Probability Estimation in Error Correcting Output Coding Framework Using Game Theory,10.1007/11589990_21,2005-01-01,2005,Tlate,2005,2001.0,2005.0,0.0,908.0,2256.0,0.9947,0.0052999999999999
+W1499397836,On ECOC as Binary Ensemble Classifiers,10.1007/11510888_1,2005-01-01,2005,Tlate,2005,2001.0,2005.0,0.0,908.0,2256.0,0.9942,0.0058
+W1504164438,Improved Pairwise Coupling Support Vector Machines with Correcting Classifiers,10.1007/11579427_46,2005-01-01,2005,Tlate,2005,2001.0,2005.0,0.0,908.0,2256.0,0.9869,0.0131
+W1595179852,An Improved Optimal Pairwise Coupling Classifier,10.1007/11427445_6,2005-01-01,2005,Tlate,2005,2001.0,2005.0,0.0,908.0,2256.0,0.9969,0.0030999999999999
+W2058862197,A Search Coding Method and Its Application in Supervised Classification,10.1360/jos161081,2005-01-01,2005,Tlate,2005,2001.0,2005.0,0.0,908.0,2256.0,0.9737,0.0262999999999999
+W63749944,Combining Multiple Pairwise Neural Networks Classifiers: A Comparative Study,10.5220/0001193700520061,2005-01-01,2005,Tlate,2005,2001.0,2005.0,0.0,908.0,2256.0,0.9981,0.0019
+W2107496976,Generalized Bradley-Terry Models and Multi-Class Probability Estimates,10.5555/1248547.1248551,2006-12-01,2006,Tlate,2006,2001.0,2006.0,0.0,908.0,2256.0,0.9959,0.0040999999999999
+W2156402152,Combining Dichotomizers for MAP Field Classification,10.1109/icpr.2006.382,2006-01-01,2006,Tlate,2006,2001.0,2006.0,0.0,908.0,2256.0,0.9944,0.0056
+W2163016698,Design of Output Codes for Fast Covering Learning using Basic Decomposition Techniques,10.3844/jcssp.2006.565.571,2006-07-01,2006,Tlate,2006,2001.0,2006.0,0.0,908.0,2256.0,0.9941,0.0059
+W2121181666,A multi-class classification with a probabilistic localized decoder,10.1109/isspit.2007.4458004,2007-12-01,2007,Tfirst,2007,2007.0,2007.0,0.0,1896.0,2256.0,0.9936,0.0063999999999999
+W2136209428,A probabilistic decoding approach to multi-class classification,10.1109/ijcnn.2007.4371380,2007-08-01,2007,Tfirst,2007,2007.0,2007.0,0.0,1896.0,2256.0,0.9963,0.0037
+W2148008396,Comparing Combination Rules of Pairwise Neural Networks Classifiers,10.1007/s11063-007-9058-5,2007-11-04,2007,Tlate,2007,2001.0,2007.0,0.0,908.0,2256.0,0.9924,0.0076
+W2040226633,An improved error-correcting output coding framework with kernel-based decoding,10.1016/j.neucom.2008.04.032,2008-10-01,2008,Tlate,2008,2007.0,2008.0,0.0,1896.0,2256.0,0.9941,0.0059
+W2138740334,Ternary Bradley-Terry model-based decoding for multi-class classification,10.1109/mlsp.2008.4685466,2008-10-01,2008,Tlate,2008,2007.0,2008.0,0.0,1896.0,2256.0,0.9996,0.0003999999999999
+W2122742112,"Multiclass classification based on binary classifiers: On coding matrix design, reliability and maximum number of classes",10.1109/mlsp.2009.5306207,2009-09-01,2009,Tlate,2009,2007.0,2009.0,0.0,1896.0,2256.0,0.9935,0.0064999999999999
+W2049204893,Frequency coding: an effective method for combining dichotomizers,10.1117/12.708803,2007-01-28,2007,TODlate,2007,2007.0,2010.0,3.0,1896.0,2256.0,0.9978,0.0021999999999999
+W1623391209,Facing Polychotomies through Classification by Decomposition: Applications in the Bio-medical Domain,10.1007/978-3-540-92219-3_22,2008-01-01,2008,TODlate,2008,2007.0,2010.0,2.0,1896.0,2256.0,0.9852,0.0148
+W1562938872,FLIP-ECOC: A Greedy Optimization of the ECOC Matrix,10.1007/978-90-481-9794-1_30,2010-08-18,2010,Tlate,2010,2007.0,2010.0,0.0,1896.0,2256.0,0.9948,0.0051999999999999
+W2169273827,Class-Separability Weighting and Bootstrapping in Error Correcting Output Code Ensembles,10.1007/978-3-642-12127-2_19,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,1896.0,2256.0,0.9945,0.0054999999999999
+W1494254333,Optimized code matrix generation for classification of multi-class pattern recognition problems using machine learning techniques,10.3233/kes-2011-0224,2011-10-17,2011,Tlate,2011,2007.0,2011.0,0.0,1896.0,2256.0,0.9964,0.0036
+W2028171315,Ternary Bradley-Terry model-based decoding for multi-class classification and its extensions,10.1007/s10994-011-5240-0,2011-02-27,2011,Tlate,2011,2007.0,2011.0,0.0,1896.0,2256.0,0.9949,0.0050999999999999
+W68759735,Multiple Classifier Method for Structured Output Prediction Based on Error Correcting Output Codes,10.1007/978-3-642-20042-7_34,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,1896.0,2256.0,0.94,0.06
+W2060310900,Coding design for error correcting output codes based on perceptron,10.1117/1.oe.51.5.057202,2012-05-14,2012,Tlate,2012,2010.0,2012.0,0.0,2256.0,2256.0,0.9813,0.0187
+W2192832952,Efficient Pairwise Classification Using Local Cross Off Strategy,10.1007/978-3-642-30353-1_3,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,2256.0,2256.0,0.985,0.015
+W1966053185,Genetic algorithm-based neural error correcting output classifier,10.1109/ciel.2014.7015745,2014-12-01,2014,Tlate,2014,2010.0,2014.0,0.0,2256.0,2256.0,0.9997,0.0002999999999999
+W2781062882,Stability Analysis of ECOC Kernel Machines,10.1007/978-3-319-71589-6_32,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,2256.0,2256.0,0.9994,0.0006
+W3014024343,A Dynamic Ensemble Selection Strategy for Improving Error Correcting Output Codes Algorithm,10.1109/ispa-bdcloud-sustaincom-socialcom48970.2019.00184,2019-12-01,2019,Tlate,2019,2010.0,2019.0,0.0,2256.0,2256.0,0.914,0.0859999999999999
+W4285235106,Performance Evaluation of ECOC Considering Estimated Probability of Binary Classifiers,10.1007/978-3-031-04819-7_37,2022-01-01,2022,Tlate,2022,2010.0,2022.0,0.0,2256.0,2256.0,0.9937,0.0062999999999999

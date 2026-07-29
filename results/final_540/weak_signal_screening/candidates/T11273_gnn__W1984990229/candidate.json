@@ -1,0 +1,50 @@
+{
+  "TA": "2012",
+  "candidate_id": "T11273_gnn__W1984990229",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 7,
+      "Tlate": 53
+    },
+    "articles_at_topic_creation": 7,
+    "articles_in_same_final_topic": 99,
+    "articles_integrated_after_creation": 60,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 2
+    }
+  },
+  "date": "2012-08-01",
+  "doi": "10.1016/s0921-4526(12)00510-8",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 14,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 348,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2012,
+    "TI": 2019.0,
+    "TT": 2019.0,
+    "final_global_topic_id": 85.0,
+    "global_topic_id_at_TI": 292.0,
+    "integration_delay_years": 7.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Proceedings of the 26th International Conference on Defects in Semiconductors (ICDS-26)",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W1984990229",
+  "year": 2012
+}

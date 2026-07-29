@@ -1,0 +1,52 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W3034077950,Message Passing Neural Networks,10.1007/978-3-030-40245-7_10,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,89.0,89.0,0.9816,0.0183999999999999
+W3034516664,Communicative Representation Learning on Attributed Molecular Graphs,10.24963/ijcai.2020/392,2020-07-01,2020,Tlate,2020,2017.0,2020.0,0.0,89.0,89.0,0.9821,0.0179
+W3126515710,Graph Neural Networks in Cheminformatics,10.1007/978-3-030-68154-8_71,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9997,0.0002999999999999
+W3134426364,Multi-view spectral graph convolution with consistent edge attention for molecular modeling,10.1016/j.neucom.2021.02.025,2021-07-01,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9978,0.0021999999999999
+W3155243181,Neural message passing on high order paths,10.1088/2632-2153/abf5b8,2021-07-19,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9992,0.0008
+W3173737612,Cost-aware Graph Generation: A Deep Bayesian Optimization Approach,10.1609/aaai.v35i8.16878,2021-05-18,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9887,0.0112999999999999
+W3175465936,A systematic comparison study on hyperparameter optimisation of graph neural networks for molecular property prediction,10.1145/3449639.3459370,2021-06-26,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9944,0.0056
+W3190020173,Learning Attributed Graph Representation with Communicative Message Passing Transformer,10.24963/ijcai.2021/309,2021-08-01,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9846,0.0153999999999999
+W3199468643,A2Str: Molecular Graph Generation Based on Given Atoms,10.1007/978-981-16-5940-9_32,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9929,0.0070999999999999
+W3202227570,DGL-LifeSci: An Open-Source Toolkit for Deep Learning on Graphs in Life Science,10.1021/acsomega.1c04017,2021-10-05,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.9922,0.0078
+W4226142447,Molecular Graph Contrastive Learning with Parameterized Explainable Augmentations,10.1109/bibm52615.2021.9669302,2021-12-09,2021,Tlate,2021,2017.0,2021.0,0.0,89.0,89.0,0.968,0.032
+W3204651332,GeomGCL: Geometric Graph Contrastive Learning for Molecular Property Prediction,10.1609/aaai.v36i4.20377,2022-06-28,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9985,0.0014999999999999
+W3216996162,Benchmarking Accuracy and Generalizability of Four Graph Neural Networks Using Large In Vitro ADME Datasets from Different Chemical Spaces,10.1002/minf.202100321,2022-02-23,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9865,0.0134999999999999
+W4206046745,Describe Molecules by a Heterogeneous Graph Neural Network with Transformer-like Attention for Supervised Property Predictions,10.1021/acsomega.1c06389,2022-01-21,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.979,0.021
+W4206158828,Federated Learning of Molecular Properties With Graph Neural Networks in a Heterogeneous Setting,10.2139/ssrn.4002763,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9926,0.0073999999999999
+W4210325350,Expressive Graph Informer Networks,10.1007/978-3-030-95470-3_15,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9979,0.0020999999999999
+W4210792744,Molecule Classification Based on GCN Network,10.1007/978-981-16-8656-6_21,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9993,0.0007
+W4214862906,An efficient curriculum learning-based strategy for molecular graph learning,10.1093/bib/bbac099,2022-04-02,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9734,0.0265999999999999
+W4224864751,Development of a chemically intuitive filter for chemical graph convolutional network,10.1002/bkcs.12533,2022-04-26,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9979,0.0020999999999999
+W4281924044,Federated learning of molecular properties with graph neural networks in a heterogeneous setting,10.1016/j.patter.2022.100521,2022-06-01,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9856,0.0143999999999999
+W4293581802,EdgeSHAPer: Bond-centric Shapley value-based explanation method for graph neural networks,10.1016/j.isci.2022.105043,2022-10-01,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9974,0.0026
+W4306316960,DEMO,10.1145/3511808.3557217,2022-10-17,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9874,0.0125999999999999
+W4306317286,MGMAE,10.1145/3511808.3557395,2022-10-17,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9877,0.0122999999999999
+W4384010358,An Innovative Multilevel Line Graph Attention Network for Predicting Molecular Properties,10.1109/insai56792.2022.00044,2022-10-01,2022,Tlate,2022,2017.0,2022.0,0.0,89.0,89.0,0.9861,0.0139
+W4308492581,Graph Neural Tree: A novel and interpretable deep learning-based framework for accurate molecular property predictions,10.1016/j.aca.2022.340558,2023-03-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.983,0.017
+W4315646977,Motif-Based Graph Representation Learning with Application to Chemical Molecules,10.3390/informatics10010008,2023-01-11,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9994,0.0006
+W4318563495,Metapath-fused heterogeneous graph network for molecular property prediction,10.1016/j.ins.2023.01.092,2023-06-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9753,0.0247
+W4353014847,G2GT: Retrosynthesis Prediction with Graph-to-Graph Attention Neural Network and Self-Training,10.1021/acs.jcim.2c01302,2023-03-22,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9789,0.0211
+W4361247736,Few-shot Molecular Property Prediction via Hierarchically Structured Learning on Relation Graphs,10.1016/j.neunet.2023.03.034,2023-06-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9835,0.0164999999999999
+W4365398198,ProGReST: Prototypical Graph Regression Soft Trees for Molecular Property Prediction,10.1137/1.9781611977653.ch43,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9725,0.0274999999999999
+W4367172783,Enhancing Molecular Representations Via Graph Transformation Layers,10.1021/acs.jcim.3c00059,2023-04-27,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9656,0.0343999999999999
+W4376604170,FunQG: Molecular Representation Learning via Quotient Graphs,10.1021/acs.jcim.3c00445,2023-05-15,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9945,0.0054999999999999
+W4384938710,A drug molecular classification model based on graph structure generation,10.1016/j.jbi.2023.104447,2023-09-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.997,0.003
+W4386200514,Prediction nullity of graph using data mining,10.31838/rna/2023.06.02.001,2023-08-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.919,0.0809999999999999
+W4386483423,Graph neural networks with molecular segmentation for property prediction and structure–property relationship discovery,10.1016/j.compchemeng.2023.108403,2023-11-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9916,0.0083999999999999
+W4386746537,Data-Driven Inference of Chemical Reaction Networks via Graph-Based Variational Autoencoders,10.1007/978-3-031-43835-6_10,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9997,0.0002999999999999
+W4387225069,Chemistry-Wise Augmentations for Molecule Graph Self-supervised Representation Learning,10.1007/978-3-031-43078-7_27,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9505,0.0494999999999999
+W4388042006,Explainable AI in drug discovery: self-interpretable graph neural network for molecular property prediction using concept whitening,10.1007/s10994-023-06369-y,2023-10-31,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9921,0.0079
+W4389315193,MESPool: Molecular Edge Shrinkage Pooling for hierarchical molecular representation learning and property prediction,10.1093/bib/bbad423,2023-11-22,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.9954,0.0046
+W4391382807,Prompting Meta-Learned Hierarchical Graph Network for Molecular Property Prediction,10.1109/medai59581.2023.00025,2023-11-18,2023,Tlate,2023,2017.0,2023.0,0.0,89.0,89.0,0.998,0.002
+W4366210809,Designing catalysts with deep generative models and computational data. A case study for Suzuki cross coupling reactions,10.1039/d2dd00125j,2023-01-01,2023,TODlate,2023,2023.0,2024.0,1.0,336.0,89.0,0.9098,0.0901999999999999
+W4382129596,Domain-informed graph neural networks: A quantum chemistry case study,10.1016/j.neunet.2023.06.030,2023-08-01,2023,TODlate,2023,2017.0,2024.0,1.0,89.0,89.0,0.9974,0.0026
+W4391774618,Node-Aligned Graph-to-Graph: Elevating Template-free Deep Learning Approaches in Single-Step Retrosynthesis,10.1021/jacsau.3c00737,2024-02-13,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.999,0.001
+W4393072614,LGGA-MPP: Local Geometry-Guided Graph Attention for Molecular Property Prediction,10.1021/acs.jcim.3c02058,2024-03-22,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9769,0.0231
+W4396616941,Rethinking the Masking Strategy for Pretraining Molecular Graphs from a Data-Centric View,10.1021/acsomega.3c09512,2024-05-03,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9882,0.0118
+W4396966011,Structure- and Function-Aware Substitution Matrices via Learnable Graph Matching,10.1007/978-1-0716-3989-4_18,2024-01-01,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.994,0.006
+W4399670542,Composite Graph Neural Networks for Molecular Property Prediction,10.3390/ijms25126583,2024-06-14,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9995,0.0004999999999999
+W4400039229,GMPP-NN: a deep learning architecture for graph molecular property prediction,10.1007/s42452-024-05944-9,2024-06-26,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9695,0.0304999999999999
+W4401023965,Graph Contrastive Learning with Reinforcement Augmentation,10.24963/ijcai.2024/246,2024-08-01,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9506,0.0494
+W4401024452,An Image-enhanced Molecular Graph Representation Learning Framework,10.24963/ijcai.2024/675,2024-08-01,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9762,0.0238
+W4401025073,MMGNN: A Molecular Merged Graph Neural Network for Explainable Solvation Free Energy Prediction,10.24963/ijcai.2024/642,2024-08-01,2024,Tlate,2024,2017.0,2024.0,0.0,89.0,89.0,0.9575,0.0424999999999999

@@ -1,0 +1,22 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1647950154,On the Adaptive Implementation of Pisarenko's Harmonic Retrieval Method.,10.21236/ada116003,1981-12-01,1981,TOAfirst,1981,2003.0,2003.0,22.0,488.0,925.0,0.9857,0.0142999999999999
+W2010659045,Least squares type algorithm for adaptive implementation of Pisarenko's harmonic retrieval method,10.1109/tassp.1982.1163905,1982-06-01,1982,TOAfirst,1982,2003.0,2003.0,21.0,488.0,925.0,0.9988,0.0011999999999999
+W2122134988,Rotational search methods for adaptive Pisarenko harmonic retrieval,10.1109/tassp.1986.1164994,1986-12-01,1986,TOAfirst,1986,2003.0,2003.0,17.0,488.0,925.0,0.9981,0.0019
+W2051400413,Harmonic retrieval of analog signals,10.1109/29.1503,1988-01-01,1988,TOAfirst,1988,2003.0,2003.0,15.0,488.0,925.0,0.9986,0.0013999999999999
+W1975859152,"Detection Of The Number Of Signals, A Predicted Eigen-Threshold Approach",10.1117/12.962291,1989-11-14,1989,TOAfirst,1989,2003.0,2003.0,14.0,488.0,925.0,0.9001,0.0998999999999999
+W1972094316,Multiplicative noise models: parameter estimation using cumulants,10.1109/spect.1990.205577,1990-01-01,1990,TOAfirst,1990,2003.0,2003.0,13.0,488.0,925.0,0.9925,0.0074999999999999
+W2128738679,Cumulant based approach to harmonic retrieval problem using a state space model,10.1109/icassp.1991.150211,1991-01-01,1991,TOAfirst,1991,2003.0,2003.0,12.0,488.0,925.0,0.9963,0.0037
+W2146157456,Estimation of the frequencies of a complex sinusoidal noisy signal using fourth order statistics,10.1109/icassp.1991.150198,1991-01-01,1991,TOAfirst,1991,2003.0,2003.0,12.0,488.0,925.0,0.9677,0.0322999999999999
+W2158560939,Strong consistency of the contraction mapping method for frequency estimation,10.1109/18.256505,1993-05-01,1993,TOAfirst,1993,2003.0,2003.0,10.0,488.0,,0.9959,0.0040999999999999
+W2152515657,Development and analysis of a neural network approach to Pisarenko's harmonic retrieval method,10.1109/78.277859,1994-03-01,1994,TOAfirst,1994,2003.0,2003.0,9.0,488.0,925.0,0.9996,0.0003999999999999
+W2163510162,Harmonic retrieval via state space and fourth-order cumulants,10.1109/78.295207,1994-05-01,1994,TOAfirst,1994,2003.0,2003.0,9.0,488.0,925.0,0.9969,0.0030999999999999
+W2141764740,Retrieval of self-coupled harmonics,10.1109/78.382402,1995-05-01,1995,TOAfirst,1995,2003.0,2003.0,8.0,488.0,925.0,0.977,0.023
+W2113621625,On the equivalence of DESA-1a and Prony's method when the signal is a sinusoid,10.1109/97.491655,1996-05-01,1996,TOAfirst,1996,2003.0,2003.0,7.0,488.0,925.0,0.9788,0.0211999999999999
+W2134558364,Detection of the number of signals in the presence of white noise in decentralized processing,10.1109/78.661351,1998-03-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,488.0,925.0,0.9756,0.0243999999999999
+W2133464523,"Principal domains of the trispectrum, signal bandwidth, and implications for deconvolution",10.1190/1.1444792,2000-05-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,488.0,925.0,0.9881,0.0119
+W2014312428,New methods for computing the Pisarenko vector,10.1109/icassp.2002.5745288,2002-05-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,488.0,925.0,0.9963,0.0037
+W2126159365,A transformation approach for modeling and detecting non-Gaussian signals,10.1109/acssc.1994.471461,2002-12-17,2002,TOAfirst,2002,2003.0,2003.0,1.0,488.0,925.0,0.9818,0.0181999999999999
+W2169440059,"""Whiter than white"" noise",10.1109/icassp.1994.389789,2002-12-17,2002,TOAfirst,2002,2003.0,2003.0,1.0,488.0,925.0,0.9274,0.0726
+W1514273098,Cumulant-based approach to the harmonic retrieval problem,10.1109/icassp.1988.197088,2003-01-06,2003,Tfirst,2003,2003.0,2003.0,0.0,488.0,925.0,0.9816,0.0183999999999999
+W2123106032,Nonlinear filtering methods for harmonic retrieval,10.1109/milcom.1992.244119,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,488.0,925.0,0.9812,0.0188
+W2393705429,Two-dimensional cubic nonlinear coupling estimation in nonzero-mean multiplicative noise,10.1109/icnnsp.2003.1281176,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,488.0,925.0,0.9531,0.0469

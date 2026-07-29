@@ -1,0 +1,12 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2146008005,Sampling from large graphs,10.1145/1150402.1150479,2006-08-20,2006,TOAfirst,2006,2012.0,2012.0,6.0,39.0,39.0,0.9971,0.0029
+W2157747946,Metropolis Algorithms for Representative Subgraph Sampling,10.1109/icdm.2008.124,2008-12-01,2008,TOAfirst,2008,2012.0,2012.0,4.0,39.0,39.0,0.9913,0.0087
+W2042359627,On the bias of BFS (Breadth First Search),10.1109/itc.2010.5608727,2010-09-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,39.0,39.0,0.9922,0.0078
+W2087247903,Albatross sampling,10.1145/2000172.2000178,2011-06-28,2011,TOAfirst,2011,2012.0,2012.0,1.0,39.0,39.0,0.9857,0.0142999999999999
+W2106315062,Towards Unbiased BFS Sampling,10.1109/jsac.2011.111005,2011-10-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,39.0,39.0,0.9879,0.0121
+W2133212379,Understanding Graph Sampling Algorithms for Social Network Analysis,10.1109/icdcsw.2011.34,2011-06-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,39.0,39.0,0.9779,0.0221
+W52318624,On Sampling Type Distribution from Heterogeneous Social Networks,10.1007/978-3-642-20847-8_10,2011-01-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,39.0,39.0,0.9867,0.0132999999999999
+W2074932875,Space-efficient sampling from social activity streams,10.1145/2351316.2351324,2012-08-12,2012,Tfirst,2012,2012.0,2012.0,0.0,39.0,39.0,0.9955,0.0044999999999999
+W2078783412,Assessing the Significance of Data Mining Results on Graphs with Feature Vectors,10.1109/icdm.2012.70,2012-12-01,2012,Tfirst,2012,2012.0,2012.0,0.0,39.0,,0.9988,0.0011999999999999
+W2093432164,A fast algorithm to find all high degree vertices in power law graphs,10.1145/2187980.2188235,2012-04-16,2012,Tfirst,2012,2012.0,2012.0,0.0,39.0,39.0,0.9958,0.0041999999999999
+W2152710063,Coarse-grained topology estimation via graph sampling,10.1145/2342549.2342556,2012-08-17,2012,Tfirst,2012,2012.0,2012.0,0.0,39.0,39.0,0.9842,0.0158

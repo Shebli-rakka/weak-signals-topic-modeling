@@ -1,0 +1,19 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1986510213,From Hopfield nets to recursive networks to graph machines: Numerical machine learning for structured data,10.1016/j.tcs.2005.08.026,2005-11-01,2005,TOAfirst,2005,2018.0,2018.0,13.0,1008.0,,0.9989,0.0010999999999999
+W2086789804,Automatic Generation of Complementary Descriptors with Molecular Graph Networks,10.1021/ci049613b,2005-08-04,2005,TOAfirst,2005,2018.0,2018.0,13.0,1008.0,,0.9998,0.0001999999999999
+W1576977709,Graph Machines and Their Applications to Computer-Aided Drug Design: A New Approach to Learning from Structured Data,10.1007/11839132_1,2006-01-01,2006,TOAfirst,2006,2018.0,2018.0,12.0,1008.0,,0.9999,9.9999999999989e-05
+W1539665987,Recursive Principal Component Analysis of Graphs,10.1007/978-3-540-74695-9_85,2007-01-01,2007,TOAfirst,2007,2018.0,2018.0,11.0,1008.0,,0.9805,0.0194999999999999
+W1673784558,Recursive Neural Networks for Undirected Graphs for Learning Molecular Endpoints,10.1007/978-3-642-04031-3_34,2009-01-01,2009,TOAfirst,2009,2018.0,2018.0,9.0,1008.0,1008.0,1.0,0.0
+W1981666390,Classification of graphical data made easy,10.1016/j.neucom.2008.07.021,2009-12-01,2009,TOAfirst,2009,2018.0,2018.0,9.0,1008.0,,0.9984,0.0016
+W4232228962,Foreword,10.1016/j.ijms.2012.08.008,2012-07-01,2012,TOAfirst,2012,2018.0,2018.0,6.0,1008.0,,0.9994,0.0006
+W2565684601,Low Data Drug Discovery with One-Shot Learning,10.1021/acscentsci.6b00367,2017-04-03,2017,TOAfirst,2017,2018.0,2018.0,1.0,1008.0,,0.9999,9.9999999999989e-05
+W2749279690,Seq2seq Fingerprint,10.1145/3107411.3107424,2017-08-20,2017,TOAfirst,2017,2018.0,2018.0,1.0,1008.0,1008.0,0.9996,0.0003999999999999
+W2594183968,MoleculeNet: a benchmark for molecular machine learning,10.1039/c7sc02664a,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,1008.0,0.9997,0.0002999999999999
+W2777416523,Mol2vec: Unsupervised Machine Learning Approach with Chemical Intuition,10.1021/acs.jcim.7b00616,2018-01-10,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,,1.0,0.0
+W2782636657,Inner and Outer Recursive Neural Networks for Chemoinformatics Applications,10.1021/acs.jcim.7b00384,2018-01-26,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,1008.0,0.9994,0.0006
+W2793371569,Distributed Representation of Chemical Fragments,10.1021/acsomega.7b02045,2018-03-08,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,,0.9978,0.0021999999999999
+W2888164077,Seq3seq Fingerprint,10.1145/3233547.3233548,2018-08-15,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,,0.9999,9.9999999999989e-05
+W2913617083,A System for Learning Atoms Based on Long Short-Term Memory Recurrent Neural Networks,10.1109/bibm.2018.8621313,2018-12-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,,0.9993,0.0007
+W2964101835,Graph Memory Networks for Molecular Activity Prediction,10.1109/icpr.2018.8545246,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,1008.0,1.0,0.0
+W2964106426,BayesGrad: Explaining Predictions of Graph Convolutional Networks,10.1007/978-3-030-04221-9_8,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,,0.999,0.001
+W2985499309,Seq3seq fingerprint,10.1145/3284959.3284960,2018-10-11,2018,Tfirst,2018,2018.0,2018.0,0.0,1008.0,,0.9996,0.0003999999999999

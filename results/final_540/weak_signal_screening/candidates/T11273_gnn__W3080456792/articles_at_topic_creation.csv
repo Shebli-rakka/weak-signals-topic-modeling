@@ -1,0 +1,16 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2965805055,Representation Learning with Weighted Inner Product for Universal Approximation of General Similarities,10.24963/ijcai.2019/699,2019-08-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,452.0,,0.9985,0.0014999999999999
+W3080456792,Understanding Negative Sampling in Graph Representation Learning,10.1145/3394486.3403218,2020-08-20,2020,TOAfirst,2020,2021.0,2021.0,1.0,452.0,452.0,1.0,0.0
+W3126928293,Sub-Graph Contrast for Scalable Self-Supervised Graph Representation Learning,10.1109/icdm50108.2020.00031,2020-11-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,452.0,452.0,0.9999,9.9999999999989e-05
+W3156085231,Graph Contrastive Learning with Local and Global Mutual Information Maximization,10.1145/3446999.3447013,2020-12-25,2020,TOAfirst,2020,2021.0,2021.0,1.0,452.0,452.0,1.0,0.0
+W3038415554,Maximizing Cohesion and Separation in Graph Representation Learning: A Distance-aware Negative Sampling Approach,10.1137/1.9781611976700.31,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,,0.9996,0.0003999999999999
+W3086452730,Contrastive Self-supervised Learning for Graph Classification,10.1609/aaai.v35i12.17293,2021-05-18,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,452.0,0.9998,0.0001999999999999
+W3149833607,Self-supervised graph representation learning via bootstrapping,10.1016/j.neucom.2021.03.123,2021-10-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,452.0,0.9999,9.9999999999989e-05
+W3158147183,Label Contrastive Coding Based Graph Neural Network for Graph Classification,10.1007/978-3-030-73194-6_10,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,,0.9999,9.9999999999989e-05
+W3160875407,Graph InfoClust: Maximizing Coarse-Grain Mutual Information in Graphs,10.1007/978-3-030-75762-5_43,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,,0.9999,9.9999999999989e-05
+W3188916965,Graph Debiased Contrastive Learning with Joint Representation Clustering,10.24963/ijcai.2021/473,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,,0.9997,0.0002999999999999
+W3188982020,CuCo: Graph Representation with Curriculum Contrastive Learning,10.24963/ijcai.2021/317,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,452.0,0.9999,9.9999999999989e-05
+W3190214286,Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning,10.24963/ijcai.2021/204,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,452.0,0.9984,0.0016
+W3200195897,Probing Negative Sampling for Contrastive Learning to Learn Graph Representations,10.1007/978-3-030-86520-7_27,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,452.0,0.9997,0.0002999999999999
+W3204813287,Contrastive Graph Representation Learning via Maximizing Mutual Information,10.1109/spac53836.2021.9539905,2021-06-18,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,452.0,1.0,0.0
+W4225935934,Negative Samples-enhanced Graph Convolutional Neural Networks,10.1109/iske54062.2021.9755440,2021-11-26,2021,Tfirst,2021,2021.0,2021.0,0.0,452.0,,1.0,0.0

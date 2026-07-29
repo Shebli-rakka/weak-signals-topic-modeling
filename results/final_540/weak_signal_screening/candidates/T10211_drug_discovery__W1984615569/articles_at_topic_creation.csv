@@ -1,0 +1,11 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2071611199,Conformational properties of disulfide bridges. Part 3. An estimation of structural flexibility from a theoretical study of diethyl disulfide,10.1039/p29940000259,1994-01-01,1994,TOAfirst,1994,2005.0,2005.0,11.0,375.0,375.0,0.9978,0.0021999999999999
+W2072314779,Size of Hirudin Sequence Required To Fold into an Active Core Domain,10.1021/bi00035a022,1995-09-05,1995,TOAfirst,1995,2005.0,2005.0,10.0,375.0,375.0,0.9853,0.0147
+W1984615569,Predicting the disulfide bonding state of cysteines using protein descriptors,10.1002/prot.10047,2002-01-07,2002,TOAfirst,2002,2005.0,2005.0,3.0,375.0,375.0,0.9994,0.0006
+W2085750961,Prediction of the disulfide-bonding state of cysteines in proteins based on dipeptide composition,10.1016/j.bbrc.2004.03.189,2004-05-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,375.0,375.0,0.9985,0.0014999999999999
+W2126817143,Prediction of the bonding states of cysteines Using the support vector machines based on multiple feature vectors and cysteine state sequences,10.1002/prot.20079,2004-04-16,2004,TOAfirst,2004,2005.0,2005.0,1.0,375.0,375.0,0.9989,0.0010999999999999
+W2161232359,Cooperativity of the oxidization of cysteines in globular proteins,10.1016/j.jtbi.2004.06.002,2004-11-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,375.0,375.0,0.999,0.001
+W1486537189,Graph-representation of oxidative folding pathways.,10.1186/1471-2105-6-19,2005-01-27,2005,Tfirst,2005,2005.0,2005.0,0.0,375.0,375.0,0.9919,0.0080999999999999
+W1999149346,Prediction of cystine connectivity using SVM,10.6026/97320630001069,2005-08-11,2005,Tfirst,2005,2005.0,2005.0,0.0,375.0,375.0,0.9973,0.0027
+W2072708496,DiANNA: a web server for disulfide connectivity prediction,10.1093/nar/gki412,2005-07-01,2005,Tfirst,2005,2005.0,2005.0,0.0,375.0,375.0,0.997,0.003
+W2097150498,Improving disulfide connectivity prediction with sequential distance between oxidized cysteines,10.1093/bioinformatics/bti715,2005-10-13,2005,Tfirst,2005,2005.0,2005.0,0.0,375.0,375.0,0.9953,0.0047

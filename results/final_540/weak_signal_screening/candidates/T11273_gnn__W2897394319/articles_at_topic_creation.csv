@@ -1,0 +1,28 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2897394319,Training Recurrent Neural Network on Distributed Representation Space for Session-based Recommendation,10.1109/ijcnn.2018.8489779,2018-07-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,154.0,154.0,0.9858,0.0141999999999999
+W2964694324,Modeling Multi-Purpose Sessions for Next-Item Recommendations via Mixture-Channel Purpose Routing Networks,10.24963/ijcai.2019/523,2019-08-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,154.0,,0.9979,0.0020999999999999
+W2964926209,Graph Contextualized Self-Attention Network for Session-based Recommendation,10.24963/ijcai.2019/547,2019-08-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,154.0,,0.9939,0.0060999999999999
+W2982942483,Hierarchical Graph Neural Networks for Personalized Recommendations with User-Session Context,10.1007/978-3-030-34139-8_34,2019-01-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,154.0,,0.9995,0.0004999999999999
+W3013040896,An Application Model of GNN in Session Recommendation,10.1109/ispa-bdcloud-sustaincom-socialcom48970.2019.00172,2019-12-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,154.0,154.0,0.9889,0.0110999999999999
+W3101707147,Session-Based Recommendation with Graph Neural Networks,10.1609/aaai.v33i01.3301346,2019-07-17,2019,TOAfirst,2019,2020.0,2020.0,1.0,154.0,154.0,0.9962,0.0038
+W3012705926,Beyond Clicks: Modeling Multi-Relational Item Graph for Session-Based Target Behavior Prediction,10.1145/3366423.3380077,2020-04-20,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9943,0.0057
+W3014967775,Session-Based Graph Convolutional ARMA Filter Recommendation Model,10.1109/access.2020.2984039,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9996,0.0003999999999999
+W3031469573,ReGNN: A Repeat Aware Graph Neural Network for Session-Based Recommendations,10.1109/access.2020.2997722,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9984,0.0016
+W3034295120,PA-GGAN: Session-Based Recommendation with Position-Aware Gated Graph Attention Network,10.1109/icme46284.2020.9102758,2020-07-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.993,0.007
+W3047838342,Enabling “Untact” Culture via Online Product Recommendations: An Optimized Graph-CNN based Approach,10.3390/app10165445,2020-08-06,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.984,0.016
+W3056627423,Spatio-Temporal Attentive Network for Session-Based Recommendation,10.1007/978-3-030-55393-7_13,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9965,0.0034999999999999
+W3080292067,Handling Information Loss of Graph Neural Networks for Session-based Recommendation,10.1145/3394486.3403170,2020-08-20,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,,0.9993,0.0007
+W3085112692,A Time-Aware Graph Neural Network for Session-Based Recommendation,10.1109/access.2020.3023685,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9996,0.0003999999999999
+W3087110877,Attention-Enhanced Graph Neural Networks for Session-Based Recommendation,10.3390/math8091607,2020-09-18,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9998,0.0001999999999999
+W3089126832,MinSR: Multi-level Interests Network for Session-Based Recommendation,10.1007/978-3-030-59416-9_41,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9956,0.0043999999999999
+W3091647811,Modeling Long-Term and Short-Term Interests with Parallel Attentions for Session-Based Recommendation,10.1007/978-3-030-59419-0_40,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,183.0,0.9822,0.0178
+W3093652648,Modelling Local and Global Dependencies for Next-Item Recommendations,10.1007/978-3-030-62008-0_20,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9933,0.0067
+W3093800735,Star Graph Neural Networks for Session-based Recommendation,10.1145/3340531.3412014,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,,0.9982,0.0018
+W3109753063,WGIN: A Session-Based Recommendation Model Considering the Repeated Link Effect,10.1109/access.2020.3041772,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.992,0.008
+W3120213386,Session-Based Recommendation with Graph Neural Networks for Repeat Consumption,10.1145/3436369.3436454,2020-10-30,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9801,0.0199
+W3131742374,HybridGNN-SR: Combining Unsupervised and Supervised Graph Learning for Session-based Recommendation,10.1109/icdmw51313.2020.00028,2020-11-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9988,0.0011999999999999
+W3131854098,DGTN: Dual-channel Graph Transition Network for Session-based Recommendation,10.1109/icdmw51313.2020.00041,2020-11-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9965,0.0034999999999999
+W3132387739,Cross-Session Aware Temporal Convolutional Network for Session-based Recommendation,10.1109/icdmw51313.2020.00039,2020-11-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9938,0.0061999999999999
+W3136905231,Session-Based Recommendation Model Based on Multiple Neural Networks Hybrid Extraction Feature,10.1109/bigdata50022.2020.9378381,2020-12-10,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,,0.9787,0.0212999999999999
+W3158994849,Comparing Recommendation Algorithms in Session-based E-commerce Sites,10.1109/icicas51530.2020.00085,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,,0.9846,0.0153999999999999
+W3178807794,Exploiting Cross-session Information for Session-based Recommendation with Graph Neural Networks,10.1145/3382764,2020-05-23,2020,Tfirst,2020,2020.0,2020.0,0.0,154.0,154.0,0.9985,0.0014999999999999

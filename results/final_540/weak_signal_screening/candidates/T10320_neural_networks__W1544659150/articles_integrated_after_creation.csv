@@ -1,0 +1,75 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1485433484,A reconfigurable architecture suitable for adaptive multi-resolution processing,10.1109/mwscas.2002.1186868,2003-10-01,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9723,0.0276999999999999
+W1900008598,A system for intrinsic evolution of linear and non-linear filters,10.1109/eh.1999.785440,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9748,0.0252
+W1924534393,A novel function-level EHW architecture within modern FPGAs,10.1109/cec.1999.782508,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9714,0.0285999999999999
+W1936218521,An evolvable hardware chip for prosthetic hand controller,10.1109/mn.1999.758862,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9958,0.0041999999999999
+W2145358696,An experiment on nonlinear synthesis using evolutionary techniques based only on CMOS transistors,10.1109/eh.2003.1217644,2003-11-04,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9802,0.0198
+W2153823497,Adaptive hardware evolution under unpredictable environmental changes,10.1109/apasic.1999.824111,2003-01-22,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9665,0.0334999999999999
+W2154663985,Easily testable image operators: the class of circuits where evolution beats engineers,10.1109/eh.2003.1217658,2003-11-04,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9923,0.0077
+W2163092738,Circuit morphologies and ontogenies,10.1109/eh.2002.1029891,2003-06-25,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9381,0.0618999999999999
+W2170762350,Getting most out of evolutionary approaches,10.1109/eh.2002.1029860,2003-06-25,2003,Tlate,2003,2002.0,2003.0,0.0,473.0,46.0,0.9327,0.0673
+W2099717035,Evolution of fault-tolerant and noise-robust digital designs,10.1049/ip-cdt:20040014,2004-01-01,2004,Tlate,2004,2002.0,2004.0,0.0,473.0,46.0,0.951,0.049
+W2127786295,"On the relative efficacies of *cGA variants for intrinsic evolvable hardware: population, mutation, and random immigrants",10.1109/eh.2004.1310834,2004-11-13,2004,Tlate,2004,2002.0,2004.0,0.0,473.0,46.0,0.9782,0.0218
+W2159970201,Synchronous sequential circuits design using evolutionary algorithms,10.1109/ccece.2004.1347629,2004-11-13,2004,Tlate,2004,2002.0,2004.0,0.0,473.0,46.0,0.9518,0.0482
+W53262758,An Evolvable Component for Image Pre-processing,10.1007/978-3-642-18609-7_7,2004-01-01,2004,Tlate,2004,2002.0,2004.0,0.0,473.0,46.0,0.9354,0.0645999999999999
+W1507792221,Reconfigurable Amplifier Circuits for Adaptive Sensor Systems Employing Bio - Inspiration,10.1109/ichis.2004.79,2005-03-31,2005,Tlate,2005,2002.0,2005.0,0.0,473.0,46.0,0.9024,0.0976
+W1520257368,An Evolvable Hardware System Under Varying Illumination Environment,10.1007/11539902_42,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,473.0,46.0,0.9701,0.0299
+W1557028225,How Do Evolved Digital Logic Circuits Generalise Successfully?,10.1007/11553090_37,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,473.0,46.0,0.98,0.02
+W1594120350,Evolvable Hardware System at Extreme Low Temperatures,10.1007/11549703_4,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,473.0,46.0,0.9758,0.0242
+W1881837745,An Evolvable Hardware System Under Uneven Environment,10.1007/11552451_42,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,473.0,46.0,0.9169,0.0830999999999999
+W2099449981,Digital image filter design using evolvable hardware,10.1109/icis.2005.56,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,473.0,46.0,0.9578,0.0422
+W2051591200,A Generator of Trapezoidal Association of Transistors (TAT): Improving Analog Circuits in a Pre-Diffused Transistor Array,10.5555/827245.827340,2000-09-18,2000,TOAlate,2000,2002.0,2006.0,6.0,473.0,46.0,0.9692,0.0308
+W2095940753,Evolutionary design and adaptation of digital filters within an embedded fault tolerant hardware platform,10.1109/eh.2001.937954,2002-11-13,2002,TODlate,2002,2002.0,2006.0,4.0,473.0,46.0,0.9837,0.0162999999999999
+W1489359727,Complete FPGA Implemented Evolvable Image Filters,10.1007/11925231_73,2006-01-01,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.9463,0.0536999999999999
+W1530475938,A GA hardware engine for post-fabrication clock-timing adjustment,10.1109/mwscas.2003.1562443,2006-01-05,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.9826,0.0173999999999999
+W2123562858,Synthesis of Analog Filters on a Continuous-Time FPAA Using a Genetic Algorithm,10.1109/fpl.2006.311283,2006-01-01,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.994,0.006
+W2126278702,The Optimization Speed of Eitist Evolutionary Algorithms in Off-Line EHW,10.1109/icmlc.2006.258612,2006-01-01,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.9768,0.0232
+W2133932552,A VHDL Core for Intrinsic Evolution of Discrete Time Filters with Signal Feedback,10.1109/eh.2005.6,2006-10-11,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.982,0.018
+W2138371171,Functional Level Implementation Of Evolvable Hardware Using Genetic Algorithms,10.1109/mixdes.2006.1706668,2006-10-24,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.9298,0.0702
+W2146489088,Integrating the Electronics of the Control-Loops of the JPL/Boeing Gyroscope Within an Evolvable Hardware Architecture,10.1109/fpl.2006.311330,2006-08-01,2006,Tlate,2006,2002.0,2006.0,0.0,473.0,46.0,0.9653,0.0346999999999999
+W2154322908,Soft-computing approach to the design of current mirror circuits,10.1109/icsmc.1995.538072,2002-11-19,2002,TODlate,2002,2002.0,2007.0,5.0,473.0,46.0,0.9795,0.0204999999999999
+W1495979722,Reducing the Area on a Chip Using a Bank of Evolved Filters,10.1007/978-3-540-74626-3_21,2007-08-25,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9963,0.0037
+W1532909137,Automatic Synthesis of Electronic Circuits using Genetic Algorithms,10.13053/cys-10-3-1143,2007-12-31,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9437,0.0563
+W1551825080,Adaptive and Evolvable Analog Electronics for Space Applications,10.1007/978-3-540-74626-3_36,2007-08-25,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9465,0.0534999999999999
+W2037807314,Multi-objective Evaluation Strategy for Evolvable Analog Circuit,10.1109/cis.workshops.2007.28,2007-12-15,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9504,0.0495999999999999
+W2108999708,Evolving D/A Circuits Based on Adaptive Mutation Evolutionary Mechanism of Single Chromosome,10.1109/icemi.2007.4351296,2007-08-01,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9508,0.0492
+W2124585264,Preliminary Research of Evolvable Sensor,10.1109/icnc.2007.572,2007-08-01,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9421,0.0578999999999999
+W4248663758,Multi-objective Evaluation Strategy for Evolvable Analog Circuit,10.1109/cisw.2007.4425470,2007-12-01,2007,Tlate,2007,2002.0,2007.0,0.0,473.0,46.0,0.9154,0.0846
+W1522811302,Adaptive and Evolvable Hardware and Systems: The State of the Art and the Prospectus for Future Development,10.1007/978-3-540-85567-5_39,2008-09-01,2008,Tlate,2008,1985.0,2008.0,0.0,34.0,46.0,0.9744,0.0255999999999999
+W1560225893,An Adaptive GP Strategy for Evolving Digital Circuits,10.1007/978-3-540-85567-5_47,2008-09-01,2008,Tlate,2008,1985.0,2008.0,0.0,34.0,46.0,0.9589,0.0411
+W2097182124,Preliminary Research of a Medical Sensor Design by Evolution,10.1109/fitme.2008.147,2008-11-01,2008,Tlate,2008,1985.0,2008.0,0.0,34.0,46.0,0.9377,0.0623
+W2146063457,The study of analog evolvable Chebyshev transconductance filters,10.1109/wcica.2008.4593654,2008-01-01,2008,Tlate,2008,1985.0,2008.0,0.0,34.0,46.0,0.9789,0.0211
+W2165002478,Design of a Medical Sensor's Key Circuits Based on Evolvable Hardware,10.1109/iita.2008.561,2008-12-01,2008,Tlate,2008,1985.0,2008.0,0.0,34.0,46.0,0.9223,0.0776999999999999
+W1569099646,Reconfigurable Computing and Parallelism for Implementing and Accelerating Evolutionary Algorithms,10.1007/3-540-32839-4_4,2006-01-01,2006,TODlate,2006,1985.0,2009.0,3.0,34.0,46.0,0.9811,0.0189
+W2013804533,A self-reconfiguring architecture supporting multiple objective functions in genetic algorithms,10.1109/fpl.2009.5272482,2009-08-01,2009,Tlate,2009,1985.0,2009.0,0.0,34.0,46.0,0.9866,0.0133999999999999
+W2027278315,Gracefully Degrading Circuit Controllers Based on Polytronics,10.1109/dsd.2010.92,2010-09-01,2010,Tlate,2010,1985.0,2010.0,0.0,34.0,46.0,0.9765,0.0234999999999999
+W2123734378,Genetic Algorithms and Artificial Neural Networks to Combinational Circuit Generation on Reconfigurable Hardware,10.1109/reconfig.2010.25,2010-12-01,2010,Tlate,2010,1985.0,2010.0,0.0,34.0,46.0,0.982,0.018
+W2134689033,A method for design of impulse bursts noise filters optimized for FPGA implementations,10.5555/1870926.1871345,2010-03-08,2010,Tlate,2010,1985.0,2010.0,0.0,34.0,46.0,0.9819,0.0181
+W2156047646,CHUA'S CIRCUIT TOPOLOGY EVOLUTION USING GENETIC ALGORITHM,10.1142/s0218127410025971,2010-03-01,2010,Tlate,2010,1985.0,2010.0,0.0,34.0,46.0,0.9856,0.0143999999999999
+W1565453426,Evolution of Electronic Circuits,10.1007/978-3-642-17310-3_5,2011-01-01,2011,Tlate,2011,1985.0,2011.0,0.0,34.0,46.0,0.9874,0.0125999999999999
+W2063839111,Bio-inspired FPGA architecture for self-calibration of an image compression core based on wavelet transforms in embedded systems,10.1117/12.887123,2011-05-04,2011,Tlate,2011,1985.0,2011.0,0.0,34.0,46.0,0.9919,0.0080999999999999
+W2114485956,Design of sequential logic circuits based on Evolvable Hardware,10.1109/icemi.2011.6037897,2011-08-01,2011,Tlate,2011,1985.0,2011.0,0.0,34.0,46.0,0.9301,0.0698999999999999
+W1981973707,The Study on Evolvable Electrical Circuit Design Based on FPGA,10.4028/www.scientific.net/amr.433-440.5494,2012-01-03,2012,Tlate,2012,1985.0,2012.0,0.0,34.0,46.0,0.9396,0.0604
+W1982110263,Multiple Evolvable Hardware Image Filters by Analyzing Noise Types with Fuzzy Relations,10.1109/ibica.2012.10,2012-09-01,2012,Tlate,2012,1985.0,2012.0,0.0,34.0,46.0,0.9581,0.0419
+W1986405931,Evolvable Hardware Image Filters with Discriminations of Noise Patterns,10.1109/icgec.2012.89,2012-08-01,2012,Tlate,2012,1985.0,2012.0,0.0,34.0,46.0,0.9889,0.0110999999999999
+W2142536559,Digital Circuit Network Evolution Based on the Virtual Reconfigurable Platform,10.1109/cicn.2012.99,2012-11-01,2012,Tlate,2012,1985.0,2012.0,0.0,34.0,46.0,0.9778,0.0221999999999999
+W2553555749,The Design of Evolvable Hardware Image Filters Using Fuzzy Sets,10.1109/taai.2012.14,2012-11-01,2012,Tlate,2012,1985.0,2012.0,0.0,34.0,46.0,0.9828,0.0171999999999999
+W3148157028,Towards new applications of multi-function logic: Image multi-filtering,10.1109/date.2012.6176608,2012-03-01,2012,Tlate,2012,1985.0,2012.0,0.0,34.0,46.0,0.9445,0.0554999999999999
+W1978987496,Evolving Fault Tolerant System Based on FPGA,10.4028/www.scientific.net/amm.341-342.819,2013-07-31,2013,Tlate,2013,1985.0,2013.0,0.0,34.0,46.0,0.9761,0.0239
+W2068867693,Self-Reconfigurable Evolvable Hardware System for Adaptive Image Processing,10.1109/tc.2013.78,2013-08-01,2013,Tlate,2013,1985.0,2013.0,0.0,34.0,46.0,0.9758,0.0242
+W2544592512,Survey on evolvable hardware and embryonic hardware,10.1109/icemi.2013.6743207,2013-08-01,2013,Tlate,2013,1985.0,2013.0,0.0,34.0,46.0,0.9491,0.0508999999999999
+W2018712353,Evolvable hardware using cluster growth along with evolution strategy,10.1109/iadcc.2014.6779426,2014-02-01,2014,Tlate,2014,1985.0,2014.0,0.0,34.0,46.0,0.954,0.046
+W2046382803,Crossbar network for automatic analog circuit synthesis,10.1109/sami.2014.6822419,2014-01-01,2014,Tlate,2014,1985.0,2014.0,0.0,34.0,46.0,0.9769,0.0231
+W2247988781,An evolutionary design model for reducing the ripple of analog filter,10.1109/icnc.2015.7378146,2015-08-01,2015,Tlate,2015,2010.0,2015.0,0.0,943.0,46.0,0.9416,0.0584
+W2376874354,Evolutionary Approximation of Edge Detection Circuits,10.1007/978-3-319-30668-1_2,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,943.0,46.0,0.9767,0.0232999999999999
+W2512451873,Three learning methods for reasoning-based synthesis of novel analog circuits,10.1109/iscas.2016.7539078,2016-05-01,2016,Tlate,2016,2010.0,2016.0,0.0,943.0,46.0,0.9932,0.0068
+W2621678928,Design and Simulation of Evolvable Hardware for Image Processing,10.1109/icmete.2016.53,2016-09-01,2016,Tlate,2016,2010.0,2016.0,0.0,943.0,46.0,0.9867,0.0132999999999999
+W2924229200,Literature Review of Evolutionary Hardware Application Based on Nios II and Neural Network,10.1088/1742-6596/1176/3/032013,2019-03-01,2019,Tlate,2019,2010.0,2019.0,0.0,943.0,46.0,0.967,0.033
+W3000097698,Hardware evolution of AES algorithm on FPGA,10.1109/i-pact44901.2019.8960105,2019-03-01,2019,Tlate,2019,2010.0,2019.0,0.0,943.0,46.0,0.9865,0.0134999999999999
+W3011708947,Performance analysis of intrinsic embedded evolvable hardware using memetic and genetic algorithms,10.1504/ijbic.2020.10027531,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,943.0,46.0,0.9194,0.0806
+W3039676922,Development of Combinational Circuits by Encoding on the Basis of Developmental Biology,10.1155/2020/7696398,2020-07-01,2020,Tlate,2020,2010.0,2020.0,0.0,943.0,46.0,0.9071,0.0928999999999999
+W3110526604,Evolvable Image Filter based on Rotation Invariant Pixel Correlations,10.1088/1742-6596/1651/1/012150,2020-11-01,2020,Tlate,2020,2010.0,2020.0,0.0,943.0,46.0,0.9825,0.0174999999999999
+W4243153632,Performance analysis of intrinsic embedded evolvable hardware using memetic and genetic algorithms,10.1504/ijbic.2020.105850,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,943.0,46.0,0.9194,0.0806
+W4206947857,Evolution of Approximate Functions for Image Thresholding,10.1109/ssci50451.2021.9659876,2021-12-05,2021,Tlate,2021,1987.0,2021.0,0.0,46.0,46.0,0.9793,0.0207
+W4312336571,Novel applications of FPAAs in hybrid feedback circuits,10.1109/ines56734.2022.9922624,2022-08-12,2022,Tlate,2022,1987.0,2022.0,0.0,46.0,46.0,0.9133,0.0867
+W4392173208,Genetic Algorithms: The Powerful Driver of the Functional Verification Process,10.1007/978-3-031-54327-2_39,2024-01-01,2024,Tlate,2024,1987.0,2024.0,0.0,46.0,46.0,0.9811,0.0189

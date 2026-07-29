@@ -1,0 +1,541 @@
+topic_slug,topic_label,model_slug,umap_dim,alignment_threshold,hdbscan_min_cluster_size,run_output_dir,is_best_config,n_integrated_outlier_delays,delay_p50,delay_p75,delay_p90,delay_p95,delay_max,summary_theta_integrat_p90,config_id
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,2,0.5,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d2_align0p5_mcs5,True,29171,2.0,5.0,9.0,13.0,41.0,9.0,520
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,2,0.5,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d2_align0p5_mcs10,False,27237,3.0,6.0,10.0,14.0,39.0,10.0,521
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,2,0.7,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d2_align0p7_mcs5,False,29171,2.0,5.0,9.0,13.0,41.0,9.0,522
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,2,0.7,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d2_align0p7_mcs10,False,27237,3.0,6.0,10.0,14.0,39.0,10.0,523
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,5,0.5,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs5,False,22755,3.0,5.0,10.0,13.0,40.0,10.0,524
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,5,0.5,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10,False,21393,3.0,6.0,10.0,14.0,40.0,10.0,525
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,5,0.7,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p7_mcs5,False,22755,3.0,5.0,10.0,13.0,40.0,10.0,526
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,5,0.7,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p7_mcs10,False,21393,3.0,6.0,10.0,14.0,40.0,10.0,527
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,10,0.5,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs5,False,22557,2.0,5.0,9.0,13.0,40.0,9.0,528
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,10,0.5,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10,False,21892,3.0,6.0,10.0,14.0,41.0,10.0,529
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,10,0.7,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p7_mcs5,False,22557,2.0,5.0,9.0,13.0,40.0,9.0,530
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,10,0.7,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p7_mcs10,False,21892,3.0,6.0,10.0,14.0,41.0,10.0,531
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,20,0.5,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs5,False,22596,3.0,5.0,10.0,13.0,43.0,10.0,532
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,20,0.5,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10,False,22117,3.0,6.0,10.0,13.0,41.0,10.0,533
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,20,0.7,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p7_mcs5,False,22596,3.0,5.0,10.0,13.0,43.0,10.0,534
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,20,0.7,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p7_mcs10,False,22117,3.0,6.0,10.0,13.0,41.0,10.0,535
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,30,0.5,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p5_mcs5,False,21767,3.0,5.0,10.0,13.0,43.0,10.0,536
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,30,0.5,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p5_mcs10,False,22406,3.0,6.0,10.0,14.0,40.0,10.0,537
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,30,0.7,5,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p7_mcs5,False,21767,3.0,5.0,10.0,13.0,43.0,10.0,538
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,30,0.7,10,outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p7_mcs10,False,22406,3.0,6.0,10.0,14.0,40.0,10.0,539
+T10211_drug_discovery,Drug Discovery,bge_m3,2,0.5,5,outputs/runs/T10211_drug_discovery/bge_m3/d2_align0p5_mcs5,False,28692,2.0,5.0,9.0,12.0,42.0,9.0,460
+T10211_drug_discovery,Drug Discovery,bge_m3,2,0.5,10,outputs/runs/T10211_drug_discovery/bge_m3/d2_align0p5_mcs10,False,24260,3.0,5.0,10.0,14.0,42.0,10.0,461
+T10211_drug_discovery,Drug Discovery,bge_m3,2,0.7,5,outputs/runs/T10211_drug_discovery/bge_m3/d2_align0p7_mcs5,False,28692,2.0,5.0,9.0,12.0,42.0,9.0,462
+T10211_drug_discovery,Drug Discovery,bge_m3,2,0.7,10,outputs/runs/T10211_drug_discovery/bge_m3/d2_align0p7_mcs10,False,24260,3.0,5.0,10.0,14.0,42.0,10.0,463
+T10211_drug_discovery,Drug Discovery,bge_m3,5,0.5,5,outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p5_mcs5,False,21097,2.0,5.0,10.0,13.0,40.0,10.0,464
+T10211_drug_discovery,Drug Discovery,bge_m3,5,0.5,10,outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p5_mcs10,False,20719,3.0,6.0,10.0,14.0,41.0,10.0,465
+T10211_drug_discovery,Drug Discovery,bge_m3,5,0.7,5,outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p7_mcs5,False,21097,2.0,5.0,10.0,13.0,40.0,10.0,466
+T10211_drug_discovery,Drug Discovery,bge_m3,5,0.7,10,outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p7_mcs10,False,20719,3.0,6.0,10.0,14.0,41.0,10.0,467
+T10211_drug_discovery,Drug Discovery,bge_m3,10,0.5,5,outputs/runs/T10211_drug_discovery/bge_m3/d10_align0p5_mcs5,False,21629,2.0,5.0,10.0,13.0,43.0,10.0,468
+T10211_drug_discovery,Drug Discovery,bge_m3,10,0.5,10,outputs/runs/T10211_drug_discovery/bge_m3/d10_align0p5_mcs10,False,20607,3.0,6.0,11.0,15.0,40.0,11.0,469
+T10211_drug_discovery,Drug Discovery,bge_m3,10,0.7,5,outputs/runs/T10211_drug_discovery/bge_m3/d10_align0p7_mcs5,False,21629,2.0,5.0,10.0,13.0,43.0,10.0,470
+T10211_drug_discovery,Drug Discovery,bge_m3,10,0.7,10,outputs/runs/T10211_drug_discovery/bge_m3/d10_align0p7_mcs10,False,20607,3.0,6.0,11.0,15.0,40.0,11.0,471
+T10211_drug_discovery,Drug Discovery,bge_m3,20,0.5,5,outputs/runs/T10211_drug_discovery/bge_m3/d20_align0p5_mcs5,False,19899,2.0,5.0,9.0,13.0,43.0,9.0,472
+T10211_drug_discovery,Drug Discovery,bge_m3,20,0.5,10,outputs/runs/T10211_drug_discovery/bge_m3/d20_align0p5_mcs10,False,21125,3.0,6.0,10.0,13.0,38.0,10.0,473
+T10211_drug_discovery,Drug Discovery,bge_m3,20,0.7,5,outputs/runs/T10211_drug_discovery/bge_m3/d20_align0p7_mcs5,False,19899,2.0,5.0,9.0,13.0,43.0,9.0,474
+T10211_drug_discovery,Drug Discovery,bge_m3,20,0.7,10,outputs/runs/T10211_drug_discovery/bge_m3/d20_align0p7_mcs10,False,21125,3.0,6.0,10.0,13.0,38.0,10.0,475
+T10211_drug_discovery,Drug Discovery,bge_m3,30,0.5,5,outputs/runs/T10211_drug_discovery/bge_m3/d30_align0p5_mcs5,False,20760,2.0,5.0,9.0,13.0,39.0,9.0,476
+T10211_drug_discovery,Drug Discovery,bge_m3,30,0.5,10,outputs/runs/T10211_drug_discovery/bge_m3/d30_align0p5_mcs10,False,19179,3.0,6.0,10.0,14.0,41.0,10.0,477
+T10211_drug_discovery,Drug Discovery,bge_m3,30,0.7,5,outputs/runs/T10211_drug_discovery/bge_m3/d30_align0p7_mcs5,False,20760,2.0,5.0,9.0,13.0,39.0,9.0,478
+T10211_drug_discovery,Drug Discovery,bge_m3,30,0.7,10,outputs/runs/T10211_drug_discovery/bge_m3/d30_align0p7_mcs10,False,19179,3.0,6.0,10.0,14.0,41.0,10.0,479
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,2,0.5,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d2_align0p5_mcs5,False,28841,2.0,5.0,9.0,13.0,42.0,9.0,500
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,2,0.5,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d2_align0p5_mcs10,False,26710,2.0,5.0,10.0,14.0,43.0,10.0,501
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,2,0.7,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d2_align0p7_mcs5,False,28841,2.0,5.0,9.0,13.0,42.0,9.0,502
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,2,0.7,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d2_align0p7_mcs10,False,26710,2.0,5.0,10.0,14.0,43.0,10.0,503
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,5,0.5,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d5_align0p5_mcs5,False,22905,3.0,5.0,10.0,13.0,41.0,10.0,504
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,5,0.5,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d5_align0p5_mcs10,False,21037,3.0,6.0,10.0,14.0,41.0,10.0,505
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,5,0.7,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d5_align0p7_mcs5,False,22905,3.0,5.0,10.0,13.0,41.0,10.0,506
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,5,0.7,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d5_align0p7_mcs10,False,21037,3.0,6.0,10.0,14.0,41.0,10.0,507
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,10,0.5,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d10_align0p5_mcs5,False,22782,3.0,5.0,10.0,13.0,41.0,10.0,508
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,10,0.5,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d10_align0p5_mcs10,False,21179,3.0,6.0,10.0,14.0,41.0,10.0,509
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,10,0.7,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d10_align0p7_mcs5,False,22782,3.0,5.0,10.0,13.0,41.0,10.0,510
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,10,0.7,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d10_align0p7_mcs10,False,21179,3.0,6.0,10.0,14.0,41.0,10.0,511
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,20,0.5,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d20_align0p5_mcs5,False,22287,3.0,5.0,10.0,13.0,41.0,10.0,512
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,20,0.5,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d20_align0p5_mcs10,False,22321,3.0,6.0,10.0,13.0,41.0,10.0,513
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,20,0.7,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d20_align0p7_mcs5,False,22287,3.0,5.0,10.0,13.0,41.0,10.0,514
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,20,0.7,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d20_align0p7_mcs10,False,22321,3.0,6.0,10.0,13.0,41.0,10.0,515
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,30,0.5,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d30_align0p5_mcs5,False,22313,3.0,5.0,9.0,13.0,42.0,9.0,516
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,30,0.5,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d30_align0p5_mcs10,False,24722,3.0,5.0,10.0,13.0,41.0,10.0,517
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,30,0.7,5,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d30_align0p7_mcs5,False,22313,3.0,5.0,9.0,13.0,42.0,9.0,518
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,30,0.7,10,outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d30_align0p7_mcs10,False,24722,3.0,5.0,10.0,13.0,41.0,10.0,519
+T10211_drug_discovery,Drug Discovery,labse,2,0.5,5,outputs/runs/T10211_drug_discovery/labse/d2_align0p5_mcs5,True,35971,3.0,6.0,11.0,14.0,43.0,11.0,400
+T10211_drug_discovery,Drug Discovery,labse,2,0.5,10,outputs/runs/T10211_drug_discovery/labse/d2_align0p5_mcs10,False,33300,2.0,5.0,9.0,11.0,28.0,9.0,401
+T10211_drug_discovery,Drug Discovery,labse,2,0.7,5,outputs/runs/T10211_drug_discovery/labse/d2_align0p7_mcs5,True,35971,3.0,6.0,11.0,14.0,43.0,11.0,402
+T10211_drug_discovery,Drug Discovery,labse,2,0.7,10,outputs/runs/T10211_drug_discovery/labse/d2_align0p7_mcs10,False,33300,2.0,5.0,9.0,11.0,28.0,9.0,403
+T10211_drug_discovery,Drug Discovery,labse,5,0.5,5,outputs/runs/T10211_drug_discovery/labse/d5_align0p5_mcs5,False,23913,3.0,6.0,11.0,15.0,43.0,11.0,404
+T10211_drug_discovery,Drug Discovery,labse,5,0.5,10,outputs/runs/T10211_drug_discovery/labse/d5_align0p5_mcs10,False,20505,3.0,6.0,11.0,15.0,41.0,11.0,405
+T10211_drug_discovery,Drug Discovery,labse,5,0.7,5,outputs/runs/T10211_drug_discovery/labse/d5_align0p7_mcs5,False,23913,3.0,6.0,11.0,15.0,43.0,11.0,406
+T10211_drug_discovery,Drug Discovery,labse,5,0.7,10,outputs/runs/T10211_drug_discovery/labse/d5_align0p7_mcs10,False,20505,3.0,6.0,11.0,15.0,41.0,11.0,407
+T10211_drug_discovery,Drug Discovery,labse,10,0.5,5,outputs/runs/T10211_drug_discovery/labse/d10_align0p5_mcs5,False,23161,3.0,6.0,11.0,16.0,43.0,11.0,408
+T10211_drug_discovery,Drug Discovery,labse,10,0.5,10,outputs/runs/T10211_drug_discovery/labse/d10_align0p5_mcs10,False,19718,3.0,6.0,10.0,13.0,34.0,10.0,409
+T10211_drug_discovery,Drug Discovery,labse,10,0.7,5,outputs/runs/T10211_drug_discovery/labse/d10_align0p7_mcs5,False,23161,3.0,6.0,11.0,16.0,43.0,11.0,410
+T10211_drug_discovery,Drug Discovery,labse,10,0.7,10,outputs/runs/T10211_drug_discovery/labse/d10_align0p7_mcs10,False,19718,3.0,6.0,10.0,13.0,34.0,10.0,411
+T10211_drug_discovery,Drug Discovery,labse,20,0.5,5,outputs/runs/T10211_drug_discovery/labse/d20_align0p5_mcs5,False,22611,3.0,6.0,11.0,15.0,43.0,11.0,412
+T10211_drug_discovery,Drug Discovery,labse,20,0.5,10,outputs/runs/T10211_drug_discovery/labse/d20_align0p5_mcs10,False,19364,3.0,6.0,10.0,13.0,33.0,10.0,413
+T10211_drug_discovery,Drug Discovery,labse,20,0.7,5,outputs/runs/T10211_drug_discovery/labse/d20_align0p7_mcs5,False,22611,3.0,6.0,11.0,15.0,43.0,11.0,414
+T10211_drug_discovery,Drug Discovery,labse,20,0.7,10,outputs/runs/T10211_drug_discovery/labse/d20_align0p7_mcs10,False,19364,3.0,6.0,10.0,13.0,33.0,10.0,415
+T10211_drug_discovery,Drug Discovery,labse,30,0.5,5,outputs/runs/T10211_drug_discovery/labse/d30_align0p5_mcs5,False,22971,3.0,6.0,11.0,15.0,43.0,11.0,416
+T10211_drug_discovery,Drug Discovery,labse,30,0.5,10,outputs/runs/T10211_drug_discovery/labse/d30_align0p5_mcs10,False,21109,3.0,6.0,11.0,14.0,40.0,11.0,417
+T10211_drug_discovery,Drug Discovery,labse,30,0.7,5,outputs/runs/T10211_drug_discovery/labse/d30_align0p7_mcs5,False,22971,3.0,6.0,11.0,15.0,43.0,11.0,418
+T10211_drug_discovery,Drug Discovery,labse,30,0.7,10,outputs/runs/T10211_drug_discovery/labse/d30_align0p7_mcs10,False,21109,3.0,6.0,11.0,14.0,40.0,11.0,419
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,2,0.5,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d2_align0p5_mcs5,True,29255,2.0,5.0,10.0,13.0,36.0,10.0,420
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,2,0.5,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d2_align0p5_mcs10,False,26850,2.0,5.0,10.0,13.0,41.0,10.0,421
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,2,0.7,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d2_align0p7_mcs5,True,29255,2.0,5.0,10.0,13.0,36.0,10.0,422
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,2,0.7,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d2_align0p7_mcs10,False,26850,2.0,5.0,10.0,13.0,41.0,10.0,423
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,5,0.5,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d5_align0p5_mcs5,False,22200,3.0,5.0,10.0,14.0,38.0,10.0,424
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,5,0.5,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d5_align0p5_mcs10,False,20633,3.0,6.0,11.0,14.0,42.0,11.0,425
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,5,0.7,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d5_align0p7_mcs5,False,22200,3.0,5.0,10.0,14.0,38.0,10.0,426
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,5,0.7,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d5_align0p7_mcs10,False,20633,3.0,6.0,11.0,14.0,42.0,11.0,427
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,10,0.5,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d10_align0p5_mcs5,False,22651,2.0,5.0,10.0,13.0,40.0,10.0,428
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,10,0.5,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d10_align0p5_mcs10,False,20992,3.0,6.0,10.0,14.0,41.0,10.0,429
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,10,0.7,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d10_align0p7_mcs5,False,22651,2.0,5.0,10.0,13.0,40.0,10.0,430
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,10,0.7,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d10_align0p7_mcs10,False,20992,3.0,6.0,10.0,14.0,41.0,10.0,431
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,20,0.5,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d20_align0p5_mcs5,False,21595,3.0,5.0,9.0,13.0,41.0,9.0,432
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,20,0.5,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d20_align0p5_mcs10,False,22394,3.0,6.0,11.0,15.0,42.0,11.0,433
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,20,0.7,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d20_align0p7_mcs5,False,21595,3.0,5.0,9.0,13.0,41.0,9.0,434
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,20,0.7,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d20_align0p7_mcs10,False,22394,3.0,6.0,11.0,15.0,42.0,11.0,435
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,30,0.5,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d30_align0p5_mcs5,False,23048,3.0,6.0,11.0,15.0,38.0,11.0,436
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,30,0.5,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d30_align0p5_mcs10,False,22035,3.0,6.0,10.0,14.0,40.0,10.0,437
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,30,0.7,5,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d30_align0p7_mcs5,False,23048,3.0,6.0,11.0,15.0,38.0,11.0,438
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,30,0.7,10,outputs/runs/T10211_drug_discovery/multilingual_e5_large/d30_align0p7_mcs10,False,22035,3.0,6.0,10.0,14.0,40.0,10.0,439
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,2,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs5,False,28747,3.0,5.0,10.0,14.0,42.0,10.0,360
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,2,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs10,False,27252,3.0,6.0,10.0,14.0,44.0,10.0,361
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,2,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d2_align0p7_mcs5,False,28747,3.0,5.0,10.0,14.0,42.0,10.0,362
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,2,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d2_align0p7_mcs10,False,27252,3.0,6.0,10.0,14.0,44.0,10.0,363
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,5,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d5_align0p5_mcs5,False,21530,3.0,5.0,10.0,14.0,42.0,10.0,364
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,5,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d5_align0p5_mcs10,False,19047,3.0,6.0,11.0,15.0,41.0,11.0,365
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,5,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d5_align0p7_mcs5,False,21530,3.0,5.0,10.0,14.0,42.0,10.0,366
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,5,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d5_align0p7_mcs10,False,19047,3.0,6.0,11.0,15.0,41.0,11.0,367
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,10,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d10_align0p5_mcs5,False,21268,3.0,5.0,10.0,14.0,42.0,10.0,368
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,10,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d10_align0p5_mcs10,False,20164,3.0,6.0,10.700000000000728,14.0,44.0,10.700000000000728,369
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,10,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d10_align0p7_mcs5,False,21268,3.0,5.0,10.0,14.0,42.0,10.0,370
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,10,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d10_align0p7_mcs10,False,20164,3.0,6.0,10.700000000000728,14.0,44.0,10.700000000000728,371
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,20,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d20_align0p5_mcs5,False,22214,3.0,5.0,10.0,14.0,40.0,10.0,372
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,20,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d20_align0p5_mcs10,False,19679,3.0,6.0,11.0,15.0,43.0,11.0,373
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,20,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d20_align0p7_mcs5,False,22214,3.0,5.0,10.0,14.0,40.0,10.0,374
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,20,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d20_align0p7_mcs10,False,19679,3.0,6.0,11.0,15.0,43.0,11.0,375
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,30,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d30_align0p5_mcs5,False,20246,2.0,5.0,10.0,14.0,42.0,10.0,376
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,30,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d30_align0p5_mcs10,False,20091,3.0,6.0,11.0,15.0,42.0,11.0,377
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,30,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d30_align0p7_mcs5,False,20246,2.0,5.0,10.0,14.0,42.0,10.0,378
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,30,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_minilm_l12_v2/d30_align0p7_mcs10,False,20091,3.0,6.0,11.0,15.0,42.0,11.0,379
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,2,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d2_align0p5_mcs5,False,27664,3.0,6.0,10.0,14.0,41.0,10.0,380
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,2,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d2_align0p5_mcs10,False,26667,3.0,6.0,11.0,15.0,41.0,11.0,381
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,2,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d2_align0p7_mcs5,False,27664,3.0,6.0,10.0,14.0,41.0,10.0,382
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,2,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d2_align0p7_mcs10,False,26667,3.0,6.0,11.0,15.0,41.0,11.0,383
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,5,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d5_align0p5_mcs5,False,19817,3.0,6.0,11.0,15.0,40.0,11.0,384
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,5,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d5_align0p5_mcs10,False,18277,3.0,6.0,11.0,15.0,43.0,11.0,385
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,5,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d5_align0p7_mcs5,False,19817,3.0,6.0,11.0,15.0,40.0,11.0,386
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,5,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d5_align0p7_mcs10,False,18277,3.0,6.0,11.0,15.0,43.0,11.0,387
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,10,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d10_align0p5_mcs5,False,20387,3.0,6.0,11.0,15.0,44.0,11.0,388
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,10,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d10_align0p5_mcs10,False,18631,3.0,6.0,11.0,16.0,43.0,11.0,389
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,10,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d10_align0p7_mcs5,False,20387,3.0,6.0,11.0,15.0,44.0,11.0,390
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,10,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d10_align0p7_mcs10,False,18631,3.0,6.0,11.0,16.0,43.0,11.0,391
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,20,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d20_align0p5_mcs5,False,20237,3.0,6.0,11.0,15.0,40.0,11.0,392
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,20,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d20_align0p5_mcs10,False,19102,3.0,6.0,11.0,15.0,43.0,11.0,393
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,20,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d20_align0p7_mcs5,False,20237,3.0,6.0,11.0,15.0,40.0,11.0,394
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,20,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d20_align0p7_mcs10,False,19102,3.0,6.0,11.0,15.0,43.0,11.0,395
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,30,0.5,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d30_align0p5_mcs5,False,20205,3.0,6.0,11.0,14.0,42.0,11.0,396
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,30,0.5,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d30_align0p5_mcs10,False,17855,3.0,6.0,11.0,15.0,43.0,11.0,397
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,30,0.7,5,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d30_align0p7_mcs5,False,20205,3.0,6.0,11.0,14.0,42.0,11.0,398
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,30,0.7,10,outputs/runs/T10211_drug_discovery/paraphrase_multilingual_mpnet_base_v2/d30_align0p7_mcs10,False,17855,3.0,6.0,11.0,15.0,43.0,11.0,399
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,2,0.5,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d2_align0p5_mcs5,False,27148,2.0,5.0,10.0,13.0,41.0,10.0,480
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,2,0.5,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d2_align0p5_mcs10,False,25414,3.0,5.0,10.0,14.0,40.0,10.0,481
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,2,0.7,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d2_align0p7_mcs5,False,27148,2.0,5.0,10.0,13.0,41.0,10.0,482
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,2,0.7,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d2_align0p7_mcs10,False,25414,3.0,5.0,10.0,14.0,40.0,10.0,483
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,5,0.5,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d5_align0p5_mcs5,False,22326,3.0,6.0,10.0,13.0,42.0,10.0,484
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,5,0.5,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d5_align0p5_mcs10,False,22613,3.0,6.0,11.0,14.0,40.0,11.0,485
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,5,0.7,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d5_align0p7_mcs5,False,22326,3.0,6.0,10.0,13.0,42.0,10.0,486
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,5,0.7,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d5_align0p7_mcs10,False,22613,3.0,6.0,11.0,14.0,40.0,11.0,487
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,10,0.5,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d10_align0p5_mcs5,False,21744,3.0,5.0,10.0,13.0,42.0,10.0,488
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,10,0.5,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d10_align0p5_mcs10,False,21852,3.0,6.0,11.0,14.0,39.0,11.0,489
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,10,0.7,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d10_align0p7_mcs5,False,21744,3.0,5.0,10.0,13.0,42.0,10.0,490
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,10,0.7,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d10_align0p7_mcs10,False,21852,3.0,6.0,11.0,14.0,39.0,11.0,491
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,20,0.5,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d20_align0p5_mcs5,False,22103,3.0,5.0,10.0,13.0,42.0,10.0,492
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,20,0.5,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d20_align0p5_mcs10,False,23053,3.0,6.0,10.0,14.0,43.0,10.0,493
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,20,0.7,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d20_align0p7_mcs5,False,22103,3.0,5.0,10.0,13.0,42.0,10.0,494
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,20,0.7,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d20_align0p7_mcs10,False,23053,3.0,6.0,10.0,14.0,43.0,10.0,495
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,30,0.5,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d30_align0p5_mcs5,False,21929,3.0,6.0,10.0,14.0,42.0,10.0,496
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,30,0.5,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d30_align0p5_mcs10,False,22487,3.0,6.0,10.0,14.0,39.0,10.0,497
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,30,0.7,5,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d30_align0p7_mcs5,False,21929,3.0,6.0,10.0,14.0,42.0,10.0,498
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,30,0.7,10,outputs/runs/T10211_drug_discovery/qwen3_embedding_0_6b/d30_align0p7_mcs10,False,22487,3.0,6.0,10.0,14.0,39.0,10.0,499
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,2,0.5,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d2_align0p5_mcs5,False,29484,2.0,5.0,9.0,13.0,40.0,9.0,440
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,2,0.5,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d2_align0p5_mcs10,False,27829,3.0,5.0,10.0,14.0,43.0,10.0,441
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,2,0.7,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d2_align0p7_mcs5,False,29484,2.0,5.0,9.0,13.0,40.0,9.0,442
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,2,0.7,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d2_align0p7_mcs10,False,27829,3.0,5.0,10.0,14.0,43.0,10.0,443
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,5,0.5,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d5_align0p5_mcs5,False,22462,3.0,5.0,10.0,13.0,41.0,10.0,444
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,5,0.5,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d5_align0p5_mcs10,False,22573,3.0,6.0,11.0,14.0,40.0,11.0,445
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,5,0.7,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d5_align0p7_mcs5,False,22462,3.0,5.0,10.0,13.0,41.0,10.0,446
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,5,0.7,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d5_align0p7_mcs10,False,22573,3.0,6.0,11.0,14.0,40.0,11.0,447
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,10,0.5,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d10_align0p5_mcs5,False,21687,3.0,5.0,10.0,14.0,44.0,10.0,448
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,10,0.5,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d10_align0p5_mcs10,False,21951,3.0,6.0,11.0,14.0,42.0,11.0,449
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,10,0.7,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d10_align0p7_mcs5,False,21687,3.0,5.0,10.0,14.0,44.0,10.0,450
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,10,0.7,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d10_align0p7_mcs10,False,21951,3.0,6.0,11.0,14.0,42.0,11.0,451
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,20,0.5,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d20_align0p5_mcs5,False,23382,3.0,6.0,10.0,13.0,40.0,10.0,452
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,20,0.5,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d20_align0p5_mcs10,False,21605,3.0,6.0,10.0,14.0,40.0,10.0,453
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,20,0.7,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d20_align0p7_mcs5,False,23382,3.0,6.0,10.0,13.0,40.0,10.0,454
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,20,0.7,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d20_align0p7_mcs10,False,21605,3.0,6.0,10.0,14.0,40.0,10.0,455
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,30,0.5,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d30_align0p5_mcs5,False,22297,3.0,5.0,10.0,13.0,40.0,10.0,456
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,30,0.5,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d30_align0p5_mcs10,False,21730,3.0,6.0,11.0,14.0,42.0,11.0,457
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,30,0.7,5,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d30_align0p7_mcs5,False,22297,3.0,5.0,10.0,13.0,40.0,10.0,458
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,30,0.7,10,outputs/runs/T10211_drug_discovery/snowflake_arctic_embed_l_v2/d30_align0p7_mcs10,False,21730,3.0,6.0,11.0,14.0,42.0,11.0,459
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,2,0.5,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p5_mcs5,False,32665,3.0,7.0,12.0,15.0,42.0,12.0,160
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,2,0.5,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p5_mcs10,False,28365,3.0,7.0,12.0,15.0,40.0,12.0,161
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,2,0.7,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p7_mcs5,False,32665,3.0,7.0,12.0,15.0,42.0,12.0,162
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,2,0.7,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p7_mcs10,False,28365,3.0,7.0,12.0,15.0,40.0,12.0,163
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,5,0.5,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs5,False,25436,3.0,6.0,11.0,15.0,40.0,11.0,164
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,5,0.5,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10,False,23686,3.0,7.0,12.0,15.0,44.0,12.0,165
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,5,0.7,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p7_mcs5,False,25436,3.0,6.0,11.0,15.0,40.0,11.0,166
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,5,0.7,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p7_mcs10,False,23686,3.0,7.0,12.0,15.0,44.0,12.0,167
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,10,0.5,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p5_mcs5,False,25670,3.0,7.0,12.0,16.0,43.0,12.0,168
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,10,0.5,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p5_mcs10,False,24144,3.0,6.0,11.0,14.0,41.0,11.0,169
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,10,0.7,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p7_mcs5,False,25670,3.0,7.0,12.0,16.0,43.0,12.0,170
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,10,0.7,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p7_mcs10,False,24144,3.0,6.0,11.0,14.0,41.0,11.0,171
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,20,0.5,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p5_mcs5,False,24403,3.0,6.0,12.0,15.0,41.0,12.0,172
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,20,0.5,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p5_mcs10,False,24065,3.0,6.0,11.0,15.0,42.0,11.0,173
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,20,0.7,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p7_mcs5,False,24403,3.0,6.0,12.0,15.0,41.0,12.0,174
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,20,0.7,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p7_mcs10,False,24065,3.0,6.0,11.0,15.0,42.0,11.0,175
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,30,0.5,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs5,False,24461,3.0,7.0,12.0,15.0,42.0,12.0,176
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,30,0.5,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10,False,23971,3.0,7.0,12.0,15.0,43.0,12.0,177
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,30,0.7,5,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p7_mcs5,False,24461,3.0,7.0,12.0,15.0,42.0,12.0,178
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,30,0.7,10,outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p7_mcs10,False,23971,3.0,7.0,12.0,15.0,43.0,12.0,179
+T10320_neural_networks,Neural Networks,bge_m3,2,0.5,5,outputs/runs/T10320_neural_networks/bge_m3/d2_align0p5_mcs5,False,36283,3.0,7.0,12.0,16.0,41.0,12.0,100
+T10320_neural_networks,Neural Networks,bge_m3,2,0.5,10,outputs/runs/T10320_neural_networks/bge_m3/d2_align0p5_mcs10,False,31797,3.0,7.0,12.0,16.0,41.0,12.0,101
+T10320_neural_networks,Neural Networks,bge_m3,2,0.7,5,outputs/runs/T10320_neural_networks/bge_m3/d2_align0p7_mcs5,False,36283,3.0,7.0,12.0,16.0,41.0,12.0,102
+T10320_neural_networks,Neural Networks,bge_m3,2,0.7,10,outputs/runs/T10320_neural_networks/bge_m3/d2_align0p7_mcs10,False,31797,3.0,7.0,12.0,16.0,41.0,12.0,103
+T10320_neural_networks,Neural Networks,bge_m3,5,0.5,5,outputs/runs/T10320_neural_networks/bge_m3/d5_align0p5_mcs5,False,25649,3.0,6.0,12.0,16.0,42.0,12.0,104
+T10320_neural_networks,Neural Networks,bge_m3,5,0.5,10,outputs/runs/T10320_neural_networks/bge_m3/d5_align0p5_mcs10,False,22510,3.0,7.0,12.0,16.0,40.0,12.0,105
+T10320_neural_networks,Neural Networks,bge_m3,5,0.7,5,outputs/runs/T10320_neural_networks/bge_m3/d5_align0p7_mcs5,False,25649,3.0,6.0,12.0,16.0,42.0,12.0,106
+T10320_neural_networks,Neural Networks,bge_m3,5,0.7,10,outputs/runs/T10320_neural_networks/bge_m3/d5_align0p7_mcs10,False,22510,3.0,7.0,12.0,16.0,40.0,12.0,107
+T10320_neural_networks,Neural Networks,bge_m3,10,0.5,5,outputs/runs/T10320_neural_networks/bge_m3/d10_align0p5_mcs5,False,25405,3.0,6.0,11.0,15.0,42.0,11.0,108
+T10320_neural_networks,Neural Networks,bge_m3,10,0.5,10,outputs/runs/T10320_neural_networks/bge_m3/d10_align0p5_mcs10,False,22648,3.0,7.0,12.0,15.0,40.0,12.0,109
+T10320_neural_networks,Neural Networks,bge_m3,10,0.7,5,outputs/runs/T10320_neural_networks/bge_m3/d10_align0p7_mcs5,False,25405,3.0,6.0,11.0,15.0,42.0,11.0,110
+T10320_neural_networks,Neural Networks,bge_m3,10,0.7,10,outputs/runs/T10320_neural_networks/bge_m3/d10_align0p7_mcs10,False,22648,3.0,7.0,12.0,15.0,40.0,12.0,111
+T10320_neural_networks,Neural Networks,bge_m3,20,0.5,5,outputs/runs/T10320_neural_networks/bge_m3/d20_align0p5_mcs5,False,25562,3.0,6.0,12.0,16.0,43.0,12.0,112
+T10320_neural_networks,Neural Networks,bge_m3,20,0.5,10,outputs/runs/T10320_neural_networks/bge_m3/d20_align0p5_mcs10,False,22123,3.0,7.0,12.0,16.0,41.0,12.0,113
+T10320_neural_networks,Neural Networks,bge_m3,20,0.7,5,outputs/runs/T10320_neural_networks/bge_m3/d20_align0p7_mcs5,False,25562,3.0,6.0,12.0,16.0,43.0,12.0,114
+T10320_neural_networks,Neural Networks,bge_m3,20,0.7,10,outputs/runs/T10320_neural_networks/bge_m3/d20_align0p7_mcs10,False,22123,3.0,7.0,12.0,16.0,41.0,12.0,115
+T10320_neural_networks,Neural Networks,bge_m3,30,0.5,5,outputs/runs/T10320_neural_networks/bge_m3/d30_align0p5_mcs5,False,24567,3.0,7.0,12.0,16.0,42.0,12.0,116
+T10320_neural_networks,Neural Networks,bge_m3,30,0.5,10,outputs/runs/T10320_neural_networks/bge_m3/d30_align0p5_mcs10,False,21291,3.0,7.0,12.0,15.0,40.0,12.0,117
+T10320_neural_networks,Neural Networks,bge_m3,30,0.7,5,outputs/runs/T10320_neural_networks/bge_m3/d30_align0p7_mcs5,False,24567,3.0,7.0,12.0,16.0,42.0,12.0,118
+T10320_neural_networks,Neural Networks,bge_m3,30,0.7,10,outputs/runs/T10320_neural_networks/bge_m3/d30_align0p7_mcs10,False,21291,3.0,7.0,12.0,15.0,40.0,12.0,119
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,2,0.5,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d2_align0p5_mcs5,False,35872,3.0,7.0,12.0,16.0,39.0,12.0,140
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,2,0.5,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d2_align0p5_mcs10,False,31799,3.0,6.0,12.0,16.0,39.0,12.0,141
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,2,0.7,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d2_align0p7_mcs5,False,35872,3.0,7.0,12.0,16.0,39.0,12.0,142
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,2,0.7,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d2_align0p7_mcs10,False,31799,3.0,6.0,12.0,16.0,39.0,12.0,143
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,5,0.5,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d5_align0p5_mcs5,False,26661,3.0,6.0,11.0,15.0,41.0,11.0,144
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,5,0.5,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d5_align0p5_mcs10,False,24814,3.0,7.0,12.0,15.0,41.0,12.0,145
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,5,0.7,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d5_align0p7_mcs5,False,26661,3.0,6.0,11.0,15.0,41.0,11.0,146
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,5,0.7,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d5_align0p7_mcs10,False,24814,3.0,7.0,12.0,15.0,41.0,12.0,147
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,10,0.5,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p5_mcs5,False,26123,3.0,6.0,11.0,15.0,42.0,11.0,148
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,10,0.5,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p5_mcs10,False,23394,3.0,6.0,11.0,15.0,42.0,11.0,149
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,10,0.7,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p7_mcs5,False,26123,3.0,6.0,11.0,15.0,42.0,11.0,150
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,10,0.7,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d10_align0p7_mcs10,False,23394,3.0,6.0,11.0,15.0,42.0,11.0,151
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,20,0.5,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d20_align0p5_mcs5,False,25753,3.0,7.0,12.0,15.0,41.0,12.0,152
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,20,0.5,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d20_align0p5_mcs10,False,23183,3.0,6.0,11.0,15.0,42.0,11.0,153
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,20,0.7,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d20_align0p7_mcs5,False,25753,3.0,7.0,12.0,15.0,41.0,12.0,154
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,20,0.7,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d20_align0p7_mcs10,False,23183,3.0,6.0,11.0,15.0,42.0,11.0,155
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,30,0.5,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d30_align0p5_mcs5,False,24997,3.0,7.0,12.0,16.0,42.0,12.0,156
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,30,0.5,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d30_align0p5_mcs10,False,22577,3.0,7.0,12.0,15.0,42.0,12.0,157
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,30,0.7,5,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d30_align0p7_mcs5,False,24997,3.0,7.0,12.0,16.0,42.0,12.0,158
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,30,0.7,10,outputs/runs/T10320_neural_networks/bge_small_en_v1_5/d30_align0p7_mcs10,False,22577,3.0,7.0,12.0,15.0,42.0,12.0,159
+T10320_neural_networks,Neural Networks,labse,2,0.5,5,outputs/runs/T10320_neural_networks/labse/d2_align0p5_mcs5,True,41802,3.0,7.0,12.0,16.0,40.0,12.0,40
+T10320_neural_networks,Neural Networks,labse,2,0.5,10,outputs/runs/T10320_neural_networks/labse/d2_align0p5_mcs10,False,36659,4.0,8.0,14.0,18.0,41.0,14.0,41
+T10320_neural_networks,Neural Networks,labse,2,0.7,5,outputs/runs/T10320_neural_networks/labse/d2_align0p7_mcs5,True,41802,3.0,7.0,12.0,16.0,40.0,12.0,42
+T10320_neural_networks,Neural Networks,labse,2,0.7,10,outputs/runs/T10320_neural_networks/labse/d2_align0p7_mcs10,False,38231,3.0,8.0,14.0,18.0,43.0,14.0,43
+T10320_neural_networks,Neural Networks,labse,5,0.5,5,outputs/runs/T10320_neural_networks/labse/d5_align0p5_mcs5,False,27928,3.0,8.0,13.0,17.0,41.0,13.0,44
+T10320_neural_networks,Neural Networks,labse,5,0.5,10,outputs/runs/T10320_neural_networks/labse/d5_align0p5_mcs10,False,21488,3.0,7.0,12.0,15.0,41.0,12.0,45
+T10320_neural_networks,Neural Networks,labse,5,0.7,5,outputs/runs/T10320_neural_networks/labse/d5_align0p7_mcs5,False,28449,3.0,8.0,14.0,18.0,42.0,14.0,46
+T10320_neural_networks,Neural Networks,labse,5,0.7,10,outputs/runs/T10320_neural_networks/labse/d5_align0p7_mcs10,False,20770,3.0,7.0,11.0,16.0,41.0,11.0,47
+T10320_neural_networks,Neural Networks,labse,10,0.5,5,outputs/runs/T10320_neural_networks/labse/d10_align0p5_mcs5,False,24645,3.0,7.0,12.0,17.0,44.0,12.0,48
+T10320_neural_networks,Neural Networks,labse,10,0.5,10,outputs/runs/T10320_neural_networks/labse/d10_align0p5_mcs10,False,20229,3.0,7.0,12.0,16.0,40.0,12.0,49
+T10320_neural_networks,Neural Networks,labse,10,0.7,5,outputs/runs/T10320_neural_networks/labse/d10_align0p7_mcs5,False,24958,3.0,7.0,13.0,17.0,40.0,13.0,50
+T10320_neural_networks,Neural Networks,labse,10,0.7,10,outputs/runs/T10320_neural_networks/labse/d10_align0p7_mcs10,False,18739,3.0,7.0,12.0,16.0,39.0,12.0,51
+T10320_neural_networks,Neural Networks,labse,20,0.5,5,outputs/runs/T10320_neural_networks/labse/d20_align0p5_mcs5,False,26201,3.0,7.0,12.0,17.0,42.0,12.0,52
+T10320_neural_networks,Neural Networks,labse,20,0.5,10,outputs/runs/T10320_neural_networks/labse/d20_align0p5_mcs10,False,19915,3.0,6.0,10.0,14.0,39.0,10.0,53
+T10320_neural_networks,Neural Networks,labse,20,0.7,5,outputs/runs/T10320_neural_networks/labse/d20_align0p7_mcs5,False,26201,3.0,7.0,12.0,17.0,42.0,12.0,54
+T10320_neural_networks,Neural Networks,labse,20,0.7,10,outputs/runs/T10320_neural_networks/labse/d20_align0p7_mcs10,False,19915,3.0,6.0,10.0,14.0,39.0,10.0,55
+T10320_neural_networks,Neural Networks,labse,30,0.5,5,outputs/runs/T10320_neural_networks/labse/d30_align0p5_mcs5,False,25343,3.0,7.0,13.0,17.0,40.0,13.0,56
+T10320_neural_networks,Neural Networks,labse,30,0.5,10,outputs/runs/T10320_neural_networks/labse/d30_align0p5_mcs10,False,18684,3.0,6.0,11.0,15.0,41.0,11.0,57
+T10320_neural_networks,Neural Networks,labse,30,0.7,5,outputs/runs/T10320_neural_networks/labse/d30_align0p7_mcs5,False,25343,3.0,7.0,13.0,17.0,40.0,13.0,58
+T10320_neural_networks,Neural Networks,labse,30,0.7,10,outputs/runs/T10320_neural_networks/labse/d30_align0p7_mcs10,False,18684,3.0,6.0,11.0,15.0,41.0,11.0,59
+T10320_neural_networks,Neural Networks,multilingual_e5_large,2,0.5,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d2_align0p5_mcs5,True,36895,3.0,7.0,12.0,16.0,40.0,12.0,60
+T10320_neural_networks,Neural Networks,multilingual_e5_large,2,0.5,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d2_align0p5_mcs10,False,33950,3.0,7.0,13.0,17.0,41.0,13.0,61
+T10320_neural_networks,Neural Networks,multilingual_e5_large,2,0.7,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d2_align0p7_mcs5,True,35463,3.0,7.0,12.0,16.0,38.0,12.0,62
+T10320_neural_networks,Neural Networks,multilingual_e5_large,2,0.7,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d2_align0p7_mcs10,False,33950,3.0,7.0,13.0,17.0,41.0,13.0,63
+T10320_neural_networks,Neural Networks,multilingual_e5_large,5,0.5,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d5_align0p5_mcs5,False,24454,3.0,6.0,12.0,16.0,41.0,12.0,64
+T10320_neural_networks,Neural Networks,multilingual_e5_large,5,0.5,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d5_align0p5_mcs10,False,23530,3.0,7.0,12.0,15.0,39.0,12.0,65
+T10320_neural_networks,Neural Networks,multilingual_e5_large,5,0.7,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d5_align0p7_mcs5,False,24454,3.0,6.0,12.0,16.0,41.0,12.0,66
+T10320_neural_networks,Neural Networks,multilingual_e5_large,5,0.7,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d5_align0p7_mcs10,False,23343,3.0,7.0,12.0,16.0,40.0,12.0,67
+T10320_neural_networks,Neural Networks,multilingual_e5_large,10,0.5,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d10_align0p5_mcs5,False,25113,3.0,6.0,11.0,15.0,43.0,11.0,68
+T10320_neural_networks,Neural Networks,multilingual_e5_large,10,0.5,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d10_align0p5_mcs10,False,22359,3.0,6.0,11.0,15.0,41.0,11.0,69
+T10320_neural_networks,Neural Networks,multilingual_e5_large,10,0.7,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d10_align0p7_mcs5,False,23660,3.0,6.0,11.0,15.0,40.0,11.0,70
+T10320_neural_networks,Neural Networks,multilingual_e5_large,10,0.7,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d10_align0p7_mcs10,False,23640,3.0,7.0,12.0,15.0,40.0,12.0,71
+T10320_neural_networks,Neural Networks,multilingual_e5_large,20,0.5,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d20_align0p5_mcs5,False,23378,3.0,6.0,12.0,15.0,44.0,12.0,72
+T10320_neural_networks,Neural Networks,multilingual_e5_large,20,0.5,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d20_align0p5_mcs10,False,23207,3.0,7.0,12.0,15.0,41.0,12.0,73
+T10320_neural_networks,Neural Networks,multilingual_e5_large,20,0.7,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d20_align0p7_mcs5,False,23378,3.0,6.0,12.0,15.0,44.0,12.0,74
+T10320_neural_networks,Neural Networks,multilingual_e5_large,20,0.7,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d20_align0p7_mcs10,False,23207,3.0,7.0,12.0,15.0,41.0,12.0,75
+T10320_neural_networks,Neural Networks,multilingual_e5_large,30,0.5,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d30_align0p5_mcs5,False,24696,3.0,6.0,11.0,15.0,40.0,11.0,76
+T10320_neural_networks,Neural Networks,multilingual_e5_large,30,0.5,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d30_align0p5_mcs10,False,24033,3.0,6.0,11.0,15.0,38.0,11.0,77
+T10320_neural_networks,Neural Networks,multilingual_e5_large,30,0.7,5,outputs/runs/T10320_neural_networks/multilingual_e5_large/d30_align0p7_mcs5,False,24696,3.0,6.0,11.0,15.0,40.0,11.0,78
+T10320_neural_networks,Neural Networks,multilingual_e5_large,30,0.7,10,outputs/runs/T10320_neural_networks/multilingual_e5_large/d30_align0p7_mcs10,False,24033,3.0,6.0,11.0,15.0,38.0,11.0,79
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,2,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs5,False,33691,3.0,7.0,12.0,16.0,38.0,12.0,0
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,2,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs10,False,29278,3.0,7.0,13.0,17.0,40.0,13.0,1
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,2,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d2_align0p7_mcs5,False,33489,3.0,7.0,12.0,16.0,43.0,12.0,2
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,2,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d2_align0p7_mcs10,False,30234,3.0,7.0,13.0,17.0,41.0,13.0,3
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,5,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d5_align0p5_mcs5,False,22726,3.0,7.0,12.0,16.0,42.0,12.0,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,5,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d5_align0p5_mcs10,False,20262,3.0,7.0,12.0,17.0,42.0,12.0,5
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,5,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d5_align0p7_mcs5,False,22645,3.0,7.0,12.0,16.0,40.0,12.0,6
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,5,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d5_align0p7_mcs10,False,20262,3.0,7.0,12.0,17.0,42.0,12.0,7
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,10,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d10_align0p5_mcs5,False,22991,3.0,7.0,12.0,16.0,42.0,12.0,8
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,10,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d10_align0p5_mcs10,False,19911,3.0,7.0,12.0,16.0,39.0,12.0,9
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,10,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d10_align0p7_mcs5,False,22991,3.0,7.0,12.0,16.0,42.0,12.0,10
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,10,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d10_align0p7_mcs10,False,19624,3.0,7.0,13.0,16.0,39.0,13.0,11
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,20,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d20_align0p5_mcs5,False,22147,3.0,7.0,12.0,16.0,42.0,12.0,12
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,20,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d20_align0p5_mcs10,False,19357,3.0,7.0,13.0,16.0,41.0,13.0,13
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,20,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d20_align0p7_mcs5,False,22860,3.0,7.0,12.0,16.0,42.0,12.0,14
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,20,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d20_align0p7_mcs10,False,19357,3.0,7.0,13.0,16.0,41.0,13.0,15
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,30,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d30_align0p5_mcs5,False,22485,3.0,6.0,12.0,16.0,38.0,12.0,16
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,30,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d30_align0p5_mcs10,False,19129,3.0,7.0,12.0,16.0,42.0,12.0,17
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,30,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d30_align0p7_mcs5,False,22485,3.0,6.0,12.0,16.0,38.0,12.0,18
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,30,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d30_align0p7_mcs10,False,19129,3.0,7.0,12.0,16.0,42.0,12.0,19
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,2,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d2_align0p5_mcs5,False,33439,3.0,6.0,12.0,16.0,39.0,12.0,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,2,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d2_align0p5_mcs10,False,31127,3.0,7.0,13.0,16.0,37.0,13.0,21
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,2,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d2_align0p7_mcs5,False,33439,3.0,6.0,12.0,16.0,39.0,12.0,22
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,2,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d2_align0p7_mcs10,False,28780,3.0,7.0,13.0,17.0,38.0,13.0,23
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,5,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d5_align0p5_mcs5,False,24548,3.0,7.0,12.0,16.0,43.0,12.0,24
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,5,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d5_align0p5_mcs10,False,22071,3.0,7.0,13.0,17.0,40.0,13.0,25
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,5,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d5_align0p7_mcs5,False,24548,3.0,7.0,12.0,16.0,43.0,12.0,26
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,5,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d5_align0p7_mcs10,False,22071,3.0,7.0,13.0,17.0,40.0,13.0,27
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,10,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d10_align0p5_mcs5,False,23329,3.0,7.0,12.0,16.0,42.0,12.0,28
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,10,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d10_align0p5_mcs10,False,22507,3.0,7.0,12.0,16.0,40.0,12.0,29
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,10,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d10_align0p7_mcs5,False,24705,3.0,7.0,12.0,17.0,42.0,12.0,30
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,10,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d10_align0p7_mcs10,False,22865,3.0,6.0,12.0,15.0,41.0,12.0,31
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,20,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d20_align0p5_mcs5,False,25281,3.0,7.0,13.0,17.0,40.0,13.0,32
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,20,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d20_align0p5_mcs10,False,21864,3.0,7.0,12.0,16.0,39.0,12.0,33
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,20,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d20_align0p7_mcs5,False,25281,3.0,7.0,13.0,17.0,40.0,13.0,34
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,20,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d20_align0p7_mcs10,False,21864,3.0,7.0,12.0,16.0,39.0,12.0,35
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,30,0.5,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d30_align0p5_mcs5,False,23370,3.0,7.0,12.0,16.0,39.0,12.0,36
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,30,0.5,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d30_align0p5_mcs10,False,20543,3.0,7.0,13.0,17.0,42.0,13.0,37
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,30,0.7,5,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d30_align0p7_mcs5,False,23370,3.0,7.0,12.0,16.0,39.0,12.0,38
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,30,0.7,10,outputs/runs/T10320_neural_networks/paraphrase_multilingual_mpnet_base_v2/d30_align0p7_mcs10,False,20543,3.0,7.0,13.0,17.0,42.0,13.0,39
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,2,0.5,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d2_align0p5_mcs5,False,32330,3.0,7.0,12.0,16.0,41.0,12.0,120
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,2,0.5,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d2_align0p5_mcs10,False,28956,3.0,7.0,12.0,16.0,40.0,12.0,121
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,2,0.7,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d2_align0p7_mcs5,False,32330,3.0,7.0,12.0,16.0,41.0,12.0,122
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,2,0.7,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d2_align0p7_mcs10,False,28956,3.0,7.0,12.0,16.0,40.0,12.0,123
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,5,0.5,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d5_align0p5_mcs5,False,24274,3.0,6.0,12.0,15.0,42.0,12.0,124
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,5,0.5,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d5_align0p5_mcs10,False,23831,3.0,7.0,12.0,16.0,41.0,12.0,125
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,5,0.7,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d5_align0p7_mcs5,False,24274,3.0,6.0,12.0,15.0,42.0,12.0,126
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,5,0.7,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d5_align0p7_mcs10,False,23831,3.0,7.0,12.0,16.0,41.0,12.0,127
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,10,0.5,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d10_align0p5_mcs5,False,24690,3.0,6.0,11.0,15.0,43.0,11.0,128
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,10,0.5,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d10_align0p5_mcs10,False,22628,3.0,7.0,12.0,16.0,41.0,12.0,129
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,10,0.7,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d10_align0p7_mcs5,False,24690,3.0,6.0,11.0,15.0,43.0,11.0,130
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,10,0.7,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d10_align0p7_mcs10,False,22628,3.0,7.0,12.0,16.0,41.0,12.0,131
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,20,0.5,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d20_align0p5_mcs5,False,24128,3.0,6.0,11.0,15.0,40.0,11.0,132
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,20,0.5,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d20_align0p5_mcs10,False,23106,3.0,7.0,12.0,16.0,39.0,12.0,133
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,20,0.7,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d20_align0p7_mcs5,False,24128,3.0,6.0,11.0,15.0,40.0,11.0,134
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,20,0.7,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d20_align0p7_mcs10,False,23106,3.0,7.0,12.0,16.0,39.0,12.0,135
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,30,0.5,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d30_align0p5_mcs5,False,24264,3.0,6.0,11.0,15.0,40.0,11.0,136
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,30,0.5,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d30_align0p5_mcs10,False,22506,3.0,7.0,12.0,16.0,42.0,12.0,137
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,30,0.7,5,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d30_align0p7_mcs5,False,24264,3.0,6.0,11.0,15.0,40.0,11.0,138
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,30,0.7,10,outputs/runs/T10320_neural_networks/qwen3_embedding_0_6b/d30_align0p7_mcs10,False,22506,3.0,7.0,12.0,16.0,42.0,12.0,139
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,2,0.5,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d2_align0p5_mcs5,True,33816,3.0,7.0,12.0,16.0,39.0,12.0,80
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,2,0.5,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d2_align0p5_mcs10,False,31045,3.0,7.0,12.0,16.0,41.0,12.0,81
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,2,0.7,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d2_align0p7_mcs5,False,33816,3.0,7.0,12.0,16.0,39.0,12.0,82
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,2,0.7,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d2_align0p7_mcs10,False,31045,3.0,7.0,12.0,16.0,41.0,12.0,83
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,5,0.5,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d5_align0p5_mcs5,False,25395,3.0,7.0,12.0,16.0,41.0,12.0,84
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,5,0.5,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d5_align0p5_mcs10,False,25133,3.0,7.0,12.0,16.0,40.0,12.0,85
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,5,0.7,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d5_align0p7_mcs5,False,25395,3.0,7.0,12.0,16.0,41.0,12.0,86
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,5,0.7,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d5_align0p7_mcs10,False,25133,3.0,7.0,12.0,16.0,40.0,12.0,87
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,10,0.5,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d10_align0p5_mcs5,False,25240,3.0,7.0,12.0,15.0,41.0,12.0,88
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,10,0.5,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d10_align0p5_mcs10,False,23878,3.0,7.0,12.0,16.0,39.0,12.0,89
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,10,0.7,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d10_align0p7_mcs5,False,25240,3.0,7.0,12.0,15.0,41.0,12.0,90
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,10,0.7,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d10_align0p7_mcs10,False,23878,3.0,7.0,12.0,16.0,39.0,12.0,91
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,20,0.5,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d20_align0p5_mcs5,False,25047,3.0,6.0,11.0,15.0,41.0,11.0,92
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,20,0.5,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d20_align0p5_mcs10,False,24132,3.0,7.0,12.0,15.0,40.0,12.0,93
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,20,0.7,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d20_align0p7_mcs5,False,25047,3.0,6.0,11.0,15.0,41.0,11.0,94
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,20,0.7,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d20_align0p7_mcs10,False,24132,3.0,7.0,12.0,15.0,40.0,12.0,95
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,30,0.5,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d30_align0p5_mcs5,False,24123,3.0,6.0,11.0,15.0,38.0,11.0,96
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,30,0.5,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d30_align0p5_mcs10,False,24014,3.0,7.0,12.0,16.0,43.0,12.0,97
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,30,0.7,5,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d30_align0p7_mcs5,False,24123,3.0,6.0,11.0,15.0,38.0,11.0,98
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,30,0.7,10,outputs/runs/T10320_neural_networks/snowflake_arctic_embed_l_v2/d30_align0p7_mcs10,False,24014,3.0,7.0,12.0,16.0,43.0,12.0,99
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,2,0.5,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs5,False,3776,1.0,3.0,5.0,6.0,28.0,5.0,340
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,2,0.5,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs10,False,3954,2.0,3.0,5.0,6.0,29.0,5.0,341
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,2,0.7,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p7_mcs5,False,3776,1.0,3.0,5.0,6.0,28.0,5.0,342
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,2,0.7,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p7_mcs10,False,3954,2.0,3.0,5.0,6.0,29.0,5.0,343
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,5,0.5,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs5,False,3365,2.0,3.0,5.0,6.0,26.0,5.0,344
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,5,0.5,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10,False,3341,2.0,3.0,5.0,7.0,28.0,5.0,345
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,5,0.7,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p7_mcs5,False,3365,2.0,3.0,5.0,6.0,26.0,5.0,346
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,5,0.7,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p7_mcs10,False,3341,2.0,3.0,5.0,7.0,28.0,5.0,347
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,10,0.5,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs5,False,3288,2.0,3.0,4.0,6.0,26.0,4.0,348
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,10,0.5,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs10,False,3310,2.0,3.0,5.0,7.0,27.0,5.0,349
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,10,0.7,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p7_mcs5,False,3288,2.0,3.0,4.0,6.0,26.0,4.0,350
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,10,0.7,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p7_mcs10,False,3310,2.0,3.0,5.0,7.0,27.0,5.0,351
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,20,0.5,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p5_mcs5,False,3153,2.0,3.0,5.0,7.0,26.0,5.0,352
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,20,0.5,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p5_mcs10,False,3388,2.0,3.0,5.0,7.0,27.0,5.0,353
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,20,0.7,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p7_mcs5,False,3153,2.0,3.0,5.0,7.0,26.0,5.0,354
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,20,0.7,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p7_mcs10,False,3388,2.0,3.0,5.0,7.0,27.0,5.0,355
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,30,0.5,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs5,False,3365,2.0,3.0,5.0,7.0,26.0,5.0,356
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,30,0.5,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs10,False,3467,2.0,3.0,5.0,7.0,28.0,5.0,357
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,30,0.7,5,outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p7_mcs5,False,3365,2.0,3.0,5.0,7.0,26.0,5.0,358
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,30,0.7,10,outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p7_mcs10,False,3467,2.0,3.0,5.0,7.0,28.0,5.0,359
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,2,0.5,5,outputs/runs/T11273_gnn/bge_m3/d2_align0p5_mcs5,False,5004,1.0,3.0,5.0,6.0,24.0,5.0,280
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,2,0.5,10,outputs/runs/T11273_gnn/bge_m3/d2_align0p5_mcs10,False,4776,2.0,3.0,5.0,7.0,37.0,5.0,281
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,2,0.7,5,outputs/runs/T11273_gnn/bge_m3/d2_align0p7_mcs5,False,5004,1.0,3.0,5.0,6.0,24.0,5.0,282
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,2,0.7,10,outputs/runs/T11273_gnn/bge_m3/d2_align0p7_mcs10,False,4776,2.0,3.0,5.0,7.0,37.0,5.0,283
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,5,0.5,5,outputs/runs/T11273_gnn/bge_m3/d5_align0p5_mcs5,False,3994,2.0,3.0,4.0,6.0,31.0,4.0,284
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,5,0.5,10,outputs/runs/T11273_gnn/bge_m3/d5_align0p5_mcs10,False,3682,2.0,3.0,5.0,7.0,35.0,5.0,285
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,5,0.7,5,outputs/runs/T11273_gnn/bge_m3/d5_align0p7_mcs5,False,3994,2.0,3.0,4.0,6.0,31.0,4.0,286
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,5,0.7,10,outputs/runs/T11273_gnn/bge_m3/d5_align0p7_mcs10,False,3682,2.0,3.0,5.0,7.0,35.0,5.0,287
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,10,0.5,5,outputs/runs/T11273_gnn/bge_m3/d10_align0p5_mcs5,False,3410,2.0,3.0,5.0,6.0,31.0,5.0,288
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,10,0.5,10,outputs/runs/T11273_gnn/bge_m3/d10_align0p5_mcs10,False,3794,2.0,3.0,5.0,7.0,31.0,5.0,289
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,10,0.7,5,outputs/runs/T11273_gnn/bge_m3/d10_align0p7_mcs5,False,3410,2.0,3.0,5.0,6.0,31.0,5.0,290
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,10,0.7,10,outputs/runs/T11273_gnn/bge_m3/d10_align0p7_mcs10,False,3794,2.0,3.0,5.0,7.0,31.0,5.0,291
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,20,0.5,5,outputs/runs/T11273_gnn/bge_m3/d20_align0p5_mcs5,False,3706,2.0,3.0,5.0,6.0,31.0,5.0,292
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,20,0.5,10,outputs/runs/T11273_gnn/bge_m3/d20_align0p5_mcs10,False,3731,2.0,3.0,6.0,7.0,31.0,6.0,293
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,20,0.7,5,outputs/runs/T11273_gnn/bge_m3/d20_align0p7_mcs5,False,3706,2.0,3.0,5.0,6.0,31.0,5.0,294
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,20,0.7,10,outputs/runs/T11273_gnn/bge_m3/d20_align0p7_mcs10,False,3731,2.0,3.0,6.0,7.0,31.0,6.0,295
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,30,0.5,5,outputs/runs/T11273_gnn/bge_m3/d30_align0p5_mcs5,False,3506,2.0,3.0,5.0,6.0,31.0,5.0,296
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,30,0.5,10,outputs/runs/T11273_gnn/bge_m3/d30_align0p5_mcs10,False,3497,2.0,3.0,5.0,7.0,31.0,5.0,297
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,30,0.7,5,outputs/runs/T11273_gnn/bge_m3/d30_align0p7_mcs5,False,3506,2.0,3.0,5.0,6.0,31.0,5.0,298
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,30,0.7,10,outputs/runs/T11273_gnn/bge_m3/d30_align0p7_mcs10,False,3497,2.0,3.0,5.0,7.0,31.0,5.0,299
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,2,0.5,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d2_align0p5_mcs5,False,4230,2.0,3.0,5.0,6.0,31.0,5.0,320
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,2,0.5,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d2_align0p5_mcs10,False,4044,2.0,3.0,5.0,7.0,31.0,5.0,321
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,2,0.7,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d2_align0p7_mcs5,False,4230,2.0,3.0,5.0,6.0,31.0,5.0,322
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,2,0.7,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d2_align0p7_mcs10,False,4044,2.0,3.0,5.0,7.0,31.0,5.0,323
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,5,0.5,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d5_align0p5_mcs5,False,3320,2.0,3.0,5.0,7.0,31.0,5.0,324
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,5,0.5,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d5_align0p5_mcs10,False,3578,2.0,3.0,5.0,7.0,31.0,5.0,325
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,5,0.7,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d5_align0p7_mcs5,False,3320,2.0,3.0,5.0,7.0,31.0,5.0,326
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,5,0.7,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d5_align0p7_mcs10,False,3578,2.0,3.0,5.0,7.0,31.0,5.0,327
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,10,0.5,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d10_align0p5_mcs5,False,3341,1.0,3.0,5.0,6.0,31.0,5.0,328
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,10,0.5,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d10_align0p5_mcs10,False,3639,2.0,3.0,5.0,7.0,31.0,5.0,329
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,10,0.7,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d10_align0p7_mcs5,False,3341,1.0,3.0,5.0,6.0,31.0,5.0,330
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,10,0.7,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d10_align0p7_mcs10,False,3639,2.0,3.0,5.0,7.0,31.0,5.0,331
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,20,0.5,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d20_align0p5_mcs5,False,3448,2.0,3.0,5.0,6.0,31.0,5.0,332
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,20,0.5,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d20_align0p5_mcs10,False,3491,2.0,3.0,5.0,7.0,31.0,5.0,333
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,20,0.7,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d20_align0p7_mcs5,False,3448,2.0,3.0,5.0,6.0,31.0,5.0,334
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,20,0.7,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d20_align0p7_mcs10,False,3491,2.0,3.0,5.0,7.0,31.0,5.0,335
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,30,0.5,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d30_align0p5_mcs5,False,3584,2.0,3.0,5.0,6.0,31.0,5.0,336
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,30,0.5,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d30_align0p5_mcs10,False,3901,2.0,3.0,5.0,6.0,31.0,5.0,337
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,30,0.7,5,outputs/runs/T11273_gnn/bge_small_en_v1_5/d30_align0p7_mcs5,False,3584,2.0,3.0,5.0,6.0,31.0,5.0,338
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,30,0.7,10,outputs/runs/T11273_gnn/bge_small_en_v1_5/d30_align0p7_mcs10,False,3901,2.0,3.0,5.0,6.0,31.0,5.0,339
+T11273_gnn,Graph Neural Networks / GNN,labse,2,0.5,5,outputs/runs/T11273_gnn/labse/d2_align0p5_mcs5,True,5725,2.0,3.0,5.0,6.0,29.0,5.0,220
+T11273_gnn,Graph Neural Networks / GNN,labse,2,0.5,10,outputs/runs/T11273_gnn/labse/d2_align0p5_mcs10,False,4744,1.0,3.0,5.0,7.0,31.0,5.0,221
+T11273_gnn,Graph Neural Networks / GNN,labse,2,0.7,5,outputs/runs/T11273_gnn/labse/d2_align0p7_mcs5,True,5725,2.0,3.0,5.0,6.0,29.0,5.0,222
+T11273_gnn,Graph Neural Networks / GNN,labse,2,0.7,10,outputs/runs/T11273_gnn/labse/d2_align0p7_mcs10,False,4744,1.0,3.0,5.0,7.0,31.0,5.0,223
+T11273_gnn,Graph Neural Networks / GNN,labse,5,0.5,5,outputs/runs/T11273_gnn/labse/d5_align0p5_mcs5,False,3916,2.0,3.0,5.0,6.0,31.0,5.0,224
+T11273_gnn,Graph Neural Networks / GNN,labse,5,0.5,10,outputs/runs/T11273_gnn/labse/d5_align0p5_mcs10,False,3287,2.0,3.0,5.0,7.0,31.0,5.0,225
+T11273_gnn,Graph Neural Networks / GNN,labse,5,0.7,5,outputs/runs/T11273_gnn/labse/d5_align0p7_mcs5,False,3916,2.0,3.0,5.0,6.0,31.0,5.0,226
+T11273_gnn,Graph Neural Networks / GNN,labse,5,0.7,10,outputs/runs/T11273_gnn/labse/d5_align0p7_mcs10,False,3287,2.0,3.0,5.0,7.0,31.0,5.0,227
+T11273_gnn,Graph Neural Networks / GNN,labse,10,0.5,5,outputs/runs/T11273_gnn/labse/d10_align0p5_mcs5,False,4097,2.0,3.0,6.0,7.0,31.0,6.0,228
+T11273_gnn,Graph Neural Networks / GNN,labse,10,0.5,10,outputs/runs/T11273_gnn/labse/d10_align0p5_mcs10,False,3514,2.0,3.0,5.0,6.0,31.0,5.0,229
+T11273_gnn,Graph Neural Networks / GNN,labse,10,0.7,5,outputs/runs/T11273_gnn/labse/d10_align0p7_mcs5,False,4097,2.0,3.0,6.0,7.0,31.0,6.0,230
+T11273_gnn,Graph Neural Networks / GNN,labse,10,0.7,10,outputs/runs/T11273_gnn/labse/d10_align0p7_mcs10,False,3514,2.0,3.0,5.0,6.0,31.0,5.0,231
+T11273_gnn,Graph Neural Networks / GNN,labse,20,0.5,5,outputs/runs/T11273_gnn/labse/d20_align0p5_mcs5,False,3984,2.0,3.0,5.0,6.0,31.0,5.0,232
+T11273_gnn,Graph Neural Networks / GNN,labse,20,0.5,10,outputs/runs/T11273_gnn/labse/d20_align0p5_mcs10,False,3257,2.0,3.0,5.0,6.0,31.0,5.0,233
+T11273_gnn,Graph Neural Networks / GNN,labse,20,0.7,5,outputs/runs/T11273_gnn/labse/d20_align0p7_mcs5,False,3984,2.0,3.0,5.0,6.0,31.0,5.0,234
+T11273_gnn,Graph Neural Networks / GNN,labse,20,0.7,10,outputs/runs/T11273_gnn/labse/d20_align0p7_mcs10,False,3257,2.0,3.0,5.0,6.0,31.0,5.0,235
+T11273_gnn,Graph Neural Networks / GNN,labse,30,0.5,5,outputs/runs/T11273_gnn/labse/d30_align0p5_mcs5,False,3645,2.0,3.0,5.0,6.0,31.0,5.0,236
+T11273_gnn,Graph Neural Networks / GNN,labse,30,0.5,10,outputs/runs/T11273_gnn/labse/d30_align0p5_mcs10,False,3480,2.0,3.0,4.0,6.0,31.0,4.0,237
+T11273_gnn,Graph Neural Networks / GNN,labse,30,0.7,5,outputs/runs/T11273_gnn/labse/d30_align0p7_mcs5,False,3645,2.0,3.0,5.0,6.0,31.0,5.0,238
+T11273_gnn,Graph Neural Networks / GNN,labse,30,0.7,10,outputs/runs/T11273_gnn/labse/d30_align0p7_mcs10,False,3480,2.0,3.0,4.0,6.0,31.0,4.0,239
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,2,0.5,5,outputs/runs/T11273_gnn/multilingual_e5_large/d2_align0p5_mcs5,False,4308,1.0,3.0,4.0,6.0,19.0,4.0,240
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,2,0.5,10,outputs/runs/T11273_gnn/multilingual_e5_large/d2_align0p5_mcs10,False,4055,2.0,3.0,6.0,8.0,29.0,6.0,241
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,2,0.7,5,outputs/runs/T11273_gnn/multilingual_e5_large/d2_align0p7_mcs5,False,4308,1.0,3.0,4.0,6.0,19.0,4.0,242
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,2,0.7,10,outputs/runs/T11273_gnn/multilingual_e5_large/d2_align0p7_mcs10,False,4055,2.0,3.0,6.0,8.0,29.0,6.0,243
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,5,0.5,5,outputs/runs/T11273_gnn/multilingual_e5_large/d5_align0p5_mcs5,False,3566,2.0,3.0,5.0,6.0,29.0,5.0,244
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,5,0.5,10,outputs/runs/T11273_gnn/multilingual_e5_large/d5_align0p5_mcs10,False,4052,2.0,3.0,6.0,7.0,34.0,6.0,245
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,5,0.7,5,outputs/runs/T11273_gnn/multilingual_e5_large/d5_align0p7_mcs5,False,3566,2.0,3.0,5.0,6.0,29.0,5.0,246
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,5,0.7,10,outputs/runs/T11273_gnn/multilingual_e5_large/d5_align0p7_mcs10,False,4052,2.0,3.0,6.0,7.0,34.0,6.0,247
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,10,0.5,5,outputs/runs/T11273_gnn/multilingual_e5_large/d10_align0p5_mcs5,False,4009,2.0,3.0,5.0,6.0,19.0,5.0,248
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,10,0.5,10,outputs/runs/T11273_gnn/multilingual_e5_large/d10_align0p5_mcs10,False,3549,2.0,3.0,6.0,7.599999999999909,29.0,6.0,249
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,10,0.7,5,outputs/runs/T11273_gnn/multilingual_e5_large/d10_align0p7_mcs5,False,4009,2.0,3.0,5.0,6.0,19.0,5.0,250
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,10,0.7,10,outputs/runs/T11273_gnn/multilingual_e5_large/d10_align0p7_mcs10,False,3549,2.0,3.0,6.0,7.599999999999909,29.0,6.0,251
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,20,0.5,5,outputs/runs/T11273_gnn/multilingual_e5_large/d20_align0p5_mcs5,False,3364,2.0,3.0,5.0,6.0,19.0,5.0,252
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,20,0.5,10,outputs/runs/T11273_gnn/multilingual_e5_large/d20_align0p5_mcs10,False,4054,2.0,3.0,5.0,7.0,34.0,5.0,253
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,20,0.7,5,outputs/runs/T11273_gnn/multilingual_e5_large/d20_align0p7_mcs5,False,3364,2.0,3.0,5.0,6.0,19.0,5.0,254
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,20,0.7,10,outputs/runs/T11273_gnn/multilingual_e5_large/d20_align0p7_mcs10,False,4054,2.0,3.0,5.0,7.0,34.0,5.0,255
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,30,0.5,5,outputs/runs/T11273_gnn/multilingual_e5_large/d30_align0p5_mcs5,False,3718,2.0,3.0,5.0,6.0,19.0,5.0,256
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,30,0.5,10,outputs/runs/T11273_gnn/multilingual_e5_large/d30_align0p5_mcs10,False,3961,2.0,3.0,5.0,7.0,34.0,5.0,257
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,30,0.7,5,outputs/runs/T11273_gnn/multilingual_e5_large/d30_align0p7_mcs5,False,3718,2.0,3.0,5.0,6.0,19.0,5.0,258
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,30,0.7,10,outputs/runs/T11273_gnn/multilingual_e5_large/d30_align0p7_mcs10,False,3961,2.0,3.0,5.0,7.0,34.0,5.0,259
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,2,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs5,False,4485,2.0,3.0,5.0,6.0,18.0,5.0,180
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,2,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs10,False,4416,2.0,3.0,5.0,7.0,38.0,5.0,181
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,2,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d2_align0p7_mcs5,False,4485,2.0,3.0,5.0,6.0,18.0,5.0,182
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,2,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d2_align0p7_mcs10,False,4416,2.0,3.0,5.0,7.0,38.0,5.0,183
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,5,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d5_align0p5_mcs5,False,3691,2.0,3.0,5.0,7.0,34.0,5.0,184
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,5,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d5_align0p5_mcs10,False,3659,2.0,3.0,6.0,8.0,39.0,6.0,185
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,5,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d5_align0p7_mcs5,False,3691,2.0,3.0,5.0,7.0,34.0,5.0,186
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,5,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d5_align0p7_mcs10,False,3659,2.0,3.0,6.0,8.0,39.0,6.0,187
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,10,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d10_align0p5_mcs5,False,3381,2.0,3.0,5.0,7.0,34.0,5.0,188
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,10,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d10_align0p5_mcs10,False,3534,2.0,3.0,6.0,8.0,38.0,6.0,189
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,10,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d10_align0p7_mcs5,False,3381,2.0,3.0,5.0,7.0,34.0,5.0,190
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,10,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d10_align0p7_mcs10,False,3534,2.0,3.0,6.0,8.0,38.0,6.0,191
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,20,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d20_align0p5_mcs5,False,3584,2.0,3.0,5.0,7.0,37.0,5.0,192
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,20,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d20_align0p5_mcs10,False,3506,2.0,3.0,6.0,8.0,38.0,6.0,193
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,20,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d20_align0p7_mcs5,False,3584,2.0,3.0,5.0,7.0,37.0,5.0,194
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,20,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d20_align0p7_mcs10,False,3506,2.0,3.0,6.0,8.0,38.0,6.0,195
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,30,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d30_align0p5_mcs5,False,3457,2.0,3.0,5.0,7.0,37.0,5.0,196
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,30,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d30_align0p5_mcs10,False,3708,2.0,3.0,6.0,7.0,39.0,6.0,197
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,30,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d30_align0p7_mcs5,False,3457,2.0,3.0,5.0,7.0,37.0,5.0,198
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,30,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_minilm_l12_v2/d30_align0p7_mcs10,False,3708,2.0,3.0,6.0,7.0,39.0,6.0,199
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,2,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d2_align0p5_mcs5,False,4336,1.0,3.0,4.0,6.0,24.0,4.0,200
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,2,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d2_align0p5_mcs10,False,4238,2.0,3.0,5.0,7.0,43.0,5.0,201
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,2,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d2_align0p7_mcs5,False,4336,1.0,3.0,4.0,6.0,24.0,4.0,202
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,2,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d2_align0p7_mcs10,False,4238,2.0,3.0,5.0,7.0,43.0,5.0,203
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,5,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d5_align0p5_mcs5,False,3627,2.0,3.0,5.0,7.0,24.0,5.0,204
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,5,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d5_align0p5_mcs10,False,3570,2.0,3.0,6.0,8.0,28.0,6.0,205
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,5,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d5_align0p7_mcs5,False,3627,2.0,3.0,5.0,7.0,24.0,5.0,206
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,5,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d5_align0p7_mcs10,False,3570,2.0,3.0,6.0,8.0,28.0,6.0,207
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,10,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d10_align0p5_mcs5,False,3256,2.0,3.0,5.0,7.0,33.0,5.0,208
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,10,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d10_align0p5_mcs10,False,3530,2.0,3.0,5.0,8.0,28.0,5.0,209
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,10,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d10_align0p7_mcs5,False,3256,2.0,3.0,5.0,7.0,33.0,5.0,210
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,10,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d10_align0p7_mcs10,False,3530,2.0,3.0,5.0,8.0,28.0,5.0,211
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,20,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d20_align0p5_mcs5,False,3397,2.0,3.0,5.0,7.0,39.0,5.0,212
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,20,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d20_align0p5_mcs10,False,3574,2.0,3.0,6.0,8.0,39.0,6.0,213
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,20,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d20_align0p7_mcs5,False,3397,2.0,3.0,5.0,7.0,39.0,5.0,214
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,20,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d20_align0p7_mcs10,False,3574,2.0,3.0,6.0,8.0,39.0,6.0,215
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,30,0.5,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d30_align0p5_mcs5,False,3630,2.0,3.0,5.0,7.0,36.0,5.0,216
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,30,0.5,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d30_align0p5_mcs10,False,3601,2.0,3.0,5.0,8.0,39.0,5.0,217
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,30,0.7,5,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d30_align0p7_mcs5,False,3630,2.0,3.0,5.0,7.0,36.0,5.0,218
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,30,0.7,10,outputs/runs/T11273_gnn/paraphrase_multilingual_mpnet_base_v2/d30_align0p7_mcs10,False,3601,2.0,3.0,5.0,8.0,39.0,5.0,219
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,2,0.5,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d2_align0p5_mcs5,True,3890,2.0,3.0,4.0,6.0,16.0,4.0,300
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,2,0.5,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d2_align0p5_mcs10,False,4416,2.0,3.0,5.0,7.0,30.0,5.0,301
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,2,0.7,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d2_align0p7_mcs5,False,3890,2.0,3.0,4.0,6.0,16.0,4.0,302
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,2,0.7,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d2_align0p7_mcs10,False,4416,2.0,3.0,5.0,7.0,30.0,5.0,303
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,5,0.5,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d5_align0p5_mcs5,False,3495,2.0,3.0,5.0,6.0,26.0,5.0,304
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,5,0.5,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d5_align0p5_mcs10,False,3748,2.0,3.0,5.0,8.0,38.0,5.0,305
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,5,0.7,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d5_align0p7_mcs5,False,3495,2.0,3.0,5.0,6.0,26.0,5.0,306
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,5,0.7,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d5_align0p7_mcs10,False,3748,2.0,3.0,5.0,8.0,38.0,5.0,307
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,10,0.5,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d10_align0p5_mcs5,False,3492,2.0,3.0,5.0,6.0,26.0,5.0,308
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,10,0.5,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d10_align0p5_mcs10,False,3704,2.0,3.0,5.0,8.0,39.0,5.0,309
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,10,0.7,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d10_align0p7_mcs5,False,3492,2.0,3.0,5.0,6.0,26.0,5.0,310
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,10,0.7,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d10_align0p7_mcs10,False,3704,2.0,3.0,5.0,8.0,39.0,5.0,311
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,20,0.5,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d20_align0p5_mcs5,False,3534,2.0,3.0,5.0,7.0,31.0,5.0,312
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,20,0.5,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d20_align0p5_mcs10,False,3802,2.0,3.0,5.0,8.0,31.0,5.0,313
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,20,0.7,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d20_align0p7_mcs5,False,3534,2.0,3.0,5.0,7.0,31.0,5.0,314
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,20,0.7,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d20_align0p7_mcs10,False,3802,2.0,3.0,5.0,8.0,31.0,5.0,315
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,30,0.5,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d30_align0p5_mcs5,False,3393,2.0,3.0,5.0,6.0,33.0,5.0,316
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,30,0.5,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d30_align0p5_mcs10,False,3796,2.0,3.0,5.0,7.0,39.0,5.0,317
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,30,0.7,5,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d30_align0p7_mcs5,False,3393,2.0,3.0,5.0,6.0,33.0,5.0,318
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,30,0.7,10,outputs/runs/T11273_gnn/qwen3_embedding_0_6b/d30_align0p7_mcs10,False,3796,2.0,3.0,5.0,7.0,39.0,5.0,319
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,2,0.5,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d2_align0p5_mcs5,True,4512,1.0,3.0,5.0,7.0,30.0,5.0,260
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,2,0.5,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d2_align0p5_mcs10,False,4640,2.0,3.0,5.0,7.0,31.0,5.0,261
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,2,0.7,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d2_align0p7_mcs5,True,4512,1.0,3.0,5.0,7.0,30.0,5.0,262
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,2,0.7,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d2_align0p7_mcs10,False,4640,2.0,3.0,5.0,7.0,31.0,5.0,263
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,5,0.5,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d5_align0p5_mcs5,False,3312,2.0,3.0,5.0,6.0,31.0,5.0,264
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,5,0.5,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d5_align0p5_mcs10,False,3749,2.0,3.0,5.0,7.0,31.0,5.0,265
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,5,0.7,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d5_align0p7_mcs5,False,3312,2.0,3.0,5.0,6.0,31.0,5.0,266
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,5,0.7,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d5_align0p7_mcs10,False,3749,2.0,3.0,5.0,7.0,31.0,5.0,267
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,10,0.5,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d10_align0p5_mcs5,False,3376,2.0,3.0,5.0,6.0,32.0,5.0,268
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,10,0.5,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d10_align0p5_mcs10,False,3683,2.0,3.0,5.0,7.0,31.0,5.0,269
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,10,0.7,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d10_align0p7_mcs5,False,3376,2.0,3.0,5.0,6.0,32.0,5.0,270
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,10,0.7,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d10_align0p7_mcs10,False,3683,2.0,3.0,5.0,7.0,31.0,5.0,271
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,20,0.5,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d20_align0p5_mcs5,False,3386,2.0,3.0,5.0,6.0,31.0,5.0,272
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,20,0.5,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d20_align0p5_mcs10,False,3911,2.0,3.0,6.0,8.0,31.0,6.0,273
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,20,0.7,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d20_align0p7_mcs5,False,3386,2.0,3.0,5.0,6.0,31.0,5.0,274
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,20,0.7,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d20_align0p7_mcs10,False,3911,2.0,3.0,6.0,8.0,31.0,6.0,275
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,30,0.5,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d30_align0p5_mcs5,False,3264,2.0,3.0,5.0,6.849999999999909,31.0,5.0,276
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,30,0.5,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d30_align0p5_mcs10,False,3931,2.0,3.0,5.0,7.0,31.0,5.0,277
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,30,0.7,5,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d30_align0p7_mcs5,False,3264,2.0,3.0,5.0,6.849999999999909,31.0,5.0,278
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,30,0.7,10,outputs/runs/T11273_gnn/snowflake_arctic_embed_l_v2/d30_align0p7_mcs10,False,3931,2.0,3.0,5.0,7.0,31.0,5.0,279

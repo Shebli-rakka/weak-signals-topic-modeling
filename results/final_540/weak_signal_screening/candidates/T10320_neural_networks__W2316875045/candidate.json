@@ -1,0 +1,49 @@
+{
+  "TA": "1999",
+  "candidate_id": "T10320_neural_networks__W2316875045",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 3
+    },
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 12,
+    "articles_integrated_after_creation": 3,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 3,
+      "Tfirst": 6
+    }
+  },
+  "date": "1999-01-01",
+  "doi": "10.5687/iscie.12.739",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 1,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 164,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 1999,
+    "TI": 2002.0,
+    "TT": 2002.0,
+    "final_global_topic_id": 1203.0,
+    "global_topic_id_at_TI": 1203.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "On Input Invariance of Fuzzy Classifiers with Learning Capability",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2316875045",
+  "year": 1999
+}

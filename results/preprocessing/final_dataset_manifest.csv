@@ -1,0 +1,7 @@
+topic_id,slug,dataset_role,expected_relative_path,official_rows,official_unique_articles,git_policy,review_status
+T10211,T10211_drug_discovery,article_topic,by_topic/T10211_drug_discovery/final/final_T10211_drug_discovery_article_topic_dataset.parquet,227758,167125,external,not supplied in review archive
+T10211,T10211_drug_discovery,unique_articles,by_topic/T10211_drug_discovery/final/final_T10211_drug_discovery_unique_articles.parquet,167125,167125,external,not supplied in review archive
+T10320,T10320_neural_networks,article_topic,by_topic/T10320_neural_networks/final/final_T10320_neural_networks_article_topic_dataset.parquet,238200,172536,external,not supplied in review archive
+T10320,T10320_neural_networks,unique_articles,by_topic/T10320_neural_networks/final/final_T10320_neural_networks_unique_articles.parquet,172536,172536,external,not supplied in review archive
+T11273,T11273_gnn,article_topic,by_topic/T11273_gnn/final/final_T11273_gnn_article_topic_dataset.parquet,45340,33933,external,not supplied in review archive
+T11273,T11273_gnn,unique_articles,by_topic/T11273_gnn/final/final_T11273_gnn_unique_articles.parquet,33933,33933,external,not supplied in review archive

@@ -1,0 +1,49 @@
+{
+  "TA": "2006",
+  "candidate_id": "T10320_neural_networks__W2155692356",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 3
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 14,
+    "articles_integrated_after_creation": 3,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 1
+    }
+  },
+  "date": "2006-01-01",
+  "doi": "10.1109/ijcnn.2006.246869",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 6,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 173,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2006,
+    "TI": 2014.0,
+    "TT": 2014.0,
+    "final_global_topic_id": 1110.0,
+    "global_topic_id_at_TI": 1110.0,
+    "integration_delay_years": 8.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "The Learning and Dynamics of VSF-Network",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2155692356",
+  "year": 2006
+}

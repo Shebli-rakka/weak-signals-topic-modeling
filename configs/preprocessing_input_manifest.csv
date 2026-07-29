@@ -1,0 +1,6 @@
+input_key,path_relative_to_input_root,format,required_columns_or_content,required,git_policy,role
+topic_selection,rapport_selection_work_ids_with_scores.csv,CSV,"article/work identifier; matched topic identifier; topic_distance or topic_score",yes,external,"Select article-topic rows for T10211, T10320, and T11273"
+publication_dates,global_files_filtered/work2date_filtered.parquet,Parquet,"article/work identifier; year or date",yes,external,"Add publication year"
+dois,global_files_filtered/work2doi_filtered.parquet,Parquet,"article/work identifier; DOI",yes,external,"Add DOI and filter missing DOI"
+texts,topic_files_filtered/works2text_byTopic/*.parquet,Parquet,"article/work identifier; title; text or abstract",yes,external,"Add title/text, detect language, and count words"
+initial_selection_generator,not supplied,Python or shell,not verified,no,missing,"Upstream generation of rapport_selection_work_ids_with_scores.csv"

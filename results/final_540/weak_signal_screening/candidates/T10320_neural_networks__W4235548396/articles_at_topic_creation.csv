@@ -1,0 +1,7 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W3137433939,Alternative implementations of hybrid branch predictors,10.5555/225160.225200,1995-12-01,1995,TOAfirst,1995,2002.0,2002.0,7.0,1005.0,1769.0,0.9692,0.0308
+W4235548396,Alternative implementations of hybrid branch predictors,10.1109/micro.1995.476833,1995-11-01,1995,TOAfirst,1995,2002.0,2002.0,7.0,1005.0,1769.0,0.9684,0.0315999999999999
+W1844483758,Designing dynamic two-level branch predictors based on pattern locality,10.1007/bfb0024774,1996-01-01,1996,TOAfirst,1996,2002.0,2002.0,6.0,1005.0,1769.0,0.9742,0.0258
+W2124402026,Predicting conditional branches with fusion-based hybrid predictors,10.5555/645989.674307,2002-09-22,2002,Tfirst,2002,2002.0,2002.0,0.0,1005.0,1769.0,0.9943,0.0057
+W2137066364,Dynamic branch prediction using neural networks,10.1109/dsd.2001.952279,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,1005.0,1769.0,0.9892,0.0108
+W4247440369,Dynamic branch prediction for a VLIW processor,10.1109/pact.2000.888345,2002-11-07,2002,Tfirst,2002,2002.0,2002.0,0.0,1005.0,1769.0,0.9077,0.0923

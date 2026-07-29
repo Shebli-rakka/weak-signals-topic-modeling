@@ -1,0 +1,5 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2080040912,TRAINING RECURRENT NEURAL NETWORKS — THE MINIMAL TRAJECTORY ALGORITHM,10.1142/s0129065792000097,1992-01-01,1992,Tlate,1992,1989.0,1992.0,0.0,160.0,397.0,0.9996,0.0003999999999999
+W2154890045,Gradient calculations for dynamic recurrent neural networks: a survey,10.1109/72.410363,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,160.0,397.0,0.9998,0.0001999999999999
+W2103143989,Simple learning algorithm for recurrent networks to realize short-term memories,10.1109/ijcnn.1998.687232,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,1175.0,397.0,0.9999,9.9999999999989e-05
+W2159453018,Unified formulation for training recurrent networks with derivative adaptive critics,10.1109/icnn.1997.614397,2002-11-22,2002,Tfirst,2002,2002.0,2002.0,0.0,1175.0,397.0,0.9985,0.0014999999999999

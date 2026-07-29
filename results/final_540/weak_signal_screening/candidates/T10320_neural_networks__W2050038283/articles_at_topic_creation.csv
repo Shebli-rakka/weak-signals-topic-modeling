@@ -1,0 +1,13 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2050038283,Wind power forecasting using advanced neural networks models,10.1109/60.556376,1996-01-01,1996,TOAfirst,1996,2003.0,2003.0,7.0,548.0,548.0,0.9873,0.0127
+W2046580214,A neural networks approach for wind speed prediction,10.1016/s0960-1481(98)00001-9,1998-03-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,548.0,548.0,0.9926,0.0073999999999999
+W2100206446,Control of wind turbines using memory-based method,10.1109/acc.1998.707299,1998-01-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,548.0,548.0,0.9933,0.0067
+W1977653081,A comparison of various forecasting techniques applied to mean hourly wind speed time series,10.1016/s0960-1481(99)00125-1,2000-09-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,548.0,548.0,0.9948,0.0051999999999999
+W2064110749,Control of wind turbines using memory-based method,10.1016/s0167-6105(99)00129-4,2000-04-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,548.0,548.0,0.9919,0.0080999999999999
+W1990131475,Comparative Analysis of Regression and Artificial Neural Network Models for Wind Turbine Power Curve Estimation,10.1115/1.1413216,2001-07-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,548.0,548.0,0.994,0.006
+W2102234102,A fuzzy expert system for the forecasting of wind speed and power generation in wind farms,10.1109/pica.2001.932320,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,548.0,548.0,0.9866,0.0133999999999999
+W2112391641,Neural network for wind power generation with compressing function,10.1109/icnn.1997.611648,2002-11-22,2002,TOAfirst,2002,2003.0,2003.0,1.0,548.0,548.0,0.9914,0.0086
+W2160157370,Wind pattern recognition in neural fuzzy wind turbine control system,10.1109/ijcf.1994.375084,2002-12-17,2002,TOAfirst,2002,2003.0,2003.0,1.0,548.0,548.0,0.9926,0.0073999999999999
+W2504470724,Using neural networks to estimate wind turbine power generation,10.1109/pesw.2001.917195,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,548.0,548.0,0.9923,0.0077
+W2126484602,Wind turbine power estimation by neural networks with Kalman filter training on a SIMD parallel machine,10.1109/ijcnn.1999.836215,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,548.0,548.0,0.995,0.005
+W2242108624,Identification Of Blade Vibration Causes In Wind Turbine Generators,10.2495/data030151,2003-11-24,2003,Tfirst,2003,2003.0,2003.0,0.0,548.0,548.0,0.9911,0.0089

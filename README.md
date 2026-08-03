@@ -83,3 +83,7 @@ Large experimental artifacts are not included in this repository:
 - cluster logs
 
 These files are stored separately on the LIP6 cluster.
+
+## Cluster data layout
+
+See [`docs/CLUSTER_LAYOUT.md`](docs/CLUSTER_LAYOUT.md) for the portable GitLab/cluster organization and path conventions.

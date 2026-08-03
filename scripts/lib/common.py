@@ -64,7 +64,8 @@ def load_models(path: Path | None = None) -> list[dict[str, Any]]:
 
 
 def topic_dataset_path(topic_slug: str) -> Path:
-    return FILTERED_DIR / topic_slug / "final" / f"final_{topic_slug}_unique_articles.parquet"
+    # Portable from <workspace>/code/weak-signals-topic-modeling.
+    return Path("../../data/processed") / topic_slug / "unique_articles.parquet"
 
 
 def first_existing(columns: list[str], candidates: list[str]) -> str | None:

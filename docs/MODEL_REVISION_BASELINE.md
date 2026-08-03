@@ -14,7 +14,7 @@ the recorded revision matches.
 | `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | `4328cf26390c98c5e3c738b4460a05b95f4911f5` |
 | `sentence-transformers/LaBSE` | `836121a0533e5664b21c7aacc5d22951f2b8b25b` |
 | `intfloat/multilingual-e5-large` | `3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3` |
-| `Snowflake/snowflake-arctic-embed-l-v2.0` | `0e9d59f2885649c6c1e6bd6cdb2d2e79c5b27f3b` |
+| `Snowflake/snowflake-arctic-embed-l-v2.0` | `ac6544c8a46e00af67e330e85a9028c66b8cfd9a` |
 | `BAAI/bge-m3` | `5617a9f61b028005a4858fdac845db406aefb181` |
 | `Qwen/Qwen3-Embedding-0.6B` | `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3` |
 | `BAAI/bge-small-en-v1.5` | `5c38ec7c405ec4b44b94cc5a9bb96e735b38267a` |

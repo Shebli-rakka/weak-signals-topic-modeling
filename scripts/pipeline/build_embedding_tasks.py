@@ -26,7 +26,7 @@ def main() -> None:
                     "model_revision": model["revision"],
                     "embedding_dim_expected": model["expected_dimension"],
                     "input_dataset_path": topic_dataset_path(info["topic_slug"]),
-                    "embedding_output_dir": PROJECT_DIR / "outputs/embeddings" / info["topic_slug"] / model["model_slug"],
+                    "embedding_output_dir": Path("outputs/embeddings") / info["topic_slug"] / model["model_slug"],
                 }
             )
             task_id += 1

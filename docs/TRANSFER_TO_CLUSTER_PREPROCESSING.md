@@ -6,7 +6,7 @@ The code is part of the same clean GitLab repository as topic modeling. Raw inpu
 
 ```bash
 ssh shebli@front.convergence.lip6.fr
-cd /local/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE
+cd /path/to/legacy-topic-modeling
 git -C 03_SEPARATE_TOPIC_MODELING_GITLAB_CLEAN pull
 cd 03_SEPARATE_TOPIC_MODELING_GITLAB_CLEAN
 ```
@@ -17,7 +17,7 @@ cd 03_SEPARATE_TOPIC_MODELING_GITLAB_CLEAN
 cp configs/preprocessing.env.example configs/preprocessing.env
 ```
 
-Set `PREPROCESSING_INPUT_DIR` to the existing `SOUS_ENSEMBLE_SELECTION_TOP3_TOPICS-distance` directory. Do not change the thresholds when reproducing the official corpora.
+Set `PREPROCESSING_INPUT_DIR` to the existing `top3_topics` directory. Do not change the thresholds when reproducing the official corpora.
 
 ## Submit
 

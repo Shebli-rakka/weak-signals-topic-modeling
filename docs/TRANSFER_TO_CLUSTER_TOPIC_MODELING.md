@@ -5,13 +5,13 @@
 Local clean repository:
 
 ```text
-/local/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING_GITLAB_CLEAN
+/path/to/legacy-topic-modeling_GITLAB_CLEAN
 ```
 
 Cluster execution directory:
 
 ```text
-/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+/path/to/legacy-topic-modeling
 ```
 
 The required topic-specific input datasets must already be available relative
@@ -27,8 +27,8 @@ Run this command from `departmentofeagles`. It transfers the pipeline without
 the Git metadata, generated results, caches, or logs:
 
 ```bash
-LOCAL_REPO=/local/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING_GITLAB_CLEAN
-REMOTE_REPO=/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+LOCAL_REPO=/path/to/legacy-topic-modeling_GITLAB_CLEAN
+REMOTE_REPO=/path/to/legacy-topic-modeling
 
 rsync -avh --progress --partial \
   --exclude '.git/' \
@@ -50,7 +50,7 @@ removed.
 ```bash
 ssh shebli@front.convergence.lip6.fr
 
-cd /home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+cd /path/to/legacy-topic-modeling
 
 chmod +x scripts/*.sh slurm/*.slurm
 bash scripts/setup_topic_modeling_env_cluster.sh
@@ -59,7 +59,7 @@ bash scripts/setup_topic_modeling_env_cluster.sh
 The topic-modeling jobs use:
 
 ```text
-/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
+${PYTHON_BIN}
 ```
 
 Check the environment:
@@ -78,7 +78,7 @@ find logs -maxdepth 1 -type f \( -name '*.out' -o -name '*.err' \) -printf '%f\n
 ## Build the task files
 
 ```bash
-PYTHON=/home/shebli/.conda/envs/topic_modeling_gpu_py310/bin/python
+PYTHON=${PYTHON_BIN}
 
 "$PYTHON" scripts/pipeline/build_embedding_tasks.py
 "$PYTHON" scripts/pipeline/build_experiment_grid.py
@@ -142,8 +142,8 @@ Replace `JOB_ID` with the submitted job identifier.
 Run this from `departmentofeagles` after the cluster jobs finish:
 
 ```bash
-LOCAL_REPO=/local/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING_GITLAB_CLEAN
-REMOTE_REPO=/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING
+LOCAL_REPO=/path/to/legacy-topic-modeling_GITLAB_CLEAN
+REMOTE_REPO=/path/to/legacy-topic-modeling
 
 mkdir -p "$LOCAL_REPO/outputs"
 

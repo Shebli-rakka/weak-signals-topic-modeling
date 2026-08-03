@@ -38,8 +38,8 @@ def main() -> None:
                                 "hdbscan_min_cluster_size": mcs,
                                 "hdbscan_min_samples": mcs,
                                 "input_dataset_path": topic_dataset_path(info["topic_slug"]),
-                                "embedding_output_dir": PROJECT_DIR / "outputs/embeddings" / info["topic_slug"] / model["model_slug"],
-                                "run_output_dir": PROJECT_DIR / "outputs/runs" / info["topic_slug"] / model["model_slug"] / run_name,
+                                "embedding_output_dir": Path("outputs/embeddings") / info["topic_slug"] / model["model_slug"],
+                                "run_output_dir": Path("outputs/runs") / info["topic_slug"] / model["model_slug"] / run_name,
                             }
                         )
                         config_id += 1

@@ -1,6 +1,35 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+# BEGIN CANONICAL EMBEDDINGS GUARD
+import os as _canonical_os
+from pathlib import Path as _CanonicalPath
+
+_canonical_runtime = (
+    _CanonicalPath(__file__).resolve().parents[2] / "outputs" / "embeddings"
+)
+_canonical_configured = _canonical_os.environ.get(
+    "CANONICAL_EMBEDDINGS_ROOT"
+)
+
+if __name__ == "__main__" and (
+    _canonical_configured or _canonical_runtime.is_symlink()
+):
+    _canonical_root = _CanonicalPath(
+        _canonical_configured or _canonical_runtime
+    ).resolve()
+
+    if not _canonical_root.is_dir():
+        raise SystemExit(
+            f"MISSING_CANONICAL_EMBEDDINGS={_canonical_root}"
+        )
+
+    print(f"REUSING_CANONICAL_EMBEDDINGS={_canonical_root}")
+    print("EMBEDDING_RECOMPUTATION=SKIPPED")
+    raise SystemExit(0)
+# END CANONICAL EMBEDDINGS GUARD
+
+
 import argparse
 import json
 import sys

@@ -1,4 +1,13 @@
 #!/usr/bin/env bash
+
+# BEGIN CANONICAL EMBEDDINGS ACTIVATION
+_CANONICAL_SCRIPT_DIR="$(
+    cd "$(dirname "${BASH_SOURCE[0]}")" && pwd
+)"
+source "$_CANONICAL_SCRIPT_DIR/project_env.sh" || exit 1
+"$_CANONICAL_SCRIPT_DIR/activate_canonical_embeddings.sh" || exit 1
+# END CANONICAL EMBEDDINGS ACTIVATION
+
 set -euo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"

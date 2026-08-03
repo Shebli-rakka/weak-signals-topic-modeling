@@ -10,7 +10,7 @@
 
 set -euo pipefail
 SLURM_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-source "${SLURM_DIR}/../scripts/project_env.sh"
+source "${SLURM_SUBMIT_DIR:?SLURM_SUBMIT_DIR is not set}/scripts/project_env.sh"
 cd "${PROJECT_DIR}"
 echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"

@@ -6,9 +6,9 @@
     "top15_by_topic": "Fifteen highest silhouette scores selected independently for each dataset."
   },
   "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256": "8ff8a89435199d1c87854c459bd60c4a9419d5ea9589b29a2142ee42cb87e3c8",
   "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
-  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit": "6628bae28a94973d587b8751edb45555638df414",
   "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "excluded_runs": {
     "alignment_0_3_sensitivity_runs": "Not included. The source contains only alignment thresholds 0.5 and 0.7."
@@ -16,7 +16,7 @@
   "generating_scripts": [
     "scripts/figures/generate_silhouette_summary_figures.py"
   ],
-  "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
+  "generation_time_utc": "2026-08-04T13:46:47.070511+00:00",
   "grid": {
     "alignment_thresholds": [
       0.5,

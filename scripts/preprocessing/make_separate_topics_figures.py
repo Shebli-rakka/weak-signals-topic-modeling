@@ -184,8 +184,8 @@ def per_topic_figures(output_dir: Path, topic_id: str) -> None:
 
 
 def comparison_figures(output_dir: Path, topic_ids: list[str]) -> None:
-    png = output_dir / "figures/png"
-    pdf = output_dir / "figures/pdf"
+    png = output_dir / "comparison/figures/png"
+    pdf = output_dir / "comparison/figures/pdf"
     summary = read_required(output_dir / "comparison/separate_topics_summary.csv")
     labels = summary["label"].tolist()
     plot_bar(labels, summary["final_unique_articles"].tolist(), "Final Unique Articles by Topic", "Unique articles", png / "figure_01_comparison_final_unique_articles_by_topic.png", pdf / "figure_01_comparison_final_unique_articles_by_topic.pdf", "#2F6F9F")

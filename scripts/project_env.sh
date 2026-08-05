@@ -6,9 +6,11 @@ PROJECT_ENV_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 export PROJECT_DIR="${PROJECT_DIR:-$(cd -- "${PROJECT_ENV_DIR}/.." && pwd)}"
 export WEAK_SIGNALS_ROOT="${WEAK_SIGNALS_ROOT:-$(cd -- "${PROJECT_DIR}/../.." && pwd)}"
 export WEAK_SIGNALS_DATA_ROOT="${WEAK_SIGNALS_DATA_ROOT:-${WEAK_SIGNALS_ROOT}/data}"
-export RAW_DATA_DIR="${RAW_DATA_DIR:-${WEAK_SIGNALS_DATA_ROOT}/raw/top3_topics}"
+export RAW_DATA_DIR="${RAW_DATA_DIR:-${WEAK_SIGNALS_DATA_ROOT}/raw/SOUS_ENSEMBLE_SELECTION_TOP3_TOPICS-distance}"
 export PROCESSED_DATA_DIR="${PROCESSED_DATA_DIR:-${WEAK_SIGNALS_DATA_ROOT}/processed}"
 export FILTERED_DIR="${FILTERED_DIR:-${PROCESSED_DATA_DIR}}"
+export EMBEDDING_OUTPUT_ROOT="${EMBEDDING_OUTPUT_ROOT:-outputs/embeddings}"
+export RUN_OUTPUT_ROOT="${RUN_OUTPUT_ROOT:-outputs/runs}"
 
 RUNTIME_ENV="${WEAK_SIGNALS_RUNTIME_ENV:-${WEAK_SIGNALS_ROOT}/environment/runtime.env}"
 if [[ -f "${RUNTIME_ENV}" ]]; then

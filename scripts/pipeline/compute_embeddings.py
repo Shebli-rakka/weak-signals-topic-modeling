@@ -1,37 +1,9 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
-# BEGIN CANONICAL EMBEDDINGS GUARD
-import os as _canonical_os
-from pathlib import Path as _CanonicalPath
-
-_canonical_runtime = (
-    _CanonicalPath(__file__).resolve().parents[2] / "outputs" / "embeddings"
-)
-_canonical_configured = _canonical_os.environ.get(
-    "CANONICAL_EMBEDDINGS_ROOT"
-)
-
-if __name__ == "__main__" and (
-    _canonical_configured or _canonical_runtime.is_symlink()
-):
-    _canonical_root = _CanonicalPath(
-        _canonical_configured or _canonical_runtime
-    ).resolve()
-
-    if not _canonical_root.is_dir():
-        raise SystemExit(
-            f"MISSING_CANONICAL_EMBEDDINGS={_canonical_root}"
-        )
-
-    print(f"REUSING_CANONICAL_EMBEDDINGS={_canonical_root}")
-    print("EMBEDDING_RECOMPUTATION=SKIPPED")
-    raise SystemExit(0)
-# END CANONICAL EMBEDDINGS GUARD
-
-
 import argparse
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -84,7 +56,29 @@ def main() -> None:
             "Embedding task model_revision does not match "
             f"configs/embedding_models.yaml for {model['model_slug']}"
         )
-    out_dir = ensure_dir(Path(task["embedding_output_dir"]))
+    out_dir = Path(task["embedding_output_dir"])
+    protected_historical_roots = []
+    canonical_root_text = os.environ.get("CANONICAL_EMBEDDINGS_ROOT")
+    if canonical_root_text:
+        protected_historical_roots.append(
+            Path(canonical_root_text).expanduser().resolve()
+        )
+    historical_runtime = PROJECT_DIR / "outputs/embeddings"
+    if historical_runtime.is_symlink():
+        protected_historical_roots.append(historical_runtime.resolve())
+    resolved_output = out_dir.resolve()
+    for historical_root in protected_historical_roots:
+        if (
+            resolved_output == historical_root
+            or historical_root in resolved_output.parents
+        ):
+            raise ValueError(
+                "Refusing to write into the historical canonical embeddings. "
+                "Use the historical-reuse pipeline mode, or set "
+                "EMBEDDING_OUTPUT_ROOT to a separate directory for a "
+                "verified recomputation."
+            )
+    out_dir = ensure_dir(out_dir)
     emb_path = out_dir / "embeddings.npy"
     if emb_path.exists() and not args.overwrite:
         metadata_path = out_dir / "embedding_metadata.json"

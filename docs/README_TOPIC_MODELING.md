@@ -10,8 +10,12 @@ filtered scientific corpora:
 The expected input for each corpus is:
 
 ```text
-../02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic/<topic_slug>/final/final_<topic_slug>_unique_articles.parquet
+<FILTERED_DIR>/<topic_slug>/unique_articles.parquet
 ```
+
+With the standard delivery layout, `FILTERED_DIR` is
+`<workspace>/data/processed`. The preprocessing stage publishes this canonical
+file directly while retaining its detailed `by_topic` audit outputs.
 
 The current experiment contains:
 
@@ -136,7 +140,7 @@ when needed:
 ```bash
 export PROJECT_DIR="$PWD"
 export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
-export FILTERED_DIR="/path/to/02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic"
+export FILTERED_DIR="/path/to/data/processed"
 ```
 
 The same variables are propagated to all Python and SLURM stages, so the
@@ -167,19 +171,31 @@ sbatch slurm/check_topic_modeling_env.slurm
 cd /path/to/03_SEPARATE_TOPIC_MODELING
 export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
 
-bash scripts/submit_topic_modeling_pipeline_cluster.sh
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode historical-reuse
 ```
 
-The submission script creates `logs/`, rebuilds both task grids, and enforces
-the dependency chain `environment check → model download → embeddings → 540
-topic-modeling configurations → collection and figures`. Do not also submit
-the individual stages unless intentionally running the manual alternative.
+This mode reuses the complete imported historical artifacts and submits only
+the environment check followed by collection and figures. It never attributes
+the later pinned revisions to the historical embeddings. A missing historical
+run is a hard failure.
 
-After adopting a new model-revision baseline in a checkout containing older
-embeddings or runs, explicitly opt into recomputation; stale files without
-matching revision metadata are rejected. `EMBED_EXTRA_ARGS=--overwrite` and
-`TM_EXTRA_ARGS=--overwrite` can be set for the corresponding SLURM stages when
-a deliberate rebuild is required.
+For a new revision-verified execution, use:
+
+```bash
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode verified-recompute
+```
+
+The verified mode creates `logs/`, rebuilds both task grids, and enforces the
+dependency chain `environment check → model download → embeddings → 540
+topic-modeling configurations → collection and figures`. Its outputs are kept
+separate under `outputs/verified_recompute/` by default.
+
+Within `verified-recompute`, stale files without matching revision metadata are
+rejected. `EMBED_EXTRA_ARGS=--overwrite` and `TM_EXTRA_ARGS=--overwrite` can be
+set for the corresponding SLURM stages when a deliberate rebuild is required.
+These flags never make historical artifacts revision-verified.
 
 Monitor jobs and inspect logs:
 

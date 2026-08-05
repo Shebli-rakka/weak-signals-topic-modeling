@@ -7,7 +7,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from scripts.lib.common import PROJECT_DIR, TOPICS, load_models, topic_dataset_path
+from scripts.lib.common import (
+    EMBEDDING_OUTPUT_ROOT,
+    PROJECT_DIR,
+    TOPICS,
+    load_models,
+    topic_dataset_path,
+)
 
 
 def main() -> None:
@@ -26,7 +32,9 @@ def main() -> None:
                     "model_revision": model["revision"],
                     "embedding_dim_expected": model["expected_dimension"],
                     "input_dataset_path": topic_dataset_path(info["topic_slug"]),
-                    "embedding_output_dir": Path("outputs/embeddings") / info["topic_slug"] / model["model_slug"],
+                    "embedding_output_dir": EMBEDDING_OUTPUT_ROOT
+                    / info["topic_slug"]
+                    / model["model_slug"],
                 }
             )
             task_id += 1

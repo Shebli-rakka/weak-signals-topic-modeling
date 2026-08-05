@@ -19,3 +19,7 @@ The original metadata does not contain Hugging Face model revisions. No
 revision has been inferred or invented. Therefore the existing artifacts are
 exactly verifiable and reusable, while the historical model snapshot cannot be
 claimed as fully reproducible from the metadata alone.
+
+Operationally, these files are accepted only by the explicit
+`historical-reuse` workflow. They are never accepted as revision-verified input
+to `verified-recompute`, whose outputs are stored separately.

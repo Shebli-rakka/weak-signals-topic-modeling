@@ -14,11 +14,11 @@ Cluster execution directory:
 /path/to/legacy-topic-modeling
 ```
 
-The required topic-specific input datasets must already be available relative
-to the cluster execution directory at:
+The required topic-specific input datasets must already be available under
+`FILTERED_DIR` at:
 
 ```text
-../02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic/<topic_slug>/final/final_<topic_slug>_unique_articles.parquet
+<FILTERED_DIR>/<topic_slug>/unique_articles.parquet
 ```
 
 ## Transfer code and configuration
@@ -94,8 +94,13 @@ Use exactly one of the following submission methods.
 ### Method A: project submission script
 
 ```bash
-bash scripts/submit_topic_modeling_pipeline_cluster.sh
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode historical-reuse
 ```
+
+Use `--mode verified-recompute` for a new execution with pinned and verified
+model revisions. Historical reuse does not submit embedding or topic-modeling
+jobs and fails if any of the 540 archived runs is missing.
 
 ### Method B: submit the stages manually
 
@@ -158,4 +163,3 @@ rsync -avh --progress --partial \
 
 Copy only selected run directories when detailed per-run outputs are required;
 the complete `outputs/runs/` tree can be large.
-

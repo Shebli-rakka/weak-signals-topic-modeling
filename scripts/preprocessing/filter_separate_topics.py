@@ -115,6 +115,10 @@ def topic_dir(output_dir: Path, topic_id: str) -> Path:
     return output_dir / "by_topic" / TOPICS[topic_id]["slug"]
 
 
+def canonical_topic_dir(output_dir: Path, topic_id: str) -> Path:
+    return output_dir / TOPICS[topic_id]["slug"]
+
+
 def ensure_output_dirs(output_dir: Path, topic_ids: list[str]) -> None:
     for rel in ["comparison", "reports", "figures/png", "figures/pdf"]:
         (output_dir / rel).mkdir(parents=True, exist_ok=True)
@@ -378,11 +382,21 @@ def process_topic(
     slug = info["slug"]
     save_parquet(df, base / f"final/final_{slug}_article_topic_dataset.parquet", logger)
     save_csv(df, base / f"final/final_{slug}_article_topic_dataset.csv", logger)
+    save_parquet(
+        df,
+        canonical_topic_dir(output_dir, topic_id) / "article_topic_dataset.parquet",
+        logger,
+    )
     best_sort = ["work_id", "topic_distance"] + (["topic_score"] if "topic_score" in df.columns else [])
     best_asc = [True, True] + ([False] if "topic_score" in df.columns else [])
     unique = df.sort_values(best_sort, ascending=best_asc).drop_duplicates("work_id")
     save_parquet(unique, base / f"final/final_{slug}_unique_articles.parquet", logger)
     save_csv(unique, base / f"final/final_{slug}_unique_articles.csv", logger)
+    save_parquet(
+        unique,
+        canonical_topic_dir(output_dir, topic_id) / "unique_articles.parquet",
+        logger,
+    )
 
     summary_df = pd.DataFrame(summary)
     save_csv(summary_df, base / "reports/filtering_summary.csv", logger)

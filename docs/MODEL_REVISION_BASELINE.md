@@ -35,3 +35,29 @@ Historical runs may still be collected to reproduce their derived tables and
 figures, but their missing revision provenance remains explicit. New
 embeddings and topic-model runs always record the requested and resolved
 revision and cannot silently reuse unverified historical arrays.
+
+## Explicit execution modes
+
+The top-level launcher requires one of two modes; there is no automatic mode
+selection:
+
+```bash
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode historical-reuse
+```
+
+`historical-reuse` validates and reuses the byte-identical imported embeddings
+and the complete set of 540 archived runs. It does not run embedding or topic
+modeling jobs and does not claim a model revision. If an archived run is
+missing, collection fails: a missing historical run cannot be reconstructed
+with verified revision provenance from these arrays.
+
+```bash
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode verified-recompute
+```
+
+`verified-recompute` downloads the nine pinned revisions and computes new
+embeddings and runs under `outputs/verified_recompute/`. It never writes into
+the historical canonical embedding directory. Requested and resolved commits
+must match before any new artifact can be reused.

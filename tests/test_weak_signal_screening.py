@@ -134,7 +134,7 @@ class ScreeningRegressionTests(unittest.TestCase):
         payload = {
             "reference_configuration": {
                 "trajectory_path": (
-                    "/home/shebli/project/outputs/runs/"
+                    "/example/project/outputs/runs/"
                     "document_trajectories.parquet"
                 )
             }

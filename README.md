@@ -1,10 +1,31 @@
 # Weak Signals in Scientific Corpora
 
-This repository contains the code and lightweight result summaries for a research internship project on detecting weak signals in scientific corpora using cumulative topic modeling.
+This directory contains the code component of the final research-internship
+delivery on detecting weak signals in scientific corpora using cumulative topic
+modeling.
+
+The complete operational delivery is installed on the LIP6 Convergence cluster:
+
+```text
+/home/zve/weak-signals
+```
+
+The code and lightweight versioned results are located in:
+
+```text
+/home/zve/weak-signals/code/weak-signals-scientific-papers
+```
+
+The GitLab repository versions the code, configurations, documentation, and
+lightweight final results. The complete 58.19 GB delivery, including raw and
+processed data, canonical embeddings, full runs, manifests, and logs, is stored
+on the cluster and is not contained in GitLab.
 
 ## Objective
 
-The goal is to identify scientific articles that first appear as outliers and later become integrated into emerging topics. These articles are treated as potential weak signals of future research directions.
+The goal is to identify scientific articles that first appear as outliers and
+later become integrated into emerging topics. These articles are treated as
+potential weak signals of future research directions.
 
 ## Final experiment
 
@@ -18,20 +39,28 @@ The final experimental grid contains:
 
 Total: 540 configurations.
 
-## Re-execution
+## Re-execution from the delivered cluster copy
 
-The pipeline is relocatable. From a fresh clone, set the Python interpreter and
-the processed-data root, then choose an explicit execution mode:
+On the LIP6 Convergence cluster, use the delivered workspace directly:
 
 ```bash
+export WEAK_SIGNALS_ROOT="/home/zve/weak-signals"
+export PROJECT_DIR="$WEAK_SIGNALS_ROOT/code/weak-signals-scientific-papers"
 export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
-export FILTERED_DIR="/path/to/data/processed"
+export FILTERED_DIR="$WEAK_SIGNALS_ROOT/data/processed"
+
+cd "$PROJECT_DIR"
 bash scripts/submit_topic_modeling_pipeline_cluster.sh \
   --mode historical-reuse
 ```
 
-Use `--mode verified-recompute` instead to build new embeddings and runs with
-the pinned model revisions. The two modes never mix their embedding artifacts.
+`historical-reuse` validates and reuses the delivered canonical embeddings and
+the complete 540 historical runs. It does not recompute missing historical
+artifacts or assign the later pinned revisions to them.
+
+Use `--mode verified-recompute` to build new embeddings and runs with the pinned
+model revisions. New outputs are written separately under
+`outputs/verified_recompute/`; the two modes never mix their artifacts.
 
 The final collection stage intentionally fails unless it finds exactly 540
 unique configuration summaries (`config_id` 0 through 539). See
@@ -50,20 +79,20 @@ unique configuration summaries (`config_id` 0 through 539). See
 
 ## Repository structure
 
-- configs/: experiment configuration files
-- scripts/: stable entry points plus functionally grouped implementations
-  - pipeline/: task generation, embeddings, topic modeling, and collection
-  - figures/: reproducible final-figure generators
-  - analysis/: audits, comparisons, and final summaries
-  - case_studies/: reusable and article-specific case studies
-  - screening/: weak-signal candidate selection and validation
-  - experiments/: optional and quick-test experiment runners
-  - maintenance/: output-cleaning and storage utilities
-  - preprocessing/: dataset preparation and validation
-  - lib/: shared Python helpers
-- slurm/: Slurm job scripts for the LIP6 cluster
-- docs/: documentation and result inventory
-- results/: lightweight final results, figures, tables, and selected case-study outputs
+- `configs/`: experiment configuration files
+- `scripts/`: stable entry points plus functionally grouped implementations
+  - `pipeline/`: task generation, embeddings, topic modeling, and collection
+  - `figures/`: reproducible final-figure generators
+  - `analysis/`: audits, comparisons, and final summaries
+  - `case_studies/`: reusable and article-specific case studies
+  - `screening/`: weak-signal candidate selection and validation
+  - `experiments/`: optional and quick-test experiment runners
+  - `maintenance/`: output-cleaning and storage utilities
+  - `preprocessing/`: dataset preparation and validation
+  - `lib/`: shared Python helpers
+- `slurm/`: Slurm job scripts for the LIP6 cluster
+- `docs/`: documentation and result inventory
+- `results/`: lightweight final results, figures, tables, and selected case-study outputs
 
 The stable full-pipeline entry point remains:
 
@@ -72,22 +101,38 @@ bash scripts/submit_topic_modeling_pipeline_cluster.sh \
   --mode historical-reuse
 ```
 
-SLURM jobs call the grouped implementation paths directly. When moving a
-script again, update both its SLURM caller and every documentation reference.
+Slurm jobs call the grouped implementation paths directly. When moving a
+script again, update both its Slurm caller and every documentation reference.
 
-## Large files
+## Complete cluster delivery
 
-Large experimental artifacts are not included in this repository:
+The following large artifacts are present in the cluster delivery but are not
+included in GitLab:
 
 - raw datasets
 - embeddings
 - full clustering outputs
-- full document trajectory parquet files
+- full document trajectory Parquet files
 - cache folders
 - cluster logs
 
-These files are stored separately on the LIP6 cluster.
+The main cluster layout is:
+
+```text
+/home/zve/weak-signals/
+├── code/weak-signals-scientific-papers/   # code and lightweight results
+├── data/raw/                              # source datasets
+├── data/processed/                        # canonical filtered datasets
+├── data/reference/canonical_embeddings/   # historical embeddings
+├── runs/                                  # preprocessing archives
+├── manifests/                             # transfer and provenance records
+└── logs/                                  # execution and delivery logs
+```
+
+Inside the code directory, `outputs/embeddings` is a portable relative symbolic
+link to `data/reference/canonical_embeddings`. The data are stored only once.
 
 ## Cluster data layout
 
-See [`docs/CLUSTER_LAYOUT.md`](docs/CLUSTER_LAYOUT.md) for the portable GitLab/cluster organization and path conventions.
+See [`docs/CLUSTER_LAYOUT.md`](docs/CLUSTER_LAYOUT.md) for the portable
+GitLab/cluster organization and path conventions.

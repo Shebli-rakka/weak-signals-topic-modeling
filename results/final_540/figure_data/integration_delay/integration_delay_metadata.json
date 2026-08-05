@@ -1,6 +1,6 @@
 {
   "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "canonical_source_sha256": "8ff8a89435199d1c87854c459bd60c4a9419d5ea9589b29a2142ee42cb87e3c8",
+  "canonical_source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
   "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
   "code_source_commit": "6628bae28a94973d587b8751edb45555638df414",
   "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
@@ -118,6 +118,7 @@
     "files_selected_from_final_summary": 540,
     "selection_rule": "Only run_output_dir values listed in the validated final 540 summary were processed."
   },
+  "path_portability_resynchronization": "Canonical source SHA-256 resynchronized after path-only portability normalization; scientific configuration columns are unchanged.",
   "provenance_schema_version": 2,
   "selected_input_files": [
     "outputs/runs/T10320_neural_networks/paraphrase_multilingual_minilm_l12_v2/d2_align0p5_mcs5/integration_delays.parquet",
@@ -665,7 +666,7 @@
   "selected_run_count": 540,
   "selection_rule": "Five configurations per topic minimize final_noise_ratio - 0.01*n_final_clusters - silhouette_sampled_final_window, with config_id as the deterministic tie-breaker.",
   "source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "source_sha256": "8ff8a89435199d1c87854c459bd60c4a9419d5ea9589b29a2142ee42cb87e3c8",
+  "source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
   "validated_conditions": [
     "integration_delay_years equals TI - TA",
     "integration_delay_years is strictly positive",

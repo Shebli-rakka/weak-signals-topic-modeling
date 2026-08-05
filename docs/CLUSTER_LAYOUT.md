@@ -5,9 +5,9 @@ versioned results. Large datasets remain on the cluster.
 
 ```text
 <workspace>/
-├── code/weak-signals-topic-modeling/   # GitLab checkout
+├── code/weak-signals-scientific-papers/   # GitLab checkout
 ├── data/
-│   ├── raw/top3_topics/
+│   ├── raw/SOUS_ENSEMBLE_SELECTION_TOP3_TOPICS-distance/
 │   └── processed/
 │       ├── T10211_drug_discovery/
 │       ├── T10320_neural_networks/

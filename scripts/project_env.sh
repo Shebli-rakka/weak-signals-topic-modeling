@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Shared, relocatable environment setup for local and Slurm entry points.
-# The repository is expected at <workspace>/code/weak-signals-topic-modeling.
+# The repository is expected at <workspace>/code/weak-signals-scientific-papers.
 PROJECT_ENV_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 export PROJECT_DIR="${PROJECT_DIR:-$(cd -- "${PROJECT_ENV_DIR}/.." && pwd)}"
 export WEAK_SIGNALS_ROOT="${WEAK_SIGNALS_ROOT:-$(cd -- "${PROJECT_DIR}/../.." && pwd)}"

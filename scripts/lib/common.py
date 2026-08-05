@@ -64,7 +64,7 @@ def load_models(path: Path | None = None) -> list[dict[str, Any]]:
 
 
 def topic_dataset_path(topic_slug: str) -> Path:
-    # Portable from <workspace>/code/weak-signals-topic-modeling.
+    # Portable from <workspace>/code/weak-signals-scientific-papers.
     return Path("../../data/processed") / topic_slug / "unique_articles.parquet"
 
 

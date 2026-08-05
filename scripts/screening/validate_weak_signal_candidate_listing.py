@@ -124,8 +124,12 @@ def reject_machine_paths(value: Any, *, location: str) -> None:
     elif isinstance(value, list):
         for index, item in enumerate(value):
             reject_machine_paths(item, location=f"{location}[{index}]")
-    elif isinstance(value, str) and MACHINE_PATH_PATTERN.search(value):
-        fail(f"Machine-specific absolute path at {location}: {value[:180]}")
+    elif isinstance(value, str):
+        path_value = value.strip()
+        if Path(path_value).is_absolute() or MACHINE_PATH_PATTERN.search(value):
+            fail(
+                f"Machine-specific absolute path at {location}: {value[:180]}"
+            )
 
 
 def require_integer(

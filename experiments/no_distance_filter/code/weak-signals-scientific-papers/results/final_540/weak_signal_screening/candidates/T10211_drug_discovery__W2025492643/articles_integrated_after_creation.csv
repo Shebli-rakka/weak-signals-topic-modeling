@@ -1,0 +1,57 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2096150327,A knowledge-driven approach to cluster validity assessment,10.1093/bioinformatics/bti317,2005-02-15,2005,Tlate,2005,2003.0,2005.0,0.0,317.0,605.0
+W2110658545,"OWA Operators for Gene Product Similarity, Clustering, and Knowledge Discovery",10.1109/nafips.2005.1548539,2005-12-10,2005,Tlate,2005,2003.0,2005.0,0.0,317.0,605.0
+W1548163913,Incorporating Biological Domain Knowledge into Cluster Validity Assessment,10.1007/11732242_2,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,317.0,605.0
+W2127536416,Assessing semantic similarity measures for the characterization of human regulatory pathways,10.1093/bioinformatics/btl042,2006-02-21,2006,Tlate,2006,2003.0,2006.0,0.0,317.0,605.0
+W2121343862,A new measure for functional similarity of gene products based on Gene Ontology,10.1186/1471-2105-7-302,2006-06-15,2006,TODlate,2006,2003.0,2007.0,1.0,317.0,605.0
+W2120155048,A transversal approach to predict gene product networks from ontology-based similarity,10.1186/1471-2105-8-235,2007-07-02,2007,Tlate,2007,2003.0,2007.0,0.0,317.0,605.0
+W2160483171,Novel metrics for evaluating the functional coherence of protein groups via protein semantic network,10.1186/gb-2007-8-7-r153,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,317.0,605.0
+W2085032889,Defining functional distances over Gene Ontology,10.1186/1471-2105-9-50,2008-01-25,2008,Tlate,2008,2003.0,2008.0,0.0,317.0,605.0
+W2100589086,GO Semantic Similarity Based Analysis for Huaman Protein Interactions,10.1109/ijcbs.2009.109,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,605.0,605.0
+W1997908929,"GOVis, A Gene Ontology Visualization Tool Based on Multi-Dimensional Values",10.2174/092986610791112675,2010-05-01,2010,Tfirst,2010,2010.0,2010.0,0.0,605.0,605.0
+W2042301222,An improved method for scoring protein-protein interactions using semantic similarity within the gene ontology,10.1186/1471-2105-11-562,2010-11-15,2010,Tfirst,2010,2010.0,2010.0,0.0,605.0,605.0
+W2141432425,Ontology- and graph-based similarity assessment in biological networks,10.1093/bioinformatics/btq477,2010-08-27,2010,Tfirst,2010,2010.0,2010.0,0.0,605.0,605.0
+W2142624595,seGOsa: Software environment for gene ontology-driven similarity assessment,10.1109/bibm.2010.5706624,2010-12-01,2010,Tfirst,2010,2010.0,2010.0,0.0,605.0,605.0
+W2154219988,Assessing the functional coherence of gene sets with metrics based on the Gene Ontology graph,10.1093/bioinformatics/btq203,2010-06-01,2010,Tfirst,2010,2010.0,2010.0,0.0,605.0,605.0
+W1968985955,Using semantic similarity to detect features in yeast protein complexes,10.1109/bibmw.2011.6112419,2011-11-01,2011,Tlate,2011,2010.0,2011.0,0.0,605.0,605.0
+W2039913027,Restructuring the Gene Ontology to emphasise regulative pathways and to improve gene similarity queries,10.1504/ijcbdd.2011.041411,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,605.0,605.0
+W2082048584,Assessing the functional coherence of modules found in multiple-evidence networks from Arabidopsis,10.1186/1471-2105-12-203,2011-05-25,2011,Tlate,2011,2010.0,2011.0,0.0,605.0,605.0
+W2123602182,A novel method to quantify gene set functional association based on gene ontology,10.1098/rsif.2011.0551,2011-10-13,2011,Tlate,2011,2010.0,2011.0,0.0,605.0,605.0
+W2142046354,GO-based Functional Dissimilarity of Gene Sets,10.1186/1471-2105-12-360,2011-09-01,2011,Tlate,2011,2010.0,2011.0,0.0,605.0,605.0
+W2163726287,Quantification of protein group coherence and pathway assignment using functional association,10.1186/1471-2105-12-373,2011-09-19,2011,Tlate,2011,2010.0,2011.0,0.0,605.0,605.0
+W2065982833,A Topology-Based Metric for Measuring Term Similarity in the Gene Ontology,10.1155/2012/975783,2012-05-15,2012,Tlate,2012,2010.0,2012.0,0.0,605.0,605.0
+W2145189015,On the Use of Gene Ontology Annotations to Assess Functional Similarity among Orthologs and Paralogs: A Short Report,10.1371/journal.pcbi.1002386,2012-02-16,2012,Tlate,2012,2010.0,2012.0,0.0,605.0,605.0
+W2058290061,Improving the Measurement of Semantic Similarity between Gene Ontology Terms and Gene Products: Insights from an Edge- and IC-Based Hybrid Method,10.1371/journal.pone.0066745,2013-05-31,2013,Tlate,2013,2010.0,2013.0,0.0,605.0,605.0
+W2131776976,"Assessing identity, redundancy and confounds in Gene Ontology annotations over time",10.1093/bioinformatics/bts727,2013-01-06,2013,Tlate,2013,2010.0,2013.0,0.0,605.0,605.0
+W2318454477,Semantic Similarities as Discriminative Features of Protein Complexes,10.2174/1574893611308030010,2013-05-01,2013,Tlate,2013,2010.0,2013.0,0.0,605.0,605.0
+W2419083544,A new gene ontology-based measure for the functional similarity of gene products,10.3760/cma.j.issn.0366-6999.20131252,2013-09-20,2013,Tlate,2013,2010.0,2013.0,0.0,605.0,605.0
+W2041752460,Evaluating the Significance of Protein Functional Similarity Based on Gene Ontology,10.1089/cmb.2014.0181,2014-11-01,2014,Tlate,2014,2010.0,2014.0,0.0,605.0,605.0
+W2054353873,Characterisation of semantic similarity on gene ontology based on a shortest path approach,10.1504/ijdmb.2014.062887,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,605.0,605.0
+W2076053451,Functional Abstraction as a Method to Discover Knowledge in Gene Ontologies,10.1371/journal.pone.0090191,2014-02-25,2014,Tlate,2014,2010.0,2014.0,0.0,605.0,605.0
+W2963997724,A web-based tool to analyze semantic similarity networks,10.1145/2649387.2660801,2014-09-20,2014,Tlate,2014,2010.0,2014.0,0.0,605.0,605.0
+W2204435176,An integrative measure of graph- and vector-based semantic similarity using information content distance,10.1109/bibm.2015.7359737,2015-11-01,2015,Tlate,2015,2010.0,2015.0,0.0,605.0,605.0
+W2261245081,simDEF: definition-based semantic similarity measure of gene ontology terms for functional similarity analysis of genes,10.1093/bioinformatics/btv755,2015-12-26,2015,Tlate,2015,2010.0,2015.0,0.0,605.0,605.0
+W2962755896,Analysing large biological data sets with an improved algorithm for MIC,10.1504/ijdmb.2015.071548,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,605.0,605.0
+W2468370847,Functional coherence metrics in protein families,10.1186/s13326-016-0076-y,2016-06-23,2016,Tlate,2016,2010.0,2016.0,0.0,605.0,605.0
+W2479117119,TopoICSim: a new semantic similarity measure based on gene ontology,10.1186/s12859-016-1160-0,2016-07-29,2016,Tlate,2016,2010.0,2016.0,0.0,605.0,605.0
+W2512938483,InteGO2: a web tool for measuring and visualizing gene semantic similarities using Gene Ontology,10.1186/s12864-016-2828-6,2016-08-31,2016,Tlate,2016,2010.0,2016.0,0.0,605.0,605.0
+W2594303713,GFD-Net: A novel semantic similarity methodology for the analysis of gene networks,10.1016/j.jbi.2017.02.013,2017-04-01,2017,Tlate,2017,2010.0,2017.0,0.0,605.0,605.0
+W2596389619,Exploring Approaches for Detecting Protein Functional Similarity within an Orthology-based Framework,10.1038/s41598-017-00465-5,2017-03-23,2017,Tlate,2017,2010.0,2017.0,0.0,605.0,605.0
+W2761050393,Evaluating the contributions of GO term properties to semantic similarity measurement,10.1504/ijdmb.2017.10008270,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,605.0,605.0
+W2770917308,A new hybrid semantic similarity measure using information content and topological features of the Gene Ontology graph,10.1109/iccci.2017.8117696,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,605.0,605.0
+W2776531206,Identifying term relations cross different gene ontology categories,10.1186/s12859-017-1959-3,2017-12-01,2017,Tlate,2017,2010.0,2017.0,0.0,605.0,605.0
+W4247726124,Evaluating the contributions of GO term properties to semantic similarity measurement,10.1504/ijdmb.2017.087181,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,605.0,605.0
+W2602328737,Assessment of Semantic Similarity between Proteins Using Information Content and Topological Properties of the Gene Ontology Graph,10.1109/tcbb.2017.2689762,2018-05-01,2018,Tlate,2018,2010.0,2018.0,0.0,605.0,605.0
+W2605794761,Investigating Correlation between Protein Sequence Similarity and Semantic Similarity Using Gene Ontology Annotations,10.1109/tcbb.2017.2695542,2018-05-01,2018,Tlate,2018,2010.0,2018.0,0.0,605.0,605.0
+W2792440843,Improving the measurement of semantic similarity by combining gene ontology and co-functional network: a random walk based approach,10.1186/s12918-018-0539-0,2018-03-01,2018,Tlate,2018,2010.0,2018.0,0.0,605.0,605.0
+W2794542467,Information Fusion in Biological Network Inference,10.2174/1574893612666170718145952,2018-03-26,2018,Tlate,2018,2010.0,2018.0,0.0,605.0,605.0
+W2885934743,EAPB: entropy-aware path-based metric for ontology quality,10.1186/s13326-018-0188-7,2018-08-10,2018,Tlate,2018,2010.0,2018.0,0.0,605.0,605.0
+W2890518679,Gene multifunctionality scoring using gene ontology,10.1142/s0219720018400188,2018-10-01,2018,Tlate,2018,2010.0,2018.0,0.0,605.0,605.0
+W3088745927,iNOA,10.1145/3417519.3417551,2020-08-21,2020,Tlate,2020,2010.0,2020.0,0.0,605.0,605.0
+W3165240900,A New Family of Similarity Measures for Scoring Confidence of Protein Interactions Using Gene Ontology,10.1109/tcbb.2021.3083150,2022-01-01,2022,Tlate,2022,2010.0,2022.0,0.0,605.0,605.0
+W4285192943,Ontologies in bioinformatics,10.1016/b978-0-12-822952-1.00021-8,2022-01-01,2022,Tlate,2022,2010.0,2022.0,0.0,605.0,605.0
+W4295873266,GOCompare: An R Package to Compare Functional Enrichment Analysis between Two Species,10.2139/ssrn.4201186,2022-01-01,2022,Tlate,2022,2010.0,2022.0,0.0,605.0,605.0
+W4322705315,A NOVEL SEMANTIC SIMILARITY SCORE FOR PROTEIN DATA ANALYSIS,10.58973/ctrj.22111,2022-10-18,2022,Tlate,2022,2010.0,2022.0,0.0,605.0,605.0
+W4366603484,Comparative analysis of gene ontology-based semantic similarity measurements for the application of identifying essential proteins,10.1371/journal.pone.0284274,2023-04-21,2023,Tlate,2023,2010.0,2023.0,0.0,605.0,605.0
+W4377248256,Deriving Homogeneous Subsets from Gene Sets by Exploiting the Gene Ontology,10.15388/23-infor517,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,605.0,605.0
+W4386363391,A Power Law Semantic Similarity from Gene Ontology,10.1007/978-3-031-42715-2_12,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,605.0,605.0

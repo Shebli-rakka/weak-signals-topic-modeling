@@ -1,0 +1,49 @@
+{
+  "TA": "2002",
+  "candidate_id": "T10320_neural_networks__W2011995986",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 23
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 35,
+    "articles_integrated_after_creation": 23,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 3
+    }
+  },
+  "date": "2002-03-01",
+  "doi": "10.1016/s0893-6080(01)00131-9",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 169,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2002,
+    "TI": 2003.0,
+    "TT": 2003.0,
+    "final_global_topic_id": 585.0,
+    "global_topic_id_at_TI": 585.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A general framework for neural network models on censored survival data",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2011995986",
+  "year": 2002
+}

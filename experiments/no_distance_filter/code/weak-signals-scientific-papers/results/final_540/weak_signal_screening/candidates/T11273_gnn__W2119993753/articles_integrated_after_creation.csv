@@ -1,0 +1,762 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2147809096,A Parameterized Probabilistic Model of Network Evolution for Supervised Link Prediction,10.1109/icdm.2006.8,2006-12-01,2006,Tfirst,2006,2006.0,2006.0,0.0,4.0,172.0
+W2420733993,The link prediction problem for social networks,10.1145/956863.956972,2003-11-03,2003,TOAlate,2003,2006.0,2007.0,4.0,4.0,172.0
+W1604463058,Generating Social Network Features for Link-Based Classification,10.1007/978-3-540-74976-9_15,2007-08-29,2007,Tlate,2007,2006.0,2007.0,0.0,4.0,172.0
+W2125082260,Local Probabilistic Models for Link Prediction,10.1109/icdm.2007.108,2007-10-01,2007,Tlate,2007,2006.0,2007.0,0.0,4.0,172.0
+W2134094446,Link Analysis of Incomplete Relationship Networks,10.1109/cidm.2007.368844,2007-04-01,2007,Tlate,2007,2006.0,2007.0,0.0,4.0,172.0
+W2159697746,Link Prediction of Social Networks Based on Weighted Proximity Measures,10.1109/wi.2007.52,2007-11-01,2007,Tlate,2007,2006.0,2007.0,0.0,4.0,172.0
+W2542590204,A Parameterized Probabilistic Model of Network Evolution for Supervised Link Prediction,10.1527/tjsai.22.209,2007-01-01,2007,Tlate,2007,2006.0,2007.0,0.0,4.0,172.0
+W4232932184,The link‐prediction problem for social networks,10.1002/asi.20591,2007-03-26,2007,Tlate,2007,2006.0,2007.0,0.0,4.0,172.0
+W2036740250,Link Prediction based on Structural Properties of Online Social Networks,10.1007/s00354-008-0043-y,2008-05-01,2008,Tlate,2008,2006.0,2008.0,0.0,4.0,172.0
+W2148486413,A matrix alignment approach for link prediction,10.1109/icpr.2008.4761444,2008-12-01,2008,Tlate,2008,2006.0,2008.0,0.0,4.0,172.0
+W1866372755,Link Propagation: A Fast Semi-supervised Learning Algorithm for Link Prediction,10.1137/1.9781611972795.94,2009-04-30,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W2007444087,Predicting missing links via local information,10.1140/epjb/e2009-00335-8,2009-10-01,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W2074697917,Generalizing link prediction: Collaboration at the University of Antwerp as a case study,10.1002/meet.2009.1450460225,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W2106848271,Semi-supervised OWA aggregation for link-based similarity evaluation and alias detection,10.1109/fuzzy.2009.5277168,2009-08-01,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W2130789338,Scalable proximity estimation and link prediction in online social networks,10.1145/1644893.1644932,2009-11-04,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W2136583165,Towards time-aware link prediction in evolving social networks,10.1145/1731011.1731020,2009-06-28,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W2146143400,The Time-Series Link Prediction Problem with Applications in Communication Surveillance,10.1287/ijoc.1080.0292,2009-05-01,2009,Tlate,2009,2006.0,2009.0,0.0,4.0,172.0
+W1592051379,Prediction of Attributes and Links in Temporal Social Networks,10.3233/978-1-60750-606-5-1121,2010-08-04,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W1876253797,Learning Algorithms for Link Prediction Based on Chance Constraints,10.1007/978-3-642-15880-3_28,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W1952825535,Fast and Scalable Algorithms for Semi-supervised Link Prediction on Static and Dynamic Graphs,10.1007/978-3-642-15939-8_9,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2003707464,New perspectives and methods in link prediction,10.1145/1835804.1835837,2010-07-25,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2039688703,Link prediction based on local random walk,10.1209/0295-5075/89/58007,2010-03-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2059387311,Multi-features link prediction based on matrix,10.1109/iccda.2010.5540852,2010-06-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2074436399,Link prediction in weighted networks: The role of weak ties,10.1209/0295-5075/89/18001,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2117764127,Cold start link prediction,10.1145/1835804.1835855,2010-07-25,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2140229016,Supervised Link Prediction Using Multiple Sources,10.1109/icdm.2010.112,2010-12-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2143726053,Link Prediction Based on Graph Topology: The Predictive Value of Generalized Clustering Coefficient,10.2139/ssrn.1634014,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W2154174892,Mining interesting link formation rules in social networks,10.1145/1871437.1871468,2010-10-26,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W3102850849,Inter-similarity between coupled networks,10.1209/0295-5075/92/68002,2010-12-01,2010,Tlate,2010,2006.0,2010.0,0.0,4.0,172.0
+W1564354600,Similarity index based on local paths for link prediction of complex networks,10.1103/physreve.80.046122,2009-10-26,2009,TODlate,2009,2006.0,2011.0,2.0,4.0,172.0
+W2114860547,Role of weak ties in link prediction of complex networks,10.1145/1651274.1651285,2009-11-06,2009,TODlate,2009,2006.0,2011.0,2.0,4.0,172.0
+W134898465,Theoretical justification of popular link prediction heuristics,10.5591/978-1-57735-516-8/ijcai11-453,2011-07-16,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W182929511,Improving the Accuracy of Similarity Measures by Using Link Information,10.1007/978-3-642-21916-0_54,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W1973305811,Cross-Temporal Link Prediction,10.1109/icdm.2011.45,2011-12-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W1979104937,Link prediction in complex networks: A survey,10.1016/j.physa.2010.11.027,2011-03-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W1990408974,Scalable Link Prediction on Multidimensional Networks,10.1109/icdmw.2011.150,2011-12-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W1992331468,Link prediction in citation networks,10.1002/asi.21664,2011-10-13,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W1997358273,Link formation analysis in microblogs,10.1145/2009916.2010136,2011-07-24,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2001406888,Capturing missing edges in social networks using vertex similarity,10.1145/1999676.1999722,2011-06-26,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W202590266,Time Aware Index for Link Prediction in Social Networks,10.1007/978-3-642-23544-3_26,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2046373942,Improving the accuracy of link prediction by combining similarities of node pairs,10.1527/tjsai.26.427,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2072063041,Supervised link prediction in weighted networks,10.1109/ijcnn.2011.6033513,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2072083616,Link prediction and classification in social networks and its application in healthcare,10.1109/iri.2011.6009585,2011-08-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2104105848,Applying Link Prediction to Ranking Candidates for High-Level Government Post,10.1109/asonam.2011.54,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2107569009,Supervised random walks,10.1145/1935826.1935914,2011-02-09,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2112290717,Data Driven Encoding of Structures and Link Predictions in Large XML Document Collections,10.4018/978-1-61350-356-0.ch010,2011-11-17,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2112327279,LinkBoost: A Novel Cost-Sensitive Boosting Framework for Community-Level Network Link Prediction,10.1109/icdm.2011.93,2011-12-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2124021496,Graph-based features for supervised link prediction,10.1109/ijcnn.2011.6033365,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2149055314,Link Prediction Based on Local Information,10.1109/asonam.2011.43,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2155957339,Social link recommendation by learning hidden topics,10.1145/2043932.2043968,2011-10-23,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2165183684,Predicting missing links via local feature of common neighbors,10.1109/fskd.2011.6019642,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2283666773,Link prediction based on a semi-local similarity index,10.1088/1674-1056/20/12/128902,2011-12-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2540779707,Node-Pair Feature Extraction for Link Prediction,10.1109/passat/socialcom.2011.244,2011-10-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2542727820,Link Prediction in Social Networks Using Computationally Efficient Topological Features,10.1109/passat/socialcom.2011.20,2011-10-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W2915344173,Overview of the INEX 2010 Link the Wiki Track,10.1007/978-3-642-23577-1_22,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W3101427803,Link prediction in complex networks: A local naïve Bayes model,10.1209/0295-5075/96/48007,2011-11-01,2011,Tlate,2011,2006.0,2011.0,0.0,4.0,172.0
+W16334259,A Hybrid Time-Series Link Prediction Framework for Large Social Network,10.1007/978-3-642-32597-7_30,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W1942751890,Who Will Follow Whom? Exploiting Semantics for Link Prediction in Attention-Information Networks,10.1007/978-3-642-35176-1_30,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W1969894888,Link Prediction Across Time via Cross-Temporal Locality Preserving Projections,10.1587/transinf.e95.d.2664,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W1970165121,Time Score: A New Feature for Link Prediction in Social Networks,10.1587/transinf.e95.d.821,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W1971254293,Link Prediction on Evolving Data Using Tensor-Based Common Neighbor,10.1109/iscid.2012.237,2012-10-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W1997099382,Predicting missing links in social networks with hierarchical dirichlet processes,10.1109/ijcnn.2012.6252619,2012-06-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2006163714,Link Prediction for Bipartite Social Networks: The Role of Structural Holes,10.1109/asonam.2012.35,2012-08-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2017409450,Predicting Communication Intention in Social Networks,10.1109/socialcom-passat.2012.44,2012-09-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2019241270,Link Prediction Using BenefitRanks in Weighted Networks,10.5555/2457524.2457624,2012-12-04,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2019911907,Using Non-topological Node Attributes to Improve Results of Link Prediction in Social Networks,10.1109/wisa.2012.21,2012-11-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2021579368,Link Prediction: Fair and Effective Evaluation,10.1109/asonam.2012.68,2012-08-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2032553509,Time Series Based Link Prediction,10.1109/ijcnn.2012.6252471,2012-06-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2039057775,Uncovering missing links with cold ends,10.1016/j.physa.2012.06.003,2012-11-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2040592637,Link Prediction in Complex Networks by Supervised Rank Aggregation,10.1109/ictai.2012.111,2012-11-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2043815100,Predicting Social Network Measures Using Machine Learning Approach,10.1109/asonam.2012.183,2012-08-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2045163893,Features for link prediction in social networks: A comprehensive study,10.1109/icsmc.2012.6377983,2012-10-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2051909164,On the Predictability of Human Contacts: Influence Factors and the Strength of Stronger Ties,10.1109/socialcom-passat.2012.49,2012-09-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2064503471,Using community information to improve the precision of link prediction methods,10.1145/2187980.2188150,2012-04-16,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2064630755,Predicting Directed Links Using Nondiagonal Matrix Decompositions,10.1109/icdm.2012.16,2012-12-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2076330806,Efficient computations of link-based similarity measures on the GPU,10.1109/icnidc.2012.6418756,2012-09-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2081166868,Discovering missing links in networks using vertex similarity measures,10.1145/2245276.2245305,2012-03-26,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2088571412,Vertex collocation profiles,10.1145/2187836.2187973,2012-04-16,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2101791058,Predicting Recent Links in FOAF Networks,10.1007/978-3-642-29047-3_19,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2135464179,Local learning of item dissimilarity using content and link structure,10.1145/2365952.2365999,2012-09-09,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2168281373,Supervised rank aggregation approach for link prediction in complex networks,10.1145/2187980.2188260,2012-04-16,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2408288979,Pseudo Cold Start Link Prediction with Multiple Sources in Social Networks,10.1137/1.9781611972825.66,2012-04-26,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W2547122840,Link prediction on evolving network using tensor-based node similarity,10.1109/ccis.2012.6664387,2012-10-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W3098500842,Performance of local information-based link prediction: a sampling perspective,10.1088/1751-8113/45/34/345001,2012-08-02,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W3106236755,Link prediction in complex networks: a clustering perspective,10.1140/epjb/e2011-20207-x,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W4235364043,Link Prediction Using BenefitRanks in Weighted Networks,10.1109/wi-iat.2012.204,2012-12-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W53619750,Link Prediction in Complex Networks Based on Cluster Information,10.1007/978-3-642-34459-6_10,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,4.0,172.0
+W107949752,Link Prediction Using Power Law Clique Distribution and Common Edges Distribution,10.1007/978-3-642-45062-4_105,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W1964560770,A link prediction approach using semi-supervised learning in dynamic networks,10.1109/icaci.2013.6748516,2013-10-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W1972263584,The Algorithm of Link Prediction on Social Network,10.1155/2013/125123,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W1978619964,From Frequent Features to Frequent Social Links,10.4018/jismd.2013070104,2013-07-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W1981092588,A prediction method enhanced by the degree of nodes,10.1109/icnc.2013.6818221,2013-07-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2002163386,Unsupervised link prediction using aggregative statistics on heterogeneous social networks,10.1145/2487575.2487614,2013-08-11,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2002875308,Implementing link-prediction for social networks in a database system,10.1145/2484702.2484710,2013-06-22,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2010627475,Learning latent friendship propagation networks with interest awareness for link prediction,10.1145/2484028.2484029,2013-07-28,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2018005216,"Discriminative Link Prediction Using Local Links, Node Features and Community Structure",10.1109/icdm.2013.68,2013-12-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2022917044,Features Extraction for Link Prediction in Social Networks,10.1109/iccsa.2013.39,2013-06-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2022964339,Exploiting neighbors' latent correlation for link prediction in complex network,10.1109/icmlc.2013.6890753,2013-07-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2034024717,Effectiveness of Link Prediction for Face-to-Face Behavioral Networks,10.1371/journal.pone.0081727,2013-12-10,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2035895537,Self-Adaptive Optimized Link Prediction Based on Weak Ties Theory in Unweighted Network,10.1109/socialcom.2013.137,2013-09-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2047525190,Link prediction in multi-relational collaboration networks,10.1145/2492517.2492584,2013-08-25,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2057808087,A Classifier Ensembling Approach for Imbalanced Social Link Prediction,10.1109/icmla.2013.88,2013-12-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2069186598,Computationally efficient link prediction in a variety of social networks,10.1145/2542182.2542192,2013-12-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2085046338,Link Prediction in Social Networks Using Information Flow via Active Links,10.1587/transinf.e96.d.1495,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2086370422,"Learning, Analyzing and Predicting Object Roles on Dynamic Networks",10.1109/icdm.2013.95,2013-12-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2095813572,ZERO NODES EFFECT: VALID LINK PREDICTION IN SPARSE NETWORKS,10.1142/s0217979213500525,2013-04-29,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2097554513,Estimating the relative utility of networks for predicting user activities,10.1145/2505515.2505586,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2097835880,The predictive value of young and old links in a social network,10.1145/2484702.2484711,2013-06-22,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2102413798,Similarity Measures for Link Prediction Using Power Law Degree Distribution,10.1007/978-3-642-42042-9_33,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2103306960,Proximity measures for link prediction based on temporal events,10.1016/j.eswa.2013.06.016,2013-11-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2107921943,Measuring Similarity Based on Link Information: A Comparative Study,10.1109/tkde.2012.194,2013-12-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2115145152,sonLP,10.1145/2492517.2492558,2013-08-25,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2119203914,SIMILARITY INDEX BASED ON THE INFORMATION OF NEIGHBOR NODES FOR LINK PREDICTION OF COMPLEX NETWORK,10.1142/s0217984913500395,2013-02-06,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2134237744,A unified framework for predicting attributes and links in social networks,10.1109/bigdata.2013.6691748,2013-10-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2143940456,Organizational overlap on social networks and its applications,10.1145/2488388.2488439,2013-05-13,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2144475867,Link prediction using a probabilistic description logic,10.1007/s13173-013-0108-8,2013-04-25,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2168729706,Scalable similarity estimation in social networks,10.1145/2512938.2512944,2013-10-07,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2169608593,Link prediction with social vector clocks,10.1145/2487575.2487615,2013-08-11,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2171581273,A Parallel Approach to Link Sign Prediction in Large-Scale Online Social Networks,10.1093/comjnl/bxt062,2013-06-27,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2293944916,Link Prediction in Weighted Networks: The Role of Structure Correlation,10.1109/mines.2013.181,2013-11-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2324325736,An Efficient Modified Common Neighbor Approach for Link Prediction in Social Networks,10.9790/0661-1232534,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W2963184995,Predicting Social Links for New Users across Aligned Heterogeneous Social Networks,10.1109/icdm.2013.134,2013-12-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W588318799,Hyperlink Prediction in Hypernetworks Using Latent Social Features,10.1007/978-3-642-40897-7_22,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W60927318,Deep Learning Approaches for Link Prediction in Social Network Services,10.1007/978-3-642-42042-9_53,2013-01-01,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W964866219,Link Prediction Based on Sequential Bayesian Updating in a Terrorist Network,10.1007/978-3-642-37829-4_27,2013-11-23,2013,Tlate,2013,2006.0,2013.0,0.0,4.0,172.0
+W1567731641,Link Prediction Based on Clustering Coefficient,10.12677/app.2014.46014,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1730835921,Link Prediction in Online Social Networks Using Group Information,10.1007/978-3-319-09153-2_3,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1941618380,Link prediction based on generalized cluster information,10.1145/2567948.2578807,2014-04-07,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1946098746,Link Prediction in Heterogeneous Collaboration Networks,10.1007/978-3-319-12188-8_8,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1968460353,Link Prediction in Directed Network and Its Application in Microblog,10.1155/2014/509282,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1985961413,An Estimation Method for Relationship Strength in Weighted Social Network Graphs,10.4236/jcc.2014.24012,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1986501616,Link Prediction Based on Multi-steps Resource Allocation,10.1109/wi-iat.2014.56,2014-08-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1988454641,Predicting Links in Multi-relational Networks,10.1109/jisic.2014.25,2014-09-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2011098209,A proximity measure for link prediction in social user-item networks,10.1109/iri.2014.7051959,2014-08-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2012678400,Feature based link prediction,10.1109/aiccsa.2014.7073243,2014-11-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2014774936,A Novel Strategy for Link Prediction in Social Networks,10.1145/2680821.2680839,2014-12-02,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2016754922,Accurate similarity index based on the contributions of paths and end nodes for link prediction,10.1177/0165551514560121,2014-12-22,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2019863805,Heterogeneous link prediction based on multi relational community information,10.1109/comsnets.2014.6734932,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2033715574,Temporal bipartite projection and link prediction for online social networks,10.1109/bigdata.2014.7004444,2014-10-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2035567632,Semantic Unlink Prediction in Evolving Social Networks through Probabilistic Description Logic,10.1109/bracis.2014.73,2014-10-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2036992515,Link Prediction in Complex Networks: A Mutual Information Perspective,10.1371/journal.pone.0107056,2014-09-10,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2045217724,Link prediction based on time-varied weight in co-authorship network,10.1109/cscwd.2014.6846931,2014-05-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2054604100,A Community-Structure Based Adaptively Optimized Link Prediction Algorithm,10.1109/bdcloud.2014.28,2014-12-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2054672399,A Link Prediction Model Based on Similarity between Links,10.4028/www.scientific.net/amm.651-653.1748,2014-09-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2058792123,A New Link Prediction Algorithm: Node Link Strength Algorithm,10.1109/scac.2014.8,2014-07-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2065583290,A Scalable Proximity Measure for Link Prediction via Low-rank Matrix Estimation,10.2991/csss-14.2014.1,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2072974066,Applying Bi-directional Link Mining in Personalized Recommendation,10.4304/jsw.9.8.2223-2231,2014-08-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2087545354,A New Method for Link Prediction Using Various Features in Social Networks,10.1109/wisa.2014.34,2014-09-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2088977751,A Review of Link Prediction in Social Networks,10.1109/icmecg.2014.38,2014-10-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2091019377,Evaluating link prediction methods,10.1007/s10115-014-0789-0,2014-10-09,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2092962230,Impact of topological properties over link prediction based on node neighbourhood: A study,10.1109/ic3.2014.6897172,2014-08-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2107933610,Joint Link Prediction and Attribute Inference Using a Social-Attribute Network,10.1145/2594455,2014-04-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2229129727,Link and Annotation Prediction Using Topology and Feature Structure in Large Scale Social Networks,10.1007/978-3-319-06932-6_23,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2281040088,Two-Phase Approach to Link Prediction,10.1007/978-3-319-12640-1_50,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2294878478,A novel link prediction approach for scale-free networks,10.1145/2567948.2580049,2014-04-07,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2329809794,Parallel Link Prediction in Complex Network Using MapReduce,10.3724/sp.j.1001.2012.04206,2014-01-23,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2397911065,Integrating Local Information-based Link Prediction Algorithms with OWA Operator,10.5220/0004825902130219,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2403589742,Finding Friends on a New Site Using Minimum Information,10.1137/1.9781611973440.108,2014-04-28,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2551032011,A Link Prediction Method That Can Learn from Network Dynamics,10.1109/icdmw.2014.12,2014-12-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2962773527,Affinity prediction in online social networks,10.1049/14.2014.0012,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2962885400,Nonparametric link prediction in large scale dynamic networks,10.1214/14-ejs943,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W2964126306,社交网络中的链接预测综述,10.1007/s11432-014-5237-y,2014-12-03,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W3006805889,Link prediction in graphs with autoregressive features,10.5555/2627435.2627453,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W3100442355,Predicting missing links via significant paths,10.1209/0295-5075/106/18008,2014-04-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W40508761,Identifying Missing and Spurious Interactions in Directed Networks,10.1007/978-3-319-07782-6_43,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W90974020,Assessing the Credibility of Nodes on Multiple-Relational Social Networks,10.1007/978-3-319-11746-1_5,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,4.0,172.0
+W1052148005,Supervised Prediction of Social Network Links Using Implicit Sources of Information,10.1145/2740908.2743037,2015-05-18,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1083218774,Exploring Supervised Methods for Temporal Link Prediction in Heterogeneous Social Networks,10.1145/2740908.2741697,2015-05-18,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1240180395,Bi-scale link prediction on networks,10.1016/j.chaos.2015.07.014,2015-09-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1432690141,Empirical Analysis of Traditional Link Prediction Methods,10.5120/21509-4296,2015-07-18,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1434297607,On Member Labelling in Social Networks,10.1007/978-3-319-19222-2_41,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1482500327,Link Prediction Methods and Their Accuracy for Different Social Networks and Network Metrics,10.1155/2015/172879,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1515833219,Improving Link Ranking Quality by Quasi-Common Neighbourhood,10.1109/iccsa.2015.19,2015-06-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1559028681,Multivariate temporal Link Prediction in evolving social networks,10.1109/icis.2015.7166591,2015-06-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1624518194,Handling Oversampling in Dynamic Networks Using Link Prediction,10.1007/978-3-319-23525-7_41,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1641227098,Attractive density: A new node similarity index of link prediction in complex networks,10.1109/icist.2015.7288943,2015-04-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1651364045,Link prediction in social networks using hierarchical community detection,10.1109/ikt.2015.7288742,2015-05-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W168829053,Link Prediction in Linked Data of Interspecies Interactions Using Hybrid Recommendation Approach,10.1007/978-3-319-15615-6_9,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1766001749,Identifying Missing and Spurious Interactions in Directed Networks,10.1155/2015/507386,2015-09-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1977382765,Toward link predictability of complex networks,10.1073/pnas.1424644112,2015-02-06,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1980852313,Structural link prediction based on ant colony approach in social networks,10.1016/j.physa.2014.10.011,2015-02-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2071102389,Accuracy test for link prediction in terms of similarity index: The case of WS and BA models,10.1016/j.physa.2015.01.083,2015-07-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2072873172,Predicting link directions using local directed path,10.1016/j.physa.2014.10.007,2015-02-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2073137089,Deep Belief Network-Based Approaches for Link Prediction in Signed Social Networks,10.3390/e17042140,2015-04-10,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2090957275,Prediction of missing links based on multi-resolution community division,10.1016/j.physa.2014.09.005,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2098747013,A Network Structural Approach to the Link Prediction Problem,10.1287/ijoc.2014.0624,2015-04-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2129129488,CoupledLP,10.1145/2783258.2783329,2015-08-10,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2132639553,A novel hybrid approach for link prediction problem in social network,10.1504/ijsnm.2015.072281,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2135077600,Predicting missing links via structural similarity,10.1142/s0217979215500952,2015-05-25,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2141117572,Node-coupling clustering approaches for link prediction,10.1016/j.knosys.2015.09.014,2015-11-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2187002816,A lightweight network proximity service based on neighborhood models,10.1109/scvt.2015.7374218,2015-11-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2241495677,Performance evaluation of similarity-based link prediction schemes for social network,10.1109/ngct.2015.7375202,2015-09-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2243437193,Top-k Link Recommendation in Social Networks,10.1109/icdm.2015.136,2015-11-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2243610532,An improvement of link prediction by combining local information and betweenness,10.1109/icnc.2015.7378032,2015-08-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2247052024,A Distributed Link Prediction Algorithm Based on Clustering in Dynamic Social Networks,10.1109/smc.2015.238,2015-10-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2249228000,A bi-scale method of link prediction,10.1109/icnc.2015.7378135,2015-08-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2259426431,Accurate similarity index based on activity and connectivity of node for link prediction,10.1142/s0217979215501088,2015-06-23,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2261030295,A Method of Link Prediction Based on Betweenness,10.1007/978-3-319-21786-4_20,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2275703773,Link Prediction in Large Networks by Comparing the Global View of Nodes in the Network,10.1109/icdmw.2015.195,2015-11-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2277471091,Time Frame based Link Prediction in Directed Citation Networks,10.1145/2808797.2809323,2015-08-25,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2284146375,Link Prediction in Social Networks Using Markov Random Field,10.5902/2179460x20762,2015-12-19,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2286388886,Leveraging Zero Tail in Neighbourhood for Link Prediction,10.1109/wi-iat.2015.129,2015-12-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2293124526,An Axiomatic Approach to Link Prediction,10.1609/aaai.v29i1.9189,2015-02-09,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2293243318,Predicting New Friendships in Social Networks,10.1109/icmla.2015.84,2015-12-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2293623058,Dimensionality Reduction for Supervised Learning in Link Prediction Problems,10.5220/0005371802950302,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2296007481,Dynamic Multi-relational Networks Integration and Extended Link Prediction Method,10.1007/978-3-319-23862-3_19,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2296605609,A New Link Prediction Algorithm Based on Local Links,10.1007/978-3-319-23531-8_2,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2340289260,A new non-parametric feature learning for supervised link prediction,10.1504/ijscip.2015.075877,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2397821426,PLUMS: Predicting Links Using Multiple Sources,10.1137/1.9781611974010.42,2015-06-30,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2408364803,Evidential Link Prediction Based on Group Information,10.1007/978-3-319-26832-3_45,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W2419297638,An information-theoretic model for link prediction in complex networks,10.1038/srep13707,2015-09-03,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W566121137,Predicting Positive and Negative Relationships in Large Social Networks,10.1371/journal.pone.0129530,2015-06-15,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W80369571,A Heuristic for Link Prediction in Online Social Network,10.1007/978-3-319-11227-5_4,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W813007101,Link Prediction in Aligned Heterogeneous Networks,10.1007/978-3-319-18038-0_3,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,4.0,172.0
+W1833321569,Link prediction with node clustering coefficient,10.1016/j.physa.2016.01.038,2016-06-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2096299529,A fast algorithm for predicting links to nodes of interest,10.1016/j.ins.2015.09.047,2016-02-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2203743329,Adaptive degree penalization for link prediction,10.1016/j.jocs.2015.12.003,2016-03-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2205156628,Improving personalized link prediction by hybrid diffusion,10.1016/j.physa.2015.12.036,2016-04-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2207452717,Special Issue on Discovery Science,10.1016/j.ins.2015.11.009,2016-02-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2208595703,An efficient algorithm for link prediction in temporal uncertain social networks,10.1016/j.ins.2015.10.036,2016-02-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2237930575,CD-Based Indices for Link Prediction in Complex Network,10.1371/journal.pone.0146727,2016-01-11,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2239042234,Link prediction based on hyperbolic mapping with community structure for complex networks,10.1016/j.physa.2016.01.010,2016-05-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2263120765,Prediction of missing links based on community relevance and ruler inference,10.1016/j.knosys.2016.01.034,2016-04-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2266470840,Bounded link prediction in very large networks,10.1016/j.physa.2016.03.041,2016-09-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2267995638,Link Prediction in Weighted Networks: A Weighted Mutual Information Model,10.1371/journal.pone.0148265,2016-02-05,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2277324442,Method for Inferring AS Relationship Based on Temporal and Spatial Reliability,10.12677/sea.2016.51005,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2277731373,Link Prediction via Sparse Gaussian Graphical Model,10.1155/2016/7213432,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2290174960,The degree-related clustering coefficient and its application to link prediction,10.1016/j.physa.2016.02.014,2016-07-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2295590499,Playing the role of weak clique property in link prediction: A friend recommendation model,10.1038/srep30098,2016-07-21,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2325904301,A class-based link prediction using Distance Dependent Chinese Restaurant Process,10.1016/j.physa.2016.03.067,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2336610310,Assessing Low-Intensity Relationships in Complex Networks,10.1371/journal.pone.0152536,2016-04-20,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2337540978,"Discriminative Link Prediction using Local, Community, and Global Signals",10.1109/tkde.2016.2553665,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2337797223,A supervised link prediction method for dynamic networks,10.3233/ifs-162141,2016-06-13,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2338109066,Link prediction based on temporal similarity metrics using continuous action set learning automata,10.1016/j.physa.2016.03.102,2016-10-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2345086491,Detecting the missing links in social networks based on utility analysis,10.1016/j.jocs.2016.04.016,2016-09-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2386195190,Link Prediction Based on Common-Neighbors for Dynamic Social Network,10.1016/j.procs.2016.04.102,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2399665801,Link Prediction in Microblog Network Using Supervised Learning with Multiple Features,10.17706/jcp.11.1.72-82,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2417305958,Data exchange similarity based on flow field for link prediction problem,10.1109/icist.2016.7483390,2016-05-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2436073096,A Noise-Filtering Method for Link Prediction in Complex Networks,10.1371/journal.pone.0146925,2016-01-20,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2464471839,Two-Phase Framework for Link Prediction,10.1007/978-3-319-28922-9_4,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2474567666,Locally Adaptive Link Prediction,10.1007/978-3-319-28922-9_3,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2476398267,An Approach to Cold-Start Link Prediction: Establishing Connections between Non-Topological and Topological Information,10.1109/tkde.2016.2597823,2016-11-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2479255925,Heterogeneous Network Linkage-weight Based Link Prediction in Bipartite Graph for Personalized Recommendation,10.1016/j.procs.2016.07.119,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2479477895,Link Prediction Using Thresholding Nodes Based on Their Degree,10.1007/978-3-319-28922-9_2,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2484242831,Link Prediction via Multi-hashing Framework,10.1007/978-3-319-39931-7_16,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2485670720,Evidential Missing Link Prediction in Uncertain Social Networks,10.1007/978-3-319-40596-4_24,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2487976502,TeleLink: Link Prediction in Social Network Based on Multiplex Cohesive Structures,10.1007/978-3-319-39931-7_17,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2489993901,Truncated Kernel Projection Machine for Link Prediction,10.5626/jcse.2016.10.2.58,2016-06-30,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2494041953,Community-Based Link Prediction in Social Networks,10.1007/978-3-319-41009-8_37,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2512447633,Predicting top-Lmissing links with node and link clustering information in large-scale networks,10.1088/1742-5468/2016/08/083202,2016-08-12,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2514327694,Similarity-based link prediction in social networks: A path and node combined approach,10.1177/0165551516664039,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2515462565,Link Prediction in Dynamic Networks Using Graphlet,10.1007/978-3-319-46128-1_25,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2518730176,Link prediction based on local community properties,10.1142/s0217979216502222,2016-12-05,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2520919176,Information Extraction to improve Link Prediction in scientific social networks,10.1109/cscwd.2016.7566043,2016-05-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2521419565,Link Prediction on Tweets’ Content,10.1007/978-3-319-46254-7_45,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2522804436,Explainable and Efficient Link Prediction in Real-World Network Data,10.1007/978-3-319-46349-0_26,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2531271339,Co-offence Prediction,10.1007/978-3-319-41492-8_6,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2538385120,Missing and Spurious Interactions in Heterogeneous Military Networks,10.1007/978-981-10-2993-6_2,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2540725947,An Evidential Method for Multi-relational Link Prediction in Uncertain Social Networks,10.1007/978-3-319-49046-5_24,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2550301518,Network Growth and Link Prediction Through an Empirical Lens,10.1145/2987443.2987452,2016-11-14,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2553715011,Link Prediction via Mining Markov Logic Formulas to Improve Social Recommendation,10.1007/978-981-10-3168-7_14,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2557751742,Predicting missing links in complex networks based on common neighbors and distance,10.1038/srep38208,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2559708824,Weight prediction in complex networks based on neighbor set,10.1038/srep38080,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2564084673,A Survey of Link Prediction in Complex Networks,10.1145/3012704,2016-12-20,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2565292483,Predicting Links and Their Building Time: A Path-Based Approach,10.1609/aaai.v30i1.9939,2016-03-05,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2572533959,Link Prediction in Social Networks with Edge Aging,10.1109/ictai.2016.0098,2016-11-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2581323763,Naïve Bayes Approach for Predicting Missing Links in Ego Networks,10.1109/inis.2016.045,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2584153573,Temporal Link Prediction Using Time Series of Quasi-Local Node Similarity Measures,10.1109/icmla.2016.0068,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2590657842,Link prediction based on dynamic weighted social attribute network,10.1109/icmlc.2016.7860898,2016-07-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2594637024,Link Prediction Based on Clustering Information in Scientific Coauthorship Networks,10.1109/dsc.2016.58,2016-06-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2601693002,An improved link prediction algorithm based on common neighbors index with community membership information,10.1109/icsess.2016.7883022,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2610858834,Deep Learning Based Link Prediction with Social Pattern and External Attribute Knowledge in Bibliographic Networks,10.1109/ithings-greencom-cpscom-smartdata.2016.170,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2613256859,Similarity Index based Link Prediction Algorithms in Social Networks: A Survey,10.26636/jtit.2016.2.725,2016-06-30,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2750783640,"A new topological metric for link prediction in directed, weighted and temporal networks",10.1109/asonam.2016.7752355,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2766115579,A novel hybrid algorithm of personalized link prediction,10.1109/iccwamtip.2016.8079805,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2962701818,Leveraging Network Dynamics for Improved Link Prediction,10.1007/978-3-319-39931-7_14,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2964295282,Evaluating Link Prediction Accuracy in Dynamic Networks with Added and Removed Edges,10.1109/bdcloud-socialcom-sustaincom.2016.63,2016-10-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W3138072725,Hybrid structure-based link prediction model,10.5555/3192424.3192649,2016-08-18,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W3144152709,Hybrid structure-based link prediction model,10.1109/asonam.2016.7752394,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W4234857162,Introduction,10.1007/978-3-319-28922-9_1,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,75.0,172.0
+W2465244929,Link prediction via matrix completion,10.1209/0295-5075/117/38002,2017-02-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2489220849,Inference network building and movements prediction based on analysis of induced dependencies,10.1049/iet-sen.2015.0033,2017-02-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2531211931,Similarity indices based on link weight assignment for link prediction of unweighted complex networks,10.1142/s0217979216502544,2017-01-18,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2534120657,A balanced modularity maximization link prediction model in social networks,10.1016/j.ipm.2016.10.001,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2554418811,Link prediction measures considering different neighbors’ effects and application in social networks,10.1142/s0129183117500334,2017-03-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2564701426,A utility-based link prediction method in social networks,10.1016/j.ejor.2016.12.041,2017-07-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2581545123,Link prediction based on local weighted paths for complex networks,10.1142/s012918311750053x,2017-04-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2585256380,Online Matrix Completion for Signed Link Prediction,10.1145/3018661.3018681,2017-02-02,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2586233753,Link prediction in multi-relational networks based on relational similarity,10.1016/j.ins.2017.02.003,2017-07-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2586769710,Link prediction in multiplex online social networks,10.1098/rsos.160863,2017-02-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2590094055,Topic Preference-based Random Walk Approach for Link Prediction in Social Networks,10.1007/978-3-319-54472-4_12,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2590794404,Evolution Similarity for Dynamic Link Prediction in Longitudinal Networks,10.1007/978-3-319-54241-6_9,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2591634218,Extended resource allocation index for link prediction of complex network,10.1016/j.physa.2017.02.078,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2594017649,Link Prediction Based on Precision Optimization,10.1007/978-981-10-3966-9_14,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2595088608,The role of direct links for link prediction in evolving networks,10.1209/0295-5075/117/28002,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2596749618,Link Prediction by Network Analysis,10.1007/978-3-319-51049-1_5,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2604366058,Cross View Link Prediction by Learning Noise-resilient Representation Consensus,10.1145/3038912.3052575,2017-04-03,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2604682274,Relational Deep Learning: A Deep Latent Variable Model for Link Prediction,10.1609/aaai.v31i1.10805,2017-02-13,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2607734824,A novel time series link prediction method: Learning automata approach,10.1016/j.physa.2017.04.019,2017-09-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2607776492,Unsupervised Link Prediction Based on Time Frames in Weighted–Directed Citation Networks,10.1007/978-3-319-53420-6_8,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2611395389,An evidential link prediction method and link predictability based on Shannon entropy,10.1016/j.physa.2017.04.106,2017-09-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2617051671,A scalable method for link prediction in large real world networks,10.1016/j.jpdc.2017.05.009,2017-11-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2620885630,Evidential Link Prediction in Uncertain Social Networks Based on Node Attributes,10.1007/978-3-319-60042-0_65,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2621278028,How Fast Will You Get a Response? Predicting Interval Time for Reciprocal Link Creation,10.1609/icwsm.v11i1.14961,2017-05-03,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2626835443,Evidential k-NN for Link Prediction,10.1007/978-3-319-61581-3_19,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2733511975,Efficient incremental dynamic link prediction algorithms in social network,10.1016/j.knosys.2017.06.035,2017-09-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2734720286,Nearness and Influence Based Link Prediction (NILP) in Distributed Platform,10.1007/978-3-319-62407-5_23,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2735428500,Community-Adaptive Link Prediction,10.1145/3089871.3089879,2017-05-25,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2735914779,Map-Reduce based Link Prediction for Large Scale Social Network,10.18293/seke2017-100,2017-07-05,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2736566518,Nodes' Evolution Diversity and Link Prediction in Social Networks,10.1109/tkde.2017.2728527,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2739341114,An Ensemble Approach to Link Prediction,10.1109/tkde.2017.2730207,2017-11-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2739994438,Link Prediction with Spatial and Temporal Consistency in Dynamic Networks,10.24963/ijcai.2017/467,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2741796212,Supervised temporal link prediction using time series of similarity measures,10.1109/icufn.2017.7993838,2017-07-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2748444495,Improving link prediction in complex networks by adaptively exploiting multiple structural features of networks,10.1016/j.physleta.2017.08.047,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2749539417,Adaptive Knowledge Propagation in Web Ontologies,10.1145/3105961,2017-08-21,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2750680930,Link prediction in social network based on local information and attributes of nodes,10.1088/1742-6596/887/1/012043,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2756145301,Probabilistic Local Link Prediction in Complex Networks,10.1007/978-3-319-67582-4_28,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2759268965,Link Prediction Using Triangle Subgraph Index,10.1109/ihmsc.2017.174,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2762044586,A Similarity Link Prediction Method in Complex Network Based on Endpoint Clustering,10.2991/amee-17.2017.54,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2765174840,Analysis of Link Prediction in Directed and Weighted Social Network Structure,10.1007/978-3-319-68385-0_1,2017-10-21,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2765260616,Supervised and fuzzy rule based link prediction in weighted co-authorship networks,10.1109/ubmk.2017.8093427,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2765862037,Link prediction in complex networks via matrix perturbation and decomposition,10.1038/s41598-017-14847-2,2017-11-07,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2766415652,A Survey on Link Prediction Problem in Social Networks,10.22214/ijraset.2017.9271,2017-09-30,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2766696688,Sampling based one-source link prediction in directed network,10.1109/icras.2017.8071932,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2766931629,Link prediction algorithm based on local centrality of common neighbor nodes using multi-attribute ranking,10.1109/iccse.2017.8085544,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2769007935,A Community Bridge Boosting Social Network Link Prediction Model,10.1145/3110025.3110143,2017-07-31,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2773359160,Combining topological properties and strong ties for link prediction,10.23919/tst.2017.8195343,2017-12-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2773983064,On feature prediction in temporal social networks based on artificial neural network learning,10.1109/iccke.2017.8167896,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2774466599,A vertex similarity index using community information to improve link prediction accuracy,10.1109/smc.2017.8122595,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2778891470,Connecting Patterns Inspire Link Prediction in Complex Networks,10.1155/2017/8581365,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2783209290,Performance evaluation of baseline link prediction techniques on simple and complex networks,10.1109/upcon.2017.8251113,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2783329007,Link Prediction Based on Whale Optimization Algorithm,10.1109/ictcs.2017.41,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2783771729,A similarity index algorithm for link prediction,10.1109/iske.2017.8258724,2017-11-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2784311659,The New Link Prediction Methods Based on Spectral Analysis,10.1109/skg.2017.00025,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2785443269,Evaluation of features for social contact prediction,10.1109/icet.2017.8281744,2017-12-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2786286796,The node influence for link prediction based on triadic closure structure,10.1109/itnec.2017.8284836,2017-12-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2794070191,Link prediction in weighted networks via structural perturbations,10.1109/iccwamtip.2017.8301417,2017-12-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2802202900,Structural similarity based link prediction in social networks using firefly algorithm,10.1109/smarttechcon.2017.8358434,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2811020394,Link prediction via local structural information in complex networks,10.1109/fskd.2017.8393120,2017-07-01,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2962678600,Estimating latent feature-feature interactions in large feature-rich graphs,10.24166/im.14.2017,2017-10-10,2017,Tlate,2017,2015.0,2017.0,0.0,58.0,172.0
+W2736023053,Link Prediction in Social Networks,10.4018/978-1-5225-2814-2.ch010,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2746765920,Link prediction in stochastic social networks: Learning automata approach,10.1016/j.jocs.2017.08.007,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2762799388,Prediction of Missing Links in a Social Networks: FINN (Feature Integration with Node Neighbor),10.1504/ijwbc.2018.10008375,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2763117377,Compressed sensing based missing nodes prediction in temporal communication network,10.1016/j.physa.2017.08.149,2018-02-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2768961633,Improving local clustering based top-L link prediction methods via asymmetric link clustering information,10.1016/j.physa.2017.11.103,2018-02-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2783673162,Streaming Link Prediction on Dynamic Attributed Networks,10.1145/3159652.3159674,2018-02-02,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2789443491,Link Weight Prediction Using Supervised Learning Methods and Its Application to Yelp Layered Network,10.1109/tkde.2018.2801854,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2790187497,Predicting interval time for reciprocal link creation using survival analysis,10.1007/s13278-018-0494-1,2018-03-09,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2790658443,A new similarity measure for link prediction based on local structures in social networks,10.1016/j.physa.2018.02.010,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2791818378,3-HBP: A Three-Level Hidden Bayesian Link Prediction Model in Social Networks,10.1109/tcss.2018.2812721,2018-06-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2791966055,A comprehensive comparison of network similarities for link prediction and spurious link elimination,10.1016/j.physa.2018.02.048,2018-06-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2793269337,An Experimental Evaluation of Link Prediction for Movie Suggestions Using Social Media Content,10.4018/978-1-5225-5097-6.ch011,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2798657511,Structural Novelty and Diversity in Link Prediction,10.1145/3184558.3191576,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2798756994,A new study of using temporality and weights to improve similarity measures for link prediction of social networks,10.3233/jifs-17770,2018-04-19,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2799107441,On Link Prediction in Knowledge Bases,10.1145/3209978.3210029,2018-06-27,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2799169208,Bayonet: probabilistic inference for networks,10.1145/3192366.3192400,2018-06-11,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2799179950,Readers' Demanded Hyperlink Prediction in Wikipedia,10.1145/3184558.3191644,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2801320991,A generalized tree augmented naive Bayes link prediction model,10.1016/j.jocs.2018.04.006,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2803728581,"Combining contextual, temporal and topological information for unsupervised link prediction in social networks",10.1016/j.knosys.2018.05.027,2018-09-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2804138311,Link Prediction on Directed Networks Based on AUC Optimization,10.1109/access.2018.2838259,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2804779363,Missing Link Prediction in Social Networks,10.1007/978-3-319-92537-0_40,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2807821754,A Game-Theoretic Adversarial Approach to Dynamic Network Prediction,10.1007/978-3-319-93040-4_53,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2807947848,Using a Time-Based Weighting Criterion to Enhance Link Prediction in Social Networks,10.1007/978-3-319-93375-7_2,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2808183532,Link prediction in complex networks based on the interactions among paths,10.1016/j.physa.2018.06.051,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2808549270,Deep Learning for Link Prediction in Dynamic Networks Using Weak Estimators,10.1109/access.2018.2845876,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2809195697,"Extension of neighbor-based link prediction methods for directed, weighted and temporal social networks",10.1016/j.ins.2018.06.051,2018-10-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2885428445,On Link Stability Detection for Online Social Networks,10.1007/978-3-319-98809-2_20,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2886635873,An intermediary probability model for link prediction,10.1016/j.physa.2018.08.068,2018-12-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2888935203,A Novel Link Prediction Algorithm Based on Deepwalk and Clustering Method,10.1088/1742-6596/1069/1/012131,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2890445281,Context-based Time Score,10.1145/3243082.3243088,2018-10-16,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2891399597,Weighted Clustering Coefficients Based Feature Extraction and Selection for Collaboration Relation Prediction,10.1007/978-981-13-2203-7_12,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2891475916,A Survey of Link Prediction in Information Networks,10.1109/smartiot.2018.00015,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2893940167,Detect potential relations by link prediction in multi-relational social networks,10.1016/j.dss.2018.09.006,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2895551570,Evidential Multi-relational Link Prediction Based on Social Content,10.1007/978-3-030-01851-1_32,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2895705693,Link prediction based on local major path degree,10.1142/s0217984918503487,2018-10-20,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2896239789,Exploiting Structural and Temporal Evolution in Dynamic Link Prediction,10.1145/3269206.3271740,2018-10-17,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2897501097,De-noising and Feature Enhancement of fMRI Data Based on Naive Bayesian Link Prediction,10.1109/icivc.2018.8492845,2018-06-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2898262303,Building a Benchmark for Evaluating Link Prediction Methods,10.1109/asonam.2018.8508437,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2898551566,A Framework for Enterprise Social Network Assessment and Weak Ties Recommendation,10.1109/asonam.2018.8508292,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2898558119,A Framework for Predicting Links Between Indirectly Interacting Nodes,10.1109/asonam.2018.8508767,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2898725622,Link Prediction Based on Supernetwork Model and Attention Mechanism,10.1007/978-981-13-3149-7_15,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2899619748,Disappearing Link Prediction in Scientific Collaboration Networks,10.1109/access.2018.2880233,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2901305651,Similarity-based future common neighbors model for link prediction in complex networks,10.1038/s41598-018-35423-2,2018-11-19,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2901897364,Preserving Community Feature Extraction And Mrmr Feature Selection For Link Classification In Complex Networks,10.1109/icmlc.2018.8526974,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2901980360,Link Prediction Method Using Topological Features and Ensemble Model,10.1109/ic3.2018.8530624,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2902904549,Predicting Missing Links Based on a New Triangle Structure,10.1155/2018/7312603,2018-12-02,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2903502609,Walk Prediction in Directed Networks,10.1007/978-3-030-05411-3_2,2018-12-02,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2903938653,A Study of Link Prediction Using Deep Learning,10.1007/978-981-13-3140-4_34,2018-12-12,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2906251107,Constructed Link Prediction Model by Relation Pattern on the Social Network,10.1007/978-3-030-03766-6_30,2018-12-25,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2908138230,Link Prediction in Dynamic Social Networks: A Literature Review,10.1109/cist.2018.8596511,2018-10-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2911102868,Empirical Evaluation of Link Prediction Methods in Social Networks,10.1109/nics.2018.8606903,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2911347885,Integrating Binary Similarity Measures in the Link Prediction Task,10.1109/cisp-bmei.2018.8633089,2018-10-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2913692776,A Supervised Learning Approach for Link Prediction in Complex Social Networks,10.1504/ijaip.2018.10018785,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2914790549,A novel parameter free approach for link prediction,10.1109/wincom.2018.8629586,2018-10-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2914884215,Multilayer Link Prediction in Online Social Networks,10.1109/telfor.2018.8612122,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2925461607,Link prediction in complex dynamic networks using multiple interdependent time series,10.1109/gucon.2018.8675102,2018-09-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2963612581,A Poisson Gamma Probabilistic Model for Latent Node-Group Memberships in Dynamic Networks,10.1609/aaai.v32i1.11719,2018-04-29,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2980072870,Study Link Prediction Algorithms on Collaboration Data,10.1109/cicn.2018.8864952,2018-08-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2996906930,Differential Evolution of Correlation Indexes for Link Prediction,10.1109/csci46756.2018.00296,2018-12-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W4251614593,Prediction of missing links in social networks: feature integration with node neighbour,10.1504/ijwbc.2018.090917,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,172.0
+W2898512177,Combining Temporal Aspects of Dynamic Networks with Node2Vec for a more Efficient Dynamic Link Prediction,10.1109/asonam.2018.8508272,2018-08-01,2018,TODlate,2018,2016.0,2019.0,1.0,75.0,172.0
+W2791233508,A gravitation-based link prediction approach in social networks,10.1016/j.swevo.2018.03.001,2019-02-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2795483827,Link prediction via linear optimization,10.1016/j.physa.2019.121319,2019-08-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2888919236,Graph kernel based link prediction for signed social networks,10.1016/j.inffus.2018.04.004,2019-03-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2889152267,Reliable Link Inference for Network Data With Community Structures,10.1109/tcyb.2018.2860284,2019-09-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2901014238,Evidential link prediction in social networks based on structural and social information,10.1016/j.jocs.2018.11.009,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2901876141,Distributed temporal link prediction algorithm based on label propagation,10.1016/j.future.2018.10.056,2019-04-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2914961384,Social Link Prediction,10.1007/978-3-030-10767-3_6,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2921545069,NeLSTM: A New Model for Temporal Link Prediction in Social Networks,10.1109/icosc.2019.8665664,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2929002894,Link Prediction Based on Community Information and Its Parallelization,10.1109/access.2019.2907202,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2933159907,A pattern based supervised link prediction in directed complex networks,10.1016/j.physa.2019.04.015,2019-07-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2937901855,How to predict social relationships — Physics-inspired approach to link prediction,10.1016/j.physa.2019.04.246,2019-06-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2938187069,General link prediction with influential node identification,10.1016/j.physa.2019.04.205,2019-06-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2943597982,Predicting Top-${L}$ Missing Links: An Improved Local Naïve Bayes Model,10.1109/access.2019.2914724,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2944539301,Disrupting Terrorist Networks Based on Link Prediction: A Case Study of the 9–11 Hijackers Network,10.1109/access.2019.2915938,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2944618523,Link prediction based on linear dynamical response,10.1016/j.physa.2019.121397,2019-08-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2945033315,Link prediction in temporal networks: Integrating survival analysis and game theory,10.1016/j.ins.2019.05.050,2019-09-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2948342240,Link prediction in dynamic networks based on the attraction force between nodes,10.1016/j.knosys.2019.05.035,2019-10-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2948480583,Applying Answer Set Programming for Knowledge-Based Link Prediction on Social Interaction Networks,10.3389/fdata.2019.00015,2019-06-26,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2954680382,Link prediction for tree-like networks,10.1063/1.5107440,2019-06-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2954953522,Link Prediction via Second Order Cone Programming,10.1145/3292522.3326053,2019-06-26,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2955022974,Improve Link Prediction Accuracy with Node Attribute Similarities,10.1007/978-3-030-14680-1_41,2019-04-13,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2961723199,Link Prediction Evaluation Using Palette Weisfeiler-Lehman Graph Labelling Algorithm,10.4018/ijkss.2019010101,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2963480208,RankMerging: a supervised learning-to-rank framework to predict links in large social networks,10.1007/s10994-019-05792-4,2019-03-19,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2966764072,RSM index: A new way of link prediction in social networks,10.3233/jifs-181452,2019-09-09,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2967216151,Enhancing link prediction via network reconstruction,10.1016/j.physa.2019.122346,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2969225565,Network Embedding by Resource-Allocation for Link Prediction,10.1007/978-3-030-29911-8_52,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2969632545,Predicting Missing Links of Complex Network via Effective Common Neighbors,10.3969/j.issn.1001-0548.2019.03.020,2019-05-30,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2969986837,A Link Prediction Algorithm by Unsupervised Machine Learning,10.1109/cisce.2019.00145,2019-07-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2970760098,Link Prediction Algorithms for Social Networks Based on Machine Learning and HARP,10.1109/access.2019.2938202,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2971653212,Link Prediction for Complex Networks via Random Forest,10.1088/1742-6596/1302/2/022030,2019-08-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2971883305,A Potential Information Capacity Index for Link Prediction of Complex Networks Based on the Cannikin Law,10.3390/e21090863,2019-09-04,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2973775134,Link Prediction Based on Node Embedding and Personalized Time Interval in Temporal Multi-relational Network,10.1007/978-3-030-30952-7_40,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2973813692,Link Prediction in Evolving Networks Base on Information Propagation,10.1109/access.2019.2942357,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2974394841,Node Degree and Neighbourhood Tightness based Link Prediction in Social Networks,10.1109/icist.2019.8836821,2019-08-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2980257664,Link prediction in social networks,10.1145/3323503.3349556,2019-10-29,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2980350073,Research on Link Prediction Based on Similarity Index Algorithm,10.1088/1757-899x/612/3/032194,2019-10-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2980683109,NetMerger: Predicting Cross-network Links in Merged Heterogeneous Networks,10.1145/3358695.3360924,2019-10-14,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2981399489,Features and Connection Based Network Alignment Method,10.1109/idap.2019.8875948,2019-09-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2981477435,A Theoretical Study on Event Spreading Prediction by Probabilistic Connectivity Analysis in Dispersive Networks,10.1109/idap.2019.8875926,2019-09-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2982416027,A Universal Method Based on Structure Subgraph Feature for Link Prediction over Dynamic Networks,10.1109/icdcs.2019.00122,2019-07-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2982593180,Link Prediction Based on Gravitational Field of Complex Network,10.1109/dasc/picom/cbdcom/cyberscitech.2019.00100,2019-08-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2982877591,Subordinate Relationship Discovery Method Based on Directed Link Prediction,10.1007/978-3-030-34139-8_20,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2983777654,A novel complex network link prediction framework via combining mutual information with local naive Bayes,10.1063/1.5119759,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2983842000,Improving the Link Prediction by Exploiting the Collaborative and Context-Aware Social Influence,10.1007/978-3-030-35231-8_22,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2990746784,LinkAUC: Unsupervised Evaluation of Multiple Network Node Ranks Using Link Prediction,10.1007/978-3-030-36687-2_1,2019-11-26,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2992168478,DeepLink: A novel link prediction framework based on deep learning,10.1177/0165551519891345,2019-12-08,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2995590009,Generative dynamic link prediction,10.1063/1.5120722,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2999322626,Pairwise link prediction,10.1145/3341161.3342897,2019-08-27,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3000132192,"Reducing features to improve link prediction performance in location based social networks, non-monotonically selected subset from feature clusters",10.1145/3341161.3343853,2019-08-27,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3001208779,Supervised Link Prediction Developed For Bipartite Social Networks,10.1145/3369114.3369134,2019-10-26,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3001742170,Enhancing link prediction by exploring community membership of nodes,10.1142/s021797921950382x,2019-12-20,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3003676657,Adversarial Robustness of Similarity-Based Link Prediction,10.1109/icdm.2019.00103,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3005904158,CNJC: A cumulative similarity measure for Link Prediction in social networks,10.1109/icacc48162.2019.8986211,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3007162491,Virtual-Link Representation for Link Prediction,10.1109/bigdata47090.2019.9006408,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3008276018,Group Link Prediction,10.1109/bigdata47090.2019.9006261,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3008923335,DSSLP: A Distributed Framework for Semi-supervised Link Prediction,10.1109/bigdata47090.2019.9006096,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3009678945,Bond transaction link prediction based on dynamic network embedding and time series analysis,10.1109/icsai48974.2019.9010471,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3010885319,SAM: a Similarity Measure for Link Prediction in Social Network,10.1109/macs48846.2019.9024762,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3011497275,A Survey of Different Methods in Finding Latent Relationships among Complex Networks,10.1109/iscon47742.2019.9036260,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3013476156,Dynamic Network Embedding for Link Prediction,10.1109/ispa-bdcloud-sustaincom-socialcom48970.2019.00134,2019-12-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3013501088,An Efficient Algorithm for Link Prediction Based on Local Information: Considering the Effect of Node Degree,10.1109/skg49510.2019.00031,2019-09-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W3129989289,Exploratory Factor Analysis of Graphical Features for Link Prediction in Social Networks,10.1007/978-3-030-14459-3_2,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,75.0,172.0
+W2976263314,CNDP: Link prediction based on common neighbors degree penalization,10.1016/j.physa.2019.122950,2020-02-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2989333131,A Novel Method to Dynamically Fix Threshold for Node Neighbourhood Based Link Prediction Techniques,10.4018/ijitwe.2020010102,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2992874837,iBridge: Inferring bridge links that diffuse information across communities,10.1016/j.knosys.2019.105249,2020-03-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2997627851,Enhancing Future Relationship in Social Network Using Semantics Prediction to Predict Links,10.1007/978-981-15-0694-9_48,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2997837569,Bursting the Filter Bubble: Fairness-Aware Network Link Prediction,10.1609/aaai.v34i01.5429,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2998385767,Link prediction in complex networks based on Significance of Higher-Order Path Index (SHOPI),10.1016/j.physa.2019.123790,2020-05-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2998622979,Relative-path-based algorithm for link prediction on complex networks using a basic similarity factor,10.1063/1.5094448,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2998878641,Missing Link Prediction using Common Neighbor and Centrality based Parameterized Algorithm,10.1038/s41598-019-57304-y,2020-01-15,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2999177578,Relaxing the strong triadic closure problem for edge strength inference,10.1007/s10618-020-00673-0,2020-01-17,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3003175953,Revealing the predictability of intrinsic structure in complex networks,10.1038/s41467-020-14418-6,2020-01-29,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3004621088,"Link prediction techniques, applications, and performance: A survey",10.1016/j.physa.2020.124289,2020-09-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3005418481,Link Prediction in Directed Networks Utilizing the Role of Reciprocal Links,10.1109/access.2020.2972072,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3009801530,Discovering knowledge combinations in multidimensional collaboration network: A method based on trust link prediction and knowledge similarity,10.1016/j.knosys.2020.105701,2020-05-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3010731559,Link prediction combining network structure and topic distribution in large-scale directed network,10.1080/10919392.2020.1736466,2020-03-16,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3010860030,Link prediction of time-evolving network based on node ranking,10.1016/j.knosys.2020.105740,2020-05-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3013358563,NetSRE: Link predictability measuring and regulating,10.1016/j.knosys.2020.105800,2020-05-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3013765943,Extracting Actionable Knowledge From Social Networks Using Structural Features,10.1109/access.2020.2983146,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3015779901,Link prediction in networks using effective transitions,10.1016/j.laa.2020.04.006,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3016508019,A Comprehensive Survey of Link Prediction Techniques for Social Network,10.4108/eai.13-7-2018.163988,2020-05-18,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3020477773,A novel similarity measure for missing link prediction in social networks,10.11591/ijeecs.v19.i2.pp1071-1077,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3020904869,Negative Sampling for Hyperlink Prediction in Networks,10.1007/978-3-030-47436-2_46,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3026121137,Link predictability of complex network from spectrum perspective,10.7498/aps.69.20191817,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3026640598,Applications of link prediction in social networks: A review,10.1016/j.jnca.2020.102716,2020-09-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3032928039,Indexed Metrics for Link Prediction in Graph Analytics,10.14569/ijacsa.2020.0110525,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3033572365,Hybrid link prediction via model averaging,10.1016/j.physa.2020.124772,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3034339767,Dynamic Link Prediction by Integrating Node Vector Evolution and Local Neighborhood Representation,10.1145/3397271.3401222,2020-07-25,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,172.0
+W3034813295,Emphasizing on Space Complexity in Enterprise Social Networks for the Investigation of Link Prediction Using Hybrid Approach,10.1007/978-3-030-44407-5_17,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3039639546,Link Prediction in Weight Social Networks Based on Time Series,10.1109/aemcse50948.2020.00025,2020-04-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3040126871,Supervised link prediction using structured‐based feature extraction in social network,10.1002/cpe.5839,2020-06-29,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3040953670,Beyond Accuracy in Link Prediction,10.1007/978-3-030-52485-2_9,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3044028410,Supervised shift k ‐means based machine learning approach for link prediction using inherent structural properties of large online social network,10.1111/coin.12372,2020-07-24,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3045848380,Link prediction using node information on local paths,10.1016/j.physa.2020.124980,2020-11-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3046357777,Toward link prediction in directed social networks based on common interest and local community,10.1142/s0129183120501600,2020-09-16,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3046515498,Link Prediction: A Graphical Model Approach,10.23919/ecc51009.2020.9143706,2020-05-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3046695067,Mining Missing Links in Directed Social Networks based on Significant Motifs,10.1109/iceiec49280.2020.9152358,2020-07-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3081810042,Link Prediction using Influencer nodes of a Social Network,10.1109/icirca48905.2020.9183315,2020-07-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3085310430,Link Prediction Based on Information Preference Connection for Directed Network,10.1109/smartiot49966.2020.00035,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3089147880,Exploiting Node Similarity Based on Graphical Markov Models for Link Prediction,10.1088/1742-6596/1631/1/012149,2020-09-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3091817824,Taxonomy of Link Prediction for Social Network Analysis: A Review,10.1109/access.2020.3029122,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3093861821,Exploiting Common Neighbor Graph for Link Prediction,10.1145/3340531.3417464,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3094758911,Link Prediction in Social Networks: An Edge Creation History-Retrieval Based Method that Combines Topological and Contextual Data,10.1007/978-3-030-61380-8_26,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3095894361,A Network Embedding Approach for Link Prediction in Dynamic Networks,10.1007/978-981-15-9700-8_2,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,172.0
+W3098181561,Path-based extensions of local link prediction methods for complex networks,10.1038/s41598-020-76860-2,2020-11-16,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3099275829,Similarity-based link prediction in social networks using latent relationships between the users,10.1038/s41598-020-76799-4,2020-11-18,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3100762909,Seven-Layer Model in Complex Networks Link Prediction: A Survey,10.3390/s20226560,2020-11-17,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3108626148,Prioritization method of link protection with convolutional neural networks,10.1109/icce-taiwan49838.2020.9258273,2020-09-28,2020,Tfirst,2020,2020.0,2020.0,0.0,171.0,172.0
+W3110303111,An Improved Link Prediction Algorithm of Complex Network,10.1109/iccst50977.2020.00042,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3110873777,Shabaz–Urvashi Link Prediction (SULP): A Novel Approach to Predict Future Friends in a Social Network,10.1177/0973258620974186,2020-12-16,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3111463364,W-Index: An Index for Evaluating Link Prediction considering Only the Role of Wins,10.1155/2020/7307058,2020-12-07,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3112381629,Link Prediction in Dynamic Networks Based on Machine Learning,10.1109/icus50048.2020.9274986,2020-11-27,2020,Tfirst,2020,2020.0,2020.0,0.0,171.0,172.0
+W3113264973,An Algorithm Based on Influence to Predict Invisible Relationship,10.1155/2020/8829845,2020-12-04,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3114044421,Predicting the Signs of the Links in a Network,10.33847/2686-8296.2.2_2,2020-12-29,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3117740706,Review on Learning and Extracting Graph Features for Link Prediction,10.3390/make2040036,2020-12-17,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3122280190,Inference in Social Networks from Ultra-Sparse Distance Measurements via Pretrained Hadamard Autoencoders,10.1109/lcn48667.2020.9314769,2020-11-16,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3127103944,Supervised Machine Learning for Link Prediction Using Path-Based Similarity Features,10.1109/indicon49873.2020.9342531,2020-12-10,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3131870083,A Hidden Challenge of Link Prediction: Which Pairs to Check?,10.1109/icdm50108.2020.00092,2020-11-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3136428304,Proximity-based Methods for Link Prediction in Graphs with R package 'linkprediction',10.18061/ask.v29i1.0002,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3138255888,Covariance and correlation measures on a graph in a generalized bag-of-paths formalism,10.1093/comnet/cnaa026,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W3141325999,Scalable Social Tie Strength Measuring,10.1109/asonam49781.2020.9381353,2020-12-07,2020,Tfirst,2020,2020.0,2020.0,0.0,172.0,172.0
+W2971737672,Robustness of Link Prediction Under Network Attacks,10.1109/tcsii.2019.2938894,2020-08-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W2977160420,Collaborative linear manifold learning for link prediction in heterogeneous networks,10.1016/j.ins.2019.09.054,2020-02-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W2990642041,CLP-ID: Community-based link prediction using information diffusion,10.1016/j.ins.2019.11.026,2020-04-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W2997532270,A Feasible Temporal Links Prediction Framework Combining with Improved Gravity Model,10.3390/sym12010100,2020-01-05,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3031856811,Link-Sign Prediction in Signed Directed Networks from No Link Perspective,10.1007/978-3-030-49264-9_26,2020-05-27,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3034251010,Predicting missing links in complex networks via an extended local naïve Bayes model,10.1209/0295-5075/130/38002,2020-06-09,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3036812660,Multi-Resolution Prediction Model Based on Community Relevance for Missing Links Prediction,10.1109/access.2020.3003822,2020-01-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3044392718,Bipartite Link Prediction by Intra-Class Connection Based Triadic Closure,10.1109/access.2020.3010223,2020-01-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3090461013,Dynamic Network Link Prediction by Learning Effective Subgraphs using CNN-LSTM,10.1109/ijcnn48605.2020.9207301,2020-07-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3091091828,Link Prediction through Deep Generative Model,10.1016/j.isci.2020.101626,2020-10-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3101929104,Trust-Based Missing Link Prediction in Signed Social Networks with Privacy Preservation,10.1155/2020/8849536,2020-11-13,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W3114725659,Link prediction model based on dynamic network representation,10.7498/aps.69.20191162,2020-01-01,2020,TODlate,2020,2015.0,2021.0,1.0,58.0,172.0
+W2969227524,E-LSTM-D: A Deep Learning Framework for Dynamic Network Link Prediction,10.1109/tsmc.2019.2932913,2021-06-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W2972205206,Experimental analyses on 2-hop-based and 3-hop-based link prediction algorithms,10.1016/j.physa.2020.125532,2021-02-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W2989800155,Data-Driven Link Screening for Increasing Network Predictability,10.1109/tkde.2019.2955650,2021-06-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3046228271,Learning-based link prediction analysis for Facebook100 network,10.31449/upinf.vol29.num2.112,2021-07-22,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3082457674,A hybrid method of link prediction in directed graphs,10.1016/j.eswa.2020.113896,2021-03-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3107751267,Design of link prediction algorithm for complex network based on the comprehensive influence of predicting nodes and neighbor nodes,10.1002/for.2745,2021-01-12,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3110879182,Towards effective link prediction: A hybrid similarity model,10.3233/jifs-200344,2021-03-02,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3118589287,Experimental Evaluation of Train and Test Split Strategies in Link Prediction,10.1007/978-3-030-65351-4_7,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3120469589,Structural Importance-based Link Prediction Techniques in Social Network,10.4108/eai.7-1-2021.167840,2021-01-07,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3121765990,A Systematic Analysis of Link Prediction in Complex Network,10.1109/access.2021.3053995,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3123067943,Performance Analysis of Naïve Bayes Classifier Over Similarity Score-Based Techniques for Missing Link Prediction in Ego Networks,10.4018/jitr.2021010107,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3128330306,Unifying Online and Offline Preference for Social Link Prediction,10.1287/ijoc.2020.0989,2021-02-11,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3132881969,Transaction Prediction in Blockchain: A Negative Link Prediction Algorithm Based on the Sentiment Analysis and Balance Theory,10.1155/2021/8871150,2021-02-16,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3133698569,Link Prediction in Social Networks by Variational Graph Autoencoder and Similarity-Based Methods: A Brief Comparative Analysis,10.1007/978-3-030-68799-1_30,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3135528419,Follower Link Prediction Using the XGBoost Classification Model with Multiple Graph Features,10.1007/s11277-021-08399-y,2021-04-07,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3138458319,Link prediction via controlling the leading eigenvector,10.1016/j.amc.2021.126517,2021-12-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3151105262,Link Prediction Using Double Degree Equation with Mutual and Popular Nodes,10.1007/978-3-030-72654-6_32,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3153600274,Revisiting the Evaluation Protocol of Knowledge Graph Completion Methods for Link Prediction,10.1145/3442381.3449856,2021-04-19,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3154284755,Link Prediction by Fusing Synchronization Index of User Behaviors,10.12178/1001-0548.2020241,2021-03-22,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3156488427,A supervised similarity measure for link prediction based on KNN,10.1142/s0129183121501126,2021-04-14,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3156552138,Link Prediction Analysis on Directed Complex Network,10.1007/978-981-33-6977-1_39,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3158889193,LinkLouvain: Link-Aware A/B Testing and Its Application on Online Marketing Campaign,10.1007/978-3-030-73200-4_34,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3159950280,Adversarial link deception against the link prediction in complex networks,10.1016/j.physa.2021.126074,2021-09-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3160240781,Missing link prediction and spurious link detection based on attractive force and community,10.1177/00368504211018558,2021-04-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3161113277,Research on Link Prediction under the Structural Features of Attention Stream Network,10.1109/ipec51340.2021.9421305,2021-04-14,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3161789553,Structural Mining for Link Prediction Using Various Machine Learning Algorithms,10.4018/ijsesd.2021070105,2021-07-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3163156178,LinkPred: a high performance library for link prediction in complex networks,10.7717/peerj-cs.521,2021-05-21,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3163267637,Noise-Enhanced Unsupervised Link Prediction,10.1007/978-3-030-75762-5_38,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3164272983,A Method for Improving the Accuracy of Link Prediction Algorithms,10.1155/2021/8889441,2021-05-22,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3166235003,ALPINE: Active Link Prediction Using Network Embedding,10.3390/app11115043,2021-05-29,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3169503991,An efficient algorithm for link prediction based on local information: Considering the effect of node degree,10.1002/cpe.6289,2021-06-09,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3171287235,A Link Prediction Algorithm Based on Clustering Coefficient and Sign Influence in Signed Networks,10.1109/wccct52091.2021.00026,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3173150024,"PILHNB: Popularity, interests, location used hidden Naive Bayesian-based model for link prediction in dynamic social networks",10.1016/j.neucom.2021.02.101,2021-10-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3174468071,"Which Node Attribute Prediction Task Are We Solving? Within-Network, Across-Network, or Across-Layer Tasks",10.1609/icwsm.v15i1.18039,2021-05-22,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3174513964,Group Link Prediction Using Conditional Variational Autoencoder,10.1609/icwsm.v15i1.18092,2021-05-22,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3176567869,Link Prediction Algorithm Based on Node Structure Similarity Measured by Relative Entropy,10.1088/1742-6596/1955/1/012078,2021-06-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3184712836,Overcoming the Link Prediction Limitation in Sparse Networks using Community Detection,10.52547/jist.9.35.183,2021-07-23,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3187454070,Improving Business Pages Recommendation in Social Network Using Link Prediction Methods,10.9734/ajpas/2021/v14i230322,2021-08-06,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3189975289,Link Prediction Based on the Derivation of Mapping Entropy,10.1155/2021/4156832,2021-08-02,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3191406632,A Social Network Link Prediction Method Based on Stacked Generalization,10.1093/comjnl/bxab102,2021-07-30,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3193900241,Comparitive Analysis of Link Prediction in Complex Networks,10.4018/ijtd.2021070103,2021-07-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3194447187,GLOS: a global and local features oriented link prediction technique in social network,10.4108/eai.13-8-2021.170672,2021-10-29,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3195244099,A new method for predicting future links in temporal networks based on node influence,10.1142/s0129183121501606,2021-07-21,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3196249578,Supervised temporal link prediction in large-scale real-world networks,10.1007/s13278-021-00787-3,2021-08-24,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3196417647,Temporal Link Prediction with Motifs for Social Networks,10.1109/tkde.2021.3108513,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3198389152,HM-EIICT: Fairness-aware link prediction in complex networks using community information,10.1007/s10878-021-00788-0,2021-08-27,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3201581208,Integrating Local Closure Coefficient into Weighted Networks for Link Prediction,10.1007/978-981-16-5940-9_4,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3202684023,A Link Prediction Algorithm for Weighted Networks Based on Dempster-Shafer Evidence Theory and Node Multi-features,10.1109/ccet52649.2021.9544502,2021-08-13,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3202856987,Link Prediction of Directed Network Based on Node Importance,10.1109/ijcnn52387.2021.9534271,2021-07-18,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3204140782,Progresses and challenges in link prediction,10.1016/j.isci.2021.103217,2021-11-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3206933474,Network link prediction based on machine learning methods,10.1117/12.2615308,2021-10-15,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3207948321,Evidential link prediction method based on the importance of high-order path index,10.1142/s021798492150487x,2021-10-14,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3209749804,Temporal preferential attachment: Predicting new links in temporal social networks,10.1109/scse53661.2021.9568278,2021-09-16,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3211018092,Predicting hyperlinks via hypernetwork loop structure,10.1209/0295-5075/ac1a22,2021-08-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3215029915,Study on a New Method of Link-Based Link Prediction in the Context of Big Data,10.1155/2021/1654134,2021-12-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3216814876,Local Similarity Indices in Link Prediction,10.12178/1001-0548.2021062,2021-05-28,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4200308625,Link Prediction in Social Networks using Histogram Based Gradient Boosting Regression Tree,10.1109/smartgencon51891.2021.9645922,2021-10-29,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4205315391,An Autoenconder and Self-Attention Network Model for Dynamic Network Link Prediction,10.1109/iscipt53667.2021.00042,2021-06-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4205342764,Weak ties Discovery Based on Network Representation Learning and Structural Features,10.1109/iccc54389.2021.9674713,2021-12-10,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4205827773,Link Prediction for Cybersecurity Companies and Technologies: Towards a Survivability Score,10.1007/978-3-030-93200-8_13,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4206810830,"Embedding Methods or Link-based Similarity Measures, Which is Better for Link Prediction?",10.1109/ic-nidc54101.2021.9660590,2021-11-17,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4221154028,LP-UIT: A Multimodal Framework for Link Prediction in Social Networks,10.1109/trustcom53373.2021.00108,2021-10-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4225596637,Link Prediction in Social Networks Using Node Embeddings with Nature Inspired Approach,10.1109/icac3n53548.2021.9725700,2021-12-17,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4285336858,Adaptive Fusion Link Prediction Algorithm Based on Non-equilibrium Resource Allocation Index,10.1109/icaice54393.2021.00031,2021-11-01,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W4288073670,Learning-based link prediction analysis for Facebook100 network,10.31449/upinf.112,2021-07-22,2021,Tlate,2021,2015.0,2021.0,0.0,58.0,172.0
+W3034508762,Link Weight Prediction Using Weight Perturbation and Latent Factor,10.1109/tcyb.2020.2995595,2022-03-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3150837697,The Node-Similarity Distribution of Complex Networks and Its Applications in Link Prediction,10.1109/tkde.2020.3026311,2022-08-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3187534341,Joint multi-label learning and feature extraction for temporal link prediction,10.1016/j.patcog.2021.108216,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3205907523,A novel link prediction algorithm based on inductive matrix completion,10.1016/j.eswa.2021.116033,2022-02-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3207704415,A novel similarity measure for mining missing links in long-path networks,10.1088/1674-1056/ac4483,2022-06-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3208281859,An effective community-based link prediction model for improving accuracy in social networks,10.3233/jifs-211821,2022-02-02,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3213091306,PNR: How to optimally combine different link prediction approaches?,10.1016/j.ins.2021.10.061,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3215742374,Features fusion based link prediction in dynamic neworks,10.1016/j.jocs.2021.101493,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4200565598,Presenting a new motif-based link prediction for predicting activities in Facebook,10.1016/j.comcom.2021.11.016,2022-02-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4205257060,Link Predictability Classes in Complex Networks,10.1007/978-3-030-93409-5_32,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4206214171,A novel similarity measure of link prediction in multi‐layer social networks based on reliable paths,10.1002/cpe.6829,2022-01-19,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4206359427,A Simple Extension of the Bag-of-Paths Model Weighting Path Lengths by a Poisson Distribution,10.1007/978-3-030-93409-5_19,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4206771856,Mean Received Resources Meet Machine Learning Algorithms to Improve Link Prediction Methods,10.3390/info13010035,2022-01-13,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4210907452,Path extension similarity link prediction method based on matrix algebra in directed networks,10.1016/j.comcom.2022.02.002,2022-04-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4212864111,TLP-CCC: Temporal Link Prediction Based on Collective Community and Centrality Feature Fusion,10.3390/e24020296,2022-02-20,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4213387486,A hidden challenge of link prediction: which pairs to check?,10.1007/s10115-021-01632-x,2022-02-18,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4214736053,Link Prediction Model for Weighted Networks Based on Evidence Theory and the Influence of Common Neighbours,10.1155/2022/9151340,2022-03-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4220803187,Analysis and construction by convolution neural network of link prediction model on social network,10.3233/jifs-219316,2022-06-09,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4220916858,Impact of Centrality Measures on the Common Neighbors in Link Prediction for Multiplex Networks,10.1089/big.2021.0254,2022-04-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4221092752,Gravitational search algorithm‐driven missing links prediction in social networks,10.1002/cpe.6901,2022-03-09,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4223936974,LNGM: A link prediction algorithm based on local neighbor gravity model,10.1142/s0129183122501340,2022-04-13,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4224289922,Jaccard Based Similarity Index in Graphs: A Multi-Hop Approach,10.1109/delcon54057.2022.9753316,2022-02-11,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4224304503,Link Prediction Based on Weight Assignments in Complex Networks,10.1109/icbda55095.2022.9760319,2022-03-04,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4225253943,Link prediction for existing links in dynamic networks based on the attraction force,10.1016/j.chaos.2022.112120,2022-06-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4226096441,A novel similarity measure of link prediction in bipartite social networks based on neighborhood structure,10.1515/comp-2022-0233,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4229031439,TDLP: time decay based link prediction method for dynamic networks,10.1117/12.2635724,2022-05-06,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4280634589,Predicting future link in social network,10.53730/ijhs.v6ns2.7087,2022-05-09,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4281489386,Diversity Preference-Aware Link Recommendation for Online Social Networks,10.2139/ssrn.4158074,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4281631530,SCL-WTNS: A new link prediction algorithm based on strength of community link and weighted two-level neighborhood similarity,10.1142/s021797922250120x,2022-06-08,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4281736092,A novel link prediction method integrated link attributes for directed graph,10.1142/s0217979222501132,2022-05-26,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4281763595,CFLP: A new cost based feature for link prediction in dynamic networks,10.1016/j.jocs.2022.101726,2022-07-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4282047789,TD score: Time Aware Domain Similarity based Link Prediction,10.22214/ijraset.2022.43176,2022-05-31,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4283074782,Examining Supervised Machine Learning Methods for Integer Link Weight Prediction Using Node Metadata,10.3390/e24060842,2022-06-18,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4283206413,Link Prediction on Complex Networks: An Experimental Survey,10.1007/s41019-022-00188-2,2022-06-21,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4283214406,LossLeaP: Learning to Predict for Intent-Based Networking,10.1109/infocom48880.2022.9796918,2022-05-02,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4283830762,A Two-Stage Framework for Directed Hypergraph Link Prediction,10.3390/math10142372,2022-07-06,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4284898835,Link prediction algorithm based on the initial information contribution of nodes,10.1016/j.ins.2022.07.030,2022-08-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4285180803,A Novel Hybrid Approach for Improving the Accuracy of the Supervised Link Prediction Based on Graph Structure Features in Social Networks,10.1007/978-3-031-06458-6_19,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4285190683,Link Prediction with Mixed Structure Attribute of Network,10.1007/978-3-031-06761-7_40,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4285496975,A hybrid approach for predicting missing follower–followee links in social networks using topological features with ensemble learning,10.1108/dta-02-2022-0072,2022-07-09,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4285821703,A Link Prediction Method Based on Graph Neural Network Using Node Importance,10.1007/978-3-031-10986-7_27,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4286377386,SCHOLAT Link Prediction: A Link Prediction Dataset Fusing Topology and Attribute Information,10.1007/978-981-19-4549-6_26,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4286518217,Ensemble Assisted Multi-Feature Learnt Social Media Link Prediction Model Using Machine Learning Techniques,10.18280/ria.360311,2022-06-30,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4288064719,Information Cascading Using Classification Approach of Link Prediction,10.1007/978-981-19-1018-0_47,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4289820808,Is Megamerger Better?–Based on the Link Prediction Perspective,10.1109/access.2022.3195222,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4289834690,ELP: Link prediction in social networks based on ego network perspective,10.1016/j.physa.2022.128008,2022-11-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4291712388,Evidential link prediction by exploiting the applicability of similarity indexes to nodes,10.1016/j.eswa.2022.118397,2022-12-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4291744177,Link Prediction in Complex Networks Using Recursive Feature Elimination and Stacking Ensemble Learning,10.3390/e24081124,2022-08-15,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4292266643,Comparative Study of Features for Missing Links Prediction in Social Network,10.1007/978-981-19-3311-0_37,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4292707422,NEAWalk: Inferring missing social interactions via topological-temporal embeddings of social groups,10.1007/s10115-022-01724-2,2022-08-23,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4292826150,Dependency-Based Link Prediction for Learning Microsegmentation Policy,10.1007/978-3-031-15777-6_31,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4294953534,Link Prediction of Complex Network Based on Eigenvector Centrality,10.1088/1742-6596/2337/1/012018,2022-09-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4295227200,Efficient link prediction model for real-world complex networks using matrix-forest metric with local similarity features,10.1093/comnet/cnac039,2022-08-23,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4296232884,NN-LP-CF: Neural Network Based Link Prediction on Social Networks Using Centrality-Based Features,10.1007/978-3-031-10869-3_2,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4297786933,Analysis of link prediction algorithms based on similarity,10.1109/icecet55527.2022.9872954,2022-07-20,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4301600272,Temporal link prediction via adjusted sigmoid function and 2-simplex structure,10.1038/s41598-022-21168-6,2022-10-05,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4304084367,LPCNN: convolutional neural network for link prediction based on network structured features,10.12928/telkomnika.v20i6.22990,2022-12-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4306377010,A Supervised Link Prediction Method Using Optimized Vertex Collocation Profile,10.3390/e24101465,2022-10-14,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4306756979,PQKLP: Projected Quantum Kernel based Link Prediction in Dynamic Networks,10.1016/j.comcom.2022.10.006,2022-12-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4306843214,Link prediction based on the naive Bayes with high-order clustering structure of node,10.1117/12.2639914,2022-10-19,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4308437271,Missing Link Prediction in the Social Network Using Graph Convolutional Networks,10.1007/978-981-19-5331-6_41,2022-11-08,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4309999689,Link Prediction Based On Local Structure And Node Information Along Local Paths,10.1093/comjnl/bxac157,2022-11-23,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4311080256,Supply Chain Link Prediction on Uncertain Knowledge Graph,10.1145/3575637.3575655,2022-11-29,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4311300441,A Multi-information Embedding Link Prediction Approach with Collective Attention Flow Network,10.1145/3565387.3565398,2022-10-21,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4311717541,A Two-Stage Deep-Learning Model for Link Prediction Based on Network Structure and Node Attributes,10.3390/su142316299,2022-12-06,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4312240048,Analysis of Link Prediction Methods in Weighted and Unweighted Citation Network,10.1109/csi54720.2022.9924105,2022-08-31,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4312373792,Discriminating Abilities of Threshold-Free Evaluation Metrics in Link Prediction,10.2139/ssrn.4264503,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4312531320,Link prediction based on graph structure features in the social network platform,10.1063/5.0112474,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4312773157,FairLP: Towards Fair Link Prediction on Social Network Graphs,10.1609/icwsm.v16i1.19321,2022-05-31,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4313196309,Community and Local Information Preserved Link Prediction in Complex Networks,10.1109/ijcnn55064.2022.9891980,2022-07-18,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4315777878,Critical Link Identification Method Based on Machine Learning,10.1109/icnsc55942.2022.10004184,2022-12-15,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4319778387,Degree-Related Bias in Link Prediction,10.1109/icdmw58026.2022.00103,2022-11-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4320031143,Extending adamic adar for cold-start problem in link prediction based on network metrics,10.26555/ijain.v8i3.882,2022-11-30,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4366967254,A Comparative Experimental Study of Link Prediction Methods with Structural Information,10.1109/wi-iat55865.2022.00090,2022-11-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4377232110,Progresses in Link Prediction: A Survey,10.1145/3581807.3581903,2022-11-17,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4380761630,Link prediction algorithm based on time-step weights and node similarities,10.1109/iip57348.2022.00053,2022-10-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W4385301161,FIG-LP: Feature-Inverse-Graph based Link Prediction in Graph Stream,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00201,2022-12-01,2022,Tlate,2022,2015.0,2022.0,0.0,58.0,172.0
+W3201524732,Harnessing the Power of Ego Network Layers for Link Prediction in Online Social Networks,10.1109/tcss.2022.3155946,2023-02-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4226319036,Link Prediction and Unlink Prediction on Dynamic Networks,10.1109/tcss.2022.3162229,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4229452084,Dynamic network link prediction based on learning continuous time events,10.1360/ssi-2022-0059,2023-02-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4289519006,DNformer: Temporal Link Prediction with Transfer Learning in Dynamic Networks,10.1145/3551892,2023-02-22,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4294310642,GFNC: Unsupervised Link Prediction Based on Gravitational Field and Node Contraction,10.1109/tcss.2022.3200526,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4311809672,Bimodal accuracy distribution of link prediction in complex networks,10.1142/s0129183123500985,2023-01-20,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4313251456,Link prediction based on the mutual information with high-order clustering structure of nodes in complex networks,10.1016/j.physa.2022.128428,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4313423347,A Multi-Type Transferable Method for Missing Link Prediction in Heterogeneous Social Networks,10.1109/tkde.2022.3233481,2023-11-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4313426558,Knowledge Base Embedding for Sampling-Based Prediction,10.1145/3533769,2023-04-08,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4315928916,Adaptive pseudo-Siamese policy network for temporal knowledge prediction,10.1016/j.neunet.2023.01.004,2023-03-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4316661764,A Novel Link Prediction Framework Based on Gravitational Field,10.1007/s41019-022-00201-8,2023-01-16,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4319786958,Investigating Trace Equivalences in Information Networks,10.3390/electronics12040865,2023-02-08,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4319944267,Link Prediction of Complex Networks Based on Local Path and Closeness Centrality,10.1007/978-3-031-26303-3_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4319998119,High-Quality Temporal Link Prediction for Weighted Dynamic Graphs via Inductive Embedding Aggregation,10.1109/tkde.2023.3238360,2023-09-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4322501692,The Absence of a Weak-Tie Effect When Predicting Large-Weight Links in Complex Networks,10.3390/e25030422,2023-02-26,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4328136169,A link prediction method based on topological nearest-neighbors similarity in directed networks,10.1016/j.jocs.2023.102002,2023-05-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4360611407,Hyperlink prediction via local random walks and Jensen–Shannon divergence,10.1088/1742-5468/acc31e,2023-03-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4361284049,Temporal link prediction based on node dynamics,10.1016/j.chaos.2023.113402,2023-05-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4362496318,Comparative Analysis of Different Algorithms in Link Prediction on Social Networks,10.1109/aisc56616.2023.10085359,2023-01-27,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4362590100,A Novel Link Prediction Method for Social Multiplex Networks Based on Deep Learning,10.3390/math11071705,2023-04-02,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4366964275,Empirical Analysis of Unsupervised Link Prediction Algorithms in Weighted Networks,10.1007/978-981-19-9858-4_15,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4367182785,Embedding-based Method for the Supervised Link Prediction in Social Networks,10.17762/ijritcc.v11i3.6327,2023-04-04,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4378083106,BuB: a builder-booster model for link prediction on knowledge graphs,10.1007/s41109-023-00549-4,2023-05-23,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4378225597,Topological Similarity and Centrality Driven Hybrid Deep Learning for Temporal Link Prediction,10.3897/jucs.99169,2023-05-28,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4378770496,DotHash: Estimating Set Similarity Metrics for Link Prediction and Document Deduplication,10.1145/3580305.3599314,2023-08-04,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4378802270,Research on complex network link prediction algorithm based on node influence and resource path,10.1117/12.2680193,2023-05-31,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4380900956,A Brief Summary of Selected Link Prediction Surveys,10.1007/978-3-031-35308-6_15,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4381744929,"KeLLy – Efficient, Scalable Link Layer Topology Discovery",10.1109/noms56928.2023.10154355,2023-05-08,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4382021219,Global Path Link Prediction Method Based on Improved Resource Allocation,10.1088/1742-6596/2522/1/012023,2023-06-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4383466240,Link Prediction in Human Complex Network Based on Random Walk with Global Topological Features,10.3991/itdaf.v1i2.39675,2023-07-06,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4384921593,Link Prediction in Social Networks using Vertex Entropy,10.35940/ijrte.a7593.0712223,2023-07-30,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4385270113,The Node-Similarity Distribution of Complex Networks and Its Applications in Link Prediction (Extended Abstract),10.1109/icde55515.2023.00376,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4385444391,Link Prediction in Social Network using Gradient Boosting,10.1109/icces57224.2023.10192645,2023-06-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4385488824,Leveraging Node Attributes for Link Prediction via Meta-path Based Proximity,10.1109/ijcnn54540.2023.10191957,2023-06-18,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4385513935,Higher-order link prediction via local information,10.1063/5.0135640,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4385625404,Mapping Social Connections: A Graph Mining and Ensemble learning Approach to Link Prediction,10.1109/conit59222.2023.10205612,2023-06-23,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4385643524,A Novel Friend Recommendation System Using Link Prediction in Social Networks,10.4018/978-1-6684-8953-6.ch003,2023-09-29,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4386728804,Research on Link Prediction Algorithms Based on Multichannel Structure Modelling,10.1007/978-981-99-5971-6_20,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4386868297,Research on Link Prediction Algorithm Integrating High-order Information and Node Centrality in Network,10.1109/icsp58490.2023.10248898,2023-04-21,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4386881336,A novel similarity-based parameterized method for link prediction,10.1016/j.chaos.2023.114046,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4387101694,"Temporal Link Prediction: A Unified Framework, Taxonomy, and Review",10.1145/3625820,2023-11-09,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4387143732,Hybrid Approach for Link Prediction using Supervised Machine Learning in Social Networks: Combining Global and Local Features,10.1145/3607947.3608065,2023-08-03,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4387365641,HEM: An Improved Parametric Link Prediction Algorithm Based on Hybrid Network Evolution Mechanism,10.3390/e25101416,2023-10-05,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4387490659,Forecasting Networks Links with Laplace Characteristic and Geographical Information in Complex Networks,10.1016/j.procs.2023.09.048,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4387870483,An Ensemble Link Prediction Framework With AUC-Guided Leaderboard Probing For Volunteer Collaboration Prediction Challenge,10.1109/mlsp55844.2023.10285862,2023-09-17,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4387872874,Volunteer Future Collaboration Prediction with Topology-Based Ensemble Models,10.1109/mlsp55844.2023.10285991,2023-09-17,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388349086,HEM: An Improved Parametric Link Prediction Algorithm Based on Hybrid Network Evolution Mechanism,10.1007/978-3-031-46664-9_7,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388419466,A Link Prediction Algorithm Based on Weighted Local and Global Closeness,10.3390/e25111517,2023-11-06,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388427854,A Survey of Dynamic Network Link Prediction,10.1109/iccsn57992.2023.10297326,2023-07-21,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388446739,Short- and long-term temporal network prediction based on network memory,10.1007/s41109-023-00597-w,2023-11-07,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388653601,Disentangling Node Metric Factors for Temporal Link Prediction,10.1007/978-981-99-8082-6_27,2023-11-15,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388830220,A COMPREHENSIVE OVERVIEW AND EVALUATION OF LINK PREDICTION TECHNIQUES,10.7166/34-3-2960,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388901914,Link prediction in weighted complex networks using machine learning methods and similarity metrics,10.1109/wincom59760.2023.10322933,2023-10-26,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388998579,Link Prediction in Complex Networks: An Empirical Review,10.1007/978-981-99-6706-3_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4388999419,Link Prediction in Dynamic Networks Based on Topological and Historical Information,10.1007/978-981-99-7743-7_13,2023-11-26,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4389283253,A Novel Hybrid Approach for Similarity-Based Link Prediction in Complex Networks,10.52783/tjjpt.v44.i4.1134,2023-10-25,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4389315618,A Local Community and Resource Allocation Perspective on Link Prediction: Method and Visualization,10.1109/prai59366.2023.10332098,2023-08-18,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4389780933,The Topologies Exploration on the Knowledge Graph of Alarm Correlation by a Community-based Link Prediction Model,10.1145/3627341.3630375,2023-08-25,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4390454346,Link Prediction for Attribute and Structure Learning Based on Attention Mechanism,10.1007/978-3-031-50959-9_40,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4391184600,Optimizing Link Prediction by Community Detection on Dynamic Networks,10.1109/icicn59530.2023.10392635,2023-08-17,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4394301496,Link prediction for egocentrically sampled networks,10.6084/m9.figshare.21817916.v1,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4394463549,Link Prediction for Egocentrically Sampled Networks,10.6084/m9.figshare.21817916,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,172.0
+W4211124572,A Novel Similarity-Based Link Prediction Approach for Transaction Networks,10.1109/tem.2022.3146037,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4283714128,Research Ideas Discovery via Hierarchical Negative Correlation,10.1109/tnnls.2022.3184498,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4317904911,Community-enhanced Link Prediction in Dynamic Networks,10.1145/3580513,2024-01-08,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4362514698,LUSTC: A Novel Approach for Predicting Link States on Dynamic Attributed Networks,10.1109/tcss.2023.3252261,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4382119297,A Survey on Hyperlink Prediction,10.1109/tnnls.2023.3286280,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4382863386,Enhancing link prediction efficiency with shortest path and structural attributes,10.3233/ida-230030,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4390512642,Link prediction based on spectral analysis,10.1371/journal.pone.0287385,2024-01-02,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4390589493,Attention and Time Perception Based Link Prediction in Dynamic Networks,10.1007/978-981-99-9637-7_18,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4390731528,Link Prediction in Stagewise Graphs,10.1109/tkde.2024.3351732,2024-07-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4390886031,Community-Aware Evolution Similarity for Link Prediction in Dynamic Social Networks,10.3390/math12020285,2024-01-15,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4391098327,Combining the behaviour of user and relationships to predicting the links in social networks,10.1063/5.0140368,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4391317655,Neural Network for Link Prediction in Social Network,10.1007/978-3-031-48573-2_9,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4391809718,Sequential stacking link prediction algorithms for temporal networks,10.1038/s41467-024-45598-0,2024-02-14,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4391935633,A Framework for Empirically Evaluating Pretrained Link Prediction Models,10.1007/978-3-031-53468-3_13,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4392271865,A Novel Similarity-Based Method for Link Prediction in Complex Networks,10.1007/978-3-031-53830-8_32,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4392744976,The maximum capability of a topological feature in link prediction,10.1093/pnasnexus/pgae113,2024-03-13,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4394724777,Social network based link correlation using graph neural network with deep learning architectures for feature vectors prediction and classification,10.1002/cpe.8090,2024-04-10,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4396225155,Examining link prediction and node connectivity objectives in social networks: Comprehensive review,10.31893/multirev.2023ss030,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4396571169,Comparing discriminating abilities of evaluation metrics in link prediction,10.1088/2632-072x/ad46be,2024-05-02,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4396735774,Using Model Calibration to Evaluate Link Prediction in Knowledge Graphs,10.1145/3589334.3645506,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4396758734,NETEVOLVE: Social Network Forecasting using Multi-Agent Reinforcement Learning with Interpretable Features,10.1145/3589334.3647982,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4398170708,Link Prediction in Complex Networks Using Average Centrality-Based Similarity Score,10.3390/e26060433,2024-05-21,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0
+W4401438579,Evolving meta-correlation classes for binary similarity,10.1016/j.patcog.2024.110871,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,172.0,172.0

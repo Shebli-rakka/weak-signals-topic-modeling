@@ -1,0 +1,136 @@
+topic_slug,dataset_label,model_slug,model_label,umap_dim,mean_silhouette,std_silhouette,n_configs
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,30,0.5502414405345917,0.045512833593405716,4
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,20,0.5444338321685791,0.046077650185634686,4
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,20,0.5443556308746338,0.035186356499255216,4
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,10,0.5408202707767487,0.04907964710411969,4
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,10,0.5386396944522858,0.049332167920166495,4
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,5,0.537837490439415,0.04710144693376776,4
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,5,0.5305173695087433,0.0392201167192822,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,20,0.5297316312789917,0.03363771357696873,4
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,multilingual-e5-large,30,0.5267277956008911,0.024971479978345344,4
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,multilingual-e5-large,10,0.5261153876781464,0.04262498379223163,4
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.5258912742137909,0.04937683567966891,4
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,20,0.5239904671907425,0.04933755351674747,4
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,30,0.5238311588764191,0.03708439215053098,4
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,multilingual-e5-large,20,0.5237443745136261,0.02600837078078555,4
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,10,0.5166727751493454,0.02603677851227189,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,5,0.5151080936193466,0.029255403740516297,4
+T10211_drug_discovery,Drug Discovery,bge_m3,BGE-M3,10,0.5145292580127716,0.04432765821801026,4
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,5,0.5124104470014572,0.0413838360664273,4
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,all-mpnet-base-v2,30,0.5060644149780273,0.018073717998234522,4
+T10211_drug_discovery,Drug Discovery,bge_m3,BGE-M3,30,0.5047607421875,0.033137145603376904,4
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,all-mpnet-base-v2,5,0.5046848356723785,0.027881319531693618,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,30,0.5033691972494125,0.01495889885361036,4
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,multilingual-e5-large,5,0.501924991607666,0.0515419143307434,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,30,0.5009789317846298,0.006646428404204899,4
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,all-mpnet-base-v2,10,0.4981081634759903,0.030627543628528583,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,20,0.49794913828372955,0.03722274864288802,4
+T10211_drug_discovery,Drug Discovery,bge_m3,BGE-M3,5,0.49767686426639557,0.04193481873005847,4
+T10211_drug_discovery,Drug Discovery,bge_m3,BGE-M3,20,0.495096355676651,0.03643302747267136,4
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,all-mpnet-base-v2,20,0.48904359340667725,0.01788210776332738,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,5,0.4790767431259155,0.054290530114238934,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,10,0.4771716147661209,0.030615843290908537,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,10,0.47446146607398987,0.00655218906722691,4
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,2,0.4699106216430664,0.029920757204383395,4
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,2,0.462714284658432,0.028954722270059893,4
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,2,0.4588751643896103,0.03546405024756397,4
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,all-mpnet-base-v2,2,0.43942309916019434,0.032646574535898684,4
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,multilingual-e5-large,2,0.4315648823976517,0.02926765468225964,4
+T10211_drug_discovery,Drug Discovery,bge_m3,BGE-M3,2,0.4152970463037491,0.0038745495965000726,4
+T10211_drug_discovery,Drug Discovery,labse,LaBSE,10,0.40546211600303644,0.0538842530967616,4
+T10211_drug_discovery,Drug Discovery,labse,LaBSE,20,0.4020833671092987,0.013551193380508876,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,2,0.3957398310303688,0.027352351725603866,4
+T10211_drug_discovery,Drug Discovery,labse,LaBSE,30,0.39424532651901245,0.0670283091408505,4
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,2,0.38586489856243134,0.018008006837394827,4
+T10211_drug_discovery,Drug Discovery,labse,LaBSE,5,0.37651756405830383,0.08734339887399373,4
+T10211_drug_discovery,Drug Discovery,labse,LaBSE,2,0.3229342848062515,0.04986565169650411,4
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,20,0.5276699960231781,0.0351514275501836,4
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,30,0.5263894349336624,0.042620940293201175,4
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,5,0.5244893729686737,0.04644941120713288,4
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,10,0.5242746919393539,0.04270136290796013,4
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,10,0.5228093862533569,0.044869211786029976,4
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,10,0.5203133374452591,0.04300478019265416,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,10,0.518610343337059,0.057586050649577426,4
+T10320_neural_networks,Neural Networks,bge_m3,BGE-M3,20,0.5181499272584915,0.03755779125191389,4
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,20,0.5170217156410217,0.03600345301822704,4
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,30,0.5164854675531387,0.04082528259610083,4
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,20,0.5154169946908951,0.057786780265276665,4
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,10,0.5149837732315063,0.04191990079959289,4
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,5,0.5114486366510391,0.03715282191922941,4
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,20,0.507264569401741,0.04347630379874208,4
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.5054604411125183,0.028689778448481217,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,20,0.5041969865560532,0.045177842603516455,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,30,0.503946989774704,0.03680785122960537,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,10,0.502781942486763,0.052950824250364556,4
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,5,0.5025419294834137,0.05302623980887733,4
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,30,0.5013824850320816,0.04822939389309809,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,5,0.5002463757991791,0.05615208824234627,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,5,0.49908794462680817,0.06085316345342964,4
+T10320_neural_networks,Neural Networks,bge_m3,BGE-M3,30,0.4988960921764374,0.04558269149154894,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,20,0.49696412682533264,0.036939652091619445,4
+T10320_neural_networks,Neural Networks,multilingual_e5_large,multilingual-e5-large,30,0.4955236613750458,0.05976694196281785,4
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,5,0.48875096440315247,0.028538740854909497,4
+T10320_neural_networks,Neural Networks,multilingual_e5_large,multilingual-e5-large,10,0.4864473044872284,0.054641781132144296,4
+T10320_neural_networks,Neural Networks,bge_m3,BGE-M3,10,0.4821048229932785,0.05228779364764259,4
+T10320_neural_networks,Neural Networks,multilingual_e5_large,multilingual-e5-large,20,0.48063699901103973,0.03421999464373351,4
+T10320_neural_networks,Neural Networks,multilingual_e5_large,multilingual-e5-large,5,0.47640369832515717,0.056401357052789876,4
+T10320_neural_networks,Neural Networks,bge_m3,BGE-M3,5,0.4761519134044647,0.03314702206483856,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,30,0.4727412909269333,0.05520764731348332,4
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,2,0.44413717091083527,0.029165379966357277,4
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,2,0.4286836832761764,0.020727887968205874,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,2,0.42515280842781067,0.02348603718937833,4
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,2,0.4193279296159744,0.02764127334031519,4
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,2,0.41823631525039673,0.00878034630317658,4
+T10320_neural_networks,Neural Networks,labse,LaBSE,5,0.40682730078697205,0.08577586334772667,4
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,2,0.4045626670122146,0.04145073446740782,4
+T10320_neural_networks,Neural Networks,multilingual_e5_large,multilingual-e5-large,2,0.403445839881897,0.024868861134865982,4
+T10320_neural_networks,Neural Networks,labse,LaBSE,20,0.39156574010848993,0.04592953767646796,4
+T10320_neural_networks,Neural Networks,bge_m3,BGE-M3,2,0.3892679288983345,0.01777829033404501,4
+T10320_neural_networks,Neural Networks,labse,LaBSE,10,0.3827191442251205,0.050519115552583795,4
+T10320_neural_networks,Neural Networks,labse,LaBSE,30,0.3811445087194443,0.05451343875227964,4
+T10320_neural_networks,Neural Networks,labse,LaBSE,2,0.3686296492815017,0.03550364825803072,4
+T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,10,0.6175495684146881,0.022796490453051522,4
+T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,5,0.6167373061180115,0.01914443654149975,4
+T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,20,0.6104878485202789,0.0369995302900279,4
+T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.6077693700790405,0.020795147703142298,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,5,0.6057881414890289,0.02458822509577336,4
+T11273_gnn,Graph Neural Networks,multilingual_e5_large,multilingual-e5-large,10,0.6001352369785309,0.03221209626348128,4
+T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,10,0.5996211469173431,0.014214774587354132,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,10,0.5993779897689819,0.02423683642683715,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,30,0.5978831648826599,0.008918547938123952,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,10,0.5966827869415283,0.03356283141620042,4
+T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,5,0.5960992574691772,0.021906335649469807,4
+T11273_gnn,Graph Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,20,0.5935128033161163,0.03115156389649704,4
+T11273_gnn,Graph Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,30,0.5933365225791931,0.024257139953883705,4
+T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,10,0.592421680688858,0.04248065668641254,4
+T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,30,0.588716983795166,0.026039307849963264,4
+T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,20,0.5886167883872986,0.03727190726727108,4
+T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,5,0.5868592858314514,0.026799416842173917,4
+T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,30,0.5860073268413544,0.03667529328692175,4
+T11273_gnn,Graph Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,5,0.585008054971695,0.04643956915842894,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,30,0.5849373042583466,0.0019153796811595787,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,20,0.5847515165805817,0.034725604086329256,4
+T11273_gnn,Graph Neural Networks,multilingual_e5_large,multilingual-e5-large,30,0.5841974318027496,0.028387255895487563,4
+T11273_gnn,Graph Neural Networks,multilingual_e5_large,multilingual-e5-large,5,0.5825184285640717,0.02800437955325034,4
+T11273_gnn,Graph Neural Networks,multilingual_e5_large,multilingual-e5-large,20,0.5795291662216187,0.02651957229650853,4
+T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,20,0.5788941085338593,0.02943195839392703,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,5,0.5748809576034546,0.028076336629613636,4
+T11273_gnn,Graph Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,10,0.5719812512397766,0.06049769687270525,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,20,0.5703851282596588,0.021992608433038806,4
+T11273_gnn,Graph Neural Networks,all_mpnet_base_v2,all-mpnet-base-v2,2,0.5550137460231781,0.052409838492847007,4
+T11273_gnn,Graph Neural Networks,snowflake_arctic_embed_l_v2,snowflake-arctic-l-v2,2,0.5495845973491669,0.02404106224824758,4
+T11273_gnn,Graph Neural Networks,bge_m3,BGE-M3,20,0.5454220473766327,0.021247641054218804,4
+T11273_gnn,Graph Neural Networks,bge_small_en_v1_5,BGE-small-en-v1.5,2,0.5419607162475586,0.021359861057098146,4
+T11273_gnn,Graph Neural Networks,bge_m3,BGE-M3,5,0.5409828424453735,0.05390421249623109,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_minilm_l12_v2,paraphrase-multilingual-MiniLM,2,0.5400010719895363,0.03994201816812235,4
+T11273_gnn,Graph Neural Networks,bge_m3,BGE-M3,30,0.5398954451084137,0.024966627779508796,4
+T11273_gnn,Graph Neural Networks,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,2,0.539040744304657,0.007674182619474132,4
+T11273_gnn,Graph Neural Networks,bge_m3,BGE-M3,10,0.5343387424945831,0.026327239393689566,4
+T11273_gnn,Graph Neural Networks,paraphrase_multilingual_mpnet_base_v2,paraphrase-multilingual-mpnet,2,0.5332323610782623,0.028542801560318787,4
+T11273_gnn,Graph Neural Networks,multilingual_e5_large,multilingual-e5-large,2,0.524860680103302,0.02796050328717516,4
+T11273_gnn,Graph Neural Networks,labse,LaBSE,5,0.4982328563928604,0.014997750857060461,4
+T11273_gnn,Graph Neural Networks,labse,LaBSE,10,0.4876856654882431,0.02976202835946438,4
+T11273_gnn,Graph Neural Networks,labse,LaBSE,20,0.48744620382785797,0.02257062231784806,4
+T11273_gnn,Graph Neural Networks,labse,LaBSE,30,0.4766300469636917,0.01769705315876324,4
+T11273_gnn,Graph Neural Networks,bge_m3,BGE-M3,2,0.45516522228717804,0.023484143383912165,4
+T11273_gnn,Graph Neural Networks,labse,LaBSE,2,0.40901002287864685,0.0698390055392477,4

@@ -1,0 +1,20 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1601492989,Parallel garbage collection for graph machines,10.1007/3-540-18420-1_59,1987-01-01,1987,TOAfirst,1987,2010.0,2010.0,23.0,28.0,28.0
+W2076508696,Efficient transitive closure of sparse matrices over closed semirings,10.1016/j.tcs.2005.11.008,2006-03-01,2006,TOAfirst,2006,2010.0,2010.0,4.0,28.0,131.0
+W2110942501,Software and Algorithms for Graph Queries on Multithreaded Architectures,10.1109/ipdps.2007.370685,2007-01-01,2007,TOAfirst,2007,2010.0,2010.0,3.0,28.0,28.0
+W2078427880,Petascale Computing for Large-Scale Graph Problems,10.1109/cisis.2008.150,2008-03-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,28.0,
+W2095570036,Graph Analysis with High-Performance Computing,10.1109/mcse.2008.56,2008-03-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,28.0,
+W2118599219,"A scalable, asynchronous spanning tree algorithm on a cluster of SMPs",10.1109/ipdps.2008.4536346,2008-04-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,28.0,
+W2127455090,Performance Modeling and Mapping of Sparse Computations,10.1109/dod.hpcmp.ugc.2008.66,2008-01-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,28.0,131.0
+W1543325808,LDRD final report : massive multithreading applied to national infrastructure and informatics.,10.2172/993883,2009-09-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,28.0,
+W2111281271,Compact graph representations and parallel connectivity algorithms for massive dynamic network analysis,10.1109/ipdps.2009.5161060,2009-05-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,28.0,
+W1495663756,Signal/Collect: Graph Algorithms for the (Semantic) Web,10.1007/978-3-642-17746-0_48,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,28.0
+W1585869642,SGDB – Simple Graph Database Optimized for Activation Spreading Computation,10.1007/978-3-642-14589-6_5,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,
+W1982056505,Multithreaded Asynchronous Graph Traversal for In-Memory and Semi-External Memory,10.1109/sc.2010.34,2010-11-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,108.0
+W2021685712,Scalable Graph Exploration on Multicore Processors,10.1109/sc.2010.46,2010-11-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,108.0
+W2038497593,A fast GPU algorithm for graph connectivity,10.1109/ipdpsw.2010.5470817,2010-04-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,
+W2065292293,Fast PGAS Implementation of Distributed Graph Algorithms,10.1109/sc.2010.26,2010-11-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,
+W2076351226,Hardware computing for brain network analysis,10.1109/asqed.2010.5548242,2010-08-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,
+W2092016958,Large scale complex network analysis using the hybrid combination of a MapReduce cluster and a highly multithreaded system,10.1109/ipdpsw.2010.5470691,2010-04-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,
+W2127216700,Efficient lists intersection by CPU-GPU cooperative computing,10.1109/ipdpsw.2010.5470886,2010-04-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,
+W2171531069,Parallel BFS graph traversal on images using structured grid,10.1109/icip.2010.5652307,2010-09-01,2010,Tfirst,2010,2010.0,2010.0,0.0,28.0,108.0

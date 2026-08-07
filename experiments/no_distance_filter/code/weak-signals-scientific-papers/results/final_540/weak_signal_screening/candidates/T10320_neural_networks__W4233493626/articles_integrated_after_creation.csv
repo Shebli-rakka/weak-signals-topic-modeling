@@ -1,0 +1,53 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2173259328,The Interpolation of Data Series Using a Constrained Iterating Technique,10.1175/1520-0493(1995)1232.0.co;2,1995-07-01,1995,Tlate,1995,1993.0,1995.0,0.0,495.0,4119.0
+W2050462856,Prediction with incomplete past and interpolation of missing values,10.1016/s0167-7152(96)00146-0,1997-05-01,1997,Tfirst,1997,1997.0,1997.0,0.0,752.0,4119.0
+W1968344620,Filling missing temperature values in weather data banks,10.1049/cp:20060659,2006-01-01,2006,Tlate,2006,1983.0,2006.0,0.0,59.0,4119.0
+W1987554386,Imputing incomplete time-series data based on varied-window similarity measure of data sequences,10.1016/j.patrec.2007.01.008,2007-07-01,2007,Tlate,2007,2001.0,2007.0,0.0,1145.0,4119.0
+W1599165315,Missing Data Imputation in Time Series by Evolutionary Algorithms,10.1007/978-3-540-85984-0_34,2008-01-01,2008,Tlate,2008,2001.0,2008.0,0.0,1145.0,4119.0
+W2108868811,Imputing time series data by regional-gradient-guided bootstrapping algorithm,10.1109/iscit.2009.5341265,2009-09-01,2009,Tlate,2009,2001.0,2009.0,0.0,1145.0,4119.0
+W2155030448,Incomplete Time Series Prediction Using Max-Margin Classification of Data with Absent Features,10.1155/2010/513810,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,2204.0,4119.0
+W206882586,Energy-Based Temporal Neural Networks for Imputing Missing Values,10.1007/978-3-642-34481-7_70,2012-01-01,2012,Tlate,2012,2008.0,2012.0,0.0,2482.0,4119.0
+W177147546,Incomplete Time Series: Imputation through Genetic Algorithms,10.1007/978-3-642-33439-9_2,2013-01-01,2013,Tlate,2013,2004.0,2013.0,0.0,1856.0,4119.0
+W3004985245,Training energy-based models for time-series imputation,10.5555/2567709.2567749,2013-01-01,2013,Tlate,2013,2004.0,2013.0,0.0,1856.0,4119.0
+W2551063014,Imputing missing values using Inverse Distance Weighted Interpolation for time series data,10.1109/icoac.2014.7229721,2014-12-01,2014,Tlate,2014,2004.0,2014.0,0.0,1856.0,4119.0
+W1423493503,Using Lowly Correlated Time Series to Recover Missing Values in Time Series: A Comparison Between SVD and CD,10.1007/978-3-319-22363-6_13,2015-01-01,2015,Tlate,2015,1996.0,2015.0,0.0,709.0,4119.0
+W2029438586,Time Series Forecasting with Missing Values,10.4108/icst.iniscom.2015.258269,2015-01-01,2015,Tlate,2015,1996.0,2015.0,0.0,709.0,4119.0
+W2583927613,Time Series Imputation Using Genetic Programming and Lagrange Interpolation,10.1109/bracis.2016.040,2016-10-01,2016,Tlate,2016,1996.0,2016.0,0.0,709.0,4119.0
+W2766098680,"Interpolation in Time Series: An Introductive Overview of Existing Methods, Their Performance Criteria and Uncertainty Assessment",10.3390/w9100796,2017-10-17,2017,Tlate,2017,2008.0,2017.0,0.0,2363.0,4119.0
+W2912255756,Using a variational filtering algorithm to fill in surface temperature data gaps,10.21046/2070-7401-2018-15-7-9-14,2018-01-01,2018,Tlate,2018,2008.0,2018.0,0.0,2488.0,4119.0
+W2952964608,Hankel Matrix Factorization for Tagged Time Series to Recover Missing Values During Blackouts,10.1109/icde.2019.00165,2019-04-01,2019,Tlate,2019,1995.0,2019.0,0.0,606.0,4119.0
+W2986516781,"Model for Time Series Imputation based on Average of Historical Vectors, Fitting and Smoothing",10.14569/ijacsa.2019.0101049,2019-01-01,2019,Tlate,2019,1995.0,2019.0,0.0,606.0,4119.0
+W2999916193,Improving Gated Recurrent Unit Predictions with Univariate Time Series Imputation Techniques,10.14569/ijacsa.2019.0101290,2019-01-01,2019,Tlate,2019,1995.0,2019.0,0.0,606.0,4119.0
+W3009011741,NetDyna: Mining Networked Coevolving Time Series with Missing Values,10.1109/bigdata47090.2019.9005698,2019-12-01,2019,Tlate,2019,1995.0,2019.0,0.0,606.0,4119.0
+W2921934355,Augmenting Recurrent Neural Networks Resilience by Dropout,10.1109/tnnls.2019.2899744,2020-01-01,2020,Tlate,2020,2008.0,2020.0,0.0,2495.0,4119.0
+W3020392480,Multivariate Time Series as Images: Imputation Using Convolutional Denoising Autoencoder,10.1007/978-3-030-44584-3_1,2020-01-01,2020,Tlate,2020,2008.0,2020.0,0.0,2495.0,4119.0
+W3088251356,Sequence Imputation using Machine Learning with Early Stopping Mechanism,10.1109/compe49325.2020.9200099,2020-07-01,2020,Tlate,2020,2008.0,2020.0,0.0,2495.0,4119.0
+W2962264430,Relevance Vector Machines-Based Time Series Prediction for Incomplete Training Dataset: Two Comparative Approaches,10.1109/tcyb.2019.2923434,2021-08-01,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3004974860,HKMF-T: Recover From Blackouts in Tagged Time Series With Hankel Matrix Factorization,10.1109/tkde.2020.2971190,2021-11-01,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3113847083,On the Use of Dictionary Learning in Time Series Imputation,10.23919/eusipco47968.2020.9287458,2021-01-24,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3156086085,Recursive Input and State Estimation: a General Framework for Learning from Time Series With Missing Data,10.1109/icassp39728.2021.9414801,2021-06-06,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3185942914,Missing data imputation in meteorological datasets with the GAIN method,10.1109/metroind4.0iot51437.2021.9488451,2021-06-07,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3186558983,A proposal of a new technique for meteorological data quality evaluation,10.1109/civemsa52099.2021.9493673,2021-06-18,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3187034484,Assessing Statistical Performance of Time Series Interpolators,10.3390/engproc2021005057,2021-07-16,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3206517600,Missing Value Imputation and Prediction of River Water Quality Based on GRU–Autoencoder with Input-decay,10.23919/ccc52363.2021.9550206,2021-07-26,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3213234764,A Stochastic Multivariate Irregularly Sampled Time Series Imputation Method for Electronic Health Records,10.3390/biomedinformatics1030011,2021-11-16,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W4200263218,RAEF: An Imputation Framework Based on a Gated Regulator Autoencoder for Incomplete IIoT Time-Series Data,10.1155/2021/3320402,2021-12-08,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W4205809368,Imputing Large Gaps of High-resolution Environment Temperature,10.1109/iciis53135.2021.9660672,2021-09-12,2021,Tlate,2021,2008.0,2021.0,0.0,2495.0,4119.0
+W3138726933,Spatiotemporal Memories for Missing Samples Reconstruction,10.1109/tnnls.2021.3062463,2022-09-01,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4210353292,Prediction of environmental missing data time series by Support Vector Machine Regression and Correlation Dimension estimation,10.1016/j.envsoft.2022.105343,2022-04-01,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4221086356,N B Interpolation Technique for Improved Arbitrarily missing values in Data Mining,10.32628/ijsrset229217,2022-04-01,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4281392803,Multivariate Time Series Imputation Based on Residual GRU and AANN,10.1145/3523089.3523098,2022-02-25,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4289132425,Multivariate Time Series Imputation: An Approach Based on Dictionary Learning,10.3390/e24081057,2022-07-31,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4312290744,Imputation of Partially Observed Water Quality Data Using Self-Attention LSTM,10.1109/ijcnn55064.2022.9892446,2022-07-18,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4312594641,Auto-Associative LSTM for Multivariate Time Series Imputation,10.23919/ccc55666.2022.9902442,2022-07-25,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4361733326,Multivariate Time Series Imputation Based on Masked Autoencoding with Transformer,10.1109/hpcc-dss-smartcity-dependsys57074.2022.00313,2022-12-01,2022,Tlate,2022,2008.0,2022.0,0.0,2495.0,4119.0
+W4229025315,Imputation of Missing Values in Time Series Using an Adaptive-Learned Median-Filled Deep Autoencoder,10.1109/tcyb.2022.3167995,2023-02-01,2023,Tlate,2023,2021.0,2023.0,0.0,4665.0,4119.0
+W4318617199,Brati: Bidirectional Recurrent Attention for Time Series Imputation,10.2139/ssrn.4331197,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,4665.0,4119.0
+W4377027995,Time-aware neural ordinary differential equations for incomplete time series modeling,10.1007/s11227-023-05327-8,2023-05-18,2023,Tlate,2023,2021.0,2023.0,0.0,4665.0,4119.0
+W4387842177,Attention-based generative adversarial networks for aquaponics environment time series data imputation,10.1016/j.inpa.2023.10.001,2023-10-01,2023,Tlate,2023,2021.0,2023.0,0.0,4665.0,4119.0
+W4389230809,Time series prediction with missing values: a bidirectional fully connected neural network approach,10.1109/ccdc58219.2023.10327424,2023-05-20,2023,Tlate,2023,2021.0,2023.0,0.0,4665.0,4119.0
+W4389339573,DTIN: Dual Transformer-based Imputation Nets for multivariate time series emitter missing data,10.1016/j.knosys.2023.111270,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,4620.0,4119.0
+W4392858461,Opening the Black Box: Towards inherently interpretable energy data imputation models using building physics insight,10.1016/j.enbuild.2024.114071,2024-05-01,2024,Tlate,2024,2021.0,2024.0,0.0,4620.0,4119.0
+W4398226330,Nonlinear Regression with Hierarchical Recurrent Neural Networks Under Missing Data,10.1109/tai.2024.3404414,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,4620.0,4119.0
+W4398246489,Evaluation of data imputation approaches for multi-stream building systems data 1,10.1080/23744731.2024.2351311,2024-05-23,2024,Tlate,2024,2021.0,2024.0,0.0,4620.0,4119.0
+W4399008357,Basis expansion imputation network for incomplete multivariate sensor data in wastewater treatment system,10.1016/j.jwpe.2024.105536,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,4620.0,4119.0

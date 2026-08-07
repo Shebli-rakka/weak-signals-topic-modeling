@@ -1,0 +1,51 @@
+{
+  "TA": "1989",
+  "candidate_id": "T11273_gnn__W2055188574",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAfirst": 2,
+      "TODlate": 1,
+      "Tfirst": 3,
+      "Tlate": 19
+    },
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 26,
+    "articles_integrated_after_creation": 25,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 13
+    }
+  },
+  "date": "1989-12-01",
+  "doi": "10.1111/j.1749-6632.1989.tb16426.x",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 20,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 341,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1989,
+    "TI": 1992.0,
+    "TT": 1992.0,
+    "final_global_topic_id": 155.0,
+    "global_topic_id_at_TI": 1.0,
+    "integration_delay_years": 3.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Distributed Graph Recognition with Malicious Faults<sup>a</sup>",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2055188574",
+  "year": 1989
+}

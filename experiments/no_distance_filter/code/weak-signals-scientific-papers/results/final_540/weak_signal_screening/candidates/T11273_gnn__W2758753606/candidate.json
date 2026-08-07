@@ -1,0 +1,49 @@
+{
+  "TA": "2017",
+  "candidate_id": "T11273_gnn__W2758753606",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 56
+    },
+    "articles_at_topic_creation": 10,
+    "articles_in_same_final_topic": 65,
+    "articles_integrated_after_creation": 56,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 5
+    }
+  },
+  "date": "2017-03-01",
+  "doi": "10.1109/iaeac.2017.8054313",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 348,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2017,
+    "TI": 2018.0,
+    "TT": 2018.0,
+    "final_global_topic_id": 232.0,
+    "global_topic_id_at_TI": 232.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Collaborative filtering algorithm based on denoising auto-encoder and item embedding",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2758753606",
+  "year": 2017
+}

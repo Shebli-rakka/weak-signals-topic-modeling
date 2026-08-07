@@ -1,0 +1,84 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1993259397,A comparison among weight initialization methods for multilayer feedforward networks,10.1109/ijcnn.2000.860828,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,107.0,298.0
+W2013196231,A weight initialization method for improving training speed in feedforward neural network,10.1016/s0925-2312(99)00127-7,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,107.0,298.0
+W2160902758,Incorporating a priori knowledge into initialized weights for neural classifier,10.1109/ijcnn.2000.857911,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,107.0,298.0
+W1486989822,Neural network initialization,10.1007/3-540-59497-3_220,1995-01-01,1995,TODlate,1995,1990.0,2001.0,6.0,107.0,298.0
+W2616911977,Assigning Initial Weights in Feedforward Neural Networks,10.1016/s1474-6670(17)41938-0,1998-07-01,1998,TODlate,1998,1990.0,2001.0,3.0,107.0,298.0
+W2145467382,Feedforward networks training speed enhancement by optimal initialization of the synaptic coefficients,10.1109/72.914538,2001-03-01,2001,Tlate,2001,1990.0,2001.0,0.0,107.0,298.0
+W1539125954,Neural network initialization by combined classifiers,10.1109/icpr.1998.711119,2002-11-27,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W1542933202,On initialization of neural network,10.1109/icnn.1995.487293,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W1575256009,The causes for premature saturation with backpropagation training,10.1109/icnn.1994.374499,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W1912935262,Multilayer feedforward weight initialization,10.1109/ijcnn.2001.939011,2002-11-13,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W1920392743,A weight value initialization method for improving learning performance of the backpropagation algorithm in neural networks,10.1109/tai.1994.346429,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W2166656061,The effect of initial weights on premature saturation in back-propagation learning,10.1109/ijcnn.1991.155275,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W2166914060,Effect of initial values in simple perception,10.1109/ijcnn.1998.686004,2002-11-27,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W2325431849,On Initializations of BP Networks with a Single Hidden Layer and Normalizations of Training Data,10.5687/iscie.15.532,2002-01-01,2002,Tlate,2002,1990.0,2002.0,0.0,107.0,298.0
+W2052387497,Avoiding false local minima by proper initialization of connections,10.1109/72.165592,1992-01-01,1992,TODlate,1992,1990.0,2004.0,12.0,107.0,298.0
+W2148442620,Optimal initialization for multi-layer perceptrons,10.1109/icsmc.1990.142129,2002-12-04,2002,TODlate,2002,1990.0,2004.0,2.0,107.0,298.0
+W1593125641,Analyzing Weight Distribution of Feedforward Neural Networks and Efficient Weight Initialization,10.1007/978-3-540-27868-9_92,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,107.0,298.0
+W2122435856,Accurate initialization of neural network weights by backpropagation of the desired response,10.1109/ijcnn.2003.1223715,2004-03-23,2004,Tlate,2004,1990.0,2004.0,0.0,107.0,298.0
+W1566376262,Using saturation detection to shorten the training duration for Gaussian ANNs,10.1109/acc.1994.752282,2005-08-25,2005,Tlate,2005,1997.0,2005.0,0.0,298.0,298.0
+W2122976073,Stabilizing and Improving the Learning Speed of 2-Layered LSTM Network,10.1109/cse.2008.32,2008-07-01,2008,Tlate,2008,1997.0,2008.0,0.0,298.0,298.0
+W2140502543,Method to Approximate Initial Values for Training Lineal Neural Networks,10.1109/cerma.2008.40,2008-09-01,2008,Tlate,2008,1997.0,2008.0,0.0,298.0,298.0
+W2077584495,Weight initialization with reference patterns,10.1016/s0925-2312(98)00017-4,1998-08-01,1998,TODlate,1998,1997.0,2009.0,11.0,298.0,298.0
+W2000855803,An independent component analysis based weight initialization method for multilayer perceptrons,10.1016/s0925-2312(01)00674-9,2002-10-01,2002,TODlate,2002,1997.0,2009.0,7.0,298.0,298.0
+W1978793268,Negative effects of sufficiently small initialweights on back-propagation neural networks,10.1631/jzus.c1200008,2012-08-01,2012,Tlate,2012,1997.0,2012.0,0.0,298.0,298.0
+W2141951475,Training neural network with zero weight initialization,10.1145/2381716.2381761,2012-09-03,2012,Tlate,2012,1997.0,2012.0,0.0,298.0,298.0
+W2318720111,Impact of Gaussian learning rate on training of sigmoidal FFANN using zero and random weight initializations,10.1049/cp.2013.2239,2013-01-01,2013,Tlate,2013,1997.0,2013.0,0.0,298.0,298.0
+W2074795315,Interactive initialization of the multilayer perceptron,10.1016/s0167-8655(00)00048-9,2000-09-01,2000,TODlate,2000,1997.0,2014.0,14.0,298.0,298.0
+W1492153013,Revisiting the Problem of Weight Initialization for Multi-Layer Perceptrons Trained with Back Propagation,10.1007/978-3-642-03040-6_38,2009-01-01,2009,TODlate,2009,1997.0,2014.0,5.0,298.0,298.0
+W135055346,A New Multilayer Perceptron Initialisation Method with Selection of Weights on the Basis of the Function Variability,10.1007/978-3-319-07173-2_5,2014-01-01,2014,Tlate,2014,1997.0,2014.0,0.0,298.0,298.0
+W1998794211,Interval based Weight Initialization Method for Sigmoidal Feedforward Artificial Neural Networks,10.1016/j.aasri.2014.05.004,2014-01-01,2014,Tlate,2014,1997.0,2014.0,0.0,298.0,298.0
+W2049044321,A partially deterministic weight initialization method for SFFANNs,10.1109/iadcc.2014.6779511,2014-02-01,2014,Tlate,2014,1997.0,2014.0,0.0,298.0,298.0
+W2082407010,A new weight initialization method for sigmoidal feedforward artificial neural networks,10.1109/ijcnn.2014.6889373,2014-07-01,2014,Tlate,2014,1997.0,2014.0,0.0,298.0,298.0
+W2088395092,Review of feed forward neural network classification preprocessing techniques,10.1063/1.4882541,2014-01-01,2014,Tlate,2014,1997.0,2014.0,0.0,298.0,298.0
+W1481439566,Optimal weight decay in a perceptron,10.1007/3-540-61510-5_94,1996-01-01,1996,TOAfirst,1996,2015.0,2015.0,19.0,1269.0,298.0
+W2015086755,Weight decay backpropagation for noisy data,10.1016/s0893-6080(98)00046-x,1998-08-01,1998,TOAfirst,1998,2015.0,2015.0,17.0,1269.0,298.0
+W1970259837,Including Weight Decay in the Rescorla-Wagner Model Avoids an Unlikely Prediction,10.2466/pr0.2000.86.3.937,2000-06-01,2000,TOAfirst,2000,2015.0,2015.0,15.0,1269.0,298.0
+W4240470388,INCLUDING WEIGHT DECAY IN THE RESCORLA-WAGNER MODEL AVOIDS AN UNLIKELY PREDICTION,10.2466/pr0.86.3.937-940,2000-01-01,2000,TOAfirst,2000,2015.0,2015.0,15.0,1269.0,298.0
+W2125059447,Using weight decay to optimize the generalization ability of a perceptron,10.1109/icnn.1996.548898,2002-12-24,2002,TOAfirst,2002,2015.0,2015.0,13.0,1269.0,298.0
+W1513807349,Overcoming the Local-Minimum Problem in Training Multilayer Perceptrons with the NRAE Training Method,10.1007/978-3-642-31346-2_50,2012-01-01,2012,TOAfirst,2012,2015.0,2015.0,3.0,1269.0,298.0
+W1973311342,Overcoming the local-minimum problem in training multilayer perceptrons by gradual deconvexification,10.1109/ijcnn.2013.6706796,2013-08-01,2013,TOAfirst,2013,2015.0,2015.0,2.0,1269.0,298.0
+W1982969160,A pairwise algorithm for training multilayer perceptrons with the normalized risk-averting error criterion,10.1109/ijcnn.2014.6889440,2014-07-01,2014,TOAfirst,2014,2015.0,2015.0,1.0,1269.0,298.0
+W2038083981,Eigenvalue decay: A new method for neural network regularization,10.1016/j.neucom.2013.08.005,2014-01-01,2014,TOAfirst,2014,2015.0,2015.0,1.0,1269.0,298.0
+W1664424025,A statistically resilient method of weight initialization for SFANN,10.1109/icacci.2015.7275804,2015-08-01,2015,Tlate,2015,1997.0,2015.0,0.0,298.0,298.0
+W2337850389,Analysis of weight initialization techniques for Gradient Descent algorithm,10.1109/indicon.2015.7443734,2015-12-01,2015,Tlate,2015,1997.0,2015.0,0.0,298.0,298.0
+W2425229278,Analysis of weight initialization methods for gradient descent with momentum,10.1109/icscti.2015.7489618,2015-10-01,2015,Tlate,2015,1997.0,2015.0,0.0,298.0,298.0
+W2101923889,Minimization through convexitization in training neural networks,10.1109/ijcnn.2002.1007807,2003-06-25,2003,TODlate,2003,1997.0,2016.0,13.0,298.0,298.0
+W4251996061,Overcoming the Local-Minimum Problem in Training Multilayer Perceptrons with the NRAE-MSE Training Method,10.1007/978-3-642-39065-4_11,2013-01-01,2013,TODlate,2013,1997.0,2016.0,3.0,298.0,298.0
+W1996269175,The normalized risk-averting error criterion for avoiding nonglobal local minima in training neural networks,10.1016/j.neucom.2013.11.056,2015-02-01,2015,TODlate,2015,1997.0,2016.0,1.0,298.0,298.0
+W2413186223,Mutual information based weight initialization method for sigmoidal feedforward neural networks,10.1016/j.neucom.2016.05.054,2016-09-01,2016,Tlate,2016,1997.0,2016.0,0.0,298.0,298.0
+W2516856276,Analysis of Weight Initialization Routines for Scaled Conjugate Gradient Training Algorithm,10.1109/cict.2016.111,2016-02-01,2016,Tlate,2016,1997.0,2016.0,0.0,298.0,298.0
+W2555780822,An overview on weight initialization methods for feedforward neural networks,10.1109/ijcnn.2016.7727180,2016-07-01,2016,Tlate,2016,1997.0,2016.0,0.0,298.0,298.0
+W2562703943,Weight Initialization Possibilities for Feedforward Neural Network with Linear Saturated Activation Functions,10.1016/j.ifacol.2016.12.009,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,298.0,298.0
+W2577368364,Analysis of weight initialization routines for conjugate gradient training algorithm with Fletcher-Reeves updates,10.1109/ccaa.2016.7813734,2016-04-01,2016,Tlate,2016,1997.0,2016.0,0.0,298.0,298.0
+W2734505427,Empirical study of various weight initialization techniques for FFANN,10.1109/iicip.2016.7975370,2016-08-01,2016,Tlate,2016,1997.0,2016.0,0.0,298.0,298.0
+W2593229476,Quantitative measures to evaluate neural network weight initialization strategies,10.1109/ccwc.2017.7868389,2017-01-01,2017,Tlate,2017,1997.0,2017.0,0.0,298.0,298.0
+W2801958275,Neural Networks Saturation Reduction,10.1007/978-3-319-91253-0_11,2018-01-01,2018,Tlate,2018,1997.0,2018.0,0.0,298.0,298.0
+W2805305832,Impact of Weight Initialization on Training of Sigmoidal Ffann,10.21917/ijsc.2018.0236,2018-04-01,2018,Tlate,2018,1997.0,2018.0,0.0,298.0,298.0
+W2829735229,A new initialization method for artificial neural networks: Laplacian,10.1109/siu.2018.8404491,2018-05-01,2018,Tlate,2018,1997.0,2018.0,0.0,298.0,298.0
+W2885155994,A new weight initialization method for sigmoidal FFANN,10.3233/jifs-169803,2018-11-20,2018,Tlate,2018,1997.0,2018.0,0.0,298.0,298.0
+W2893995577,Training of neural network with preliminarycalculated structure,10.17212/2307-6879-2018-2-93-100,2018-09-10,2018,Tlate,2018,1997.0,2018.0,0.0,298.0,298.0
+W2953948477,A Modification to the Nguyen–Widrow Weight Initialization Method,10.1007/978-981-13-6095-4_11,2019-02-24,2019,Tlate,2019,1997.0,2019.0,0.0,298.0,298.0
+W2955225890,A Study on Clustering Initial Weights Space of MLP Neural Networks in Terms of Fast Convergence and Generalization Capability,10.1201/9780429070655-1,2019-05-07,2019,Tlate,2019,1997.0,2019.0,0.0,298.0,298.0
+W2964212006,Initialization of the Nguyen-widrow and Kohonen Algorithm on the Backpropagation Method in the Classifying Process of Temperature Data in Medan,10.1088/1742-6596/1235/1/012031,2019-06-01,2019,Tlate,2019,1997.0,2019.0,0.0,298.0,298.0
+W2976749982,Effect of Weight Initialization on Training of Sigmoidal FFANN for Back Propagation Algorithms,10.1007/978-3-030-30577-2_40,2019-09-24,2019,Tlate,2019,1997.0,2019.0,0.0,298.0,298.0
+W2978443331,An Initial Study on the Relationship Between Meta Features of Dataset and the Initialization of NNRW,10.1109/ijcnn.2019.8852219,2019-07-01,2019,Tlate,2019,1997.0,2019.0,0.0,298.0,298.0
+W3007477914,Chaos Based Network Initialization Approach for Feed Forward Artificial Neural Networks,10.1166/jctn.2020.8684,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,298.0,298.0
+W3010128417,A Weight Initialization Method Associated with Samples for Deep Feedforward Neural Network,10.1145/3379247.3379253,2020-01-04,2020,Tlate,2020,1997.0,2020.0,0.0,298.0,298.0
+W3031039437,Comparison of Random Weight Initialization to New Weight Initialization CONEXP,10.1007/978-981-15-5830-6_24,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,298.0,298.0
+W3091252590,FFANN Weight Initialization: A New Method,10.1109/icrito48877.2020.9197988,2020-06-01,2020,Tlate,2020,1997.0,2020.0,0.0,298.0,298.0
+W3126375847,Dependence of Number of Inputs and Weights during Training of FFANN,10.1109/indicon49873.2020.9342401,2020-12-10,2020,Tlate,2020,1997.0,2020.0,0.0,298.0,298.0
+W3135418802,Analysis on the Weight initialization Problem in Fully-connected Multi-layer Perceptron Neural Network,10.1109/icaice51518.2020.00035,2020-10-01,2020,Tlate,2020,1997.0,2020.0,0.0,298.0,298.0
+W3134121920,An effective SteinGLM initialization scheme for training multi-layer feedforward sigmoidal neural networks,10.1016/j.neunet.2021.02.014,2021-07-01,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W3138788873,UNDERSTANDING AND STUDY OF WEIGHT INITIALIZATION IN ARTIFICAL NEURAL NETWORKS WITH BACK PROPAGATION ALGORITHM,10.17762/itii.v9i1.290,2021-03-19,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W3171379052,Improving learning in neural networks through weight initializations,10.1080/02522667.2020.1826606,2021-06-13,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W3178662761,Forward Propagation Neural Network Weighting Analysis as a Model Estimation Method,10.1109/neuront53022.2021.9472858,2021-06-16,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W3206043183,An approach combining a new weight initialization method and constructive algorithm to configure a single Feedforward Neural Network for multi-class classification,10.1016/j.engappai.2021.104495,2021-11-01,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W3210222726,Neuro-Scientific Analysis of Weights in Neural Networks,10.1142/s0218001421520212,2021-10-28,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W4210510115,Investigation of Weight Initialization Using Fibonacci Sequence on the Performance of Neural Networks,10.1109/punecon52575.2021.9686532,2021-12-16,2021,Tlate,2021,1997.0,2021.0,0.0,298.0,298.0
+W3216458293,Feedforward neural networks initialization based on discriminant learning,10.1016/j.neunet.2021.11.020,2022-02-01,2022,Tlate,2022,1997.0,2022.0,0.0,298.0,298.0
+W4210308499,A weight initialization method based on neural network with asymmetric activation function,10.1016/j.neucom.2022.01.088,2022-04-01,2022,Tlate,2022,1997.0,2022.0,0.0,298.0,298.0
+W4293863474,A New Initialization Technique: Truncated Towers,10.1109/siu55565.2022.9864714,2022-05-15,2022,Tlate,2022,1997.0,2022.0,0.0,298.0,298.0
+W4309890841,An analysis of weight initialization methods in connection with different activation functions for feedforward neural networks,10.1007/s12065-022-00795-y,2022-11-24,2022,Tlate,2022,1997.0,2022.0,0.0,298.0,298.0
+W4386759904,Incorrect Application of Yilmaz–Poli (2022) Initialisation Method in dePater–Mitici 2023 paper entitled “A mathematical framework for improved weight initialization of neural networks using Lagrange multipliers”,10.1016/j.neunet.2023.09.017,2023-11-01,2023,Tlate,2023,1997.0,2023.0,0.0,298.0,298.0

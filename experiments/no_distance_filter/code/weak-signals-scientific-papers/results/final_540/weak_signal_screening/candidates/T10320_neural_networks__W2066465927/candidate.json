@@ -1,0 +1,50 @@
+{
+  "TA": "1986",
+  "candidate_id": "T10320_neural_networks__W2066465927",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 3,
+      "Tlate": 71
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 84,
+    "articles_integrated_after_creation": 74,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 6,
+      "Tfirst": 5
+    }
+  },
+  "date": "1986-03-23",
+  "doi": "10.1117/12.976259",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 109,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/bge_m3/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1986,
+    "TI": 1988.0,
+    "TT": 1988.0,
+    "final_global_topic_id": 63.0,
+    "global_topic_id_at_TI": 60.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Pattern Recognition With A Neural Net",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2066465927",
+  "year": 1986
+}

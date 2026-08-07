@@ -1,0 +1,49 @@
+{
+  "TA": "2016",
+  "candidate_id": "T11273_gnn__W2520560107",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 1
+    },
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 13,
+    "articles_integrated_after_creation": 1,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 2
+    }
+  },
+  "date": "2016-01-01",
+  "doi": "10.1007/978-3-319-45814-4_14",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 357,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2016,
+    "TI": 2020.0,
+    "TT": 2020.0,
+    "final_global_topic_id": 181.0,
+    "global_topic_id_at_TI": 181.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Learn to Recommend Local Event Using Heterogeneous Social Networks",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2520560107",
+  "year": 2016
+}

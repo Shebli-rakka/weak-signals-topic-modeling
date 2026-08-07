@@ -1,0 +1,37 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2791939363,DropWeak: A novel regularization method of neural networks,10.1016/j.procs.2018.01.103,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,1329.0,1451.0
+W2923274354,Equivalence between dropout and data augmentation: A mathematical check,10.1016/j.neunet.2019.03.013,2019-07-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2937452085,Regularizing Neural Networks with Gradient Monitoring,10.1007/978-3-030-16841-4_21,2019-04-03,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2945108686,A Neural Network Sparseness Algorithm Based on Relevance Dropout,10.1109/iea.2019.8715060,2019-04-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2962794380,MaxGain: Regularisation of Neural Networks by Constraining Activation Magnitudes,10.1007/978-3-030-10925-7_33,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2972668176,Post-synaptic Potential Regularization Has Potential,10.1007/978-3-030-30484-3_16,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2975266845,Stochastic Weight Matrix-Based Regularization Methods for Deep Neural Networks,10.1007/978-3-030-37599-7_5,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2989079018,Internal node bagging,10.1145/3357254.3357268,2019-08-16,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2992523816,Soft Dropout And Its Variational Bayes Approximation,10.1109/mlsp.2019.8918818,2019-10-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W2992766621,Analysis on Dropout Regularization,10.1007/978-3-030-36802-9_28,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,1329.0,1451.0
+W3009236732,Soft Dropout Method in Training of Contextual Neural Networks,10.1007/978-3-030-42058-1_30,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,1329.0,1451.0
+W3012024403,The Stochastic Delta Rule: Faster and More Accurate Deep Learning Through Adaptive Weight Noise,10.1162/neco_a_01276,2020-05-01,2020,Tlate,2020,2017.0,2020.0,0.0,1329.0,1451.0
+W3015848106,AL2: Progressive Activation Loss for Learning General Representations in Classification Neural Networks,10.1109/icassp40776.2020.9054746,2020-05-01,2020,Tlate,2020,2017.0,2020.0,0.0,1329.0,1451.0
+W3116689448,Regularization of Neural Network Using DropCoadapt,10.1109/iccke50421.2020.9303614,2020-10-29,2020,Tlate,2020,2017.0,2020.0,0.0,1329.0,1451.0
+W3119641295,Effect of Dropout layer on Classical Regression Problems,10.1109/siu49456.2020.9302054,2020-10-05,2020,Tlate,2020,2017.0,2020.0,0.0,1329.0,1451.0
+W3128300091,An Analysis of Regularization Methods in Deep Neural Networks,10.1109/indicon49873.2020.9342192,2020-12-10,2020,Tlate,2020,2017.0,2020.0,0.0,1329.0,1451.0
+W3081932626,Dropout regularization in hierarchical mixture of experts,10.1016/j.neucom.2020.08.052,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3118576977,Hyperparameter-free Regularization by Sampling from an Infinite Space of Neural Networks,10.1142/s0218213021500081,2021-03-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3119175962,On the Redundancy in the Rank of Neural Network Parameters and Its Controllability,10.3390/app11020725,2021-01-13,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3129209814,The Impact of Activation Sparsity on Overfitting in Convolutional Neural Networks,10.1007/978-3-030-68796-0_10,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3155762894,Adaptive Dropout Method Based on Biological Principles,10.1109/tnnls.2021.3070895,2021-09-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3156158944,Adaptive sparse dropout: Learning the certainty and uncertainty in deep neural networks,10.1016/j.neucom.2021.04.047,2021-08-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3185970101,Dropout- A Detailed Survey,10.22214/ijraset.2021.36499,2021-07-20,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3198986275,Dynamic Neural Diversification: Path to Computationally Sustainable Neural Networks,10.1007/978-3-030-86340-1_19,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3203986611,Statistical Characteristics of Deep Representations: An Empirical Investigation,10.1007/978-3-030-86383-8_4,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W4205523755,Analysis on the Effect of Dropout as a Regularization Technique in Deep Averaging Network,10.4108/eai.7-12-2021.2314492,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,1329.0,1451.0
+W3106830411,Asymptotic Convergence Rate of Dropout on Shallow Linear Neural Networks,10.1145/3489048.3530965,2022-06-06,2022,Tlate,2022,2017.0,2022.0,0.0,1329.0,1451.0
+W4284881430,Asymptotic Convergence Rate of Dropout on Shallow Linear Neural Networks,10.1145/3547353.3530965,2022-06-20,2022,Tlate,2022,2017.0,2022.0,0.0,1329.0,1451.0
+W4293194003,Bayesian dropout,10.1016/j.procs.2022.03.105,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,1329.0,1451.0
+W4368274933,Integrating Dropout Regularization Technique at Different Layers to Improve the Performance of Neural Networks,10.14569/ijacsa.2023.0140478,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,1451.0,1451.0
+W4382464222,WLD-Reg: A Data-Dependent Within-Layer Diversity Regularizer,10.1609/aaai.v37i7.26015,2023-06-26,2023,Tlate,2023,2019.0,2023.0,0.0,1451.0,1451.0
+W4385366282,Efficient Deep Neural Network Training Techniques for Overfitting Avoidance,10.1007/978-3-031-39386-0_10,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,1451.0,1451.0
+W4386972928,Mutual Information Dropout: Mutual Information Can Be All You Need,10.1007/978-3-031-44201-8_8,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,1451.0,1451.0
+W4391128820,Implicit Regularization of Dropout,10.1109/tpami.2024.3357172,2024-06-01,2024,Tlate,2024,2019.0,2024.0,0.0,1451.0,1451.0
+W4392662437,Regularization Effects in Deep Learning Architecture,10.46481/jnsps.2024.1911,2024-03-11,2024,Tlate,2024,2019.0,2024.0,0.0,1451.0,1451.0
+W4401023903,Efficiency Calibration of Implicit Regularization in Deep Networks via Self-paced Curriculum-Driven Singular Value Selection,10.24963/ijcai.2024/499,2024-08-01,2024,Tlate,2024,2019.0,2024.0,0.0,1451.0,1451.0

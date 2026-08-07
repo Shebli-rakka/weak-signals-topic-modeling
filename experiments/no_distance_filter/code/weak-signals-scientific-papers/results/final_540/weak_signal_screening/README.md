@@ -11,7 +11,7 @@ The related qualitative candidate pool is stored in:
 ../case_studies/
 ```
 
-Unlike the previous inherited/hard-coded case-study material, the current
+the current
 no-distance `case_studies/` directory is generated directly from this screening
 and is therefore a reproducible subset of it.
 

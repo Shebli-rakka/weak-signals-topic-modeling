@@ -1,0 +1,72 @@
+{
+  "comparison_schema_version": 1,
+  "paired_runs": 540,
+  "topic_order": [
+    "T10211_drug_discovery",
+    "T11273_gnn",
+    "T10320_neural_networks"
+  ],
+  "palette": "cividis",
+  "topic_color_positions": {
+    "T10211_drug_discovery": 0.18,
+    "T11273_gnn": 0.55,
+    "T10320_neural_networks": 0.82
+  },
+  "inputs": {
+    "filtered_source": {
+      "path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
+      "sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b"
+    },
+    "no_filter_source": {
+      "path": "experiments/no_distance_filter/code/weak-signals-scientific-papers/results/final_540/source_data/topic_modeling_configurations_540.csv",
+      "sha256": "cd14d46c46aa02c755400e27d91eea9cc67df00af05e4acf648a51928c478789"
+    },
+    "filtered_candidates": {
+      "path": "results/final_540/weak_signal_screening/candidates.csv",
+      "sha256": "92f35a5d056005b21891fccdf0fac551a2491dbb4d5ec915edb07b5fa57bd7de"
+    },
+    "no_filter_candidates": {
+      "path": "experiments/no_distance_filter/code/weak-signals-scientific-papers/results/final_540/weak_signal_screening/candidates.csv",
+      "sha256": "4b00864a75c28e44c253b78f1a5f20de40062c34cd26f23e8eaa9808ee972af1"
+    },
+    "filtered_support": {
+      "path": "results/final_540/weak_signal_screening/supporting_configurations.csv",
+      "sha256": "5fcb6cb6c3a6b49a1771d00c202bd29a0336a1daf38c9a509f86c33056876ae1"
+    },
+    "no_filter_support": {
+      "path": "experiments/no_distance_filter/code/weak-signals-scientific-papers/results/final_540/weak_signal_screening/supporting_configurations.csv",
+      "sha256": "d6a832c423042694044f3d0e0a1200282a072dd2a50a7ea593f6bb5bbe9cab53"
+    },
+    "filtered_model_votes": {
+      "path": "results/final_540/weak_signal_screening/model_votes.csv",
+      "sha256": "3ecc74ab6e0c44fd5da1f9a8c5440e943b9f191b5a0f05ba569b4b58550ccb3e"
+    },
+    "no_filter_model_votes": {
+      "path": "experiments/no_distance_filter/code/weak-signals-scientific-papers/results/final_540/weak_signal_screening/model_votes.csv",
+      "sha256": "b71466a9282bffaef81b8302d0d93c9e146ffb3144fca019346b87f4bec62866"
+    }
+  },
+  "deep_screening_extension": {
+    "enabled": true,
+    "n_embedding_models": 9,
+    "candidate_status_profiles": true,
+    "retained_candidate_change_directions": true,
+    "vote_overlap_coverage": true,
+    "candidate_subtype_profiles": true,
+    "candidate_year_counts": true,
+    "paired_delta_distributions": true,
+    "candidate_rate_turnover_normalization": true
+  },
+  "distance_filter_attribution": {
+    "enabled": true,
+    "distance_threshold": 0.1,
+    "threshold_operator": "<",
+    "selection_report_path": "/home/zve/weak-signals/data/raw/SOUS_ENSEMBLE_SELECTION_TOP3_TOPICS-distance/rapport_selection_work_ids_with_scores.csv",
+    "selection_report_sha256": "d685419314127f338556b1541e98c8fda17fed4c996a001c8af1e5a897e49fbc",
+    "selection_report_rows": 942433,
+    "classification_rule": {
+      "direct_added": "No matched raw row for the candidate topic has topic_distance < 0.10.",
+      "indirect_added": "At least one matched raw row already satisfies topic_distance < 0.10; candidate emergence is therefore attributed to the changed clustering/screening context, assuming all non-distance preprocessing invariants are unchanged."
+    }
+  }
+}

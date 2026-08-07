@@ -1,10 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2583482010,Random Walk with Restart over Dynamic Graphs,10.1109/icdm.2016.0070,2016-12-01,2016,Tlate,2016,2015.0,2016.0,0.0,54.0,54.0,0.9978,0.0021999999999999
-W2613777234,BePI,10.1145/3035918.3035950,2017-05-09,2017,Tlate,2017,2015.0,2017.0,0.0,54.0,54.0,0.9993,0.0007
-W2799662636,Fast Flow-based Random Walk with Restart in a Multi-query Setting,10.1137/1.9781611975321.39,2018-05-07,2018,Tlate,2018,2015.0,2018.0,0.0,54.0,54.0,0.9997,0.0002999999999999
-W2963553269,Fast and Accurate Random Walk with Restart on Dynamic Graphs with Guarantees,10.1145/3178876.3186107,2018-01-01,2018,Tlate,2018,2015.0,2018.0,0.0,54.0,54.0,0.996,0.004
-W2963168676,Supervised and extended restart in random walks for ranking and link prediction in networks,10.1371/journal.pone.0213857,2019-03-20,2019,Tlate,2019,2015.0,2019.0,0.0,54.0,54.0,0.9998,0.0001999999999999
-W3005549242,Random Walk-Based Top-k Tag Generation in Bipartite Networks of Entity-Term Type,10.1109/ictai.2019.00026,2019-11-01,2019,Tlate,2019,2015.0,2019.0,0.0,54.0,54.0,0.9934,0.0066
-W3032600190,Index-Free Approach with Theoretical Guarantee for Efficient Random Walk with Restart Query,10.1109/icde48307.2020.00084,2020-04-01,2020,Tlate,2020,2015.0,2020.0,0.0,54.0,54.0,0.9979,0.0020999999999999
-W4298007179,Relatively important nodes mining algorithm based on community detection and biased random walk with restart,10.1016/j.physa.2022.128219,2022-12-01,2022,Tlate,2022,2015.0,2022.0,0.0,54.0,54.0,0.9977,0.0022999999999999
-W4391693488,Novel Method of Edge-Removing Walk for Graph Representation in User Identity Linkage,10.3390/electronics13040715,2024-02-09,2024,Tlate,2024,2015.0,2024.0,0.0,54.0,54.0,0.9999,9.9999999999989e-05
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2171774716,BEAR,10.1145/2723372.2723716,2015-05-27,2015,Tlate,2015,2014.0,2015.0,0.0,101.0,106.0
+W2583482010,Random Walk with Restart over Dynamic Graphs,10.1109/icdm.2016.0070,2016-12-01,2016,Tlate,2016,2014.0,2016.0,0.0,101.0,106.0
+W2613777234,BePI,10.1145/3035918.3035950,2017-05-09,2017,Tlate,2017,2014.0,2017.0,0.0,101.0,106.0
+W2799662636,Fast Flow-based Random Walk with Restart in a Multi-query Setting,10.1137/1.9781611975321.39,2018-05-07,2018,Tlate,2018,2014.0,2018.0,0.0,106.0,106.0
+W2963553269,Fast and Accurate Random Walk with Restart on Dynamic Graphs with Guarantees,10.1145/3178876.3186107,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,106.0,106.0
+W2963168676,Supervised and extended restart in random walks for ranking and link prediction in networks,10.1371/journal.pone.0213857,2019-03-20,2019,Tlate,2019,2014.0,2019.0,0.0,106.0,106.0
+W3032600190,Index-Free Approach with Theoretical Guarantee for Efficient Random Walk with Restart Query,10.1109/icde48307.2020.00084,2020-04-01,2020,Tlate,2020,2014.0,2020.0,0.0,106.0,106.0
+W3109874626,Frustrated random walks: A faster algorithm to evaluate node distances on connected and undirected graphs,10.1103/physreve.102.052135,2020-11-30,2020,Tlate,2020,2014.0,2020.0,0.0,106.0,106.0

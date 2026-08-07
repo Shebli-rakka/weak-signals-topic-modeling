@@ -1,0 +1,64 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W3016242716,A Regularized Attention Mechanism for Graph Attention Networks,10.1109/icassp40776.2020.9054363,2020-05-01,2020,Tlate,2020,2019.0,2020.0,0.0,236.0,236.0
+W3086821706,FPGAN: An FPGA Accelerator for Graph Attention Networks With Software and Hardware Co-Optimization,10.1109/access.2020.3023946,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,236.0,236.0
+W3108803614,A Survey on GAT-like Graph Neural Networks,10.1109/cisce50729.2020.00067,2020-07-01,2020,Tlate,2020,2019.0,2020.0,0.0,236.0,236.0
+W3115186886,CFGAT: A Coarse-to-Fine Graph Attention Network for Semi-supervised Node Classification,10.1109/ictai50040.2020.00158,2020-11-01,2020,Tlate,2020,2019.0,2020.0,0.0,236.0,236.0
+W3135280793,S-GAT: Accelerating Graph Attention Networks Inference on FPGA Platform with Shift Operation,10.1109/icpads51040.2020.00093,2020-12-01,2020,Tlate,2020,2019.0,2020.0,0.0,236.0,236.0
+W3167924827,Hierarchical Attention Signed Network,10.1109/icispc51671.2020.00018,2020-10-01,2020,Tlate,2020,2019.0,2020.0,0.0,236.0,236.0
+W2985111225,Structured self-attention architecture for graph-level representation learning,10.1016/j.patcog.2019.107084,2020-04-01,2020,TODlate,2020,2019.0,2021.0,1.0,236.0,236.0
+W3139436649,Cosine similarity distance pruning algorithm Based on graph attention mechanism,10.1109/bigdata50022.2020.9378189,2020-12-10,2020,TODlate,2020,2019.0,2021.0,1.0,236.0,236.0
+W3034674099,Implicit Kernel Attention,10.1609/aaai.v35i11.17168,2021-05-18,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3119278317,Graph-CAT: Graph Co-Attention Networks via local and global attribute augmentations,10.1016/j.future.2020.12.026,2021-05-01,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3134931243,A Classification Method for Academic Resources Based on a Graph Attention Network,10.3390/fi13030064,2021-03-04,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3139034792,Discovering latent node Information by graph attention network,10.1038/s41598-021-85826-x,2021-03-26,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3159121618,Edge-Aware Graph Attention Network for Ratio of Edge-User Estimation in Mobile Networks,10.1109/icpr48806.2021.9412645,2021-01-10,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3159780709,A Node Classification Approach for Dynamically Extracting the Structures of Online Discussions,10.1007/978-3-030-73113-7_1,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3164541670,Graph Attention Networks with Positional Embeddings,10.1007/978-3-030-75762-5_41,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3166401044,Message-Aware Graph Attention Networks for Large-Scale Multi-Robot Path Planning,10.1109/lra.2021.3077863,2021-07-01,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3193501747,Higher-order Interaction Goes Neural: A Substructure Assembling Graph Attention Network for Graph Classification,10.1109/tkde.2021.3105544,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3201572672,EGAT: Edge-Featured Graph Attention Network,10.1007/978-3-030-86362-3_21,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3208390110,Spectral Graph Attention Network with Fast Eigen-approximation,10.1145/3459637.3482187,2021-10-26,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W4200605778,Semisupervised Classification with High-Order Graph Learning Attention Neural Network,10.1155/2021/3911137,2021-12-07,2021,Tlate,2021,2019.0,2021.0,0.0,236.0,236.0
+W3199046599,wsGAT: Weighted and Signed Graph Attention Networks for Link Prediction,10.1007/978-3-030-93409-5_31,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4206994921,A unified structure learning framework for graph attention networks,10.1016/j.neucom.2022.01.064,2022-07-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4281927050,Node Embedding and Classification with Adaptive Structural Fingerprint,10.1016/j.neucom.2022.05.073,2022-09-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4285304067,Graph Explicit Attention Network Based on Predefined Strategy,10.1016/j.procs.2022.04.059,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4287027946,Global Self-Attention as a Replacement for Graph Convolution,10.1145/3534678.3539296,2022-08-14,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4291270663,Revisiting Attention-Based Graph Neural Networks for Graph Classification,10.1007/978-3-031-14714-2_31,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4297493044,Predicting Propositional Satisfiability Based on Graph Attention Networks,10.1007/s44196-022-00139-9,2022-09-28,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4301184371,Data Verification Method Based on Graph Attention Network,10.1109/prai55851.2022.9904252,2022-08-19,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4306770835,NIE-GAT: node importance evaluation method for inter-domain routing network based on graph attention network,10.1016/j.jocs.2022.101885,2022-11-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4307640250,LNGAT: local neighborhood graph attention network,10.1117/1.jei.31.5.053034,2022-10-27,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4312076502,Workload-Balanced Graph Attention Network Accelerator with Top-K Aggregation Candidates,10.1145/3508352.3549343,2022-10-30,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4312250621,Molecular Activity Prediction Based on Graph Attention Network,10.1007/978-3-031-14903-0_42,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4312343909,FDGATII: Fast Dynamic Graph Attention with Initial Residual and Identity,10.1007/978-3-031-22695-3_6,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4360764822,CopGAT: Co-propagation Self-supervised Graph Attention Network,10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00010,2022-12-01,2022,Tlate,2022,2019.0,2022.0,0.0,236.0,236.0
+W4309721822,Path reliability-based graph attention networks,10.1016/j.neunet.2022.11.021,2023-02-01,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4318686642,NTGAT,10.1145/3566097.3567869,2023-01-16,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4375863479,Multi-Order-Content-Based Adaptive Graph Attention Network for Graph Node Classification,10.3390/sym15051036,2023-05-07,2023,Tfirst,2023,2023.0,2023.0,0.0,577.0,236.0
+W4377247618,Fundamental Concepts in Graph Attention Networks,10.4018/978-1-6684-6903-3.ch006,2023-03-03,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4382239070,Graph Ordering Attention Networks,10.1609/aaai.v37i6.25856,2023-06-26,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4385299278,Graph Quaternion-Valued Attention Networks for Node Classification,10.1145/3603781.3603900,2023-05-26,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4385312456,Optimization and Interpretability of Graph Attention Networks for Small Sparse Graph Structures in Automotive Applications,10.1109/iv55152.2023.10186536,2023-06-04,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4385392911,GNAT: Leveraging Weighted Negative Sampling for Improved Graph Attention Network Performance,10.1007/978-981-99-4752-2_34,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4385477984,Cell Attention Networks,10.1109/ijcnn54540.2023.10191530,2023-06-18,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4385767706,LGI-GT: Graph Transformers with Local and Global Operators Interleaving,10.24963/ijcai.2023/501,2023-08-01,2023,Tfirst,2023,2023.0,2023.0,0.0,577.0,236.0
+W4386102004,Signed attention based graph neural network for graphs with heterophily,10.1016/j.neucom.2023.126731,2023-11-01,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4386104498,Attention Based Graph Neural Networks,10.1109/seai59139.2023.10217656,2023-06-16,2023,Tfirst,2023,2023.0,2023.0,0.0,577.0,236.0
+W4386932078,Supervised Attention Using Homophily in Graph Neural Networks,10.1007/978-3-031-44216-2_47,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4388349127,Path Integration Enhanced Graph Attention Network,10.1007/978-3-031-46674-8_22,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,236.0,236.0
+W4378421908,FTW-GAT: An FPGA-Based Accelerator for Graph Attention Networks With Ternary Weights,10.1109/tcsii.2023.3280180,2023-11-01,2023,TODlate,2023,2019.0,2024.0,1.0,236.0,236.0
+W4390494273,Dual Self-Attention Transformer for Graph Node Classification,10.1109/cisp-bmei60920.2023.10373343,2023-10-28,2023,TODlate,2023,2019.0,2024.0,1.0,236.0,236.0
+W4389428675,A robust graph attention network with dynamic adjusted graph,10.1016/j.engappai.2023.107619,2024-03-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4391983246,Content and structure based attention for graph node classification,10.3233/jifs-223304,2024-04-18,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4392337929,Explainable train delay propagation: A graph attention network approach,10.1016/j.tre.2024.103457,2024-04-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4392902323,Graph Oriented Attention Networks,10.1109/access.2024.3378094,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4392902632,FastGAT: Simple and Efficient Graph Attention Neural Network with Global-Aware Adaptive Computational Node Attention,10.1109/icassp48485.2024.10447142,2024-04-14,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4392948297,Simple and deep graph attention networks,10.1016/j.knosys.2024.111649,2024-06-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4393072226,SH-GAT: Software-hardware co-design for accelerating graph attention networks on FPGA,10.3934/era.2024105,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4395096396,Learning Graph Attentions via Replicator Dynamics,10.1109/tpami.2024.3393300,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4399126968,Enhancing Signed Graph Attention Network by Graph Characteristics: An Analysis,10.18421/tem132-05,2024-05-28,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4399427095,Research on Graph Data Classification Algorithm Based on Deep Learning Technology,10.1109/iccect60629.2024.10545755,2024-04-26,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4399490840,CAT: A causal graph attention network for trimming heterophilic graphs,10.1016/j.ins.2024.120916,2024-08-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4400524438,Global-local graph attention: unifying global and local attention for node classification,10.1093/comjnl/bxae060,2024-07-11,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0
+W4401024706,AnchorGT: Efficient and Flexible Attention Architecture for Scalable Graph Transformers,10.24963/ijcai.2024/631,2024-08-01,2024,Tlate,2024,2019.0,2024.0,0.0,236.0,236.0

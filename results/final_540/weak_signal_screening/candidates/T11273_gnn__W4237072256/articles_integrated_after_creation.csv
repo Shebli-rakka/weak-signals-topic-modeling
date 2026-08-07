@@ -1,122 +1,124 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1565952135,Inferring and validating skills and competencies over time,10.3233/ao-130126,2013-01-01,2013,TOAfirst,2013,2016.0,2016.0,3.0,146.0,28.0,0.9862,0.0138
-W2133401789,A recommender system for job seeking and recruiting website,10.1145/2487788.2488092,2013-05-13,2013,TOAfirst,2013,2016.0,2016.0,3.0,146.0,28.0,0.9424,0.0575999999999999
-W2214628618,Mining Skills from Educational Data for Project Recommendations,10.1007/978-3-319-19713-5_54,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,146.0,28.0,0.9605,0.0394999999999999
-W829114728,SKILL: A System for Skill Identification and Normalization,10.1609/aaai.v29i2.19064,2015-01-25,2015,TOAfirst,2015,2016.0,2016.0,1.0,146.0,28.0,0.9615,0.0384999999999999
-W2295794474,A Personality Matching-Aided Approach for Supervisor Recommendation (Research-in-Progress),10.1109/hicss.2016.90,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,146.0,28.0,0.9681,0.0319
-W2479503125,Employer Oriented Recruitment Recommender Service for University Students,10.1007/978-3-319-42297-8_75,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,146.0,28.0,0.9676,0.0323999999999999
-W2512706923,Talent Circle Detection in Job Transition Networks,10.1145/2939672.2939732,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,146.0,28.0,0.994,0.006
-W2515748867,An Ontology-Based Approach for the Semantic Representation of Job Knowledge,10.1109/tetc.2015.2449662,2016-07-01,2016,Tfirst,2016,2016.0,2016.0,0.0,146.0,28.0,0.9809,0.0191
-W2560671600,A combination of simple models by forward predictor selection for job recommendation,10.1145/2987538.2987548,2016-09-15,2016,Tfirst,2016,2016.0,2016.0,0.0,146.0,28.0,0.928,0.0719999999999999
-W2612954489,Job seeker to vacancy matching using social network analysis,10.1109/icit.2017.7915542,2017-03-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.9954,0.0046
-W2751933316,Combining content-based and collaborative filtering for job recommendation system: A cost-sensitive Statistical Relational Learning approach,10.1016/j.knosys.2017.08.017,2017-11-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.9769,0.0231
-W2755693341,Content-Based approaches for Cold-Start Job Recommendations,10.1145/3124791.3124793,2017-08-27,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.999,0.001
-W2770454756,Ontology-based skill matching algorithms,10.1109/iccp.2017.8117005,2017-09-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.971,0.029
-W2773018702,Hybrid deep collaborative filtering for job recommendation,10.1109/ciapp.2017.8167222,2017-09-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.9467,0.0533
-W2773467297,On Utility of Temporal Embeddings in Skill Matching,10.1109/icdmw.2017.37,2017-11-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.9959,0.0040999999999999
-W2792318346,A novel asymmetric semantic similarity measurement for semantic job matching,10.1109/spac.2017.8304267,2017-12-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.9922,0.0078
-W2963218586,Help me find a job: A graph-based approach for job recommendation at scale,10.1109/bigdata.2017.8258088,2017-12-01,2017,Tlate,2017,2016.0,2017.0,0.0,146.0,28.0,0.9898,0.0101999999999999
-W2787139225,Behaviorally-Based Textual Similarity Engine for Matching Job-Seekers with Jobs,10.1007/978-3-319-74690-6_55,2018-01-01,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.9973,0.0027
-W2883388592,Identifying Career Boundaries Using Minimum Description Length on a Graph,10.1109/access.2018.2856886,2018-01-01,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.978,0.022
-W2890410227,Towards Deep and Representation Learning for Talent Search at LinkedIn,10.1145/3269206.3272030,2018-10-17,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.993,0.007
-W2897356390,A Combined Representation Learning Approach for Better Job and Skill Recommendation,10.1145/3269206.3272023,2018-10-17,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.9996,0.0003999999999999
-W2900941987,Semantic matching of job seeker to vacancy: a bidirectional approach,10.1108/ijm-10-2018-0331,2018-11-05,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.9394,0.0605999999999999
-W2912141395,Generating Unified Candidate Skill Graph for Career Path Recommendation,10.1109/icdmw.2018.00054,2018-11-01,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.9663,0.0336999999999999
-W3156854631,An Open and Data-driven Taxonomy of Skills Extracted from Online Job Adverts,10.5771/9783957103154-425,2018-01-01,2018,Tlate,2018,2016.0,2018.0,0.0,146.0,28.0,0.9721,0.0279
-W2918151244,Supporting job mediator and job seeker through an actionable dashboard,10.1145/3301275.3302312,2019-03-17,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9589,0.0411
-W2921127904,Talents Recommendation with Multi-Aspect Preference Learning,10.1007/978-3-030-15093-8_29,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9858,0.0141999999999999
-W2923019112,Modelling and Predicting Individual Salaries in United Kingdom with Graph Convolutional Network,10.1007/978-3-030-14347-3_7,2019-03-21,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,1.0,0.0
-W2951738332,DuerQuiz,10.1145/3292500.3330706,2019-07-25,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.999,0.001
-W2972310329,Explaining and exploring job recommendations,10.1145/3298689.3347001,2019-09-10,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9427,0.0573
-W2973922162,Con2KG-A Large-scale Domain-Specific Knowledge Graph,10.1145/3342220.3344931,2019-09-12,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9998,0.0001999999999999
-W2987222756,Job2Vec,10.1145/3357384.3357825,2019-11-03,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9984,0.0016
-W2996442464,Learning job representation using directed graph embedding,10.1145/3326937.3341263,2019-08-05,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9974,0.0026
-W2997823825,An automatic skills standardization method based on subject expert knowledge extraction and semantic matching,10.1016/j.procs.2019.12.060,2019-01-01,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9922,0.0078
-W3004083821,Identifying High Potential Talent: A Neural Network Based Dynamic Social Profiling Approach,10.1109/icdm.2019.00082,2019-11-01,2019,Tlate,2019,2016.0,2019.0,0.0,146.0,28.0,0.9568,0.0432
-W3012912574,Large-Scale Talent Flow Embedding for Company Competitive Analysis,10.1145/3366423.3380299,2020-04-20,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9872,0.0128
-W3028392540,JPLink: On Linking Jobs to Vocational Interest Types,10.1007/978-3-030-47436-2_17,2020-01-01,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9988,0.0011999999999999
-W3036399374,Career path level estimation and skill qualification feedback from textual descriptions,10.3233/jifs-179909,2020-08-31,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9484,0.0515999999999999
-W3087899525,On the Heterogeneous Information Needs in the Job Domain: A Unified Platform for Student Career,10.1145/3383313.3411554,2020-09-22,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9927,0.0072999999999999
-W3092534556,Research on Content-Based Reciprocal Recommendation Algorithm for Student Resume,10.1007/978-981-15-8462-6_27,2020-10-06,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9507,0.0493
-W3093581739,Learning to Match Jobs with Resumes from Sparse Interaction Data using Multi-View Co-Teaching Network,10.1145/3340531.3411929,2020-10-19,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.991,0.009
-W3093934520,Community‐based data integration of course and job data in support of personalized career‐education recommendations,10.1002/pra2.324,2020-10-01,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9989,0.0010999999999999
-W3094607200,Learning Effective Representations for Person-Job Fit by Feature Fusion,10.1145/3340531.3412717,2020-10-19,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9972,0.0028
-W3099022409,Competence-Level Prediction and Resume &amp; Job Description Matching Using Context-Aware Transformer Models,10.18653/v1/2020.emnlp-main.679,2020-01-01,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9864,0.0135999999999999
-W3137586694,Skill-based Career Path Modeling and Recommendation,10.1109/bigdata50022.2020.9377992,2020-12-10,2020,Tlate,2020,2016.0,2020.0,0.0,146.0,28.0,0.9727,0.0272999999999999
-W3117375542,Skills2Job: A recommender system that encodes job offer embeddings on graph databases,10.1016/j.asoc.2020.107049,2021-03-01,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9984,0.0016
-W3119941797,Information Technology in the Search for Employment,10.4018/978-1-7998-4156-2.ch012,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9915,0.0084999999999999
-W3167367835,Attentive Heterogeneous Graph Embedding for Job Mobility Prediction,10.1145/3447548.3467388,2021-08-14,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9778,0.0221999999999999
-W3173147991,Skills2Job: A Recommender System that Encodes Job Offer Embeddings on Graph Databases (Student Abstract),10.1609/aaai.v35i18.17939,2021-05-18,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9941,0.0059
-W3183393040,Using Graph Algorithms for Skills Gap Analysis,10.1109/sieds52267.2021.9483769,2021-04-30,2021,Tfirst,2021,2021.0,2021.0,0.0,432.0,28.0,0.9925,0.0074999999999999
-W3189496555,Skills2Graph: Processing million Job Ads to face the Job Skill Mismatch Problem,10.24963/ijcai.2021/708,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9995,0.0004999999999999
-W3192947967,Combining Word Embeddings and Deep Neural Networks for Job Offers and Resumes Classification in IT Recruitment Domain,10.14569/ijacsa.2021.0120774,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9938,0.0061999999999999
-W3200111405,Learning Multi-Graph Neural Network for Data-Driven Job Skill Prediction,10.1109/ijcnn52387.2021.9533402,2021-07-18,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9968,0.0031999999999999
-W3201544621,KCNet: Kernel-Based Canonicalization Network for Entities in Recruitment Domain,10.1007/978-3-030-86340-1_13,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9982,0.0018
-W3206946287,A Deep-Learning-Inspired Person-Job Matching Model Based on Sentence Vectors and Subject-Term Graphs,10.1155/2021/6206288,2021-10-19,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9696,0.0303999999999999
-W3217022937,A Context-Aware Approach for Extracting Hard and Soft Skills,10.1016/j.procs.2021.10.016,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9959,0.0040999999999999
-W4200087780,FINN: Feature Interaction Neural Network for Person-Job Fit,10.1109/bigdia53151.2021.9619599,2021-10-29,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9852,0.0148
-W4205488409,Explainable Job-Posting Recommendations Using Knowledge Graphs and Named Entity Recognition,10.1109/smc52423.2021.9658757,2021-10-17,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9969,0.0030999999999999
-W4206266858,An Explainable Person-Job Fit Model Incorporating Structured Information,10.1109/bigdata52589.2021.9672057,2021-12-15,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9924,0.0076
-W4226159098,A Staffing Recommender System based on Domain-Specific Knowledge Graph,10.1109/snams53716.2021.9732087,2021-12-06,2021,Tfirst,2021,2021.0,2021.0,0.0,431.0,28.0,0.9985,0.0014999999999999
-W3185584996,An Emergent Role of Knowledge Graph and Summarization Methodology to Simplify Recruitment for the Indian IT Industry,10.1007/978-3-030-82322-1_5,2021-01-01,2021,TODlate,2021,2021.0,2022.0,1.0,432.0,28.0,0.9961,0.0039
-W3217083607,Making personnel selection smarter through word embeddings: A graph-based approach,10.1016/j.mlwa.2021.100214,2022-03-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9867,0.0132999999999999
-W4213144639,Outside In,10.1145/3488560.3498483,2022-02-11,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9691,0.0309
-W4213230656,A Feature Fusion-based Representation Learning Model for Job Recommendation,10.1109/iccece54139.2022.9712756,2022-01-14,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9846,0.0153999999999999
-W4221153514,Leveraging Search History for Improving Person-Job Fit,10.1007/978-3-031-00123-9_3,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9968,0.0031999999999999
-W4281693291,Person-job fit estimation from candidate profile and related recruitment history with co-attention neural networks,10.1016/j.neucom.2022.06.012,2022-08-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9948,0.0051999999999999
-W4283690012,Civil Servant Position Recommendation Algorithm Based on Model Fusion,10.1109/bigdatasecurityhpscids54978.2022.00046,2022-05-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9849,0.0151
-W4283770602,A Job Recommendation System Based on Student and Category Similarity Computation,10.1007/978-981-19-3632-6_3,2022-07-03,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9384,0.0615999999999999
-W4285174074,Employing Natural Language Processing Techniques for Online Job Vacancies Classification,10.1007/978-3-031-08341-9_27,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9731,0.0269
-W4288062335,Knowledge Graphs in Education and Employability: A Survey on Applications and Techniques,10.1109/access.2022.3194063,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,432.0,28.0,0.9888,0.0111999999999999
-W4289533980,Knowledge Enhanced Person-Job Fit for Talent Recruitment,10.1109/icde53745.2022.00325,2022-05-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9996,0.0003999999999999
-W4296182951,Graph convolution approach for labor market analysis,10.1016/j.jocs.2022.101855,2022-10-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.977,0.023
-W4297050731,Knowledge-driven Unsupervised Skills Extraction for Graph-based Talent Matching,10.1145/3549737.3549769,2022-09-07,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9828,0.0171999999999999
-W4310350247,"Next Job Application Prediction by Leveraging Textual Information, Metadata, and Personalized-Attention Mechanism",10.1007/978-981-19-6153-3_7,2022-11-26,2022,Tfirst,2022,2022.0,2022.0,0.0,527.0,28.0,0.9953,0.0047
-W4312828810,CycleResume: A Cycle Learning Framework with Hybrid Attention for Fine-Grained Talent-Job Fit,10.1007/978-3-031-20503-3_21,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,527.0,28.0,0.9803,0.0197
-W4313012537,Exploring the Use of Machine Learning for Resume Recommendations,10.1007/978-3-031-20980-2_53,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9977,0.0022999999999999
-W4318811846,A Bi-directional Recommender System for Online Recruitment,10.1109/icdm54844.2022.00073,2022-11-01,2022,Tfirst,2022,2022.0,2022.0,0.0,527.0,28.0,0.9902,0.0098
-W4366967441,Job Recommendation Based on Multiple Behaviors and Explicit Preferences,10.1109/wi-iat55865.2022.00011,2022-11-01,2022,Tfirst,2022,2022.0,2022.0,0.0,527.0,28.0,0.9965,0.0034999999999999
-W4386160305,Leveraging K-hop based Graph for the Staffing Recommender System with Parametric Geolocation,10.1109/csci58124.2022.00122,2022-12-01,2022,Tlate,2022,2021.0,2022.0,0.0,431.0,28.0,0.9991,0.0009
-W3156862390,Person-Job Fit model based on sentence-level representation and theme-word graph,10.1109/iaeac50856.2021.9390614,2021-03-12,2021,TODlate,2021,2008.0,2023.0,2.0,28.0,28.0,0.9929,0.0070999999999999
-W3183158296,Ontology-Based Resume Searching System for Job Applicants in Information Technology,10.1007/978-3-030-79457-6_23,2021-01-01,2021,TODlate,2021,2008.0,2023.0,2.0,28.0,28.0,0.9743,0.0256999999999999
-W3188518830,Enhanced DSSM (deep semantic structure modelling) technique for job recommendation,10.1016/j.jksuci.2021.07.018,2022-10-01,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.9939,0.0060999999999999
-W4283171049,Graph-Community-Enabled Personalized Course-Job Recommendations with Cross-Domain Data Integration,10.3390/su14127439,2022-06-17,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.9987,0.0012999999999999
-W4285179485,Slot Filling for Extracting Reskilling and Upskilling Options from the Web,10.1007/978-3-031-08473-7_25,2022-01-01,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.9796,0.0203999999999999
-W4285248364,A Generic Modelling on Neo4j to Recommend Students for Suitable Job Sectors Based on Different Skill Set Parameters,10.1007/978-981-19-0182-9_19,2022-01-01,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.973,0.027
-W4296631000,Siamese Bi-Directional Gated Recurrent Units Network for Generating Reciprocal Recommendations in Online Job Recommendation,10.1007/978-981-19-2535-1_20,2022-09-23,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.9762,0.0238
-W4307237940,Building Knowledge Graphs and Recommender Systems for Suggesting Reskilling and Upskilling Options from the Web,10.3390/info13110510,2022-10-25,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.9992,0.0008
-W4311051464,NLP-Based Bi-Directional Recommendation System: Towards Recommending Jobs to Job Seekers and Resumes to Recruiters,10.3390/bdcc6040147,2022-12-01,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.994,0.006
-W4318147151,An approach to constructing a graph data repository for course recommendation based on IT career goals in the context of big data,10.1109/bigdata55660.2022.10020436,2022-12-17,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.999,0.001
-W4328027130,Job Recommendation Algorithm Based on Knowledge Graph,10.1109/iccc56324.2022.10065776,2022-12-09,2022,TODlate,2022,2008.0,2023.0,1.0,28.0,28.0,0.9564,0.0435999999999999
-W4206762059,Self-Attentional Multi-Field Features Representation and Interaction Learning for Person–Job Fit,10.1109/tcss.2021.3134458,2023-02-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9902,0.0098
-W4321793562,A domain adaptation approach for resume classification using graph attention networks and natural language processing,10.1016/j.knosys.2023.110364,2023-04-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9914,0.0086
-W4323777047,Career-Based Explainable Course Recommendation,10.1007/978-3-031-28032-0_30,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.999,0.001
-W4327644614,Joint Extraction and Classification of Danish Competences for Job Matching,10.1007/978-3-031-28238-6_38,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9866,0.0133999999999999
-W4360994019,A Recommender System to Close Skill Gaps and Drive Organisations’ Success,10.1007/978-3-031-27499-2_74,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.978,0.022
-W4362454650,Exploring Internal and External Interactions for Semi-Structured Multivariate Attributes in Job-Resume Matching,10.1155/2023/2994779,2023-03-31,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9987,0.0012999999999999
-W4367310584,Skill Graph Construction From Semantic Understanding,10.1145/3543873.3587667,2023-04-30,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9944,0.0056
-W4368227460,SkillRec: A Data-Driven Approach to Job Skill Recommendation for Career Insights,10.1109/iccae56788.2023.10111438,2023-03-03,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9859,0.0141
-W4377703818,Evidence based Employee Analytics using Taxonomy Enabled Knowledge Graph,10.1109/delcon57910.2023.10127301,2023-02-24,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9965,0.0034999999999999
-W4382054073,Characterizing the Job-task-skill Pattern of Job Requirements with Job Advertisement Mining,10.1145/3584816.3584838,2023-01-13,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9253,0.0746999999999999
-W4382055175,Graph Theory-Based User Profile Extraction and Community Detection in LinkedIn—A Study,10.1007/978-981-19-8669-7_15,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9832,0.0168
-W4385658818,Contextualized Knowledge Graph Embedding for Explainable Talent Training Course Recommendation,10.1145/3597022,2023-09-27,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9974,0.0026
-W4386032848,A Job Recommendation Method Based on Attention Layer Scoring Characteristics and Tensor Decomposition,10.3390/app13169464,2023-08-21,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9879,0.0121
-W4386566431,JobXMLC: EXtreme Multi-Label Classification of Job Skills with Graph Neural Networks,10.18653/v1/2023.findings-eacl.163,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9885,0.0114999999999999
-W4386906303,Integrating platforms through content-based graph representation learning,10.1016/j.jjimei.2023.100200,2023-11-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9997,0.0002999999999999
-W4387071519,An improved heterogeneous graph convolutional network for job recommendation,10.1016/j.engappai.2023.107147,2023-11-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9989,0.0010999999999999
-W4387970512,Leveraging Knowledge Graphs for Orphan Entity Allocation in Resume Processing,10.1109/iicaiet59451.2023.10291293,2023-09-12,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9979,0.0020999999999999
-W4388282208,Talent Flow Model Based on Graph Attention Network,10.1109/icbase59196.2023.10303067,2023-08-25,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9383,0.0616999999999999
-W4388339683,Ensemble Learning Based Employment Recommendation Under Interaction Sparsity for College Students,10.1007/978-3-031-46664-9_37,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9499,0.0501
-W4388409017,JAMES: Normalizing Job Titles with Multi-Aspect Graph Embeddings and Reasoning,10.1109/dsaa60987.2023.10302559,2023-10-09,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.999,0.001
-W4388955820,Multi-Behavior Job Recommendation with Dynamic Availability,10.1145/3624918.3625314,2023-11-26,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9935,0.0064999999999999
-W4389483550,Job Seeker Recommendation for Employers: A Graph-Based Recommendation Approach Using Node Embedding,10.1016/j.procs.2023.10.361,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9989,0.0010999999999999
-W4391217055,"Orphan Entity Allocation Using Entity Chunking, Context Mining, and Semantic Networks for CV-Parsing",10.1109/eee-am58328.2023.10395421,2023-11-13,2023,Tlate,2023,2008.0,2023.0,0.0,28.0,28.0,0.9943,0.0057
-W4321194912,Career Mobility Analysis With Uncertainty-Aware Graph Autoencoders: A Job Title Transition Perspective,10.1109/tcss.2023.3239038,2024-02-01,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9861,0.0139
-W4389395053,Information exploitation of human resource data with persistent homology,10.1016/j.jbusres.2023.114410,2024-02-01,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9579,0.0421
-W4389937639,CareerMiner: Automatic extraction of professional network from large Chinese resume data,10.1016/j.fraope.2023.100065,2024-03-01,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9974,0.0026
-W4390569880,JobEdKG: An uncertain knowledge graph-based approach for recommending online courses and predicting in-demand skills based on career choices,10.1016/j.engappai.2023.107779,2024-05-01,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9995,0.0004999999999999
-W4391168887,A Job Recommendation Model Based on a Two-Layer Attention Mechanism,10.3390/electronics13030485,2024-01-24,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9975,0.0024999999999999
-W4392384398,Professional Network Matters: Connections Empower Person-Job Fit,10.1145/3616855.3635852,2024-03-04,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9996,0.0003999999999999
-W4393147839,Exploring Large Language Model for Graph Data Understanding in Online Job Recommendations,10.1609/aaai.v38i8.28769,2024-03-24,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9993,0.0007
-W4398233452,Career path discovery through bipartite graphs,10.1080/12460125.2024.2354585,2024-05-23,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.9277,0.0723
-W4400225386,Enhanced enterprise-student matching with meta-path based graph neural network,10.1016/j.jksuci.2024.102116,2024-07-01,2024,Tlate,2024,2008.0,2024.0,0.0,28.0,28.0,0.999,0.001
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1565952135,Inferring and validating skills and competencies over time,10.3233/ao-130126,2013-01-01,2013,Tlate,2013,2012.0,2013.0,0.0,33.0,91.0
+W2133401789,A recommender system for job seeking and recruiting website,10.1145/2487788.2488092,2013-05-13,2013,Tlate,2013,2012.0,2013.0,0.0,33.0,91.0
+W2214628618,Mining Skills from Educational Data for Project Recommendations,10.1007/978-3-319-19713-5_54,2015-01-01,2015,Tlate,2015,2012.0,2015.0,0.0,33.0,91.0
+W829114728,SKILL: A System for Skill Identification and Normalization,10.1609/aaai.v29i2.19064,2015-01-25,2015,Tlate,2015,2012.0,2015.0,0.0,33.0,91.0
+W2479503125,Employer Oriented Recruitment Recommender Service for University Students,10.1007/978-3-319-42297-8_75,2016-01-01,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,91.0
+W2512706923,Talent Circle Detection in Job Transition Networks,10.1145/2939672.2939732,2016-08-13,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,91.0
+W2515748867,An Ontology-Based Approach for the Semantic Representation of Job Knowledge,10.1109/tetc.2015.2449662,2016-07-01,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,91.0
+W2560671600,A combination of simple models by forward predictor selection for job recommendation,10.1145/2987538.2987548,2016-09-15,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,91.0
+W2612954489,Job seeker to vacancy matching using social network analysis,10.1109/icit.2017.7915542,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2751933316,Combining content-based and collaborative filtering for job recommendation system: A cost-sensitive Statistical Relational Learning approach,10.1016/j.knosys.2017.08.017,2017-11-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2755693341,Content-Based approaches for Cold-Start Job Recommendations,10.1145/3124791.3124793,2017-08-27,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2770454756,Ontology-based skill matching algorithms,10.1109/iccp.2017.8117005,2017-09-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2773018702,Hybrid deep collaborative filtering for job recommendation,10.1109/ciapp.2017.8167222,2017-09-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2773467297,On Utility of Temporal Embeddings in Skill Matching,10.1109/icdmw.2017.37,2017-11-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2792318346,A novel asymmetric semantic similarity measurement for semantic job matching,10.1109/spac.2017.8304267,2017-12-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2963218586,Help me find a job: A graph-based approach for job recommendation at scale,10.1109/bigdata.2017.8258088,2017-12-01,2017,Tfirst,2017,2017.0,2017.0,0.0,84.0,91.0
+W2787139225,Behaviorally-Based Textual Similarity Engine for Matching Job-Seekers with Jobs,10.1007/978-3-319-74690-6_55,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W2883388592,Identifying Career Boundaries Using Minimum Description Length on a Graph,10.1109/access.2018.2856886,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W2890410227,Towards Deep and Representation Learning for Talent Search at LinkedIn,10.1145/3269206.3272030,2018-10-17,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W2897356390,A Combined Representation Learning Approach for Better Job and Skill Recommendation,10.1145/3269206.3272023,2018-10-17,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W2900941987,Semantic matching of job seeker to vacancy: a bidirectional approach,10.1108/ijm-10-2018-0331,2018-11-05,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W2912141395,Generating Unified Candidate Skill Graph for Career Path Recommendation,10.1109/icdmw.2018.00054,2018-11-01,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W3156854631,An Open and Data-driven Taxonomy of Skills Extracted from Online Job Adverts,10.5771/9783957103154-425,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,84.0,91.0
+W2918151244,Supporting job mediator and job seeker through an actionable dashboard,10.1145/3301275.3302312,2019-03-17,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2921127904,Talents Recommendation with Multi-Aspect Preference Learning,10.1007/978-3-030-15093-8_29,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2923019112,Modelling and Predicting Individual Salaries in United Kingdom with Graph Convolutional Network,10.1007/978-3-030-14347-3_7,2019-03-21,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2951738332,DuerQuiz,10.1145/3292500.3330706,2019-07-25,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2972310329,Explaining and exploring job recommendations,10.1145/3298689.3347001,2019-09-10,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2973922162,Con2KG-A Large-scale Domain-Specific Knowledge Graph,10.1145/3342220.3344931,2019-09-12,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2987222756,Job2Vec,10.1145/3357384.3357825,2019-11-03,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2996442464,Learning job representation using directed graph embedding,10.1145/3326937.3341263,2019-08-05,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W2997823825,An automatic skills standardization method based on subject expert knowledge extraction and semantic matching,10.1016/j.procs.2019.12.060,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W3004083821,Identifying High Potential Talent: A Neural Network Based Dynamic Social Profiling Approach,10.1109/icdm.2019.00082,2019-11-01,2019,Tlate,2019,2017.0,2019.0,0.0,84.0,91.0
+W3000284755,DBGE: Employee Turnover Prediction Based on Dynamic Bipartite Graph Embedding,10.1109/access.2020.2965544,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3012912574,Large-Scale Talent Flow Embedding for Company Competitive Analysis,10.1145/3366423.3380299,2020-04-20,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3028392540,JPLink: On Linking Jobs to Vocational Interest Types,10.1007/978-3-030-47436-2_17,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3036399374,Career path level estimation and skill qualification feedback from textual descriptions,10.3233/jifs-179909,2020-08-31,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3087899525,On the Heterogeneous Information Needs in the Job Domain: A Unified Platform for Student Career,10.1145/3383313.3411554,2020-09-22,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3092534556,Research on Content-Based Reciprocal Recommendation Algorithm for Student Resume,10.1007/978-981-15-8462-6_27,2020-10-06,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3093581739,Learning to Match Jobs with Resumes from Sparse Interaction Data using Multi-View Co-Teaching Network,10.1145/3340531.3411929,2020-10-19,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3093934520,Community‐based data integration of course and job data in support of personalized career‐education recommendations,10.1002/pra2.324,2020-10-01,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3094607200,Learning Effective Representations for Person-Job Fit by Feature Fusion,10.1145/3340531.3412717,2020-10-19,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3099022409,Competence-Level Prediction and Resume &amp; Job Description Matching Using Context-Aware Transformer Models,10.18653/v1/2020.emnlp-main.679,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3137586694,Skill-based Career Path Modeling and Recommendation,10.1109/bigdata50022.2020.9377992,2020-12-10,2020,Tlate,2020,2017.0,2020.0,0.0,84.0,91.0
+W3117375542,Skills2Job: A recommender system that encodes job offer embeddings on graph databases,10.1016/j.asoc.2020.107049,2021-03-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3119941797,Information Technology in the Search for Employment,10.4018/978-1-7998-4156-2.ch012,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3156862390,Person-Job Fit model based on sentence-level representation and theme-word graph,10.1109/iaeac50856.2021.9390614,2021-03-12,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3167367835,Attentive Heterogeneous Graph Embedding for Job Mobility Prediction,10.1145/3447548.3467388,2021-08-14,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3173147991,Skills2Job: A Recommender System that Encodes Job Offer Embeddings on Graph Databases (Student Abstract),10.1609/aaai.v35i18.17939,2021-05-18,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3183158296,Ontology-Based Resume Searching System for Job Applicants in Information Technology,10.1007/978-3-030-79457-6_23,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3183393040,Using Graph Algorithms for Skills Gap Analysis,10.1109/sieds52267.2021.9483769,2021-04-30,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3185584996,An Emergent Role of Knowledge Graph and Summarization Methodology to Simplify Recruitment for the Indian IT Industry,10.1007/978-3-030-82322-1_5,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3189496555,Skills2Graph: Processing million Job Ads to face the Job Skill Mismatch Problem,10.24963/ijcai.2021/708,2021-08-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3192947967,Combining Word Embeddings and Deep Neural Networks for Job Offers and Resumes Classification in IT Recruitment Domain,10.14569/ijacsa.2021.0120774,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3200111405,Learning Multi-Graph Neural Network for Data-Driven Job Skill Prediction,10.1109/ijcnn52387.2021.9533402,2021-07-18,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3201544621,KCNet: Kernel-Based Canonicalization Network for Entities in Recruitment Domain,10.1007/978-3-030-86340-1_13,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3206946287,A Deep-Learning-Inspired Person-Job Matching Model Based on Sentence Vectors and Subject-Term Graphs,10.1155/2021/6206288,2021-10-19,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3217022937,A Context-Aware Approach for Extracting Hard and Soft Skills,10.1016/j.procs.2021.10.016,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W4200087780,FINN: Feature Interaction Neural Network for Person-Job Fit,10.1109/bigdia53151.2021.9619599,2021-10-29,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W4205488409,Explainable Job-Posting Recommendations Using Knowledge Graphs and Named Entity Recognition,10.1109/smc52423.2021.9658757,2021-10-17,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W4206266858,An Explainable Person-Job Fit Model Incorporating Structured Information,10.1109/bigdata52589.2021.9672057,2021-12-15,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W4226159098,A Staffing Recommender System based on Domain-Specific Knowledge Graph,10.1109/snams53716.2021.9732087,2021-12-06,2021,Tlate,2021,2017.0,2021.0,0.0,84.0,91.0
+W3188518830,Enhanced DSSM (deep semantic structure modelling) technique for job recommendation,10.1016/j.jksuci.2021.07.018,2022-10-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W3217083607,Making personnel selection smarter through word embeddings: A graph-based approach,10.1016/j.mlwa.2021.100214,2022-03-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4213144639,Outside In,10.1145/3488560.3498483,2022-02-11,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4213230656,A Feature Fusion-based Representation Learning Model for Job Recommendation,10.1109/iccece54139.2022.9712756,2022-01-14,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4221153514,Leveraging Search History for Improving Person-Job Fit,10.1007/978-3-031-00123-9_3,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4281693291,Person-job fit estimation from candidate profile and related recruitment history with co-attention neural networks,10.1016/j.neucom.2022.06.012,2022-08-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4283171049,Graph-Community-Enabled Personalized Course-Job Recommendations with Cross-Domain Data Integration,10.3390/su14127439,2022-06-17,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4283690012,Civil Servant Position Recommendation Algorithm Based on Model Fusion,10.1109/bigdatasecurityhpscids54978.2022.00046,2022-05-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4283770602,A Job Recommendation System Based on Student and Category Similarity Computation,10.1007/978-981-19-3632-6_3,2022-07-03,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4285174074,Employing Natural Language Processing Techniques for Online Job Vacancies Classification,10.1007/978-3-031-08341-9_27,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4285179485,Slot Filling for Extracting Reskilling and Upskilling Options from the Web,10.1007/978-3-031-08473-7_25,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4285248364,A Generic Modelling on Neo4j to Recommend Students for Suitable Job Sectors Based on Different Skill Set Parameters,10.1007/978-981-19-0182-9_19,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4288062335,Knowledge Graphs in Education and Employability: A Survey on Applications and Techniques,10.1109/access.2022.3194063,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4289533980,Knowledge Enhanced Person-Job Fit for Talent Recruitment,10.1109/icde53745.2022.00325,2022-05-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4296182951,Graph convolution approach for labor market analysis,10.1016/j.jocs.2022.101855,2022-10-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4296631000,Siamese Bi-Directional Gated Recurrent Units Network for Generating Reciprocal Recommendations in Online Job Recommendation,10.1007/978-981-19-2535-1_20,2022-09-23,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4297050731,Knowledge-driven Unsupervised Skills Extraction for Graph-based Talent Matching,10.1145/3549737.3549769,2022-09-07,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4307237940,Building Knowledge Graphs and Recommender Systems for Suggesting Reskilling and Upskilling Options from the Web,10.3390/info13110510,2022-10-25,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4310350247,"Next Job Application Prediction by Leveraging Textual Information, Metadata, and Personalized-Attention Mechanism",10.1007/978-981-19-6153-3_7,2022-11-26,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4311051464,NLP-Based Bi-Directional Recommendation System: Towards Recommending Jobs to Job Seekers and Resumes to Recruiters,10.3390/bdcc6040147,2022-12-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4312828810,CycleResume: A Cycle Learning Framework with Hybrid Attention for Fine-Grained Talent-Job Fit,10.1007/978-3-031-20503-3_21,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4313012537,Exploring the Use of Machine Learning for Resume Recommendations,10.1007/978-3-031-20980-2_53,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4313140607,Being Automated or Not? Risk Identification of Occupations with Graph Neural Networks,10.1007/978-3-031-22064-7_37,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4318147151,An approach to constructing a graph data repository for course recommendation based on IT career goals in the context of big data,10.1109/bigdata55660.2022.10020436,2022-12-17,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4318811846,A Bi-directional Recommender System for Online Recruitment,10.1109/icdm54844.2022.00073,2022-11-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4328027130,Job Recommendation Algorithm Based on Knowledge Graph,10.1109/iccc56324.2022.10065776,2022-12-09,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4366967441,Job Recommendation Based on Multiple Behaviors and Explicit Preferences,10.1109/wi-iat55865.2022.00011,2022-11-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4386160305,Leveraging K-hop based Graph for the Staffing Recommender System with Parametric Geolocation,10.1109/csci58124.2022.00122,2022-12-01,2022,Tlate,2022,2017.0,2022.0,0.0,84.0,91.0
+W4206762059,Self-Attentional Multi-Field Features Representation and Interaction Learning for Person–Job Fit,10.1109/tcss.2021.3134458,2023-02-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4321793562,A domain adaptation approach for resume classification using graph attention networks and natural language processing,10.1016/j.knosys.2023.110364,2023-04-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4323777047,Career-Based Explainable Course Recommendation,10.1007/978-3-031-28032-0_30,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4327644614,Joint Extraction and Classification of Danish Competences for Job Matching,10.1007/978-3-031-28238-6_38,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4360994019,A Recommender System to Close Skill Gaps and Drive Organisations’ Success,10.1007/978-3-031-27499-2_74,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4362454650,Exploring Internal and External Interactions for Semi-Structured Multivariate Attributes in Job-Resume Matching,10.1155/2023/2994779,2023-03-31,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4367310584,Skill Graph Construction From Semantic Understanding,10.1145/3543873.3587667,2023-04-30,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4368227460,SkillRec: A Data-Driven Approach to Job Skill Recommendation for Career Insights,10.1109/iccae56788.2023.10111438,2023-03-03,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4377703818,Evidence based Employee Analytics using Taxonomy Enabled Knowledge Graph,10.1109/delcon57910.2023.10127301,2023-02-24,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4381429795,A Project Recommender Based on Customized Graph Neural Networks in Online Labor Markets,10.15837/ijccc.2023.4.5173,2023-06-20,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4382054073,Characterizing the Job-task-skill Pattern of Job Requirements with Job Advertisement Mining,10.1145/3584816.3584838,2023-01-13,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4382055175,Graph Theory-Based User Profile Extraction and Community Detection in LinkedIn—A Study,10.1007/978-981-19-8669-7_15,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4385658818,Contextualized Knowledge Graph Embedding for Explainable Talent Training Course Recommendation,10.1145/3597022,2023-09-27,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4386032848,A Job Recommendation Method Based on Attention Layer Scoring Characteristics and Tensor Decomposition,10.3390/app13169464,2023-08-21,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4386566431,JobXMLC: EXtreme Multi-Label Classification of Job Skills with Graph Neural Networks,10.18653/v1/2023.findings-eacl.163,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4386906303,Integrating platforms through content-based graph representation learning,10.1016/j.jjimei.2023.100200,2023-11-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4387071519,An improved heterogeneous graph convolutional network for job recommendation,10.1016/j.engappai.2023.107147,2023-11-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4387970512,Leveraging Knowledge Graphs for Orphan Entity Allocation in Resume Processing,10.1109/iicaiet59451.2023.10291293,2023-09-12,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4388282208,Talent Flow Model Based on Graph Attention Network,10.1109/icbase59196.2023.10303067,2023-08-25,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4388339683,Ensemble Learning Based Employment Recommendation Under Interaction Sparsity for College Students,10.1007/978-3-031-46664-9_37,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4388409017,JAMES: Normalizing Job Titles with Multi-Aspect Graph Embeddings and Reasoning,10.1109/dsaa60987.2023.10302559,2023-10-09,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4388955820,Multi-Behavior Job Recommendation with Dynamic Availability,10.1145/3624918.3625314,2023-11-26,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4389483550,Job Seeker Recommendation for Employers: A Graph-Based Recommendation Approach Using Node Embedding,10.1016/j.procs.2023.10.361,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4391217055,"Orphan Entity Allocation Using Entity Chunking, Context Mining, and Semantic Networks for CV-Parsing",10.1109/eee-am58328.2023.10395421,2023-11-13,2023,Tlate,2023,2017.0,2023.0,0.0,84.0,91.0
+W4321194912,Career Mobility Analysis With Uncertainty-Aware Graph Autoencoders: A Job Title Transition Perspective,10.1109/tcss.2023.3239038,2024-02-01,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4389395053,Information exploitation of human resource data with persistent homology,10.1016/j.jbusres.2023.114410,2024-02-01,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4389937639,CareerMiner: Automatic extraction of professional network from large Chinese resume data,10.1016/j.fraope.2023.100065,2024-03-01,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4390569880,JobEdKG: An uncertain knowledge graph-based approach for recommending online courses and predicting in-demand skills based on career choices,10.1016/j.engappai.2023.107779,2024-05-01,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4391168887,A Job Recommendation Model Based on a Two-Layer Attention Mechanism,10.3390/electronics13030485,2024-01-24,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4392384398,Professional Network Matters: Connections Empower Person-Job Fit,10.1145/3616855.3635852,2024-03-04,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4393147839,Exploring Large Language Model for Graph Data Understanding in Online Job Recommendations,10.1609/aaai.v38i8.28769,2024-03-24,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4398233452,Career path discovery through bipartite graphs,10.1080/12460125.2024.2354585,2024-05-23,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0
+W4400225386,Enhanced enterprise-student matching with meta-path based graph neural network,10.1016/j.jksuci.2024.102116,2024-07-01,2024,Tlate,2024,2017.0,2024.0,0.0,91.0,91.0

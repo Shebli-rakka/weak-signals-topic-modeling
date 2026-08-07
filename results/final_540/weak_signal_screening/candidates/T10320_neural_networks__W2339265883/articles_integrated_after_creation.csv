@@ -1,1 +1,128 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1508379405,Identification of motion with echo state network,10.1109/oceans.2004.1405751,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,1342.0,3725.0
+W1572357197,Echo State Networks and Self-Prediction,10.1007/978-3-540-27835-1_4,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,1342.0,3725.0
+W2158358625,Approaches Based on Markovian Architectural Bias in Recurrent Neural Networks,10.1007/978-3-540-24618-3_22,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,1342.0,3725.0
+W1523400967,Reservoir riddles: suggestions for echo state network research (extended abstract),10.1109/ijcnn.2005.1556090,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,1342.0,3725.0
+W1601254443,Echo state networks: appeal and challenges,10.1109/ijcnn.2005.1556091,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,1342.0,3725.0
+W2117788424,Complex Systems Modeling Using Scale-Free Highly-Clustered Echo State Network,10.1109/ijcnn.2006.247295,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,1342.0,3725.0
+W2128904261,A tighter bound for the echo state property,10.1109/tnn.2006.872357,2006-05-01,2006,Tlate,2006,2003.0,2006.0,0.0,1342.0,3725.0
+W2169589062,Comparing Different Recurrent Neural Architectures on a Specific Task from Vanishing Gradient Effect Perspective,10.1109/icnsc.2006.1673176,2006-08-15,2006,Tlate,2006,2003.0,2006.0,0.0,1342.0,3725.0
+W4244686434,Complex Systems Modeling Using Scale-Free Highly-Clustered Echo State Network,10.1109/ijcnn.2006.1716524,2006-10-30,2006,Tlate,2006,2003.0,2006.0,0.0,1342.0,3725.0
+W2001263627,Optimization and applications of echo state networks with leaky- integrator neurons,10.1016/j.neunet.2007.04.016,2007-04-01,2007,Tlate,2007,2003.0,2007.0,0.0,1342.0,3725.0
+W2029967456,Analysis and Design of Echo State Networks,10.1162/neco.2007.19.1.111,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,1342.0,3725.0
+W2120458865,Comparison of Echo State Networks with Simple Recurrent Networks and Variable-Length Markov Models on Symbolic Sequences,10.1007/978-3-540-74690-4_63,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,1342.0,3725.0
+W2056311010,A complex Echo State Network for nonlinear adaptive filtering,10.1109/mlsp.2008.4685514,2008-10-01,2008,Tlate,2008,2003.0,2008.0,0.0,1342.0,3725.0
+W2163316932,Reservoir optimization in recurrent neural networks using kronecker kernels,10.1109/iscas.2008.4541556,2008-05-01,2008,Tlate,2008,2003.0,2008.0,0.0,1342.0,3725.0
+W48447644,Predictive Modeling with Echo State Networks,10.1007/978-3-540-87536-9_80,2008-09-05,2008,Tlate,2008,2003.0,2008.0,0.0,1342.0,3725.0
+W2036202071,Effects of spectral radius and settling time in the performance of echo state networks,10.1016/j.neunet.2009.03.021,2009-09-01,2009,Tlate,2009,2003.0,2009.0,0.0,1342.0,3725.0
+W1489342427,Time Series Causality Inference Using Echo State Networks,10.1007/978-3-642-15995-4_35,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,1342.0,3725.0
+W1532744973,ESNs with One Dimensional Topography,10.1007/978-3-642-17534-3_26,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,1342.0,3725.0
+W2098734692,Unifying quality metrics for reservoir networks,10.1109/ijcnn.2010.5596307,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,1342.0,3725.0
+W2084001690,Echo State Gaussian Process,10.1109/tnn.2011.2162109,2011-09-01,2011,Tlate,2011,2003.0,2011.0,0.0,1342.0,3725.0
+W2122242843,An echo state network architecture based on volterra filtering and PCA with application to the channel equalization problem,10.1109/ijcnn.2011.6033273,2011-07-01,2011,Tlate,2011,2003.0,2011.0,0.0,1342.0,3725.0
+W2125091774,Architectural and Markovian factors of echo state networks,10.1016/j.neunet.2011.02.002,2011-06-01,2011,Tlate,2011,2003.0,2011.0,0.0,1342.0,3725.0
+W2208602689,On the Learning of ESN Linear Readouts,10.1007/978-3-642-25274-7_13,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,1342.0,3725.0
+W2534597724,Training Echo State Networks with Neuroscale,10.1109/taai.2011.26,2011-11-01,2011,Tlate,2011,2003.0,2011.0,0.0,1342.0,3725.0
+W1014215707,P1.9.26 Exploitation of Gas Sensor Dynamics by the use of Echo State Networks,10.5162/imcs2012/p1.9.26,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W117918019,An extended echo state network using Volterra filtering and principal component analysis,10.1016/j.neunet.2012.02.028,2012-08-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W1966807852,Taming the reservoir: Feedforward training for recurrent neural networks,10.1109/ijcnn.2012.6252506,2012-06-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W1989312953,Re-visiting the echo state property,10.1016/j.neunet.2012.07.005,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W2008603788,Performance evaluation of new echo state networks based on complex network,10.1016/s1005-8885(11)60232-x,2012-02-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W2062391877,Augmented Echo State Networks with a feature layer and a nonlinear readout,10.1109/ijcnn.2012.6252505,2012-06-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W2090292563,Regularized Variational Bayesian Learning of Echo State Networks with Delay&amp;Sum Readout,10.1162/neco_a_00253,2012-04-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W2171523977,The copula echo state network,10.1016/j.patcog.2011.06.022,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W2177933918,A Practical Guide to Applying Echo State Networks,10.1007/978-3-642-35289-8_36,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,1342.0,3725.0
+W1980273019,Classification of real time moving object using echo state network,10.1109/iciev.2013.6572662,2013-05-01,2013,Tlate,2013,2003.0,2013.0,0.0,1342.0,3725.0
+W2435596784,Clustering Algorithms in Echo State Networks,10.14257/ijsip.2016.9.5.02,2013-05-31,2013,Tlate,2013,2003.0,2013.0,0.0,1342.0,3725.0
+W1532942389,Parameters selection method of the leaky integrator echo state network for time series,10.1109/icmc.2014.7231760,2014-07-01,2014,Tlate,2014,2003.0,2014.0,0.0,1342.0,3725.0
+W1987932920,Spatio-Temporal Learning With the Online Finite and Infinite Echo-State Gaussian Processes,10.1109/tnnls.2014.2316291,2015-03-01,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W2020067398,Evolutionary pre-training for CRJ-type reservoir of echo state networks,10.1016/j.neucom.2014.08.065,2015-02-01,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W2028324893,Input-Anticipating Critical Reservoirs Show Power Law Forgetting of Unexpected Input Events,10.1162/neco_a_00730,2015-05-01,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W2140683404,Significance-Based Pruning for Reservoir’s Neurons in Echo State Networks,10.1007/978-3-319-18164-6_4,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W2249317372,Optimize state equation of leaky-integrator ESN based on extend kalman filtering,10.1109/cac.2015.7382605,2015-11-01,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W2294618678,Robust Bone Marrow Cell Discrimination by Rotation-Invariant Training of Multi-class Echo State Networks,10.1007/978-3-319-23983-5_36,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W2401332977,Analyzing Performance and Dynamics of Echo State Networks Given Various Structures of Hidden Neuron Connections,10.5626/ktcp.2015.21.4.338,2015-04-15,2015,Tlate,2015,2003.0,2015.0,0.0,1342.0,3725.0
+W1544900599,A decentralized training algorithm for Echo State Networks in distributed big data applications,10.1016/j.neunet.2015.07.006,2016-06-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2145297462,A local Echo State Property through the largest Lyapunov exponent,10.1016/j.neunet.2015.12.013,2016-04-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2176091123,Modeling neural plasticity in echo state networks for classification and regression,10.1016/j.ins.2015.11.017,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2377878225,An experiment on subspace learning for Echo State Network,10.1109/ictemsys.2016.7467130,2016-03-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2510434276,Functional echo state network for time series classification,10.1016/j.ins.2016.08.081,2016-12-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2511963278,A new criterion for echo state property of ESN with feedback,10.1109/ccdc.2016.7531282,2016-05-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2514195342,Training performance of echo state neural networks,10.1109/ssp.2016.7551721,2016-06-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2529302757,Distributed Reservoir Computing with Sparse Readouts [Research Frontier],10.1109/mci.2016.2601759,2016-11-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2552129256,An experimental evaluation of echo state network for colour image segmentation,10.1109/ijcnn.2016.7727326,2016-07-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W2585354796,Time Series Classification Using Time Warping Invariant Echo State Networks,10.1109/icmla.2016.0149,2016-12-01,2016,Tlate,2016,2003.0,2016.0,0.0,1342.0,3725.0
+W1753023630,Readouts for echo-state networks built using locally regularized orthogonal forward regression,10.1080/02664763.2017.1305331,2017-03-26,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2314582146,Growing Echo-State Network With Multiple Subreservoirs,10.1109/tnnls.2016.2514275,2017-02-01,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2464909783,Multilayered Echo State Machine: A Novel Architecture and Algorithm,10.1109/tcyb.2016.2533545,2017-04-01,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2604173955,Algorithm and Implementation of Distributed ESN Using Spark Framework and Parallel PSO,10.3390/app7040353,2017-04-02,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2606683694,"A survey of the past, present and future of echo state networks",10.2991/eeeis-16.2017.105,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2612411832,Using Echo State Networks for Cryptography,10.1007/978-3-319-68612-7_75,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2964202535,Distributed sequence memory of multidimensional inputs in recurrent networks,10.5555/3122009.3122016,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W3100030951,Orthogonal Echo State Networks and Stochastic Evaluations of Likelihoods,10.1007/s12559-017-9466-4,2017-05-16,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W3106186876,Reservoir computing on the hypersphere,10.1142/s0129183117500954,2017-07-01,2017,Tlate,2017,2003.0,2017.0,0.0,1342.0,3725.0
+W2803293273,Conceptor-based deep neural networks,10.1360/n112017-00261,2018-05-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2887859669,Mod-DeepESN: Modular Deep Echo State Network,10.32470/ccn.2018.1239-0,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2895590982,Applications of Metaheuristics in Reservoir Computing Techniques: A Review,10.1109/access.2018.2873770,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2897188724,Why Layering in Recurrent Neural Networks? A DeepESN Survey,10.1109/ijcnn.2018.8489368,2018-07-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2902525602,Reservoir computing Echo State Network classifier training,10.1088/1742-6596/1117/1/012005,2018-11-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2913630823,Regularized ESN Based on TSVD,10.1109/cac.2018.8623332,2018-11-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2963861872,Concentric ESN: Assessing the Effect of Modularity in Cycle Reservoirs,10.1109/ijcnn.2018.8489462,2018-07-01,2018,Tlate,2018,2014.0,2018.0,0.0,2642.0,3725.0
+W2913984695,The modified sufficient conditions for echo state property and parameter optimization of leaky integrator echo state network,10.1016/j.asoc.2019.02.005,2019-04-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2924501891,Echo State Networks with Self-Normalizing Activations on the Hyper-Sphere,10.1038/s41598-019-50158-4,2019-09-25,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2945523840,Effects of singular value spectrum on the performance of echo state network,10.1016/j.neucom.2019.05.068,2019-09-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2946190086,Optimizing simple deterministically constructed cycle reservoir network with a Redundant Unit Pruning Auto-Encoder algorithm,10.1016/j.neucom.2019.05.035,2019-09-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2948012784,Time series classification with Echo Memory Networks,10.1016/j.neunet.2019.05.008,2019-09-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2948402367,Revising recurrent neural networks from a granular perspective,10.1016/j.asoc.2019.105535,2019-09-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2965206119,Demystifying echo state network with deterministic simple topologies,10.1504/ijcse.2019.10022731,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2972821000,Echo State Network with Adversarial Training,10.1007/978-3-030-30493-5_8,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,2642.0,3725.0
+W2975924256,DeePr-ESN: A deep projection-encoding echo-state network,10.1016/j.ins.2019.09.049,2020-02-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3013408351,A Tuning-Free Hardware Reservoir Based on MOSFET Crossbar Array for Practical Echo State Network Implementation,10.1109/asp-dac47756.2020.9045694,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3045731047,Optimizing echo state network through a novel fisher maximization based stochastic gradient descent,10.1016/j.neucom.2020.07.034,2020-11-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3045998866,Robust modelling of binary decisions in Laplacian Eigenmaps-based Echo State Networks,10.1016/j.engappai.2020.103828,2020-10-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3086799813,Gated Echo State Networks: a preliminary study,10.1109/inista49547.2020.9194681,2020-08-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3090936158,A Gated Recurrent Unit based Echo State Network,10.1109/ijcnn48605.2020.9206786,2020-07-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3111635942,A Review of Designs and Applications of Echo State Networks,10.48550/arxiv.2012.02974,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W3217326504,Tailoring Echo State Networks for Optimal Learning,10.2139/ssrn.3606765,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,2642.0,3725.0
+W2950032177,Convolutional Multitimescale Echo State Network,10.1109/tcyb.2019.2919648,2021-03-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3096347622,Echo Memory-Augmented Network for time series classification,10.1016/j.neunet.2020.10.015,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3128485317,Fading memory echo state networks are universal,10.1016/j.neunet.2021.01.025,2021-06-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3139272488,Functional deep echo state network improved by a bi-level optimization approach for multivariate time series classification,10.1016/j.asoc.2021.107314,2021-07-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3157786233,Echo state network with a global reversible autoencoder for time series classification,10.1016/j.ins.2021.04.074,2021-09-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3159091620,Regular echo state networks,10.1145/3412841.3441983,2021-03-22,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3173419186,Recursive Least Squares Policy Control with Echo State Network,10.1109/icaibd51990.2021.9458984,2021-05-28,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3189711158,"On the post-hoc explainability of deep echo state networks for time series forecasting, image and video classification",10.1007/s00521-021-06359-y,2021-08-06,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3198917754,Which Hype for My New Task? Hints and Random Search for Echo State Networks Hyperparameters,10.1007/978-3-030-86383-8_7,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3200482402,Efficient Text Classification with Echo State Networks,10.1109/ijcnn52387.2021.9533958,2021-07-18,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3207918085,Continual Learning with Echo State Networks,10.14428/esann/2021.es2021-80,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3215693672,An image classification method based on Echo State Network,10.1109/icnc52316.2021.9607999,2021-10-15,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W4200015805,Double echo state network with multiple reservoirs for time-series prediction,10.1117/12.2626677,2021-12-17,2021,Tlate,2021,2014.0,2021.0,0.0,2642.0,3725.0
+W3180450661,Evolving reservoir weights in the frequency domain,10.1145/3449726.3459457,2021-07-07,2021,TODlate,2021,2014.0,2022.0,1.0,2642.0,3725.0
+W3186804659,An Echo State Network Imparts a Curve Fitting,10.1109/tnnls.2021.3099091,2022-06-01,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4220878637,Fuzzy-Weighted Echo State Networks,10.3389/fenrg.2021.825526,2022-03-17,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4283789236,From “Dynamics on Graphs” to “Dynamics of Graphs”: An Adaptive Echo-State Network Solution (Student Abstract),10.1609/aaai.v36i11.21692,2022-06-28,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4286520505,Echo State Networks with Special Memory Module,10.1109/iccia55271.2022.9828443,2022-06-24,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4288033422,SELF-ORGANIZING RESERVOIR NETWORK FOR ACTION RECOGNITION,10.22452/mjcs.vol35no3.4,2022-07-27,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4293159039,Create Efficient and Complex Reservoir Computing Architectures with ReservoirPy,10.1007/978-3-031-16770-6_8,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4297834117,Orthogonality in Additive Echo State Networks,10.14428/esann/2022.es2022-47,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4297838901,Input Routed Echo State Networks,10.14428/esann/2022.es2022-90,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4310803266,"A Hybrid Echo State Network for Hypercomplex Pattern Recognition, Classification, and Big Data Analysis",10.1109/iccke57176.2022.9960125,2022-11-17,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4312381532,Assembly of Echo State Networks Driven by Segregated Low Dimensional Signals,10.1109/ijcnn55064.2022.9892881,2022-07-18,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4312622070,Learning relationships between audio signals based on reservoir networks,10.1109/ijcnn55064.2022.9892009,2022-07-18,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4312908902,Feature Extraction Mechanism for Each Layer of Deep Echo State Network,10.1109/icetci55171.2022.9921370,2022-08-25,2022,Tlate,2022,2014.0,2022.0,0.0,2642.0,3725.0
+W4379031451,Principal Component Modes of Reservoir Dynamics in Reservoir Computing,10.1007/978-3-031-34171-7_35,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4386815342,Residual Reservoir Computing Neural Networks for Time-series Classification,10.14428/esann/2023.es2023-112,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4386815426,Communication-Efficient Ridge Regression in Federated Echo State Networks,10.14428/esann/2023.es2023-87,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4386815540,Richness of Node Embeddings in Graph Echo State Networks,10.14428/esann/2023.es2023-51,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4387507502,Echo state network for features extraction and segmentation of tomography images,10.2298/csis230128045k,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4387547093,Image Processing with Reservoir Neural Network,10.1007/978-3-031-44865-2_36,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4391306667,Video Prediction Based on Multi-Resolution Echo State Networks for a Jar Test,10.1109/smc53992.2023.10394460,2023-10-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4392608708,Optimization of Echo State Neural Networks to Solve Classification Problems,10.1007/978-3-031-51224-7_2,2023-12-01,2023,Tlate,2023,2014.0,2023.0,0.0,2642.0,3725.0
+W4390977051,Multi-reservoir echo state network with five-elements cycle,10.1016/j.ins.2024.120166,2024-03-01,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4391572720,Echo State Networks to Solve Classification Tasks,10.1201/9781003385615-1,2024-02-06,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4392173870,Echo State Network Based on Improved Knowledge Distillation for Edge Intelligence,10.23919/cje.2022.00.292,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4396827363,Time Series Classification Based on Forward Echo State Convolution Network,10.1007/s11063-024-11449-8,2024-05-11,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4399146357,Edge of Stability Echo State Network,10.1109/tnnls.2024.3400045,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4399207005,Residual Echo State Networks: Residual recurrent neural networks with stable dynamics and fast learning,10.1016/j.neucom.2024.127966,2024-05-01,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4399333257,On the prediction of the turbulent flow behind cylinder arrays via Echo State Networks,10.1088/2632-2153/ad5414,2024-06-04,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0
+W4400449856,An algorithm for two-dimensional pattern detection by combining Echo State Network-based weak classifiers,10.1016/j.mlwa.2024.100571,2024-09-01,2024,Tlate,2024,2014.0,2024.0,0.0,2642.0,3725.0

@@ -1,156 +1,161 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1969849934,&lt;title&gt;Net pruning of multilayer perceptron using sequential classification technique&lt;/title&gt;,10.1117/12.140077,1992-07-01,1992,Tlate,1992,1991.0,1992.0,0.0,268.0,1939.0,0.9967,0.0032999999999999
-W2144348022,A NODE PRUNING ALGORITHM FOR BACKPROPAGATION NETWORKS,10.1142/s0129065792000231,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,268.0,1939.0,0.999,0.001
-W6661183,Matching the topology of a neural net to a particualr problem: Preliminary results using correlation analysis as a pruning tool,10.1016/b978-0-444-89488-5.50028-2,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,268.0,1939.0,0.9978,0.0021999999999999
-W1561165259,A method of pruning layered feed-forward neural networks,10.1007/3-540-56798-4_160,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1966261315,NEURAL NET PRUNING BASED ON FUNCTIONAL BEHAVIOR OF NEURONS,10.1142/s0129065793000134,1993-06-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,0.9983,0.0017
-W1974941073,A QUANTITATIVE STUDY OF PRUNING BY OPTIMAL BRAIN DAMAGE,10.1142/s0129065793000146,1993-06-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,0.9724,0.0275999999999999
-W2008007352,Reduced-size neural networks through singular value decomposition and subset selection,10.1049/el:19931010,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,0.9992,0.0008
-W2118900235,Pruning Divide &amp; Conquer networks,10.1088/0954-898x_4_4_005,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2145085734,Pruning algorithms-a survey,10.1109/72.248452,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,0.9943,0.0057
-W4241980756,Pruning Divide & Conquer networks,10.1088/0954-898x/4/4/005,1993-11-01,1993,Tlate,1993,1991.0,1993.0,0.0,268.0,1939.0,1.0,0.0
-W2011488841,Two original weight pruning methods based on statistical tests and rounding techniques,10.1049/ip-vis:19941328,1994-01-01,1994,Tlate,1994,1991.0,1994.0,0.0,268.0,1939.0,0.9974,0.0026
-W1971851244,Generating-shrinking algorithm for learning arbitrary classification,10.1016/0893-6080(94)90093-0,1994-01-01,1994,TODlate,1994,1993.0,1995.0,1.0,353.0,1939.0,0.9998,0.0001999999999999
-W1534784190,Analysis of pruning in backpropagation networks for artificial and real world mapping problems,10.1007/3-540-59497-3_181,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,268.0,1939.0,0.997,0.003
-W2039539392,A structure designing method for feedforward and recurrent neural networks based on a net significance measure,10.1049/cp:19950582,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,268.0,1939.0,0.9957,0.0042999999999999
-W2017137937,&lt;title&gt;Collapsing multiple hidden layers in feedforward neural networks to a single hidden layer&lt;/title&gt;,10.1117/12.235964,1996-03-22,1996,Tlate,1996,1991.0,1996.0,0.0,268.0,1939.0,0.9973,0.0027
-W2317597591,A Pruning Method of Recurrent Neural Networks,10.9746/sicetr1965.32.379,1996-01-01,1996,Tlate,1996,1991.0,1996.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2317667702,Hybrid Structural Learning Algorithm for Multi-Layered Neural Networks,10.9746/sicetr1965.32.768,1996-01-01,1996,Tlate,1996,1991.0,1996.0,0.0,268.0,1939.0,0.9984,0.0016
-W1575296197,On simultaneous weight and architecture learning,10.1007/bfb0032509,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W1602083491,Correlated activity pruning (CAPing),10.1007/3-540-62868-1_176,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,268.0,1939.0,0.9984,0.0016
-W2041970025,Connection pruning with static and adaptive pruning schedules,10.1016/s0925-2312(96)00054-9,1997-07-01,1997,Tlate,1997,1991.0,1997.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2064732531,Convergence Suppression and Divergence Facilitation: Minimum and Joint Use of Hidden Units by Multiple Outputs,10.1016/s0893-6080(96)00055-x,1997-03-01,1997,Tlate,1997,1991.0,1997.0,0.0,268.0,1939.0,0.9994,0.0006
-W2111719156,A Penalty-Function Approach for Pruning Feedforward Neural Networks,10.1162/neco.1997.9.1.185,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2126333738,An iterative pruning algorithm for feedforward neural networks,10.1109/72.572092,1997-05-01,1997,Tlate,1997,1991.0,1997.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W209376195,Comparison of Pruning Algorithms in Neural Networks,10.1007/978-4-431-65950-1_36,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2494015166,Architecture Optimization in Feedforward Connectionist Models,10.1007/978-1-4471-1599-1_137,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,268.0,1939.0,0.9965,0.0034999999999999
-W1519782004,Optimal Hidden Structure for Feedforward Neural Networks,10.1007/3-540-48774-3_76,1999-01-01,1999,Tlate,1999,1991.0,1999.0,0.0,268.0,1939.0,0.9993,0.0007
-W2149494476,A formal selection and pruning algorithm for feedforward artificial neural network optimization,10.1109/72.774273,1999-07-01,1999,Tlate,1999,1991.0,1999.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2168273416,Discriminant Component Pruning: Regularization and Interpretation of Multilayered Backpropagation Networks,10.1162/089976699300016665,1999-04-01,1999,Tlate,1999,1991.0,1999.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2168338691,Pruning Using Parameter and Neuronal Metrics,10.1162/089976699300016548,1999-05-01,1999,Tlate,1999,1991.0,1999.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1493706908,Pruned Neural Networks for Regression,10.1007/3-540-44533-1_51,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,268.0,1939.0,0.9996,0.0003999999999999
-W2018483697,Pruning neural networks by minimization of the estimated variance,10.1051/ejess:2000104,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2084732752,Pruning of basis functions in nonlinear approximators,10.1016/s0925-2312(00)00311-8,2000-09-01,2000,Tlate,2000,1991.0,2000.0,0.0,268.0,1939.0,0.9962,0.0038
-W2108741389,A new method to prune the neural network,10.1109/ijcnn.2000.859436,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2126794216,Neural network pruning for function approximation,10.1109/ijcnn.2000.859435,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2146498014,Feedforward neural network design with tridiagonal symmetry constraints,10.1109/78.839989,2000-05-01,2000,Tlate,2000,1991.0,2000.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2106721790,A new pruning heuristic based on variance analysis of sensitivity information,10.1109/72.963775,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2159315530,The Bottom-Up Freezing: An Approach to Neural Engineering,10.1007/3-540-45153-6_31,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W45762001,Optimizing and Learning Algorithm for Feed-forward Neural Networks,10.20965/jaciii.2001.p0051,2001-01-20,2001,Tlate,2001,1991.0,2001.0,0.0,268.0,1939.0,0.9946,0.0053999999999999
-W1494280801,Investigating Neural Network Efficiency and Structure by Weight Investigation,10.1007/978-94-010-0324-7_4,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9989,0.0010999999999999
-W1531870769,Convergence suppression and divergence facilitation: new approach to prune hidden layer and weights of feedforward neural networks,10.1109/iscas.1995.521466,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W1540849649,Dynamically pruning output weights in an expanding multilayer perceptron neural network,10.1109/icdsp.1997.628530,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1588766645,A pruning algorithm of neural networks using impact factor regularization,10.1109/iconip.2002.1201967,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1600107960,A new Neural Network pruning method based on the singular value decomposition and the weight initialisation,10.5281/zenodo.38073,2002-09-03,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9986,0.0013999999999999
-W1765740739,Hidden-layer size reducing for multilayer neural networks using the orthogonal least-squares method,10.1109/sice.1997.624936,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W1785089475,Designing neural networks based on structure decomposition,10.1109/wcica.2000.863344,2002-11-07,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9994,0.0006
-W1820482041,A new feedforward neural network hidden layer neuron pruning algorithm,10.1109/icassp.2001.941158,2002-11-13,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W1860825013,MOBD: a neural network algorithm with symmetry constraints,10.1109/icsigp.1996.571125,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1874645966,Simple unit-pruning with gain-changing training,10.1109/nnsp.2001.943120,2002-11-13,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9994,0.0006
-W2096027952,A structural learning algorithm for multi-layered neural networks,10.1109/icnn.1997.616184,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2102109602,Measurement criteria for neural network pruning,10.1109/tencon.1996.608715,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2118224069,Structure optimization strategy of neural networks - research on the pruning algorithm,10.1109/wcica.2000.863357,2002-11-07,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9991,0.0009
-W2120640604,A sensitivity analysis algorithm for pruning feedforward neural networks,10.1109/icnn.1996.549081,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2135931437,A learning method of multilayer neural networks for pruning hidden units,10.1109/sice.1995.526961,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.943,0.057
-W2137948004,Dynamic pruning algorithms for improving generalisation of neural networks,10.1109/icics.1997.652063,2002-11-23,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9993,0.0007
-W2142685253,Applied self-recovery technique to link and neuron prunings,10.1109/mwscas.1994.519297,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2144610380,Pruning neural networks during training by backpropagation,10.1109/tencon.1994.369200,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9936,0.0063999999999999
-W2150423317,Network expansion and network compression-further discussion on structure variation methods,10.1109/icnn.1995.488262,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2156150815,Optimal Brain Surgeon and general network pruning,10.1109/icnn.1993.298572,2002-12-30,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9973,0.0027
-W2158509607,Vectorized backpropagation and automatic pruning for MLP network optimization,10.1109/icnn.1993.298766,2002-12-30,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9991,0.0009
-W2158717957,Neural Network Pruning with Tukey-Kramer Multiple Comparison Procedure,10.1162/089976602753633420,2002-05-01,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9994,0.0006
-W2160186848,Neuron and dendrite pruning by synaptic weight shifting in polynomial time,10.1109/icnn.1996.549003,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9992,0.0008
-W2163388317,Fast unit selection algorithm for neural network design,10.1109/icpr.2000.906239,2002-11-11,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2165771792,Analyzing the structure of a neural network using principal component analysis,10.1109/icnn.1997.611674,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9987,0.0012999999999999
-W2169070472,Pruning via number of links and neuron activities,10.1109/iscas.1993.394251,2002-12-30,2002,Tlate,2002,1991.0,2002.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2129664936,Perturbation method for deleting redundant inputs of perceptron networks,10.1016/s0925-2312(96)00031-8,1997-02-01,1997,TODlate,1997,1991.0,2003.0,6.0,268.0,1939.0,0.9994,0.0006
-W1540270337,Reconsideration to pruning and regularization for complexity optimization in neural networks,10.1109/iconip.2002.1198955,2003-08-27,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W1650039045,Variance analysis of sensitivity information for pruning multilayer feedforward neural networks,10.1109/ijcnn.1999.832657,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1772605559,Constructive and pruning methods for neural network design,10.1109/sbrn.2002.1181434,2003-06-26,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1924890443,Using feature trimming to improve the performance of Dystal,10.1109/kes.1999.820210,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9979,0.0020999999999999
-W1936332779,Statistical method of pruning neural networks,10.1109/ijcnn.1999.832626,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2098380743,Pruning product unit neural networks,10.1109/ijcnn.2002.1005479,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2100877722,A comparison of weight elimination methods for reducing complexity in neural networks,10.1109/ijcnn.1992.227072,2003-01-02,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9993,0.0007
-W2102025468,Architecture selection for neural networks,10.1109/ijcnn.2002.1007650,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2123567689,Optimal pruning of feedforward neural networks based upon the Schmidt procedure,10.1109/acssc.2002.1196939,2003-12-22,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2130181675,Hidden neuron pruning for multilayer perceptrons using a sensitivity measure,10.1109/icmlc.2002.1175337,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,268.0,1939.0,1.0,0.0
-W1567118732,A modified version of a formal pruning algorithm based on local relative variance analysis,10.1109/isccsp.2004.1296579,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1574372718,A new feedforward neural network pruning algorithm: SSM-iterative pruning (SSMIP),10.1109/icsmc.2002.1173310,2004-04-23,2004,Tlate,2004,1991.0,2004.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1777388371,Finding optimal neural network basis function subsets using the Schmidt procedure,10.1109/ijcnn.2003.1223387,2004-03-01,2004,Tlate,2004,1991.0,2004.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1945251116,Backward Elimination Methods for Associative Memory Network Pruning,10.3233/his-2004-11-211,2004-09-13,2004,Tlate,2004,1991.0,2004.0,0.0,268.0,1939.0,0.9993,0.0007
-W2022449488,Analysis and pruning of nonlinear auto-association networks,10.1049/ip-vis:20040293,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1487807918,Model Selection and Weight Sharing of Multi-layer Perceptrons,10.1007/11554028_100,2005-01-01,2005,Tlate,2005,1991.0,2005.0,0.0,268.0,1939.0,0.9854,0.0145999999999999
-W2100347880,Algorithm for pruning hidden units in multilayered neural network for binary pattern classification problem,10.1109/ijcnn.1993.713923,2005-08-24,2005,Tlate,2005,1991.0,2005.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2106351843,An empirical comparison of node pruning methods for layered feedforward neural networks,10.1109/ijcnn.1993.713922,2005-08-24,2005,Tlate,2005,1991.0,2005.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2113924667,A study of removing hidden neurons in cascade-correlation neural networks,10.1109/ijcnn.2004.1380073,2005-04-05,2005,Tlate,2005,1991.0,2005.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2170775063,Penalty OBS scheme for feedforward neural network,10.1109/ictai.2005.93,2005-01-01,2005,Tlate,2005,1991.0,2005.0,0.0,268.0,1939.0,0.9995,0.0004999999999999
-W1506377770,Determining the Orders of Feature and Hidden Unit Prunings of Artificial Neural Networks,10.1109/icics.2005.1689066,2006-09-22,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9991,0.0009
-W1533026269,Effective neural network pruning using cross-validation,10.1109/ijcnn.2005.1555984,2006-01-05,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1569828324,On H ∞ Filtering in Feedforward Neural Networks Training and Pruning,10.1007/11759966_77,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W1572086192,A Node Pruning Algorithm Based on Optimal Brain Surgeon for Feedforward Neural Networks,10.1007/11759966_78,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.999,0.001
-W1981984665,Hidden neuron pruning of multilayer perceptrons using a quantified sensitivity measure,10.1016/j.neucom.2005.04.010,2006-03-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W1982780928,Statistical Evaluation of Pruning Methods Applied in Hidden Neurons of the MLP Neural Network,10.1109/tla.2006.4472121,2006-06-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2085948951,Determine the Irrelevance of Hidden Unit from the Validation Set,10.1109/iscit.2006.339852,2006-10-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9995,0.0004999999999999
-W2115731106,MW-OBS: An improved pruning method for topology design of neural networks,10.1016/s1007-0214(06)70194-8,2006-06-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2142105298,A Node Pruning Algorithm Based on a Fourier Amplitude Sensitivity Test Method,10.1109/tnn.2006.871707,2006-03-01,2006,Tlate,2006,1991.0,2006.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W1780997495,An Efficient Method for Pruning the Multilayer Perceptron Based on the Correlation of Errors,10.1007/978-3-540-74690-4_23,2007-01-01,2007,Tlate,2007,1991.0,2007.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2098515892,Pruning the Multilayer Perceptron through the Correlation of Backpropagated Errors,10.1109/isda.2007.156,2007-10-01,2007,Tlate,2007,1991.0,2007.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2170548306,Designing ANN using sensitivity &amp;#x00026; hypothesis correlation testing,10.1109/iccitechn.2007.4579422,2007-12-01,2007,Tlate,2007,1991.0,2007.0,0.0,268.0,1939.0,0.9924,0.0076
-W4237336173,Pruning the Multilayer Perceptron through the Correlation of Backpropagated Errors,10.1109/isda.2007.4389587,2007-10-01,2007,Tlate,2007,1991.0,2007.0,0.0,268.0,1939.0,0.9634,0.0365999999999999
-W1968817565,An integrated growing-pruning method for feedforward network training,10.1016/j.neucom.2007.08.026,2008-08-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9981,0.0019
-W2005759508,SPARTAN SIMPLICITY: A PRUNING ALGORITHM FOR NEURAL NETS,10.1142/s0218126608004514,2008-08-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2038470374,Fast unit pruning algorithm for feedforward neural network design,10.1016/j.amc.2008.05.049,2008-11-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2068837659,PRUNING ARTIFICIAL NEURAL NETWORKS USING NEURAL COMPLEXITY MEASURES,10.1142/s012906570800166x,2008-10-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9916,0.0083999999999999
-W2082130524,Automatic generation of the optimum threshold for parameter weighted pruning in multiple heterogeneous output neural networks,10.1016/j.neucom.2007.08.028,2008-10-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2108834457,A pruning method for multiple heterogeneous output neural networks,10.1109/is.2008.4670442,2008-09-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2125424118,Training Feedforward Neural Networks by Pruning Algorithm Based on Grey Incidence Analysis,10.1109/iita.2008.125,2008-12-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9919,0.0080999999999999
-W2144629150,A new pruning algorithm for neural network dimension analysis,10.1109/ijcnn.2008.4634268,2008-06-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2154909848,Neural network dimension selection for dynamical system identification,10.1109/cca.2008.4629704,2008-01-01,2008,Tlate,2008,1991.0,2008.0,0.0,268.0,1939.0,0.9994,0.0006
-W2089093251,A node pruning algorithm for feedforward neural network based on neural complexity,10.1109/icicip.2010.5564272,2010-08-01,2010,Tlate,2010,1991.0,2010.0,0.0,268.0,1939.0,0.9996,0.0003999999999999
-W2090300169,A fast pruning algorithm for an Efficient Adaptive Fuzzy Neural Network,10.1109/icca.2010.5524417,2010-06-01,2010,Tlate,2010,1991.0,2010.0,0.0,268.0,1939.0,0.9994,0.0006
-W2092899600,A fast OBS pruning algorithm based on pseudo-entropy of weights,10.1109/icacc.2010.5486816,2010-01-01,2010,Tlate,2010,1991.0,2010.0,0.0,268.0,1939.0,0.997,0.003
-W2104968203,A complexity based Silent Pruning Algorithm,10.1109/ijcnn.2010.5596290,2010-07-01,2010,Tlate,2010,1991.0,2010.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2038322766,A new pruning algorithm for Feedforward Neural Networks,10.1109/iwaci.2011.6160018,2011-10-01,2011,Tlate,2011,1991.0,2011.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2049756239,A new sensitivity-based pruning technique for feed-forward neural networks that improves generalization,10.1109/ijcnn.2011.6033493,2011-07-01,2011,Tlate,2011,1991.0,2011.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2103716524,Hidden Node Pruning of Multilayer Perceptrons Based on Redundancy Reduction,10.1007/978-3-642-24082-9_30,2011-01-01,2011,Tlate,2011,1991.0,2011.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2128622813,A LEMPEL-ZIV COMPLEXITY-BASED NEURAL NETWORK PRUNING ALGORITHM,10.1142/s0129065711002936,2011-10-01,2011,Tlate,2011,1991.0,2011.0,0.0,268.0,1939.0,0.9996,0.0003999999999999
-W2149914659,Pruning with replacement and automatic distance metric detection in limited general regression neural networks,10.1109/ijcnn.2011.6033317,2011-07-01,2011,Tlate,2011,1991.0,2011.0,0.0,268.0,1939.0,0.9996,0.0003999999999999
-W2150503081,A Clustering Method for Pruning Fully Connected Neural Network,10.4028/www.scientific.net/amr.204-210.600,2011-02-01,2011,Tlate,2011,1991.0,2011.0,0.0,268.0,1939.0,0.9984,0.0016
-W1463826794,Generalization Capability of Artificial Neural Network Incorporated with Pruning Method,10.1007/978-3-642-29280-4_19,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,268.0,1939.0,0.9969,0.0030999999999999
-W1506622943,Statistically Based Weight Pruning in Feed-Forward Neural Networks,10.2139/ssrn.2019120,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W190561668,Direct Zero-Norm Minimization for Neural Network Pruning and Training,10.1007/978-3-642-32909-8_30,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2314845867,Multilayer Feed-Forward Neural Network Integrated with Dynamic Learning Algorithm by Pruning of Nodes and Connections,10.5120/7159-8191,2012-06-30,2012,Tlate,2012,1991.0,2012.0,0.0,268.0,1939.0,0.9953,0.0047
-W1979307328,An Improved Pruning Algorithm for Fuzzy Neural Network,10.4028/www.scientific.net/amm.411-414.2031,2013-09-01,2013,Tlate,2013,1991.0,2013.0,0.0,268.0,1939.0,0.9994,0.0006
-W2041231322,Optimization of multi-layer artificial neural networks using delta values of hidden layers,10.1109/ccmb.2013.6609169,2013-04-01,2013,Tlate,2013,1991.0,2013.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2059174629,Pruning algorithms of neural networks — a comparative study,10.2478/s13537-013-0109-x,2013-01-01,2013,Tlate,2013,1991.0,2013.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2087556306,Minimizing validation error with respect to network size and number of training epochs,10.1109/ijcnn.2013.6706919,2013-08-01,2013,Tlate,2013,1991.0,2013.0,0.0,268.0,1939.0,0.9989,0.0010999999999999
-W2105435887,Pruning approaches for selection of neural networks structure,10.1109/ssd.2013.6564137,2013-03-01,2013,Tlate,2013,1991.0,2013.0,0.0,268.0,1939.0,0.9992,0.0008
-W2012778636,Pruning methods to MLP neural networks considering proportional apparent error rate for classification problems with unbalanced data,10.1016/j.measurement.2014.06.018,2014-10-01,2014,Tlate,2014,1991.0,2014.0,0.0,268.0,1939.0,0.9991,0.0009
-W2047309428,A New Multilayer Perceptron Pruning Algorithm for Classification and Regression Applications,10.1007/s11063-014-9366-5,2014-06-22,2014,Tlate,2014,1991.0,2014.0,0.0,268.0,1939.0,1.0,0.0
-W2067334913,A neural network algorithm for fast pruning based on remarkable analysis,10.1109/ccdc.2014.6852141,2014-05-01,2014,Tlate,2014,1991.0,2014.0,0.0,268.0,1939.0,0.9215,0.0785
-W2187121994,Towards a Theoretical Basis For Modelling of Hidden Layer Architecture In Artificial Neural Networks,10.15224/978-1-63248-029-3-73,2014-10-26,2014,Tlate,2014,1991.0,2014.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2202836497,A Decorrelation Approach for Pruning of Multilayer Perceptron Networks,10.1007/978-3-319-11656-3_2,2014-01-01,2014,Tlate,2014,1991.0,2014.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2280753833,"Artificial Neural Network Generalization and Simplification via Pruning/ Mākslīgo neironu tīklu vispārināšana un vienkāršošana, izmantojot samazināšanu/ Обобщение и упрощение искусственных нейронных сетей через урезание",10.1515/itms-2014-0020,2014-01-01,2014,Tlate,2014,1991.0,2014.0,0.0,268.0,1939.0,0.9995,0.0004999999999999
-W2130222612,DI-ANN Clustering Algorithm for Pruning in MLP Neural Network,10.17485/ijst/2015/v8i16/62540,2015-08-03,2015,Tlate,2015,1991.0,2015.0,0.0,268.0,1939.0,0.998,0.002
-W2250853501,A Pruning Method Based on Weight Variation Information for Feedforward Neural Networks,10.1016/j.ifacol.2015.11.040,2015-01-01,2015,Tlate,2015,1991.0,2015.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2264651927,Neurons vs Weights Pruning in Artificial Neural Networks,10.17770/etr2015vol3.166,2015-06-16,2015,Tlate,2015,1991.0,2015.0,0.0,268.0,1939.0,0.9996,0.0003999999999999
-W2507911172,Structural design of shallow neural networks on the basis of minimal complexity principle,10.1109/med.2016.7535872,2016-06-01,2016,Tlate,2016,1991.0,2016.0,0.0,268.0,1939.0,0.999,0.001
-W2515339101,A Pruning Algorithm Based on Relevancy Index of Hidden Neurons Outputs,10.5281/zenodo.60982,2016-08-26,2016,Tlate,2016,1991.0,2016.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W4242056275,A Pruning Algorithm Based on Relevancy Index of Hidden Neurons Outputs,10.48084/etasr.704,2016-08-26,2016,Tlate,2016,1991.0,2016.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W2745652652,Orthogonal Matching Pursuit for Multilayer Perceptions Neural Networks Model Reduction,10.1007/978-981-10-6373-2_6,2017-01-01,2017,Tlate,2017,1991.0,2017.0,0.0,268.0,1939.0,0.9966,0.0033999999999999
-W2759537427,Research on Trim of Multilayer Feedforward Small World Network Based on E-Exponential Information Entropy,10.1109/ihmsc.2017.150,2017-08-01,2017,Tlate,2017,1991.0,2017.0,0.0,268.0,1939.0,0.9758,0.0242
-W2767240263,DANNP: an efficient artificial neural network pruning tool,10.7717/peerj-cs.137,2017-11-06,2017,Tlate,2017,1991.0,2017.0,0.0,268.0,1939.0,0.9987,0.0012999999999999
-W2789682198,Pruning of recurrent neural models: an optimal brain damage approach,10.1007/s11071-018-4089-1,2018-01-31,2018,Tlate,2018,1991.0,2018.0,0.0,268.0,1939.0,0.9994,0.0006
-W2798745553,Structure optimization of artificial neural networks using pruning methods,10.1109/cyberi.2018.8337554,2018-01-01,2018,Tlate,2018,1991.0,2018.0,0.0,268.0,1939.0,0.9981,0.0019
-W2892997729,Simplified Neural Network Based on Auxiliary Layer and Adaptive Pruning Rate,10.1109/icee.2018.8472540,2018-05-01,2018,Tlate,2018,1991.0,2018.0,0.0,268.0,1939.0,0.9977,0.0022999999999999
-W2912340916,Structure Optimization of Neural Networks with L&lt;inf&gt;1&lt;/inf&gt; Regularization on Gates,10.1109/ssci.2018.8628632,2018-11-01,2018,Tlate,2018,1991.0,2018.0,0.0,268.0,1939.0,0.9999,9.9999999999989e-05
-W2956624568,Two-Stage Backward Elimination Method for Neural Networks Model Reduction,10.1088/1742-6596/1267/1/012087,2019-07-01,2019,Tlate,2019,1991.0,2019.0,0.0,268.0,1939.0,0.9997,0.0002999999999999
-W2968932587,Neural network pruning based on input importance,10.3233/jifs-182544,2019-09-09,2019,Tlate,2019,1991.0,2019.0,0.0,268.0,1939.0,0.9996,0.0003999999999999
-W2607376987,Convergence Rate in a Destructive Neural Network With /Without Thresholds in The Output Layer,10.21608/ijie.2016.3683,2016-12-01,2016,TODlate,2016,1991.0,2020.0,4.0,268.0,1939.0,0.9998,0.0001999999999999
-W2990761096,Learning Optimized Structure of Neural Networks by Hidden Node Pruning With $L_{1}$ Regularization,10.1109/tcyb.2019.2950105,2020-03-01,2020,Tlate,2020,1991.0,2020.0,0.0,268.0,1939.0,0.9995,0.0004999999999999
-W3036339515,Interval Adjoint Significance Analysis for Neural Networks,10.1007/978-3-030-50420-5_27,2020-01-01,2020,Tlate,2020,1991.0,2020.0,0.0,268.0,1939.0,0.9998,0.0001999999999999
-W3049395844,Influence of Pruning Neural Network on Sensitivity Map,10.5687/iscie.33.156,2020-05-15,2020,Tlate,2020,1991.0,2020.0,0.0,268.0,1939.0,0.9974,0.0026
-W4206024927,Determine the Architecture of ANNs by Using the Peak Search Algorithm and Delta Values,10.1109/slaai-icai54477.2021.9664680,2021-12-06,2021,Tlate,2021,2008.0,2021.0,0.0,1939.0,1939.0,0.9998,0.0001999999999999
-W4226225385,Mixing Stochastic Exploration and Propagation for Pruning Neural Networks.,10.1201/9780429332111-93,2022-03-29,2022,Tlate,2022,2008.0,2022.0,0.0,1939.0,1939.0,0.9955,0.0044999999999999
-W4226311581,Spectrum Analysis for Fully Connected Neural Networks,10.1109/tnnls.2022.3164875,2023-12-01,2023,Tlate,2023,2008.0,2023.0,0.0,1939.0,1939.0,0.9996,0.0003999999999999
-W4321500984,Growing neural networks using orthogonal initialization,10.1117/12.2667654,2023-02-22,2023,Tlate,2023,2008.0,2023.0,0.0,1939.0,1939.0,0.9812,0.0188
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2097533491,A simple procedure for pruning back-propagation trained neural networks,10.1109/72.80236,1990-06-01,1990,TOAlate,1990,1991.0,1992.0,2.0,311.0,314.0
+W1969849934,&lt;title&gt;Net pruning of multilayer perceptron using sequential classification technique&lt;/title&gt;,10.1117/12.140077,1992-07-01,1992,Tlate,1992,1991.0,1992.0,0.0,311.0,314.0
+W2144348022,A NODE PRUNING ALGORITHM FOR BACKPROPAGATION NETWORKS,10.1142/s0129065792000231,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,311.0,314.0
+W6661183,Matching the topology of a neural net to a particualr problem: Preliminary results using correlation analysis as a pruning tool,10.1016/b978-0-444-89488-5.50028-2,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,311.0,314.0
+W1561165259,A method of pruning layered feed-forward neural networks,10.1007/3-540-56798-4_160,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,311.0,314.0
+W1966261315,NEURAL NET PRUNING BASED ON FUNCTIONAL BEHAVIOR OF NEURONS,10.1142/s0129065793000134,1993-06-01,1993,Tlate,1993,1991.0,1993.0,0.0,311.0,314.0
+W1974941073,A QUANTITATIVE STUDY OF PRUNING BY OPTIMAL BRAIN DAMAGE,10.1142/s0129065793000146,1993-06-01,1993,Tlate,1993,1991.0,1993.0,0.0,311.0,314.0
+W2118900235,Pruning Divide &amp; Conquer networks,10.1088/0954-898x_4_4_005,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,311.0,314.0
+W2145085734,Pruning algorithms-a survey,10.1109/72.248452,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,311.0,314.0
+W4241980756,Pruning Divide & Conquer networks,10.1088/0954-898x/4/4/005,1993-11-01,1993,Tlate,1993,1991.0,1993.0,0.0,311.0,314.0
+W2011488841,Two original weight pruning methods based on statistical tests and rounding techniques,10.1049/ip-vis:19941328,1994-01-01,1994,Tlate,1994,1991.0,1994.0,0.0,311.0,314.0
+W1534784190,Analysis of pruning in backpropagation networks for artificial and real world mapping problems,10.1007/3-540-59497-3_181,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,311.0,314.0
+W2039539392,A structure designing method for feedforward and recurrent neural networks based on a net significance measure,10.1049/cp:19950582,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,311.0,314.0
+W2510645236,A Size Reduction Method of A Hierarchical Neural Network Using A Principal Component Analysis,10.1541/ieejeiss1987.115.9_1059,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,311.0,314.0
+W2017137937,&lt;title&gt;Collapsing multiple hidden layers in feedforward neural networks to a single hidden layer&lt;/title&gt;,10.1117/12.235964,1996-03-22,1996,Tlate,1996,1991.0,1996.0,0.0,311.0,314.0
+W2317667702,Hybrid Structural Learning Algorithm for Multi-Layered Neural Networks,10.9746/sicetr1965.32.768,1996-01-01,1996,Tlate,1996,1991.0,1996.0,0.0,311.0,314.0
+W1575296197,On simultaneous weight and architecture learning,10.1007/bfb0032509,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W1602083491,Correlated activity pruning (CAPing),10.1007/3-540-62868-1_176,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W2041970025,Connection pruning with static and adaptive pruning schedules,10.1016/s0925-2312(96)00054-9,1997-07-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W2064732531,Convergence Suppression and Divergence Facilitation: Minimum and Joint Use of Hidden Units by Multiple Outputs,10.1016/s0893-6080(96)00055-x,1997-03-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W2111719156,A Penalty-Function Approach for Pruning Feedforward Neural Networks,10.1162/neco.1997.9.1.185,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W2126333738,An iterative pruning algorithm for feedforward neural networks,10.1109/72.572092,1997-05-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W2335568973,Hidden-Layer Size Reducing for Multilayer Neural Networks Using the Orthogonal Least-Squares Method,10.9746/sicetr1965.33.216,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W26795120,Hypothesising Neural Nets,10.1007/978-1-4471-0949-5_5,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,311.0,314.0
+W209376195,Comparison of Pruning Algorithms in Neural Networks,10.1007/978-4-431-65950-1_36,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,311.0,314.0
+W2494015166,Architecture Optimization in Feedforward Connectionist Models,10.1007/978-1-4471-1599-1_137,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,311.0,314.0
+W1519782004,Optimal Hidden Structure for Feedforward Neural Networks,10.1007/3-540-48774-3_76,1999-01-01,1999,Tlate,1999,1991.0,1999.0,0.0,311.0,314.0
+W2149494476,A formal selection and pruning algorithm for feedforward artificial neural network optimization,10.1109/72.774273,1999-07-01,1999,Tlate,1999,1991.0,1999.0,0.0,311.0,314.0
+W2168273416,Discriminant Component Pruning: Regularization and Interpretation of Multilayered Backpropagation Networks,10.1162/089976699300016665,1999-04-01,1999,Tlate,1999,1991.0,1999.0,0.0,311.0,314.0
+W2168338691,Pruning Using Parameter and Neuronal Metrics,10.1162/089976699300016548,1999-05-01,1999,Tlate,1999,1991.0,1999.0,0.0,311.0,314.0
+W1493706908,Pruned Neural Networks for Regression,10.1007/3-540-44533-1_51,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,311.0,314.0
+W2018483697,Pruning neural networks by minimization of the estimated variance,10.1051/ejess:2000104,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,311.0,314.0
+W2084732752,Pruning of basis functions in nonlinear approximators,10.1016/s0925-2312(00)00311-8,2000-09-01,2000,Tlate,2000,1991.0,2000.0,0.0,311.0,314.0
+W2108741389,A new method to prune the neural network,10.1109/ijcnn.2000.859436,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,311.0,314.0
+W2126794216,Neural network pruning for function approximation,10.1109/ijcnn.2000.859435,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,311.0,314.0
+W2146498014,Feedforward neural network design with tridiagonal symmetry constraints,10.1109/78.839989,2000-05-01,2000,Tlate,2000,1991.0,2000.0,0.0,311.0,314.0
+W2106721790,A new pruning heuristic based on variance analysis of sensitivity information,10.1109/72.963775,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,311.0,314.0
+W2159315530,The Bottom-Up Freezing: An Approach to Neural Engineering,10.1007/3-540-45153-6_31,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,311.0,314.0
+W1494280801,Investigating Neural Network Efficiency and Structure by Weight Investigation,10.1007/978-94-010-0324-7_4,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1531870769,Convergence suppression and divergence facilitation: new approach to prune hidden layer and weights of feedforward neural networks,10.1109/iscas.1995.521466,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1540849649,Dynamically pruning output weights in an expanding multilayer perceptron neural network,10.1109/icdsp.1997.628530,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1588766645,A pruning algorithm of neural networks using impact factor regularization,10.1109/iconip.2002.1201967,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1600107960,A new Neural Network pruning method based on the singular value decomposition and the weight initialisation,10.5281/zenodo.38073,2002-09-03,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1765740739,Hidden-layer size reducing for multilayer neural networks using the orthogonal least-squares method,10.1109/sice.1997.624936,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1785089475,Designing neural networks based on structure decomposition,10.1109/wcica.2000.863344,2002-11-07,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1860825013,MOBD: a neural network algorithm with symmetry constraints,10.1109/icsigp.1996.571125,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1874645966,Simple unit-pruning with gain-changing training,10.1109/nnsp.2001.943120,2002-11-13,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2096027952,A structural learning algorithm for multi-layered neural networks,10.1109/icnn.1997.616184,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2102109602,Measurement criteria for neural network pruning,10.1109/tencon.1996.608715,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2118224069,Structure optimization strategy of neural networks - research on the pruning algorithm,10.1109/wcica.2000.863357,2002-11-07,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2120640604,A sensitivity analysis algorithm for pruning feedforward neural networks,10.1109/icnn.1996.549081,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2135931437,A learning method of multilayer neural networks for pruning hidden units,10.1109/sice.1995.526961,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2137948004,Dynamic pruning algorithms for improving generalisation of neural networks,10.1109/icics.1997.652063,2002-11-23,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2142685253,Applied self-recovery technique to link and neuron prunings,10.1109/mwscas.1994.519297,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2144610380,Pruning neural networks during training by backpropagation,10.1109/tencon.1994.369200,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2150423317,Network expansion and network compression-further discussion on structure variation methods,10.1109/icnn.1995.488262,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2156150815,Optimal Brain Surgeon and general network pruning,10.1109/icnn.1993.298572,2002-12-30,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2158509607,Vectorized backpropagation and automatic pruning for MLP network optimization,10.1109/icnn.1993.298766,2002-12-30,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2158717957,Neural Network Pruning with Tukey-Kramer Multiple Comparison Procedure,10.1162/089976602753633420,2002-05-01,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2160186848,Neuron and dendrite pruning by synaptic weight shifting in polynomial time,10.1109/icnn.1996.549003,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2163388317,Fast unit selection algorithm for neural network design,10.1109/icpr.2000.906239,2002-11-11,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2165771792,Analyzing the structure of a neural network using principal component analysis,10.1109/icnn.1997.611674,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2169070472,Pruning via number of links and neuron activities,10.1109/iscas.1993.394251,2002-12-30,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W2538749167,A heuristic approach to structural and parametric change in artificial neural networks,10.1109/eurmic.1997.617373,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,311.0,314.0
+W1540270337,Reconsideration to pruning and regularization for complexity optimization in neural networks,10.1109/iconip.2002.1198955,2003-08-27,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W1650039045,Variance analysis of sensitivity information for pruning multilayer feedforward neural networks,10.1109/ijcnn.1999.832657,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W1772605559,Constructive and pruning methods for neural network design,10.1109/sbrn.2002.1181434,2003-06-26,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W1924890443,Using feature trimming to improve the performance of Dystal,10.1109/kes.1999.820210,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W1936332779,Statistical method of pruning neural networks,10.1109/ijcnn.1999.832626,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2098380743,Pruning product unit neural networks,10.1109/ijcnn.2002.1005479,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2100877722,A comparison of weight elimination methods for reducing complexity in neural networks,10.1109/ijcnn.1992.227072,2003-01-02,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2102025468,Architecture selection for neural networks,10.1109/ijcnn.2002.1007650,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2123567689,Optimal pruning of feedforward neural networks based upon the Schmidt procedure,10.1109/acssc.2002.1196939,2003-12-22,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2125106593,Neural network pruning using MV regularizer,10.1109/ijcnn.2002.1005621,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2130181675,Hidden neuron pruning for multilayer perceptrons using a sensitivity measure,10.1109/icmlc.2002.1175337,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W2138741120,A convenient method to prune multilayer neural networks via transform domain backpropagation algorithm,10.1109/ijcnn.1992.227051,2003-01-02,2003,Tlate,2003,1991.0,2003.0,0.0,311.0,314.0
+W1567118732,A modified version of a formal pruning algorithm based on local relative variance analysis,10.1109/isccsp.2004.1296579,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,311.0,314.0
+W1574372718,A new feedforward neural network pruning algorithm: SSM-iterative pruning (SSMIP),10.1109/icsmc.2002.1173310,2004-04-23,2004,Tlate,2004,1991.0,2004.0,0.0,311.0,314.0
+W1777388371,Finding optimal neural network basis function subsets using the Schmidt procedure,10.1109/ijcnn.2003.1223387,2004-03-01,2004,Tlate,2004,1991.0,2004.0,0.0,311.0,314.0
+W1487807918,Model Selection and Weight Sharing of Multi-layer Perceptrons,10.1007/11554028_100,2005-01-01,2005,Tlate,2005,1991.0,2005.0,0.0,311.0,314.0
+W2100347880,Algorithm for pruning hidden units in multilayered neural network for binary pattern classification problem,10.1109/ijcnn.1993.713923,2005-08-24,2005,Tlate,2005,1991.0,2005.0,0.0,311.0,314.0
+W2106351843,An empirical comparison of node pruning methods for layered feedforward neural networks,10.1109/ijcnn.1993.713922,2005-08-24,2005,Tlate,2005,1991.0,2005.0,0.0,311.0,314.0
+W2170775063,Penalty OBS scheme for feedforward neural network,10.1109/ictai.2005.93,2005-01-01,2005,Tlate,2005,1991.0,2005.0,0.0,311.0,314.0
+W1506377770,Determining the Orders of Feature and Hidden Unit Prunings of Artificial Neural Networks,10.1109/icics.2005.1689066,2006-09-22,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1514450157,Finding a succinct multi-layer perceptron having shared weights,10.1109/ijcnn.2005.1556082,2006-01-05,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1533026269,Effective neural network pruning using cross-validation,10.1109/ijcnn.2005.1555984,2006-01-05,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1569828324,On H ∞ Filtering in Feedforward Neural Networks Training and Pruning,10.1007/11759966_77,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1572086192,A Node Pruning Algorithm Based on Optimal Brain Surgeon for Feedforward Neural Networks,10.1007/11759966_78,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1981984665,Hidden neuron pruning of multilayer perceptrons using a quantified sensitivity measure,10.1016/j.neucom.2005.04.010,2006-03-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1982780928,Statistical Evaluation of Pruning Methods Applied in Hidden Neurons of the MLP Neural Network,10.1109/tla.2006.4472121,2006-06-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W2085948951,Determine the Irrelevance of Hidden Unit from the Validation Set,10.1109/iscit.2006.339852,2006-10-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W2115731106,MW-OBS: An improved pruning method for topology design of neural networks,10.1016/s1007-0214(06)70194-8,2006-06-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W2142105298,A Node Pruning Algorithm Based on a Fourier Amplitude Sensitivity Test Method,10.1109/tnn.2006.871707,2006-03-01,2006,Tlate,2006,1991.0,2006.0,0.0,311.0,314.0
+W1780997495,An Efficient Method for Pruning the Multilayer Perceptron Based on the Correlation of Errors,10.1007/978-3-540-74690-4_23,2007-01-01,2007,Tlate,2007,1991.0,2007.0,0.0,311.0,314.0
+W2098515892,Pruning the Multilayer Perceptron through the Correlation of Backpropagated Errors,10.1109/isda.2007.156,2007-10-01,2007,Tlate,2007,1991.0,2007.0,0.0,311.0,314.0
+W2146417007,H∞ Filtering in Neural Network Training and Pruning with Application to System Identification,10.1061/(asce)0887-3801(2007)21:1(47),2007-01-01,2007,Tlate,2007,1991.0,2007.0,0.0,311.0,314.0
+W2170548306,Designing ANN using sensitivity &amp;#x00026; hypothesis correlation testing,10.1109/iccitechn.2007.4579422,2007-12-01,2007,Tlate,2007,1991.0,2007.0,0.0,311.0,314.0
+W4237336173,Pruning the Multilayer Perceptron through the Correlation of Backpropagated Errors,10.1109/isda.2007.4389587,2007-10-01,2007,Tlate,2007,1991.0,2007.0,0.0,311.0,314.0
+W1968817565,An integrated growing-pruning method for feedforward network training,10.1016/j.neucom.2007.08.026,2008-08-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2005759508,SPARTAN SIMPLICITY: A PRUNING ALGORITHM FOR NEURAL NETS,10.1142/s0218126608004514,2008-08-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2038470374,Fast unit pruning algorithm for feedforward neural network design,10.1016/j.amc.2008.05.049,2008-11-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2068837659,PRUNING ARTIFICIAL NEURAL NETWORKS USING NEURAL COMPLEXITY MEASURES,10.1142/s012906570800166x,2008-10-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2082130524,Automatic generation of the optimum threshold for parameter weighted pruning in multiple heterogeneous output neural networks,10.1016/j.neucom.2007.08.028,2008-10-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2108834457,A pruning method for multiple heterogeneous output neural networks,10.1109/is.2008.4670442,2008-09-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2125424118,Training Feedforward Neural Networks by Pruning Algorithm Based on Grey Incidence Analysis,10.1109/iita.2008.125,2008-12-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2144629150,A new pruning algorithm for neural network dimension analysis,10.1109/ijcnn.2008.4634268,2008-06-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2154909848,Neural network dimension selection for dynamical system identification,10.1109/cca.2008.4629704,2008-01-01,2008,Tlate,2008,1991.0,2008.0,0.0,311.0,314.0
+W2113924667,A study of removing hidden neurons in cascade-correlation neural networks,10.1109/ijcnn.2004.1380073,2005-04-05,2005,TODlate,2005,1994.0,2009.0,4.0,507.0,314.0
+W2112346151,Two-Phase Construction of Multilayer Perceptrons Using Information Theory,10.1109/tnn.2008.2005604,2009-04-01,2009,Tlate,2009,1991.0,2009.0,0.0,311.0,314.0
+W2089093251,A node pruning algorithm for feedforward neural network based on neural complexity,10.1109/icicip.2010.5564272,2010-08-01,2010,Tlate,2010,1991.0,2010.0,0.0,311.0,314.0
+W2090300169,A fast pruning algorithm for an Efficient Adaptive Fuzzy Neural Network,10.1109/icca.2010.5524417,2010-06-01,2010,Tlate,2010,1991.0,2010.0,0.0,311.0,314.0
+W2092899600,A fast OBS pruning algorithm based on pseudo-entropy of weights,10.1109/icacc.2010.5486816,2010-01-01,2010,Tlate,2010,1991.0,2010.0,0.0,311.0,314.0
+W2104968203,A complexity based Silent Pruning Algorithm,10.1109/ijcnn.2010.5596290,2010-07-01,2010,Tlate,2010,1991.0,2010.0,0.0,311.0,314.0
+W2122650019,A Constraints-Embeded OBS Process and Conjugate Gradient Optimizing Algorithm,10.1109/icece.2010.14,2010-06-01,2010,Tlate,2010,1991.0,2010.0,0.0,311.0,314.0
+W2154443911,Research of New Learning Method of Feedforward Neural Network,10.1109/isip.2008.125,2008-05-01,2008,TODlate,2008,1991.0,2011.0,3.0,311.0,314.0
+W2038322766,A new pruning algorithm for Feedforward Neural Networks,10.1109/iwaci.2011.6160018,2011-10-01,2011,Tlate,2011,1991.0,2011.0,0.0,311.0,314.0
+W2049756239,A new sensitivity-based pruning technique for feed-forward neural networks that improves generalization,10.1109/ijcnn.2011.6033493,2011-07-01,2011,Tlate,2011,1991.0,2011.0,0.0,311.0,314.0
+W2103716524,Hidden Node Pruning of Multilayer Perceptrons Based on Redundancy Reduction,10.1007/978-3-642-24082-9_30,2011-01-01,2011,Tlate,2011,1991.0,2011.0,0.0,311.0,314.0
+W2128622813,A LEMPEL-ZIV COMPLEXITY-BASED NEURAL NETWORK PRUNING ALGORITHM,10.1142/s0129065711002936,2011-10-01,2011,Tlate,2011,1991.0,2011.0,0.0,311.0,314.0
+W2150503081,A Clustering Method for Pruning Fully Connected Neural Network,10.4028/www.scientific.net/amr.204-210.600,2011-02-01,2011,Tlate,2011,1991.0,2011.0,0.0,311.0,314.0
+W1506622943,Statistically Based Weight Pruning in Feed-Forward Neural Networks,10.2139/ssrn.2019120,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,311.0,314.0
+W190561668,Direct Zero-Norm Minimization for Neural Network Pruning and Training,10.1007/978-3-642-32909-8_30,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,311.0,314.0
+W2314845867,Multilayer Feed-Forward Neural Network Integrated with Dynamic Learning Algorithm by Pruning of Nodes and Connections,10.5120/7159-8191,2012-06-30,2012,Tlate,2012,1991.0,2012.0,0.0,311.0,314.0
+W1979307328,An Improved Pruning Algorithm for Fuzzy Neural Network,10.4028/www.scientific.net/amm.411-414.2031,2013-09-01,2013,Tlate,2013,1993.0,2013.0,0.0,430.0,314.0
+W2041231322,Optimization of multi-layer artificial neural networks using delta values of hidden layers,10.1109/ccmb.2013.6609169,2013-04-01,2013,Tlate,2013,1993.0,2013.0,0.0,430.0,314.0
+W2059174629,Pruning algorithms of neural networks — a comparative study,10.2478/s13537-013-0109-x,2013-01-01,2013,Tlate,2013,1993.0,2013.0,0.0,430.0,314.0
+W2087556306,Minimizing validation error with respect to network size and number of training epochs,10.1109/ijcnn.2013.6706919,2013-08-01,2013,Tlate,2013,1993.0,2013.0,0.0,430.0,314.0
+W2105435887,Pruning approaches for selection of neural networks structure,10.1109/ssd.2013.6564137,2013-03-01,2013,Tlate,2013,1993.0,2013.0,0.0,430.0,314.0
+W2012778636,Pruning methods to MLP neural networks considering proportional apparent error rate for classification problems with unbalanced data,10.1016/j.measurement.2014.06.018,2014-10-01,2014,Tlate,2014,1993.0,2014.0,0.0,430.0,314.0
+W2047309428,A New Multilayer Perceptron Pruning Algorithm for Classification and Regression Applications,10.1007/s11063-014-9366-5,2014-06-22,2014,Tlate,2014,1993.0,2014.0,0.0,430.0,314.0
+W2067334913,A neural network algorithm for fast pruning based on remarkable analysis,10.1109/ccdc.2014.6852141,2014-05-01,2014,Tlate,2014,1993.0,2014.0,0.0,430.0,314.0
+W2187121994,Towards a Theoretical Basis For Modelling of Hidden Layer Architecture In Artificial Neural Networks,10.15224/978-1-63248-029-3-73,2014-10-26,2014,Tlate,2014,1993.0,2014.0,0.0,430.0,314.0
+W2202836497,A Decorrelation Approach for Pruning of Multilayer Perceptron Networks,10.1007/978-3-319-11656-3_2,2014-01-01,2014,Tlate,2014,1993.0,2014.0,0.0,430.0,314.0
+W2280753833,"Artificial Neural Network Generalization and Simplification via Pruning/ Mākslīgo neironu tīklu vispārināšana un vienkāršošana, izmantojot samazināšanu/ Обобщение и упрощение искусственных нейронных сетей через урезание",10.1515/itms-2014-0020,2014-01-01,2014,Tlate,2014,1993.0,2014.0,0.0,430.0,314.0
+W2130222612,DI-ANN Clustering Algorithm for Pruning in MLP Neural Network,10.17485/ijst/2015/v8i16/62540,2015-08-03,2015,Tlate,2015,1993.0,2015.0,0.0,430.0,314.0
+W2250853501,A Pruning Method Based on Weight Variation Information for Feedforward Neural Networks,10.1016/j.ifacol.2015.11.040,2015-01-01,2015,Tlate,2015,1993.0,2015.0,0.0,430.0,314.0
+W2264651927,Neurons vs Weights Pruning in Artificial Neural Networks,10.17770/etr2015vol3.166,2015-06-16,2015,Tlate,2015,1993.0,2015.0,0.0,430.0,314.0
+W2507911172,Structural design of shallow neural networks on the basis of minimal complexity principle,10.1109/med.2016.7535872,2016-06-01,2016,Tlate,2016,1993.0,2016.0,0.0,430.0,314.0
+W2515339101,A Pruning Algorithm Based on Relevancy Index of Hidden Neurons Outputs,10.5281/zenodo.60982,2016-08-26,2016,Tlate,2016,1993.0,2016.0,0.0,430.0,314.0
+W4242056275,A Pruning Algorithm Based on Relevancy Index of Hidden Neurons Outputs,10.48084/etasr.704,2016-08-26,2016,Tlate,2016,1993.0,2016.0,0.0,430.0,314.0
+W2112794521,Comparative study on various pruning algorithms for RNN. I. Complexity analysis,10.1109/icmlc.2002.1175435,2003-06-26,2003,TODlate,2003,1993.0,2017.0,14.0,430.0,314.0
+W2745652652,Orthogonal Matching Pursuit for Multilayer Perceptions Neural Networks Model Reduction,10.1007/978-981-10-6373-2_6,2017-01-01,2017,Tlate,2017,1993.0,2017.0,0.0,430.0,314.0
+W2759537427,Research on Trim of Multilayer Feedforward Small World Network Based on E-Exponential Information Entropy,10.1109/ihmsc.2017.150,2017-08-01,2017,Tlate,2017,1993.0,2017.0,0.0,430.0,314.0
+W2767240263,DANNP: an efficient artificial neural network pruning tool,10.7717/peerj-cs.137,2017-11-06,2017,Tlate,2017,1993.0,2017.0,0.0,430.0,314.0
+W4393716144,Dannp: An Efficient Artificial Neural Network Pruning Tool,10.5281/zenodo.1001087,2017-06-21,2017,Tlate,2017,1993.0,2017.0,0.0,430.0,314.0
+W2789682198,Pruning of recurrent neural models: an optimal brain damage approach,10.1007/s11071-018-4089-1,2018-01-31,2018,Tlate,2018,1993.0,2018.0,0.0,430.0,314.0
+W2798745553,Structure optimization of artificial neural networks using pruning methods,10.1109/cyberi.2018.8337554,2018-01-01,2018,Tlate,2018,1993.0,2018.0,0.0,430.0,314.0
+W2892997729,Simplified Neural Network Based on Auxiliary Layer and Adaptive Pruning Rate,10.1109/icee.2018.8472540,2018-05-01,2018,Tlate,2018,1993.0,2018.0,0.0,430.0,314.0
+W2912340916,Structure Optimization of Neural Networks with L&lt;inf&gt;1&lt;/inf&gt; Regularization on Gates,10.1109/ssci.2018.8628632,2018-11-01,2018,Tlate,2018,1993.0,2018.0,0.0,430.0,314.0
+W2956624568,Two-Stage Backward Elimination Method for Neural Networks Model Reduction,10.1088/1742-6596/1267/1/012087,2019-07-01,2019,Tlate,2019,1993.0,2019.0,0.0,430.0,314.0
+W2968932587,Neural network pruning based on input importance,10.3233/jifs-182544,2019-09-09,2019,Tlate,2019,1993.0,2019.0,0.0,430.0,314.0
+W2990761096,Learning Optimized Structure of Neural Networks by Hidden Node Pruning With $L_{1}$ Regularization,10.1109/tcyb.2019.2950105,2020-03-01,2020,Tlate,2020,1993.0,2020.0,0.0,430.0,314.0
+W3036339515,Interval Adjoint Significance Analysis for Neural Networks,10.1007/978-3-030-50420-5_27,2020-01-01,2020,Tlate,2020,1993.0,2020.0,0.0,430.0,314.0
+W3049395844,Influence of Pruning Neural Network on Sensitivity Map,10.5687/iscie.33.156,2020-05-15,2020,Tlate,2020,1993.0,2020.0,0.0,430.0,314.0
+W3091747336,Artificial Neural Network Pruning to Extract Knowledge,10.1109/ijcnn48605.2020.9206861,2020-07-01,2020,Tlate,2020,1993.0,2020.0,0.0,430.0,314.0
+W4206024927,Determine the Architecture of ANNs by Using the Peak Search Algorithm and Delta Values,10.1109/slaai-icai54477.2021.9664680,2021-12-06,2021,Tlate,2021,1993.0,2021.0,0.0,430.0,314.0
+W4221055330,Determination of the influence of the choice of the pruning procedure parameters on the learning quality of a multilayer perceptron,10.15587/1729-4061.2022.253103,2022-02-28,2022,Tlate,2022,1993.0,2022.0,0.0,430.0,314.0
+W4226225385,Mixing Stochastic Exploration and Propagation for Pruning Neural Networks.,10.1201/9780429332111-93,2022-03-29,2022,Tlate,2022,1993.0,2022.0,0.0,430.0,314.0
+W4226311581,Spectrum Analysis for Fully Connected Neural Networks,10.1109/tnnls.2022.3164875,2023-12-01,2023,Tlate,2023,1993.0,2023.0,0.0,430.0,314.0
+W4321500984,Growing neural networks using orthogonal initialization,10.1117/12.2667654,2023-02-22,2023,Tlate,2023,1993.0,2023.0,0.0,430.0,314.0

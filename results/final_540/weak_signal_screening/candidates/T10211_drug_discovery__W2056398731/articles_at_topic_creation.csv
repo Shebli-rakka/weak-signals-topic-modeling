@@ -1,12 +1,6 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2131688772,My Adventures in Theoretical Chemistry,10.1146/annurev.pc.34.100183.000245,1983-10-01,1983,TOAfirst,1983,2007.0,2007.0,24.0,450.0,450.0,0.9621,0.0379
-W2155047849,Density Functional Theory,10.1146/annurev.pc.34.100183.003215,1983-10-01,1983,TOAfirst,1983,2007.0,2007.0,24.0,450.0,450.0,0.9973,0.0027
-W2056398731,Pattern recognition of the 1H NMR spectra of sugar alditols using a neural network,10.1016/0022-2364(89)90021-8,1989-08-01,1989,TOAfirst,1989,2007.0,2007.0,18.0,450.0,450.0,0.9749,0.0251
-W4249772186,Simulated Annealing In Crystallography,10.1146/annurev.physchem.42.1.197,1991-01-01,1991,TOAfirst,1991,2007.0,2007.0,16.0,450.0,,0.9322,0.0677999999999999
-W1974377885,Estimating correlation energy of diatomic molecules and atoms with neural networks,10.1002/(sici)1096-987x(199708)18:113.0.co;2-p,1997-08-01,1997,TOAfirst,1997,2007.0,2007.0,10.0,450.0,,0.9962,0.0038
-W2090924699,General type of a uniform and reversible representation of chemical structures,10.1016/s0003-2670(97)00033-0,1997-08-01,1997,TOAfirst,1997,2007.0,2007.0,10.0,450.0,,0.9782,0.0218
-W275353451,Advanced Simulation of Metal Clusters,10.21236/ada379452,1999-11-30,1999,TOAfirst,1999,2007.0,2007.0,8.0,450.0,450.0,0.9664,0.0335999999999999
-W2060131034,Computational chemistry of macromolecules,10.1107/s0108767302087263,2002-08-06,2002,TOAfirst,2002,2007.0,2007.0,5.0,450.0,,0.9207,0.0793
-W2144743517,Artificial neural networks applied to theoretical chemistry,10.1109/sbrn.1998.731036,2002-11-27,2002,TOAfirst,2002,2007.0,2007.0,5.0,450.0,450.0,0.9692,0.0308
-W2109699952,Searching for globally optimal functional forms for interatomic potentials using genetic programming with parallel tempering,10.1002/jcc.20710,2007-06-13,2007,Tfirst,2007,2007.0,2007.0,0.0,450.0,450.0,0.9973,0.0027
-W3098341684,Representing molecule-surface interactions with symmetry-adapted neural networks,10.1063/1.2746232,2007-07-06,2007,Tfirst,2007,2007.0,2007.0,0.0,450.0,450.0,0.9969,0.0030999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2131688772,My Adventures in Theoretical Chemistry,10.1146/annurev.pc.34.100183.000245,1983-10-01,1983,TOAfirst,1983,1994.0,1994.0,11.0,336.0,
+W2155047849,Density Functional Theory,10.1146/annurev.pc.34.100183.003215,1983-10-01,1983,TOAfirst,1983,1994.0,1994.0,11.0,336.0,336.0
+W2056398731,Pattern recognition of the 1H NMR spectra of sugar alditols using a neural network,10.1016/0022-2364(89)90021-8,1989-08-01,1989,TOAfirst,1989,1994.0,1994.0,5.0,336.0,336.0
+W4249772186,Simulated Annealing In Crystallography,10.1146/annurev.physchem.42.1.197,1991-01-01,1991,TOAfirst,1991,1994.0,1994.0,3.0,336.0,
+W2077553955,An easily fixed error in the Nyburg algorithm for discovering the best fit between molecules,10.1016/0263-7855(92)80072-l,1992-12-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,336.0,

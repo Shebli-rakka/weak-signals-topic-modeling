@@ -1,12 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W100609197,Performance comparison of two segmentation algorithms using growing reference windows,10.1007/bfb0004952,1984-01-01,1984,TOAfirst,1984,2002.0,2002.0,18.0,324.0,,0.9937,0.0062999999999999
-W1603332233,Special-purpose brainware architecture for data processing,10.1007/3-540-63173-9_54,1997-01-01,1997,TOAfirst,1997,2002.0,2002.0,5.0,324.0,1148.0,0.9989,0.0010999999999999
-W2064675550,Long Short-Term Memory,10.1162/neco.1997.9.8.1735,1997-11-01,1997,TOAfirst,1997,2002.0,2002.0,5.0,324.0,1148.0,0.9973,0.0027
-W2116261113,Learning to forget: continual prediction with LSTM,10.1049/cp:19991218,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,324.0,1148.0,0.9968,0.0031999999999999
-W58609180,Continual Prediction using LSTM with Forget Gates,10.1007/978-1-4471-0877-1_10,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,324.0,1148.0,0.9976,0.0023999999999999
-W2100649405,Recurrent nets that time and count,10.1109/ijcnn.2000.861302,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,324.0,1148.0,0.9996,0.0003999999999999
-W2111384295,Neural processing of complex continual input streams,10.1109/ijcnn.2000.860830,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,324.0,1148.0,0.9996,0.0003999999999999
-W2136848157,Learning to Forget: Continual Prediction with LSTM,10.1162/089976600300015015,2000-10-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,324.0,1148.0,0.9982,0.0018
-W1560739766,Applying LSTM to Time Series Predictable through Time-Window Approaches,10.1007/3-540-44668-0_93,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,324.0,1148.0,0.9969,0.0030999999999999
-W2140826469,Unsupervised Learning in LSTM Recurrent Neural Networks,10.1007/3-540-44668-0_95,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,324.0,1148.0,0.9984,0.0016
-W4236047370,Applying LSTM to Time Series Predictable Through Time-Window Approaches,10.1007/978-1-4471-0219-9_20,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,324.0,1148.0,0.9977,0.0022999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2064675550,Long Short-Term Memory,10.1162/neco.1997.9.8.1735,1997-11-01,1997,TOAfirst,1997,2009.0,2009.0,12.0,670.0,670.0
+W2116261113,Learning to forget: continual prediction with LSTM,10.1049/cp:19991218,1999-01-01,1999,TOAfirst,1999,2009.0,2009.0,10.0,670.0,670.0
+W58609180,Continual Prediction using LSTM with Forget Gates,10.1007/978-1-4471-0877-1_10,1999-01-01,1999,TOAfirst,1999,2009.0,2009.0,10.0,670.0,670.0
+W2100649405,Recurrent nets that time and count,10.1109/ijcnn.2000.861302,2000-01-01,2000,TOAfirst,2000,2009.0,2009.0,9.0,670.0,670.0
+W2111384295,Neural processing of complex continual input streams,10.1109/ijcnn.2000.860830,2000-01-01,2000,TOAfirst,2000,2009.0,2009.0,9.0,670.0,670.0
+W2136848157,Learning to Forget: Continual Prediction with LSTM,10.1162/089976600300015015,2000-10-01,2000,TOAfirst,2000,2009.0,2009.0,9.0,670.0,670.0
+W1560739766,Applying LSTM to Time Series Predictable through Time-Window Approaches,10.1007/3-540-44668-0_93,2001-01-01,2001,TOAfirst,2001,2009.0,2009.0,8.0,670.0,670.0
+W2140826469,Unsupervised Learning in LSTM Recurrent Neural Networks,10.1007/3-540-44668-0_95,2001-01-01,2001,TOAfirst,2001,2009.0,2009.0,8.0,670.0,670.0
+W4236047370,Applying LSTM to Time Series Predictable Through Time-Window Approaches,10.1007/978-1-4471-0219-9_20,2002-01-01,2002,TOAfirst,2002,2009.0,2009.0,7.0,670.0,670.0
+W61757119,Biologically Plausible Speech Recognition with LSTM Neural Nets,10.1007/978-3-540-27835-1_10,2004-01-01,2004,TOAfirst,2004,2009.0,2009.0,5.0,670.0,670.0
+W1579050158,A Novel Connectionist Network for Solving Long Time-Lag Prediction Tasks,10.1007/978-3-642-10439-8_56,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,670.0,670.0
+W2129600986,Large Scale Nonlinear Control System Fine-Tuning Through Learning,10.1109/tnn.2009.2014061,2009-06-01,2009,Tfirst,2009,2009.0,2009.0,0.0,670.0,

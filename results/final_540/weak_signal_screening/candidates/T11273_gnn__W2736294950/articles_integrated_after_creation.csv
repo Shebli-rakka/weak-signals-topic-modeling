@@ -1,15 +1,5 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2403741880,An introduction to hypergraph signal processing,10.1109/icassp.2016.7472914,2016-03-01,2016,TOAlate,2016,2021.0,2022.0,6.0,440.0,440.0,0.9977,0.0022999999999999
-W3172885111,Signal Processing on Simplicial Complexes,10.1007/978-3-030-91374-8_12,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,440.0,440.0,0.9981,0.0019
-W3205967997,Signal Processing On Cell Complexes,10.1109/icassp43922.2022.9747233,2022-05-23,2022,Tlate,2022,2021.0,2022.0,0.0,440.0,440.0,0.9792,0.0208
-W4224923702,Robust Signal Processing Over Simplicial Complexes,10.1109/icassp43922.2022.9746761,2022-05-23,2022,Tlate,2022,2021.0,2022.0,0.0,440.0,440.0,0.9757,0.0242999999999999
-W4224932477,Convolutional Filtering in Simplicial Complexes,10.1109/icassp43922.2022.9746349,2022-05-23,2022,Tlate,2022,2021.0,2022.0,0.0,440.0,440.0,0.9737,0.0262999999999999
-W4226156682,Signal Processing on Simplicial Complexes With Vertex Signals,10.1109/access.2022.3167055,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,440.0,440.0,0.9995,0.0004999999999999
-W4312613942,Distributed Denoising over Simplicial Complexes using Chebyshev Polynomial Approximation,10.23919/eusipco55093.2022.9909593,2022-08-29,2022,Tlate,2022,2021.0,2022.0,0.0,440.0,440.0,0.9955,0.0044999999999999
-W2767121203,Recognizable series on graphs and hypergraphs,10.1016/j.jcss.2017.09.008,2019-09-01,2019,TOAlate,2019,2021.0,2023.0,4.0,440.0,440.0,0.9964,0.0036
-W3162594250,Regularized Recovery by Multi-Order Partial Hypergraph Total Variation,10.1109/icassp39728.2021.9414277,2021-06-06,2021,TODlate,2021,2021.0,2023.0,2.0,440.0,440.0,0.9175,0.0825
-W4221086219,Analysis of Hypergraph Signals via High-Order Total Variation,10.3390/sym14030543,2022-03-07,2022,TODlate,2022,2021.0,2023.0,1.0,440.0,440.0,0.9977,0.0022999999999999
-W4375868838,Topological Signal Processing Over Weighted Simplicial Complexes,10.1109/icassp49357.2023.10094927,2023-06-04,2023,Tlate,2023,2021.0,2023.0,0.0,440.0,440.0,0.9237,0.0763
-W4376851410,t-HGSP: Hypergraph Signal Processing Using t-Product Tensor Decompositions,10.1109/tsipn.2023.3276687,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,440.0,440.0,0.9959,0.0040999999999999
-W4388118944,A Unified View Between Tensor Hypergraph Neural Networks And Signal Denoising,10.23919/eusipco58844.2023.10289786,2023-09-04,2023,Tlate,2023,2021.0,2023.0,0.0,440.0,440.0,0.9708,0.0292
-W4390820218,Topological Signal Processing over Generalized Cell Complexes,10.1109/tsp.2023.3347069,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,440.0,440.0,0.9853,0.0147
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W3162594250,Regularized Recovery by Multi-Order Partial Hypergraph Total Variation,10.1109/icassp39728.2021.9414277,2021-06-06,2021,TODlate,2021,2020.0,2022.0,1.0,371.0,371.0
+W4221086219,Analysis of Hypergraph Signals via High-Order Total Variation,10.3390/sym14030543,2022-03-07,2022,Tlate,2022,2020.0,2022.0,0.0,371.0,371.0
+W2767121203,Recognizable series on graphs and hypergraphs,10.1016/j.jcss.2017.09.008,2019-09-01,2019,TOAlate,2019,2020.0,2023.0,4.0,371.0,371.0
+W4376851410,t-HGSP: Hypergraph Signal Processing Using t-Product Tensor Decompositions,10.1109/tsipn.2023.3276687,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,371.0,371.0

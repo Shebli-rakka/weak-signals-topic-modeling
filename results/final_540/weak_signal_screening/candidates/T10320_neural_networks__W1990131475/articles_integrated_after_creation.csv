@@ -1,268 +1,267 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2099631309,A Fuzzy Model for Wind Speed Prediction and Power Generation in Wind Parks Using Spatial Correlation,10.1109/tec.2003.821865,2004-06-01,2004,Tlate,2004,2003.0,2004.0,0.0,548.0,548.0,0.9872,0.0128
-W2102169649,Complex-valued estimation of wind profile and wind power,10.1109/melcon.2004.1348231,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,548.0,548.0,0.9948,0.0051999999999999
-W2126328815,Nonlinear Model Identification of Wind Turbine With a Neural Network,10.1109/tec.2004.827715,2004-09-01,2004,Tlate,2004,2003.0,2004.0,0.0,548.0,548.0,0.9976,0.0023999999999999
-W2156058397,Wind power prediction using recurrent multilayer perceptron neural networks,10.1109/pes.2003.1270992,2004-06-15,2004,Tlate,2004,2003.0,2004.0,0.0,548.0,548.0,0.999,0.001
-W1527935150,Complex-valued neural network schemes for online processing of wind signal,10.1109/neurel.2004.1416586,2005-04-12,2005,Tlate,2005,2003.0,2005.0,0.0,548.0,548.0,0.9893,0.0107
-W1590869641,Prediction of wind turbine power using deterministic and nondeterministic methods,10.1109/pes.2004.1373230,2005-03-21,2005,Tlate,2005,2003.0,2005.0,0.0,548.0,548.0,0.963,0.037
-W2742009261,Power Curve Characterization I: Improving the Bin Method,10.24084/repqj03.304,2005-03-01,2005,Tlate,2005,2003.0,2005.0,0.0,548.0,548.0,0.9832,0.0168
-W1556986061,Improved Wind Power Forecasting Using a Combined Neuro-fuzzy and Artificial Neural Network Model,10.1007/11752912_13,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9891,0.0109
-W2023785812,Two Models Switched Predictive Pitch Control for Wind Turbine Based on Improved Incremental SVR,10.1109/wcica.2006.1713423,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9589,0.0411
-W2047063224,Complex-valued forecasting of wind profile,10.1016/j.renene.2005.07.006,2006-09-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9925,0.0074999999999999
-W2068234416,Locally recurrent neural networks for long-term wind speed and power prediction,10.1016/j.neucom.2005.02.003,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9981,0.0019
-W2105836192,Training a FIS with EPSO under an Entropy Criterion for Wind Power prediction,10.1109/pmaps.2006.360208,2006-06-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9959,0.0040999999999999
-W2113350326,Long-Term Wind Speed and Power Forecasting Using Local Recurrent Neural Network Models,10.1109/tec.2005.847954,2006-03-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9963,0.0037
-W2127925682,Grey Predictor for Wind Energy Conversion Systems Output Power Prediction,10.1109/tpwrs.2006.879246,2006-08-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9476,0.0524
-W2140267819,Locally recurrent neural networks optimal filtering algorithms: application to wind speed prediction using spatial correlation,10.1109/ijcnn.2005.1556353,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9996,0.0003999999999999
-W2155188928,Better prediction models for renewables by training with entropy concepts,10.1109/pes.2006.1709505,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9767,0.0232999999999999
-W2155335390,Application of Fuzzy Lattice Neurocomputing (FLN) for Environmental Data Estimation,10.1109/fuzzy.2006.1681734,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9974,0.0026
-W2172014478,Innovative Short-Term Wind Generation Prediction Techniques,10.1109/psce.2006.296250,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9863,0.0137
-W2987749023,Innovative short-term wind generation prediction techniques,10.1109/pes.2006.1709026,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,548.0,548.0,0.9855,0.0144999999999999
-W1981875319,Short term wind power forecasting using adaptive neuro-fuzzy inference systems,10.1109/aupec.2007.4548099,2007-12-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.984,0.016
-W1992827946,A locally recurrent fuzzy neural network with application to the wind speed prediction using spatial correlation,10.1016/j.neucom.2006.01.032,2007-03-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9982,0.0018
-W2009680990,Locally recurrent neural networks for wind speed prediction using spatial correlation,10.1016/j.ins.2007.05.024,2007-12-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9942,0.0058
-W2043895976,Taboo Search Algorithm Based ANN Model for Wind Speed Prediction,10.1109/iciea.2007.4318883,2007-05-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9822,0.0178
-W2051006518,Short term wind power forecasting using hybrid intelligent systems,10.1109/pes.2007.385453,2007-06-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9675,0.0324999999999999
-W2099408285,Wind Speed Forecasting Based on Support Vector Machine with Forecasting Error Estimation,10.1109/icmlc.2007.4370612,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9823,0.0177
-W2138647522,Wind Power Estimation Using Artificial Neural Network,10.1061/(asce)0733-9402(2007)133:1(46),2007-03-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9961,0.0039
-W2169139531,The Comparison of BP Network and RBF Network in Wind Power Prediction Application,10.1109/bicta.2007.4806444,2007-09-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.9768,0.0232
-W2539519787,Prediction of Wind Power Generation based on Chaotic Phase Space Reconstruction Models,10.1109/peds.2007.4487786,2007-11-01,2007,Tlate,2007,2003.0,2007.0,0.0,548.0,548.0,0.98,0.02
-W2003486268,Improvement in wind power forecasting based on information entropy-related concepts,10.1109/pes.2008.4596932,2008-07-01,2008,Tlate,2008,2003.0,2008.0,0.0,548.0,548.0,0.9924,0.0076
-W2107572420,Wind shear forecasting by Chaotic Oscillatory-based Neural Networks (CONN) with Lee Oscillator (retrograde signalling) model,10.1109/ijcnn.2008.4634078,2008-06-01,2008,Tlate,2008,2003.0,2008.0,0.0,548.0,548.0,0.9873,0.0127
-W2109109452,SVR-Based Soft Sensor for Effective Wind Speed of Large-Scale Variable Speed Wind Turbine,10.1109/icnc.2008.890,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,548.0,548.0,0.9713,0.0286999999999999
-W2163245137,Using LIDAR doppler velocity data and chaotic oscillatory-based neural network for the forecast of meso-scale wind field,10.1109/cec.2008.4631064,2008-06-01,2008,Tlate,2008,2003.0,2008.0,0.0,548.0,548.0,0.964,0.036
-W104452911,Hybrid learning machines,10.1016/j.neucom.2009.02.017,2009-08-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9462,0.0537999999999999
-W122187672,Wind Energy Production Forecasting,10.1007/978-0-387-85437-3_1,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9889,0.0110999999999999
-W1536925122,Wind Speed Forecasting Using a Hybrid Neural-Evolutive Approach,10.1007/978-3-642-05258-3_53,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9923,0.0077
-W1537437752,Experiments and Reference Models in Training Neural Networks for Short-Term Wind Power Forecasting in Electricity Markets,10.1007/978-3-642-02478-8_161,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9937,0.0062999999999999
-W157305875,Neuro-Fuzzy Versus Traditional Models for Forecasting Wind Energy Production,10.1007/978-0-8176-4799-5_23,2009-10-31,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9838,0.0161999999999999
-W1969141215,Wind speed prediction based on simple meteorological data using artificial neural network,10.1109/indin.2009.5195882,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9626,0.0373999999999999
-W2025458787,Accurate short-term wind speed prediction by exploiting diversity in input data using banks of artificial neural networks,10.1016/j.neucom.2008.09.010,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9883,0.0117
-W2030652829,High Order Neural Networks for wind speed time series prediction,10.1109/ijcnn.2009.5178893,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9959,0.0040999999999999
-W2047600880,Pitch angle control in wind turbines above the rated wind speed by multi-layer perceptron and radial basis function neural networks,10.1016/j.eswa.2009.02.014,2009-08-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9908,0.0091999999999999
-W2084960082,Research on modeling of wind turbine based on LS-SVM,10.1109/supergen.2009.5348180,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9772,0.0228
-W2089082309,Simple Wind Power Prediction System Using Self-Tuning Fuzzy Reasoning and Error Persistent Model,10.1541/ieejpes.129.614,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9932,0.0068
-W2091392320,Direct multi-step prediction of wind speed based on chaos analysis and DRNN,10.1109/supergen.2009.5348114,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9892,0.0108
-W2113196393,Research on wind power forecasting method using phase space reconstruction and artificial neural network,10.1109/supergen.2009.5348196,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9848,0.0151999999999999
-W2119244117,Application of neural networks in wind power (generation) prediction,10.1109/supergen.2009.5348160,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9845,0.0154999999999999
-W2120912971,A new strategy for wind speed forecasting using artificial intelligent methods,10.1016/j.renene.2008.04.017,2009-03-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.988,0.012
-W2123627893,Echo-state-network-based real-time wind speed estimation for wind power generation,10.1109/ijcnn.2009.5178795,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9913,0.0087
-W2128213857,Forecasting the Wind Generation Using a Two-Stage Network Based on Meteorological Information,10.1109/tec.2008.2001457,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9719,0.0281
-W2138445550,Predicting Wind Farm Electricity Output: A Neural Network Empirical Modeling Approach,10.1109/appeec.2009.4918623,2009-03-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9964,0.0036
-W2151235728,Application of NBTree to selection of meteorological variables in wind speed prediction,10.1109/td-asia.2009.5356831,2009-10-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9778,0.0221999999999999
-W2156250920,"Short term wind speed forecasting in La Venta, Oaxaca, México, using artificial neural networks",10.1016/j.renene.2008.03.014,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9562,0.0437999999999999
-W2165133029,The Estimation of Wind Turbine Pitch Angle Based on ANN,10.1109/icinis.2009.153,2009-11-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.97,0.03
-W2168087842,ARIMA vs. Neural networks for wind speed forecasting,10.1109/cimsa.2009.5069932,2009-05-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.974,0.026
-W2170466086,Applications of complex augmented kernels to wind profile prediction,10.1109/icassp.2009.4960400,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,548.0,548.0,0.9975,0.0024999999999999
-W1971273683,Short-time wind speed prediction for wind farm based on improved neural network,10.1109/wcica.2010.5554531,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9131,0.0868999999999999
-W1971890226,Short-term wind speed prediction using support vector regression,10.1109/pes.2010.5589418,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9853,0.0147
-W1995311359,Combining simulate anneal algorithm with support vector regression to forecast wind speed,10.1109/iita-grs.2010.5603274,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9923,0.0077
-W1996131336,Wind speed forecasting of genetic neural model based on rough set theory,10.1109/cris.2010.5617533,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9758,0.0242
-W2022111921,Wind Prediction Based on Improved BP Artificial Neural Network in Wind Farm,10.1109/icece.2010.630,2010-06-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9527,0.0473
-W2030880824,Forecasting of wind speed based on wavelet analysis and support vector machine,10.1109/pedg.2010.5545899,2010-06-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9754,0.0245999999999999
-W2048686458,A combined prediction method of wind farm power,10.1109/cris.2010.5617532,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9822,0.0178
-W2068429636,Wind speed and power forecasting based on RBF neural network,10.1109/iccasm.2010.5619079,2010-10-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9812,0.0188
-W2100374561,Information theoretic learning applied to wind power modeling,10.1109/ijcnn.2010.5596362,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,548.0,548.0,0.9919,0.0080999999999999
-W1593884093,Wind Turbines States Classification by a Fuzzy-ART Neural Network with a Stereographic Projection as a Signal Normalization,10.1007/978-3-642-20267-4_24,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9818,0.0181999999999999
-W1999934403,Short-Term Wind Speed Forecasting Based On Fuzzy Artmap,10.1080/15435075.2010.529784,2011-02-11,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9913,0.0087
-W2003611638,Combined Forecasting for Short-Term Output Power of Wind Farm,10.4028/www.scientific.net/amr.347-353.3551,2011-10-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9816,0.0183999999999999
-W2036551258,Wind speed prediction and error distribution based on rational sample organisation for Elman recursion neural networks,10.1504/ijamechs.2011.045006,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9754,0.0245999999999999
-W2055659379,A Wind Power Forecasting Method and Its Confidence Interval Estimation,10.1541/ieejeiss.131.1672,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9794,0.0205999999999999
-W2056984388,Interpolation of missing wind data based on ANFIS,10.1016/j.renene.2010.08.033,2011-03-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9715,0.0284999999999999
-W2074731353,Study of wind farm power output predicting model based on nonlinear time series,10.1109/icems.2011.6073967,2011-08-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.953,0.047
-W2081297263,Higher Order Wavelet Neural Networks with Kalman learning for wind speed forecasting,10.1109/ciasg.2011.5953332,2011-04-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9964,0.0036
-W2093263590,Wind farm power prediction based on wavelet decomposition and chaotic time series,10.1016/j.eswa.2011.02.176,2011-09-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9655,0.0344999999999999
-W2094885065,Treatment methodology of erroneous and missing data in wind farm dataset,10.1109/ssd.2011.5767422,2011-03-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9707,0.0292999999999999
-W2129208650,"Short Term Wind Speed Forecasting with ANN in Batman, Turkey",10.5755/j01.eee.107.1.9078,2011-01-04,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9902,0.0098
-W2136486514,Wind power prediction using time-series analysis base on rough sets,10.1109/iceice.2011.5777058,2011-04-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9767,0.0232999999999999
-W2162170255,Radial basis function network wind tunnel wind speed detection algorithm based on PSO,10.1109/ifost.2011.6021242,2011-08-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9857,0.0142999999999999
-W2326871546,Wind speed short term forecast by neuro fuzzy modeling with aid of Mutual Information at Manjil Wind Power Plant,10.1109/iccke.2011.6413314,2011-10-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9887,0.0112999999999999
-W2397438985,USING NEURAL NETWORKS TO FORECAST RENEWABLE ENERGY RESOURCES,10.5220/0003684204010404,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.988,0.012
-W50708483,Chaotic Prediction Method of Short-Term Wind Speed,10.1007/978-3-642-25194-8_58,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,548.0,548.0,0.9823,0.0177
-W181230203,Cerebellar Model Articulation Controller Applied in Short-Term Wind Power Prediction,10.1007/978-3-642-29387-0_52,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9965,0.0034999999999999
-W1992994118,Wind Power Prediction Considering the Layout of the Wind Turbines and Wind Direction,10.1109/appeec.2012.6307514,2012-03-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9773,0.0227
-W1994747772,The Ultra-short Term Prediction of Wind Power Based on Chaotic Time Series,10.1016/j.egypro.2012.02.271,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.992,0.008
-W2006558836,Probabilistic Wind Power Forecasting Using Radial Basis Function Neural Networks,10.1109/tpwrs.2012.2187803,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9893,0.0107
-W2006840759,Study on output prediction system of wind power generation using complex‐valued neural network with multipoint GPV data,10.1002/tee.21788,2012-11-26,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.986,0.014
-W2020699422,Short term wind speed forecasting based on cluster analysis and ANN in wind farms,10.1117/12.966393,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9621,0.0379
-W2022969425,Cerebellar Model Controller Applied in Wind Power Prediction,10.1016/j.phpro.2012.03.388,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.991,0.009
-W2038812829,Adaptive local learning techniques for multiple-step-ahead wind speed forecasting,10.1016/j.epsr.2011.10.008,2012-02-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9941,0.0059
-W2041844220,Real-time multi-step predictors from data streams,10.1016/j.physleta.2012.08.058,2012-10-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9875,0.0124999999999999
-W2059163901,An Intelligent Computing Model for Wind Speed Prediction in Renewable Energy Systems,10.1016/j.proeng.2012.01.875,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9839,0.0161
-W2061697258,CMAC Applied in Wind Power Prediction Based on Applied Mechanics,10.4028/www.scientific.net/amr.496.75,2012-03-27,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.993,0.007
-W2080583879,Short and mid-term wind power plants forecasting with ANN,10.1109/icredg.2012.6190456,2012-03-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9938,0.0061999999999999
-W2085344257,Ultra-short-term wind power prediction using ANN ensemble based on PCA,10.1109/ipemc.2012.6259170,2012-06-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.986,0.014
-W2085894327,Design a Wind Speed Prediction Model Using Probabilistic Fuzzy System,10.1109/tii.2012.2205392,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9873,0.0127
-W2088093866,Conditional Simulation of No-Gaussian Stochastic Process Based on Neural Networks,10.4028/www.scientific.net/amr.479-481.1959,2012-02-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9321,0.0678999999999999
-W2114416520,Feedforward Neural Networks for Very Short Term Wind Speed Forecasting,10.3940/rina.mre.2012.10,2012-09-26,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9866,0.0133999999999999
-W2156616564,Recent trends on artificial neural networks for prediction of wind energy,10.5897/sre11.2214,2012-04-16,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9945,0.0054999999999999
-W2204414318,Diffusion Maps and Local Models for Wind Power Prediction,10.1007/978-3-642-33266-1_70,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.967,0.033
-W2268362315,SHORT TERM WIND SPEED PREDICTION USING A NEW HYBRID MODEL WITH PASSIVE CONGREGATION,10.24297/ijct.v3i2a.2809,2012-10-30,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9981,0.0019
-W2322882777,Configuration of a Wind Power Forecasting Model based on Fuzzy c-Means Clustering,10.2316/p.2012.788-039,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9644,0.0355999999999999
-W2534204673,Wind profile prediction using a Meta-cognitive Fully Complex-valued neural network,10.1109/icoac.2012.6416850,2012-12-01,2012,Tlate,2012,2003.0,2012.0,0.0,548.0,548.0,0.9943,0.0057
-W2079233970,Hybrid wavelet-PSO-ANFIS approach for short-term wind power forecasting in Portugal,10.1109/pes.2011.6038969,2011-07-01,2011,TODlate,2011,2003.0,2013.0,2.0,548.0,548.0,0.938,0.062
-W1963631539,Short-Term Wind Speed Forecasting by Using Chaotic Theory and SVM,10.4028/www.scientific.net/amm.300-301.842,2013-02-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9815,0.0184999999999999
-W1966348288,Short-Term Wind Power Prediction Based on Phase Space Reconstruction Theory,10.4028/www.scientific.net/amm.364.112,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9733,0.0266999999999999
-W1972678778,Combined Prediction of Wind Power Using Multi-Dimension Embedding Phase Space,10.4028/www.scientific.net/amm.321-324.838,2013-06-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9568,0.0432
-W1977092768,A hybrid strategy of short term wind power prediction,10.1016/j.renene.2012.07.022,2013-02-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9967,0.0032999999999999
-W1980984265,Very Short-Term Generating Power Forecasting for Wind Power Generators Based on Time Series Analysis,10.4236/sgre.2013.42022,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9937,0.0062999999999999
-W1989972988,A Robust Algorithm for Wind Power Forecasting Based on Projection Pursuit and Back Propagation Neural Network,10.4028/www.scientific.net/amm.291-294.429,2013-02-13,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.978,0.022
-W1991291583,Neural networks for wind power generation forecasting: A case study,10.1109/icnsc.2013.6548818,2013-04-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9865,0.0134999999999999
-W1995303748,A Combination Model for Short Term Wind Power Forecasting,10.4028/www.scientific.net/amr.791-793.1220,2013-09-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9872,0.0128
-W2018991955,A Hybrid Short-Term Wind Speed Forecasting Model Based on Wavelet Decomposition and Extreme Learning Machine,10.4028/www.scientific.net/amr.860-863.361,2013-12-13,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.989,0.011
-W2019564142,Wind speed forecasting for grid code compliance,10.1063/1.4850256,2013-11-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9879,0.0121
-W2034245435,Real-Time Prediction of the Wind Power Based on Improved Sustainable Model,10.2991/case-13.2013.29,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9686,0.0313999999999999
-W2041462432,Support vector regression-based short-term wind power prediction with false neighbours filtered,10.1109/icrera.2013.6749851,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.976,0.024
-W2053262430,A hybrid ARIMA-DENFIS method for wind speed forecasting,10.1109/fuzz-ieee.2013.6622503,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9905,0.0094999999999999
-W2076127813,Wind Power Output Prediction with BP Neural Network Combining Genetic Algorithms,10.4028/www.scientific.net/amr.860-863.2526,2013-12-13,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9808,0.0191999999999999
-W2087898379,Knowledge Mining Based on Environmental Simulation Applied to Wind Farm Power Forecasting,10.1155/2013/597562,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9926,0.0073999999999999
-W2094719108,Long-Term Wind Power Prediction Based on Rough Set,10.4028/www.scientific.net/amm.329.411,2013-06-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9846,0.0153999999999999
-W2133522559,A combination forecast method based on cross entropy theory for wind power and application in power control,10.1177/0142331213509830,2013-11-08,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9849,0.0151
-W2137356002,Review on Methods to Fix Number of Hidden Neurons in Neural Networks,10.1155/2013/425740,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9992,0.0008
-W2163836450,Wind Power Forecasting Based on the BP Neural Network,10.4028/www.scientific.net/amm.341-342.1303,2013-07-31,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9881,0.0119
-W2189588199,Wind Power Prediction Investigation,10.19026/rjaset.5.4935,2013-02-11,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9827,0.0172999999999999
-W2537369111,"Hybrid GM(1,1)-NARnet one hour ahead wind power prediction",10.1109/epecs.2013.6713087,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9411,0.0588999999999999
-W2550120621,OPTIMIZATION OF THE PERFORMANCE OF THE WIND POWER GENERATION UNIT BY USING DIFFERENT NEURAL NETWORKS,10.47893/ijpsoem.2013.1103,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9977,0.0022999999999999
-W3113163869,Chaotic time series prediction model of wind power based on ensemble empirical mode decomposition-approximate entropy and reservoir,10.7498/aps.62.050505,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9841,0.0159
-W85399230,Diffusion Methods for Wind Power Ramp Detection,10.1007/978-3-642-38679-4_9,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,548.0,548.0,0.9868,0.0131999999999999
-W1971410968,Investigating the use of Echo State Networks for prediction of wind power generation,10.1109/cies.2014.7011844,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9632,0.0368
-W1972665986,"Data Quality, Consistency, and Interpretation Management for Wind Farms by Using Neural Networks",10.1109/ipdpsw.2014.55,2014-05-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.996,0.004
-W1992725240,RBF Neural Network Wind Power Prediction Based on Chaos Theory,10.4028/www.scientific.net/amr.1070-1072.315,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9819,0.0181
-W1998918265,Combined Prediction of Wind Power with Chaotic Time Series Analysis,10.2174/1874444301406010117,2014-07-25,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9681,0.0319
-W2007591051,Ultra-Short-Term Wind Speed and Power Forecast Based on Dynamic Selective Neural Network Ensemble,10.4028/www.scientific.net/amm.568-570.868,2014-06-10,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9437,0.0563
-W2036669797,Short-term prediction models for wind speed and wind power,10.1109/icsai.2014.7009282,2014-11-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9684,0.0315999999999999
-W2041292378,Wind power forecasting without using historical data,10.1109/icaee.2014.6838543,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9817,0.0182999999999999
-W2054780052,Mathematical morphology-based short-term wind speed prediction using support vector regression,10.1109/isgteurope.2014.7028795,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9704,0.0295999999999999
-W2059501254,Improving reservoir based wind power forecasting with ensembles,10.1109/smc.2014.6974034,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9906,0.0093999999999999
-W2072414897,Ultra-short-term wind power prediction using BP neural network,10.1109/iciea.2014.6931497,2014-06-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9902,0.0098
-W2075110337,New criteria to fix number of hidden neurons in multilayer perceptron networks for wind speed prediction,10.12989/was.2014.18.6.619,2014-06-25,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9997,0.0002999999999999
-W2078258445,Dynamic Neural Network Based Very Short-Term Wind Speed Forecasting,10.1260/0309-524x.38.2.121,2014-04-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9599,0.0401
-W2087415796,Simulation of Fluctuating Wind Speeds Based on Data-Driven Approaches,10.4028/www.scientific.net/amm.635-637.1618,2014-09-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9751,0.0249
-W2088214679,Incremental SVD for Insight into Wind Generation,10.1109/icmla.2014.77,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9894,0.0106
-W2109291380,Hybrid ARIMA-HyFIS Model for Forecasting Univariate Time Series,10.5120/15880-4852,2014-04-18,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9924,0.0076
-W2118041636,Determination of the Representative Time Horizons for Short-term Wind Power Prediction by Using Artificial Neural Networks,10.1080/15567036.2011.561274,2014-06-18,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9786,0.0213999999999999
-W2149384180,Short-Term Wind Power Forecasting Model based on ICA-BP Neural Network,10.5539/cis.v8n1p1,2014-12-09,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9599,0.0401
-W2153954081,Winder Power Prediction Utilizing Manifold Learning Dimensional Reduction Method and Elman Neural Network,10.14257/ijca.2014.7.7.22,2014-07-31,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9834,0.0165999999999999
-W2328775071,A short-term wind speed forecasting model based on improved QPSO optimizing LSSVM,10.1109/powercon.2014.6993777,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9949,0.0050999999999999
-W2563341765,Wind Turbine Sensor Data Analysis and Production Forecast,10.1109/ems.2014.88,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.971,0.029
-W2584577295,Ampacity forecasting using neural networks,10.24084/repqj12.254,2014-04-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9808,0.0191999999999999
-W4240657594,Support Vector Machine Enhanced Markov Model for Short TermWind Power Forecast,10.1007/978-3-319-12319-6_3,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,548.0,548.0,0.9902,0.0098
-W1511700329,The application of neural network in wind speed forecasting,10.1109/icnsc.2015.7116064,2015-04-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.947,0.053
-W1519680839,Forecasting and development of a wind speed emulator based on computational intelligence techniques,10.1109/pepqa.2015.7168241,2015-06-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9702,0.0298
-W1581441108,An improved Markov chain model for hour-ahead wind speed prediction,10.1109/chicc.2015.7260949,2015-07-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.951,0.049
-W1652313029,"Echo state networks, artificial neural networks and fuzzy systems models for improve short-term wind speed forecasting",10.1109/ijcnn.2015.7280687,2015-07-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9929,0.0070999999999999
-W1819637982,Multiple Complex Extreme Learning Machine using Holomorphic Mapping for Prediction of Wind Power Generation System,10.5120/ijca2015905735,2015-08-18,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9919,0.0080999999999999
-W1988219776,Evaluating probabilistic graphical models for forecasting,10.1109/isap.2015.7325542,2015-09-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9544,0.0455999999999999
-W2008687724,Hysteretic chaotic operator network and its application in wind speed series prediction,10.1016/j.neucom.2015.03.027,2015-10-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9981,0.0019
-W2017945050,Wind Energy Predictions of Small-Scale Turbine Output Using Exponential Smoothing and Feed-Forward Neural Network,10.5963/ijee0502002,2015-04-30,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9921,0.0079
-W2029497022,An Interval-Valued Neural Network Approach for Uncertainty Quantification in Short-Term Wind Speed Prediction,10.1109/tnnls.2015.2396933,2015-11-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9922,0.0078
-W2073832536,Hidden Markov model with information criteria clustering and extreme learning machine regression for wind forecasting,10.15625/1813-9663/30/4/5510,2015-02-02,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9852,0.0148
-W2104352293,Prediction of Wind Power by Chaos and BP Artificial Neural Networks Approach Based on Genetic Algorithm,10.5370/jeet.2015.10.1.041,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9906,0.0093999999999999
-W2170029924,A Multi Time Scale Wind Power Forecasting Model of a Chaotic Echo State Network Based on a Hybrid Algorithm of Particle Swarm Optimization and Tabu Search,10.3390/en81112317,2015-11-03,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9902,0.0098
-W2403583577,Wind Speed and Direction Predictions Based on Multidimensional Support Vector Regression with Data-Dependent Kernel,10.1007/978-3-319-27051-7_36,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,548.0,548.0,0.9741,0.0259
-W2254005001,Comparison of Different Neural Network Training Algorithms for Wind Velocity Forecasting,10.4028/www.scientific.net/amm.819.346,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9484,0.0515999999999999
-W2477021572,An assessment of wavelet based differentiation of noisy electro-oculographic records,10.1016/j.ijpsycho.2016.07.488,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.967,0.033
-W2508339200,Analytical study of Wind power prediction system by using Feed Forward Neural Network,10.1109/iccpeic.2016.7557247,2016-04-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9946,0.0053999999999999
-W2509857223,Long-Term Wind Speed Forecasting using Spiking Neural Network Optimized by Improved Modified Grey Wolf Optimization Algorithm.,10.21474/ijar01/1132,2016-07-31,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9667,0.0332999999999999
-W2516301712,Prediction of the wind speed series based on genetic hysteretic Elman network,10.1109/ccdc.2016.7531476,2016-05-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9723,0.0276999999999999
-W2557917303,A multiple-model based adaptive control algorithm for very-short term wind power forecasting,10.1109/powercon.2016.7753882,2016-09-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9724,0.0275999999999999
-W2560881534,Comparison Between Neuronal Networks and ANFIS for Wind Speed-Energy Forecasting,10.1007/978-3-319-50880-1_9,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9878,0.0121999999999999
-W2564259735,Optimized Radial Basis Function Neural Network model for wind power prediction,10.1109/ccip.2016.7802846,2016-08-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9939,0.0060999999999999
-W2565141427,A new method to predict short-term wind power in the renewable energy systems,10.1504/ijwmc.2016.078214,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9819,0.0181
-W2565683757,Multilayer feed forward neural network to predict the speed of wind,10.1109/csitss.2016.7779372,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9985,0.0014999999999999
-W2576702831,WIND ENERGY POTENTIAL ASSESSMENT BASED ON WIND DIRECTION MODELLING AND MACHINE LEARNING,10.14311/nnw.2016.26.030,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9808,0.0191999999999999
-W2587135880,Forecasting of wind energy generation using Self-Organizing Maps and Extreme Learning Machines,10.1109/tencon.2016.7848039,2016-11-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9965,0.0034999999999999
-W2593240461,Multi-scale DBNs regression model and its application in wind speed forecasting,10.1109/imcec.2016.7867434,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9752,0.0248
-W2597884361,Short and Mid-Term Wind Power Plants Forecasting With ANN,10.22077/ijpe.2016.508,2016-07-01,2016,Tlate,2016,2003.0,2016.0,0.0,548.0,548.0,0.9391,0.0608999999999999
-W2098759308,Comparison of the Extreme Learning Machine with the BP Neural Network for Short-Term Prediction of Wind Power,10.4028/www.scientific.net/amr.608-609.564,2012-12-01,2012,TODlate,2012,2003.0,2017.0,5.0,548.0,548.0,0.9887,0.0112999999999999
-W2303414141,Short term wind power forecasting using Chebyshev polynomial trained by ridge extreme learning machine,10.1109/pcitc.2015.7438155,2015-10-01,2015,TODlate,2015,2003.0,2017.0,2.0,548.0,548.0,0.9937,0.0062999999999999
-W2622585525,Noise forecast of large wind turbine based on regression analysis and GA-SVR,10.1145/3077584.3077605,2017-04-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9695,0.0304999999999999
-W2734413262,Wind speed forecasting using an echo state network with nonlinear output functions,10.23919/acc.2017.7963779,2017-05-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9854,0.0145999999999999
-W2739404822,Application of S-transform-based artificial neural network to wind speed forecasting,10.1109/ptc.2017.7981121,2017-06-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9512,0.0487999999999999
-W2752881089,Joining fuzzy transform and local learning for wind power forecasting,10.1109/ifsa-scis.2017.8023237,2017-06-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9981,0.0019
-W2756708445,A low complexity nonlinear pseudo inverse neural network for short-term wind power prediction,10.1504/ijpec.2017.10007975,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9232,0.0767999999999999
-W2774360337,Improved BP neural network algorithm to wind power forecast,10.1049/joe.2017.0469,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9858,0.0141999999999999
-W2790989851,Dempster-shafer based probabilistic fuzzy logic system for wind speed prediction,10.1109/ifuzzy.2017.8311787,2017-11-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.993,0.007
-W4249861048,A low complexity nonlinear pseudo inverse neural network for short-term wind power prediction,10.1504/ijpec.2017.087320,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,548.0,548.0,0.9232,0.0767999999999999
-W2793356179,Day-Ahead Wind Energy Forecasting Using Feed Forward Neural Network,10.1007/978-981-10-6977-2_20,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9861,0.0139
-W2794583019,Short-term wind speed prediction based on the wavelet transformation and Adaboost neural network,10.1088/1755-1315/136/1/012008,2018-03-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.989,0.011
-W2797895653,TRSWA-BP Neural Network for Dynamic Wind Power Forecasting Based on Entropy Evaluation,10.3390/e20040283,2018-04-13,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9793,0.0207
-W2806790807,Determination of Adequate Hidden Neurons in Combo Neural Network Using New Formulation and Fine Tuning with IMGWOA for Enrich Wind-Speed Forecasting,10.5958/0975-8089.2018.00010.6,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9151,0.0848999999999999
-W2810045438,Wind power forecasting based on chaos and wavelet packet theory,10.1109/iciea.2018.8397966,2018-05-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9841,0.0159
-W2811373939,"Short-term wind power data forecasting by particle swarm optimization dynamic GM(1,1) model",10.1109/iciea.2018.8397749,2018-05-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9656,0.0343999999999999
-W2836333943,Improved Elman neural network and its application,10.1109/ccdc.2018.8407152,2018-06-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9765,0.0234999999999999
-W2885321551,Assessment of Wind Power Generation,10.1109/iceast.2018.8434443,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9769,0.0231
-W2890911522,Wind Speed Forecasting using Different Neural Network Algorithms,10.1109/iementech.2018.8465313,2018-05-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9821,0.0179
-W2898900925,Wind Prediction Performance of Complex Neural Network with ReLU Activation Function,10.23919/sice.2018.8492660,2018-09-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9985,0.0014999999999999
-W2899154372,Short-term Wind Speed Forecasting Model Based on Spiking Neural Network,10.1109/icamechs.2018.8507102,2018-08-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9986,0.0013999999999999
-W2900159831,Wind Power Ramp Events Ordinal Prediction Using Minimum Complexity Echo State Networks,10.1007/978-3-030-03496-2_21,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9768,0.0232
-W2900534370,Wind Speed Intervals Prediction using Meta-cognitive Approach,10.1016/j.procs.2018.10.501,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9992,0.0008
-W2905774806,Wind Power Load Forecasting Based on Incremental BP Neural Network,10.1109/ei2.2018.8582315,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9931,0.0069
-W2906094399,Wind Power Forecast by Using Improved Radial Basis Function Neural Network,10.1109/pesgm.2018.8586283,2018-08-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9698,0.0302
-W2912101640,Wind Speed Time Series Forecasting Using a Neural Network Model Inspired Biologically,10.1109/la-cci.2018.8625251,2018-11-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9957,0.0042999999999999
-W2912900016,An Explicit Analytical Estimation of the Validity of the Tanimoto Similarity by Confidence Intervals in Mathematical Statistics,10.1109/wcica.2018.8630700,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9469,0.0531
-W2914456148,Wind Speed Forecasting Using Improved Random Vector Functional Link Network,10.1109/ssci.2018.8628822,2018-11-01,2018,Tlate,2018,2003.0,2018.0,0.0,548.0,548.0,0.9966,0.0033999999999999
-W2917392370,Kernel Ridge Regression Model Based on Beta-Noise and Its Application in Short-Term Wind Speed Forecasting,10.3390/sym11020282,2019-02-22,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9799,0.0201
-W2946048543,New Correlation Technique for RE Power Forecasting using Neural Networks,10.1109/icees.2019.8719320,2019-02-01,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9881,0.0119
-W2948290060,Boosting Wavelet Neural Networks Using Evolutionary Algorithms for Short-Term Wind Speed Time Series Forecasting,10.1007/978-3-030-20521-8_2,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9982,0.0018
-W2969487161,An Improved ELM Model Based on CEEMD-LZC and Manifold Learning for Short-Term Wind Power Prediction,10.1109/access.2019.2936828,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9901,0.0099
-W2970132438,APPLICATION OF DECISION TREE METHODS FOR WIND SPEED ESTIMATION,10.36222/ejt.558914,2019-06-30,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9711,0.0289
-W2977330618,Ultra short‐term probability prediction of wind power based on LSTM network and condition normal distribution,10.1002/we.2414,2019-09-30,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9856,0.0143999999999999
-W2982008978,Research on Wind Power Prediction Method Based on Convolutional Neural Network and Genetic Algorithm,10.1109/isgt-asia.2019.8880918,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9414,0.0585999999999999
-W2991537496,Convolutional Neural Network for Short-term Wind Power Forecasting,10.1109/isgteurope.2019.8905432,2019-09-01,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9908,0.0091999999999999
-W3156443864,WSBP/NWBP small-world neural network and its performance for wind power forecasting,10.17775/cseejpes.2019.00070,2019-08-01,2019,Tlate,2019,2003.0,2019.0,0.0,548.0,548.0,0.9902,0.0098
-W3036786198,Short-term Wind power Prediction Model Based on Cuckoo Algorithm and BP neural Network,10.1109/aeees48850.2020.9121389,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9718,0.0282
-W3038312557,Research on Wind Power Ultra-short-term Forecasting Method Based on PCA-LSTM,10.1088/1755-1315/508/1/012068,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9452,0.0547999999999999
-W3082156068,Comparative performance of AI methods for wind power forecast in Portugal,10.1002/we.2556,2020-08-17,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9781,0.0219
-W3083492053,"An intelligent hybrid model of neuro Wavelet, time series and Recurrent Kalman Filter for wind speed forecasting",10.1016/j.seta.2020.100802,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9721,0.0279
-W3084151167,Estimations of Confidence Intervals for Six Common Similarity Indices by Numerical Simulations,10.23919/ccc50068.2020.9189093,2020-07-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9826,0.0173999999999999
-W3089774652,A learning-based short-term wind speed forecasting approach through spiking neural networks,10.1504/ijamechs.2020.109907,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9848,0.0151999999999999
-W3096253243,Wind Turbine Performance optimization Based on Statistical Data,10.1109/icma49215.2020.9233527,2020-10-13,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9751,0.0249
-W3111253793,A New Hybrid Forecasting Architecture of Wind Power Based on A Newly Developed Temporal Convolutional Networks,10.1109/ddcls49620.2020.9275243,2020-11-20,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9856,0.0143999999999999
-W3135617126,Wind Speed Time Series Prediction Using a Single Dendritic Neuron Model,10.1109/mlbdbi51377.2020.00031,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9798,0.0201999999999999
-W3156458605,An Efficient Method for Wind Power Generation Forecasting by LSTM in Consideration of Overfitting Prevention,10.1016/j.ifacol.2020.12.1008,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9892,0.0108
-W4239128023,Adaptive Neuro-fuzzy Inference System Based Short Term Wind Speed Forecasting,10.35940/ijitee.e2252.039520,2020-03-30,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9585,0.0414999999999999
-W4241519012,A learning-based short-term wind speed forecasting approach through spiking neural networks,10.1504/ijamechs.2020.10032096,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,548.0,548.0,0.9848,0.0151999999999999
-W3121804113,Wind speed and power prediction using MK-PINN,10.1504/ijpec.2021.10035218,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9601,0.0399
-W3137964336,Short-term wind power forecasting model based on multi-feature extraction and CNN-LSTM,10.1088/1755-1315/702/1/012019,2021-03-01,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9751,0.0249
-W3155968397,An application of a feed-forward neural network model for wind speed predictions,10.1080/14786451.2021.1915315,2021-04-20,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9883,0.0117
-W3183133565,A Theil coefficient-based combination prediction method with interval heterogeneous information for wind energy prediction,10.3233/jifs-210004,2021-08-11,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9796,0.0203999999999999
-W3183654863,Forecasting Wind Speed Time Series Via Dendritic Neural Regression,10.1109/mci.2021.3084416,2021-08-01,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9934,0.0066
-W3187034478,Super Local Models for Wind Power Detection,10.1007/978-3-030-86271-8_29,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9929,0.0070999999999999
-W3199589513,Wind Speed Forecasting via Multi-task Learning,10.1109/ijcnn52387.2021.9534047,2021-07-18,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9941,0.0059
-W3199781711,Artificial Neural Network Based Prediction Of Wind Turbine Power Curve Using Various Training Algorithms,10.32393/csme.2021.136,2021-06-27,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.983,0.017
-W3201041109,Approach for short-term wind power prediction via kernel principal component analysis and echo state network optimized by improved particle swarm optimization algorithm,10.1177/01423312211046421,2021-09-18,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.991,0.009
-W3206199680,Theory-guided Output Feedback Neural Network (Tg-OFNN) for Short-term Wind Power Forecasting,10.23919/ccc52363.2021.9550331,2021-07-26,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9954,0.0046
-W3209900377,Macromodel development for Wind Speed Estimation Using RBF-SVM,10.1109/gucon50781.2021.9573536,2021-09-24,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9861,0.0139
-W3211238528,Wind power prediction based on wavelet denoising and improved slime mold algorithm optimized support vector machine,10.1177/0309524x211056822,2021-10-28,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9575,0.0424999999999999
-W3214808059,Prediction of short-term wind power based on ESN improved by VMD,10.1109/ccdc52312.2021.9601700,2021-05-22,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9935,0.0064999999999999
-W4200480013,Multi-kernel based Random Vector Functional Link Neural Network for Short-term Prediction of Wind Speed,10.1109/apsit52773.2021.9641314,2021-10-08,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9871,0.0129
-W4225815563,A New Neural Networks Approach Used to Improve Wind Speed Time Series Forecasting,10.46657/ajresd.2021.3.2.4,2021-12-15,2021,Tlate,2021,2003.0,2021.0,0.0,548.0,548.0,0.9332,0.0667999999999999
-W3210987464,"A Hybrid Optimized Model of Adaptive Neuro-Fuzzy Inference System, Recurrent Kalman Filter and Neuro-Wavelet for Wind Power Forecasting Driven by DFIG",10.1016/j.energy.2021.122367,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9909,0.0090999999999999
-W4210619220,Wind Power Prediction Based on a Hybrid Granular Chaotic Time Series Model,10.3389/fenrg.2021.823786,2022-02-04,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9821,0.0179
-W4224941637,Multi-Neuron Functional Link Artificial Neural Network: A Novel Architecture and its Performance for Wind Energy Prediction,10.1109/icscds53736.2022.9760812,2022-04-07,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9841,0.0159
-W4226055681,The Wind Generator’ Power Effective Forecast Method Based on Modified One-Dimensional Convolutional Neural Network and Metaheuristics,10.1007/978-3-031-03877-8_7,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9763,0.0237
-W4280605544,Stochastic configuration network based on improved whale optimization algorithm for nonstationary time series prediction,10.1002/for.2870,2022-05-31,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9976,0.0023999999999999
-W4281642482,Hybrid Short-Term Wind Power Prediction Based on Markov Chain,10.3389/fenrg.2022.899692,2022-05-27,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9623,0.0376999999999999
-W4283775384,Ultra-short-term wind power prediction based on PVMD-ESMA-DELM,10.1016/j.egyr.2022.06.079,2022-11-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9905,0.0094999999999999
-W4285385645,The linear-nonlinear data preprocessing based hybrid (LNDH) models for wind power forecasting,10.1108/jm2-04-2021-0092,2022-07-15,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9804,0.0195999999999999
-W4285392382,Deep-Learning Model Selection and Parameter Estimation from a Wind Power Farm in Taiwan,10.3390/app12147067,2022-07-13,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9799,0.0201
-W4288783079,An Interval Analysis Scheme Based on Empirical Error and MCMC to Quantify Uncertainty of Wind Speed,10.1109/tia.2022.3195185,2022-11-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9603,0.0396999999999999
-W4289656837,Applications of Kalman Filtering in Time Series Prediction,10.1007/978-3-031-13835-5_47,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9893,0.0107
-W4293317551,A novel few-shot learning approach for wind power prediction applying secondary evolutionary generative adversarial network,10.1016/j.energy.2022.125276,2022-12-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9263,0.0736999999999999
-W4295135811,Small Wind Turbine Power Forecasting Using Long Short-Term Memory Networks for Energy Management Systems,10.1007/978-3-031-15471-3_15,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9649,0.0351
-W4312530561,Wind Power Forecast Based on Multiple Echo States,10.1007/978-981-19-6135-9_23,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9913,0.0087
-W4323521266,High Resolution Display Model of Wind Profile Radar Based on Multi-core Liquid State Machine,10.1109/icaml57167.2022.00054,2022-07-01,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9328,0.0672
-W4324286179,SHORT-TERM WIND SPEED FORECASTING USING DEEP VARIATIONAL LSTM,10.32010/26166127.2022.5.2.254.272,2022-12-31,2022,Tlate,2022,2003.0,2022.0,0.0,548.0,548.0,0.9061,0.0938999999999999
-W3090194070,Short-term Wind Speed Forecasting with the Extreme Learning Machine using Tukey’s Biweight Criterion and L1 Regularization,10.1109/icpsasia48933.2020.9208457,2020-07-01,2020,TODlate,2020,2003.0,2023.0,3.0,548.0,548.0,0.9919,0.0080999999999999
-W4361861277,WTLA: Time Series Prediction Based on Wind Turbine Oil Temperature,10.1109/icpeca56706.2023.10075807,2023-01-29,2023,Tlate,2023,2003.0,2023.0,0.0,548.0,548.0,0.9779,0.0221
-W4367016341,Wind power prediction based on long short-term memory neural network,10.1109/nnice58320.2023.10105768,2023-02-24,2023,Tlate,2023,2003.0,2023.0,0.0,548.0,548.0,0.9686,0.0313999999999999
-W4367312001,Ultra-Short-Term Wind Power Prediction Based on LSTM with Loss Shrinkage Adam,10.3390/en16093789,2023-04-28,2023,Tlate,2023,2003.0,2023.0,0.0,548.0,548.0,0.9842,0.0158
-W4385080074,Multi-Objective Spiking Neural Network for Optimal Wind Power Prediction Interval,10.1109/iscas46773.2023.10181537,2023-05-21,2023,Tlate,2023,2003.0,2023.0,0.0,548.0,548.0,0.995,0.005
-W4385347017,A Novel Twin Support Vector Regression Model for Wind Speed Time-Series Interval Prediction,10.3390/en16155656,2023-07-27,2023,Tlate,2023,2003.0,2023.0,0.0,548.0,548.0,0.9691,0.0309
-W4386822819,Parameter Identification of Wiener Model Based on LSTM Neural Network,10.23919/ccc58697.2023.10240737,2023-07-24,2023,Tlate,2023,2003.0,2023.0,0.0,548.0,548.0,0.9883,0.0117
-W4390581969,Wind Power Short-Term Time-Series Prediction Using an Ensemble of Neural Networks,10.3390/en17010264,2024-01-04,2024,Tlate,2024,2003.0,2024.0,0.0,548.0,548.0,0.9733,0.0266999999999999
-W4390789089,A wind speed interval prediction method for reducing noise uncertainty,10.1177/0309524x231217262,2024-01-12,2024,Tlate,2024,2003.0,2024.0,0.0,548.0,548.0,0.9741,0.0259
-W4391228141,Meta-reservoir computing for learning a time series predictive model of wind power,10.3389/fenrg.2023.1321917,2024-01-25,2024,Tlate,2024,2003.0,2024.0,0.0,548.0,548.0,0.9586,0.0413999999999999
-W4394809207,LSTM Short-Term Wind Power Prediction Method Based on Data Preprocessing and Variational Modal Decomposition for Soft Sensors,10.3390/s24082521,2024-04-15,2024,Tlate,2024,2003.0,2024.0,0.0,548.0,548.0,0.9758,0.0242
-W4401770276,Wind Energy Forecasting Based on Grammatical Evolution,10.36222/ejt.1394289,2024-01-25,2024,Tlate,2024,2003.0,2024.0,0.0,548.0,548.0,0.9862,0.0138
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2099631309,A Fuzzy Model for Wind Speed Prediction and Power Generation in Wind Parks Using Spatial Correlation,10.1109/tec.2003.821865,2004-06-01,2004,Tlate,2004,2003.0,2004.0,0.0,580.0,580.0
+W2102169649,Complex-valued estimation of wind profile and wind power,10.1109/melcon.2004.1348231,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,580.0,580.0
+W2126328815,Nonlinear Model Identification of Wind Turbine With a Neural Network,10.1109/tec.2004.827715,2004-09-01,2004,Tlate,2004,2003.0,2004.0,0.0,580.0,580.0
+W2156058397,Wind power prediction using recurrent multilayer perceptron neural networks,10.1109/pes.2003.1270992,2004-06-15,2004,Tlate,2004,2003.0,2004.0,0.0,580.0,580.0
+W1527935150,Complex-valued neural network schemes for online processing of wind signal,10.1109/neurel.2004.1416586,2005-04-12,2005,Tlate,2005,2003.0,2005.0,0.0,580.0,580.0
+W1590869641,Prediction of wind turbine power using deterministic and nondeterministic methods,10.1109/pes.2004.1373230,2005-03-21,2005,Tlate,2005,2003.0,2005.0,0.0,580.0,580.0
+W2742009261,Power Curve Characterization I: Improving the Bin Method,10.24084/repqj03.304,2005-03-01,2005,Tlate,2005,2003.0,2005.0,0.0,580.0,580.0
+W1556986061,Improved Wind Power Forecasting Using a Combined Neuro-fuzzy and Artificial Neural Network Model,10.1007/11752912_13,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2023785812,Two Models Switched Predictive Pitch Control for Wind Turbine Based on Improved Incremental SVR,10.1109/wcica.2006.1713423,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2047063224,Complex-valued forecasting of wind profile,10.1016/j.renene.2005.07.006,2006-09-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2068234416,Locally recurrent neural networks for long-term wind speed and power prediction,10.1016/j.neucom.2005.02.003,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2105836192,Training a FIS with EPSO under an Entropy Criterion for Wind Power prediction,10.1109/pmaps.2006.360208,2006-06-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2113350326,Long-Term Wind Speed and Power Forecasting Using Local Recurrent Neural Network Models,10.1109/tec.2005.847954,2006-03-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2127925682,Grey Predictor for Wind Energy Conversion Systems Output Power Prediction,10.1109/tpwrs.2006.879246,2006-08-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2140267819,Locally recurrent neural networks optimal filtering algorithms: application to wind speed prediction using spatial correlation,10.1109/ijcnn.2005.1556353,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2155188928,Better prediction models for renewables by training with entropy concepts,10.1109/pes.2006.1709505,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2155335390,Application of Fuzzy Lattice Neurocomputing (FLN) for Environmental Data Estimation,10.1109/fuzzy.2006.1681734,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2172014478,Innovative Short-Term Wind Generation Prediction Techniques,10.1109/psce.2006.296250,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W2987749023,Innovative short-term wind generation prediction techniques,10.1109/pes.2006.1709026,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,580.0,580.0
+W1981875319,Short term wind power forecasting using adaptive neuro-fuzzy inference systems,10.1109/aupec.2007.4548099,2007-12-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W1992827946,A locally recurrent fuzzy neural network with application to the wind speed prediction using spatial correlation,10.1016/j.neucom.2006.01.032,2007-03-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2009680990,Locally recurrent neural networks for wind speed prediction using spatial correlation,10.1016/j.ins.2007.05.024,2007-12-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2043895976,Taboo Search Algorithm Based ANN Model for Wind Speed Prediction,10.1109/iciea.2007.4318883,2007-05-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2051006518,Short term wind power forecasting using hybrid intelligent systems,10.1109/pes.2007.385453,2007-06-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2099408285,Wind Speed Forecasting Based on Support Vector Machine with Forecasting Error Estimation,10.1109/icmlc.2007.4370612,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2138647522,Wind Power Estimation Using Artificial Neural Network,10.1061/(asce)0733-9402(2007)133:1(46),2007-03-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2169139531,The Comparison of BP Network and RBF Network in Wind Power Prediction Application,10.1109/bicta.2007.4806444,2007-09-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2539519787,Prediction of Wind Power Generation based on Chaotic Phase Space Reconstruction Models,10.1109/peds.2007.4487786,2007-11-01,2007,Tlate,2007,2003.0,2007.0,0.0,580.0,580.0
+W2003486268,Improvement in wind power forecasting based on information entropy-related concepts,10.1109/pes.2008.4596932,2008-07-01,2008,Tlate,2008,2003.0,2008.0,0.0,580.0,580.0
+W2107572420,Wind shear forecasting by Chaotic Oscillatory-based Neural Networks (CONN) with Lee Oscillator (retrograde signalling) model,10.1109/ijcnn.2008.4634078,2008-06-01,2008,Tlate,2008,2003.0,2008.0,0.0,580.0,580.0
+W2109109452,SVR-Based Soft Sensor for Effective Wind Speed of Large-Scale Variable Speed Wind Turbine,10.1109/icnc.2008.890,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,580.0,580.0
+W104452911,Hybrid learning machines,10.1016/j.neucom.2009.02.017,2009-08-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W122187672,Wind Energy Production Forecasting,10.1007/978-0-387-85437-3_1,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W1536925122,Wind Speed Forecasting Using a Hybrid Neural-Evolutive Approach,10.1007/978-3-642-05258-3_53,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W1537437752,Experiments and Reference Models in Training Neural Networks for Short-Term Wind Power Forecasting in Electricity Markets,10.1007/978-3-642-02478-8_161,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W157305875,Neuro-Fuzzy Versus Traditional Models for Forecasting Wind Energy Production,10.1007/978-0-8176-4799-5_23,2009-10-31,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W1969141215,Wind speed prediction based on simple meteorological data using artificial neural network,10.1109/indin.2009.5195882,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2025458787,Accurate short-term wind speed prediction by exploiting diversity in input data using banks of artificial neural networks,10.1016/j.neucom.2008.09.010,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2030652829,High Order Neural Networks for wind speed time series prediction,10.1109/ijcnn.2009.5178893,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2047600880,Pitch angle control in wind turbines above the rated wind speed by multi-layer perceptron and radial basis function neural networks,10.1016/j.eswa.2009.02.014,2009-08-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2084960082,Research on modeling of wind turbine based on LS-SVM,10.1109/supergen.2009.5348180,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2089082309,Simple Wind Power Prediction System Using Self-Tuning Fuzzy Reasoning and Error Persistent Model,10.1541/ieejpes.129.614,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2091392320,Direct multi-step prediction of wind speed based on chaos analysis and DRNN,10.1109/supergen.2009.5348114,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2113196393,Research on wind power forecasting method using phase space reconstruction and artificial neural network,10.1109/supergen.2009.5348196,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2119244117,Application of neural networks in wind power (generation) prediction,10.1109/supergen.2009.5348160,2009-04-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2120912971,A new strategy for wind speed forecasting using artificial intelligent methods,10.1016/j.renene.2008.04.017,2009-03-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2123627893,Echo-state-network-based real-time wind speed estimation for wind power generation,10.1109/ijcnn.2009.5178795,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2128213857,Forecasting the Wind Generation Using a Two-Stage Network Based on Meteorological Information,10.1109/tec.2008.2001457,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2129830174,The development of wind velocity control system based on PSD neural networks,10.1109/iciea.2009.5138355,2009-05-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2138445550,Predicting Wind Farm Electricity Output: A Neural Network Empirical Modeling Approach,10.1109/appeec.2009.4918623,2009-03-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2151235728,Application of NBTree to selection of meteorological variables in wind speed prediction,10.1109/td-asia.2009.5356831,2009-10-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2156250920,"Short term wind speed forecasting in La Venta, Oaxaca, México, using artificial neural networks",10.1016/j.renene.2008.03.014,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2165133029,The Estimation of Wind Turbine Pitch Angle Based on ANN,10.1109/icinis.2009.153,2009-11-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W2168087842,ARIMA vs. Neural networks for wind speed forecasting,10.1109/cimsa.2009.5069932,2009-05-01,2009,Tlate,2009,2003.0,2009.0,0.0,580.0,580.0
+W1971273683,Short-time wind speed prediction for wind farm based on improved neural network,10.1109/wcica.2010.5554531,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W1971890226,Short-term wind speed prediction using support vector regression,10.1109/pes.2010.5589418,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W1995311359,Combining simulate anneal algorithm with support vector regression to forecast wind speed,10.1109/iita-grs.2010.5603274,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W1996131336,Wind speed forecasting of genetic neural model based on rough set theory,10.1109/cris.2010.5617533,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W2022111921,Wind Prediction Based on Improved BP Artificial Neural Network in Wind Farm,10.1109/icece.2010.630,2010-06-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W2030880824,Forecasting of wind speed based on wavelet analysis and support vector machine,10.1109/pedg.2010.5545899,2010-06-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W2048686458,A combined prediction method of wind farm power,10.1109/cris.2010.5617532,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W2068429636,Wind speed and power forecasting based on RBF neural network,10.1109/iccasm.2010.5619079,2010-10-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W2100374561,Information theoretic learning applied to wind power modeling,10.1109/ijcnn.2010.5596362,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,580.0,580.0
+W1593884093,Wind Turbines States Classification by a Fuzzy-ART Neural Network with a Stereographic Projection as a Signal Normalization,10.1007/978-3-642-20267-4_24,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W1999934403,Short-Term Wind Speed Forecasting Based On Fuzzy Artmap,10.1080/15435075.2010.529784,2011-02-11,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2003611638,Combined Forecasting for Short-Term Output Power of Wind Farm,10.4028/www.scientific.net/amr.347-353.3551,2011-10-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2036551258,Wind speed prediction and error distribution based on rational sample organisation for Elman recursion neural networks,10.1504/ijamechs.2011.045006,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2055659379,A Wind Power Forecasting Method and Its Confidence Interval Estimation,10.1541/ieejeiss.131.1672,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2056984388,Interpolation of missing wind data based on ANFIS,10.1016/j.renene.2010.08.033,2011-03-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2074731353,Study of wind farm power output predicting model based on nonlinear time series,10.1109/icems.2011.6073967,2011-08-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2081297263,Higher Order Wavelet Neural Networks with Kalman learning for wind speed forecasting,10.1109/ciasg.2011.5953332,2011-04-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2093263590,Wind farm power prediction based on wavelet decomposition and chaotic time series,10.1016/j.eswa.2011.02.176,2011-09-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2094885065,Treatment methodology of erroneous and missing data in wind farm dataset,10.1109/ssd.2011.5767422,2011-03-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2129208650,"Short Term Wind Speed Forecasting with ANN in Batman, Turkey",10.5755/j01.eee.107.1.9078,2011-01-04,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2136486514,Wind power prediction using time-series analysis base on rough sets,10.1109/iceice.2011.5777058,2011-04-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2162170255,Radial basis function network wind tunnel wind speed detection algorithm based on PSO,10.1109/ifost.2011.6021242,2011-08-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2326871546,Wind speed short term forecast by neuro fuzzy modeling with aid of Mutual Information at Manjil Wind Power Plant,10.1109/iccke.2011.6413314,2011-10-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W2397438985,USING NEURAL NETWORKS TO FORECAST RENEWABLE ENERGY RESOURCES,10.5220/0003684204010404,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W50708483,Chaotic Prediction Method of Short-Term Wind Speed,10.1007/978-3-642-25194-8_58,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,580.0,580.0
+W181230203,Cerebellar Model Articulation Controller Applied in Short-Term Wind Power Prediction,10.1007/978-3-642-29387-0_52,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W1992994118,Wind Power Prediction Considering the Layout of the Wind Turbines and Wind Direction,10.1109/appeec.2012.6307514,2012-03-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W1994747772,The Ultra-short Term Prediction of Wind Power Based on Chaotic Time Series,10.1016/j.egypro.2012.02.271,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2006558836,Probabilistic Wind Power Forecasting Using Radial Basis Function Neural Networks,10.1109/tpwrs.2012.2187803,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2006840759,Study on output prediction system of wind power generation using complex‐valued neural network with multipoint GPV data,10.1002/tee.21788,2012-11-26,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2020699422,Short term wind speed forecasting based on cluster analysis and ANN in wind farms,10.1117/12.966393,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2022969425,Cerebellar Model Controller Applied in Wind Power Prediction,10.1016/j.phpro.2012.03.388,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2038812829,Adaptive local learning techniques for multiple-step-ahead wind speed forecasting,10.1016/j.epsr.2011.10.008,2012-02-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2041844220,Real-time multi-step predictors from data streams,10.1016/j.physleta.2012.08.058,2012-10-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2059163901,An Intelligent Computing Model for Wind Speed Prediction in Renewable Energy Systems,10.1016/j.proeng.2012.01.875,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2061697258,CMAC Applied in Wind Power Prediction Based on Applied Mechanics,10.4028/www.scientific.net/amr.496.75,2012-03-27,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2080583879,Short and mid-term wind power plants forecasting with ANN,10.1109/icredg.2012.6190456,2012-03-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2085344257,Ultra-short-term wind power prediction using ANN ensemble based on PCA,10.1109/ipemc.2012.6259170,2012-06-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2085894327,Design a Wind Speed Prediction Model Using Probabilistic Fuzzy System,10.1109/tii.2012.2205392,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2088093866,Conditional Simulation of No-Gaussian Stochastic Process Based on Neural Networks,10.4028/www.scientific.net/amr.479-481.1959,2012-02-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2098759308,Comparison of the Extreme Learning Machine with the BP Neural Network for Short-Term Prediction of Wind Power,10.4028/www.scientific.net/amr.608-609.564,2012-12-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2114416520,Feedforward Neural Networks for Very Short Term Wind Speed Forecasting,10.3940/rina.mre.2012.10,2012-09-26,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2156616564,Recent trends on artificial neural networks for prediction of wind energy,10.5897/sre11.2214,2012-04-16,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2204414318,Diffusion Maps and Local Models for Wind Power Prediction,10.1007/978-3-642-33266-1_70,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2268362315,SHORT TERM WIND SPEED PREDICTION USING A NEW HYBRID MODEL WITH PASSIVE CONGREGATION,10.24297/ijct.v3i2a.2809,2012-10-30,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2322882777,Configuration of a Wind Power Forecasting Model based on Fuzzy c-Means Clustering,10.2316/p.2012.788-039,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W2534204673,Wind profile prediction using a Meta-cognitive Fully Complex-valued neural network,10.1109/icoac.2012.6416850,2012-12-01,2012,Tlate,2012,2003.0,2012.0,0.0,580.0,580.0
+W1963631539,Short-Term Wind Speed Forecasting by Using Chaotic Theory and SVM,10.4028/www.scientific.net/amm.300-301.842,2013-02-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1966348288,Short-Term Wind Power Prediction Based on Phase Space Reconstruction Theory,10.4028/www.scientific.net/amm.364.112,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1972678778,Combined Prediction of Wind Power Using Multi-Dimension Embedding Phase Space,10.4028/www.scientific.net/amm.321-324.838,2013-06-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1977092768,A hybrid strategy of short term wind power prediction,10.1016/j.renene.2012.07.022,2013-02-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1980984265,Very Short-Term Generating Power Forecasting for Wind Power Generators Based on Time Series Analysis,10.4236/sgre.2013.42022,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1989972988,A Robust Algorithm for Wind Power Forecasting Based on Projection Pursuit and Back Propagation Neural Network,10.4028/www.scientific.net/amm.291-294.429,2013-02-13,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1991291583,Neural networks for wind power generation forecasting: A case study,10.1109/icnsc.2013.6548818,2013-04-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1995303748,A Combination Model for Short Term Wind Power Forecasting,10.4028/www.scientific.net/amr.791-793.1220,2013-09-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2018991955,A Hybrid Short-Term Wind Speed Forecasting Model Based on Wavelet Decomposition and Extreme Learning Machine,10.4028/www.scientific.net/amr.860-863.361,2013-12-13,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2019564142,Wind speed forecasting for grid code compliance,10.1063/1.4850256,2013-11-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2034245435,Real-Time Prediction of the Wind Power Based on Improved Sustainable Model,10.2991/case-13.2013.29,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2041462432,Support vector regression-based short-term wind power prediction with false neighbours filtered,10.1109/icrera.2013.6749851,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2053262430,A hybrid ARIMA-DENFIS method for wind speed forecasting,10.1109/fuzz-ieee.2013.6622503,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2076127813,Wind Power Output Prediction with BP Neural Network Combining Genetic Algorithms,10.4028/www.scientific.net/amr.860-863.2526,2013-12-13,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2087898379,Knowledge Mining Based on Environmental Simulation Applied to Wind Farm Power Forecasting,10.1155/2013/597562,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2094719108,Long-Term Wind Power Prediction Based on Rough Set,10.4028/www.scientific.net/amm.329.411,2013-06-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2133522559,A combination forecast method based on cross entropy theory for wind power and application in power control,10.1177/0142331213509830,2013-11-08,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2137356002,Review on Methods to Fix Number of Hidden Neurons in Neural Networks,10.1155/2013/425740,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2163836450,Wind Power Forecasting Based on the BP Neural Network,10.4028/www.scientific.net/amm.341-342.1303,2013-07-31,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2189588199,Wind Power Prediction Investigation,10.19026/rjaset.5.4935,2013-02-11,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2537369111,"Hybrid GM(1,1)-NARnet one hour ahead wind power prediction",10.1109/epecs.2013.6713087,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W2550120621,OPTIMIZATION OF THE PERFORMANCE OF THE WIND POWER GENERATION UNIT BY USING DIFFERENT NEURAL NETWORKS,10.47893/ijpsoem.2013.1103,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W3113163869,Chaotic time series prediction model of wind power based on ensemble empirical mode decomposition-approximate entropy and reservoir,10.7498/aps.62.050505,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W85399230,Diffusion Methods for Wind Power Ramp Detection,10.1007/978-3-642-38679-4_9,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,580.0,580.0
+W1971410968,Investigating the use of Echo State Networks for prediction of wind power generation,10.1109/cies.2014.7011844,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W1972665986,"Data Quality, Consistency, and Interpretation Management for Wind Farms by Using Neural Networks",10.1109/ipdpsw.2014.55,2014-05-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W1992725240,RBF Neural Network Wind Power Prediction Based on Chaos Theory,10.4028/www.scientific.net/amr.1070-1072.315,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W1998918265,Combined Prediction of Wind Power with Chaotic Time Series Analysis,10.2174/1874444301406010117,2014-07-25,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2007591051,Ultra-Short-Term Wind Speed and Power Forecast Based on Dynamic Selective Neural Network Ensemble,10.4028/www.scientific.net/amm.568-570.868,2014-06-10,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2036669797,Short-term prediction models for wind speed and wind power,10.1109/icsai.2014.7009282,2014-11-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2041292378,Wind power forecasting without using historical data,10.1109/icaee.2014.6838543,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2054780052,Mathematical morphology-based short-term wind speed prediction using support vector regression,10.1109/isgteurope.2014.7028795,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2059501254,Improving reservoir based wind power forecasting with ensembles,10.1109/smc.2014.6974034,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2072414897,Ultra-short-term wind power prediction using BP neural network,10.1109/iciea.2014.6931497,2014-06-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2075110337,New criteria to fix number of hidden neurons in multilayer perceptron networks for wind speed prediction,10.12989/was.2014.18.6.619,2014-06-25,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2078258445,Dynamic Neural Network Based Very Short-Term Wind Speed Forecasting,10.1260/0309-524x.38.2.121,2014-04-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2087415796,Simulation of Fluctuating Wind Speeds Based on Data-Driven Approaches,10.4028/www.scientific.net/amm.635-637.1618,2014-09-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2088214679,Incremental SVD for Insight into Wind Generation,10.1109/icmla.2014.77,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2099569939,A hybrid WT-FBPNN optimisation algorithm to identify the investment risk of wind power projects,10.1017/s0960129513000832,2014-09-04,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2109291380,Hybrid ARIMA-HyFIS Model for Forecasting Univariate Time Series,10.5120/15880-4852,2014-04-18,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2118041636,Determination of the Representative Time Horizons for Short-term Wind Power Prediction by Using Artificial Neural Networks,10.1080/15567036.2011.561274,2014-06-18,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2149384180,Short-Term Wind Power Forecasting Model based on ICA-BP Neural Network,10.5539/cis.v8n1p1,2014-12-09,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2153954081,Winder Power Prediction Utilizing Manifold Learning Dimensional Reduction Method and Elman Neural Network,10.14257/ijca.2014.7.7.22,2014-07-31,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2328775071,A short-term wind speed forecasting model based on improved QPSO optimizing LSSVM,10.1109/powercon.2014.6993777,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2563341765,Wind Turbine Sensor Data Analysis and Production Forecast,10.1109/ems.2014.88,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W2584577295,Ampacity forecasting using neural networks,10.24084/repqj12.254,2014-04-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W4240657594,Support Vector Machine Enhanced Markov Model for Short TermWind Power Forecast,10.1007/978-3-319-12319-6_3,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,580.0,580.0
+W1511700329,The application of neural network in wind speed forecasting,10.1109/icnsc.2015.7116064,2015-04-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W1519680839,Forecasting and development of a wind speed emulator based on computational intelligence techniques,10.1109/pepqa.2015.7168241,2015-06-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W1581441108,An improved Markov chain model for hour-ahead wind speed prediction,10.1109/chicc.2015.7260949,2015-07-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W1652313029,"Echo state networks, artificial neural networks and fuzzy systems models for improve short-term wind speed forecasting",10.1109/ijcnn.2015.7280687,2015-07-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W1819637982,Multiple Complex Extreme Learning Machine using Holomorphic Mapping for Prediction of Wind Power Generation System,10.5120/ijca2015905735,2015-08-18,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W1988219776,Evaluating probabilistic graphical models for forecasting,10.1109/isap.2015.7325542,2015-09-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2008687724,Hysteretic chaotic operator network and its application in wind speed series prediction,10.1016/j.neucom.2015.03.027,2015-10-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2017945050,Wind Energy Predictions of Small-Scale Turbine Output Using Exponential Smoothing and Feed-Forward Neural Network,10.5963/ijee0502002,2015-04-30,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2029497022,An Interval-Valued Neural Network Approach for Uncertainty Quantification in Short-Term Wind Speed Prediction,10.1109/tnnls.2015.2396933,2015-11-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2073832536,Hidden Markov model with information criteria clustering and extreme learning machine regression for wind forecasting,10.15625/1813-9663/30/4/5510,2015-02-02,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2104352293,Prediction of Wind Power by Chaos and BP Artificial Neural Networks Approach Based on Genetic Algorithm,10.5370/jeet.2015.10.1.041,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2170029924,A Multi Time Scale Wind Power Forecasting Model of a Chaotic Echo State Network Based on a Hybrid Algorithm of Particle Swarm Optimization and Tabu Search,10.3390/en81112317,2015-11-03,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2303414141,Short term wind power forecasting using Chebyshev polynomial trained by ridge extreme learning machine,10.1109/pcitc.2015.7438155,2015-10-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2403583577,Wind Speed and Direction Predictions Based on Multidimensional Support Vector Regression with Data-Dependent Kernel,10.1007/978-3-319-27051-7_36,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,580.0,580.0
+W2254005001,Comparison of Different Neural Network Training Algorithms for Wind Velocity Forecasting,10.4028/www.scientific.net/amm.819.346,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2477021572,An assessment of wavelet based differentiation of noisy electro-oculographic records,10.1016/j.ijpsycho.2016.07.488,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2508339200,Analytical study of Wind power prediction system by using Feed Forward Neural Network,10.1109/iccpeic.2016.7557247,2016-04-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2509857223,Long-Term Wind Speed Forecasting using Spiking Neural Network Optimized by Improved Modified Grey Wolf Optimization Algorithm.,10.21474/ijar01/1132,2016-07-31,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2516301712,Prediction of the wind speed series based on genetic hysteretic Elman network,10.1109/ccdc.2016.7531476,2016-05-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2557917303,A multiple-model based adaptive control algorithm for very-short term wind power forecasting,10.1109/powercon.2016.7753882,2016-09-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2560881534,Comparison Between Neuronal Networks and ANFIS for Wind Speed-Energy Forecasting,10.1007/978-3-319-50880-1_9,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2564259735,Optimized Radial Basis Function Neural Network model for wind power prediction,10.1109/ccip.2016.7802846,2016-08-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2565141427,A new method to predict short-term wind power in the renewable energy systems,10.1504/ijwmc.2016.078214,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2565683757,Multilayer feed forward neural network to predict the speed of wind,10.1109/csitss.2016.7779372,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2576702831,WIND ENERGY POTENTIAL ASSESSMENT BASED ON WIND DIRECTION MODELLING AND MACHINE LEARNING,10.14311/nnw.2016.26.030,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2587135880,Forecasting of wind energy generation using Self-Organizing Maps and Extreme Learning Machines,10.1109/tencon.2016.7848039,2016-11-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2593240461,Multi-scale DBNs regression model and its application in wind speed forecasting,10.1109/imcec.2016.7867434,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2597884361,Short and Mid-Term Wind Power Plants Forecasting With ANN,10.22077/ijpe.2016.508,2016-07-01,2016,Tlate,2016,2003.0,2016.0,0.0,580.0,580.0
+W2622585525,Noise forecast of large wind turbine based on regression analysis and GA-SVR,10.1145/3077584.3077605,2017-04-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2734413262,Wind speed forecasting using an echo state network with nonlinear output functions,10.23919/acc.2017.7963779,2017-05-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2739404822,Application of S-transform-based artificial neural network to wind speed forecasting,10.1109/ptc.2017.7981121,2017-06-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2752881089,Joining fuzzy transform and local learning for wind power forecasting,10.1109/ifsa-scis.2017.8023237,2017-06-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2756708445,A low complexity nonlinear pseudo inverse neural network for short-term wind power prediction,10.1504/ijpec.2017.10007975,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2774360337,Improved BP neural network algorithm to wind power forecast,10.1049/joe.2017.0469,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2790989851,Dempster-shafer based probabilistic fuzzy logic system for wind speed prediction,10.1109/ifuzzy.2017.8311787,2017-11-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W4249861048,A low complexity nonlinear pseudo inverse neural network for short-term wind power prediction,10.1504/ijpec.2017.087320,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,580.0,580.0
+W2793356179,Day-Ahead Wind Energy Forecasting Using Feed Forward Neural Network,10.1007/978-981-10-6977-2_20,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2794583019,Short-term wind speed prediction based on the wavelet transformation and Adaboost neural network,10.1088/1755-1315/136/1/012008,2018-03-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2797895653,TRSWA-BP Neural Network for Dynamic Wind Power Forecasting Based on Entropy Evaluation,10.3390/e20040283,2018-04-13,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2806790807,Determination of Adequate Hidden Neurons in Combo Neural Network Using New Formulation and Fine Tuning with IMGWOA for Enrich Wind-Speed Forecasting,10.5958/0975-8089.2018.00010.6,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2810045438,Wind power forecasting based on chaos and wavelet packet theory,10.1109/iciea.2018.8397966,2018-05-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2811373939,"Short-term wind power data forecasting by particle swarm optimization dynamic GM(1,1) model",10.1109/iciea.2018.8397749,2018-05-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2836333943,Improved Elman neural network and its application,10.1109/ccdc.2018.8407152,2018-06-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2885321551,Assessment of Wind Power Generation,10.1109/iceast.2018.8434443,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2890911522,Wind Speed Forecasting using Different Neural Network Algorithms,10.1109/iementech.2018.8465313,2018-05-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2898900925,Wind Prediction Performance of Complex Neural Network with ReLU Activation Function,10.23919/sice.2018.8492660,2018-09-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2899154372,Short-term Wind Speed Forecasting Model Based on Spiking Neural Network,10.1109/icamechs.2018.8507102,2018-08-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2900159831,Wind Power Ramp Events Ordinal Prediction Using Minimum Complexity Echo State Networks,10.1007/978-3-030-03496-2_21,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2900534370,Wind Speed Intervals Prediction using Meta-cognitive Approach,10.1016/j.procs.2018.10.501,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2905774806,Wind Power Load Forecasting Based on Incremental BP Neural Network,10.1109/ei2.2018.8582315,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2906094399,Wind Power Forecast by Using Improved Radial Basis Function Neural Network,10.1109/pesgm.2018.8586283,2018-08-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2912101640,Wind Speed Time Series Forecasting Using a Neural Network Model Inspired Biologically,10.1109/la-cci.2018.8625251,2018-11-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2912900016,An Explicit Analytical Estimation of the Validity of the Tanimoto Similarity by Confidence Intervals in Mathematical Statistics,10.1109/wcica.2018.8630700,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2914456148,Wind Speed Forecasting Using Improved Random Vector Functional Link Network,10.1109/ssci.2018.8628822,2018-11-01,2018,Tlate,2018,2003.0,2018.0,0.0,580.0,580.0
+W2917392370,Kernel Ridge Regression Model Based on Beta-Noise and Its Application in Short-Term Wind Speed Forecasting,10.3390/sym11020282,2019-02-22,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2946048543,New Correlation Technique for RE Power Forecasting using Neural Networks,10.1109/icees.2019.8719320,2019-02-01,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2948290060,Boosting Wavelet Neural Networks Using Evolutionary Algorithms for Short-Term Wind Speed Time Series Forecasting,10.1007/978-3-030-20521-8_2,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2969487161,An Improved ELM Model Based on CEEMD-LZC and Manifold Learning for Short-Term Wind Power Prediction,10.1109/access.2019.2936828,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2970132438,APPLICATION OF DECISION TREE METHODS FOR WIND SPEED ESTIMATION,10.36222/ejt.558914,2019-06-30,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2977330618,Ultra short‐term probability prediction of wind power based on LSTM network and condition normal distribution,10.1002/we.2414,2019-09-30,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2982008978,Research on Wind Power Prediction Method Based on Convolutional Neural Network and Genetic Algorithm,10.1109/isgt-asia.2019.8880918,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W2991537496,Convolutional Neural Network for Short-term Wind Power Forecasting,10.1109/isgteurope.2019.8905432,2019-09-01,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W3156443864,WSBP/NWBP small-world neural network and its performance for wind power forecasting,10.17775/cseejpes.2019.00070,2019-08-01,2019,Tlate,2019,2003.0,2019.0,0.0,580.0,580.0
+W3036786198,Short-term Wind power Prediction Model Based on Cuckoo Algorithm and BP neural Network,10.1109/aeees48850.2020.9121389,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3038312557,Research on Wind Power Ultra-short-term Forecasting Method Based on PCA-LSTM,10.1088/1755-1315/508/1/012068,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3082156068,Comparative performance of AI methods for wind power forecast in Portugal,10.1002/we.2556,2020-08-17,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3083492053,"An intelligent hybrid model of neuro Wavelet, time series and Recurrent Kalman Filter for wind speed forecasting",10.1016/j.seta.2020.100802,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3084151167,Estimations of Confidence Intervals for Six Common Similarity Indices by Numerical Simulations,10.23919/ccc50068.2020.9189093,2020-07-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3089774652,A learning-based short-term wind speed forecasting approach through spiking neural networks,10.1504/ijamechs.2020.109907,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3090194070,Short-term Wind Speed Forecasting with the Extreme Learning Machine using Tukey’s Biweight Criterion and L1 Regularization,10.1109/icpsasia48933.2020.9208457,2020-07-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3096253243,Wind Turbine Performance optimization Based on Statistical Data,10.1109/icma49215.2020.9233527,2020-10-13,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3111253793,A New Hybrid Forecasting Architecture of Wind Power Based on A Newly Developed Temporal Convolutional Networks,10.1109/ddcls49620.2020.9275243,2020-11-20,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3135617126,Wind Speed Time Series Prediction Using a Single Dendritic Neuron Model,10.1109/mlbdbi51377.2020.00031,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3156458605,An Efficient Method for Wind Power Generation Forecasting by LSTM in Consideration of Overfitting Prevention,10.1016/j.ifacol.2020.12.1008,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W4239128023,Adaptive Neuro-fuzzy Inference System Based Short Term Wind Speed Forecasting,10.35940/ijitee.e2252.039520,2020-03-30,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W4241519012,A learning-based short-term wind speed forecasting approach through spiking neural networks,10.1504/ijamechs.2020.10032096,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,580.0,580.0
+W3121804113,Wind speed and power prediction using MK-PINN,10.1504/ijpec.2021.10035218,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3137964336,Short-term wind power forecasting model based on multi-feature extraction and CNN-LSTM,10.1088/1755-1315/702/1/012019,2021-03-01,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3155968397,An application of a feed-forward neural network model for wind speed predictions,10.1080/14786451.2021.1915315,2021-04-20,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3183133565,A Theil coefficient-based combination prediction method with interval heterogeneous information for wind energy prediction,10.3233/jifs-210004,2021-08-11,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3183654863,Forecasting Wind Speed Time Series Via Dendritic Neural Regression,10.1109/mci.2021.3084416,2021-08-01,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3187034478,Super Local Models for Wind Power Detection,10.1007/978-3-030-86271-8_29,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3199589513,Wind Speed Forecasting via Multi-task Learning,10.1109/ijcnn52387.2021.9534047,2021-07-18,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3199781711,Artificial Neural Network Based Prediction Of Wind Turbine Power Curve Using Various Training Algorithms,10.32393/csme.2021.136,2021-06-27,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3201041109,Approach for short-term wind power prediction via kernel principal component analysis and echo state network optimized by improved particle swarm optimization algorithm,10.1177/01423312211046421,2021-09-18,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3206199680,Theory-guided Output Feedback Neural Network (Tg-OFNN) for Short-term Wind Power Forecasting,10.23919/ccc52363.2021.9550331,2021-07-26,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3209900377,Macromodel development for Wind Speed Estimation Using RBF-SVM,10.1109/gucon50781.2021.9573536,2021-09-24,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3211238528,Wind power prediction based on wavelet denoising and improved slime mold algorithm optimized support vector machine,10.1177/0309524x211056822,2021-10-28,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3214808059,Prediction of short-term wind power based on ESN improved by VMD,10.1109/ccdc52312.2021.9601700,2021-05-22,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W4200480013,Multi-kernel based Random Vector Functional Link Neural Network for Short-term Prediction of Wind Speed,10.1109/apsit52773.2021.9641314,2021-10-08,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W4225815563,A New Neural Networks Approach Used to Improve Wind Speed Time Series Forecasting,10.46657/ajresd.2021.3.2.4,2021-12-15,2021,Tlate,2021,2003.0,2021.0,0.0,580.0,580.0
+W3210987464,"A Hybrid Optimized Model of Adaptive Neuro-Fuzzy Inference System, Recurrent Kalman Filter and Neuro-Wavelet for Wind Power Forecasting Driven by DFIG",10.1016/j.energy.2021.122367,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4210619220,Wind Power Prediction Based on a Hybrid Granular Chaotic Time Series Model,10.3389/fenrg.2021.823786,2022-02-04,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4224941637,Multi-Neuron Functional Link Artificial Neural Network: A Novel Architecture and its Performance for Wind Energy Prediction,10.1109/icscds53736.2022.9760812,2022-04-07,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4226055681,The Wind Generator’ Power Effective Forecast Method Based on Modified One-Dimensional Convolutional Neural Network and Metaheuristics,10.1007/978-3-031-03877-8_7,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4280605544,Stochastic configuration network based on improved whale optimization algorithm for nonstationary time series prediction,10.1002/for.2870,2022-05-31,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4281642482,Hybrid Short-Term Wind Power Prediction Based on Markov Chain,10.3389/fenrg.2022.899692,2022-05-27,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4283775384,Ultra-short-term wind power prediction based on PVMD-ESMA-DELM,10.1016/j.egyr.2022.06.079,2022-11-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4285385645,The linear-nonlinear data preprocessing based hybrid (LNDH) models for wind power forecasting,10.1108/jm2-04-2021-0092,2022-07-15,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4285392382,Deep-Learning Model Selection and Parameter Estimation from a Wind Power Farm in Taiwan,10.3390/app12147067,2022-07-13,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4288783079,An Interval Analysis Scheme Based on Empirical Error and MCMC to Quantify Uncertainty of Wind Speed,10.1109/tia.2022.3195185,2022-11-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4289656837,Applications of Kalman Filtering in Time Series Prediction,10.1007/978-3-031-13835-5_47,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4293317551,A novel few-shot learning approach for wind power prediction applying secondary evolutionary generative adversarial network,10.1016/j.energy.2022.125276,2022-12-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4295135811,Small Wind Turbine Power Forecasting Using Long Short-Term Memory Networks for Energy Management Systems,10.1007/978-3-031-15471-3_15,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4312530561,Wind Power Forecast Based on Multiple Echo States,10.1007/978-981-19-6135-9_23,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4324286179,SHORT-TERM WIND SPEED FORECASTING USING DEEP VARIATIONAL LSTM,10.32010/26166127.2022.5.2.254.272,2022-12-31,2022,Tlate,2022,2003.0,2022.0,0.0,580.0,580.0
+W4367016341,Wind power prediction based on long short-term memory neural network,10.1109/nnice58320.2023.10105768,2023-02-24,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4367312001,Ultra-Short-Term Wind Power Prediction Based on LSTM with Loss Shrinkage Adam,10.3390/en16093789,2023-04-28,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4385080074,Multi-Objective Spiking Neural Network for Optimal Wind Power Prediction Interval,10.1109/iscas46773.2023.10181537,2023-05-21,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4385347017,A Novel Twin Support Vector Regression Model for Wind Speed Time-Series Interval Prediction,10.3390/en16155656,2023-07-27,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4386822819,Parameter Identification of Wiener Model Based on LSTM Neural Network,10.23919/ccc58697.2023.10240737,2023-07-24,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4387979062,Twin extreme learning machine based on heteroskedastic Gaussian noise model and its application in short-term wind-speed forecasting,10.3233/jifs-232121,2023-12-02,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4391094012,Analyzing Convolutional Neural Networks as feature extractors for Video Regression,10.1109/iccubea58933.2023.10392012,2023-08-18,2023,Tlate,2023,2003.0,2023.0,0.0,580.0,580.0
+W4390581969,Wind Power Short-Term Time-Series Prediction Using an Ensemble of Neural Networks,10.3390/en17010264,2024-01-04,2024,Tlate,2024,2003.0,2024.0,0.0,580.0,580.0
+W4390789089,A wind speed interval prediction method for reducing noise uncertainty,10.1177/0309524x231217262,2024-01-12,2024,Tlate,2024,2003.0,2024.0,0.0,580.0,580.0
+W4391228141,Meta-reservoir computing for learning a time series predictive model of wind power,10.3389/fenrg.2023.1321917,2024-01-25,2024,Tlate,2024,2003.0,2024.0,0.0,580.0,580.0
+W4394809207,LSTM Short-Term Wind Power Prediction Method Based on Data Preprocessing and Variational Modal Decomposition for Soft Sensors,10.3390/s24082521,2024-04-15,2024,Tlate,2024,2003.0,2024.0,0.0,580.0,580.0
+W4401770276,Wind Energy Forecasting Based on Grammatical Evolution,10.36222/ejt.1394289,2024-01-25,2024,Tlate,2024,2003.0,2024.0,0.0,580.0,580.0

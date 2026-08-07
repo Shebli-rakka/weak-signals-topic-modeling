@@ -1,99 +1,143 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2115006687,KNOWLEDGE GRAPH ANALYSIS OF PARTICLES IN JAPANESE,10.1163/9789401206365_013,2008-01-01,2008,Tlate,2008,1997.0,2008.0,0.0,2.0,68.0,0.9752,0.0248
-W2044696584,OpenKN: an open knowledge computational engine for network big data,10.5555/3191835.3191963,2014-08-17,2014,TOAlate,2014,2015.0,2016.0,2.0,68.0,68.0,0.9989,0.0010999999999999
-W4239939300,OpenKN: An open knowledge computational engine for network big data,10.1109/asonam.2014.6921655,2014-08-01,2014,TOAlate,2014,2015.0,2016.0,2.0,68.0,68.0,0.9992,0.0008
-W2405901074,On Statistical Characteristics of Real-Life Knowledge Graphs,10.1007/978-3-319-29006-5_4,2016-01-01,2016,Tlate,2016,2015.0,2016.0,0.0,68.0,68.0,0.9996,0.0003999999999999
-W2554570283,"Knowledge Graph and Semantic Computing: Semantic, Knowledge, and Linked Big Data",10.1007/978-981-10-3168-7,2016-01-01,2016,Tlate,2016,2015.0,2016.0,0.0,68.0,68.0,0.9332,0.0667999999999999
-W1959423761,Knowledge bases in the age of big data analytics,10.14778/2733004.2733069,2014-08-01,2014,TOAlate,2014,2015.0,2017.0,3.0,68.0,68.0,0.9996,0.0003999999999999
-W1932895033,Open Data collection using mobile phones based on CKAN platform,10.15439/2015f128,2015-10-11,2015,TODlate,2015,2015.0,2017.0,2.0,68.0,68.0,0.9912,0.0088
-W2747301387,Analysis of Benefits for Knowledge Workers Expected from Knowledge-Graph-Based Information Systems,10.1007/978-3-319-66996-0_3,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,68.0,68.0,0.9906,0.0093999999999999
-W2753634301,An Ontology-Based Data Organization Method,10.1109/cbd.2017.31,2017-08-01,2017,Tlate,2017,2015.0,2017.0,0.0,68.0,68.0,0.9945,0.0054999999999999
-W2763044883,Tools and Infrastructure for Supporting Enterprise Knowledge Graphs,10.1007/978-3-319-69179-4_60,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,68.0,68.0,0.9933,0.0067
-W2782590765,Schema engineering for enterprise knowledge graphs: A reflecting survey and case study,10.1109/intelcis.2017.8260074,2017-12-01,2017,Tlate,2017,2015.0,2017.0,0.0,68.0,68.0,0.9426,0.0574
-W2890902769,A Survey of Techniques for Constructing Chinese Knowledge Graphs and Their Applications,10.3390/su10093245,2018-09-11,2018,Tlate,2018,2015.0,2018.0,0.0,68.0,68.0,0.9965,0.0034999999999999
-W3080107865,Review on Knowledge Graph Techniques,10.3969/j.issn.1001-0548.2016.04.012,2016-07-01,2016,TODlate,2016,2015.0,2019.0,3.0,68.0,68.0,0.9702,0.0298
-W2933602294,Knowledge Graphs: New Directions for Knowledge Representation on the Semantic Web (Dagstuhl Seminar 18371),10.4230/dagrep.8.9.29,2019-03-25,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9094,0.0906
-W2944959348,Construction Method of Domain Knowledge Graph Based on Big Data-driven,10.1109/infoman.2019.8714664,2019-03-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9546,0.0453999999999999
-W2947869079,Enhancing Knowledge Graphs with Data Representatives,10.5220/0007677400490060,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9992,0.0008
-W2952740554,Chapter 10 Introduction to Chinese Knowledge Graphs and their Applications,10.1108/978-1-78756-679-820191010,2019-06-17,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9965,0.0034999999999999
-W2971236308,Mapping ERD to Knowledge Graph,10.1109/services.2019.00038,2019-07-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9983,0.0017
-W2972751265,Introducing Knowledge Graphs to Decision Support Systems Design,10.1007/978-3-030-29608-7_1,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9958,0.0041999999999999
-W2974448196,Construction Research and Application of Poverty Alleviation Knowledge Graph,10.1007/978-3-030-30952-7_42,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9969,0.0030999999999999
-W2987381435,Enterprise Knowledge Graph From Specific Business Task to Enterprise Knowledge Management,10.1145/3357384.3360314,2019-11-03,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9918,0.0081999999999999
-W3001571659,KGMap,10.1145/3369114.3369146,2019-10-26,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9954,0.0046
-W3136296618,Industry-scale Knowledge Graphs: Lessons and Challenges,10.1145/3329781.3332266,2019-04-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9897,0.0102999999999999
-W4251535118,Knowledge Graph and Semantic Computing. Knowledge Computing and Language Understanding,10.1007/978-981-13-3146-6,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,68.0,68.0,0.9801,0.0199
-W3000785277,Semantic Technology,10.1007/978-981-15-3412-6,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9995,0.0004999999999999
-W3006424631,Bringing Semantic Knowledge Graph Technology to Your Data,10.1109/ms.2019.2957526,2020-03-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9979,0.0020999999999999
-W3007052744,EasyKG: An End-to-End Knowledge Graph Construction System,10.1007/978-981-15-3412-6_22,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9997,0.0002999999999999
-W3015409108,A Survey on Application of Knowledge Graph,10.1088/1742-6596/1487/1/012016,2020-03-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9962,0.0038
-W3016646566,Semi-automated construction of a knowledge graph with template,10.1088/1757-899x/782/3/032054,2020-03-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9864,0.0135999999999999
-W3021744181,"Knowledge Graph from Informal Text: Architecture, Components, Algorithms and Applications",10.1007/978-981-15-3357-0_6,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9994,0.0006
-W3042291192,Chapter 2 Knowledge Graphs: The Layered Perspective,10.1007/978-3-030-53199-7_2,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9451,0.0548999999999999
-W3042726355,Survey of Knowledge Graph Approaches and Applications,10.32604/jai.2020.09968,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9928,0.0071999999999999
-W3043587343,Crowdsourced requirements generation for automatic testing via knowledge graph,10.1145/3395363.3404363,2020-07-18,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9894,0.0106
-W3080840983,Domain Specific Knowledge Graphs as a Service to the Public,10.1145/3394486.3403330,2020-08-20,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.994,0.006
-W3092243156,Data Analysis Based on Knowledge Graph,10.1007/978-3-030-61108-8_37,2020-10-08,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9978,0.0021999999999999
-W3100275133,How to Effectively Make and Use Knowledge Graphs Through Collaborative Activities: A Socio-Technical Perspective,10.1007/978-3-030-62412-5_15,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.992,0.008
-W3132192415,A General Solution and Practice for Automatically Constructing Domain Knowledge Graph,10.1109/iccc51575.2020.9344946,2020-12-11,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9995,0.0004999999999999
-W3159990539,Knowledge Graph construction of Thangka icon characters based on Neo4j,10.1109/ichci51889.2020.00054,2020-12-01,2020,Tlate,2020,2015.0,2020.0,0.0,68.0,68.0,0.9982,0.0018
-W3010336026,Knowledge Graphs,10.1145/3447772,2021-07-02,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9998,0.0001999999999999
-W3115042635,A Schema-Driven Synthetic Knowledge Graph Generation Approach With Extended Graph Differential Dependencies (GDDxs),10.1109/access.2020.3048186,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9998,0.0001999999999999
-W3128680570,Agriculture Knowledge Graph Construction and Application,10.1088/1742-6596/1756/1/012010,2021-02-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9126,0.0874
-W3133591663,Enterprise knowledge graphs with applications to continuous monitoring systems,10.1002/isaf.1491,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9934,0.0066
-W3152916797,Knowledge Big Graph Fusing Ontology with Property Graph: A Case Study of Financial Ownership Network,10.5771/0943-7444-2021-1-55,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9985,0.0014999999999999
-W3153711697,Ontology summit 2020 communiqué: Knowledge graphs,10.3233/ao-210249,2021-04-27,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9956,0.0043999999999999
-W3156082048,Domain-specific knowledge graphs: A survey,10.1016/j.jnca.2021.103076,2021-07-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9998,0.0001999999999999
-W3158229051,A Preliminary Study of Knowledge Graphs and Their Construction,10.1007/978-981-15-9774-9_2,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9995,0.0004999999999999
-W3164204411,A Polyvocal and Contextualised Semantic Web,10.1007/978-3-030-77385-4_30,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9809,0.0191
-W3195288505,Standard-Oriented Standard Knowledge Graph Construction and Applications System,10.1007/978-3-030-85899-5_36,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9732,0.0268
-W3200201830,WITHDRAWN: Knowledge Graph Quality Control: A Survey,10.1016/j.fmre.2021.08.018,2021-10-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9958,0.0041999999999999
-W3203673500,Wikibase as an Infrastructure for Knowledge Graphs: The EU Knowledge Graph,10.1007/978-3-030-88361-4_37,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9958,0.0041999999999999
-W3204706316,A Summary of the Latest Research on Knowledge Graph Technology,10.1109/icceai52939.2021.00007,2021-08-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9971,0.0029
-W3204739485,Knowledge Graph Post-Processing for QA Systems,10.1145/3467707.3467758,2021-04-23,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9985,0.0014999999999999
-W3208197773,TGKG: New Data Graph Based on Game Ontology,10.1007/978-981-16-6471-7_20,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9998,0.0001999999999999
-W3209673210,Campus Ontology-Based Correlation Detection Among Heterogeneous Data Sets,10.1541/ieejeiss.141.1222,2021-11-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9742,0.0258
-W4200211544,Research on Knowledge Graphs with Concept Lattice Constraints,10.3390/sym13122363,2021-12-08,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9946,0.0053999999999999
-W4200329746,Knowledge Graphs,10.2200/s01125ed1v01y202109dsk022,2021-11-08,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9995,0.0004999999999999
-W4200356274,Animal Attribute Classification via Knowledge Graph Expert System,10.1109/iccasit53235.2021.9633556,2021-10-20,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9705,0.0294999999999999
-W4206407708,YABKO-Yet Another Big Knowledge Organization,10.1109/ickg52313.2021.00041,2021-12-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9982,0.0018
-W4206487748,Development of Domain Knowledge Graph: A Case Study on Flotation Process,10.1109/icrae53653.2021.9657783,2021-11-19,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9983,0.0017
-W4285532121,Knowledge Graph Management Platforms: A Feature Based Review,10.6025/stm/2021/3/115-137,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,68.0,68.0,0.9232,0.0767999999999999
-W4213347245,How Knowledge Graphs are Changing Data Analytics,10.1093/itnow/bwac027,2022-02-17,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9127,0.0873
-W4224076253,Handling Heterogeneous Data in Knowledge Graphs: A Survey,10.13052/jwe1540-9589.2147,2022-04-16,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9819,0.0181
-W4224133568,"Knowledge Graphs: Introduction, History and, Perspectives",10.1609/aimag.v43i1.19119,2022-03-31,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9976,0.0023999999999999
-W4224315131,Building Semantic Knowledge Graphs from (Semi-)Structured Data: A Review,10.3390/fi14050129,2022-04-24,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9925,0.0074999999999999
-W4281385184,Research on the Development Process and Construction of Domain-specific Knowledge Graph,10.1109/ipec54454.2022.9777576,2022-04-14,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9936,0.0063999999999999
-W4281395700,Knowledge graph semantics,10.1145/3534540.3534709,2022-06-12,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9616,0.0383999999999999
-W4285122954,A Module Based Full Cycle Construction Method of Domain-Specific Knowledge Graph,10.1007/978-3-031-06767-9_49,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9982,0.0018
-W4285224096,Introduction,10.1007/978-3-031-01918-0_1,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9955,0.0044999999999999
-W4285814779,Design and Research of Unstructured Data Knowledge Graph Toolbased on Neo4j Graph Database,10.1109/icccas55266.2022.9824270,2022-05-13,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9414,0.0585999999999999
-W4290647384,Recent Trends in Knowledge Graphs and its Applications,10.4108/eai.14-5-2022.2318897,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9664,0.0335999999999999
-W4291746941,Knowledge Graphs: A Practical Review of the Research Landscape,10.3390/info13040161,2022-03-23,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9999,9.9999999999989e-05
-W4297818354,Construction and Application of the Knowledge Graph in Endangered Plants,10.1109/icis54925.2022.9882464,2022-06-26,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.991,0.009
-W4306317503,ScheRe: Schema Reshaping for Enhancing Knowledge Graph Construction,10.1145/3511808.3557214,2022-10-17,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9946,0.0053999999999999
-W4306410051,A Knowledge Graph Perspective on Knowledge Engineering,10.1007/s42979-022-01429-x,2022-10-17,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9976,0.0023999999999999
-W4308325266,Ontology and Knowledge Graphs for Semantic Analysis in Natural Language Processing,10.1201/9781003272649-6,2022-11-07,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9574,0.0425999999999999
-W4312952601,From Ontology to Knowledge Graph Trend: Ontology as Foundation Layer for Knowledge Graph,10.1007/978-3-031-21422-6_25,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9994,0.0006
-W4361792210,A General Characterization of Representing Spatiotemporal Knowledge Graph based on OWL,10.1109/qrs-c57518.2022.00108,2022-12-01,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9991,0.0009
-W4362647032,Construction and Application of Cigarette Supply and Marketing Relationship Network Based on Knowledge Graph,10.1109/icinc58035.2022.00037,2022-10-01,2022,Tlate,2022,2015.0,2022.0,0.0,68.0,68.0,0.9998,0.0001999999999999
-W4205426038,Research and Application of Agriculture Knowledge Graph,10.1145/3501409.3501531,2021-10-22,2021,TODlate,2021,2015.0,2023.0,2.0,68.0,68.0,0.9848,0.0151999999999999
-W4312776365,An Analysis of Content Gaps Versus User Needs in the Wikidata Knowledge Graph,10.1007/978-3-031-19433-7_21,2022-01-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,367.0,68.0,0.9976,0.0023999999999999
-W4225123286,Defining a Knowledge Graph Development Process Through a Systematic Review,10.1145/3522586,2023-01-31,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9985,0.0014999999999999
-W4363649578,Construction of domain knowledge graph based on open source intelligence,10.1109/eebda56825.2023.10090635,2023-02-24,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9974,0.0026
-W4365455972,Synthesis of multilevel knowledge graphs: Methods and technologies for dynamic networks,10.1016/j.engappai.2023.106244,2023-08-01,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9982,0.0018
-W4366684208,Knowledge Graphs,10.1201/9781003310792-2,2023-04-21,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9529,0.0471
-W4386206702,Knowledge Engineering in the Era of Artificial Intelligence,10.1007/978-3-031-42914-9_1,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.999,0.001
-W4387014037,Research on the Design and Implementation of a Knowledge Graph Construction Tool,10.2991/978-94-6463-238-5_82,2023-09-26,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9924,0.0076
-W4387780597,Using Knowledge Graphs to Explore Perspective Taking in Multi-Person Discussion,10.1177/21695067231192572,2023-09-01,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9792,0.0208
-W4388878384,BEAR: Revolutionizing Service Domain Knowledge Graph Construction with LLM,10.1007/978-3-031-48421-6_23,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9976,0.0023999999999999
-W4388991616,A Systematic Review on Knowledge Graphs Classiﬁcation and Their Various Usages,10.37256/aie.4220233605,2023-11-24,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9926,0.0073999999999999
-W4389109069,Unflattening Knowledge Graphs,10.1145/3587259.3630082,2023-12-05,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9977,0.0022999999999999
-W4389681075,How to Define a Multi-modal Knowledge Graph?,10.1007/978-981-99-8764-1_7,2023-12-14,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9984,0.0016
-W4391184430,Development and Situation Analysis of Knowledge Graph,10.1109/icbta60381.2023.00031,2023-08-25,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.986,0.014
-W4391267691,Using Knowledge Graphs to Enhance Queries over Heterogeneous Asset Stores,10.5594/m002010,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,68.0,68.0,0.9897,0.0102999999999999
-W4390949475,A Knowledge Graph Data Expansion Method Based on Relational Propensity Categories with Legal Applications,10.1051/shsconf/202418103022,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,68.0,68.0,0.9974,0.0026
-W4390969723,Restricting the Spurious Growth of Knowledge Graphs by Using Ontology Graphs,10.1109/access.2024.3355457,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,68.0,68.0,0.9933,0.0067
-W4392730531,Knowledge graph‐driven data processing for business intelligence,10.1002/widm.1529,2024-02-11,2024,Tlate,2024,2015.0,2024.0,0.0,68.0,68.0,0.9992,0.0008
-W4396798295,Overview and Analysis of Knowledge Graph Representations,10.52209/1609-1825_2024_1_413,2024-03-30,2024,Tlate,2024,2015.0,2024.0,0.0,68.0,68.0,0.9195,0.0805
-W4398757283,Improving Knowledge Representation Using Knowledge Graphs: Tools and Techniques,10.1007/978-3-031-61287-9_29,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,68.0,68.0,0.9991,0.0009
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1972276835,Characterize scientific domain and domain context,10.1145/2232817.2232890,2012-06-10,2012,TODlate,2012,2001.0,2014.0,2.0,0.0,52.0
+W1959423761,Knowledge bases in the age of big data analytics,10.14778/2733004.2733069,2014-08-01,2014,Tlate,2014,2001.0,2014.0,0.0,0.0,52.0
+W1993784358,Constructing and mining web-scale knowledge graphs,10.1145/2623330.2630803,2014-08-24,2014,Tlate,2014,2001.0,2014.0,0.0,0.0,52.0
+W2064502987,Using a knowledge graph data structure to analyze text documents (VAST challenge 2014 MC1),10.1109/vast.2014.7042551,2014-10-01,2014,Tlate,2014,2001.0,2014.0,0.0,0.0,52.0
+W2014298381,Distributed real-time knowledge graph serving,10.1109/35021bigcomp.2015.7072810,2015-02-01,2015,Tfirst,2015,2015.0,2015.0,0.0,52.0,52.0
+W2102793094,Unleashing the Power of Information Graphs,10.1145/2737817.2737822,2015-02-18,2015,Tfirst,2015,2015.0,2015.0,0.0,52.0,52.0
+W2462160708,Constructing and Mining Web-scale Knowledge Graphs,10.1145/2911451.2914807,2016-07-07,2016,Tlate,2016,2015.0,2016.0,0.0,52.0,52.0
+W2527974998,A Scalable Approach to Incrementally Building Knowledge Graphs,10.1007/978-3-319-43997-6_15,2016-01-01,2016,Tlate,2016,2015.0,2016.0,0.0,52.0,52.0
+W3080107865,Review on Knowledge Graph Techniques,10.3969/j.issn.1001-0548.2016.04.012,2016-07-01,2016,Tlate,2016,2015.0,2016.0,0.0,52.0,52.0
+W2602152551,Towards a sales assistant using a product knowledge graph,10.1016/j.websem.2017.03.001,2017-10-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0
+W2602568889,Public Cultural Knowledge Graph Platform,10.1109/icsc.2017.37,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0
+W2767111355,Knowledge Graphs: Venturing Out into the Wild,10.1007/978-3-319-68723-0_1,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0
+W2786430776,Remote Sensing Image Intelligent Interpretation Based on Knowledge Graph,10.1007/978-981-10-7877-4_30,2018-01-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0
+W2786447266,Mining Knowledge Graphs From Text,10.1145/3159652.3162011,2018-02-02,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0
+W2883780523,Challenges and Innovations in Building a Product Knowledge Graph,10.1145/3219819.3219938,2018-07-19,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0
+W2890902769,A Survey of Techniques for Constructing Chinese Knowledge Graphs and Their Applications,10.3390/su10093245,2018-09-11,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0
+W2901481847,Research on Enterprise Knowledge Unified Retrieval Based on Industrial Big Data,10.1109/cbd.2018.00032,2018-08-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0
+W2933602294,Knowledge Graphs: New Directions for Knowledge Representation on the Semantic Web (Dagstuhl Seminar 18371),10.4230/dagrep.8.9.29,2019-03-25,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2944959348,Construction Method of Domain Knowledge Graph Based on Big Data-driven,10.1109/infoman.2019.8714664,2019-03-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2948271276,A Study on Big Knowledge and Its Engineering Issues,10.1109/tkde.2018.2866863,2019-09-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2952740554,Chapter 10 Introduction to Chinese Knowledge Graphs and their Applications,10.1108/978-1-78756-679-820191010,2019-06-17,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2952809546,Knowledge Graphs and Enterprise AI: The Promise of an Enabling Technology,10.1109/icde.2019.00011,2019-04-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2954742728,Contributing to Current Challenges in Identity and Access Management with Visual Analytics,10.1007/978-3-030-22479-0_12,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2971204437,Knowledge Graph Provision for Heterogeneous Service Network,10.1109/services.2019.00037,2019-07-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2973301672,A Government Policy Analysis Platform Based on Knowledge Graph,10.1109/icaibd.2019.8836979,2019-05-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2973731622,Organization and Query Optimization of Large-Scale Product Knowledge,10.1007/978-3-030-30952-7_48,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2983904909,Ranking Knowledge Graphs By Capturing Knowledge about Languages and Labels,10.1145/3360901.3364443,2019-09-23,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2993530916,Knowledge Fusion: Introduction of Concepts and Techniques,10.1109/dsc.2019.00025,2019-06-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2993656724,Multi-source Knowledge Fusion: A Survey,10.1109/dsc.2019.00026,2019-06-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W2998848342,Keynote: Building Smart Cities with Knowledge Graphs,10.1109/ic3ina48034.2019.8949613,2019-10-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W3003401769,Automatic Knowledge Graph Construction: A Report on the 2019 ICDM/ICBK Contest,10.1109/icdm.2019.00204,2019-11-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W3007751256,Knowledge Graph of University Campus Issues and Application of Completion Methods,10.1145/3366030.3366042,2019-12-02,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W3136296618,Industry-scale Knowledge Graphs: Lessons and Challenges,10.1145/3329781.3332266,2019-04-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0
+W3001062969,Construction and Application of Knowledge Graph System in Computer Science,10.1109/spac46244.2018.8965547,2018-12-01,2018,TODlate,2018,2015.0,2020.0,2.0,52.0,52.0
+W2969390999,HAPE: A programmable big knowledge graph platform,10.1016/j.ins.2019.08.051,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3000009382,Leveraging Knowledge Graphs for Big Data Integration: the XI Pipeline,10.3233/sw-190371,2020-01-31,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3006424631,Bringing Semantic Knowledge Graph Technology to Your Data,10.1109/ms.2019.2957526,2020-03-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3015158377,Knowledge graph fusion for smart systems: A Survey,10.1016/j.inffus.2020.03.014,2020-09-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3015409108,A Survey on Application of Knowledge Graph,10.1088/1742-6596/1487/1/012016,2020-03-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3016026271,Multi-source knowledge fusion: a survey,10.1007/s11280-020-00811-0,2020-04-08,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3029880852,Knowledge Graphs on the Web – An Overview,10.3233/ssw200009,2020-03-02,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3042726355,Survey of Knowledge Graph Approaches and Applications,10.32604/jai.2020.09968,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3042792271,Research on Construction Method of Knowledge Graph-Based on Mobile Phone Quality Detection,10.1109/itoec49072.2020.9141839,2020-06-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3043587343,Crowdsourced requirements generation for automatic testing via knowledge graph,10.1145/3395363.3404363,2020-07-18,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3080840983,Domain Specific Knowledge Graphs as a Service to the Public,10.1145/3394486.3403330,2020-08-20,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3082010427,Research on Chain of Evidence Based on Knowledge Graph,10.1007/978-3-030-57881-7_3,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3091334191,The GraphBRAIN System for Knowledge Graph Management and Advanced Fruition,10.1007/978-3-030-59491-6_29,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3092243156,Data Analysis Based on Knowledge Graph,10.1007/978-3-030-61108-8_37,2020-10-08,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3093812099,Ceres,10.1145/3340531.3417406,2020-10-19,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3093877078,Knowledge Graphs: Research Directions,10.1007/978-3-030-60067-9_8,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3094011845,UWKGM,10.1145/3340531.3417441,2020-10-19,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3101629511,Domain-Specific Knowledge Graph Construction for Semantic Analysis,10.1007/978-3-030-62327-2_40,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3104823339,Automated construction technology of the government agencies knowledge graph based on the topical crawler,10.1088/1742-6596/1656/1/012016,2020-09-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3108740082,Construction and Application of Chinese Enterprise Knowledge Graph Based on Neural Networks,10.1109/iccst50977.2020.00099,2020-10-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3112378738,Corpus processing service: A Knowledge Graph platform to perform deep data exploration on corpora,10.1002/ail2.20,2020-12-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3121346432,Visualization Research of People's Livelihood Service Data based on Knowledge Graph,10.1109/iciba50161.2020.9277044,2020-11-06,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3132192415,A General Solution and Practice for Automatically Constructing Domain Knowledge Graph,10.1109/iccc51575.2020.9344946,2020-12-11,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3133814838,"A survey based on knowledge graph in fault diagnosis, analysis and prediction: key technologies and challenges",10.1109/icaice51518.2020.00096,2020-10-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3134338956,Radio Regulatory Knowledge Graph Framework and Its Application,10.1109/icece51594.2020.9353042,2020-12-14,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3160110999,Construction of Knowledge Graph of Multi-Source Heterogeneous Distribution Network Systems,10.1109/icmcce51767.2020.00043,2020-12-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3210760476,Insights from Knowledge Graphs : Introducing a new formalism,10.1002/essoar.10505339.1,2020-12-15,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W4393461416,London Graph Dataset,10.5281/zenodo.4449692,2020-12-14,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0
+W3010336026,Knowledge Graphs,10.1145/3447772,2021-07-02,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3128680570,Agriculture Knowledge Graph Construction and Application,10.1088/1742-6596/1756/1/012010,2021-02-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3139598742,BUILD KNOWLEDGE GRAPH FROM HETEROGENEOUS DOCUMENTS,10.46242/jst-iuh.v47i05.761,2021-04-07,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3144543524,Towards Knowledge Graphs Federations: Issues and Technologies,10.1007/978-981-16-0479-9_6,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3146147453,Knowledge Graphs in Manufacturing and Production: A Systematic Literature Review,10.1109/access.2021.3070395,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3153711697,Ontology summit 2020 communiqué: Knowledge graphs,10.3233/ao-210249,2021-04-27,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3158229051,A Preliminary Study of Knowledge Graphs and Their Construction,10.1007/978-981-15-9774-9_2,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3166218992,A Crowdsourcing-Based Knowledge Graph Construction Platform,10.1007/978-3-030-76352-7_9,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3177837746,Ability-oriented Performance Evaluation of General Intelligent Decision-making Engines Based on Knowledge Graphs,10.1109/seai52285.2021.9477540,2021-06-11,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3184782866,Semi-automatic Construction of Financial Knowledge Graph Based on Web,10.1109/seai52285.2021.9477534,2021-06-11,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3196792268,Raising Awareness of Data Sharing Consent Through Knowledge Graph Visualisation,10.3233/ssw210034,2021-08-31,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3196877232,A demonstration of KGLac,10.14778/3476311.3476317,2021-07-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3203531772,Creation of Knowledge Graph for Client Complaint Management System,10.1007/978-981-16-2934-1_2,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3204072574,Research on Data Communication Based on Microservice Architecture and Knowledge Graph,10.1109/ccet52649.2021.9544121,2021-08-13,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3204706316,A Summary of the Latest Research on Knowledge Graph Technology,10.1109/icceai52939.2021.00007,2021-08-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4200329746,Knowledge Graphs,10.2200/s01125ed1v01y202109dsk022,2021-11-08,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4205426038,Research and Application of Agriculture Knowledge Graph,10.1145/3501409.3501531,2021-10-22,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4205758129,Knowledge Graph-Empowered Materials Discovery,10.1109/bigdata52589.2021.9671503,2021-12-15,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4205778639,Towards Unveiling Dark Web Structured Data,10.1109/bigdata52589.2021.9671367,2021-12-15,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4206421868,Research on Knowledge Graph Based on Artistes’ Works,10.1109/iccia52886.2021.00050,2021-06-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4206940758,Knowledge Graphs,10.3897/biss.5.73796,2021-09-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4210453396,Preface,10.1016/j.scico.2020.102577,2021-02-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W4210601736,Modeling Big Data-centric Services using Knowledge Graphs,10.1109/aiccsa53542.2021.9686922,2021-11-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0
+W3162040250,Optimization and Research of Urban Traffic Data Based on Knowledge Graph,10.1145/3448734.3450790,2021-01-28,2021,TODlate,2021,2015.0,2022.0,1.0,52.0,52.0
+W3169473572,Knowledge Graph-based User Portrait Construction for Electricity Enterprise Suppliers,10.1109/cisce52179.2021.9446028,2021-05-14,2021,TODlate,2021,2020.0,2022.0,1.0,160.0,52.0
+W2790916528,Neurally-Guided Semantic Navigation in Knowledge Graph,10.1109/tbdata.2018.2805363,2022-06-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W3214716715,Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice,10.1016/j.future.2021.10.021,2022-04-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4205563010,RETRACTED: Knowledge Verification Method Based on Artificial Intelligence-based Knowledge Graph Construction,10.1088/1742-6596/2146/1/012014,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4207059868,Research on the Application and Analysis of Mechanical Equipment Intelligence Based on Knowledge Graph,10.1088/1742-6596/2171/1/012018,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4210289751,A Knowledge Enabled Data Management Method Towards Intelligent Police Applications,10.1007/978-3-030-95408-6_13,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4213347245,How Knowledge Graphs are Changing Data Analytics,10.1093/itnow/bwac027,2022-02-17,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4213448581,Large-Scale Commodity Knowledge Organization and Intelligent Query Optimization,10.4018/ijmcmc.297965,2022-04-22,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4224076253,Handling Heterogeneous Data in Knowledge Graphs: A Survey,10.13052/jwe1540-9589.2147,2022-04-16,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4281386899,A Profiling and Query Platform for Research Management Based on Knowledge Graph,10.1109/cscwd54268.2022.9776306,2022-05-04,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4282969646,Knowledge graph model development for knowledge discovery in dementia research using cognitive scripting and next-generation graph-based database: a design science research approach,10.1007/s13278-022-00894-9,2022-06-16,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4283361767,Progress and Analysis of Multimodal Knowledge Graphs,10.1109/icsp54964.2022.9778820,2022-04-15,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4285819092,Construction Research and Applications of Industry Chain Knowledge Graphs,10.1007/978-3-031-10983-6_10,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4286257253,Study on a Novel Knowledge Service Method Based on the Knowledge Graph in the Domain of Substation,10.1088/1742-6596/2301/1/012006,2022-07-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4293211620,Publication,10.1007/978-3-031-01918-0_9,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4306410051,A Knowledge Graph Perspective on Knowledge Engineering,10.1007/s42979-022-01429-x,2022-10-17,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4312413399,Knowledge Graph Induction Enabling Recommending and Trend Analysis: A Corporate Research Community Use Case,10.1007/978-3-031-19433-7_47,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4312775222,Automated Knowledge Graph Construction for Healthcare Domain,10.1007/978-3-031-20627-6_24,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4312780196,CT-DA: A Knowledge Extraction Method for Cultural Industry Big Data,10.1109/cost57098.2022.00026,2022-08-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4313174091,A review of the knowledge extraction technology in knowledge graph,10.23919/ccc55666.2022.9901677,2022-07-25,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4319978009,Knowledge graph construction of multi-source heterogeneous academic resources based on big data technology,10.1109/cipae55637.2022.00075,2022-08-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4324118762,A method for constructing domain knowledge graph based on literature review,10.1109/cac57257.2022.10055031,2022-11-25,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4328027791,Construction of Military Knowledge Graph Based on Neo4j and MongoDB,10.1109/iccc56324.2022.10066012,2022-12-09,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4362644776,Construction Method of Double-Carbon Domain Knowledge Graph,10.1109/hccs55241.2022.10090317,2022-12-17,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0
+W4393645355,London Graph Dataset,10.5281/zenodo.4449693,2020-12-14,2020,TODlate,2020,2015.0,2023.0,3.0,52.0,52.0
+W4307028260,An Efficient Algorithm of Star Subgraph Queries on Urban Traffic Knowledge Graph,10.1007/s41019-022-00198-0,2022-10-21,2022,TODlate,2022,2015.0,2023.0,1.0,52.0,52.0
+W4312497577,Knowledge Graph Construction for Foreign Military Unmanned Systems,10.1007/978-981-19-8300-9_14,2022-01-01,2022,TODlate,2022,2015.0,2023.0,1.0,52.0,52.0
+W4225123286,Defining a Knowledge Graph Development Process Through a Systematic Review,10.1145/3522586,2023-01-31,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4323644304,Applications of Knowledge Graphs in Telecommunication Systems Management,10.1109/mic.2023.3253305,2023-05-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4361000925,Construction and analysis of knowledge graphs for multi‐source heterogeneous data of soil pollution,10.1111/sum.12904,2023-04-04,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4361857816,A Multi-Modal Knowledge Graph of Intersection Traffic State,10.1109/icpeca56706.2023.10075695,2023-01-29,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4363649578,Construction of domain knowledge graph based on open source intelligence,10.1109/eebda56825.2023.10090635,2023-02-24,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4366684208,Knowledge Graphs,10.1201/9781003310792-2,2023-04-21,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4381304308,Research on Application of Knowledge Graph in War Archive Based on Big Data,10.1007/978-981-99-3300-6_17,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4384518489,Research on the Construction of Heterogeneous Resource Data Relation Extraction System Based on Computer Knowledge Graph,10.1109/icetci57876.2023.10177027,2023-05-26,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4385688933,Knowledge Graph Service System Based on Data Fusion Technology,10.1109/icaisc58445.2023.10200320,2023-06-16,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4385876065,"Knowledge graph augmentation: consistency, immutability, reliability, and context",10.7717/peerj-cs.1542,2023-08-16,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4386126398,Knowledge graph-based manufacturing process planning: A state-of-the-art review,10.1016/j.jmsy.2023.08.006,2023-10-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4386206702,Knowledge Engineering in the Era of Artificial Intelligence,10.1007/978-3-031-42914-9_1,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4386243723,Design and Development of a Knowledge Service Platform in the Field of Computer Science,10.1145/3606094.3606108,2023-06-09,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4386298164,Mobile Feature-Oriented Knowledge Base Generation Using Knowledge Graphs,10.1007/978-3-031-42941-5_24,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4386443326,A Comprehensive Survey on Automatic Knowledge Graph Construction,10.1145/3618295,2023-11-30,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387089111,Construction of Satellite Spectrum Knowledge Graph: Ontology Design and Knowledge Application,10.1109/ucom59132.2023.10257575,2023-07-07,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387185289,A solution and practice for combining multi-source heterogeneous data to construct enterprise knowledge graph,10.3389/fdata.2023.1278153,2023-09-28,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387309627,A knowledge graph of interlinking digital records: the case of the 1997 Korean financial crisis,10.1108/el-05-2023-0131,2023-10-03,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387423339,Construction of Knowledge Graphs Related to Industrial Key Production Processes for Query and Visualization,10.1007/978-981-99-6847-3_74,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387780597,Using Knowledge Graphs to Explore Perspective Taking in Multi-Person Discussion,10.1177/21695067231192572,2023-09-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387846630,Knowledge Graphs for Knowing More and Knowing for Sure,10.1145/3583780.3615316,2023-10-21,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4387847223,SEDAR: A Semantic Data Reservoir for Heterogeneous Datasets,10.1145/3583780.3614753,2023-10-21,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4388991616,A Systematic Review on Knowledge Graphs Classiﬁcation and Their Various Usages,10.37256/aie.4220233605,2023-11-24,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4391341859,Knowledge Graph Based System for Community Enterprises Product Enhancement,10.1109/incit60207.2023.10412920,2023-11-16,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0
+W4379983217,Comparative Analysis of China's Pilot Carbon Market Based on Knowledge Graph,10.1109/acctcs58815.2023.00034,2023-02-01,2023,TODlate,2023,2015.0,2024.0,1.0,52.0,52.0
+W4394828536,Application and Prospect of Knowledge Graph in Unmanned Vehicle Field,10.1007/978-981-97-2275-4_18,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0
+W4399122139,From data to insights: the application and challenges of knowledge graphs in intelligent audit,10.1186/s13677-024-00674-0,2024-05-29,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0
+W4399362543,Unveiling the Hidden Dynamics of Knowledge Graphs: The Role of Superficiality in Structuring Information,10.24072/pci.networksci.100113,2024-06-05,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0
+W4400814507,A Survey on Knowledge Graph Related Research in Smart City Domain,10.1145/3672615,2024-07-19,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0

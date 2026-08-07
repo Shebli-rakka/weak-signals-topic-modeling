@@ -1,29 +1,24 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W3185374659,The graph neural networking challenge,10.1145/3477482.3477485,2021-07-11,2021,Tlate,2021,2020.0,2021.0,0.0,355.0,355.0,0.998,0.002
-W3189257268,Network Representation Learning Aided Resource Allocation in Software Defined Networks,10.1109/iwcmc51323.2021.9498831,2021-06-28,2021,Tlate,2021,2020.0,2021.0,0.0,355.0,355.0,0.9927,0.0072999999999999
-W3193636605,IGNNITION,10.1145/3472716.3472853,2021-08-23,2021,Tlate,2021,2020.0,2021.0,0.0,355.0,355.0,0.9979,0.0020999999999999
-W4210426806,On Inferring Communication Delays Using Semi-Supervised Learning,10.1109/icoin53446.2022.9687221,2022-01-12,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.998,0.002
-W4281661365,Exploring the Limitations of Current Graph Neural Networks for Network Modeling,10.1109/noms54207.2022.9789708,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9977,0.0022999999999999
-W4282937073,Predicting network performance using GNNs: generalization to larger unseen networks,10.1109/noms54207.2022.9789766,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9824,0.0175999999999999
-W4283211170,RouteNet-Erlang: A Graph Neural Network for Network Performance Evaluation,10.1109/infocom48880.2022.9796944,2022-05-02,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.996,0.004
-W4283212732,xNet: Improving Expressiveness and Granularity for Network Modeling with Graph Neural Networks,10.1109/infocom48880.2022.9796726,2022-05-02,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9973,0.0027
-W4297818342,GNN-based End-to-end Delay Prediction in Software Defined Networking,10.1109/dcoss54816.2022.00066,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9842,0.0158
-W4300960448,Addressing RouteNet scalability through input and output design,10.52953/giod4389,2022-09-22,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.952,0.048
-W4309200315,Graph neural network‐based virtual network function deployment optimization,10.1002/nem.2217,2022-11-15,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9993,0.0007
-W4315630042,Shapley Explainer - An Interpretation Method for GNNs Used in SDN,10.1109/globecom48099.2022.10001460,2022-12-04,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9938,0.0061999999999999
-W4324118786,Traffic Analysis of Partially Observable Bearer Network under RouteNet based GNN Model,10.1109/cac57257.2022.10054979,2022-11-25,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9944,0.0056
-W4328029937,Leveraging Graph Attention Network for SDN Routing Performance Prediction,10.1109/icipnp57450.2022.00010,2022-09-01,2022,Tlate,2022,2020.0,2022.0,0.0,355.0,355.0,0.9911,0.0089
-W4289821985,"Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities",10.1109/mnet.123.2100773,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9997,0.0002999999999999
-W4294690888,Network Calculus With Flow Prolongation – A Feedforward FIFO Analysis Enabled by ML,10.1109/tc.2022.3204225,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9827,0.0172999999999999
-W4315474421,MAGNNETO: A Graph Neural Network-Based Multi-Agent System for Traffic Engineering,10.1109/tccn.2023.3235719,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9924,0.0076
-W4375929162,RouteNet-Fermi: Network Modeling With Graph Neural Networks,10.1109/tnet.2023.3269983,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9831,0.0169
-W4384930689,Improving Network Delay Predictions Using GNNs,10.1007/s10922-023-09758-9,2023-07-20,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9799,0.0201
-W4389154985,Predicting Latency Quantiles using Network Calculus-assisted GNNs,10.1145/3630049.3630173,2023-12-05,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9961,0.0039
-W4390321002,FL Intelligent Wireless Network Optimization System,10.1145/3617184.3623453,2023-09-22,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9849,0.0151
-W4391129936,Adaptive Routing of Task in Computing Force Network by Integrating Graph Convolutional Network and Deep Q-Network,10.1109/ic-nidc59918.2023.10390731,2023-11-03,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.9959,0.0040999999999999
-W4396879189,Intent-based Networking for QoS-aware Cloud and Transport Network Management based on Graph Neural Networks,10.1109/fnwf58287.2023.10520590,2023-11-13,2023,Tlate,2023,2020.0,2023.0,0.0,355.0,355.0,0.997,0.003
-W4388470070,xNet: Modeling Network Performance With Graph Neural Networks,10.1109/tnet.2023.3329357,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,355.0,355.0,0.999,0.001
-W4388936636,ConfigReco: Network Configuration Recommendation with Graph Neural Networks,10.1109/mnet.2023.3336239,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,355.0,355.0,0.9596,0.0403999999999999
-W4390075313,Practical Network Modeling Using Weak Supervision Signals for Human-Centric Networking in Metaverse,10.1109/jsac.2023.3345391,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,355.0,355.0,0.989,0.011
-W4390187284,QoSGNN: Boosting QoS Prediction Performance With Graph Neural Networks,10.1109/tsc.2023.3343351,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,355.0,355.0,0.9953,0.0047
-W4393356408,Performance Evaluation of Graph Neural Network-Based RouteNet Model with Attention Mechanism,10.3390/fi16040116,2024-03-29,2024,Tlate,2024,2020.0,2024.0,0.0,355.0,355.0,0.9984,0.0016
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4210426806,On Inferring Communication Delays Using Semi-Supervised Learning,10.1109/icoin53446.2022.9687221,2022-01-12,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4281661365,Exploring the Limitations of Current Graph Neural Networks for Network Modeling,10.1109/noms54207.2022.9789708,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4282937073,Predicting network performance using GNNs: generalization to larger unseen networks,10.1109/noms54207.2022.9789766,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4283211170,RouteNet-Erlang: A Graph Neural Network for Network Performance Evaluation,10.1109/infocom48880.2022.9796944,2022-05-02,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4283212732,xNet: Improving Expressiveness and Granularity for Network Modeling with Graph Neural Networks,10.1109/infocom48880.2022.9796726,2022-05-02,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4297818342,GNN-based End-to-end Delay Prediction in Software Defined Networking,10.1109/dcoss54816.2022.00066,2022-05-01,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4300960448,Addressing RouteNet scalability through input and output design,10.52953/giod4389,2022-09-22,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4309200315,Graph neural network‐based virtual network function deployment optimization,10.1002/nem.2217,2022-11-15,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4313526321,Analyzing the Traffic of MANETs using Graph Neural Networks,10.1109/icmlant56191.2022.9996518,2022-12-15,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4315630042,Shapley Explainer - An Interpretation Method for GNNs Used in SDN,10.1109/globecom48099.2022.10001460,2022-12-04,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4324118786,Traffic Analysis of Partially Observable Bearer Network under RouteNet based GNN Model,10.1109/cac57257.2022.10054979,2022-11-25,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4328029937,Leveraging Graph Attention Network for SDN Routing Performance Prediction,10.1109/icipnp57450.2022.00010,2022-09-01,2022,Tlate,2022,2021.0,2022.0,0.0,238.0,238.0
+W4294690888,Network Calculus With Flow Prolongation – A Feedforward FIFO Analysis Enabled by ML,10.1109/tc.2022.3204225,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4315474421,MAGNNETO: A Graph Neural Network-Based Multi-Agent System for Traffic Engineering,10.1109/tccn.2023.3235719,2023-04-01,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4375929162,RouteNet-Fermi: Network Modeling With Graph Neural Networks,10.1109/tnet.2023.3269983,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4384930689,Improving Network Delay Predictions Using GNNs,10.1007/s10922-023-09758-9,2023-07-20,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4386132169,Unsupervised Deep Learning for Distributed Service Function Chain Embedding,10.1109/access.2023.3308492,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4389154985,Predicting Latency Quantiles using Network Calculus-assisted GNNs,10.1145/3630049.3630173,2023-12-05,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4396879189,Intent-based Networking for QoS-aware Cloud and Transport Network Management based on Graph Neural Networks,10.1109/fnwf58287.2023.10520590,2023-11-13,2023,Tlate,2023,2021.0,2023.0,0.0,238.0,238.0
+W4388470070,xNet: Modeling Network Performance With Graph Neural Networks,10.1109/tnet.2023.3329357,2024-04-01,2024,Tlate,2024,2021.0,2024.0,0.0,238.0,238.0
+W4388936636,ConfigReco: Network Configuration Recommendation with Graph Neural Networks,10.1109/mnet.2023.3336239,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,238.0,238.0
+W4390075313,Practical Network Modeling Using Weak Supervision Signals for Human-Centric Networking in Metaverse,10.1109/jsac.2023.3345391,2024-03-01,2024,Tlate,2024,2021.0,2024.0,0.0,238.0,238.0
+W4393356408,Performance Evaluation of Graph Neural Network-Based RouteNet Model with Attention Mechanism,10.3390/fi16040116,2024-03-29,2024,Tlate,2024,2021.0,2024.0,0.0,238.0,238.0

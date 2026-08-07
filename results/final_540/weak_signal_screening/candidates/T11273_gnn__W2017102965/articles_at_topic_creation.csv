@@ -1,13 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2017102965,Link mining,10.1145/1117454.1117456,2005-12-01,2005,TOAfirst,2005,2013.0,2013.0,8.0,45.0,103.0,0.9924,0.0076
-W2621312117,Mining Heterogeneous Information Networks by Exploring the Power of Links,10.1007/978-3-642-04414-4_3,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,45.0,103.0,0.9796,0.0203999999999999
-W2016476365,A Hypergraph-based Method for Discovering Semantically Associated Itemsets,10.1109/icdm.2011.12,2011-12-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,45.0,103.0,0.9987,0.0012999999999999
-W1982097753,Mining Knowledge from Data: An Information Network Analysis Approach,10.1109/icde.2012.145,2012-04-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,103.0,0.9952,0.0048
-W2020265427,Query-driven discovery of semantically similar substructures in heterogeneous networks,10.1145/2339530.2339765,2012-08-12,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,103.0,0.9987,0.0012999999999999
-W2133636008,Network Analysis: Overview,10.1007/978-3-642-31830-6_10,2012-01-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,103.0,0.9735,0.0264999999999999
-W2145421234,Mining knowledge from interconnected data,10.14778/2367502.2367566,2012-08-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,103.0,0.9972,0.0028
-W2163554907,Mining heterogeneous information networks,10.1145/2339530.2339533,2012-08-12,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,103.0,0.9942,0.0058
-W2396252117,Learning Hierarchical Relationships among Partially Ordered Objects with Heterogeneous Attributes and Links,10.1137/1.9781611972825.45,2012-04-26,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,103.0,0.9983,0.0017
-W4302600025,Relation Strength-Aware Clustering with Incomplete Attributes,10.1007/978-3-031-01902-9_6,2012-01-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,45.0,45.0,0.9843,0.0157
-W2045283972,Meta-path-based search and mining in heterogeneous information networks,10.1109/tst.2013.6574671,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,45.0,103.0,0.9991,0.0009
-W2075010670,Mining heterogeneous information networks,10.1145/2481244.2481248,2013-04-30,2013,Tfirst,2013,2013.0,2013.0,0.0,45.0,103.0,0.9991,0.0009
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2017102965,Link mining,10.1145/1117454.1117456,2005-12-01,2005,TOAfirst,2005,2013.0,2013.0,8.0,44.0,44.0
+W2621312117,Mining Heterogeneous Information Networks by Exploring the Power of Links,10.1007/978-3-642-04414-4_3,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,44.0,44.0
+W2016476365,A Hypergraph-based Method for Discovering Semantically Associated Itemsets,10.1109/icdm.2011.12,2011-12-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,44.0,44.0
+W1982097753,Mining Knowledge from Data: An Information Network Analysis Approach,10.1109/icde.2012.145,2012-04-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,44.0
+W2020265427,Query-driven discovery of semantically similar substructures in heterogeneous networks,10.1145/2339530.2339765,2012-08-12,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,44.0
+W2133636008,Network Analysis: Overview,10.1007/978-3-642-31830-6_10,2012-01-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,44.0
+W2145421234,Mining knowledge from interconnected data,10.14778/2367502.2367566,2012-08-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,44.0
+W2163554907,Mining heterogeneous information networks,10.1145/2339530.2339533,2012-08-12,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,44.0
+W2396252117,Learning Hierarchical Relationships among Partially Ordered Objects with Heterogeneous Attributes and Links,10.1137/1.9781611972825.45,2012-04-26,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,44.0
+W4302600025,Relation Strength-Aware Clustering with Incomplete Attributes,10.1007/978-3-031-01902-9_6,2012-01-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,44.0,
+W2045283972,Meta-path-based search and mining in heterogeneous information networks,10.1109/tst.2013.6574671,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,44.0,44.0
+W2075010670,Mining heterogeneous information networks,10.1145/2481244.2481248,2013-04-30,2013,Tfirst,2013,2013.0,2013.0,0.0,44.0,44.0

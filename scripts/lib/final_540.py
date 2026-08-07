@@ -507,19 +507,37 @@ def validate_run_files(
     project_dir: Path = PROJECT_DIR,
     required_files: Iterable[str] = REQUIRED_RUN_FILES,
 ) -> list[Path]:
-    outputs_root = (project_dir / "outputs" / "runs").resolve()
+    allowed_outputs_roots = [
+        (project_dir / "outputs" / "runs").resolve(),
+    ]
+
+    verified_root = os.environ.get("RUN_OUTPUT_ROOT_VERIFIED")
+    if verified_root:
+        allowed_outputs_roots.append(
+            resolve_project_path(verified_root, project_dir)
+        )
+
     run_dirs: list[Path] = []
     missing: list[str] = []
 
     for row in frame.sort_values("config_id").itertuples(index=False):
         run_dir = resolve_project_path(row.run_output_dir, project_dir)
-        try:
-            run_dir.relative_to(outputs_root)
-        except ValueError as exc:
+
+        inside_allowed_root = False
+        for outputs_root in allowed_outputs_roots:
+            try:
+                run_dir.relative_to(outputs_root)
+                inside_allowed_root = True
+                break
+            except ValueError:
+                pass
+
+        if not inside_allowed_root:
+            allowed = ", ".join(str(root) for root in allowed_outputs_roots)
             raise ValueError(
                 f"config_id={int(row.config_id)} run_output_dir is outside "
-                f"the current checkout's outputs/runs tree: {run_dir}"
-            ) from exc
+                f"the allowed run trees ({allowed}): {run_dir}"
+            )
 
         for filename in required_files:
             path = run_dir / filename

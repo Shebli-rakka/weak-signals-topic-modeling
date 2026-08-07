@@ -6,11 +6,23 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=24G
 
-set -euo pipefail
-SLURM_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-source "${SLURM_DIR}/../scripts/project_env.sh"
+set -Eeuo pipefail
+
+REPO_DIR="${SLURM_SUBMIT_DIR:-}"
+
+if [[ -z "${REPO_DIR}" || ! -f "${REPO_DIR}/scripts/project_env.sh" ]]; then
+    echo "ERROR: repository root not found" >&2
+    echo "SLURM_SUBMIT_DIR=${SLURM_SUBMIT_DIR:-<unset>}" >&2
+    exit 1
+fi
+
+export PROJECT_DIR="${REPO_DIR}"
+source "${PROJECT_DIR}/scripts/project_env.sh"
 cd "${PROJECT_DIR}"
+
 echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"
+echo "args: $*"
 "${PYTHON_BIN}" --version
-"${PYTHON_BIN}" scripts/pipeline/build_final_540_artifacts.py
+
+"${PYTHON_BIN}" scripts/pipeline/build_final_540_artifacts.py "$@"

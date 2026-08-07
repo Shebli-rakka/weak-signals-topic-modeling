@@ -1,254 +1,249 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1980445059,THE ARTIFICIAL INTELLIGENCE OF URBAN DYNAMICS: NEURAL NETWORK MODELING OF URBAN STRUCTURE,10.1111/j.1435-5597.1989.tb01181.x,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,49.0,1259.0,0.9925,0.0074999999999999
-W1623221116,Solving a maximum flow problem using backpropagation,10.1109/ijcnn.1991.170432,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,49.0,1259.0,0.998,0.002
-W1997019150,&lt;title&gt;Nonparametric approach to classification using neural networks&lt;/title&gt;,10.1117/12.131591,1992-11-01,1992,TODlate,1992,1988.0,1993.0,1.0,49.0,1259.0,0.9592,0.0407999999999999
-W2070818326,Neural Network Models for Classification and Forecasting of Freeway Traffic Flow Stability,10.1016/s1474-6670(17)47567-7,1994-08-01,1994,Tlate,1994,1988.0,1994.0,0.0,49.0,1259.0,0.9992,0.0008
-W2395622060,Dynamic Updating of Inter-Urban Traffic Network Models Using Conditional Independence Relationships,10.1007/978-3-642-52463-9_65,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,49.0,1259.0,0.9953,0.0047
-W2684084588,Short-Term Traffic Forecasting Using Neuronal Network,10.1016/s1474-6670(17)47542-2,1994-08-01,1994,Tlate,1994,1988.0,1994.0,0.0,49.0,1259.0,0.9971,0.0029
-W2719447331,The Forecasting of Urban Transportation: A Neural Network Approach #,10.1016/s1474-6670(17)47543-4,1994-08-01,1994,Tlate,1994,1988.0,1994.0,0.0,49.0,1259.0,0.9788,0.0211999999999999
-W4242619008,A Neural Network Approach to Freeway Network Traffic Control,10.1016/s1474-6670(17)47562-8,1994-08-01,1994,Tlate,1994,1988.0,1994.0,0.0,49.0,1259.0,0.9299,0.0701
-W2029215134,A neural network approach to freeway network traffic control,10.1016/0967-0661(95)00184-v,1995-12-01,1995,Tlate,1995,1988.0,1995.0,0.0,49.0,1259.0,0.9969,0.0030999999999999
-W2089555533,Roadway Seasonal Classification Using Neural Networks,10.1061/(asce)0887-3801(1995)9:3(209),1995-07-01,1995,Tlate,1995,1988.0,1995.0,0.0,49.0,1259.0,0.998,0.002
-W36502347,Dynamic Traffic Prediction for Motorway Networks,10.1007/978-3-642-85256-5_20,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,232.0,1259.0,0.9942,0.0058
-W4245869842,Cluster Analysis as Tool in Traffic Engineering,10.1177/0361198196156600105,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,232.0,1259.0,0.9599,0.0401
-W4248090385,Neural-network models for classification and forecasting of freeway traffic flow stability,10.1016/0967-0661(95)00221-9,1996-02-01,1996,Tfirst,1996,1996.0,1996.0,0.0,232.0,1259.0,0.9991,0.0009
-W1967681834,Short-term inter-urban traffic forecasts using neural networks,10.1016/s0169-2070(96)00697-8,1997-03-01,1997,Tlate,1997,1996.0,1997.0,0.0,232.0,1259.0,0.9961,0.0039
-W1983615082,Should we use neural networks or statistical models for short-term motorway traffic forecasting?,10.1016/s0169-2070(96)00699-1,1997-03-01,1997,Tlate,1997,1996.0,1997.0,0.0,232.0,1259.0,0.994,0.006
-W1990611565,An urban traffic flow model integrating neural networks,10.1016/s0968-090x(97)00015-6,1997-10-01,1997,Tlate,1997,1996.0,1997.0,0.0,232.0,1259.0,0.9982,0.0018
-W2323704652,Online-learning Type of Traveling Time Prediction Model in Expressway,10.1541/ieejias.117.980,1997-01-01,1997,Tlate,1997,1996.0,1997.0,0.0,232.0,1259.0,0.9965,0.0034999999999999
-W2014843617,Short-Term Freeway Traffic Volume Forecasting Using Radial Basis Function Neural Network,10.3141/1651-06,1998-01-01,1998,Tlate,1998,1996.0,1998.0,0.0,232.0,1259.0,0.9973,0.0027
-W2042315736,Stochastic neural networks for transportation systems modeling,10.1080/088395198117631,1998-09-01,1998,Tlate,1998,1996.0,1998.0,0.0,232.0,1259.0,0.9519,0.0481
-W2051423215,Traffic Prediction and Management via RBF Neural Nets and Semantic Control,10.1111/0885-9507.00110,1998-09-01,1998,Tlate,1998,1996.0,1998.0,0.0,232.0,1259.0,0.915,0.0849999999999999
-W2081945365,&lt;title&gt;Kalman filter approach to traffic modeling and prediction&lt;/title&gt;,10.1117/12.300860,1998-01-27,1998,Tlate,1998,1996.0,1998.0,0.0,232.0,1259.0,0.9658,0.0342
-W2088903070,A Performance evaluation of neural network models in traffic volume forecasting,10.1016/s0895-7177(98)00065-x,1998-05-01,1998,Tlate,1998,1996.0,1998.0,0.0,232.0,1259.0,0.9835,0.0164999999999999
-W2525664109,On-Line Estimation of Transit Time Using Artificial Neural Networks,10.13182/nse98-a1994,1998-09-01,1998,Tlate,1998,1996.0,1998.0,0.0,232.0,1259.0,0.9994,0.0006
-W2724716433,Slowly Varying Nonstationary Traffic Flow Forecasting Using Bayesian Approach,10.1016/s1474-6670(17)57424-8,1999-07-01,1999,Tfirst,1999,1999.0,1999.0,0.0,311.0,1259.0,0.9992,0.0008
-W2729145290,Simulating Traffic Flow Dispersion by Neural Network System Identification,10.1016/s1474-6670(17)57425-x,1999-07-01,1999,Tfirst,1999,1999.0,1999.0,0.0,311.0,1259.0,0.9941,0.0059
-W2021229894,Recursive Prediction of Traffic Conditions with Neural Network Models,10.1061/(asce)0733-947x(2000)126:6(472),2000-12-01,2000,Tlate,2000,1999.0,2000.0,0.0,311.0,1259.0,0.9973,0.0027
-W2064991996,Estimation of AADT from short period counts in hong kong — A comparison between neural network method and regression analysis,10.1002/atr.5670340205,2000-06-01,2000,Tlate,2000,1999.0,2000.0,0.0,311.0,1259.0,0.9957,0.0042999999999999
-W2109686709,Short-term congestion prediction: comparing time series with neural networks,10.1049/cp:20000106,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,311.0,1259.0,0.967,0.033
-W2172728852,Optimal Traffic Cycle Estimation Using Neural Networks,10.1080/02286203.2000.11442160,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,311.0,1259.0,0.9893,0.0107
-W1970037526,Intelligent simulation and prediction of traffic flow dispersion,10.1016/s0191-2615(00)00024-2,2001-11-01,2001,Tlate,2001,1999.0,2001.0,0.0,311.0,1259.0,0.9953,0.0047
-W1498473418,State Space Neural Networks for Freeway Travel Time Prediction,10.1007/3-540-46084-5_169,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9876,0.0123999999999999
-W1520061845,A hierarchical neural network approach to intelligent traffic control,10.1109/icnn.1994.374775,2002-12-17,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9993,0.0007
-W1893608240,Online-learning type of traveling time prediction model in expressway,10.1109/itsc.1997.660500,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.993,0.007
-W1988489815,Urban traffic flow prediction using a fuzzy-neural approach,10.1016/s0968-090x(01)00004-3,2002-04-01,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9949,0.0050999999999999
-W2008483594,Freeway Travel Time Prediction with State-Space Neural Networks: Modeling State-Space Dynamics with Recurrent Neural Networks,10.3141/1811-04,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9969,0.0030999999999999
-W2088845016,Standard and Advanced Backpropagation Models for Image Processing Application in Traffic Engineering,10.1080/714040816,2002-07-01,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9994,0.0006
-W2107566582,Self rule organization in a non-signal urban traffic flow,10.1109/itsc.1997.660549,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9239,0.0760999999999999
-W2118395625,Structure and weight initialization of feed-forward networks for traffic flow-density relationships,10.1109/ijcnn.2001.938483,2002-11-13,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9986,0.0013999999999999
-W2125693792,Fuzzy neural traffic control and forecasting,10.1109/fuzzy.1995.409983,2002-11-19,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9837,0.0162999999999999
-W2167588718,Classification and prediction of road traffic using application-specific fuzzy clustering,10.1109/tfuzz.2002.1006433,2002-06-01,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9847,0.0152999999999999
-W4239286941,Standard and Advanced Backpropagation Models for Image Processing Application in Traffic Engineering,10.1080/713643717,2002-07-01,2002,Tlate,2002,1999.0,2002.0,0.0,311.0,1259.0,0.9931,0.0069
-W1488841676,Traffic flow time series prediction based on statistics learning theory,10.1109/itsc.2002.1041308,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,311.0,1259.0,0.9954,0.0046
-W2006674314,Radial Basis Function Neural Network for Work Zone Capacity and Queue Estimation,10.1061/(asce)0733-947x(2003)129:5(494),2003-09-01,2003,Tlate,2003,1999.0,2003.0,0.0,311.0,1259.0,0.987,0.013
-W2093091824,Soft-Computing Techniques Applied to Short-Term Traffic Flow Forecasting,10.1080/02329290290017770,2003-02-01,2003,Tlate,2003,1999.0,2003.0,0.0,311.0,1259.0,0.9962,0.0038
-W2155384241,A neural network approach for freeway traffic flow prediction,10.1109/cca.2002.1038737,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,311.0,1259.0,0.9941,0.0059
-W102379058,Highway Traffic Flow Model Using FCM-RBF Neural Network,10.1007/978-3-540-28648-6_152,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9837,0.0162999999999999
-W1562591954,Traffic Flow Forecasting Based on Parallel Neural Network,10.1007/978-3-540-28648-6_149,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9658,0.0342
-W1573647494,Feed-forward and RTRL neural networks for the macroscopic traffic flow prediction and monitoring: the potential of each other,10.1109/itsc.2003.1251948,2004-04-23,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9992,0.0008
-W1987381615,Mining traffic data from probe-car system for travel time prediction,10.1145/1014052.1016920,2004-08-22,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9895,0.0104999999999999
-W2043677883,Toward Intelligent Variable Message Signs in Freeway Work Zones: Neural Network Model,10.1061/(asce)0733-947x(2004)130:1(83),2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9934,0.0066
-W2133237232,Interval prediction for traffic time series using local linear predictor,10.1109/itsc.2004.1398934,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9955,0.0044999999999999
-W2158107760,A comparison of the performance of artificial. neural networks and support vector machines for the prediction of traffic speed,10.1109/ivs.2004.1336380,2004-11-08,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9957,0.0042999999999999
-W4231043488,Analyzing the Performance of Genetically Designed Short-Term Traffic Prediction Models Based on Road Types and Functional Classes,10.1007/978-3-540-24677-0_116,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9639,0.0361
-W564015198,Optimization of Hybrid Neural Network Predictor for Spatial Traffic Flow Data Treatment: Genetic Phase-Space Reconstruction,10.1061/40730(144)4,2004-05-13,2004,Tlate,2004,1999.0,2004.0,0.0,311.0,1259.0,0.9847,0.0152999999999999
-W130802520,FREEWAY TRAFFIC CONTROL BASED ON NEURAL NETWORK ESTIMATION,10.3182/20050703-6-cz-1902.02034,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9909,0.0090999999999999
-W1499047022,A neural networks system for traffic congestion forecasting,10.1109/ijcnn.1993.717056,2005-08-24,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9934,0.0066
-W1502955768,Boosting GMM and Its Two Applications,10.1007/11494683_2,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9898,0.0101999999999999
-W2125726214,An adaptive freeway traffic state estimator and its real-data testing-part II: adaptive capabilities,10.1109/itsc.2005.1520105,2005-10-24,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9743,0.0256999999999999
-W2130005289,Traffic state detection with floating car data in road networks,10.1109/itsc.2005.1520133,2005-10-24,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9231,0.0768999999999999
-W2148130867,Traffic flow prediction based on generalized neural network,10.1109/itsc.2004.1398933,2005-04-06,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9701,0.0299
-W2161327845,Elevator traffic flow prediction with least squares support vector machines,10.1109/icmlc.2005.1527686,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,311.0,1259.0,0.9665,0.0334999999999999
-W1515829429,Highway traffic prediction with neural network and genetic algorithms,10.1109/icves.2005.1563643,2006-01-05,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.9836,0.0163999999999999
-W1972330497,A COMPARISON OF MACHINE LEARNING MODELS FOR SPEED ESTIMATION,10.3182/20060829-3-nl-2908.00010,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.9018,0.0981999999999999
-W1978867863,Traffic Flow Forecasting Based on Fuzzy-Neural,10.1109/chicc.2006.4347205,2006-07-01,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.9886,0.0113999999999999
-W2097782980,Incremental and online learning through extended kalman filtering with constraint weights for freeway travel time prediction,10.1109/itsc.2006.1707359,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.9974,0.0026
-W2128431497,POP-TRAFFIC: A Novel Fuzzy Neural Approach to Road Traffic Analysis and Prediction,10.1109/tits.2006.874712,2006-06-01,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.9877,0.0122999999999999
-W2162946811,Improved Particle Swarm Optimized SVM for Short-term Traffic Flow Predication,10.1109/chicc.2006.4346809,2006-07-01,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.939,0.061
-W2321100154,Travel Time Prediction Using Singular Value Decomposition,10.9746/sicetr1965.42.829,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.9604,0.0395999999999999
-W4230612334,MODELING STREAM SPEED IN HETEROGENEOUS TRAFFIC ENVIRONMENT USING ANN‐LESSONS LEARNT,10.3846/16484142.2006.9638077,2006-12-31,2006,Tlate,2006,1999.0,2006.0,0.0,311.0,1259.0,0.942,0.058
-W1529430712,Simultaneously Prediction of Network Traffic Flow Based on PCA-SVR,10.1007/978-3-540-72393-6_121,2007-07-16,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9845,0.0154999999999999
-W1583032618,Delay Modelling at Unsignalized Highway Nodes with Radial Basis Function Neural Networks,10.1007/978-3-540-72383-7_67,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9933,0.0067
-W1990670850,Modelling public transport trips by radial basis function neural networks,10.1016/j.mcm.2006.07.002,2007-02-01,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9828,0.0171999999999999
-W2073884916,Urban public transport optimization by bus ways: a neural network-based methodology,10.2495/ut070331,2007-08-17,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.957,0.043
-W2107212065,Online support vector regression model for short-term traffic forecasting,10.1109/imsccs.2007.58,2007-08-01,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9982,0.0018
-W2163089819,Short-term Traffic Flow Prediction Based on Incremental Support Vector Regression,10.1109/icnc.2007.661,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9798,0.0201999999999999
-W2168136359,Identification of freeway traffic dynamics using fluid and black-box nonlinear models,10.1109/cdc.2007.4434450,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9939,0.0060999999999999
-W2356451196,Short-Term Traffic Flow Prediction Based on Lagrange Support Vector Regression,10.1061/40932(246)205,2007-07-09,2007,Tlate,2007,1999.0,2007.0,0.0,311.0,1259.0,0.9877,0.0122999999999999
-W2039291949,Short-term traffic flow forecasting method based on interval type-2 fuzzy neural network,10.1109/chicc.2008.4605858,2008-07-01,2008,Tlate,2008,1999.0,2008.0,0.0,311.0,1259.0,0.998,0.002
-W2139832214,Feature selection to traffic flow forecasting,10.1109/wcica.2008.4593380,2008-01-01,2008,Tlate,2008,1999.0,2008.0,0.0,311.0,1259.0,0.9552,0.0447999999999999
-W2140832797,Short-Term Traffic Flow Prediction Methods and the Correlation Analysis of Vehicle Speed and Traffic Flow,10.1109/cis.2008.201,2008-12-01,2008,Tlate,2008,1999.0,2008.0,0.0,311.0,1259.0,0.9887,0.0112999999999999
-W2007842028,Short-Term Traffic Flow Prediction Based on Parallel Quasi-Newton Neural Network,10.1109/icmtma.2009.249,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,311.0,1259.0,0.9963,0.0037
-W2008212585,Estimating Highway Capacity Considering Two-Regime Models,10.1061/(asce)0733-947x(2009)135:9(670),2009-09-01,2009,Tlate,2009,1999.0,2009.0,0.0,311.0,1259.0,0.9915,0.0084999999999999
-W2127963707,RBF Neural Network Optimized by Particle Swarm Optimization for Forecasting Urban Traffic Flow,10.1109/iita.2009.132,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,311.0,1259.0,0.9889,0.0110999999999999
-W2316342120,Link Travel-Time Prediction using Extended Exponential Smoothing and Kalman Filter in Dynamic Networks,10.1061/40996(330)550,2009-01-05,2009,Tlate,2009,1999.0,2009.0,0.0,311.0,1259.0,0.964,0.036
-W2096829105,Comparison Study on Classification Performance for Short-Term Urban Traffic Flow Condition Using Decision Tree Algorithms,10.1109/wcse.2009.255,2009-01-01,2009,TODlate,2009,1999.0,2010.0,1.0,311.0,1259.0,0.9433,0.0566999999999999
-W190086823,Using Probe Vehicle Data for Traffic State Estimation in Signalized Urban Networks,10.1007/978-1-4419-6070-2_8,2010-01-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9863,0.0137
-W2018569350,A computational intelligence‐based approach for short‐term traffic flow prediction,10.1111/j.1468-0394.2010.00567.x,2010-12-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9831,0.0169
-W2019179293,Locally kernel regression adapting with data distribution in prediction of traffic flow,10.1109/geoinformatics.2010.5567525,2010-06-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.993,0.007
-W2022154531,Optimized LS-SVR method applied to vessel traffic flow prediction,10.1109/cinc.2010.5643829,2010-09-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9794,0.0205999999999999
-W2040284049,Travel time estimating algorithms based on Fuzzy Radial Basis Function Neural Networks,10.1109/ccdc.2010.5498734,2010-05-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9866,0.0133999999999999
-W2053043738,Traffic state variables estimating and predicting with neural network via extended Kalman filter algorithm with estimated parameters as offline,10.1109/sisy.2010.5647390,2010-09-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.996,0.004
-W2091187720,An adaptive fuzzy neural network for traffic prediction,10.1109/med.2010.5547648,2010-06-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.998,0.002
-W2150824092,Automatic traffic congestion identification method of expressway based on gain amplifier theory,10.1109/icacc.2010.5486725,2010-03-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9687,0.0312999999999999
-W2187559424,A Neural Network Based Traffic-Flow Prediction Model,10.3390/mca15020269,2010-04-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9976,0.0023999999999999
-W2532117334,A travel time prediction method: Bayesian reasoning state-space neural network,10.1109/icise.2010.5689258,2010-12-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9771,0.0229
-W2581001002,BUS TRAVEL TIME IN THE MIXED TRAFFIC BASED ON STATISTICA NEURAL NETWORK,10.26593/jt.v10i1.370.%p,2010-01-01,2010,Tlate,2010,1999.0,2010.0,0.0,311.0,1259.0,0.9921,0.0079
-W1996219540,Modelling of a traffic cell based on a recurrent-neural network,10.1504/ijmic.2011.041781,2011-01-01,2011,Tlate,2011,1999.0,2011.0,0.0,311.0,1259.0,0.9879,0.0121
-W2142925364,Traffic flow breakdown prediction using feature reduction through Rough-Neuro Fuzzy Networks,10.1109/ijcnn.2011.6033462,2011-07-01,2011,Tlate,2011,1999.0,2011.0,0.0,311.0,1259.0,0.9685,0.0314999999999999
-W2144517643,Evaluation of regional traffic level of service based on adaptive neuro-fuzzy inference,10.1109/aimsec.2011.6010137,2011-08-01,2011,Tlate,2011,1999.0,2011.0,0.0,311.0,1259.0,0.9902,0.0098
-W2103222886,Short-term fuzzy traffic flow prediction using self-organizing TSK-type fuzzy neural network,10.1109/icves.2007.4456388,2007-12-01,2007,TODlate,2007,1999.0,2012.0,5.0,311.0,1259.0,0.9952,0.0048
-W2113917122,Improved Particle Swarm Optimization for Fuzzy Neural Network Traning,10.1109/icgec.2011.74,2011-08-01,2011,TODlate,2011,1999.0,2012.0,1.0,311.0,1259.0,0.9933,0.0067
-W159741790,"Cellular Neural Networks Based Time-Series Approximation for Real Time Systems’ Modeling-and-Identification and Behavior Forecast in Transportation: Motivation, Problem Formulation, and Some Research Avenues",10.1007/978-3-642-24806-1_19,2012-01-01,2012,Tlate,2012,1999.0,2012.0,0.0,311.0,1259.0,0.9939,0.0060999999999999
-W1977810022,Comparison between Neural Network and Adaptive Neuro-Fuzzy Inference System for Forecasting Chaotic Traffic Volumes,10.4236/jilsa.2012.44025,2012-01-01,2012,Tlate,2012,1999.0,2012.0,0.0,311.0,1259.0,0.9942,0.0058
-W2001180646,Forecasting of short-term traffic-flow based on improved neurofuzzy models via emotional temporal difference learning algorithm,10.1016/j.engappai.2011.09.011,2012-08-01,2012,Tlate,2012,1999.0,2012.0,0.0,311.0,1259.0,0.9956,0.0043999999999999
-W2077658785,Speed estimation based on multiple kernel learning,10.1109/itst.2012.6425176,2012-11-01,2012,Tlate,2012,1999.0,2012.0,0.0,311.0,1259.0,0.9926,0.0073999999999999
-W2128731633,Traffic modeling and identification using a Self-adaptive Fuzzy Inference Network,10.1109/ijcnn.2012.6252621,2012-06-01,2012,Tlate,2012,1999.0,2012.0,0.0,311.0,1259.0,0.9969,0.0030999999999999
-W2152915433,Traffic Flow Prediction of Chaos Time Series by Using Subtractive Clustering for Fuzzy Neural Network Modeling,10.1109/iita.2008.50,2008-12-01,2008,TODlate,2008,1999.0,2013.0,5.0,311.0,1259.0,0.994,0.006
-W1991401171,Accurate Multisteps Traffic Flow Prediction Based on SVM,10.1155/2013/418303,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.98,0.02
-W2006309860,An Approach for Short Term Traffic Flow Forecasting Based on Fuzzy Logic Control,10.4028/www.scientific.net/amm.336-338.438,2013-07-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9838,0.0161999999999999
-W2010644681,Application of temporal difference learning rules in short‐term traffic flow prediction,10.1111/exsy.12055,2013-10-23,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9708,0.0292
-W2031466653,An Approach for Short Term Traffic Flow Forecasting Based on Genetic Neural Network,10.4028/www.scientific.net/amr.671-674.2866,2013-03-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.978,0.022
-W2052109576,A Novel Traffic Flow Forecasting Method Based on the Artificial Neural Networks and Intelligent Transportation Systems Data Mining,10.4028/www.scientific.net/amr.842.708,2013-11-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9966,0.0033999999999999
-W2064677886,Traffic Prediction Based on SVM Training Sample Divided by Time,10.11591/telkomnika.v11i12.3656,2013-12-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9806,0.0193999999999999
-W2065527408,Nonlinear Dynamics in Transportation -- A Comprehensive System-Theoretical Perspective,10.1109/cscs.2013.89,2013-05-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9755,0.0244999999999999
-W2085740461,Prediction of Short-Term Traffic Variables Using Intelligent Swarm-Based Neural Networks,10.1109/tcst.2011.2180386,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.989,0.011
-W2088736564,Prediction of Short-Term Traffic Flow Based on PSO-Optimized Chaotic BP Neural Network,10.1109/csa.2013.74,2013-12-01,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9708,0.0292
-W2127859424,Short-Term Traffic Flow Prediction Based on Flocking Theory and RBF Neural Network,10.1061/9780784413036.129,2013-06-11,2013,Tlate,2013,1999.0,2013.0,0.0,311.0,1259.0,0.9909,0.0090999999999999
-W2066674838,Modelling Beyond Regression Functions: An Application of Multimodal Regression to Speed–Flow Data,10.1111/j.1467-9876.2006.00547.x,2006-07-19,2006,TODlate,2006,1999.0,2014.0,8.0,311.0,1259.0,0.9406,0.0594
-W2315277284,Prediction of Traffic Flow Based on Gray Theory and BP Neural Network,10.1061/40932(246)481,2007-07-09,2007,TODlate,2007,1999.0,2014.0,7.0,311.0,1259.0,0.9731,0.0269
-W1978435798,Traffic State Index Prediction Model Based on Hybrid Intelligent Methods,10.4028/www.scientific.net/amm.687-691.1508,2014-11-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9906,0.0093999999999999
-W1991282026,Iterative Calibration Method for Microscopic Road Traffic Simulators,10.3311/pptr.7685,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9836,0.0163999999999999
-W1995727034,Traffic flow forecasting with particle swarm optimization and support vector regression,10.1109/itsc.2014.6958049,2014-10-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9956,0.0043999999999999
-W2011636111,Real-Time Travel Time Prediction Using Multi-Level k-Nearest Neighbor Algorithm and Data Fusion Method,10.1061/9780784413616.231,2014-06-17,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9792,0.0208
-W2052167112,Travel Time Prediction Model for Urban Road Network based on Multi-source Data,10.1016/j.sbspro.2014.07.230,2014-07-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9313,0.0686999999999999
-W2068163594,TRAFFIC TIME SERIES FORECASTING BY FEEDFORWARD NEURAL NETWORK: A CASE STUDY BASED ON TRAFFIC DATA OF MONROE,10.5194/isprsarchives-xl-2-w3-219-2014,2014-10-22,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.997,0.003
-W2107650128,Parallel Implementation of BP Neural Network for Traffic Prediction on Sunway Blue Light Supercomputer,10.4028/www.scientific.net/amm.614.521,2014-09-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9885,0.0114999999999999
-W2159769771,Short-term Traffic Flow Prediction Based on Multivariable Phase Space Reconstruction and LSSVM,10.11591/telkomnika.v12i9.4639,2014-09-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9739,0.0261
-W4248626660,Traffic classification based on feature splitted random forests,10.2495/icacc130921,2014-03-01,2014,Tlate,2014,1999.0,2014.0,0.0,311.0,1259.0,0.9159,0.0840999999999999
-W2148650790,Self-adapt evolution SVR in a traffic flow forecasting,10.1109/icspcc.2013.6663976,2013-08-01,2013,TODlate,2013,1999.0,2015.0,2.0,311.0,1259.0,0.9872,0.0128
-W1590217029,Learning a Dynamic Re-combination Strategy of Forecast Techniques at Runtime,10.1109/icac.2015.70,2015-07-01,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.9865,0.0134999999999999
-W1915785817,ANALYSIS OF NEURAL NETWORK RESPONSES IN CALIBRATION OF MICROSIMULATION TRAFFIC MODEL,10.13167/2015.10.8,2015-07-02,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.99,0.01
-W1951346517,Towards Robust and Accurate Traffic Prediction Using Parallel Multiobjective Genetic Algorithms and Support Vector Regression,10.1109/itsc.2015.360,2015-09-01,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.994,0.006
-W1996886246,Traffic Analysis and Prediction using a Committee of Experts,10.1145/2708463.2709067,2015-02-26,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.996,0.004
-W2025360853,Intersection traffic flow forecasting based on ν-GSVR with a new hybrid evolutionary algorithm,10.1016/j.neucom.2014.06.054,2015-01-01,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.9774,0.0225999999999999
-W2289005687,Формування моделі прогнозування обсягів вагонопотоків на станціях залізничного полігону,10.18664/ikszt.v0i1.51739,2015-02-20,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.9798,0.0201999999999999
-W2296186219,Data Mining for Predicting Traffic Congestion and Its Application to Spanish Data,10.1007/978-3-319-19719-7_30,2015-01-01,2015,Tlate,2015,1999.0,2015.0,0.0,311.0,1259.0,0.9827,0.0172999999999999
-W2274750026,A Hybrid Method for Short-Term Traffic Congestion Forecasting Using Genetic Algorithms and Cross Entropy,10.1109/tits.2015.2491365,2016-02-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9759,0.0241
-W2388044040,SOFT COMPUTING AND REGRESSION MODELLING APPROACHES FOR LINK-CAPACITY FUNCTIONS,10.14311/nnw.2016.26.007,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9295,0.0705
-W2479611522,BUS ARRIVAL TIME PREDICTION USING SUPPORT VECTOR MACHINE WITH GENETIC ALGORITHM,10.14311/nnw.2016.26.011,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9872,0.0128
-W2496510896,Adaptive Model for Traffic Congestion Prediction,10.1007/978-3-319-42007-3_66,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9855,0.0144999999999999
-W2514081068,Short-Term Traffic Congestion Forecasting Using Hybrid Metaheuristics and Rule-Based Methods: A Comparative Study,10.1007/978-3-319-44636-3_27,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9831,0.0169
-W2534940690,Applying back-propagation neural network to predict bus traffic,10.1109/fskd.2016.7603269,2016-08-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9929,0.0070999999999999
-W2536092478,An ELM-based traffic flow prediction method adapted to different data types,10.2991/icimm-16.2016.74,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9746,0.0253999999999999
-W2545527939,A fractional variation estimation algorithm for smart road traffic control network,10.1504/ijris.2016.080061,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9793,0.0207
-W2553407300,Perceptron rule improvement on FIMT-DD for large traffic data stream,10.1109/ijcnn.2016.7727881,2016-07-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9853,0.0147
-W2594416221,Intelligent Traffic Prediction by Multi-sensor Fusion using Multi-threaded Machine Learning,10.5573/ieiespc.2016.5.6.430,2016-12-30,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9803,0.0197
-W2607861841,Generalized Regression Neural Network for predicting traffic flow,10.1109/icts.2016.7910298,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9648,0.0352
-W2611504267,Road traffic prediction and congestion control using Artificial Neural Networks,10.1109/cast.2016.7914939,2016-12-01,2016,Tlate,2016,1999.0,2016.0,0.0,311.0,1259.0,0.9972,0.0028
-W2752122793,Traffic Speed Prediction for Highway Operations Based on a Symbolic Regression Algorithm,10.7307/ptt.v29i4.2279,2017-09-01,2017,Tlate,2017,1999.0,2017.0,0.0,311.0,1259.0,0.9791,0.0209
-W2768355398,Short-Term traffic condition prediction of urban road network based on improved SVM,10.1109/isc2.2017.8090856,2017-09-01,2017,Tlate,2017,1999.0,2017.0,0.0,311.0,1259.0,0.9433,0.0566999999999999
-W2787314754,Functional Link Artificial Neural Network with Cloud Estimation of Distribution Algorithm for Traffic Flow Forecast,10.1109/iscid.2017.76,2017-12-01,2017,Tlate,2017,1999.0,2017.0,0.0,311.0,1259.0,0.9927,0.0072999999999999
-W2799284489,Preliminary research on continuous conditional random fields in predicting high-dimensional data,10.1109/icacsis.2017.8355069,2017-10-01,2017,Tlate,2017,1999.0,2017.0,0.0,311.0,1259.0,0.9916,0.0083999999999999
-W2900370093,A Neural Network Approach for Link Delay Prediction,10.1109/iccece.2017.8526212,2017-12-01,2017,Tlate,2017,1999.0,2017.0,0.0,311.0,1259.0,0.9961,0.0039
-W2774036350,Cloud differential evolution algorithm for traffic flow prediction with least squares support vector machine,10.1109/ciapp.2017.8167205,2017-09-01,2017,TODlate,2017,1999.0,2018.0,1.0,311.0,1259.0,0.9896,0.0103999999999999
-W2886722935,Spatial Extension of Road Traffic Sensor Data with Artificial Neural Networks,10.3390/s18082640,2018-08-12,2018,Tlate,2018,1999.0,2018.0,0.0,311.0,1259.0,0.9906,0.0093999999999999
-W2887643628,First Vehicle Arrival Time Prediction at Signalized Intersection Based on Wavelet-Elman Neural Network,10.14704/nq.2018.16.6.1657,2018-06-25,2018,Tlate,2018,1999.0,2018.0,0.0,311.0,1259.0,0.9579,0.0421
-W2899968222,Short term traffic flow prediction based on multiple time series data and improved Elman neural network,10.1088/1755-1315/189/6/062033,2018-11-06,2018,Tlate,2018,1999.0,2018.0,0.0,311.0,1259.0,0.9947,0.0052999999999999
-W2901444773,A benchmark and real-time estimator for the passenger arrival rate to elevator system,10.1177/0143624418813434,2018-11-21,2018,Tlate,2018,1999.0,2018.0,0.0,311.0,1259.0,0.9535,0.0464999999999999
-W2910025287,Short-Term Traffic Flow Forecasting Using ARIMA-SVM Algorithm and R,10.1109/icisce.2018.00114,2018-07-01,2018,Tlate,2018,1999.0,2018.0,0.0,311.0,1259.0,0.961,0.039
-W2998884761,Random Forests for Freeway Short-Term Traffic Speed Prediction,10.1061/9780784480915.013,2018-01-18,2018,Tlate,2018,1999.0,2018.0,0.0,311.0,1259.0,0.9854,0.0145999999999999
-W2598842688,Deep Neural Networks for traffic flow prediction,10.1109/bigcomp.2017.7881687,2017-02-01,2017,TODlate,2017,1999.0,2019.0,2.0,311.0,1259.0,0.9695,0.0304999999999999
-W2945735519,Some Confidence Regions for Traffic Intensity Vector,10.19139/soic.v7i2.356,2019-05-19,2019,Tlate,2019,1999.0,2019.0,0.0,311.0,1259.0,0.9307,0.0693
-W2946934291,An Ensemble Cascading Extremely Randomized Trees Framework for Short-Term Traffic Flow Prediction,10.3837/tiis.2019.04.013,2019-04-30,2019,Tlate,2019,1999.0,2019.0,0.0,311.0,1259.0,0.9828,0.0171999999999999
-W2995349867,Forecast Upcoming Traffic States by Exploiting Nearest Junctions and Big Data,10.1109/icasert.2019.8934856,2019-05-01,2019,Tlate,2019,1999.0,2019.0,0.0,311.0,1259.0,0.9848,0.0151999999999999
-W2997409032,Neural Network Forecasting of Traffic Congestion,10.1007/978-3-030-37858-5_20,2019-01-01,2019,Tlate,2019,1999.0,2019.0,0.0,311.0,1259.0,0.9514,0.0485999999999999
-W2998364438,Approach to Sensitivity Analysis of Stochastic Freeway Capacity Model Based on Applying Analysis of Finite Fluctuations,10.1109/summa48161.2019.8947493,2019-11-01,2019,Tlate,2019,1999.0,2019.0,0.0,311.0,1259.0,0.9649,0.0351
-W4255381000,Short Term Road Traffic Flow Forecasting using Artificial Neural Network,10.35940/ijrte.c6407.098319,2019-09-30,2019,Tlate,2019,1999.0,2019.0,0.0,311.0,1259.0,0.9351,0.0648999999999999
-W199226635,A Novel Method for Predictive Aggregate Queries over Data Streams in Road Networks Based on STES Methods,10.1007/978-3-319-07467-2_14,2014-01-01,2014,TODlate,2014,1999.0,2020.0,6.0,311.0,1259.0,0.9663,0.0336999999999999
-W3004086649,Modeling and Simulation Using Artificial Neural Network-Embedded Cellular Automata,10.1109/access.2020.2970547,2020-01-01,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9745,0.0254999999999999
-W3014108568,Factors Affecting Road Rating,10.30564/frae.v3i1.1658,2020-03-30,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9124,0.0876
-W3017143632,T2F-LSTM Method for Long-Term Traffic Volume Prediction,10.1109/tfuzz.2020.2986995,2020-12-01,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9808,0.0191999999999999
-W3048670073,Short-Term Traffic Flow Prediction Based on Upstream GA-MLR Prediction and Coefficients of Links,10.1061/9780784482933.054,2020-08-12,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9535,0.0464999999999999
-W3087846949,Traffic Flow Prediction Using Naïve Bayes Based on Measurement of V/c Ratio,10.30534/ijatcse/2020/4091.52020,2020-09-15,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9004,0.0996
-W3103965983,Hybrid Radial Basis Function Neural Networks for Urban Traffic Signal Control,10.36909/jer.v8i4.8349,2020-11-19,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9285,0.0715
-W3107891286,Elman short-term traffic flow prediction model based on association rules,10.1109/cvidl51233.2020.000-2,2020-07-01,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9797,0.0202999999999999
-W3126667885,A Comparison Between Adaptive Neural Networks Algorithms for Estimating Vehicle Travel Time,10.1109/icces51560.2020.9334615,2020-12-15,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9851,0.0149
-W3135556902,Bi-BLS: A Bidirectional Connection Broad Learning System Model for Traffic Flow Prediction,10.1109/gcwkshps50303.2020.9367455,2020-12-01,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9945,0.0054999999999999
-W3163761695,Improving teoretic train driving time with AI and TensorFlow,10.1109/isia51297.2020.9416531,2020-12-15,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9454,0.0545999999999999
-W3209201911,Road traffic prediction dataset.,10.5281/zenodo.3653880,2020-02-07,2020,Tlate,2020,1999.0,2020.0,0.0,311.0,1259.0,0.9784,0.0215999999999999
-W2794283254,Combining Weather Condition Data to Predict Traffic Flow: A GRU Based Deep Learning Approach,10.1109/dasc-picom-datacom-cyberscitec.2017.194,2017-11-01,2017,TOAlate,2017,2018.0,2021.0,4.0,1259.0,1259.0,0.9897,0.0102999999999999
-W2999422129,A Deep Architecture Combining CNNS and GRBMS for Traffic Speed Prediction,10.1061/9780784480915.031,2018-01-18,2018,TODlate,2018,2018.0,2021.0,3.0,1259.0,1259.0,0.9558,0.0442
-W2902344037,Machine Learning Fundamentals,10.1016/b978-0-12-812970-8.00002-6,2019-01-01,2019,TODlate,2019,2018.0,2021.0,2.0,1259.0,1259.0,0.9655,0.0344999999999999
-W2933852525,Long-Term Traffic Time Prediction Using Deep Learning with Integration of Weather Effect,10.1007/978-3-030-16145-3_10,2019-01-01,2019,TODlate,2019,2018.0,2021.0,2.0,1259.0,1259.0,0.9773,0.0227
-W2956497589,Short-Term Traffic Flow Prediction for Hybrid Time Series Decomposition Analysis and LSTM Neural Network,10.1061/9780784482292.205,2019-07-02,2019,TODlate,2019,2018.0,2021.0,2.0,1259.0,1259.0,0.9759,0.0241
-W3097309396,Deep Bidirectional and Unidirectional LSTM Neural Networks in Traffic Flow Forecasting from Environmental Factors,10.1007/978-3-030-61075-3_17,2020-11-04,2020,TODlate,2020,2018.0,2021.0,1.0,1259.0,1259.0,0.9458,0.0542
-W3132739826,High dimensional regression for regenerative time-series: An application to road traffic modeling,10.1016/j.csda.2021.107191,2021-06-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9788,0.0211999999999999
-W3135149096,The Road Traffic Data,10.1007/978-3-030-69359-6_4,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.988,0.012
-W3165323050,Short-term Traffic Flow Forecast Based on DE-RBF Fussion Model,10.1088/1742-6596/1910/1/012035,2021-05-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9708,0.0292
-W3171527086,Analysis of Traffic Based on Signals Using Different Feature Inputs,10.1007/978-3-030-70416-2_31,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.979,0.021
-W3173305350,Traffic flow prediction based on BP neural network,10.1109/aiid51893.2021.9456479,2021-05-28,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9672,0.0328
-W3173775122,Survey on road traffic-flow prediction: Recent trends in India,10.1201/9781003193838-42,2021-06-19,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.956,0.044
-W3187882361,An Efficient Hardware Design for a Low-Latency Traffic Flow Prediction System Using an Online Neural Network,10.3390/electronics10161875,2021-08-04,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.997,0.003
-W3190147034,Short-term Traffic Flow Prediction Based on Improved Neural Network with GA,10.1109/icaica52286.2021.9498033,2021-06-28,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9857,0.0142999999999999
-W3197209654,Deep Learning with Bidirectional Long Short-Term Memory for traffic flow Prediction,10.1088/1742-6596/1972/1/012098,2021-07-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.919,0.0809999999999999
-W3202074700,Short-Term Traffic Volume Prediction Based on Gray Wolf Optimization Algorithm,10.1007/978-981-16-3391-1_24,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9858,0.0141999999999999
-W3213140812,Road capacity calibration of medium and small cities based on radial basis function neural network,10.1117/12.2613890,2021-11-10,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9892,0.0108
-W3213847837,Complementary Fusion of Deep Network and Tree Model for ETA Prediction,10.1145/3474717.3488237,2021-11-02,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9912,0.0088
-W4212983313,A Traffic Prediction Using Machine Learning: Literature Survey,10.2139/ssrn.3976059,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9331,0.0668999999999999
-W4254465857,Application of GSA-SVR in Short-term Traffic State Prediction Model of Urban Roads,10.1109/cac53003.2021.9727953,2021-10-22,2021,Tlate,2021,2018.0,2021.0,0.0,1259.0,1259.0,0.9838,0.0161999999999999
-W2378623919,Traffic Stream Short-term State Prediction using Machine Learning Techniques,10.5220/0005895701240129,2016-01-01,2016,TOAlate,2016,2018.0,2022.0,6.0,1259.0,1259.0,0.9324,0.0676
-W4206797780,ARIMA Model and Few-Shot Learning for Vehicle Speed Time Series Analysis and Prediction,10.1155/2022/2526821,2022-01-19,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9922,0.0078
-W4212929532,Hybrid GA-SVR: An Effective Way to Predict Short-Term Traffic Flow,10.1007/978-3-030-95388-1_4,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9812,0.0188
-W4224281444,Night Traffic Flow Prediction Using K-Nearest Neighbors Algorithm,10.31181/oresta240322136m,2022-04-20,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9096,0.0904
-W4225303525,An Approach to Reduce Error in Regression Problems with an Implementation,10.23919/indiacom54597.2022.9763163,2022-03-23,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.994,0.006
-W4283657884,Traffic Flow Prediction Using RF Algorithm in Machine Learning,10.9756/iajir/v9i1/iajir0906,2022-06-28,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9771,0.0229
-W4291178446,TRAFFIC PREDICTION USING MACHINE LEARNING,10.26562/irjcs.2022.v0908.23,2022-08-13,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9185,0.0815
-W4293234064,The impact of weather data on traffic flow prediction models,10.11591/ijai.v11.i4.pp1223-1231,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9304,0.0696
-W4310007405,An Implementation of Traffic Volume Forecasting System using Distributed Deep Learning,10.1109/ictc55196.2022.9952968,2022-10-19,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9384,0.0615999999999999
-W4310793434,Predictive System of Traffic Congestion based on Machine Learning,10.1109/wincom55661.2022.9966448,2022-10-26,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9764,0.0235999999999999
-W4312303720,Deep or statistical,10.1145/3546037.3546048,2022-08-22,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9792,0.0208
-W4313339057,Road Traffic Prediction based on Feed Forward and Radial Basis Function Neural Network,10.1109/iceccme55909.2022.9987781,2022-11-16,2022,Tlate,2022,2018.0,2022.0,0.0,1259.0,1259.0,0.9925,0.0074999999999999
-W2140432656,A Convex Combination of Models for Predicting Road Traffic,10.1109/icdmw.2010.23,2010-12-01,2010,TOAlate,2010,2018.0,2023.0,13.0,1259.0,1259.0,0.9692,0.0308
-W3181603751,Methodologies for Traffic Congestion Prediction for a IoT Based Smart City Using Machine Learning and CNN,10.2139/ssrn.3510057,2019-01-01,2019,TODlate,2019,2018.0,2023.0,4.0,1259.0,1259.0,0.9189,0.0810999999999999
-W3041420504,Analysis and comparison of long short-term memory networks short-term traffic prediction performance,10.20858/sjsutst.2020.107.2,2020-06-30,2020,TODlate,2020,2018.0,2023.0,3.0,1259.0,1259.0,0.9295,0.0705
-W4210373550,The Train Delay Model Developed by the Genetic Programming Algorithm,10.1155/2022/8858756,2022-01-31,2022,TODlate,2022,2018.0,2023.0,1.0,1259.0,1259.0,0.9788,0.0211999999999999
-W4312255235,Dense velocity prediction via Deep learning using ETC2.0 probe data,10.1299/jsmermd.2022.1p1-e09,2022-01-01,2022,TODlate,2022,2018.0,2023.0,1.0,1259.0,1259.0,0.9003,0.0997
-W4362468307,Study Estimating hourly traffic flow using Artificial Neural Network: A M25 motorway case,10.54153/sjpas.2023.v5i1.448,2023-03-30,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9505,0.0494999999999999
-W4362578198,Towards a new intelligent traffic system based on deep learning and data integration,10.11591/ijece.v13i4.pp4649-4660,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9796,0.0203999999999999
-W4362727605,Real-Time Traffic Prediction Using Distributed Deep Learning Based Multivariate Time-Series Models,10.1007/978-3-031-29104-3_7,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9908,0.0091999999999999
-W4379116415,Urban Short - Term Traffic Flow Prediction Algorithm Based on CNN-LSTM Model,10.1109/iccece58074.2023.10135384,2023-01-06,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9609,0.0391
-W4379878736,Neural Network Feature-Based System for Real-Time Road Condition Prediction,10.1007/978-3-031-35251-5_40,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9521,0.0479
-W4381104167,Investigation of Favorable Neural Network Methods to Estimate Traffic Components,10.24012/dumf.1219818,2023-05-05,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9081,0.0918999999999999
-W4382117672,Temporal Fusion Transformers Model for Traffic Flow Prediction,10.4108/eai.6-1-2023.2330350,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.964,0.036
-W4385421586,Traffic Prediction Based on the GRU Neural Network,10.54254/2755-2721/8/20230168,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9649,0.0351
-W4385734063,Regression Models Evaluation of Short-Term Traffic Flow Prediction,10.1007/978-3-031-37720-4_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9596,0.0403999999999999
-W4386493922,Improved traffic flow estimation based on integrated learning methods,10.1117/12.2689892,2023-09-07,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9318,0.0682
-W4386493974,Truck speed prediction with a simple two-stage neural network using GPS data and Monte Carlo (MC) dropout,10.1117/12.2689655,2023-09-07,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9105,0.0895
-W4388273940,Using machine learning and deep learning for traffic congestion prediction: a review,10.4337/9781803929545.00011,2023-10-13,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9095,0.0905
-W4389689001,Performance Evaluation and Comparison of a Stacking - Based Ensemble Model for Traffic Speed Prediction,10.11648/j.ijefm.20231105.15,2023-10-31,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9833,0.0167
-W4389977080,Performance analysis of machine learning methods for short-term traffic prediction,10.54254/2755-2721/28/20230075,2023-12-06,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9733,0.0266999999999999
-W4391768780,Control Oriented Freeway Traffic Modelling by Physics-Regularized Machine Learning,10.1109/itsc57777.2023.10422336,2023-09-24,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9252,0.0747999999999999
-W4391769124,A Hybrid Model for Real-Time Traffic Prediction with Augmented Historical Data Using Traffic Simulation,10.1109/itsc57777.2023.10421817,2023-09-24,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9298,0.0702
-W4392841073,Traffic Prediction using Machine Learning,10.18090/samriddhi.v15i03.10,2023-11-23,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9406,0.0594
-W4392841133,Experimental Analysis of Time Series Models for Traffic Flow Prediction,10.18090/samriddhi.v15i03.05,2023-11-23,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.9925,0.0074999999999999
-W4394788446,Artificial Intelligence Aspect Of Transportation Analysis Using Large Scale Systems,10.1145/3639592.3639600,2023-12-16,2023,Tlate,2023,2018.0,2023.0,0.0,1259.0,1259.0,0.95,0.05
-W3215467367,Traffic Flow Prediction via Weighted Combination of ARIMA and WASDNN Models,10.1109/ccdc52312.2021.9601830,2021-05-22,2021,TODlate,2021,2018.0,2024.0,3.0,1259.0,1259.0,0.9669,0.0331
-W4324118925,Short-Term Traffic Flow Prediction Based on I-SAWOA-Deep Echo State Network,10.1109/cac57257.2022.10055270,2022-11-25,2022,TODlate,2022,2018.0,2024.0,2.0,1259.0,1259.0,0.9816,0.0183999999999999
-W4321455335,Prediction of Signal Phase and Timing Information: Comparison of Machine Learning Algorithm Performance,10.1007/978-981-19-8361-0_16,2023-01-01,2023,TODlate,2023,2018.0,2024.0,1.0,1259.0,1259.0,0.9918,0.0081999999999999
-W4386895978,Traffic Congestion Prediction Using Feature Series LSTM Neural Network and a New Congestion Index,10.1142/s0218213023500677,2024-03-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.977,0.023
-W4391523314,A Traffic Prediction Model Based on Multi Stream Feature Fusion,10.1007/978-981-99-7137-4_16,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9637,0.0363
-W4391679350,Application of Autoformer to Short-Term Traffic Flow Prediction,10.51542/ijscia.v5i1.15,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9697,0.0302999999999999
-W4392646846,An Integrated Convolutional Neural Network-Bidirectional Long Short-Term Memory-Attention Mechanism Model for Enhanced Highway Traffic Flow Prediction,10.56578/judm030102,2024-03-11,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9023,0.0977
-W4394851664,Towards optimal tuned machine learning techniques based vehicular traffic prediction for real roads scenarios,10.1016/j.adhoc.2024.103508,2024-08-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9947,0.0052999999999999
-W4394871051,A Fast Spatial-temporal Information Compression algorithm for online real-time forecasting of traffic flow with complex nonlinear patterns,10.1016/j.chaos.2024.114852,2024-05-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9671,0.0329
-W4396931825,The Traffic Congestion Prediction Using Machine Learning,10.47001/irjiet/2024.804021,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9092,0.0907999999999999
-W4398172858,Short-term traffic flow prediction via weight optimization of composite models,10.1080/19427867.2024.2353485,2024-05-21,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9892,0.0108
-W4399030527,Sensor Data Analysis by means of Clustering,10.1007/978-981-99-7976-9_61,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9564,0.0435999999999999
-W4399076667,Artificial Intelligence Techniques to Optimize the Traffic in Urban Areas,10.4018/979-8-3693-4268-8.ch006,2024-06-14,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9908,0.0091999999999999
-W4399169513,Enactment analysis of classification method for voting in traffic prediction,10.1063/5.0207723,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9852,0.0148
-W4399592638,CHAOTIC GRAVITATIONAL SEARCH ALGORITHM AND LONG SHORT TERM MEMORY MODEL FOR TRAFFIC FLOW PREDICTION,10.58532/v3bfcm3p2ch1,2024-03-06,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9926,0.0073999999999999
-W4401024879,Full Bayesian Significance Testing for Neural Networks in Traffic Forecasting,10.24963/ijcai.2024/245,2024-08-01,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9551,0.0449
-W4401123866,Machine Learning for Traffic Flow Prediction Addressing Congestion Challenges,10.1201/9781003433309-9,2024-07-30,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9333,0.0666999999999999
-W4401487280,LONG SHORT-TERM MEMORY RECURRENT NEURAL NETWORKS FOR SHORT-TERM TRAFFIC PREDICTION AT ROAD INTERSECTIONS,10.33003/fjs-2024-0804-2643,2024-08-08,2024,Tlate,2024,2018.0,2024.0,0.0,1259.0,1259.0,0.9825,0.0174999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1980445059,THE ARTIFICIAL INTELLIGENCE OF URBAN DYNAMICS: NEURAL NETWORK MODELING OF URBAN STRUCTURE,10.1111/j.1435-5597.1989.tb01181.x,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,53.0,346.0
+W1623221116,Solving a maximum flow problem using backpropagation,10.1109/ijcnn.1991.170432,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,53.0,346.0
+W1997019150,&lt;title&gt;Nonparametric approach to classification using neural networks&lt;/title&gt;,10.1117/12.131591,1992-11-01,1992,TODlate,1992,1992.0,1993.0,1.0,141.0,346.0
+W2070818326,Neural Network Models for Classification and Forecasting of Freeway Traffic Flow Stability,10.1016/s1474-6670(17)47567-7,1994-08-01,1994,Tlate,1994,1992.0,1994.0,0.0,141.0,346.0
+W2395622060,Dynamic Updating of Inter-Urban Traffic Network Models Using Conditional Independence Relationships,10.1007/978-3-642-52463-9_65,1994-01-01,1994,Tlate,1994,1992.0,1994.0,0.0,141.0,346.0
+W2627239746,O-D Prediction for Real-Time Traffic Management,10.1016/s1474-6670(17)47555-0,1994-08-01,1994,Tlate,1994,1992.0,1994.0,0.0,141.0,346.0
+W2684084588,Short-Term Traffic Forecasting Using Neuronal Network,10.1016/s1474-6670(17)47542-2,1994-08-01,1994,Tlate,1994,1992.0,1994.0,0.0,141.0,346.0
+W2719447331,The Forecasting of Urban Transportation: A Neural Network Approach #,10.1016/s1474-6670(17)47543-4,1994-08-01,1994,Tlate,1994,1992.0,1994.0,0.0,141.0,346.0
+W4242619008,A Neural Network Approach to Freeway Network Traffic Control,10.1016/s1474-6670(17)47562-8,1994-08-01,1994,Tlate,1994,1992.0,1994.0,0.0,141.0,346.0
+W2029215134,A neural network approach to freeway network traffic control,10.1016/0967-0661(95)00184-v,1995-12-01,1995,Tlate,1995,1992.0,1995.0,0.0,141.0,346.0
+W2089555533,Roadway Seasonal Classification Using Neural Networks,10.1061/(asce)0887-3801(1995)9:3(209),1995-07-01,1995,Tlate,1995,1992.0,1995.0,0.0,141.0,346.0
+W2035133109,"Average and Peak Traffic Volumes: Neural Nets, Regression, Factor Approaches",10.1061/(asce)0887-3801(1996)10:4(300),1996-10-01,1996,Tfirst,1996,1996.0,1996.0,0.0,254.0,346.0
+W36502347,Dynamic Traffic Prediction for Motorway Networks,10.1007/978-3-642-85256-5_20,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,254.0,346.0
+W4245869842,Cluster Analysis as Tool in Traffic Engineering,10.1177/0361198196156600105,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,254.0,346.0
+W4248090385,Neural-network models for classification and forecasting of freeway traffic flow stability,10.1016/0967-0661(95)00221-9,1996-02-01,1996,Tfirst,1996,1996.0,1996.0,0.0,254.0,346.0
+W1967681834,Short-term inter-urban traffic forecasts using neural networks,10.1016/s0169-2070(96)00697-8,1997-03-01,1997,Tlate,1997,1996.0,1997.0,0.0,254.0,346.0
+W1990611565,An urban traffic flow model integrating neural networks,10.1016/s0968-090x(97)00015-6,1997-10-01,1997,Tlate,1997,1996.0,1997.0,0.0,254.0,346.0
+W2278181563,Simulation of Traffic Flows in Transportation Nets with Unsupervisioned MAIA Neural Net1,10.1007/978-1-4471-0951-8_29,1997-01-01,1997,Tlate,1997,1996.0,1997.0,0.0,254.0,346.0
+W2323704652,Online-learning Type of Traveling Time Prediction Model in Expressway,10.1541/ieejias.117.980,1997-01-01,1997,Tlate,1997,1996.0,1997.0,0.0,254.0,346.0
+W2042315736,Stochastic neural networks for transportation systems modeling,10.1080/088395198117631,1998-09-01,1998,Tlate,1998,1996.0,1998.0,0.0,254.0,346.0
+W2051423215,Traffic Prediction and Management via RBF Neural Nets and Semantic Control,10.1111/0885-9507.00110,1998-09-01,1998,Tlate,1998,1996.0,1998.0,0.0,254.0,346.0
+W2081945365,&lt;title&gt;Kalman filter approach to traffic modeling and prediction&lt;/title&gt;,10.1117/12.300860,1998-01-27,1998,Tlate,1998,1996.0,1998.0,0.0,254.0,346.0
+W2088903070,A Performance evaluation of neural network models in traffic volume forecasting,10.1016/s0895-7177(98)00065-x,1998-05-01,1998,Tlate,1998,1996.0,1998.0,0.0,254.0,346.0
+W2525664109,On-Line Estimation of Transit Time Using Artificial Neural Networks,10.13182/nse98-a1994,1998-09-01,1998,Tlate,1998,1996.0,1998.0,0.0,254.0,346.0
+W2724716433,Slowly Varying Nonstationary Traffic Flow Forecasting Using Bayesian Approach,10.1016/s1474-6670(17)57424-8,1999-07-01,1999,Tlate,1999,1996.0,1999.0,0.0,254.0,346.0
+W2729145290,Simulating Traffic Flow Dispersion by Neural Network System Identification,10.1016/s1474-6670(17)57425-x,1999-07-01,1999,Tlate,1999,1996.0,1999.0,0.0,254.0,346.0
+W2021229894,Recursive Prediction of Traffic Conditions with Neural Network Models,10.1061/(asce)0733-947x(2000)126:6(472),2000-12-01,2000,Tfirst,2000,2000.0,2000.0,0.0,348.0,346.0
+W2064991996,Estimation of AADT from short period counts in hong kong — A comparison between neural network method and regression analysis,10.1002/atr.5670340205,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,348.0,346.0
+W2109686709,Short-term congestion prediction: comparing time series with neural networks,10.1049/cp:20000106,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,348.0,346.0
+W2172728852,Optimal Traffic Cycle Estimation Using Neural Networks,10.1080/02286203.2000.11442160,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,348.0,346.0
+W1970037526,Intelligent simulation and prediction of traffic flow dispersion,10.1016/s0191-2615(00)00024-2,2001-11-01,2001,Tlate,2001,2000.0,2001.0,0.0,348.0,346.0
+W1977885105,Statistical and Genetic Algorithms Classification of Highways,10.1061/(asce)0733-947x(2001)127:3(237),2001-06-01,2001,Tlate,2001,2000.0,2001.0,0.0,348.0,346.0
+W1498473418,State Space Neural Networks for Freeway Travel Time Prediction,10.1007/3-540-46084-5_169,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W1520061845,A hierarchical neural network approach to intelligent traffic control,10.1109/icnn.1994.374775,2002-12-17,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W1893608240,Online-learning type of traveling time prediction model in expressway,10.1109/itsc.1997.660500,2002-11-23,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W1988489815,Urban traffic flow prediction using a fuzzy-neural approach,10.1016/s0968-090x(01)00004-3,2002-04-01,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2008483594,Freeway Travel Time Prediction with State-Space Neural Networks: Modeling State-Space Dynamics with Recurrent Neural Networks,10.3141/1811-04,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2088845016,Standard and Advanced Backpropagation Models for Image Processing Application in Traffic Engineering,10.1080/714040816,2002-07-01,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2107566582,Self rule organization in a non-signal urban traffic flow,10.1109/itsc.1997.660549,2002-11-23,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2118395625,Structure and weight initialization of feed-forward networks for traffic flow-density relationships,10.1109/ijcnn.2001.938483,2002-11-13,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2125693792,Fuzzy neural traffic control and forecasting,10.1109/fuzzy.1995.409983,2002-11-19,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2167588718,Classification and prediction of road traffic using application-specific fuzzy clustering,10.1109/tfuzz.2002.1006433,2002-06-01,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W4239286941,Standard and Advanced Backpropagation Models for Image Processing Application in Traffic Engineering,10.1080/713643717,2002-07-01,2002,Tlate,2002,2000.0,2002.0,0.0,348.0,346.0
+W2170196884,Traffic-flow forecasting using a 3-stage model,10.1109/ivs.2000.898384,2002-11-11,2002,TODlate,2002,2000.0,2003.0,1.0,348.0,346.0
+W1488841676,Traffic flow time series prediction based on statistics learning theory,10.1109/itsc.2002.1041308,2003-06-25,2003,Tlate,2003,2000.0,2003.0,0.0,348.0,346.0
+W2006674314,Radial Basis Function Neural Network for Work Zone Capacity and Queue Estimation,10.1061/(asce)0733-947x(2003)129:5(494),2003-09-01,2003,Tlate,2003,2000.0,2003.0,0.0,348.0,346.0
+W2093091824,Soft-Computing Techniques Applied to Short-Term Traffic Flow Forecasting,10.1080/02329290290017770,2003-02-01,2003,Tlate,2003,2000.0,2003.0,0.0,348.0,346.0
+W2121294356,A neuro-fuzzy system approach for forecasting short-term freeway traffic flows,10.1109/itsc.2002.1041312,2003-06-25,2003,Tlate,2003,2000.0,2003.0,0.0,348.0,346.0
+W2155384241,A neural network approach for freeway traffic flow prediction,10.1109/cca.2002.1038737,2003-06-25,2003,Tlate,2003,2000.0,2003.0,0.0,348.0,346.0
+W1562591954,Traffic Flow Forecasting Based on Parallel Neural Network,10.1007/978-3-540-28648-6_149,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,346.0,346.0
+W1573647494,Feed-forward and RTRL neural networks for the macroscopic traffic flow prediction and monitoring: the potential of each other,10.1109/itsc.2003.1251948,2004-04-23,2004,Tlate,2004,2000.0,2004.0,0.0,346.0,346.0
+W1987381615,Mining traffic data from probe-car system for travel time prediction,10.1145/1014052.1016920,2004-08-22,2004,Tlate,2004,2000.0,2004.0,0.0,346.0,346.0
+W2043677883,Toward Intelligent Variable Message Signs in Freeway Work Zones: Neural Network Model,10.1061/(asce)0733-947x(2004)130:1(83),2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,346.0,346.0
+W2158107760,A comparison of the performance of artificial. neural networks and support vector machines for the prediction of traffic speed,10.1109/ivs.2004.1336380,2004-11-08,2004,Tlate,2004,2000.0,2004.0,0.0,346.0,346.0
+W564015198,Optimization of Hybrid Neural Network Predictor for Spatial Traffic Flow Data Treatment: Genetic Phase-Space Reconstruction,10.1061/40730(144)4,2004-05-13,2004,Tlate,2004,2000.0,2004.0,0.0,346.0,346.0
+W130802520,FREEWAY TRAFFIC CONTROL BASED ON NEURAL NETWORK ESTIMATION,10.3182/20050703-6-cz-1902.02034,2005-01-01,2005,Tlate,2005,2000.0,2005.0,0.0,346.0,346.0
+W1499047022,A neural networks system for traffic congestion forecasting,10.1109/ijcnn.1993.717056,2005-08-24,2005,Tlate,2005,2000.0,2005.0,0.0,346.0,346.0
+W1502955768,Boosting GMM and Its Two Applications,10.1007/11494683_2,2005-01-01,2005,Tlate,2005,2000.0,2005.0,0.0,346.0,346.0
+W2148130867,Traffic flow prediction based on generalized neural network,10.1109/itsc.2004.1398933,2005-04-06,2005,Tlate,2005,2000.0,2005.0,0.0,346.0,346.0
+W2161327845,Elevator traffic flow prediction with least squares support vector machines,10.1109/icmlc.2005.1527686,2005-01-01,2005,Tlate,2005,2000.0,2005.0,0.0,346.0,346.0
+W1515829429,Highway traffic prediction with neural network and genetic algorithms,10.1109/icves.2005.1563643,2006-01-05,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W1972330497,A COMPARISON OF MACHINE LEARNING MODELS FOR SPEED ESTIMATION,10.3182/20060829-3-nl-2908.00010,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W2066674838,Modelling Beyond Regression Functions: An Application of Multimodal Regression to Speed–Flow Data,10.1111/j.1467-9876.2006.00547.x,2006-07-19,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W2097782980,Incremental and online learning through extended kalman filtering with constraint weights for freeway travel time prediction,10.1109/itsc.2006.1707359,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W2162946811,Improved Particle Swarm Optimized SVM for Short-term Traffic Flow Predication,10.1109/chicc.2006.4346809,2006-07-01,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W2321100154,Travel Time Prediction Using Singular Value Decomposition,10.9746/sicetr1965.42.829,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W4230612334,MODELING STREAM SPEED IN HETEROGENEOUS TRAFFIC ENVIRONMENT USING ANN‐LESSONS LEARNT,10.3846/16484142.2006.9638077,2006-12-31,2006,Tlate,2006,2000.0,2006.0,0.0,346.0,346.0
+W1529430712,Simultaneously Prediction of Network Traffic Flow Based on PCA-SVR,10.1007/978-3-540-72393-6_121,2007-07-16,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W1990670850,Modelling public transport trips by radial basis function neural networks,10.1016/j.mcm.2006.07.002,2007-02-01,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W2107212065,Online support vector regression model for short-term traffic forecasting,10.1109/imsccs.2007.58,2007-08-01,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W2162746909,Neural network structure optimization and its application for passenger flow predicting of comprehensive transportation between cities,10.1109/gsis.2007.4443440,2007-11-01,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W2163089819,Short-term Traffic Flow Prediction Based on Incremental Support Vector Regression,10.1109/icnc.2007.661,2007-01-01,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W2168136359,Identification of freeway traffic dynamics using fluid and black-box nonlinear models,10.1109/cdc.2007.4434450,2007-01-01,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W2356451196,Short-Term Traffic Flow Prediction Based on Lagrange Support Vector Regression,10.1061/40932(246)205,2007-07-09,2007,Tlate,2007,2000.0,2007.0,0.0,346.0,346.0
+W2103210470,Simulation Study on the Application of Traffic-Flow Complexity Measure in Traffic Control,10.1109/wicom.2008.3044,2008-10-01,2008,Tlate,2008,2000.0,2008.0,0.0,346.0,346.0
+W2139832214,Feature selection to traffic flow forecasting,10.1109/wcica.2008.4593380,2008-01-01,2008,Tlate,2008,2000.0,2008.0,0.0,346.0,346.0
+W2140832797,Short-Term Traffic Flow Prediction Methods and the Correlation Analysis of Vehicle Speed and Traffic Flow,10.1109/cis.2008.201,2008-12-01,2008,Tlate,2008,2000.0,2008.0,0.0,346.0,346.0
+W2315277284,Prediction of Traffic Flow Based on Gray Theory and BP Neural Network,10.1061/40932(246)481,2007-07-09,2007,TODlate,2007,2000.0,2009.0,2.0,346.0,346.0
+W2007842028,Short-Term Traffic Flow Prediction Based on Parallel Quasi-Newton Neural Network,10.1109/icmtma.2009.249,2009-01-01,2009,Tlate,2009,2000.0,2009.0,0.0,346.0,346.0
+W2008212585,Estimating Highway Capacity Considering Two-Regime Models,10.1061/(asce)0733-947x(2009)135:9(670),2009-09-01,2009,Tlate,2009,2000.0,2009.0,0.0,346.0,346.0
+W2096829105,Comparison Study on Classification Performance for Short-Term Urban Traffic Flow Condition Using Decision Tree Algorithms,10.1109/wcse.2009.255,2009-01-01,2009,Tlate,2009,2000.0,2009.0,0.0,346.0,346.0
+W2106278349,Research on Urban Public Traffic Satisfaction Evaluation Model Based on BP Neural Network Algorithm,10.1109/wkdd.2009.61,2009-01-01,2009,Tlate,2009,2000.0,2009.0,0.0,346.0,346.0
+W2166995228,Study on Route Travel Time Prediction Based on RBF Neural Network,10.1109/etcs.2009.517,2009-01-01,2009,Tlate,2009,2000.0,2009.0,0.0,346.0,346.0
+W2316342120,Link Travel-Time Prediction using Extended Exponential Smoothing and Kalman Filter in Dynamic Networks,10.1061/40996(330)550,2009-01-05,2009,Tlate,2009,2000.0,2009.0,0.0,346.0,346.0
+W190086823,Using Probe Vehicle Data for Traffic State Estimation in Signalized Urban Networks,10.1007/978-1-4419-6070-2_8,2010-01-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2018569350,A computational intelligence‐based approach for short‐term traffic flow prediction,10.1111/j.1468-0394.2010.00567.x,2010-12-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2019179293,Locally kernel regression adapting with data distribution in prediction of traffic flow,10.1109/geoinformatics.2010.5567525,2010-06-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2022154531,Optimized LS-SVR method applied to vessel traffic flow prediction,10.1109/cinc.2010.5643829,2010-09-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2040284049,Travel time estimating algorithms based on Fuzzy Radial Basis Function Neural Networks,10.1109/ccdc.2010.5498734,2010-05-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2053043738,Traffic state variables estimating and predicting with neural network via extended Kalman filter algorithm with estimated parameters as offline,10.1109/sisy.2010.5647390,2010-09-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2110431140,Improved fittings for distribution of vehicles' velocity in intelligent transportation systems,10.1109/icise.2010.5691594,2010-12-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2140432656,A Convex Combination of Models for Predicting Road Traffic,10.1109/icdmw.2010.23,2010-12-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2150824092,Automatic traffic congestion identification method of expressway based on gain amplifier theory,10.1109/icacc.2010.5486725,2010-03-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2187559424,A Neural Network Based Traffic-Flow Prediction Model,10.3390/mca15020269,2010-04-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2532117334,A travel time prediction method: Bayesian reasoning state-space neural network,10.1109/icise.2010.5689258,2010-12-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W2581001002,BUS TRAVEL TIME IN THE MIXED TRAFFIC BASED ON STATISTICA NEURAL NETWORK,10.26593/jt.v10i1.370.%p,2010-01-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W4205546688,Optimal compression of traffic flow data,10.51936/bbwz9279,2010-01-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W85044730,Perception-Based Road Traffic Congestion Classification Using Neural Networks and Decision Tree,10.1007/978-90-481-8776-8_21,2010-01-01,2010,Tlate,2010,2000.0,2010.0,0.0,346.0,346.0
+W1996219540,Modelling of a traffic cell based on a recurrent-neural network,10.1504/ijmic.2011.041781,2011-01-01,2011,Tlate,2011,2000.0,2011.0,0.0,346.0,346.0
+W2144517643,Evaluation of regional traffic level of service based on adaptive neuro-fuzzy inference,10.1109/aimsec.2011.6010137,2011-08-01,2011,Tlate,2011,2000.0,2011.0,0.0,346.0,346.0
+W159741790,"Cellular Neural Networks Based Time-Series Approximation for Real Time Systems’ Modeling-and-Identification and Behavior Forecast in Transportation: Motivation, Problem Formulation, and Some Research Avenues",10.1007/978-3-642-24806-1_19,2012-01-01,2012,Tlate,2012,2000.0,2012.0,0.0,346.0,346.0
+W2001180646,Forecasting of short-term traffic-flow based on improved neurofuzzy models via emotional temporal difference learning algorithm,10.1016/j.engappai.2011.09.011,2012-08-01,2012,Tlate,2012,2000.0,2012.0,0.0,346.0,346.0
+W2077658785,Speed estimation based on multiple kernel learning,10.1109/itst.2012.6425176,2012-11-01,2012,Tlate,2012,2000.0,2012.0,0.0,346.0,346.0
+W2128731633,Traffic modeling and identification using a Self-adaptive Fuzzy Inference Network,10.1109/ijcnn.2012.6252621,2012-06-01,2012,Tlate,2012,2000.0,2012.0,0.0,346.0,346.0
+W1991401171,Accurate Multisteps Traffic Flow Prediction Based on SVM,10.1155/2013/418303,2013-01-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2006309860,An Approach for Short Term Traffic Flow Forecasting Based on Fuzzy Logic Control,10.4028/www.scientific.net/amm.336-338.438,2013-07-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2010644681,Application of temporal difference learning rules in short‐term traffic flow prediction,10.1111/exsy.12055,2013-10-23,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2022069326,Modeling historical traffic data using artificial neural networks,10.1109/icmsao.2013.6552717,2013-04-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2031466653,An Approach for Short Term Traffic Flow Forecasting Based on Genetic Neural Network,10.4028/www.scientific.net/amr.671-674.2866,2013-03-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2065527408,Nonlinear Dynamics in Transportation -- A Comprehensive System-Theoretical Perspective,10.1109/cscs.2013.89,2013-05-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2085740461,Prediction of Short-Term Traffic Variables Using Intelligent Swarm-Based Neural Networks,10.1109/tcst.2011.2180386,2013-01-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W2148650790,Self-adapt evolution SVR in a traffic flow forecasting,10.1109/icspcc.2013.6663976,2013-08-01,2013,Tlate,2013,2000.0,2013.0,0.0,346.0,346.0
+W1991282026,Iterative Calibration Method for Microscopic Road Traffic Simulators,10.3311/pptr.7685,2014-01-01,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W199226635,A Novel Method for Predictive Aggregate Queries over Data Streams in Road Networks Based on STES Methods,10.1007/978-3-319-07467-2_14,2014-01-01,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W1995727034,Traffic flow forecasting with particle swarm optimization and support vector regression,10.1109/itsc.2014.6958049,2014-10-01,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W2011636111,Real-Time Travel Time Prediction Using Multi-Level k-Nearest Neighbor Algorithm and Data Fusion Method,10.1061/9780784413616.231,2014-06-17,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W2052167112,Travel Time Prediction Model for Urban Road Network based on Multi-source Data,10.1016/j.sbspro.2014.07.230,2014-07-01,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W2068163594,TRAFFIC TIME SERIES FORECASTING BY FEEDFORWARD NEURAL NETWORK: A CASE STUDY BASED ON TRAFFIC DATA OF MONROE,10.5194/isprsarchives-xl-2-w3-219-2014,2014-10-22,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W2159769771,Short-term Traffic Flow Prediction Based on Multivariable Phase Space Reconstruction and LSSVM,10.11591/telkomnika.v12i9.4639,2014-09-01,2014,Tlate,2014,2000.0,2014.0,0.0,346.0,346.0
+W1951346517,Towards Robust and Accurate Traffic Prediction Using Parallel Multiobjective Genetic Algorithms and Support Vector Regression,10.1109/itsc.2015.360,2015-09-01,2015,Tlate,2015,2000.0,2015.0,0.0,346.0,346.0
+W1996886246,Traffic Analysis and Prediction using a Committee of Experts,10.1145/2708463.2709067,2015-02-26,2015,Tlate,2015,2000.0,2015.0,0.0,346.0,346.0
+W2025360853,Intersection traffic flow forecasting based on ν-GSVR with a new hybrid evolutionary algorithm,10.1016/j.neucom.2014.06.054,2015-01-01,2015,Tlate,2015,2000.0,2015.0,0.0,346.0,346.0
+W2115987086,Research on Combinational Forecast Models for the Traffic Flow,10.1155/2015/201686,2015-01-01,2015,Tlate,2015,2000.0,2015.0,0.0,346.0,346.0
+W2232898432,Dynamic Estimates of Sector Capacity Using the Combined SOM and K-means Method,10.2991/icmii-15.2015.101,2015-01-01,2015,Tlate,2015,2000.0,2015.0,0.0,346.0,346.0
+W2296186219,Data Mining for Predicting Traffic Congestion and Its Application to Spanish Data,10.1007/978-3-319-19719-7_30,2015-01-01,2015,Tlate,2015,2000.0,2015.0,0.0,346.0,346.0
+W2274750026,A Hybrid Method for Short-Term Traffic Congestion Forecasting Using Genetic Algorithms and Cross Entropy,10.1109/tits.2015.2491365,2016-02-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2388044040,SOFT COMPUTING AND REGRESSION MODELLING APPROACHES FOR LINK-CAPACITY FUNCTIONS,10.14311/nnw.2016.26.007,2016-01-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2477923302,Traveling on the Network,10.1007/978-3-642-54771-3_3,2016-07-14,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2496510896,Adaptive Model for Traffic Congestion Prediction,10.1007/978-3-319-42007-3_66,2016-01-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2514081068,Short-Term Traffic Congestion Forecasting Using Hybrid Metaheuristics and Rule-Based Methods: A Comparative Study,10.1007/978-3-319-44636-3_27,2016-01-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2521766719,Fuzzy Prediction for Traffic Flow Based on Delta Test,10.1155/2016/5128528,2016-01-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2524596732,Travel time prediction with immune genetic algorithm and support vector regression,10.1109/wcica.2016.7578434,2016-06-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2534940690,Applying back-propagation neural network to predict bus traffic,10.1109/fskd.2016.7603269,2016-08-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2553407300,Perceptron rule improvement on FIMT-DD for large traffic data stream,10.1109/ijcnn.2016.7727881,2016-07-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2584617145,The simulating modeling by dynamical mechanism with perceptron and stochastic logic,10.1109/icamse.2016.7840210,2016-11-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2594416221,Intelligent Traffic Prediction by Multi-sensor Fusion using Multi-threaded Machine Learning,10.5573/ieiespc.2016.5.6.430,2016-12-30,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2607861841,Generalized Regression Neural Network for predicting traffic flow,10.1109/icts.2016.7910298,2016-01-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2611504267,Road traffic prediction and congestion control using Artificial Neural Networks,10.1109/cast.2016.7914939,2016-12-01,2016,Tlate,2016,2000.0,2016.0,0.0,346.0,346.0
+W2752122793,Traffic Speed Prediction for Highway Operations Based on a Symbolic Regression Algorithm,10.7307/ptt.v29i4.2279,2017-09-01,2017,Tlate,2017,2000.0,2017.0,0.0,346.0,346.0
+W2774036350,Cloud differential evolution algorithm for traffic flow prediction with least squares support vector machine,10.1109/ciapp.2017.8167205,2017-09-01,2017,Tlate,2017,2000.0,2017.0,0.0,346.0,346.0
+W2900370093,A Neural Network Approach for Link Delay Prediction,10.1109/iccece.2017.8526212,2017-12-01,2017,Tlate,2017,2000.0,2017.0,0.0,346.0,346.0
+W2792406124,Data Analytics and Machine learning applied to Transport Layer,10.1364/ofc.2018.w1d.2,2018-01-01,2018,Tlate,2018,2000.0,2018.0,0.0,346.0,346.0
+W2886722935,Spatial Extension of Road Traffic Sensor Data with Artificial Neural Networks,10.3390/s18082640,2018-08-12,2018,Tlate,2018,2000.0,2018.0,0.0,346.0,346.0
+W2887830372,Enhancing Resilience of Traffic Networks with a Focus on Impacts of Neuralgic Points Like Urban Tunnels,10.1061/9780784415139.ch05,2018-08-14,2018,Tlate,2018,2000.0,2018.0,0.0,346.0,346.0
+W2899968222,Short term traffic flow prediction based on multiple time series data and improved Elman neural network,10.1088/1755-1315/189/6/062033,2018-11-06,2018,Tlate,2018,2000.0,2018.0,0.0,346.0,346.0
+W2901444773,A benchmark and real-time estimator for the passenger arrival rate to elevator system,10.1177/0143624418813434,2018-11-21,2018,Tlate,2018,2000.0,2018.0,0.0,346.0,346.0
+W2998884761,Random Forests for Freeway Short-Term Traffic Speed Prediction,10.1061/9780784480915.013,2018-01-18,2018,Tlate,2018,2000.0,2018.0,0.0,346.0,346.0
+W2378623919,Traffic Stream Short-term State Prediction using Machine Learning Techniques,10.5220/0005895701240129,2016-01-01,2016,TODlate,2016,2000.0,2019.0,3.0,346.0,346.0
+W2945735519,Some Confidence Regions for Traffic Intensity Vector,10.19139/soic.v7i2.356,2019-05-19,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W2946934291,An Ensemble Cascading Extremely Randomized Trees Framework for Short-Term Traffic Flow Prediction,10.3837/tiis.2019.04.013,2019-04-30,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W2962007537,Exploring Traffic Systems by Elasticity Analysis of Neural Networks,10.4324/9780429445286-10,2019-07-09,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W2995349867,Forecast Upcoming Traffic States by Exploiting Nearest Junctions and Big Data,10.1109/icasert.2019.8934856,2019-05-01,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W2997409032,Neural Network Forecasting of Traffic Congestion,10.1007/978-3-030-37858-5_20,2019-01-01,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W2998364438,Approach to Sensitivity Analysis of Stochastic Freeway Capacity Model Based on Applying Analysis of Finite Fluctuations,10.1109/summa48161.2019.8947493,2019-11-01,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W4255381000,Short Term Road Traffic Flow Forecasting using Artificial Neural Network,10.35940/ijrte.c6407.098319,2019-09-30,2019,Tlate,2019,2000.0,2019.0,0.0,346.0,346.0
+W1495807933,Prediction diagnostic for smart cities systems,10.1109/scsp.2015.7181546,2015-06-01,2015,TODlate,2015,2000.0,2020.0,5.0,346.0,346.0
+W2794283254,Combining Weather Condition Data to Predict Traffic Flow: A GRU Based Deep Learning Approach,10.1109/dasc-picom-datacom-cyberscitec.2017.194,2017-11-01,2017,TODlate,2017,2000.0,2020.0,3.0,346.0,346.0
+W2999422129,A Deep Architecture Combining CNNS and GRBMS for Traffic Speed Prediction,10.1061/9780784480915.031,2018-01-18,2018,TODlate,2018,2000.0,2020.0,2.0,346.0,346.0
+W2933852525,Long-Term Traffic Time Prediction Using Deep Learning with Integration of Weather Effect,10.1007/978-3-030-16145-3_10,2019-01-01,2019,TODlate,2019,2000.0,2020.0,1.0,346.0,346.0
+W2969797946,Traffic Flow Prediction with Convolutional Neural Network Accelerated by Spark Distributed Cluster,10.1201/9780429322990-15,2020-07-29,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3004086649,Modeling and Simulation Using Artificial Neural Network-Embedded Cellular Automata,10.1109/access.2020.2970547,2020-01-01,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3017143632,T2F-LSTM Method for Long-Term Traffic Volume Prediction,10.1109/tfuzz.2020.2986995,2020-12-01,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3048670073,Short-Term Traffic Flow Prediction Based on Upstream GA-MLR Prediction and Coefficients of Links,10.1061/9780784482933.054,2020-08-12,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3087846949,Traffic Flow Prediction Using Naïve Bayes Based on Measurement of V/c Ratio,10.30534/ijatcse/2020/4091.52020,2020-09-15,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3089426512,"Optimization approaches to manage congestions for the phenomenon “Luci d’artista” in Salerno""",10.46354/i3m.2020.emss.046,2020-01-01,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3103965983,Hybrid Radial Basis Function Neural Networks for Urban Traffic Signal Control,10.36909/jer.v8i4.8349,2020-11-19,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3107891286,Elman short-term traffic flow prediction model based on association rules,10.1109/cvidl51233.2020.000-2,2020-07-01,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3126667885,A Comparison Between Adaptive Neural Networks Algorithms for Estimating Vehicle Travel Time,10.1109/icces51560.2020.9334615,2020-12-15,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W3135556902,Bi-BLS: A Bidirectional Connection Broad Learning System Model for Traffic Flow Prediction,10.1109/gcwkshps50303.2020.9367455,2020-12-01,2020,Tlate,2020,2000.0,2020.0,0.0,346.0,346.0
+W2956497589,Short-Term Traffic Flow Prediction for Hybrid Time Series Decomposition Analysis and LSTM Neural Network,10.1061/9780784482292.205,2019-07-02,2019,TODlate,2019,2000.0,2021.0,2.0,346.0,346.0
+W3046210524,Video based Traffic Forecasting using Convolution Neural Network Model and Transfer Learning Techniques,10.36548/jiip.2020.3.002,2020-06-17,2020,TODlate,2020,2000.0,2021.0,1.0,346.0,346.0
+W3097309396,Deep Bidirectional and Unidirectional LSTM Neural Networks in Traffic Flow Forecasting from Environmental Factors,10.1007/978-3-030-61075-3_17,2020-11-04,2020,TODlate,2020,2000.0,2021.0,1.0,346.0,346.0
+W3132739826,High dimensional regression for regenerative time-series: An application to road traffic modeling,10.1016/j.csda.2021.107191,2021-06-01,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3171527086,Analysis of Traffic Based on Signals Using Different Feature Inputs,10.1007/978-3-030-70416-2_31,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3173775122,Survey on road traffic-flow prediction: Recent trends in India,10.1201/9781003193838-42,2021-06-19,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3187882361,An Efficient Hardware Design for a Low-Latency Traffic Flow Prediction System Using an Online Neural Network,10.3390/electronics10161875,2021-08-04,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3190147034,Short-term Traffic Flow Prediction Based on Improved Neural Network with GA,10.1109/icaica52286.2021.9498033,2021-06-28,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3197209654,Deep Learning with Bidirectional Long Short-Term Memory for traffic flow Prediction,10.1088/1742-6596/1972/1/012098,2021-07-01,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3200093122,Random Vector Functional Link Networks for Road Traffic Forecasting: Performance Comparison and Stability Analysis,10.1109/ijcnn52387.2021.9533576,2021-07-18,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3202074700,Short-Term Traffic Volume Prediction Based on Gray Wolf Optimization Algorithm,10.1007/978-981-16-3391-1_24,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3205962917,Fundamental Diagram Estimation Based on Random Probe Pairs on Sub-Segments,10.7307/ptt.v33i5.3741,2021-10-08,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3213140812,Road capacity calibration of medium and small cities based on radial basis function neural network,10.1117/12.2613890,2021-11-10,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3213847837,Complementary Fusion of Deep Network and Tree Model for ETA Prediction,10.1145/3474717.3488237,2021-11-02,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3215467367,Traffic Flow Prediction via Weighted Combination of ARIMA and WASDNN Models,10.1109/ccdc52312.2021.9601830,2021-05-22,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3216283359,Advanced QUasi-Affine TRansformation Evolutionary (QUATRE) Algorithm and Its Application for Neural Network,10.1007/978-981-16-4039-1_15,2021-11-30,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W4200020970,Auto-Regressive Model with Exogenous Input (ARX) Based Traffic Flow Prediction,10.1061/9780784483565.030,2021-12-14,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W4212983313,A Traffic Prediction Using Machine Learning: Literature Survey,10.2139/ssrn.3976059,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W4254465857,Application of GSA-SVR in Short-term Traffic State Prediction Model of Urban Roads,10.1109/cac53003.2021.9727953,2021-10-22,2021,Tlate,2021,2000.0,2021.0,0.0,346.0,346.0
+W3041420504,Analysis and comparison of long short-term memory networks short-term traffic prediction performance,10.20858/sjsutst.2020.107.2,2020-06-30,2020,TODlate,2020,2000.0,2022.0,2.0,346.0,346.0
+W3138290556,Short-term traffic prediction under disruptions using deep learning,10.1049/pbtr026e_ch5,2020-12-15,2020,TODlate,2020,2000.0,2022.0,2.0,346.0,346.0
+W4206797780,ARIMA Model and Few-Shot Learning for Vehicle Speed Time Series Analysis and Prediction,10.1155/2022/2526821,2022-01-19,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4210373550,The Train Delay Model Developed by the Genetic Programming Algorithm,10.1155/2022/8858756,2022-01-31,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4212929532,Hybrid GA-SVR: An Effective Way to Predict Short-Term Traffic Flow,10.1007/978-3-030-95388-1_4,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4224281444,Night Traffic Flow Prediction Using K-Nearest Neighbors Algorithm,10.31181/oresta240322136m,2022-04-20,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4225303525,An Approach to Reduce Error in Regression Problems with an Implementation,10.23919/indiacom54597.2022.9763163,2022-03-23,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4283657884,Traffic Flow Prediction Using RF Algorithm in Machine Learning,10.9756/iajir/v9i1/iajir0906,2022-06-28,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4291178446,TRAFFIC PREDICTION USING MACHINE LEARNING,10.26562/irjcs.2022.v0908.23,2022-08-13,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4292979436,Distributed Deep Learning for Big Data Time Series Analysis,10.1007/978-3-031-15063-0_31,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4293234064,The impact of weather data on traffic flow prediction models,10.11591/ijai.v11.i4.pp1223-1231,2022-12-01,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4310793434,Predictive System of Traffic Congestion based on Machine Learning,10.1109/wincom55661.2022.9966448,2022-10-26,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4312303720,Deep or statistical,10.1145/3546037.3546048,2022-08-22,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4312548868,A Flexible and Scalable Single-Level Framework for Od Matrix Inference Using Iot Data,10.2139/ssrn.4305467,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4312662322,Analysis of the Predictive Power of Highway Traffic Flow with Weather Conditions,10.1109/bcd54882.2022.9900728,2022-08-04,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4313339057,Road Traffic Prediction based on Feed Forward and Radial Basis Function Neural Network,10.1109/iceccme55909.2022.9987781,2022-11-16,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W4324118925,Short-Term Traffic Flow Prediction Based on I-SAWOA-Deep Echo State Network,10.1109/cac57257.2022.10055270,2022-11-25,2022,Tlate,2022,2000.0,2022.0,0.0,346.0,346.0
+W2807894308,LC-RNN: A Deep Learning Model for Traffic Speed Prediction,10.24963/ijcai.2018/482,2018-07-01,2018,TODlate,2018,2000.0,2023.0,5.0,346.0,346.0
+W3126480351,Creation of Temporal Model for Prioritized Transmission in Predictive Spatial-Monitoring Using Machine Learning,10.1587/transcom.2020ebp3175,2021-08-01,2021,TODlate,2021,2000.0,2023.0,2.0,346.0,346.0
+W4310007405,An Implementation of Traffic Volume Forecasting System using Distributed Deep Learning,10.1109/ictc55196.2022.9952968,2022-10-19,2022,TODlate,2022,2000.0,2023.0,1.0,346.0,346.0
+W4321455335,Prediction of Signal Phase and Timing Information: Comparison of Machine Learning Algorithm Performance,10.1007/978-981-19-8361-0_16,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4362468307,Study Estimating hourly traffic flow using Artificial Neural Network: A M25 motorway case,10.54153/sjpas.2023.v5i1.448,2023-03-30,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4362578198,Towards a new intelligent traffic system based on deep learning and data integration,10.11591/ijece.v13i4.pp4649-4660,2023-08-01,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4362727605,Real-Time Traffic Prediction Using Distributed Deep Learning Based Multivariate Time-Series Models,10.1007/978-3-031-29104-3_7,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4379878736,Neural Network Feature-Based System for Real-Time Road Condition Prediction,10.1007/978-3-031-35251-5_40,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4381104167,Investigation of Favorable Neural Network Methods to Estimate Traffic Components,10.24012/dumf.1219818,2023-05-05,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4382117672,Temporal Fusion Transformers Model for Traffic Flow Prediction,10.4108/eai.6-1-2023.2330350,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4385734063,Regression Models Evaluation of Short-Term Traffic Flow Prediction,10.1007/978-3-031-37720-4_5,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4386493922,Improved traffic flow estimation based on integrated learning methods,10.1117/12.2689892,2023-09-07,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4386493974,Truck speed prediction with a simple two-stage neural network using GPS data and Monte Carlo (MC) dropout,10.1117/12.2689655,2023-09-07,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4386833041,PREDICTORS OF AVERAGE WAIT TIME AT AN INTERSECTION USING ARTIFICIAL NEURAL NETWORK,10.24874/ijqr17.03-15,2023-09-16,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4388271393,The ensemble learning process for short-term prediction of traffic state on rural roads,10.4337/9781803929545.00010,2023-10-13,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4388273940,Using machine learning and deep learning for traffic congestion prediction: a review,10.4337/9781803929545.00011,2023-10-13,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4389558317,MATRIX GEOMETRIC ANALYSIS OF VARIABLE THRESHOLD BASED DISCRETE TIME SYSTEM,10.56726/irjmets46984,2023-12-11,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4389689001,Performance Evaluation and Comparison of a Stacking - Based Ensemble Model for Traffic Speed Prediction,10.11648/j.ijefm.20231105.15,2023-10-31,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4389977080,Performance analysis of machine learning methods for short-term traffic prediction,10.54254/2755-2721/28/20230075,2023-12-06,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4391409073,Breaking Through the Traffic Congestion: Asynchronous Time Series Data Integration and Xgboost for Accurate Traffic Density Prediction,10.1109/wsc60868.2023.10408652,2023-12-10,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4391769124,A Hybrid Model for Real-Time Traffic Prediction with Augmented Historical Data Using Traffic Simulation,10.1109/itsc57777.2023.10421817,2023-09-24,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4392841073,Traffic Prediction using Machine Learning,10.18090/samriddhi.v15i03.10,2023-11-23,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4392841133,Experimental Analysis of Time Series Models for Traffic Flow Prediction,10.18090/samriddhi.v15i03.05,2023-11-23,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W4394788446,Artificial Intelligence Aspect Of Transportation Analysis Using Large Scale Systems,10.1145/3639592.3639600,2023-12-16,2023,Tlate,2023,2000.0,2023.0,0.0,346.0,346.0
+W3181603751,Methodologies for Traffic Congestion Prediction for a IoT Based Smart City Using Machine Learning and CNN,10.2139/ssrn.3510057,2019-01-01,2019,TODlate,2019,2000.0,2024.0,5.0,346.0,346.0
+W3163905457,Integrating Pattern Features to Sequence Model for Traffic Index Prediction,10.2991/ijcis.d.210510.001,2021-01-01,2021,TODlate,2021,2000.0,2024.0,3.0,346.0,346.0
+W4312593595,Neural Predictive Monitoring for Collective Adaptive Systems,10.1007/978-3-031-19759-8_3,2022-01-01,2022,TODlate,2022,2000.0,2024.0,2.0,346.0,346.0
+W4386895978,Traffic Congestion Prediction Using Feature Series LSTM Neural Network and a New Congestion Index,10.1142/s0218213023500677,2024-03-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4391523314,A Traffic Prediction Model Based on Multi Stream Feature Fusion,10.1007/978-981-99-7137-4_16,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4391545914,Traffic Flow Prediction in Urban Networks: Integrating Sequential Neural Network Architectures,10.14569/ijacsa.2024.0150170,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4391679350,Application of Autoformer to Short-Term Traffic Flow Prediction,10.51542/ijscia.v5i1.15,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4392401072,An Enhanced Ensemble-Based Long Short-Term Memory Approach for Traffic Volume Prediction,10.32604/cmc.2024.047760,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4394851664,Towards optimal tuned machine learning techniques based vehicular traffic prediction for real roads scenarios,10.1016/j.adhoc.2024.103508,2024-08-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4394871051,A Fast Spatial-temporal Information Compression algorithm for online real-time forecasting of traffic flow with complex nonlinear patterns,10.1016/j.chaos.2024.114852,2024-05-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4396931825,The Traffic Congestion Prediction Using Machine Learning,10.47001/irjiet/2024.804021,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4397032319,DETERMINING THE EFFECTIVE LATITUDES OF INTERVALS OF THE INFLUENCE OF TEMPERATURE REGIMES ON THE INTENSITY OF TRAFFIC FLOW USING SPEARMAN'S RANK CORRELATION,10.36724/2072-8735-2024-18-3-34-40,2024-03-25,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4398172858,Short-term traffic flow prediction via weight optimization of composite models,10.1080/19427867.2024.2353485,2024-05-21,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4399030527,Sensor Data Analysis by means of Clustering,10.1007/978-981-99-7976-9_61,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4399076667,Artificial Intelligence Techniques to Optimize the Traffic in Urban Areas,10.4018/979-8-3693-4268-8.ch006,2024-06-14,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4399169513,Enactment analysis of classification method for voting in traffic prediction,10.1063/5.0207723,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4401024879,Full Bayesian Significance Testing for Neural Networks in Traffic Forecasting,10.24963/ijcai.2024/245,2024-08-01,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4401123866,Machine Learning for Traffic Flow Prediction Addressing Congestion Challenges,10.1201/9781003433309-9,2024-07-30,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0
+W4401487280,LONG SHORT-TERM MEMORY RECURRENT NEURAL NETWORKS FOR SHORT-TERM TRAFFIC PREDICTION AT ROAD INTERSECTIONS,10.33003/fjs-2024-0804-2643,2024-08-08,2024,Tlate,2024,2000.0,2024.0,0.0,346.0,346.0

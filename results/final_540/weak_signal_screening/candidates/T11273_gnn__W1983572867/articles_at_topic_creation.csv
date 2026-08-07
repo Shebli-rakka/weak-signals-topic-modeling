@@ -1,12 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1964626535,How connectionist models learn: The course of learning in connectionist networks,10.1017/s0140525x00079851,1990-09-01,1990,TOAfirst,1990,1997.0,1997.0,7.0,2.0,240.0,0.9607,0.0393
-W2032945331,Adapting connectionist learning to Bayes networks,10.1016/0888-613x(90)90002-j,1990-07-01,1990,TOAfirst,1990,1997.0,1997.0,7.0,2.0,46.0,0.9955,0.0044999999999999
-W1983572867,Symmetric Neural Networks and Propositional Logic Satisfiability,10.1162/neco.1991.3.2.282,1991-06-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,2.0,46.0,0.9821,0.0179
-W2078875869,Evaluation of an inference network-based retrieval model,10.1145/125187.125188,1991-07-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,2.0,,0.9924,0.0076
-W2057602475,&lt;title&gt;Medical image recognition based on Dempster-Shafer reasoning&lt;/title&gt;,10.1117/12.59465,1992-06-01,1992,TOAfirst,1992,1997.0,1997.0,5.0,2.0,,0.9791,0.0209
-W1554280654,The scope of coreference in conceptual graphs,10.1007/3-540-57454-9_1,1993-01-01,1993,TOAfirst,1993,1997.0,1997.0,4.0,2.0,,0.9697,0.0302999999999999
-W2090403472,&lt;title&gt;Formalism for integrating machine vision systems: hierarchical token grouping&lt;/title&gt;,10.1117/12.188725,1994-10-03,1994,TOAfirst,1994,1997.0,1997.0,3.0,2.0,,0.9643,0.0356999999999999
-W2159232432,A competition-based connectionist model for information retrieval using a merged thesaurus,10.1145/191246.191273,1994-01-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,2.0,,0.9862,0.0138
-W1515899375,Transputer network implementation of a parallel projection algorithm for conceptual graphs,10.1007/3-540-60161-9_40,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,2.0,,0.9692,0.0308
-W1569313105,On the ontology of knowledge graphs,10.1007/3-540-60161-9_46,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,2.0,68.0,0.9764,0.0235999999999999
-W1979571808,Are there constraints on wh-extraction,10.1016/s0378-2166(97)83634-x,1997-04-01,1997,Tfirst,1997,1997.0,1997.0,0.0,2.0,364.0,0.99,0.01
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4239623249,Combining relational and network retrieval methods,10.1145/602274.602277,1984-01-01,1984,TOAfirst,1984,1995.0,1995.0,11.0,0.0,56.0
+W1964626535,How connectionist models learn: The course of learning in connectionist networks,10.1017/s0140525x00079851,1990-09-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,0.0,228.0
+W2032945331,Adapting connectionist learning to Bayes networks,10.1016/0888-613x(90)90002-j,1990-07-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,0.0,24.0
+W1983572867,Symmetric Neural Networks and Propositional Logic Satisfiability,10.1162/neco.1991.3.2.282,1991-06-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,0.0,24.0
+W2078875869,Evaluation of an inference network-based retrieval model,10.1145/125187.125188,1991-07-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,0.0,
+W2057602475,&lt;title&gt;Medical image recognition based on Dempster-Shafer reasoning&lt;/title&gt;,10.1117/12.59465,1992-06-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,0.0,
+W1554280654,The scope of coreference in conceptual graphs,10.1007/3-540-57454-9_1,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,0.0,
+W2090403472,&lt;title&gt;Formalism for integrating machine vision systems: hierarchical token grouping&lt;/title&gt;,10.1117/12.188725,1994-10-03,1994,TOAfirst,1994,1995.0,1995.0,1.0,0.0,
+W2159232432,A competition-based connectionist model for information retrieval using a merged thesaurus,10.1145/191246.191273,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,0.0,
+W1515899375,Transputer network implementation of a parallel projection algorithm for conceptual graphs,10.1007/3-540-60161-9_40,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,0.0,
+W1569313105,On the ontology of knowledge graphs,10.1007/3-540-60161-9_46,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,0.0,231.0
+W2094686274,Towards and analytical framework for CSCdistanceL,10.3115/222020.222119,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,0.0,

@@ -1,5 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4365795629,Answering Label-Constrained Reachability Queries via Reduction Techniques,10.1007/978-3-031-30637-2_8,2023-01-01,2023,Tlate,2023,2022.0,2023.0,0.0,303.0,303.0,0.9971,0.0029
-W4385270162,Reachability Queries with Label and Substructure Constraints on Knowledge Graphs (Extended abstract),10.1109/icde55515.2023.00311,2023-04-01,2023,Tlate,2023,2022.0,2023.0,0.0,303.0,303.0,0.9952,0.0048
-W4385270533,Efficiently Answering Quality Constrained Shortest Distance Queries in Large Graphs,10.1109/icde55515.2023.00071,2023-04-01,2023,Tlate,2023,2022.0,2023.0,0.0,303.0,303.0,0.9916,0.0083999999999999
-W4387934970,BL: An Efficient Index for Reachability Queries on Large Graphs,10.1109/tbdata.2023.3327215,2024-01-01,2024,Tlate,2024,2022.0,2024.0,0.0,303.0,303.0,0.9715,0.0284999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W3146271154,DBL: Efficient Reachability Queries on Dynamic Graphs,10.1007/978-3-030-73197-7_52,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,41.0,184.0
+W3158000648,AORM: Fast Incremental Arbitrary-Order Reachability Matrix Computation for Massive Graphs,10.1109/access.2021.3077888,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,41.0,184.0
+W4200092434,An Efficient Index-Based Approach to Distributed Set Reachability on Small-World Graphs,10.1109/tpds.2021.3139111,2022-10-01,2022,Tlate,2022,2013.0,2022.0,0.0,41.0,184.0
+W4213358515,Efficient Reachability Query with Extreme Labeling Filter,10.1145/3488560.3498446,2022-02-11,2022,Tlate,2022,2013.0,2022.0,0.0,41.0,184.0
+W4221101132,Sparsity-Aware Reachability Computation for Massive Graphs,10.1109/bigcomp54360.2022.00038,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,41.0,184.0
+W4289533793,Distributed Set Label-Constrained Reachability Queries over Billion-Scale Graphs,10.1109/icde53745.2022.00193,2022-05-01,2022,Tlate,2022,2013.0,2022.0,0.0,41.0,184.0
+W4289534027,Fast Reachability Queries Answering based on RCN Reduction (Extended abstract),10.1109/icde53745.2022.00148,2022-05-01,2022,Tlate,2022,2013.0,2022.0,0.0,41.0,184.0
+W4306317316,Efficiently Answering Minimum Reachable Label Set Queries in Edge-Labeled Graphs,10.1145/3511808.3557593,2022-10-17,2022,Tlate,2022,2013.0,2022.0,0.0,41.0,184.0
+W4365795629,Answering Label-Constrained Reachability Queries via Reduction Techniques,10.1007/978-3-031-30637-2_8,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,184.0,184.0
+W4387934970,BL: An Efficient Index for Reachability Queries on Large Graphs,10.1109/tbdata.2023.3327215,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,184.0,184.0
+W2548022288,A Parallel Snapshot Retrieval Technique for MG,10.1145/2908446.2908504,2016-05-09,2016,TOAlate,2016,2020.0,2025.0,9.0,184.0,184.0

@@ -2,45 +2,41 @@
   "TA": "1993",
   "candidate_id": "T10211_drug_discovery__W2498841279",
   "context_counts": {
-    "after_creation_taxonomy_counts": {
-      "TOAfirst": 1,
-      "TODlate": 4,
-      "Tlate": 61
-    },
-    "articles_at_topic_creation": 9,
-    "articles_in_same_final_topic": 70,
-    "articles_integrated_after_creation": 66,
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
     "creation_taxonomy_counts": {
-      "TOAfirst": 8,
-      "Tfirst": 1
+      "TOAfirst": 10,
+      "Tfirst": 2
     }
   },
   "date": "1993-01-01",
   "doi": "10.1007/978-3-0348-6348-3_18",
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
-  "max_toafirst_votes": 7,
-  "max_toalate_votes": 2,
-  "n_supporting_settings": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 14,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 529,
+    "config_id": 525,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs10",
+    "setting_id": "d5_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
   },
   "reference_temporal_information": {
     "TA": 1993,
-    "TI": 2002.0,
-    "TT": 2002.0,
-    "final_global_topic_id": 386.0,
-    "global_topic_id_at_TI": 280.0,
-    "integration_delay_years": 9.0,
+    "TI": 2006.0,
+    "TT": 2006.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 401.0,
+    "integration_delay_years": 13.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "The Therapeutic Place and Value of Present and Future MAO-B Inhibitors — l-Deprenyl as the Gold Standard",

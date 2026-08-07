@@ -3,43 +3,41 @@
   "candidate_id": "T11273_gnn__W2011476471",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 1,
-      "Tfirst": 1,
-      "Tlate": 15
+      "Tlate": 17
     },
     "articles_at_topic_creation": 10,
     "articles_in_same_final_topic": 23,
     "articles_integrated_after_creation": 17,
     "creation_taxonomy_counts": {
-      "TOAfirst": 4,
-      "Tfirst": 6
+      "TOAfirst": 5,
+      "Tfirst": 5
     }
   },
   "date": "2013-11-01",
   "doi": "10.1109/tasl.2013.2273715",
-  "max_agreement_ratio": 0.8888888888888888,
-  "max_toa_votes": 8,
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
   "max_toafirst_votes": 8,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 4,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 348,
+    "config_id": 356,
     "hdbscan_min_cluster_size": 5,
     "hdbscan_min_samples": 5,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs5",
+    "setting_id": "d30_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 2013,
     "TI": 2015.0,
     "TT": 2015.0,
-    "final_global_topic_id": 515.0,
-    "global_topic_id_at_TI": 120.0,
+    "final_global_topic_id": 115.0,
+    "global_topic_id_at_TI": 115.0,
     "integration_delay_years": 2.0,
     "taxonomy_case": "TOAfirst"
   },

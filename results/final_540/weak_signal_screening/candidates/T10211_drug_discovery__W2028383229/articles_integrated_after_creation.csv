@@ -1,45 +1,106 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2040959565,The Concept of Equilibrium Temperature Time Equivalents in Accelerated Stability Testing: a New Mathematical Formulation and its Effect in Pharmaceutical Product Development,10.3109/03639048209022106,1982-01-01,1982,Tlate,1982,1981.0,1982.0,0.0,29.0,123.0,0.9973,0.0027
-W1968643368,Design and analysis of accelerated degradation tests for the stability of biological standards I. Properties of maximum likelihood estimators,10.1016/s0092-1157(84)80054-2,1984-04-01,1984,Tlate,1984,1981.0,1984.0,0.0,29.0,123.0,0.9686,0.0313999999999999
-W2114263081,Statistical Prediction of Drug Stability Based on Nonlinear Parameter Estimation,10.1002/jps.2600730517,1984-05-01,1984,Tlate,1984,1981.0,1984.0,0.0,29.0,123.0,0.9998,0.0001999999999999
-W1965586891,Statistical Evaluation of Nonisothermal Prediction of Drug Stability,10.1002/jps.2600761009,1987-10-01,1987,Tlate,1987,1986.0,1987.0,0.0,123.0,123.0,0.9982,0.0018
-W2055863477,A New Linear Model for Stability Prediction,10.3109/03639048709040186,1987-01-01,1987,Tlate,1987,1986.0,1987.0,0.0,123.0,123.0,0.9918,0.0081999999999999
-W1989134876,Shelf-life prediction from induction period calorimetric measurements on materials undergoing autocatalytic decomposition,10.1139/v90-321,1990-11-01,1990,Tlate,1990,1986.0,1990.0,0.0,123.0,123.0,0.9886,0.0113999999999999
-W2151915406,Accelerated Temperature Pharmaceutical Product Stability Determinations,10.3109/03639049009104402,1990-01-01,1990,Tlate,1990,1986.0,1990.0,0.0,123.0,123.0,0.9928,0.0071999999999999
-W2314650839,Statistical evaluation of accelerated stability data obtained at a single temperature. I. Effect of experimental errors in evaluation of stability data obtained.,10.1248/cpb.38.1757,1990-01-01,1990,Tlate,1990,1986.0,1990.0,0.0,123.0,123.0,0.995,0.005
-W2332765761,Statistical evaluation of accelerated stability data obtained at a single temperature. II. Estimation of shelf-life from remaining drug content.,10.1248/cpb.38.1760,1990-01-01,1990,Tlate,1990,1986.0,1990.0,0.0,123.0,123.0,0.9993,0.0007
-W2034763376,Solid-state non-isothermal kinetics of sulfonamide-ammonia adduct desolvation,10.1016/0040-6031(92)80101-2,1992-02-01,1992,Tlate,1992,1986.0,1992.0,0.0,123.0,123.0,0.9981,0.0019
-W2039057815,Multiple Comparison Procedures for Pooling Batches in Stability Studies,10.2307/1268945,1992-11-01,1992,Tlate,1992,1986.0,1992.0,0.0,123.0,123.0,0.9692,0.0308
-W2066836482,Cyclic Temperature stress testing of pharmaceuticals,10.3109/03639049209040923,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,123.0,123.0,0.9915,0.0084999999999999
-W4396842262,Room temperature for stability testing in Thailand(อุณหภูมิห้องสำหรับทดสอบความคงสภาพยาในประเทศไทย),10.56808/3027-7922.1264,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,123.0,123.0,0.9906,0.0093999999999999
-W1983032730,Estimating shelf-life using L1 regression methods,10.1016/0731-7085(93)80078-f,1993-09-01,1993,Tlate,1993,1986.0,1993.0,0.0,123.0,123.0,0.9895,0.0104999999999999
-W4243906283,Cyclic Temperature Stress Testing of Pharmaceuticals,10.3109/03639049309038777,1993-01-01,1993,Tlate,1993,1986.0,1993.0,0.0,123.0,123.0,0.9719,0.0281
-W2069598316,Median-Based Robust Regression Methods in Prediction of Drug Stability,10.1021/js9600080,1996-10-01,1996,Tlate,1996,1986.0,1996.0,0.0,123.0,123.0,0.9997,0.0002999999999999
-W1984100368,PREDICTION BOUNDS FOR RANDOM SHELF-LIVES,10.1002/(sici)1097-0258(19970530)16:103.0.co;2-5,1997-05-30,1997,Tlate,1997,1986.0,1997.0,0.0,123.0,123.0,0.9264,0.0736
-W2090594164,Determination of Rate Order for Degradation of Drugs with Nonisothermal Stability Experiment,10.1021/js970036y,1997-10-01,1997,Tlate,1997,1986.0,1997.0,0.0,123.0,123.0,0.9992,0.0008
-W2131558458,Exponential Heating in Drug Stability Experiment and Statistical Evaluation of Nonisothermal and Isothermal Prediction,10.1021/js960398q,1997-06-01,1997,Tlate,1997,1986.0,1997.0,0.0,123.0,123.0,0.9993,0.0007
-W2087920030,Extension of the International Conference on Harmonization Tripartite Guideline for Stability Testing of New Drug Substances and Products to Countries of Climatic Zones III and IV,10.3109/03639049809085626,1998-01-01,1998,Tlate,1998,1986.0,1998.0,0.0,123.0,123.0,0.9042,0.0958
-W2099963906,Some Misconceptions in the Kinetic Analyses of Pharmaceutical Systems,10.1211/0022357991773285,1999-08-01,1999,Tlate,1999,1986.0,1999.0,0.0,123.0,123.0,0.993,0.007
-W2130303530,Incorporating batch effects in the estimation of drug stability parameters using an Arrhenius model,10.1016/s0378-5173(99)00017-4,1999-07-20,1999,Tlate,1999,1986.0,1999.0,0.0,123.0,123.0,0.9917,0.0082999999999999
-W1996785333,Statistical evaluation for stability studies under stress storage conditions,10.1016/s0014-827x(01)01142-9,2001-11-01,2001,Tlate,2001,1986.0,2001.0,0.0,123.0,123.0,0.9877,0.0122999999999999
-W2058338402,Stability parameter estimation at ambient temperature from studies at elevated temperatures,10.1002/jps.1125,2001-11-01,2001,Tlate,2001,1986.0,2001.0,0.0,123.0,123.0,0.9978,0.0021999999999999
-W169738770,Kinetic analysis of thermal decomposition for penicillin sodium salts,10.1016/s0731-7085(02)00144-9,2002-08-01,2002,Tlate,2002,1986.0,2002.0,0.0,123.0,123.0,0.996,0.004
-W2001573301,Nonisothermal stability tests of famotidine and nizatidine,10.1016/s0014-827x(02)01266-1,2002-09-01,2002,Tlate,2002,1986.0,2002.0,0.0,123.0,123.0,0.9814,0.0185999999999999
-W2084277666,A simulation study with statistical evaluation for the determination of non-isothermal kinetics conditions in drugs stability,10.1016/j.ejps.2007.04.004,2007-08-01,2007,Tlate,2007,1991.0,2007.0,0.0,239.0,123.0,0.9991,0.0009
-W2082671987,Evaluation of non-isothermal methods in stability studies of human insulin pharmaceutical preparations,10.1016/j.jpba.2009.01.024,2009-05-01,2009,Tlate,2009,1986.0,2009.0,0.0,123.0,123.0,0.9962,0.0038
-W2169754789,Step Nonisothermal Method to Study Stability of Drugs,10.1080/03639040802178938,2009-02-01,2009,Tlate,2009,1986.0,2009.0,0.0,123.0,123.0,0.9971,0.0029
-W2105045690,Stability Models for Sequential Storage,10.1208/s12249-010-9558-x,2010-12-23,2010,Tlate,2010,1986.0,2010.0,0.0,123.0,123.0,0.9966,0.0033999999999999
-W2011260590,On the Shelf Life of Pharmaceutical Products,10.1208/s12249-012-9815-2,2012-06-23,2012,Tlate,2012,1986.0,2012.0,0.0,123.0,123.0,0.9569,0.0431
-W1991856396,One- and Two-Stage Arrhenius Models for Pharmaceutical Shelf Life Prediction,10.1080/10543406.2014.972743,2014-10-30,2014,Tlate,2014,1986.0,2014.0,0.0,123.0,123.0,0.9853,0.0147
-W2045326683,Advanced Kinetic Analysis as a Tool for Formulation Development and Prediction of Vaccine Stability,10.1002/jps.24117,2014-10-01,2014,Tlate,2014,1986.0,2014.0,0.0,123.0,123.0,0.9988,0.0011999999999999
-W2083261182,Accuracy Assessment of Classical Isothermal Experiment in Drug Storage Period Studies,10.6000/1927-5951.2014.04.02.3,2014-05-05,2014,Tlate,2014,1986.0,2014.0,0.0,123.0,123.0,0.9381,0.0618999999999999
-W2416274840,[Evaluation of the influence of humidity and temperature on the drug stability by initial average rate experiment].,10.3969/j.issn.1672-7347.2014.05.011,2014-05-01,2014,Tlate,2014,1986.0,2014.0,0.0,123.0,123.0,0.9979,0.0020999999999999
-W2285124440,Humidity-corrected Arrhenius equation: The reference condition approach,10.1016/j.ijpharm.2016.01.047,2016-03-01,2016,Tlate,2016,1986.0,2016.0,0.0,123.0,123.0,0.9886,0.0113999999999999
-W2460549580,THERMAL STABILITY AS A PROGNOSTIC INDICATOR OF CONSERVATION OF LIVE EMBRYONIC SMALLPOX VACCINE (TEOVAC) DURING STORAGE,10.36233/0372-9311-2016-2-56-62,2016-04-28,2016,Tlate,2016,1986.0,2016.0,0.0,123.0,123.0,0.9446,0.0554
-W2588840411,Shelf-Life Prediction of Nano-Sol via pH Acceleration,10.1080/00224065.2017.11918184,2017-01-01,2017,Tlate,2017,1986.0,2017.0,0.0,123.0,123.0,0.9795,0.0204999999999999
-W2608693827,Non-isothermal stability by linear heating: a fast method for preformulation stability screening of drugs at the discovery and development interface,10.1186/s41120-017-0012-y,2017-04-26,2017,Tlate,2017,1986.0,2017.0,0.0,123.0,123.0,0.9971,0.0029
-W2804058027,Accelerated Stability Modeling: Assay Loss of Nicotine Lozenges,10.1016/b978-0-12-802786-8.00021-8,2018-01-01,2018,Tlate,2018,1986.0,2018.0,0.0,123.0,123.0,0.9854,0.0145999999999999
-W2946922834,Multivariate Mixed-Effects Kinetic Models for Multiple Correlated Quality Attributes From Accelerated Stability Studies,10.1080/19466315.2018.1555097,2019-04-03,2019,Tlate,2019,1986.0,2019.0,0.0,123.0,123.0,0.9969,0.0030999999999999
-W3007370755,COMF: Comprehensive Model-Fitting Method for Simulating Isothermal and Single-Step Solid-State Reactions,10.3390/cryst10020139,2020-02-24,2020,TODlate,2020,1986.0,2021.0,1.0,123.0,123.0,0.9886,0.0113999999999999
-W3155076019,Non-isothermal thermogravimetry as an accelerated tool for the shelf-life prediction of paracetamol formulations,10.1016/j.tca.2021.178940,2021-06-01,2021,Tlate,2021,1986.0,2021.0,0.0,123.0,123.0,0.9989,0.0010999999999999
-W4388568075,Early Prediction of the Chemical Stability of Drug Substances and Drug Products during the Development Phase,10.2174/012210299x258686231026051150,2023-12-08,2023,Tlate,2023,1986.0,2023.0,0.0,123.0,123.0,0.999,0.001
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2040959565,The Concept of Equilibrium Temperature Time Equivalents in Accelerated Stability Testing: a New Mathematical Formulation and its Effect in Pharmaceutical Product Development,10.3109/03639048209022106,1982-01-01,1982,Tlate,1982,1981.0,1982.0,0.0,14.0,63.0
+W2056317209,Official methods of analysis and stability testing of new drugs,10.1039/ap9821900189,1982-01-01,1982,Tlate,1982,1981.0,1982.0,0.0,14.0,63.0
+W1968643368,Design and analysis of accelerated degradation tests for the stability of biological standards I. Properties of maximum likelihood estimators,10.1016/s0092-1157(84)80054-2,1984-04-01,1984,Tlate,1984,1981.0,1984.0,0.0,14.0,63.0
+W1984074817,Design and analysis of accelerated degradation tests for the stability of biological standards II. A flexible computer program for data analysis,10.1016/s0092-1157(84)80055-4,1984-04-01,1984,Tlate,1984,1981.0,1984.0,0.0,14.0,63.0
+W2114263081,Statistical Prediction of Drug Stability Based on Nonlinear Parameter Estimation,10.1002/jps.2600730517,1984-05-01,1984,Tlate,1984,1981.0,1984.0,0.0,14.0,63.0
+W1965586891,Statistical Evaluation of Nonisothermal Prediction of Drug Stability,10.1002/jps.2600761009,1987-10-01,1987,Tlate,1987,1981.0,1987.0,0.0,14.0,63.0
+W2055863477,A New Linear Model for Stability Prediction,10.3109/03639048709040186,1987-01-01,1987,Tlate,1987,1981.0,1987.0,0.0,14.0,63.0
+W1964166383,Evaluation of heat-conduction microcalorimetry in pharmaceutical stability studies (II) Methods to evaluate the microcalorimetric response,10.1016/0378-5173(90)90045-6,1990-06-01,1990,Tlate,1990,1981.0,1990.0,0.0,14.0,63.0
+W1989134876,Shelf-life prediction from induction period calorimetric measurements on materials undergoing autocatalytic decomposition,10.1139/v90-321,1990-11-01,1990,Tlate,1990,1981.0,1990.0,0.0,14.0,63.0
+W2151915406,Accelerated Temperature Pharmaceutical Product Stability Determinations,10.3109/03639049009104402,1990-01-01,1990,Tlate,1990,1981.0,1990.0,0.0,14.0,63.0
+W2314650839,Statistical evaluation of accelerated stability data obtained at a single temperature. I. Effect of experimental errors in evaluation of stability data obtained.,10.1248/cpb.38.1757,1990-01-01,1990,Tlate,1990,1981.0,1990.0,0.0,14.0,63.0
+W2332765761,Statistical evaluation of accelerated stability data obtained at a single temperature. II. Estimation of shelf-life from remaining drug content.,10.1248/cpb.38.1760,1990-01-01,1990,Tlate,1990,1981.0,1990.0,0.0,14.0,63.0
+W2034763376,Solid-state non-isothermal kinetics of sulfonamide-ammonia adduct desolvation,10.1016/0040-6031(92)80101-2,1992-02-01,1992,Tlate,1992,1987.0,1992.0,0.0,63.0,63.0
+W2039057815,Multiple Comparison Procedures for Pooling Batches in Stability Studies,10.2307/1268945,1992-11-01,1992,Tlate,1992,1987.0,1992.0,0.0,63.0,63.0
+W2066836482,Cyclic Temperature stress testing of pharmaceuticals,10.3109/03639049209040923,1992-01-01,1992,Tlate,1992,1987.0,1992.0,0.0,63.0,63.0
+W4396842262,Room temperature for stability testing in Thailand(อุณหภูมิห้องสำหรับทดสอบความคงสภาพยาในประเทศไทย),10.56808/3027-7922.1264,1992-01-01,1992,Tlate,1992,1987.0,1992.0,0.0,63.0,63.0
+W1983032730,Estimating shelf-life using L1 regression methods,10.1016/0731-7085(93)80078-f,1993-09-01,1993,Tlate,1993,1987.0,1993.0,0.0,63.0,63.0
+W2078965254,Evaluation of heat-conduction microcalorimetry in pharmaceutical stability studies VII. Oxidation of ascorbic acid in aqueous solution,10.1016/0378-5173(93)90292-n,1993-02-01,1993,Tlate,1993,1987.0,1993.0,0.0,63.0,63.0
+W4243906283,Cyclic Temperature Stress Testing of Pharmaceuticals,10.3109/03639049309038777,1993-01-01,1993,Tlate,1993,1987.0,1993.0,0.0,63.0,63.0
+W2053261880,Applications of isothermal microcalorimetry in the pharmaceutical sciences,10.1016/0040-6031(94)01894-m,1995-01-01,1995,Tlate,1995,1987.0,1995.0,0.0,63.0,63.0
+W2075794860,EVALUATION of CONTINUOUS THERMAL PROCESSES USING THERMOCOUPLE DATA and CALIBRATING REACTIONS,10.1111/j.1745-4530.1995.tb00357.x,1995-03-01,1995,Tlate,1995,1987.0,1995.0,0.0,63.0,63.0
+W2069598316,Median-Based Robust Regression Methods in Prediction of Drug Stability,10.1021/js9600080,1996-10-01,1996,Tlate,1996,1987.0,1996.0,0.0,63.0,63.0
+W1984100368,PREDICTION BOUNDS FOR RANDOM SHELF-LIVES,10.1002/(sici)1097-0258(19970530)16:103.0.co;2-5,1997-05-30,1997,Tlate,1997,1987.0,1997.0,0.0,63.0,63.0
+W2016540438,Application of Differential Scanning Calorimetry to the Estimation of Drug Purity: Various Problems and Their Solutions in Purity Analysis.,10.1248/cpb.45.338,1997-01-01,1997,Tlate,1997,1987.0,1997.0,0.0,63.0,63.0
+W2090594164,Determination of Rate Order for Degradation of Drugs with Nonisothermal Stability Experiment,10.1021/js970036y,1997-10-01,1997,Tlate,1997,1987.0,1997.0,0.0,63.0,63.0
+W2131558458,Exponential Heating in Drug Stability Experiment and Statistical Evaluation of Nonisothermal and Isothermal Prediction,10.1021/js960398q,1997-06-01,1997,Tlate,1997,1987.0,1997.0,0.0,63.0,63.0
+W2141499651,Fractional Conversion for Determining Texture Degradation Kinetics of Vegetables,10.1111/j.1365-2621.1997.tb04356.x,1997-01-01,1997,Tlate,1997,1987.0,1997.0,0.0,63.0,63.0
+W2578908755,A thermal analysis study of ascorbic acid and its pharmaceutical formulations,10.1007/bf01996774,1997-08-01,1997,Tlate,1997,1987.0,1997.0,0.0,63.0,63.0
+W2080429991,Use of isothermal heat conduction microcalorimetry to evaluate stability and excipient compatibility of a solid drug,10.1016/s0378-5173(98)00177-x,1998-09-01,1998,Tlate,1998,1987.0,1998.0,0.0,63.0,63.0
+W2087920030,Extension of the International Conference on Harmonization Tripartite Guideline for Stability Testing of New Drug Substances and Products to Countries of Climatic Zones III and IV,10.3109/03639049809085626,1998-01-01,1998,Tlate,1998,1987.0,1998.0,0.0,63.0,63.0
+W2916469032,Contribution of thermal methods and related techniques to the rational development of pharmaceuticals—Part 1,10.1016/s1461-5347(98)00046-7,1998-08-01,1998,Tlate,1998,1987.0,1998.0,0.0,63.0,63.0
+W2060718453,Utility of microcalorimetry in the characterization of the browning reaction,10.1016/s0731-7085(99)00071-0,1999-06-01,1999,Tlate,1999,1987.0,1999.0,0.0,63.0,63.0
+W2099963906,Some Misconceptions in the Kinetic Analyses of Pharmaceutical Systems,10.1211/0022357991773285,1999-08-01,1999,Tlate,1999,1987.0,1999.0,0.0,63.0,63.0
+W2130303530,Incorporating batch effects in the estimation of drug stability parameters using an Arrhenius model,10.1016/s0378-5173(99)00017-4,1999-07-20,1999,Tlate,1999,1987.0,1999.0,0.0,63.0,63.0
+W2157599205,The use of isothermal heat conduction microcalorimetry to evaluate drug stability in tablets,10.1016/s0378-5173(99)00096-4,1999-07-20,1999,Tlate,1999,1987.0,1999.0,0.0,63.0,63.0
+W2030316343,Isothermal Fourier Transform Infrared Microspectrosopic Studies on the Stability Kinetics of Solid-State Intramolecular Cyclization of Aspartame Sweetener,10.1021/jf990595l,2000-03-01,2000,Tlate,2000,1987.0,2000.0,0.0,63.0,63.0
+W1980747725,Drug Adjuvant Interaction Study Using DSC Supported by Isothermal Method,10.1081/ddc-100104324,2001-01-01,2001,Tlate,2001,1987.0,2001.0,0.0,63.0,63.0
+W1996785333,Statistical evaluation for stability studies under stress storage conditions,10.1016/s0014-827x(01)01142-9,2001-11-01,2001,Tlate,2001,1987.0,2001.0,0.0,63.0,63.0
+W2058338402,Stability parameter estimation at ambient temperature from studies at elevated temperatures,10.1002/jps.1125,2001-11-01,2001,Tlate,2001,1987.0,2001.0,0.0,63.0,63.0
+W169738770,Kinetic analysis of thermal decomposition for penicillin sodium salts,10.1016/s0731-7085(02)00144-9,2002-08-01,2002,Tlate,2002,1987.0,2002.0,0.0,63.0,63.0
+W1989481992,Automation of Chemical Reaction Kinetics and Product Distribution Studies in Pharmaceutical Development,10.1016/s1535-5535(04)00180-7,2002-02-01,2002,Tlate,2002,1987.0,2002.0,0.0,63.0,63.0
+W2001573301,Nonisothermal stability tests of famotidine and nizatidine,10.1016/s0014-827x(02)01266-1,2002-09-01,2002,Tlate,2002,1987.0,2002.0,0.0,63.0,63.0
+W4252426350,Automation of Chemical Reaction Kinetics and Product Distribution Studies in Pharmaceutical Development,10.1016/s1535-5535-04-00180-7,2002-02-01,2002,Tlate,2002,1987.0,2002.0,0.0,63.0,63.0
+W1979594038,Use of first and second derivatives to accurately determine key parameters of DSC thermographs in lipid crystallization studies,10.1016/j.tca.2005.09.013,2005-12-01,2005,Tlate,2005,1987.0,2005.0,0.0,63.0,63.0
+W2137059362,Recent Developments for the Analysis of Data Obtained from Isothermal Calorimetry,10.2174/1389201054022896,2005-06-01,2005,Tlate,2005,1987.0,2005.0,0.0,63.0,63.0
+W1791561078,Pharmaceutical Isothermal Calorimetry,10.1201/9780849331558,2006-10-04,2006,Tlate,2006,1987.0,2006.0,0.0,63.0,63.0
+W2013272120,Prediction of vitamins loss during non-isothermal heat processes and storage with non-linear kinetic models,10.1016/j.tifs.2005.09.004,2006-01-01,2006,Tlate,2006,1987.0,2006.0,0.0,63.0,63.0
+W2043620909,Comparison between dehydration and desolvation kinetics of fluconazole monohydrate and fluconazole ethylacetate solvate using three different methods,10.1002/jps.20605,2006-04-01,2006,Tlate,2006,1987.0,2006.0,0.0,63.0,63.0
+W4214616026,Pharmaceutical Isothermal Calorimetry,10.1201/9781420004779,2006-10-04,2006,Tlate,2006,1987.0,2006.0,0.0,63.0,63.0
+W2042437259,Validation of a computer software program for statistical analysis of accelerated stability studies on biological standards,10.1016/j.biologicals.2006.01.001,2007-03-01,2007,Tlate,2007,1987.0,2007.0,0.0,63.0,63.0
+W2044937241,"Fast Scan Differential Scanning Calorimetry Distinguishes Melting, Melting-Degradation/Sublimation and Thermal Stability of Drugs",10.1520/jai100528,2007-03-01,2007,Tlate,2007,1987.0,2007.0,0.0,63.0,63.0
+W2081085374,Multivariate data analysis as a tool to investigate the reaction kinetics of intramolecular cyclization of enalapril maleate studied by isothermal and non-isothermal FT-IR microscopy,10.1016/j.ejps.2007.09.002,2007-12-01,2007,Tlate,2007,1987.0,2007.0,0.0,63.0,63.0
+W2084277666,A simulation study with statistical evaluation for the determination of non-isothermal kinetics conditions in drugs stability,10.1016/j.ejps.2007.04.004,2007-08-01,2007,Tlate,2007,1987.0,2007.0,0.0,63.0,63.0
+W2082671987,Evaluation of non-isothermal methods in stability studies of human insulin pharmaceutical preparations,10.1016/j.jpba.2009.01.024,2009-05-01,2009,Tlate,2009,1987.0,2009.0,0.0,63.0,63.0
+W2169754789,Step Nonisothermal Method to Study Stability of Drugs,10.1080/03639040802178938,2009-02-01,2009,Tlate,2009,1987.0,2009.0,0.0,63.0,63.0
+W2105045690,Stability Models for Sequential Storage,10.1208/s12249-010-9558-x,2010-12-23,2010,Tlate,2010,1987.0,2010.0,0.0,63.0,63.0
+W2011325323,Kinetic investigation and predictive model for the isothermal degradation time in two commercial acetylsalicylic acid-based pharmaceutical tablet formulations,10.1016/j.tca.2011.09.008,2011-11-01,2011,Tlate,2011,2010.0,2011.0,0.0,561.0,63.0
+W2073481752,Assessment of the heat stability of seven rapid HIV assays,10.1016/j.trstmh.2011.04.005,2011-07-01,2011,Tlate,2011,2010.0,2011.0,0.0,561.0,63.0
+W2140414715,Application and use of isothermal calorimetry in pharmaceutical development,10.1016/j.ijpharm.2011.01.038,2011-09-01,2011,Tlate,2011,2010.0,2011.0,0.0,561.0,63.0
+W2011260590,On the Shelf Life of Pharmaceutical Products,10.1208/s12249-012-9815-2,2012-06-23,2012,Tlate,2012,1987.0,2012.0,0.0,63.0,63.0
+W2056973344,Thermal stability of anti-rheumatic pharmaceutical drugs parecoxib sodium and valdecoxib,10.1016/j.jscs.2011.10.018,2012-04-01,2012,Tlate,2012,1987.0,2012.0,0.0,63.0,63.0
+W2136211738,Gelation on Heating of Supercooled Gelatin Solutions,10.1002/marc.201100748,2012-02-08,2012,Tlate,2012,1987.0,2012.0,0.0,63.0,63.0
+W1837379666,Non-Isothermal Degradation of Vitamin C by Simultaneous Thermogravimetric and Differential Thermal Analysis,10.7251/qol1402098j,2014-12-20,2014,Tlate,2014,1987.0,2014.0,0.0,63.0,63.0
+W1991856396,One- and Two-Stage Arrhenius Models for Pharmaceutical Shelf Life Prediction,10.1080/10543406.2014.972743,2014-10-30,2014,Tlate,2014,1987.0,2014.0,0.0,63.0,63.0
+W2007147505,The mechanism and kinetics of the thermal decomposition of telbivudine,10.1016/j.jaap.2014.04.011,2014-07-01,2014,Tlate,2014,1987.0,2014.0,0.0,63.0,63.0
+W2045326683,Advanced Kinetic Analysis as a Tool for Formulation Development and Prediction of Vaccine Stability,10.1002/jps.24117,2014-10-01,2014,Tlate,2014,1987.0,2014.0,0.0,63.0,63.0
+W2083261182,Accuracy Assessment of Classical Isothermal Experiment in Drug Storage Period Studies,10.6000/1927-5951.2014.04.02.3,2014-05-05,2014,Tlate,2014,1987.0,2014.0,0.0,63.0,63.0
+W2416274840,[Evaluation of the influence of humidity and temperature on the drug stability by initial average rate experiment].,10.3969/j.issn.1672-7347.2014.05.011,2014-05-01,2014,Tlate,2014,1987.0,2014.0,0.0,63.0,63.0
+W2209403235,Thermal hazards and kinetic analysis of salicyl hydroxamic acid under isothermal and adiabatic conditions,10.1016/j.tca.2015.11.005,2016-01-01,2016,Tlate,2016,1987.0,2016.0,0.0,63.0,63.0
+W2285124440,Humidity-corrected Arrhenius equation: The reference condition approach,10.1016/j.ijpharm.2016.01.047,2016-03-01,2016,Tlate,2016,1987.0,2016.0,0.0,63.0,63.0
+W2460549580,THERMAL STABILITY AS A PROGNOSTIC INDICATOR OF CONSERVATION OF LIVE EMBRYONIC SMALLPOX VACCINE (TEOVAC) DURING STORAGE,10.36233/0372-9311-2016-2-56-62,2016-04-28,2016,Tlate,2016,1987.0,2016.0,0.0,63.0,63.0
+W2588840411,Shelf-Life Prediction of Nano-Sol via pH Acceleration,10.1080/00224065.2017.11918184,2017-01-01,2017,Tlate,2017,1987.0,2017.0,0.0,63.0,63.0
+W2608693827,Non-isothermal stability by linear heating: a fast method for preformulation stability screening of drugs at the discovery and development interface,10.1186/s41120-017-0012-y,2017-04-26,2017,Tlate,2017,1987.0,2017.0,0.0,63.0,63.0
+W2894838158,Thermal Methods of Analysis,10.31031/mapp.2017.01.000509,2017-12-22,2017,Tlate,2017,1987.0,2017.0,0.0,63.0,63.0
+W2772431381,"Non-isothermal dehydration kinetic study of aspartame hemihydrate using DSC, TGA and DSC-FTIR microspectroscopy",10.1016/j.ajps.2017.12.001,2018-05-01,2018,Tlate,2018,1987.0,2018.0,0.0,63.0,63.0
+W2803815119,Regulatory Guidelines on Stability Testing and Trending of Requirements,10.1007/978-1-4939-7686-7_1,2018-01-01,2018,Tlate,2018,1987.0,2018.0,0.0,63.0,63.0
+W2804058027,Accelerated Stability Modeling: Assay Loss of Nicotine Lozenges,10.1016/b978-0-12-802786-8.00021-8,2018-01-01,2018,Tlate,2018,1987.0,2018.0,0.0,63.0,63.0
+W2897615146,A Review on Stability Studies of Pharmaceutical Products,10.31638/ijprs.v7.i1.00003,2018-01-01,2018,Tlate,2018,1987.0,2018.0,0.0,63.0,63.0
+W2906020302,Certification of a New Batch of the Industry Reference Standard for the Control of Specific Activity and Thermal Stability of Live Plague Vaccine,10.30895/2221-996x-2018-18-4-262-267,2018-12-20,2018,Tlate,2018,1987.0,2018.0,0.0,63.0,63.0
+W2943597286,Thermodynamic properties of vitamin C thermal degradation in wedang jeruk,10.1088/1757-899x/509/1/012071,2019-05-03,2019,Tlate,2019,1987.0,2019.0,0.0,63.0,63.0
+W2946922834,Multivariate Mixed-Effects Kinetic Models for Multiple Correlated Quality Attributes From Accelerated Stability Studies,10.1080/19466315.2018.1555097,2019-04-03,2019,Tlate,2019,1987.0,2019.0,0.0,63.0,63.0
+W2113734969,Development and Application of an Automated Solution Stability Assay for Drug Discovery,10.1177/1087057105281363,2006-02-01,2006,TODlate,2006,1987.0,2020.0,14.0,63.0,63.0
+W2291580257,Chemical Stability,10.1016/b0-08-045044-x/00138-3,2007-01-01,2007,TODlate,2007,1987.0,2020.0,13.0,63.0,63.0
+W2584748867,Solution Stability,10.1016/b978-012369520-8.50014-0,2008-01-01,2008,TODlate,2008,1987.0,2020.0,12.0,63.0,63.0
+W2143021971,Stability Challenges in Drug Discovery,10.1002/cbdv.200900061,2009-11-01,2009,TODlate,2009,1987.0,2020.0,11.0,63.0,63.0
+W2134663099,Application of an automated multi-pH and multi-temperature platform for accelerated solution stability testing in supporting drug discovery,10.1039/c0ay00547a,2011-01-01,2011,TODlate,2011,1987.0,2020.0,9.0,63.0,63.0
+W3021674793,Solution Stability,10.1016/b978-0-12-801076-1.00013-7,2016-01-01,2016,TODlate,2016,1987.0,2020.0,4.0,63.0,63.0
+W2753362439,"AAPS Workshop: accelerating pharmaceutical development through predictive stability approaches, April 4–5, 2016",10.1186/s41120-017-0018-5,2017-09-06,2017,TODlate,2017,1987.0,2020.0,3.0,63.0,63.0
+W2803109045,ASAP Application: Unstable Drug Candidate in Early Development,10.1016/b978-0-12-802786-8.00013-9,2018-01-01,2018,TODlate,2018,1987.0,2020.0,2.0,63.0,63.0
+W2803597040,Accelerated Predictive Stability: An Introduction,10.1016/b978-0-12-802786-8.00001-2,2018-01-01,2018,TODlate,2018,1987.0,2020.0,2.0,63.0,63.0
+W2804940970,"Integration of APS Into a Rapid, Early Clinical Drug Product Development Paradigm",10.1016/b978-0-12-802786-8.00008-5,2018-01-01,2018,TODlate,2018,1987.0,2020.0,2.0,63.0,63.0
+W2971774522,Novel isothermal calorimetry approach to monitor micronutrients stability in powder forms,10.1016/j.lwt.2019.108594,2020-01-01,2020,Tlate,2020,1987.0,2020.0,0.0,63.0,63.0
+W3007370755,COMF: Comprehensive Model-Fitting Method for Simulating Isothermal and Single-Step Solid-State Reactions,10.3390/cryst10020139,2020-02-24,2020,Tlate,2020,1987.0,2020.0,0.0,63.0,63.0
+W3025226404,Review on Kinetic and Thermal Study of Oxidation and Degradation of Medicinal Drug,10.22214/ijraset.2020.4257,2020-04-30,2020,Tlate,2020,1987.0,2020.0,0.0,63.0,63.0
+W3033000204,Method Development and Application of an Accelerated Solution Stability Screen for Drug Discovery,10.1177/2472555220931795,2020-12-01,2020,Tlate,2020,1987.0,2020.0,0.0,63.0,63.0
+W3040822110,Lean Stability Case Studies—Leveraging Science- and Risk-Based Approaches to Enable Meaningful Phase Specific Pharmaceutical Stability Strategies,10.1007/s12247-020-09463-z,2020-07-11,2020,Tlate,2020,1987.0,2020.0,0.0,63.0,63.0
+W3042912880,An overview of stability studies,10.38212/2224-6614.2986,2020-07-14,2020,Tlate,2020,1987.0,2020.0,0.0,63.0,63.0
+W3131611300,Statistically Significant versus Practically Relevant Trend in Stability Data,10.5731/pdajpst.2020.012336,2021-01-01,2021,Tlate,2021,1987.0,2021.0,0.0,63.0,63.0
+W3155076019,Non-isothermal thermogravimetry as an accelerated tool for the shelf-life prediction of paracetamol formulations,10.1016/j.tca.2021.178940,2021-06-01,2021,Tlate,2021,1987.0,2021.0,0.0,63.0,63.0
+W3155391525,Kinetics of heat-induced changes in foods: A workflow proposal,10.1016/j.jfoodeng.2021.110634,2021-10-01,2021,Tlate,2021,1987.0,2021.0,0.0,63.0,63.0
+W3214851490,Meeting Report: Vaccine Stability Considerations to Enable Rapid Development and Deployment,10.1186/s41120-021-00042-1,2021-12-01,2021,Tlate,2021,1987.0,2021.0,0.0,63.0,63.0
+W4213429070,Reliable stability prediction to manage research or marketed vaccines and pharmaceutical products. “Avoid any doubt for the end-user of vaccine compliance at time of administration”,10.1016/j.ijpharm.2022.121604,2022-04-01,2022,Tlate,2022,1987.0,2022.0,0.0,63.0,63.0
+W4315606749,Modeling Approaches to Reimagine Stability (MARS) for Enabling Earlier Access to Critical Drugs for Patients with Unmet Medical Needs,10.1208/s12249-022-02498-0,2023-01-11,2023,Tlate,2023,1987.0,2023.0,0.0,63.0,63.0
+W4377696654,Development of hydrolytic stability screening methods for early drug discovery with high differentiation and predictive power,10.1016/j.jpba.2023.115478,2023-09-01,2023,Tlate,2023,1987.0,2023.0,0.0,63.0,63.0
+W4388568075,Early Prediction of the Chemical Stability of Drug Substances and Drug Products during the Development Phase,10.2174/012210299x258686231026051150,2023-12-08,2023,Tlate,2023,1987.0,2023.0,0.0,63.0,63.0

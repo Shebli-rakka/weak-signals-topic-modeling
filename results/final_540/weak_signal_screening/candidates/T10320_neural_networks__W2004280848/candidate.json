@@ -2,12 +2,14 @@
   "TA": "1986",
   "candidate_id": "T10320_neural_networks__W2004280848",
   "context_counts": {
-    "after_creation_taxonomy_counts": {},
-    "articles_at_topic_creation": 13,
-    "articles_in_same_final_topic": 0,
-    "articles_integrated_after_creation": 0,
+    "after_creation_taxonomy_counts": {
+      "Tlate": 72
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 77,
+    "articles_integrated_after_creation": 72,
     "creation_taxonomy_counts": {
-      "TOAfirst": 9,
+      "TOAfirst": 7,
       "Tfirst": 4
     }
   },
@@ -15,28 +17,28 @@
   "doi": "10.1016/0098-1354(86)85032-3",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 4,
-  "max_toalate_votes": 4,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
   "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 165,
+    "config_id": 177,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs10",
+    "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1986,
-    "TI": 1990.0,
-    "TT": 1990.0,
-    "final_global_topic_id": null,
-    "global_topic_id_at_TI": 87.0,
-    "integration_delay_years": 4.0,
+    "TI": 1989.0,
+    "TT": 1989.0,
+    "final_global_topic_id": 226.0,
+    "global_topic_id_at_TI": 78.0,
+    "integration_delay_years": 3.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "A modified matyas algorithm (MMA) for random process optimization",

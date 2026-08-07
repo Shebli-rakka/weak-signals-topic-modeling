@@ -3,23 +3,23 @@
   "candidate_id": "T11273_gnn__W2094686274",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 20
+      "Tlate": 19
     },
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 31,
-    "articles_integrated_after_creation": 20,
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 29,
+    "articles_integrated_after_creation": 19,
     "creation_taxonomy_counts": {
       "TOAfirst": 10,
-      "Tfirst": 2
+      "Tfirst": 1
     }
   },
   "date": "1995-01-01",
   "doi": "10.3115/222020.222119",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
   "max_toafirst_votes": 7,
   "max_toalate_votes": 4,
-  "n_supporting_settings": 8,
+  "n_supporting_settings": 10,
   "reference_configuration": {
     "alignment_threshold": 0.5,
     "config_id": 285,
@@ -29,16 +29,16 @@
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d5_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T11273_gnn/bge_m3/d5_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/bge_m3/d5_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 5
   },
   "reference_temporal_information": {
     "TA": 1995,
-    "TI": 2013.0,
-    "TT": 2013.0,
-    "final_global_topic_id": 32.0,
-    "global_topic_id_at_TI": 32.0,
-    "integration_delay_years": 18.0,
+    "TI": 2012.0,
+    "TT": 2012.0,
+    "final_global_topic_id": 27.0,
+    "global_topic_id_at_TI": 27.0,
+    "integration_delay_years": 17.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Towards and analytical framework for CSCdistanceL",

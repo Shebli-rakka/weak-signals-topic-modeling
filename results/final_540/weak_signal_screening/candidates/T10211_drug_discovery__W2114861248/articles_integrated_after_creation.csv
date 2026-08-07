@@ -1,13 +1,45 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2170973067,Towards a Universal SMILES representation - A standard method to generate canonical SMILES based on the InChI,10.1186/1758-2946-4-22,2012-09-18,2012,Tlate,2012,2010.0,2012.0,0.0,1103.0,2515.0,0.9998,0.0001999999999999
-W1185328029,The Functional SMILES Perspective,10.15200/winn.143518.87488,2015-06-24,2015,Tlate,2015,2006.0,2015.0,0.0,816.0,2515.0,0.9987,0.0012999999999999
-W2524455268,Jmol SMILES and Jmol SMARTS: specifications and applications,10.1186/s13321-016-0160-4,2016-09-26,2016,Tlate,2016,1991.0,2016.0,0.0,197.0,2515.0,0.9896,0.0103999999999999
-W2779144909,SmilesDrawer: Parsing and Drawing SMILES-Encoded Molecular Structures Using Client-Side JavaScript,10.1021/acs.jcim.7b00425,2018-01-11,2018,Tlate,2018,1991.0,2018.0,0.0,197.0,2515.0,0.9743,0.0256999999999999
-W2803462582,Using SMILES strings for the description of chemical connectivity in the Crystallography Open Database,10.1186/s13321-018-0279-6,2018-05-18,2018,Tlate,2018,1991.0,2018.0,0.0,197.0,2515.0,0.9992,0.0008
-W4200568784,SMILES Testing in Chemoinformatics software for prediction of&amp;lt;em&amp;gt; intermolecular &amp;lt;/em&amp;gt;a&amp;lt;em&amp;gt;-amidoalkylation reactions&amp;lt;/em&amp;gt;,10.3390/mol2net-07-11201,2021-10-19,2021,Tlate,2021,1991.0,2021.0,0.0,197.0,2515.0,0.949,0.051
-W4394324990,ChEMBL25 dataset dictionnary of CNOFS molecules with SMILES and sillywalk score,10.6084/m9.figshare.20054381.v1,2022-01-01,2022,Tlate,2022,1991.0,2022.0,0.0,197.0,2515.0,0.946,0.054
-W4394377010,ChEMBL25 subset dictionnary of CNOFS molecules with SMILES and sillywalk score,10.6084/m9.figshare.20054381.v2,2022-01-01,2022,Tlate,2022,1991.0,2022.0,0.0,197.0,2515.0,0.9647,0.0353
-W4394541679,ZINC sub set dictionnary of CNOFS molecules with SMILES and sillywalk scores,10.6084/m9.figshare.20059400.v1,2022-01-01,2022,Tlate,2022,1991.0,2022.0,0.0,197.0,2515.0,0.9369,0.0631
-W4379031426,Extracting Knowledge from Recombinations of SMILES Representations,10.1007/978-3-031-34171-7_26,2023-01-01,2023,Tlate,2023,1991.0,2023.0,0.0,197.0,2515.0,0.9997,0.0002999999999999
-W4394529447,ZINC sub set dictionnary of CNOFS molecules with SMILES and ECFP4 connectivity scores,10.6084/m9.figshare.20059400,2023-01-01,2023,Tlate,2023,1991.0,2023.0,0.0,197.0,2515.0,0.979,0.021
-W4394187291,mol2vec,10.6084/m9.figshare.11589870,2020-01-01,2020,TODlate,2020,2020.0,2025.0,5.0,2515.0,2515.0,0.9619,0.0381
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1965626013,The Need for Systematic Naming Software Tools for Exchange of Chemical Information,10.3390/40900255,1999-09-01,1999,TOAlate,1999,2004.0,2005.0,6.0,365.0,365.0
+W1560202902,Assigning Unique Keys to Chemical Compounds for Data Integration: Some Interesting Counter Examples,10.1007/11530084_13,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,365.0,365.0
+W1972034372,Development and Application of XyM2Mol System for Converting Structural Data by XyM Notation into Connection Tables,10.2477/jccj.4.79,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,365.0,365.0
+W1559460783,Specification of the Molecular Information File (MIF),10.1107/97809553602060000730,2006-10-01,2006,Tlate,2006,2004.0,2006.0,0.0,365.0,365.0
+W2205915548,Molecular Query Language (MQL)A Context-Free Grammar for Substructure Matching,10.1021/ci600305h,2007-01-11,2007,Tlate,2007,2004.0,2007.0,0.0,365.0,365.0
+W2148797284,The Chemistry Development Kit (CDK): An Open-Source Java Library for Chemo- and Bioinformatics,10.1021/ci025584y,2003-02-11,2003,TOAlate,2003,2004.0,2008.0,5.0,365.0,365.0
+W2036638351,Parsers for SMILES and SMARTS,10.1186/1752-153x-2-s1-p40,2008-03-01,2008,Tlate,2008,2004.0,2008.0,0.0,365.0,365.0
+W2049654081,"SYBYL Line Notation (SLN): A Single Notation To Represent Chemical Structures, Queries, Reactions, and Virtual Libraries",10.1021/ci7004687,2008-11-11,2008,Tlate,2008,2004.0,2008.0,0.0,365.0,365.0
+W2020183754,Model Tool to Describe Chemical Structures in XML Format Utilizing Structural Fragments and Chemical Ontology,10.1021/ci100052b,2010-04-29,2010,Tlate,2010,2004.0,2010.0,0.0,365.0,365.0
+W2055990398,Chemoinformatics,10.1145/1008992.1008994,2004-07-25,2004,TODlate,2004,2004.0,2011.0,7.0,365.0,365.0
+W2163010515,A Java Chemical Structure Editor Supporting the Modular Chemical Descriptor Language (MCDL),10.3390/11040219,2006-03-29,2006,TODlate,2006,2004.0,2011.0,5.0,365.0,365.0
+W2045270356,Functionality Pattern Matching as an Efficient Complementary Structure/Reaction Search Tool: an Open-Source Approach,10.3390/molecules15085079,2010-07-27,2010,TODlate,2010,2004.0,2011.0,1.0,365.0,365.0
+W1978928698,Indexing molecules with chemical graph identifiers,10.1002/jcc.21843,2011-06-06,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W1980090013,Representation of chemical structures,10.1002/wcms.36,2011-03-30,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W1986378419,Accurate Specification of Molecular Structures: The Case for Zero-Order Bonds and Explicit Hydrogen Counting,10.1021/ci200488k,2011-12-08,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W1989405983,Indigo: universal cheminformatics API,10.1186/1758-2946-3-s1-p4,2011-04-19,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W2010099233,NAOMI: On the Almost Trivial Task of Reading Molecules from Different File formats,10.1021/ci200324e,2011-12-01,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W2086702971,AMBIT‐SMARTS: Efficient Searching of Chemical Structures and Fragments,10.1002/minf.201100028,2011-08-01,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W2096360825,"fconv: format conversion, manipulation and feature computation of molecular data",10.1093/bioinformatics/btr055,2011-02-18,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W2169678694,Open Babel: An open chemical toolbox,10.1186/1758-2946-3-33,2011-10-07,2011,Tlate,2011,2004.0,2011.0,0.0,365.0,365.0
+W2048347251,New Benchmark for Chemical Nomenclature Software,10.1021/ci3000419,2012-04-18,2012,Tlate,2012,2004.0,2012.0,0.0,365.0,365.0
+W2092933998,yaInChI: Modified InChI string scheme for line notation of chemical structures,10.1080/1062936x.2012.657677,2012-04-01,2012,Tlate,2012,2004.0,2012.0,0.0,365.0,365.0
+W2170973067,Towards a Universal SMILES representation - A standard method to generate canonical SMILES based on the InChI,10.1186/1758-2946-4-22,2012-09-18,2012,Tlate,2012,2004.0,2012.0,0.0,365.0,365.0
+W1185328029,The Functional SMILES Perspective,10.15200/winn.143518.87488,2015-06-24,2015,Tlate,2015,2004.0,2015.0,0.0,365.0,365.0
+W2269194472,"New Publicly Available Chemical Query Language, CSRML, To Support Chemotype Representations for Application to Data Mining and Modeling",10.1021/ci500667v,2015-02-19,2015,Tlate,2015,2004.0,2015.0,0.0,365.0,365.0
+W2405035126,Get Your Atoms in Order—An Open-Source Implementation of a Novel and Robust Molecular Canonicalization Algorithm,10.1021/acs.jcim.5b00543,2015-10-15,2015,Tlate,2015,2004.0,2015.0,0.0,365.0,365.0
+W2019688884,"mol2chemfig, a tool for rendering chemical structures from molfile or SMILES format to LATE X code",10.1186/1758-2946-4-24,2012-10-02,2012,TODlate,2012,2004.0,2016.0,4.0,365.0,365.0
+W2394923207,UNICON: A Powerful and Easy-to-Use Compound Library Converter,10.1021/acs.jcim.6b00069,2016-05-26,2016,Tlate,2016,2004.0,2016.0,0.0,365.0,365.0
+W2524455268,Jmol SMILES and Jmol SMARTS: specifications and applications,10.1186/s13321-016-0160-4,2016-09-26,2016,Tlate,2016,2004.0,2016.0,0.0,365.0,365.0
+W2053640680,Automated systematic nomenclature generation for organic compounds,10.1002/wcms.1118,2012-09-25,2012,TODlate,2012,2004.0,2017.0,5.0,365.0,365.0
+W2415933611,Kekule.js: An Open Source JavaScript Chemoinformatics Toolkit,10.1021/acs.jcim.6b00167,2016-06-09,2016,TODlate,2016,2004.0,2017.0,1.0,365.0,365.0
+W2736157133,Encoding of coordination complexes with XML,10.1016/j.jmgm.2017.07.009,2017-09-01,2017,Tlate,2017,2004.0,2017.0,0.0,365.0,365.0
+W2773133389,JRgui: A Python Program of Joback and Reid Method,10.1021/acsomega.7b01464,2017-12-07,2017,Tlate,2017,2004.0,2017.0,0.0,365.0,365.0
+W2031450906,Ketcher: web-based chemical structure editor,10.1186/1758-2946-3-s1-p3,2011-04-19,2011,TODlate,2011,2004.0,2018.0,7.0,365.0,365.0
+W2136000909,chemf: A purely functional chemistry toolkit,10.1186/1758-2946-4-38,2012-12-01,2012,TODlate,2012,2004.0,2018.0,6.0,365.0,365.0
+W2087563523,InChI - the worldwide chemical structure identifier standard,10.1186/1758-2946-5-7,2013-01-24,2013,TODlate,2013,2004.0,2018.0,5.0,365.0,365.0
+W2779144909,SmilesDrawer: Parsing and Drawing SMILES-Encoded Molecular Structures Using Client-Side JavaScript,10.1021/acs.jcim.7b00425,2018-01-11,2018,Tlate,2018,2004.0,2018.0,0.0,365.0,365.0
+W2795853426,The InChI Code,10.1021/acs.jchemed.8b00090,2018-04-04,2018,Tlate,2018,2004.0,2018.0,0.0,365.0,365.0
+W2888680235,"Ambit-SMIRKS: a software module for reaction representation, reaction search and structure transformation",10.1186/s13321-018-0295-6,2018-08-20,2018,Tlate,2018,2004.0,2018.0,0.0,365.0,365.0
+W3190440196,Ambit‐SLN: an Open Source Software Library for Processing of Chemical Objects via SLN Linear Notation,10.1002/minf.202100027,2021-08-03,2021,Tlate,2021,2004.0,2021.0,0.0,365.0,365.0
+W4297497426,TUCAN: A molecular identifier and descriptor applicable to the whole periodic table from hydrogen to oganesson,10.1186/s13321-022-00640-5,2022-09-28,2022,Tlate,2022,2004.0,2022.0,0.0,365.0,365.0
+W4379031426,Extracting Knowledge from Recombinations of SMILES Representations,10.1007/978-3-031-34171-7_26,2023-01-01,2023,Tlate,2023,2004.0,2023.0,0.0,365.0,365.0
+W4392847053,RDCanon: A Python Package for Canonicalizing the Order of Tokens in SMARTS Queries,10.1021/acs.jcim.4c00138,2024-03-15,2024,Tlate,2024,2004.0,2024.0,0.0,365.0,365.0
+W4394818987,Zombie cheminformatics: extraction and conversion of Wiswesser Line Notation (WLN) from chemical documents,10.1186/s13321-024-00831-2,2024-04-15,2024,Tlate,2024,2004.0,2024.0,0.0,365.0,365.0

@@ -1,34 +1,30 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2014004641,Enantiomers: how valid is Pfeiffer's rule?,10.1016/0165-6147(90)90065-g,1990-04-01,1990,Tlate,1990,1989.0,1990.0,0.0,67.0,67.0,0.9941,0.0059
-W2075429563,Enantiomers in arthritic disorders,10.1016/0163-7258(90)90095-j,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,67.0,67.0,0.9949,0.0050999999999999
-W2343280332,Three-dimensional view of pharmacology,10.1093/ajhp/49.9_suppl_1.s4,1992-09-01,1992,Tlate,1992,1989.0,1992.0,0.0,67.0,67.0,0.9924,0.0076
-W1975240010,Chiral drug potency: Pfeiffer's rule and computed chirality coefficients,10.1016/s0957-4166(00)80432-2,1993-08-01,1993,Tlate,1993,1989.0,1993.0,0.0,67.0,67.0,0.998,0.002
-W2006096418,The so‐called “interconversion” of stereoisomeric drugs: An attempt at clarification,10.1002/chir.530050302,1993-01-01,1993,Tlate,1993,1989.0,1993.0,0.0,67.0,67.0,0.9788,0.0211999999999999
-W2026229685,Stereoselective and isozyme‐selective drug interactions,10.1002/chir.530050603,1993-01-01,1993,Tlate,1993,1989.0,1993.0,0.0,67.0,67.0,0.9833,0.0167
-W2095137764,Stereochemical Aspects of Pharmacotherapy,10.1002/j.1875-9114.1995.tb02863.x,1995-09-10,1995,Tlate,1995,1989.0,1995.0,0.0,67.0,67.0,0.9937,0.0062999999999999
-W2324995113,Chirality in drug discovery research,10.1107/s010876739608141x,1996-08-08,1996,Tlate,1996,1989.0,1996.0,0.0,67.0,67.0,0.924,0.0759999999999999
-W4211187929,Stereochemical aspects of drug action and disposition,10.1016/s0065-2490(96)80003-7,1996-01-01,1996,Tlate,1996,1989.0,1996.0,0.0,67.0,67.0,0.9762,0.0238
-W2016741858,Non-Sequential Processes for the Transformation of a Racemate into a Single Stereoisomeric Product: Proposal for Stereochemical Classification,10.1002/1521-3765(20011203)7:233.0.co;2-x,2001-12-03,2001,Tlate,2001,1989.0,2001.0,0.0,67.0,67.0,0.9941,0.0059
-W12807603,"Mirror, Mirror on the Wall, Which Enantiomer Is Fairest of Them All?",10.4088/jcp.v63n0801,2002-08-15,2002,Tlate,2002,1989.0,2002.0,0.0,67.0,67.0,0.9746,0.0253999999999999
-W2151185329,The Development of Single-Isomer Molecules: Why and How,10.1017/s1092852900028558,2002-04-01,2002,Tlate,2002,1989.0,2002.0,0.0,67.0,67.0,0.9932,0.0068
-W2197003215,"Graphic Representation of Configuration in Two-Dimensional Space. Current Conventions, Clarifications, and Proposed Extensions",10.1021/ci025518w,2002-06-27,2002,Tlate,2002,1989.0,2002.0,0.0,67.0,67.0,0.9954,0.0046
-W2148188930,Role of Stereoselective Assays in Bioequivalence Studies of Racemic Drugs: Have We Reached a Consensus?,10.1177/0091270003262098,2004-02-01,2004,Tlate,2004,1989.0,2004.0,0.0,67.0,67.0,0.996,0.004
-W54560425,Understanding Chirality and Stereochemistry: Three-Dimensional Psychopharmacology,10.3928/02793695-20090609-01,2009-07-01,2009,Tlate,2009,1989.0,2009.0,0.0,67.0,67.0,0.9815,0.0184999999999999
-W2076832780,Single enantiomeric β-blockers—The existing technologies,10.1016/j.procbio.2010.06.022,2010-10-01,2010,Tlate,2010,1989.0,2010.0,0.0,67.0,67.0,0.9972,0.0028
-W2111169872,Racemates revisited: heterochiral assemblies and the example ofdl-thalidomide,10.3109/00498254.2011.590547,2011-07-05,2011,Tlate,2011,1989.0,2011.0,0.0,67.0,67.0,0.9973,0.0027
-W2158604280,The Significance of Chirality in Drug Design and Development,10.2174/156802611795165098,2011-04-01,2011,Tlate,2011,1989.0,2011.0,0.0,67.0,67.0,0.999,0.001
-W2020225174,"Enzymatic resolution of racemates with a ‘remote’ stereogenic center as an efficient tool in drug, flavor and vitamin synthesis",10.1016/j.bmc.2014.06.024,2014-10-01,2014,Tlate,2014,1989.0,2014.0,0.0,67.0,67.0,0.9984,0.0016
-W2529415253,Racemic drug resolution: a comprehensive guide,10.1039/c6ay02015a,2016-01-01,2016,Tlate,2016,1989.0,2016.0,0.0,67.0,67.0,0.9939,0.0060999999999999
-W2608791813,Stereoselective Crystallization as a Basis for Single‐Enantiomer Drug Production,10.1002/ceat.201600649,2017-05-31,2017,Tlate,2017,1989.0,2017.0,0.0,67.0,67.0,0.9807,0.0192999999999999
-W2761433567,Approaches for multi-gram scale isolation of enantiomers for drug discovery,10.1080/17460441.2017.1383981,2017-10-03,2017,Tlate,2017,1989.0,2017.0,0.0,67.0,67.0,0.9944,0.0056
-W2769632396,Early Development Scale-Up of a Novel CXCR Antagonist: Focus on Racemic and Stereoselective Routes of a Key Intermediate,10.1021/acs.oprd.7b00325,2017-11-29,2017,Tlate,2017,1989.0,2017.0,0.0,67.0,67.0,0.9974,0.0026
-W2855960229,Internal chirality descriptors iR and iS and ire and isi. A proposed notation to extend the usefulness of the R/S system by retaining the sense of stereochemistry in cases of ligand ranking changes,10.1002/chir.22982,2018-07-05,2018,Tlate,2018,1989.0,2018.0,0.0,67.0,67.0,0.9973,0.0027
-W2921851486,Role of Chirality in Drugs,10.19080/omcij.2018.05.555661,2018-02-23,2018,Tlate,2018,1989.0,2018.0,0.0,67.0,67.0,0.9836,0.0163999999999999
-W3093815749,A retrospective cross-sectional study to determine chirality status of registered medicines in Tanzania,10.1038/s41598-020-74932-x,2020-10-20,2020,Tlate,2020,1989.0,2020.0,0.0,67.0,67.0,0.9929,0.0070999999999999
-W2042015447,Dynamic Stereochemistry: A Simple Approach To Delineating Relative Configuration,10.1021/ed084p274,2007-02-01,2007,TODlate,2007,1989.0,2021.0,14.0,67.0,67.0,0.9893,0.0107
-W3216220574,Effects of Stereoisomers on Drug Activity,10.34297/ajbsr.2021.13.001861,2021-06-21,2021,Tlate,2021,1989.0,2021.0,0.0,67.0,67.0,0.9771,0.0229
-W4281980884,Chirality of antidepressive drugs: an overview of stereoselectivity,10.2478/abm-2022-0008,2022-04-01,2022,Tlate,2022,1989.0,2022.0,0.0,67.0,67.0,0.9965,0.0034999999999999
-W4287148657,A Cheminformatics Study Regarding the Human Health Risks Assessment of the Stereoisomers of Difenoconazole,10.3390/molecules27154682,2022-07-22,2022,Tlate,2022,1989.0,2022.0,0.0,67.0,67.0,0.9999,9.9999999999989e-05
-W4380053112,The reflection invariance problems in stereochemical nomenclature for absolute configuration,10.1515/cti-2023-0008,2023-05-31,2023,Tlate,2023,1989.0,2023.0,0.0,67.0,67.0,0.9897,0.0102999999999999
-W4386893793,Chirality Matters: Fine-Tuning of Novel Monoamine Reuptake Inhibitors Selectivity through Manipulation of Stereochemistry,10.3390/biom13091415,2023-09-19,2023,Tlate,2023,1989.0,2023.0,0.0,67.0,67.0,0.9984,0.0016
-W4387132677,"The impact of chiral switch on drug labeling in Turkey: indication, posology, and adverse effects",10.5472/marumj.1368074,2023-09-29,2023,Tlate,2023,1989.0,2023.0,0.0,67.0,67.0,0.9888,0.0111999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2014004641,Enantiomers: how valid is Pfeiffer's rule?,10.1016/0165-6147(90)90065-g,1990-04-01,1990,Tlate,1990,1989.0,1990.0,0.0,101.0,285.0
+W2075429563,Enantiomers in arthritic disorders,10.1016/0163-7258(90)90095-j,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,101.0,285.0
+W2343280332,Three-dimensional view of pharmacology,10.1093/ajhp/49.9_suppl_1.s4,1992-09-01,1992,Tlate,1992,1984.0,1992.0,0.0,41.0,285.0
+W1975240010,Chiral drug potency: Pfeiffer's rule and computed chirality coefficients,10.1016/s0957-4166(00)80432-2,1993-08-01,1993,Tlate,1993,1984.0,1993.0,0.0,41.0,285.0
+W2006096418,The so‐called “interconversion” of stereoisomeric drugs: An attempt at clarification,10.1002/chir.530050302,1993-01-01,1993,Tlate,1993,1984.0,1993.0,0.0,41.0,285.0
+W1979991283,"Mirror, mirror on the wall ... stereochemistry in therapeutics.",10.1161/01.cir.89.5.2451,1994-05-01,1994,Tlate,1994,1989.0,1994.0,0.0,101.0,285.0
+W2095137764,Stereochemical Aspects of Pharmacotherapy,10.1002/j.1875-9114.1995.tb02863.x,1995-09-10,1995,Tlate,1995,1989.0,1995.0,0.0,101.0,285.0
+W2055582020,"Chiral synthesis and pharmacological evaluation of the enantiomers of SM32, a new analgesic and cognition-enhancing agent",10.1002/(sici)1520-636x(1996)8:83.0.co;2-4,1996-01-01,1996,Tlate,1996,1995.0,1996.0,0.0,196.0,285.0
+W4211187929,Stereochemical aspects of drug action and disposition,10.1016/s0065-2490(96)80003-7,1996-01-01,1996,Tlate,1996,1995.0,1996.0,0.0,196.0,285.0
+W12807603,"Mirror, Mirror on the Wall, Which Enantiomer Is Fairest of Them All?",10.4088/jcp.v63n0801,2002-08-15,2002,Tlate,2002,1989.0,2002.0,0.0,101.0,285.0
+W2151185329,The Development of Single-Isomer Molecules: Why and How,10.1017/s1092852900028558,2002-04-01,2002,Tlate,2002,1989.0,2002.0,0.0,101.0,285.0
+W138667892,Chiral Drug Discovery and Development – From Concept Stage to Market Launch,10.1016/b0-08-045044-x/00054-7,2007-01-01,2007,Tlate,2007,1989.0,2007.0,0.0,101.0,285.0
+W54560425,Understanding Chirality and Stereochemistry: Three-Dimensional Psychopharmacology,10.3928/02793695-20090609-01,2009-07-01,2009,Tlate,2009,1989.0,2009.0,0.0,101.0,285.0
+W2076832780,Single enantiomeric β-blockers—The existing technologies,10.1016/j.procbio.2010.06.022,2010-10-01,2010,Tlate,2010,1989.0,2010.0,0.0,101.0,285.0
+W2111169872,Racemates revisited: heterochiral assemblies and the example ofdl-thalidomide,10.3109/00498254.2011.590547,2011-07-05,2011,Tlate,2011,1989.0,2011.0,0.0,101.0,285.0
+W2081767576,Shouldn't enantiomeric purity be included in the 'minimum information about a bioactive entity'?,10.1038/nrd3503-c1,2012-08-31,2012,Tlate,2012,1989.0,2012.0,0.0,101.0,285.0
+W2085704017,Types of stereoselectivity in drug metabolism: a heuristic approach,10.3109/03602532.2014.984814,2014-11-20,2014,Tlate,2014,1989.0,2014.0,0.0,101.0,285.0
+W2529415253,Racemic drug resolution: a comprehensive guide,10.1039/c6ay02015a,2016-01-01,2016,Tlate,2016,1989.0,2016.0,0.0,101.0,285.0
+W2761433567,Approaches for multi-gram scale isolation of enantiomers for drug discovery,10.1080/17460441.2017.1383981,2017-10-03,2017,Tlate,2017,1989.0,2017.0,0.0,101.0,285.0
+W2921851486,Role of Chirality in Drugs,10.19080/omcij.2018.05.555661,2018-02-23,2018,Tlate,2018,1989.0,2018.0,0.0,101.0,285.0
+W2921147339,The problem of racemization in drug discovery and tools to predict it,10.1080/17460441.2019.1588881,2019-03-18,2019,Tlate,2019,1989.0,2019.0,0.0,101.0,285.0
+W3021221817,"Architecture of the molecules of life, a contribution of Louis Pasteur to molecular pharmacology; opportunities for adrenergic pharmacology developments",10.5802/crchim.2,2020-05-06,2020,Tlate,2020,1989.0,2020.0,0.0,101.0,285.0
+W3093815749,A retrospective cross-sectional study to determine chirality status of registered medicines in Tanzania,10.1038/s41598-020-74932-x,2020-10-20,2020,Tlate,2020,1989.0,2020.0,0.0,101.0,285.0
+W3216220574,Effects of Stereoisomers on Drug Activity,10.34297/ajbsr.2021.13.001861,2021-06-21,2021,Tlate,2021,1989.0,2021.0,0.0,101.0,285.0
+W4281980884,Chirality of antidepressive drugs: an overview of stereoselectivity,10.2478/abm-2022-0008,2022-04-01,2022,Tlate,2022,1989.0,2022.0,0.0,101.0,285.0
+W4292808920,"Axial Chirality in the Sotorasib Drug Substance, Part 2: Leveraging a High-Temperature Thermal Racemization to Recycle the Classical Resolution Waste Stream",10.1021/acs.oprd.2c00177,2022-08-23,2022,TODlate,2022,2001.0,2024.0,2.0,285.0,285.0
+W4393157871,Bifunctional Chiral Agent Enables One‐pot Spontaneous Deracemization of Racemic Compounds,10.1002/ange.202402886,2024-03-25,2024,Tlate,2024,2001.0,2024.0,0.0,285.0,285.0
+W4394824358,"Milligram scale enantioresolution of promethazine and its main metabolites, determination of their absolute configuration and assessment of enantioselective effects on human SY-SY5Y cells",10.1016/j.jpba.2024.116152,2024-08-01,2024,Tlate,2024,2001.0,2024.0,0.0,285.0,285.0
+W4396705414,Innenrücktitelbild: Bifunctional Chiral Agent Enables One‐pot Spontaneous Deracemization of Racemic Compounds (Angew. Chem. 22/2024),10.1002/ange.202407864,2024-05-07,2024,Tlate,2024,2001.0,2024.0,0.0,285.0,285.0

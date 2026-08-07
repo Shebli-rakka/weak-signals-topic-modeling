@@ -1,7 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2518878983,Stationary graph processes: Nonparametric spectral estimation,10.1109/sam.2016.7569746,2016-07-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,194.0,67.0,0.9909,0.0090999999999999
-W2235146554,Stationary Signal Processing on Graphs,10.1109/tsp.2017.2690388,2017-07-01,2017,Tfirst,2017,2017.0,2017.0,0.0,194.0,67.0,0.9998,0.0001999999999999
-W2299462150,Stationary Graph Processes and Spectral Estimation,10.1109/tsp.2017.2739099,2017-11-15,2017,Tfirst,2017,2017.0,2017.0,0.0,194.0,67.0,0.9997,0.0002999999999999
-W2607968517,Weak law of large numbers for stationary graph processes,10.1109/icassp.2017.7952932,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,194.0,67.0,0.9994,0.0006
-W2714139166,Stationary graph processes: Parametric power spectral estimation,10.1109/icassp.2017.7952927,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,194.0,67.0,0.9986,0.0013999999999999
-W2963238402,Graph Sampling for Covariance Estimation,10.1109/tsipn.2017.2731161,2017-09-01,2017,Tfirst,2017,2017.0,2017.0,0.0,194.0,67.0,0.9996,0.0003999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2518878983,Stationary graph processes: Nonparametric spectral estimation,10.1109/sam.2016.7569746,2016-07-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,195.0,195.0
+W2235146554,Stationary Signal Processing on Graphs,10.1109/tsp.2017.2690388,2017-07-01,2017,Tfirst,2017,2017.0,2017.0,0.0,195.0,195.0
+W2299462150,Stationary Graph Processes and Spectral Estimation,10.1109/tsp.2017.2739099,2017-11-15,2017,Tfirst,2017,2017.0,2017.0,0.0,195.0,195.0
+W2607968517,Weak law of large numbers for stationary graph processes,10.1109/icassp.2017.7952932,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,195.0,195.0
+W2714139166,Stationary graph processes: Parametric power spectral estimation,10.1109/icassp.2017.7952927,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,195.0,195.0
+W2963238402,Graph Sampling for Covariance Estimation,10.1109/tsipn.2017.2731161,2017-09-01,2017,Tfirst,2017,2017.0,2017.0,0.0,195.0,195.0
+W2963482381,Towards stationary time-vertex signal processing,10.1109/icassp.2017.7952890,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,195.0,195.0

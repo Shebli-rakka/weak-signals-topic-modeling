@@ -1,25 +1,4 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2061864888,Simulando uma rede neural simples na previsão de desvios,10.4025/actascitechnol.v25i2.2184,2003-04-16,2003,Tlate,2003,2002.0,2003.0,0.0,1005.0,1769.0,0.9957,0.0042999999999999
-W2129445095,Towards a high performance neural branch predictor,10.1109/ijcnn.1999.831066,2003-01-22,2003,Tlate,2003,2002.0,2003.0,0.0,1005.0,1769.0,0.9908,0.0091999999999999
-W4246045282,Control-flow speculation through value prediction for superscalar processors,10.1109/pact.1999.807406,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,1005.0,1769.0,0.9464,0.0535999999999999
-W4247514140,Predicting conditional branches with fusion-based hybrid predictors,10.1109/pact.2002.1106015,2003-06-26,2003,Tlate,2003,2002.0,2003.0,0.0,1005.0,1769.0,0.9923,0.0077
-W4251881445,Branch predictor design and performance estimation for a high performance embedded microprocessor,10.1109/aspdac.2003.1195072,2003-08-27,2003,Tlate,2003,2002.0,2003.0,0.0,1005.0,1769.0,0.9575,0.0424999999999999
-W2622711396,Static Techniques to Improve Power Efficiency of Branch Predictors,10.1007/978-3-540-30102-8_33,2004-01-01,2004,Tlate,2004,2002.0,2004.0,0.0,1005.0,1769.0,0.9952,0.0048
-W1532749398,Applying perceptrons to computer architecture,10.1109/icisip.2005.1529472,2005-11-15,2005,Tlate,2005,2002.0,2005.0,0.0,1005.0,1769.0,0.9974,0.0026
-W1601920645,A New Organization for a Perceptron-Based Branch Predictor and Its FPGA Implementation,10.1109/isvlsi.2005.11,2005-05-24,2005,Tlate,2005,2002.0,2005.0,0.0,1005.0,1769.0,0.9978,0.0021999999999999
-W2052647915,Merging path and gshare indexing in perceptron branch prediction,10.1145/1089008.1089011,2005-09-01,2005,Tlate,2005,2002.0,2005.0,0.0,1005.0,1769.0,0.9866,0.0133999999999999
-W2117829098,Revised stride data value predictor design,10.1109/hpcasia.2005.88,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,1005.0,1769.0,0.9847,0.0152999999999999
-W2121390154,Implementation of a block based neural branch predictor,10.1109/dsd.2005.49,2005-12-22,2005,Tlate,2005,2002.0,2005.0,0.0,1005.0,1769.0,0.9974,0.0026
-W2086201222,Improved composite confidence mechanisms for a perceptron branch predictor,10.1016/j.sysarc.2005.04.003,2006-03-01,2006,Tlate,2006,2002.0,2006.0,0.0,1005.0,1769.0,0.9979,0.0020999999999999
-W1555785714,A Power-Aware Alternative for the Perceptron Branch Predictor,10.1007/978-3-540-74309-5_20,2007-08-20,2007,Tlate,2007,2002.0,2007.0,0.0,1005.0,1769.0,0.9835,0.0164999999999999
-W2098468728,Branch Misprediction Prediction: Complementary Branch Predictors,10.1109/l-ca.2007.13,2007-02-01,2007,Tlate,2007,2002.0,2007.0,0.0,1005.0,1769.0,0.964,0.036
-W1986441791,A study of perceptron based branch prediction on Simplescalar platform,10.1109/csae.2011.5952918,2011-06-01,2011,Tlate,2011,2002.0,2011.0,0.0,1005.0,1769.0,0.9942,0.0058
-W2099275167,Extended scaled neural predictor for improved branch prediction,10.1109/ijcnn.2013.6707059,2013-08-01,2013,Tlate,2013,2002.0,2013.0,0.0,1005.0,1769.0,0.9892,0.0108
-W2724387646,An energy-efficient dynamic branch predictor with a two-clock-cycle na&amp;iuml;ve Bayes classifier for pipelined RISC microprocessors,10.1587/nolta.8.235,2017-01-01,2017,Tlate,2017,2002.0,2017.0,0.0,1005.0,1769.0,0.9984,0.0016
-W2767299873,A Study on Deep Belief Net for Branch Prediction,10.1109/access.2017.2772334,2018-01-01,2018,Tlate,2018,2006.0,2018.0,0.0,1769.0,1769.0,0.9945,0.0054999999999999
-W2885347958,Functional Link Artificial Neural Network (FLANN) Based Design of a Conditional Branch Predictor,10.1007/978-981-13-0617-4_14,2018-08-12,2018,Tlate,2018,2006.0,2018.0,0.0,1769.0,1769.0,0.9987,0.0012999999999999
-W3134299266,An astute LVQ approach using neural network for the prediction of conditional branches in pipeline processor,10.4108/eai.4-3-2021.168865,2018-07-13,2018,Tlate,2018,2006.0,2018.0,0.0,1769.0,1769.0,0.9813,0.0187
-W3023016137,A Dynamic Branch Predictor Based on Parallel Structure of SRNN,10.1109/access.2020.2992643,2020-01-01,2020,Tlate,2020,2006.0,2020.0,0.0,1769.0,1769.0,0.9946,0.0053999999999999
-W3059763123,Exploring Convolution Neural Network for Branch Prediction,10.1109/access.2020.3017196,2020-01-01,2020,Tlate,2020,2006.0,2020.0,0.0,1769.0,1769.0,0.9625,0.0374999999999999
-W4205344747,CPU Branch Prediction Using Perceptron,10.1109/upcon52273.2021.9667663,2021-11-11,2021,Tlate,2021,2006.0,2021.0,0.0,1769.0,1769.0,0.9957,0.0042999999999999
-W4385424643,Modified Architecture of Tomasulo’s Algorithm using Adaptive Branch Predictor,10.36948/ijfmr.2023.v05i04.4676,2023-07-29,2023,Tlate,2023,2006.0,2023.0,0.0,1769.0,1769.0,0.9146,0.0854
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4246045282,Control-flow speculation through value prediction for superscalar processors,10.1109/pact.1999.807406,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,1130.0,1611.0
+W2622711396,Static Techniques to Improve Power Efficiency of Branch Predictors,10.1007/978-3-540-30102-8_33,2004-01-01,2004,Tlate,2004,2002.0,2004.0,0.0,1130.0,1611.0
+W4242071803,Non-Speculative Double-Sampling Technique to Increase Energy-Efficiency in a High-Performance Processor,10.7873/date.2013.064,2013-01-01,2013,Tlate,2013,2005.0,2013.0,0.0,1611.0,1611.0

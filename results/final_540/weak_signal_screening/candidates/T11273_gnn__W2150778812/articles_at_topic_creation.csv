@@ -1,12 +1,23 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2057602475,&lt;title&gt;Medical image recognition based on Dempster-Shafer reasoning&lt;/title&gt;,10.1117/12.59465,1992-06-01,1992,TOAfirst,1992,2009.0,2009.0,17.0,17.0,17.0,0.9791,0.0209
-W1512538053,A MRF Based Random Graph Modelling the Human Cortical Topography,10.1007/978-3-540-49197-2_20,1995-01-01,1995,TOAfirst,1995,2009.0,2009.0,14.0,17.0,52.0,0.9863,0.0137
-W2150778812,Brain Connectivity Structure in Spinal Cord Injured: Evaluation by Graph Analysis,10.1109/iembs.2006.260592,2006-08-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,17.0,52.0,0.992,0.008
-W2167247989,On the Design of a Web-Based Decision Support System for Brain Tumour Diagnosis Using Distributed Agents,10.1109/wi-iatw.2006.97,2006-12-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,17.0,109.0,0.9633,0.0366999999999999
-W1551036637,Analysis of Hepatitis Dataset by Decision Tree Based on Graph-Based Induction,10.1007/978-3-540-71009-7_2,2007-01-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,17.0,109.0,0.9838,0.0161999999999999
-W1889090799,A Conceptual Graph Description of Medical Data for Brain Tumour Classification,10.1007/978-3-540-73681-3_11,2007-08-23,2007,TOAfirst,2007,2009.0,2009.0,2.0,17.0,151.0,0.992,0.008
-W2131326971,Protein Classification Based on Propagation of Unrooted Binary Trees,10.2174/092986608784567492,2008-06-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,17.0,,0.997,0.003
-W1974937577,Network Graph Analysis of Category Fluency Testing,10.1097/wnn.0b013e318192ccaf,2009-03-01,2009,Tfirst,2009,2009.0,2009.0,0.0,17.0,52.0,0.9881,0.0119
-W2001218994,Improving consensus contact prediction via server correlation reduction,10.1186/1472-6807-9-28,2009-05-06,2009,Tfirst,2009,2009.0,2009.0,0.0,17.0,109.0,0.9729,0.0271
-W2059359814,Unsupervised Selection of Highly Coexpressed and Noncoexpressed Genes Using a Consensus Clustering Approach,10.1089/omi.2008.0074,2009-06-01,2009,Tfirst,2009,2009.0,2009.0,0.0,17.0,109.0,0.9579,0.0421
-W2144591762,Revealing the metabolic profile of brain tumors for diagnosis purposes,10.1109/iembs.2009.5334984,2009-09-01,2009,Tfirst,2009,2009.0,2009.0,0.0,17.0,109.0,0.9924,0.0076
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2150778812,Brain Connectivity Structure in Spinal Cord Injured: Evaluation by Graph Analysis,10.1109/iembs.2006.260592,2006-08-01,2006,TOAfirst,2006,2012.0,2012.0,6.0,34.0,49.0
+W1551036637,Analysis of Hepatitis Dataset by Decision Tree Based on Graph-Based Induction,10.1007/978-3-540-71009-7_2,2007-01-01,2007,TOAfirst,2007,2012.0,2012.0,5.0,34.0,
+W1889090799,A Conceptual Graph Description of Medical Data for Brain Tumour Classification,10.1007/978-3-540-73681-3_11,2007-08-23,2007,TOAfirst,2007,2012.0,2012.0,5.0,34.0,174.0
+W2131326971,Protein Classification Based on Propagation of Unrooted Binary Trees,10.2174/092986608784567492,2008-06-01,2008,TOAfirst,2008,2012.0,2012.0,4.0,34.0,
+W1974937577,Network Graph Analysis of Category Fluency Testing,10.1097/wnn.0b013e318192ccaf,2009-03-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,34.0,49.0
+W2001218994,Improving consensus contact prediction via server correlation reduction,10.1186/1472-6807-9-28,2009-05-06,2009,TOAfirst,2009,2012.0,2012.0,3.0,34.0,260.0
+W2059359814,Unsupervised Selection of Highly Coexpressed and Noncoexpressed Genes Using a Consensus Clustering Approach,10.1089/omi.2008.0074,2009-06-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,34.0,34.0
+W2144591762,Revealing the metabolic profile of brain tumors for diagnosis purposes,10.1109/iembs.2009.5334984,2009-09-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,34.0,34.0
+W2022774724,Can List-mode Based Target Delineation Solve Problems of Tumor Movements in Stereotactic Radiotherapy? Results after the First 18 Months,10.1016/j.ijrobp.2010.07.1843,2010-11-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,34.0,390.0
+W2120453034,Prioritizing cancer-related genes with aberrant methylation based on a weighted protein-protein interaction network,10.1186/1752-0509-5-158,2011-10-11,2011,TOAfirst,2011,2012.0,2012.0,1.0,34.0,34.0
+W2153611860,Classifying Connectivity Graphs Using Graph and Vertex Attributes,10.1109/prni.2011.18,2011-05-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,34.0,49.0
+W2172278916,Relation discovery in medicine through Semantic Graph Routing,10.1109/emeit.2011.6023182,2011-08-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,34.0,174.0
+W153165786,Reasoning about Knowledge from the Web,10.1007/978-3-642-35623-0_19,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,
+W169532758,Link Prediction Approaches for Disease Networks,10.1007/978-3-642-32395-9_8,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,
+W1905663484,Structural Feature Selection for Connectivity Network-Based MCI Diagnosis,10.1007/978-3-642-33530-3_15,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,49.0
+W1988899773,Multi-Analyte Network Markers for Tumor Prognosis,10.1371/journal.pone.0052973,2012-12-26,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,34.0
+W2005067881,A Graph-based approach to the retrieval of volumetric PET-CT lung images,10.1109/embc.2012.6347217,2012-08-01,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,
+W2009391352,A method based on the granger causality and graph kernels for discriminating resting state from attentional task,10.1109/icobe.2012.6178960,2012-02-01,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,49.0
+W2012100714,A transfer learning approach for network modeling,10.1080/0740817x.2011.649390,2012-01-02,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,49.0
+W2080366634,Graph Matching Based Decision Support Tools For Mitigating Spread Of Infectious Diseases Like H1N1,10.1515/1547-7355.1978,2012-11-09,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,173.0
+W2254603621,"Mechanism and Significance of Post-Translational Modifications in the Large (LS) and Small (SS) Subunits of Ribulose-1,5 Bisphosphate Carboxylase/Oxygenase",10.2172/1054506,2012-11-09,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,34.0
+W4385222733,Knowledge Graphs for COVID-19: A Survey,10.1007/978-3-031-28631-5_1,2012-02-24,2012,Tfirst,2012,2012.0,2012.0,0.0,34.0,173.0

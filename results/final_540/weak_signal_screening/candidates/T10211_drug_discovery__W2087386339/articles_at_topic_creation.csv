@@ -1,12 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1984311543,Die Bewertung möglicher Arzneimittelnebenwirkungen am Auge im Probandenversuch - Darstellung am Beispiel einer Okulotoxizitätsstudie mit Flupirtine,10.1055/s-2008-1055018,1982-01-01,1982,TOAfirst,1982,1989.0,1989.0,7.0,83.0,83.0,0.9608,0.0392
-W2033070711,Prediction of the eye irritation potential of shampoos using the in vitro SIRC cell toxicity test,10.1016/0278-6915(85)90028-6,1985-02-01,1985,TOAfirst,1985,1989.0,1989.0,4.0,83.0,83.0,0.9826,0.0173999999999999
-W2080586865,Computerization of Ocular and Cutaneous Toxicological Data,10.3109/15569529509033542,1985-01-01,1985,TOAfirst,1985,1989.0,1989.0,4.0,83.0,,0.9258,0.0742
-W2087386339,Assessment of the validity of animal techniques in eye-irritation testing,10.1016/0278-6915(85)90010-9,1985-02-01,1985,TOAfirst,1985,1989.0,1989.0,4.0,83.0,83.0,0.9623,0.0376999999999999
-W1986660598,Use of the 3T3 cell-neutral red uptake assay for irritants as an alternative to the rabbit (Draize) test,10.1016/0278-6915(86)90096-7,1986-06-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,83.0,83.0,0.9349,0.0651
-W2038125983,QSAR for upper-respiratory tract irritation,10.1016/0009-2797(86)90007-4,1986-03-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,83.0,286.0,0.9988,0.0011999999999999
-W2058984845,Effect of Topical Chemical Irritation on the Blood-Aqueous Barrier of the Rat Eye,10.1159/000265442,1986-01-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,83.0,83.0,0.9671,0.0329
-W2080540649,Recent Investigations of Mechanisms of Chemically Induced Skin Irritation in Laboratory Mice.,10.1111/1523-1747.ep12468907,1987-03-01,1987,TOAfirst,1987,1989.0,1989.0,2.0,83.0,,0.9133,0.0867
-W1969903690,Liposomes as an in vitro model for predicting the eye irritancy of chemicals,10.1016/0887-2333(88)90023-9,1988-01-01,1988,TOAfirst,1988,1989.0,1989.0,1.0,83.0,83.0,0.9595,0.0404999999999999
-W2010558247,Eye irritation: an ecetoc overview,10.3109/15569528909051488,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,83.0,83.0,0.9465,0.0534999999999999
-W2115493497,The sda alternatives program: comparison ofIn VitroData with draize test data,10.3109/15569528909051487,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,83.0,83.0,0.9434,0.0565999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1984311543,Die Bewertung möglicher Arzneimittelnebenwirkungen am Auge im Probandenversuch - Darstellung am Beispiel einer Okulotoxizitätsstudie mit Flupirtine,10.1055/s-2008-1055018,1982-01-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,56.0,
+W2056404823,Ophthalmic solution buffer systems I. The effect of buffer concentration on the ocular absorption of pilocarpine,10.1016/0378-5173(82)90072-2,1982-03-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,56.0,71.0
+W2055583765,Influence of Isotonic Agents on the Stability ofThimerosal in Ophthalmic Formulations,10.1002/jps.2600730637,1984-06-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,56.0,71.0
+W4211156112,Ocular Pharmacokinetics,10.1007/978-3-642-69222-2_2,1984-01-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,56.0,71.0
+W1971670127,Biochemical Model Reactions for Cataract Research,10.1159/000265390,1985-01-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,56.0,71.0
+W2013875031,"Optometric Pharmacology By Jule Griebrok Jose, Kenneth A. Poise and Emily K. Holden",10.1111/j.1444-0938.1985.tb00752.x,1985-03-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,56.0,71.0
+W2033070711,Prediction of the eye irritation potential of shampoos using the in vitro SIRC cell toxicity test,10.1016/0278-6915(85)90028-6,1985-02-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,56.0,56.0
+W2087386339,Assessment of the validity of animal techniques in eye-irritation testing,10.1016/0278-6915(85)90010-9,1985-02-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,56.0,56.0
+W1964188502,In-Vitro Percutaneous Model for Quantitative Structure-Absorption Studies,10.1111/j.2042-7158.1986.tb14295.x,1986-12-01,1986,Tfirst,1986,1986.0,1986.0,0.0,56.0,211.0
+W1986660598,Use of the 3T3 cell-neutral red uptake assay for irritants as an alternative to the rabbit (Draize) test,10.1016/0278-6915(86)90096-7,1986-06-01,1986,Tfirst,1986,1986.0,1986.0,0.0,56.0,56.0
+W2038125983,QSAR for upper-respiratory tract irritation,10.1016/0009-2797(86)90007-4,1986-03-01,1986,Tfirst,1986,1986.0,1986.0,0.0,56.0,
+W2058984845,Effect of Topical Chemical Irritation on the Blood-Aqueous Barrier of the Rat Eye,10.1159/000265442,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,56.0,56.0
+W2339307975,Analytical performance of the Abbott Vision System.,10.1093/clinchem/32.7.1413a,1986-07-01,1986,Tfirst,1986,1986.0,1986.0,0.0,56.0,71.0

@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1580041964,Incremental learning by VSF network and its chaotic effects,10.1109/ijcnn.2003.1223801,2004-03-22,2004,TOAfirst,2004,2009.0,2009.0,5.0,2083.0,2083.0,0.9992,0.0008
-W1545838825,Nonlinear dynamics on VSF-network,10.1109/ijcnn.2005.1555945,2006-01-05,2006,TOAfirst,2006,2009.0,2009.0,3.0,2083.0,2083.0,0.9988,0.0011999999999999
-W2003853074,The learning and dynamics of VSF-network,10.1109/cacsd-cca-isic.2006.4776884,2006-10-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,2083.0,2083.0,0.9978,0.0021999999999999
-W2155692356,The Learning and Dynamics of VSF-Network,10.1109/ijcnn.2006.246869,2006-01-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,2083.0,2083.0,0.9117,0.0883
-W4237761896,The Learning and Dynamics of VSF-Network,10.1109/ijcnn.2006.1716280,2006-10-30,2006,TOAfirst,2006,2009.0,2009.0,3.0,2083.0,2083.0,0.9762,0.0238
-W1493120936,Dynamics of Incremental Learning by VSF-Network,10.1007/978-3-642-04274-4_71,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2083.0,2083.0,0.9996,0.0003999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1580041964,Incremental learning by VSF network and its chaotic effects,10.1109/ijcnn.2003.1223801,2004-03-22,2004,TOAfirst,2004,2009.0,2009.0,5.0,2118.0,2118.0
+W1545838825,Nonlinear dynamics on VSF-network,10.1109/ijcnn.2005.1555945,2006-01-05,2006,TOAfirst,2006,2009.0,2009.0,3.0,2118.0,2118.0
+W2003853074,The learning and dynamics of VSF-network,10.1109/cacsd-cca-isic.2006.4776884,2006-10-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,2118.0,2118.0
+W2155692356,The Learning and Dynamics of VSF-Network,10.1109/ijcnn.2006.246869,2006-01-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,2118.0,2118.0
+W4237761896,The Learning and Dynamics of VSF-Network,10.1109/ijcnn.2006.1716280,2006-10-30,2006,TOAfirst,2006,2009.0,2009.0,3.0,2118.0,2118.0
+W1493120936,Dynamics of Incremental Learning by VSF-Network,10.1007/978-3-642-04274-4_71,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2118.0,2118.0

@@ -1,1 +1,90 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2988777870,Graph neural news recommendation with long-term and short-term interest modeling,10.1016/j.ipm.2019.102142,2020-03-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3007963287,3bij3 – Developing a framework for researching recommender systems and their effects,10.5117/ccr2020.1.003.loec,2020-02-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3021738048,Accurate News Recommendation Coalescing Personal and Global Temporal Preferences,10.1007/978-3-030-47426-3_7,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3027940946,KSR: Knowledge-based Sequential News Recommendation System,10.1088/1757-899x/799/1/012042,2020-03-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3034414418,Graph Neural News Recommendation with Unsupervised Preference Disentanglement,10.18653/v1/2020.acl-main.392,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3034518013,HyperNews: Simultaneous News Recommendation and Active-Time Prediction via a Double-Task Deep Neural Network,10.24963/ijcai.2020/482,2020-07-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3034803240,MVL: Multi-View Learning for News Recommendation,10.1145/3397271.3401294,2020-07-25,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3035725536,User Modeling with Click Preference and Reading Satisfaction for News Recommendation,10.24963/ijcai.2020/418,2020-07-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3088971166,Context-aware Graph Embedding for Session-based News Recommendation,10.1145/3383313.3418477,2020-09-22,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3093729421,News Recommendation with Topic-Enriched Knowledge Graphs,10.1145/3340531.3411932,2020-10-19,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3094210285,An Event-Oriented Neural Ranking Model for News Retrieval,10.1145/3340531.3412082,2020-10-19,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3121507512,Social network-based News Recommendation with Knowledge Graph,10.1109/iciba50161.2020.9276847,2020-11-06,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W3129973053,"News Recommender System: A review of recent progress, challenges, and opportunities",10.48550/arxiv.2009.04964,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,133.0,133.0
+W2283743478,Leveraging Browsing Patterns for Topic Discovery and Photostream Recommendation,10.1609/icwsm.v7i1.14445,2021-08-03,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3117286046,Real-time Relevant Recommendation Suggestion,10.1145/3437963.3441733,2021-03-08,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3139206052,News Recommendation Systems in the Era of Information Overload,10.13052/jwe1540-9589.20210,2021-03-16,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3144320185,DCAN: Deep Co-Attention Network by Modeling User Preference and News Lifecycle for News Recommendation,10.1007/978-3-030-73200-4_7,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3152500092,RMBERT: News Recommendation via Recurrent Reasoning Memory Network over BERT,10.1145/3404835.3463234,2021-07-11,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3154275079,AMM: Attentive Multi-field Matching for News Recommendation,10.1145/3404835.3463232,2021-07-11,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3154394390,Joint Knowledge Pruning and Recurrent Graph Convolution for News Recommendation,10.1145/3404835.3462912,2021-07-11,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3156925821,Session-based news recommendations using SimRank on multi-modal graphs,10.1016/j.eswa.2021.115028,2021-10-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3164255383,Reinforced Anchor Knowledge Graph Generation for News Recommendation Reasoning,10.1145/3447548.3467315,2021-08-14,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3168247839,Combining Explicit Entity Graph with Implicit Text Information for News Recommendation,10.1145/3442442.3452329,2021-04-19,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3173115375,The graph-based behavior-aware recommendation for interactive news,10.1007/s10489-021-02497-x,2021-06-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3177164857,Temporal sensitive heterogeneous graph neural network for news recommendation,10.1016/j.future.2021.06.007,2021-12-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3182452706,Personalized News Recommendation with Knowledge-aware Interactive Matching,10.1145/3404835.3462861,2021-07-11,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3189967866,UNBERT: User-News Matching BERT for News Recommendation,10.24963/ijcai.2021/462,2021-08-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3190660689,User-as-Graph: User Modeling with Heterogeneous Graph Pooling for News Recommendation,10.24963/ijcai.2021/224,2021-08-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3197342750,Dual Attention Network Based on Knowledge Graph for News Recommendation,10.1007/978-3-030-85928-2_29,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3199369553,Attention-Based Graph Neural Network for News Recommendation,10.1109/ijcnn52387.2021.9534339,2021-07-18,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3210782630,WG4Rec,10.1145/3459637.3482401,2021-10-26,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3211271340,Popularity-Enhanced News Recommendation with Multi-View Interest Representation,10.1145/3459637.3482462,2021-10-26,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3213396808,Research on News Recommendation Based on Deep Knowledge Perception Network,10.1109/iccse51940.2021.9569639,2021-08-17,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3215799567,A Hybrid Approach to News Recommendation Based on Knowledge Graph and Long Short-Term User Preferences,10.1109/scc53864.2021.00029,2021-09-01,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W4200609346,No news is an island: Joint heterogeneous graph network for news classification,10.1109/iscc53001.2021.9631486,2021-09-05,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W4206588201,Deep Neural Network to Tradeoff between Accuracy and Diversity in a News Recommender System,10.1109/bigdata52589.2021.9671467,2021-12-15,2021,Tlate,2021,2019.0,2021.0,0.0,133.0,133.0
+W3128744564,FeedRec: News Feed Recommendation with Various User Feedbacks,10.1145/3485447.3512082,2022-04-25,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W3154657822,Two Birds with One Stone: Unified Model Learning for Both Recall and Ranking in News Recommendation,10.18653/v1/2022.findings-acl.274,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W3168953488,Knowledge-Guided Article Embedding Refinement for Session-Based News Recommendation,10.1109/tnnls.2021.3084958,2022-12-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W3195223948,Is News Recommendation a Sequential Recommendation Task?,10.1145/3477495.3531862,2022-07-06,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4210509099,Graph Neural News Recommendation with User Existing and Potential Interest Modeling,10.1145/3511708,2022-03-09,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4211035199,Knowledge Graph and GNN-Based News Recommendation Algorithm With Edge Computing Support,10.4018/ijdst.291080,2022-02-11,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4224253356,SI-News: Integrating social information for news recommendation with attention-based graph convolutional network,10.1016/j.neucom.2022.04.073,2022-07-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4224315167,FUM: Fine-grained and Fast User Modeling for News Recommendation,10.1145/3477495.3531790,2022-07-06,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4225308875,News Recommendation Via Multi-Interest News Sequence Modelling,10.1109/icassp43922.2022.9747149,2022-05-23,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4284682627,Exploring Expressed Emotions for Neural News Recommendation,10.1145/3511047.3536414,2022-07-04,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4285819441,KEAN: Knowledge-Enhanced and Attention Network for News Recommendation,10.1007/978-3-031-10983-6_34,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4289546300,AiRS: A Large-Scale Recommender System at NAVER News,10.1109/icde53745.2022.00319,2022-05-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4290945693,Training Large-Scale News Recommenders with Pretrained Language Models in the Loop,10.1145/3534678.3539120,2022-08-14,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4294975686,A News Recommendation Model Based on Time Awareness and News Relevance,10.1109/iri54793.2022.00020,2022-08-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4304755950,NRKM: News Recommendation Based on Knowledge Graph with Multi-View Learning,10.1145/3562007.3562030,2022-08-26,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4306317679,Is It Enough Just Looking at the Title?,10.1145/3511808.3557619,2022-10-17,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4310580025,A multiple perceptual news recommendation method based on dynamic multi-convolution kernel CNN and attention mechanism,10.1117/12.2641046,2022-12-02,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4312308062,Multi-attention mechanism news recommendation model with fused entity features,10.1109/icbaie56435.2022.9985901,2022-07-15,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4312535200,High-Quality Article Classification Based on Named Entities of Knowledge Graph and Multi-head Attention,10.1007/978-981-19-8300-9_12,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4313165460,Combining User Specific and Global News Features for Neural News Recommendation,10.1007/978-3-031-21743-2_52,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4318811823,IGNiteR: News Recommendation in Microblogging Applications,10.1109/icdm54844.2022.00111,2022-11-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4319587114,Incorporating Accuracy and Diversity in a News Recommender System,10.1109/dsaa54385.2022.10032442,2022-10-13,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4324268384,UNEG: A Description-Enhanced Graph-based News Recommendation Method,10.1109/iscsic57216.2022.00037,2022-11-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4360765128,Session-based News Recommendation from Temporal User Commenting Dynamics,10.1109/asonam55673.2022.10068595,2022-11-10,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4385300868,Capturing High-order Interactions for Interest-aware News Recommendation,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00267,2022-12-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4385573329,DIGAT: Modeling News Recommendation with Dual-Graph Interaction,10.18653/v1/2022.findings-emnlp.491,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,133.0,133.0
+W4223982309,Personalized News Recommendation: Methods and Challenges,10.1145/3530257,2023-01-10,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4317206950,News Recommendation Based on User Topic and Entity Preferences in Historical Behavior,10.3390/info14020060,2023-01-18,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4319034470,Recognize News Transition from Collective Behavior for News Recommendation,10.1145/3578362,2023-04-08,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4321485456,Improving News Recommendation with Channel-Wise Dynamic Representations and Contrastive User Modeling,10.1145/3539597.3570447,2023-02-27,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4327729944,News Recommendation System Based on Topic Embedding and Knowledge Embedding,10.1051/wujns/2023281029,2023-02-01,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4365791031,Intention-Aware User Modeling for Personalized News Recommendation,10.1007/978-3-031-30672-3_12,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4365802423,MnRec: A News Recommendation Fusion Model Combining Multi-granularity Information,10.1007/978-981-99-1639-9_29,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4367311075,"Is the Impression Log Beneficial to Effective Model Training in News Recommender Systems? No, It’s NOT",10.1145/3543873.3587312,2023-04-30,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4382240054,LANCER: A Lifetime-Aware News Recommender System,10.1609/aaai.v37i4.25530,2023-06-26,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4384661137,Simplifying Content-Based Neural News Recommendation: On User Modeling and Training Objectives,10.1145/3539618.3592062,2023-07-18,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4385654145,Candidate-Aware Attention Enhanced Graph Neural Network for News Recommendation,10.1007/978-3-031-40289-0_20,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4385719559,News recommendation model based on user implicit feedback noise processing,10.1117/12.2689848,2023-08-10,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4386352396,A Survey of Personalized News Recommendation,10.1007/s41019-023-00228-5,2023-09-02,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4386729896,✨ Going Beyond Local: Global Graph-Enhanced Personalized News Recommendations,10.1145/3604915.3608801,2023-09-14,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4386781359,Knowledge Graphs for News Recommendation in a Local News Organization,10.1007/978-981-99-3236-8_61,2023-09-15,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4387427046,Neural News Recommendation with Interactive News Encoding and Mixed User Encoding,10.1007/978-3-031-44696-2_29,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4387742962,MNN4Rec: A relation-aware approach based on multi-view news network for news recommendation,10.1177/01655515231182072,2023-10-18,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4387848893,TCCM: Time and Content-Aware Causal Model for Unbiased News Recommendation,10.1145/3583780.3615272,2023-10-21,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4388777033,Enhanced Semantic Matching with Topic-aware and Fine-grained User Modeling for News Recommendation,10.1145/3625403.3625437,2023-09-15,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4389374264,Global Knowledge-Aware and Local Attention-Aware Framework for News Recommendation,10.1145/3628797.3628817,2023-12-07,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4390338679,Bias Reduction News Recommendation System,10.3390/digital4010003,2023-12-28,2023,Tlate,2023,2019.0,2023.0,0.0,133.0,133.0
+W4294775229,A survey on knowledge-aware news recommender systems,10.3233/sw-222991,2024-01-12,2024,Tlate,2024,2019.0,2024.0,0.0,133.0,133.0
+W4376863511,NRMG: News Recommendation With Multiview Graph Convolutional Networks,10.1109/tcss.2023.3266520,2024-04-01,2024,Tlate,2024,2019.0,2024.0,0.0,133.0,133.0
+W4385819669,SIIR: Symmetrical Information Interaction Modeling for News Recommendation,10.1109/tnnls.2023.3299790,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,133.0,133.0
+W4392595024,Heterogeneous Graph Neural Network with Personalized and Adaptive Diversity for News Recommendation,10.1145/3649886,2024-05-06,2024,Tlate,2024,2019.0,2024.0,0.0,133.0,133.0
+W4392867763,Dual-view hypergraph attention network for news recommendation,10.1016/j.engappai.2024.108256,2024-07-01,2024,Tlate,2024,2019.0,2024.0,0.0,133.0,133.0
+W4398150329,LKPNR: Large Language Models and Knowledge Graph for Personalized News Recommendation Framework,10.32604/cmc.2024.049129,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,133.0,133.0

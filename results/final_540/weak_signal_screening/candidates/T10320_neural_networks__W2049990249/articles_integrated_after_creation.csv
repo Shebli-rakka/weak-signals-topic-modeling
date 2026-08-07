@@ -1,8 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2077743357,The Sample-Seperators Based Distributing Scheme of the External Bucket Sort Algorithm,10.1360/jos160643,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,326.0,1039.0,0.9517,0.0483
-W2787856841,A new sorting approach for big data set: Hit sort,10.1109/icomicon.2017.8279027,2017-08-01,2017,Tlate,2017,1992.0,2017.0,0.0,319.0,1039.0,0.9068,0.0931999999999999
-W2956318905,MinFinder: A New Approach in Sorting Algorithm,10.1016/j.procs.2019.06.020,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,1039.0,1039.0,0.9913,0.0087
-W2987281526,Engineering a Distributed Histogram Sort,10.1109/cluster.2019.8891005,2019-09-01,2019,Tlate,2019,2002.0,2019.0,0.0,1039.0,1039.0,0.9657,0.0343
-W3084723961,Fix Sort: A Good Strategy to Perform Segmented Sorting,10.1109/hpcs48598.2019.9188196,2019-07-01,2019,Tlate,2019,2002.0,2019.0,0.0,1039.0,1039.0,0.9669,0.0331
-W3091316276,Customary Behavior of Sorting Reals with Linear Time Complexity,10.1109/macise49704.2020.00056,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,1039.0,1039.0,0.9448,0.0552
-W3198558391,NVMSorting: Efficient Sorting on Non-Volatile Memory,10.18293/seke2021-141,2021-07-01,2021,Tlate,2021,2002.0,2021.0,0.0,1039.0,1039.0,0.9225,0.0775
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2152495626,Novel Sorting Algorithm Based on Guessing Function,10.1109/isspit.2006.270836,2006-08-01,2006,Tlate,2006,2005.0,2006.0,0.0,1646.0,752.0
+W2224288416,Iterative Sorting Algorithms,10.1017/cbo9780511808241.007,2008-05-19,2008,Tlate,2008,2005.0,2008.0,0.0,1646.0,752.0
+W1001666108,Algorithms and Iterators,10.1007/978-1-4302-6194-0_10,2013-01-01,2013,Tlate,2013,2005.0,2013.0,0.0,1646.0,752.0
+W2173619722,Computing Sorted Subsets for Data Processing in Communicating Software/Hardware Control Systems,10.15837/ijccc.2016.1.1442,2015-11-16,2015,Tlate,2015,2005.0,2015.0,0.0,1646.0,752.0
+W2787856841,A new sorting approach for big data set: Hit sort,10.1109/icomicon.2017.8279027,2017-08-01,2017,Tlate,2017,2002.0,2017.0,0.0,1152.0,752.0
+W2956318905,MinFinder: A New Approach in Sorting Algorithm,10.1016/j.procs.2019.06.020,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,1152.0,752.0
+W2970455965,Ledger-Based Sorting Algorithm,10.1007/978-981-13-8618-3_5,2019-08-28,2019,Tlate,2019,2002.0,2019.0,0.0,1152.0,752.0
+W2987281526,Engineering a Distributed Histogram Sort,10.1109/cluster.2019.8891005,2019-09-01,2019,Tlate,2019,2002.0,2019.0,0.0,1152.0,752.0
+W3084723961,Fix Sort: A Good Strategy to Perform Segmented Sorting,10.1109/hpcs48598.2019.9188196,2019-07-01,2019,Tlate,2019,2002.0,2019.0,0.0,1152.0,752.0
+W3091316276,Customary Behavior of Sorting Reals with Linear Time Complexity,10.1109/macise49704.2020.00056,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,1152.0,752.0
+W3198558391,NVMSorting: Efficient Sorting on Non-Volatile Memory,10.18293/seke2021-141,2021-07-01,2021,Tlate,2021,2002.0,2021.0,0.0,1152.0,752.0
+W4206535727,Math Functions and Data Sorting,10.1007/978-1-4842-7355-5_18,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,1152.0,752.0
+W4400174476,Comparative Analysis of Sorting Algorithms: TimSort Python and Classical Sorting Methods,10.31326/jisa.v7i1.1785,2024-06-27,2024,Tlate,2024,1998.0,2024.0,0.0,752.0,752.0

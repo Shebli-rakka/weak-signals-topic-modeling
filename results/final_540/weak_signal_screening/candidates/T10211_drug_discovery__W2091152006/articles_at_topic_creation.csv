@@ -1,17 +1,17 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2091152006,In silico network topology-based prediction of gene essentiality,10.1016/j.physa.2007.10.044,2008-02-01,2008,TOAfirst,2008,2012.0,2012.0,4.0,700.0,700.0,0.9974,0.0026
-W2110852002,A Unified Scoring Scheme for Detecting Essential Proteins in Protein Interaction Networks,10.1109/ictai.2008.107,2008-11-01,2008,TOAfirst,2008,2012.0,2012.0,4.0,700.0,700.0,0.9866,0.0133999999999999
-W2005740247,"Towards the prediction of essential genes by integration of network topology, cellular localization and biological process information",10.1186/1471-2105-10-290,2009-09-16,2009,TOAfirst,2009,2012.0,2012.0,3.0,700.0,700.0,0.9976,0.0023999999999999
-W2091185605,Predicting essential genes based on network and sequence analysis,10.1039/b900611g,2009-01-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,700.0,700.0,0.9959,0.0040999999999999
-W2117399125,Recognition Essential Protein Based on Multi Parameters Combination,10.1109/etcs.2009.729,2009-01-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,700.0,700.0,0.9939,0.0060999999999999
-W1630454103,Essential Proteins Discovery from Weighted Protein Interaction Networks,10.1007/978-3-642-13078-6_11,2010-01-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,700.0,700.0,0.9908,0.0091999999999999
-W1527290996,A New Method for Identifying Essential Proteins Based on Edge Clustering Coefficient,10.1007/978-3-642-21260-4_12,2011-01-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,700.0,700.0,0.9988,0.0011999999999999
-W1571220527,Prediction of Essential Proteins by Integration of PPI Network Topology and Protein Complexes Information,10.1007/978-3-642-21260-4_6,2011-01-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,700.0,700.0,0.9928,0.0071999999999999
-W1973758399,A local average connectivity-based method for identifying essential proteins from the network level,10.1016/j.compbiolchem.2011.04.002,2011-06-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,700.0,700.0,0.9974,0.0026
-W1969545117,Identifying essential proteins via integration of protein interaction and gene expression data,10.1109/bibm.2012.6392716,2012-10-01,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9965,0.0034999999999999
-W1999808266,Iteration method for predicting essential proteins based on orthology and protein-protein interaction networks,10.1186/1752-0509-6-87,2012-07-18,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9965,0.0034999999999999
-W2007245700,Identification of Essential Proteins Based on Edge Clustering Coefficient,10.1109/tcbb.2011.147,2012-07-01,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9982,0.0018
-W2010137674,Efficient Computational Construction of Weighted Protein-Protein Interaction Networks Using Adaptive Filtering Techniques Combined with Natural Selection-Based Heuristic Algorithms,10.4018/ijsbbt.2012040102,2012-04-01,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9972,0.0028
-W2069521967,Using Protein-protein Interaction Network Information to Predict the Subcellular Locations of Proteins in Budding Yeast,10.2174/092986612800494066,2012-04-01,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9968,0.0031999999999999
-W2095612544,Prediction of essential proteins using topological properties in GO-pruned PPI network based on machine learning methods,10.1109/tst.2012.6374366,2012-12-01,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9974,0.0026
-W2105089945,A new essential protein discovery method based on the integration of protein-protein interaction and gene expression data,10.1186/1752-0509-6-15,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,700.0,700.0,0.9985,0.0014999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2091152006,In silico network topology-based prediction of gene essentiality,10.1016/j.physa.2007.10.044,2008-02-01,2008,TOAfirst,2008,2012.0,2012.0,4.0,712.0,712.0
+W2110852002,A Unified Scoring Scheme for Detecting Essential Proteins in Protein Interaction Networks,10.1109/ictai.2008.107,2008-11-01,2008,TOAfirst,2008,2012.0,2012.0,4.0,712.0,712.0
+W2005740247,"Towards the prediction of essential genes by integration of network topology, cellular localization and biological process information",10.1186/1471-2105-10-290,2009-09-16,2009,TOAfirst,2009,2012.0,2012.0,3.0,712.0,712.0
+W2091185605,Predicting essential genes based on network and sequence analysis,10.1039/b900611g,2009-01-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,712.0,712.0
+W2117399125,Recognition Essential Protein Based on Multi Parameters Combination,10.1109/etcs.2009.729,2009-01-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,712.0,712.0
+W1630454103,Essential Proteins Discovery from Weighted Protein Interaction Networks,10.1007/978-3-642-13078-6_11,2010-01-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,712.0,712.0
+W1527290996,A New Method for Identifying Essential Proteins Based on Edge Clustering Coefficient,10.1007/978-3-642-21260-4_12,2011-01-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,712.0,712.0
+W1571220527,Prediction of Essential Proteins by Integration of PPI Network Topology and Protein Complexes Information,10.1007/978-3-642-21260-4_6,2011-01-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,712.0,712.0
+W1973758399,A local average connectivity-based method for identifying essential proteins from the network level,10.1016/j.compbiolchem.2011.04.002,2011-06-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,712.0,712.0
+W1969545117,Identifying essential proteins via integration of protein interaction and gene expression data,10.1109/bibm.2012.6392716,2012-10-01,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,712.0
+W1999808266,Iteration method for predicting essential proteins based on orthology and protein-protein interaction networks,10.1186/1752-0509-6-87,2012-07-18,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,712.0
+W2007245700,Identification of Essential Proteins Based on Edge Clustering Coefficient,10.1109/tcbb.2011.147,2012-07-01,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,712.0
+W2010137674,Efficient Computational Construction of Weighted Protein-Protein Interaction Networks Using Adaptive Filtering Techniques Combined with Natural Selection-Based Heuristic Algorithms,10.4018/ijsbbt.2012040102,2012-04-01,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,712.0
+W2069521967,Using Protein-protein Interaction Network Information to Predict the Subcellular Locations of Proteins in Budding Yeast,10.2174/092986612800494066,2012-04-01,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,
+W2095612544,Prediction of essential proteins using topological properties in GO-pruned PPI network based on machine learning methods,10.1109/tst.2012.6374366,2012-12-01,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,712.0
+W2105089945,A new essential protein discovery method based on the integration of protein-protein interaction and gene expression data,10.1186/1752-0509-6-15,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,712.0,712.0

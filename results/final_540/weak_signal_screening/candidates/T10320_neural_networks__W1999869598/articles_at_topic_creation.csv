@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2229625618,Constructive Multivariate Approximation with Sigmoidal Functions and Applications to Neural Networks,10.1007/978-3-0348-8619-2_9,1992-01-01,1992,TOAfirst,1992,2009.0,2009.0,17.0,2028.0,2028.0,0.9897,0.0102999999999999
-W4213028204,Rate of Convergence of Some Neural Network Operators to the Unit-Univariate Case,10.1006/jmaa.1997.5494,1997-08-01,1997,TOAfirst,1997,2009.0,2009.0,12.0,2028.0,2028.0,0.9739,0.0261
-W1999869598,Weak Convergence of Cardaliaguet-Euvrard Neural Network Operators Studied Asymptotically,10.1007/bf03322052,1998-11-01,1998,TOAfirst,1998,2009.0,2009.0,11.0,2028.0,2028.0,0.9989,0.0010999999999999
-W4210583588,Rate of convergence of some multivariate neural network operators to the unit,10.1016/s0898-1221(00)00136-x,2000-07-01,2000,TOAfirst,2000,2009.0,2009.0,9.0,2028.0,2028.0,0.993,0.007
-W2069463231,On the problem of consciousness,10.1016/j.neunet.2007.09.002,2007-11-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2028.0,2028.0,0.9979,0.0020999999999999
-W2038266964,The approximation operators with sigmoidal functions,10.1016/j.camwa.2009.05.001,2009-08-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2028.0,2028.0,0.999,0.001
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2229625618,Constructive Multivariate Approximation with Sigmoidal Functions and Applications to Neural Networks,10.1007/978-3-0348-8619-2_9,1992-01-01,1992,TOAfirst,1992,2009.0,2009.0,17.0,2153.0,2153.0
+W3168994864,ON AN APPLICATION OF A VARIANT OF THE CLOSED GRAPH THEOREM AND THE SECANT METHOD,10.5556/j.tkjm.24.1993.4496,1993-09-01,1993,TOAfirst,1993,2009.0,2009.0,16.0,2153.0,
+W4213028204,Rate of Convergence of Some Neural Network Operators to the Unit-Univariate Case,10.1006/jmaa.1997.5494,1997-08-01,1997,TOAfirst,1997,2009.0,2009.0,12.0,2153.0,2153.0
+W1999869598,Weak Convergence of Cardaliaguet-Euvrard Neural Network Operators Studied Asymptotically,10.1007/bf03322052,1998-11-01,1998,TOAfirst,1998,2009.0,2009.0,11.0,2153.0,2153.0
+W2069463231,On the problem of consciousness,10.1016/j.neunet.2007.09.002,2007-11-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2153.0,2153.0
+W2038266964,The approximation operators with sigmoidal functions,10.1016/j.camwa.2009.05.001,2009-08-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2153.0,2153.0

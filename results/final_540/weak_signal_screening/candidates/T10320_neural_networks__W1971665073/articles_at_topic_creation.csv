@@ -1,14 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2013101793,On the equivalence and properties of noisy neural and probabilistic RAM nets,10.1016/0375-9601(88)90782-7,1988-08-01,1988,TOAfirst,1988,1992.0,1992.0,4.0,143.0,,0.9996,0.0003999999999999
-W2066207533,An analysis of noisy RAM and neural nets,10.1016/0167-2789(89)90229-7,1989-01-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,143.0,,0.9998,0.0001999999999999
-W1790524216,A probabilistic RAM controller with local reinforcement learning,10.1109/ijcnn.1991.170643,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,1385.0,0.9989,0.0010999999999999
-W1971665073,A continuous input RAM-based stochastic neural model,10.1016/0893-6080(91)90019-2,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,1385.0,0.9999,9.9999999999989e-05
-W2152701829,Applications of the pRAM,10.1109/ijcnn.1991.170348,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,1385.0,0.9988,0.0011999999999999
-W81233961,A SERIAL-UPDATE VLSI ARCHITECTURE FOR THE LEARNING PROBABILISTIC RAM NEURON,10.1016/b978-0-444-89178-5.50139-1,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,1385.0,0.9962,0.0038
-W154219853,Associative Reinforcement Training Using Probabilistic RAM Nets,10.1007/978-1-4471-2001-8_2,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,1385.0,0.9998,0.0001999999999999
-W16647666,The pRAM as a hardware-realisable neuron,10.1007/978-1-4471-2003-2_11,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,1385.0,0.9991,0.0009
-W1848942753,Training Strategies for Probabilistic RAMs,10.1007/978-1-4471-1833-6_13,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,1385.0,0.9986,0.0013999999999999
-W2039280563,Analysis of saturation problem in RAM-based neural networks,10.1049/el:19920216,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,,0.9994,0.0006
-W2041998425,Improved recognition capabilities for goal seeking neuron,10.1049/el:19920136,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,,0.9997,0.0002999999999999
-W2130250615,Learning probabilistic RAM nets using VLSI structures,10.1109/12.214663,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,1385.0,0.9996,0.0003999999999999
-W2276611855,From Wetware to Hardware: Reverse Engineering Using Probabilistic RAMs,10.1515/jisys.1992.2.1-4.11,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,1385.0,0.9993,0.0007
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1790524216,A probabilistic RAM controller with local reinforcement learning,10.1109/ijcnn.1991.170643,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,147.0,65.0
+W1960449444,A memory-based artificial neural network,10.1109/ijcnn.1991.170468,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,147.0,
+W1971665073,A continuous input RAM-based stochastic neural model,10.1016/0893-6080(91)90019-2,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,147.0,65.0
+W2152701829,Applications of the pRAM,10.1109/ijcnn.1991.170348,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,147.0,65.0
+W81233961,A SERIAL-UPDATE VLSI ARCHITECTURE FOR THE LEARNING PROBABILISTIC RAM NEURON,10.1016/b978-0-444-89178-5.50139-1,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,147.0,65.0
+W154219853,Associative Reinforcement Training Using Probabilistic RAM Nets,10.1007/978-1-4471-2001-8_2,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,65.0
+W16647666,The pRAM as a hardware-realisable neuron,10.1007/978-1-4471-2003-2_11,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,65.0
+W1848942753,Training Strategies for Probabilistic RAMs,10.1007/978-1-4471-1833-6_13,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,65.0
+W2039280563,Analysis of saturation problem in RAM-based neural networks,10.1049/el:19920216,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,618.0
+W2041998425,Improved recognition capabilities for goal seeking neuron,10.1049/el:19920136,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,618.0
+W2112348887,Uncertain Reasoning with RAM Neural Networks,10.1515/jisys.1992.2.1-4.121,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,
+W2130250615,Learning probabilistic RAM nets using VLSI structures,10.1109/12.214663,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,65.0
+W2276611855,From Wetware to Hardware: Reverse Engineering Using Probabilistic RAMs,10.1515/jisys.1992.2.1-4.11,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,65.0
+W2500334991,WISARD and other Weightless Neurons,10.1016/b978-0-12-741251-1.50017-5,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,147.0,409.0

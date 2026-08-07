@@ -1,3 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4232460528,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkaa1059,2020-11-21,2020,Tlate,2020,2018.0,2020.0,0.0,1714.0,1714.0,0.9995,0.0004999999999999
-W4310239597,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkac1004,2022-11-29,2022,Tlate,2022,2018.0,2022.0,0.0,1714.0,1714.0,0.9999,9.9999999999989e-05
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2746039456,CTD2 Dashboard: a searchable web interface to connect validated results from the Cancer Target Discovery and Development Network,10.1093/database/bax054,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,1821.0,1821.0
+W2885454863,"Abstract B096: canSAR, a cancer research and drug discovery knowledgebase",10.1158/1535-7163.targ-17-b096,2018-01-01,2018,Tlate,2018,2015.0,2018.0,0.0,1821.0,1821.0
+W2903181389,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gky1129,2018-11-28,2018,Tlate,2018,2015.0,2018.0,0.0,1821.0,1821.0
+W2989754478,CMTTdb: the cancer molecular targeted therapy database,10.21037/atm.2019.10.23,2019-11-01,2019,Tlate,2019,2015.0,2019.0,0.0,1821.0,1821.0
+W2544395459,IDICAP: A Novel Tool for Integrating Drug Intervention Based on Cancer Panel,10.3390/jpm6040019,2016-10-28,2016,TODlate,2016,2015.0,2020.0,4.0,1821.0,1821.0
+W2602506514,CATTLE (CAncer treatment treasury with linked evidence): An integrated knowledge base for personalized oncology research and practice,10.1002/psp4.12174,2017-03-01,2017,TODlate,2017,2015.0,2020.0,3.0,1821.0,1821.0
+W2991561566,Finding Options Beyond Standard of Care in Oncology: A Proposal for Workflows Utilizing Knowledge Databases.,10.3233/shti190364,2019-08-21,2019,TODlate,2019,2015.0,2020.0,1.0,1821.0,1821.0
+W3015254604,Online informatics resources to facilitate cancer target and chemical probe discovery,10.1039/d0md00012d,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,1821.0,1821.0
+W4232460528,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkaa1059,2020-11-21,2020,Tlate,2020,2015.0,2020.0,0.0,1821.0,1821.0
+W2898868646,Pathway-Based Drug Repositioning for Cancers: Computational Prediction and Experimental Validation,10.1021/acs.jmedchem.8b01044,2018-10-29,2018,TODlate,2018,2000.0,2022.0,4.0,516.0,1821.0
+W4310239597,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkac1004,2022-11-29,2022,Tlate,2022,2000.0,2022.0,0.0,516.0,1821.0
+W2758160475,Evidence-Based Precision Oncology with the Cancer Targetome,10.1016/j.tips.2017.08.006,2017-12-01,2017,TODlate,2017,2015.0,2023.0,6.0,1821.0,1821.0
+W4384157106,myCMIE: My cancer molecular information exchange,10.1016/j.isci.2023.107324,2023-08-01,2023,Tlate,2023,2015.0,2023.0,0.0,1821.0,1821.0
+W4384276808,Effectively utilizing publicly available databases for cancer target evaluation,10.1093/narcan/zcad035,2023-06-09,2023,Tlate,2023,2015.0,2023.0,0.0,1821.0,1821.0

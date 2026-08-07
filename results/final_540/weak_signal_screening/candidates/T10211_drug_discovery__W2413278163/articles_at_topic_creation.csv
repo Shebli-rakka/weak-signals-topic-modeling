@@ -1,23 +1,24 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2413278163,It's Time to Take the Next Step,10.1016/s0160-3450(15)31878-x,1989-01-01,1989,TOAfirst,1989,2011.0,2011.0,22.0,653.0,808.0,0.9977,0.0022999999999999
-W2009048853,Old drugs reveal surprise new tricks,10.1016/s0262-4079(09)62913-4,2009-11-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,653.0,,0.9216,0.0784
-W2033606456,Drug repositioning using in silico compound profiling,10.4155/fmc.09.123,2009-12-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,653.0,,0.9998,0.0001999999999999
-W2069162901,Drug repositioning summit: Finding new routes to success,10.1358/dnp.2009.22.2.1334453,2009-01-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,653.0,808.0,0.9007,0.0993
-W2076664894,The value of drug repositioning in the current pharmaceutical market,10.1358/dnp.2009.22.2.1303818,2009-01-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,653.0,808.0,0.9874,0.0125999999999999
-W24812841,Integrative Systems Biology Approaches to Identify and Prioritize Disease and Drug Candidate Genes,10.1007/978-1-61737-954-3_16,2010-11-07,2010,TOAfirst,2010,2011.0,2011.0,1.0,653.0,,0.9925,0.0074999999999999
-W1618964886,The Future of Drug Repositioning,10.1016/b978-0-12-386009-5.00004-7,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.9988,0.0011999999999999
-W1974475138,"Old drugs, new tricks",10.1136/bmj.d741,2011-02-09,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9625,0.0374999999999999
-W1995580819,Drug repurposing and adverse event prediction using high‐throughput literature analysis,10.1002/wsbm.147,2011-02-16,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9997,0.0002999999999999
-W2052170486,Drug repositioning: Re-investigating existing drugs for new therapeutic indications,10.4103/0022-3859.81870,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.995,0.005
-W2080754816,Drug repurposing from an academic perspective,10.1016/j.ddstr.2011.10.002,2011-12-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9985,0.0014999999999999
-W2104238764,The relationship between rational drug design and drug side effects,10.1093/bib/bbr061,2011-09-23,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9999,9.9999999999989e-05
-W2108492672,The NCGC Pharmaceutical Collection: A Comprehensive Resource of Clinically Approved Drugs Enabling Repurposing and Chemical Genomics,10.1126/scitranslmed.3001862,2011-04-27,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9963,0.0037
-W2114445615,In silico repositioning of approved drugs for rare and neglected diseases,10.1016/j.drudis.2011.02.016,2011-04-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.9943,0.0057
-W2116107387,Drug Repositioning : Old Drugs For New Indications,10.15373/2249555x/august2014/119,2011-10-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.9979,0.0020999999999999
-W2118663110,Computational Strategies for Drug Reprofiling,10.4172/jpb.1000196,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.9999,9.9999999999989e-05
-W2127132032,Mining small-molecule screens to repurpose drugs,10.1093/bib/bbr028,2011-06-29,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.9995,0.0004999999999999
-W2131142034,Literature analysis for systematic drug repurposing: a case study from Biovista,10.1016/j.ddstr.2011.06.005,2011-12-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9977,0.0022999999999999
-W2135306073,Network Neighbors of Drug Targets Contribute to Drug Side-Effect Similarity,10.1371/journal.pone.0022187,2011-07-13,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9999,9.9999999999989e-05
-W2145321215,Drug repositioning for orphan diseases,10.1093/bib/bbr021,2011-04-18,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,808.0,0.9794,0.0205999999999999
-W2152864198,Cheminformatic/bioinformatic analysis of large corporate databases: Application to drug repurposing,10.1016/j.ddstr.2011.06.004,2011-12-01,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,,0.9978,0.0021999999999999
-W2155157373,Exploiting drug-disease relationships for computational drug repositioning,10.1093/bib/bbr013,2011-06-20,2011,Tfirst,2011,2011.0,2011.0,0.0,653.0,1595.0,0.9997,0.0002999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2413278163,It's Time to Take the Next Step,10.1016/s0160-3450(15)31878-x,1989-01-01,1989,TOAfirst,1989,2011.0,2011.0,22.0,644.0,1171.0
+W1981733952,Acupuncture of the prophylaxis of perinatal complications,10.1016/0890-6238(93)90138-w,1993-09-01,1993,TOAfirst,1993,2011.0,2011.0,18.0,644.0,1612.0
+W2009048853,Old drugs reveal surprise new tricks,10.1016/s0262-4079(09)62913-4,2009-11-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,644.0,
+W2033606456,Drug repositioning using in silico compound profiling,10.4155/fmc.09.123,2009-12-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,644.0,1612.0
+W2069162901,Drug repositioning summit: Finding new routes to success,10.1358/dnp.2009.22.2.1334453,2009-01-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,644.0,1171.0
+W2076664894,The value of drug repositioning in the current pharmaceutical market,10.1358/dnp.2009.22.2.1303818,2009-01-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,644.0,1171.0
+W2151084213,An integrated dataset for in silico drug discovery.,10.2390/biecoll-jib-2010-116,2010-03-25,2010,TOAfirst,2010,2011.0,2011.0,1.0,644.0,1612.0
+W1618964886,The Future of Drug Repositioning,10.1016/b978-0-12-386009-5.00004-7,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W1974475138,"Old drugs, new tricks",10.1136/bmj.d741,2011-02-09,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W1995580819,Drug repurposing and adverse event prediction using high‐throughput literature analysis,10.1002/wsbm.147,2011-02-16,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,
+W2037964277,Linking molecular feature space and disease terms for the immunosuppressive drug rapamycin,10.1039/c1mb05187c,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,
+W2052170486,Drug repositioning: Re-investigating existing drugs for new therapeutic indications,10.4103/0022-3859.81870,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W2080754816,Drug repurposing from an academic perspective,10.1016/j.ddstr.2011.10.002,2011-12-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,
+W2108492672,The NCGC Pharmaceutical Collection: A Comprehensive Resource of Clinically Approved Drugs Enabling Repurposing and Chemical Genomics,10.1126/scitranslmed.3001862,2011-04-27,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W2114445615,In silico repositioning of approved drugs for rare and neglected diseases,10.1016/j.drudis.2011.02.016,2011-04-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W2116107387,Drug Repositioning : Old Drugs For New Indications,10.15373/2249555x/august2014/119,2011-10-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W2118663110,Computational Strategies for Drug Reprofiling,10.4172/jpb.1000196,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W2125200271,Old friends in new guise: repositioning of known drugs with structural bioinformatics,10.1093/bib/bbr011,2011-03-26,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,
+W2127132032,Mining small-molecule screens to repurpose drugs,10.1093/bib/bbr028,2011-06-29,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1171.0
+W2131142034,Literature analysis for systematic drug repurposing: a case study from Biovista,10.1016/j.ddstr.2011.06.005,2011-12-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,
+W2145321215,Drug repositioning for orphan diseases,10.1093/bib/bbr021,2011-04-18,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1612.0
+W2152864198,Cheminformatic/bioinformatic analysis of large corporate databases: Application to drug repurposing,10.1016/j.ddstr.2011.06.004,2011-12-01,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,
+W2155157373,Exploiting drug-disease relationships for computational drug repositioning,10.1093/bib/bbr013,2011-06-20,2011,Tfirst,2011,2011.0,2011.0,0.0,644.0,1612.0

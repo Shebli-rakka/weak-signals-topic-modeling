@@ -1,7 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2008099865,"The structures of huperzine A and B, two new alkaloids exhibiting marked anticholinesterase activity",10.1139/v86-137,1986-04-01,1986,TOAfirst,1986,1994.0,1994.0,8.0,231.0,542.0,0.9432,0.0567999999999999
-W2015918154,Potencies and stereoselectivities of enantiomers of huperzine A for inhibition of rat cortical acetylcholinesterase,10.1016/0014-2999(91)90730-e,1991-10-01,1991,TOAfirst,1991,1994.0,1994.0,3.0,231.0,542.0,0.9883,0.0117
-W2025664076,Mechanism of inhibition of cholinesterases by huperzine A,10.1016/0006-291x(92)90649-6,1992-04-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,231.0,542.0,0.9961,0.0039
-W2061370588,An improved synthetic route to huperzine A; new analogues and their inhibition of acetylcholinesterase,10.1039/c39930000860,1993-01-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,231.0,542.0,0.995,0.005
-W1993386424,Identification of amino acid residues involved in the binding of Huperzine A to cholinesterases,10.1002/pro.5560031017,1994-10-01,1994,Tfirst,1994,1994.0,1994.0,0.0,231.0,542.0,0.9817,0.0182999999999999
-W2074837378,Treatment of the cholinergic impairment in Alzheimer's disease,10.1016/0924-977x(94)90063-9,1994-09-01,1994,Tfirst,1994,1994.0,1994.0,0.0,231.0,542.0,0.9807,0.0192999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2008099865,"The structures of huperzine A and B, two new alkaloids exhibiting marked anticholinesterase activity",10.1139/v86-137,1986-04-01,1986,TOAfirst,1986,2001.0,2001.0,15.0,471.0,1645.0
+W2078582612,Potentiating action of Datura metel Linn. Root extract on rat intestinal cholinesterase,10.1002/ptr.2650060314,1992-05-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,471.0,
+W2012033836,"7,8-dihydroajugasterone C, norhygrine and other constituents of Nierembergia hippomanica",10.1016/0031-9422(95)00731-8,1996-03-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,471.0,1645.0
+W2059181295,Isolation of Angiotensin Converting Enzyme (ACE) Inhibiting Triterpenes fromSchinus molle,10.1055/s-2006-957699,1997-08-01,1997,TOAfirst,1997,2001.0,2001.0,4.0,471.0,2156.0
+W196337501,Inhibitory Effect of Artemisia asiatica Alkaloids on Acetylcholinesterase Activity from Rat PC12 Cells,10.1016/s1016-8478(23)17472-3,2000-06-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,471.0,1228.0
+W2076454628,Tyrosinase Inhibitory Activity of Bangladeshi Indigenous Medicinal Plants,10.1271/bbb.64.1967,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,471.0,1228.0
+W43637279,Inhibitory Effect of Ursolic Acid Purified from Origanum majorana L. on the Acetylcholinesterase,10.1016/s1016-8478(23)17016-6,2001-04-01,2001,Tfirst,2001,2001.0,2001.0,0.0,471.0,1228.0

@@ -1,9 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1991188119,&lt;title&gt;Performance comparison of neural network and statistical discriminant processing techniques for automatic modulation recognition&lt;/title&gt;,10.1117/12.44971,1991-08-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,964.0,540.0,0.9865,0.0134999999999999
-W2075619847,Rapid DTMF signal classification via parallel cascade identification,10.1049/el:19961260,1996-01-01,1996,TOAfirst,1996,2002.0,2002.0,6.0,964.0,3146.0,0.9697,0.0302999999999999
-W2151238308,A fuzzy logic method for modulation classification in nonideal environments,10.1109/91.771088,1999-06-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,964.0,540.0,0.9863,0.0137
-W1829742192,Cyclic spectral features based modulation recognition,10.1109/icct.1996.545000,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,964.0,540.0,0.9823,0.0177
-W2121083487,Adaptive signal processing,10.1109/ultsym.1997.663101,2002-11-22,2002,Tfirst,2002,2002.0,2002.0,0.0,964.0,,0.9996,0.0003999999999999
-W2136596975,Modulation classification using a neutral tree network,10.1109/milcom.1993.408735,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,964.0,540.0,0.9605,0.0394999999999999
-W2161439392,Automatic modulation recognition with a hierarchical neural network,10.1109/milcom.1994.473878,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,964.0,540.0,0.9864,0.0135999999999999
-W2171790926,Signal classification based on frequency analysis using multilayer neural network with limited data and computation,10.1109/icnn.1995.488247,2002-11-19,2002,Tfirst,2002,2002.0,2002.0,0.0,964.0,,0.9995,0.0004999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1991188119,&lt;title&gt;Performance comparison of neural network and statistical discriminant processing techniques for automatic modulation recognition&lt;/title&gt;,10.1117/12.44971,1991-08-01,1991,TOAfirst,1991,2003.0,2003.0,12.0,585.0,585.0
+W2075619847,Rapid DTMF signal classification via parallel cascade identification,10.1049/el:19961260,1996-01-01,1996,TOAfirst,1996,2003.0,2003.0,7.0,585.0,585.0
+W2151238308,A fuzzy logic method for modulation classification in nonideal environments,10.1109/91.771088,1999-06-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,585.0,585.0
+W1608134889,Classification of correlation signatures of spread spectrum signals using neural networks,10.1109/naecon.1991.165794,2002-12-09,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W1829742192,Cyclic spectral features based modulation recognition,10.1109/icct.1996.545000,2002-12-24,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W2135410610,Multi-h modulation indexes selection using the PBIL algorithm,10.1109/afrcon.1996.563055,2002-12-23,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W2136596975,Modulation classification using a neutral tree network,10.1109/milcom.1993.408735,2002-12-30,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W2161439392,Automatic modulation recognition with a hierarchical neural network,10.1109/milcom.1994.473878,2002-12-17,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W2171790926,Signal classification based on frequency analysis using multilayer neural network with limited data and computation,10.1109/icnn.1995.488247,2002-11-19,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W4394981607,Recognition of narrowband rausing autoregressive models and pattern comparison approach,10.26636/jtit.2002.1.108,2002-03-30,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W1492190327,Seeking pattern recognition principles for intelligent detection of FSK signals,10.1109/icpr.1992.201878,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,585.0
+W1529421824,Adaptive generation of decision functions for classification of digitally modulated signals,10.1109/naecon.1988.195131,2003-01-06,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,585.0
+W2155102639,Signal understanding: an artificial intelligence approach to modulation classification,10.1109/tai.1989.65325,2003-01-07,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,585.0

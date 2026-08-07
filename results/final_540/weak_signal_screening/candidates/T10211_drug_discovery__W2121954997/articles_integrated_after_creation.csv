@@ -1,66 +1,65 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2167564554,Water: How to evaluate its contribution in protein–ligand interactions,10.1002/qua.20812,2005-09-26,2005,Tlate,2005,2004.0,2005.0,0.0,295.0,887.0,0.9993,0.0007
-W2037392720,Mapping the Energetics of Water–Protein and Water–Ligand Interactions with the “Natural” HINT Forcefield: Predictive Tools for Characterizing the Roles of Water in Biomolecules,10.1016/j.jmb.2006.01.053,2006-04-01,2006,Tlate,2006,2004.0,2006.0,0.0,295.0,887.0,0.9959,0.0040999999999999
-W2065009334,Classification of Water Molecules in Protein Binding Sites,10.1021/ja066980q,2007-02-09,2007,Tlate,2007,2004.0,2007.0,0.0,295.0,887.0,0.9997,0.0002999999999999
-W1971652848,Role of the Active-Site Solvent in the Thermodynamics of Factor Xa Ligand Binding,10.1021/ja0771033,2008-02-12,2008,Tlate,2008,2004.0,2008.0,0.0,295.0,887.0,0.9986,0.0013999999999999
-W2077556050,Robust Classification of “Relevant” Water Molecules in Putative Protein Binding Sites,10.1021/jm701023h,2008-01-31,2008,Tlate,2008,2004.0,2008.0,0.0,295.0,887.0,0.9986,0.0013999999999999
-W1998948060,Energetics of Displacing Water Molecules from Protein Binding Sites: Consequences for Ligand Optimization,10.1021/ja906058w,2009-09-24,2009,Tlate,2009,2004.0,2009.0,0.0,295.0,887.0,0.9982,0.0018
-W2080961736,Role of Water in Molecular Docking Simulations of Cytochrome P450 2D6,10.1021/ci900293e,2009-11-09,2009,Tlate,2009,2004.0,2009.0,0.0,295.0,887.0,0.9993,0.0007
-W2019436548,Accounting for water molecules in drug design,10.1517/17460441.2011.534452,2010-11-23,2010,Tlate,2010,2004.0,2010.0,0.0,295.0,887.0,0.9989,0.0010999999999999
-W2047234135,Quantifying Water-Mediated Protein-Ligand Interactions in a Glutamate Receptor,10.1016/j.bpj.2009.12.1315,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,295.0,887.0,0.9955,0.0044999999999999
-W2101993641,Systematic placement of structural water molecules for improved scoring of protein-ligand interactions,10.1093/protein/gzr036,2011-07-19,2011,Tlate,2011,2004.0,2011.0,0.0,295.0,887.0,0.9999,9.9999999999989e-05
-W2430133110,Accounting for Solvent in Structure-Based Drug Design,10.1007/978-1-61779-520-6_11,2011-12-07,2011,Tlate,2011,2004.0,2011.0,0.0,295.0,887.0,0.9978,0.0021999999999999
-W1978809115,Rapid and Accurate Prediction and Scoring of Water Molecules in Protein Binding Sites,10.1371/journal.pone.0032036,2012-03-01,2012,Tlate,2012,2004.0,2012.0,0.0,295.0,887.0,0.9999,9.9999999999989e-05
-W2086308487,Free enthalpies of replacing water molecules in protein binding pockets,10.1007/s10822-012-9620-8,2012-12-01,2012,Tlate,2012,2004.0,2012.0,0.0,295.0,887.0,0.9933,0.0067
-W2005204865,Combining Solvent Thermodynamic Profiles with Functionality Maps of the Hsp90 Binding Site to Predict the Displacement of Water Molecules,10.1021/ci4003409,2013-10-15,2013,Tlate,2013,2004.0,2013.0,0.0,295.0,887.0,0.9985,0.0014999999999999
-W2008870093,Approaches to efficiently estimate solvation and explicit water energetics in ligand binding: the use of WaterMap,10.1517/17460441.2013.749853,2013-01-04,2013,Tlate,2013,2004.0,2013.0,0.0,295.0,887.0,0.9959,0.0040999999999999
-W2023095911,"Hydration Properties of Ligands and Drugs in Protein Binding Sites: Tightly-Bound, Bridging Water Molecules and Their Effects and Consequences on Molecular Design Strategies",10.1021/ci3005786,2013-05-23,2013,Tlate,2013,2004.0,2013.0,0.0,295.0,887.0,0.9998,0.0001999999999999
-W2103394918,Contributions of water transfer energy to protein‐ligand association and dissociation barriers: Watermap analysis of a series of p38α MAP kinase inhibitors,10.1002/prot.24276,2013-07-02,2013,Tlate,2013,2004.0,2013.0,0.0,295.0,887.0,0.9995,0.0004999999999999
-W2005207504,Using crystallographic water properties for the analysis and prediction of lectin-carbohydrate complex structures,10.1093/glycob/cwu102,2014-09-28,2014,Tlate,2014,2004.0,2014.0,0.0,295.0,887.0,0.9933,0.0067
-W2015647581,Strategies to Calculate Water Binding Free Energies in Protein–Ligand Complexes,10.1021/ci400674k,2014-06-06,2014,Tlate,2014,2004.0,2014.0,0.0,295.0,887.0,0.9999,9.9999999999989e-05
-W2064491099,Effect of explicit water molecules on ligand-binding affinities calculated with the MM/GBSA approach,10.1007/s00894-014-2273-x,2014-05-29,2014,Tlate,2014,2004.0,2014.0,0.0,295.0,887.0,0.9984,0.0016
-W2085405156,Including Explicit Water Molecules as Part of the Protein Structure in MM/PBSA Calculations,10.1021/ci4001794,2014-01-16,2014,Tlate,2014,2004.0,2014.0,0.0,295.0,887.0,0.9971,0.0029
-W2107454442,Combining Water Percolation Analysis and Molecular Dynamics Simulations for Protein-Protein Binding Interface Prediction,10.1016/j.bpj.2013.11.2689,2014-01-01,2014,Tlate,2014,2004.0,2014.0,0.0,295.0,887.0,0.9914,0.0086
-W1793098745,The Molecules of Life,10.1007/978-1-4471-6702-0_11,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,295.0,887.0,0.9726,0.0273999999999999
-W1981101212,Role of Water in Ligand Binding to Maltose-Binding Protein: Insight from a New Docking Protocol Based on the 3D-RISM-KH Molecular Theory of Solvation,10.1021/ci500520q,2015-01-26,2015,Tlate,2015,2004.0,2015.0,0.0,295.0,887.0,0.9992,0.0008
-W2175361183,How Important is to Account for Water When Modeling Biomolecular Complexes,10.12691/ajmo-3-3-2,2015-10-31,2015,Tlate,2015,2004.0,2015.0,0.0,295.0,887.0,0.9989,0.0010999999999999
-W2399386526,Evaluating Free Energies of Binding and Conservation of Crystallographic Waters Using SZMAP,10.1021/ci500746d,2015-08-03,2015,Tlate,2015,2004.0,2015.0,0.0,295.0,887.0,0.9974,0.0026
-W2463108414,Solvation Methods for Protein–Ligand Docking,10.1007/978-1-4939-2486-8_1,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,295.0,887.0,0.9971,0.0029
-W2226515811,Exploration of Interfacial Hydration Networks of Target–Ligand Complexes,10.1021/acs.jcim.5b00638,2016-01-08,2016,Tlate,2016,2004.0,2016.0,0.0,295.0,887.0,0.9985,0.0014999999999999
-W2473001210,Exploring the role of water in molecular recognition: predicting protein ligandability using a combinatorial search of surface hydration sites,10.1088/0953-8984/28/34/344007,2016-07-01,2016,Tlate,2016,2004.0,2016.0,0.0,295.0,887.0,0.9997,0.0002999999999999
-W2608872311,A Perspective on Water Site Prediction Methods for Structure Based Drug Design,10.2174/1568026617666170427095035,2017-08-08,2017,Tlate,2017,2004.0,2017.0,0.0,295.0,887.0,0.9777,0.0222999999999999
-W2609454166,Calculating Water Thermodynamics in the Binding Site of Proteins – Applications of WaterMap to Drug Discovery,10.2174/1568026617666170414141452,2017-08-08,2017,Tlate,2017,2004.0,2017.0,0.0,295.0,887.0,0.9951,0.0049
-W2611735159,The Roles of Water in the Protein Matrix: A Largely Untapped Resource for Drug Discovery,10.1021/acs.jmedchem.7b00057,2017-05-05,2017,Tlate,2017,2004.0,2017.0,0.0,295.0,887.0,0.9976,0.0023999999999999
-W2625406232,"Statistical Analysis, Investigation, and Prediction of the Water Positions in the Binding Sites of Proteins",10.1021/acs.jcim.6b00620,2017-06-27,2017,Tlate,2017,2004.0,2017.0,0.0,295.0,887.0,0.9999,9.9999999999989e-05
-W2765659745,Filling Blank Spots on the Map: Identification of Ligand Binding Modes and Interacting Water Molecules for Brd4-BD1 by WaterLOGSY Titrations,10.1021/acs.jmedchem.7b01497,2017-10-30,2017,Tlate,2017,2004.0,2017.0,0.0,295.0,887.0,0.9928,0.0071999999999999
-W2770483985,AquaMMapS: An Alternative Tool to Monitor the Role of Water Molecules During Protein–Ligand Association,10.1002/cmdc.201700564,2018-01-25,2018,Tlate,2018,2004.0,2018.0,0.0,295.0,887.0,0.9992,0.0008
-W2777363962,Predicting Displaceable Water Sites Using Mixed-Solvent Molecular Dynamics,10.1021/acs.jcim.7b00268,2018-01-16,2018,Tlate,2018,2004.0,2018.0,0.0,295.0,887.0,0.9972,0.0028
-W2784075059,Prediction of Ordered Water Molecules in Protein Binding Sites from Molecular Dynamics Simulations: The Impact of Ligand Binding on Hydration Networks,10.1021/acs.jcim.7b00520,2018-01-08,2018,Tlate,2018,2004.0,2018.0,0.0,295.0,887.0,0.9986,0.0013999999999999
-W2883886126,Placement of Water Molecules in Protein Structures: From Large-Scale Evaluations to Single-Case Examples,10.1021/acs.jcim.8b00271,2018-07-23,2018,Tlate,2018,2004.0,2018.0,0.0,295.0,887.0,0.9994,0.0006
-W2889351965,Effective lead optimization targeting the displacement of bridging receptor–ligand water molecules,10.1039/c8cp04118k,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,295.0,887.0,0.9991,0.0009
-W2952251587,The Inclusion of Water Molecules in Residue Interaction Networks Identifies Additional Central Residues,10.3389/fmolb.2018.00088,2018-10-11,2018,Tlate,2018,2004.0,2018.0,0.0,295.0,887.0,0.9996,0.0003999999999999
-W2899991546,Exploring the Role of Water Molecules in the Ligand Binding Domain of PDE4B and PDE4D: Virtual Screening Based Molecular Docking of Some Active Scaffolds,10.2174/1573409914666181105153543,2019-07-01,2019,Tlate,2019,2004.0,2019.0,0.0,295.0,887.0,0.9972,0.0028
-W3005369651,Semi-explicit Solvation Improves Ligand Binding Site Design in an Allosteric Protein,10.1016/j.bpj.2019.11.2074,2020-02-01,2020,Tlate,2020,2004.0,2020.0,0.0,295.0,887.0,0.9642,0.0358
-W3019168630,Chloride ions as integral parts of hydrogen bonded networks in aqueous salt solutions: the appearance of solvent separated anion pairs,10.1039/d0cp01806f,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,295.0,887.0,0.9986,0.0013999999999999
-W3096617040,GridSolvate: A Web Server for the Prediction of Biomolecular Hydration Properties,10.1021/acs.jcim.0c00779,2020-10-29,2020,Tlate,2020,2004.0,2020.0,0.0,295.0,887.0,0.9983,0.0017
-W3106457125,Accounting for the Central Role of Interfacial Water in Protein–Ligand Binding Free Energy Calculations,10.1021/acs.jctc.0c00785,2020-11-18,2020,Tlate,2020,2004.0,2020.0,0.0,295.0,887.0,0.997,0.003
-W3112214364,Tuning Local Hydration Enables a Deeper Understanding of Protein–Ligand Binding: The PP1-Src Kinase Case,10.1021/acs.jpclett.0c03075,2020-12-10,2020,Tlate,2020,2004.0,2020.0,0.0,295.0,887.0,0.9989,0.0010999999999999
-W3135049617,Analysis of the hydrogen bond network for binding sites identification,10.3390/ecmc2020-07452,2020-11-06,2020,Tlate,2020,2004.0,2020.0,0.0,295.0,887.0,0.9994,0.0006
-W3087002443,The role of water in ligand binding,10.1016/j.sbi.2020.08.002,2021-04-01,2021,Tlate,2021,2004.0,2021.0,0.0,295.0,887.0,0.9996,0.0003999999999999
-W3121804740,Water mapping: Analysis of binding site spaces to enhance binding,10.1016/b978-0-12-820546-4.00008-8,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,295.0,887.0,0.9974,0.0026
-W3144124796,Mapping Water Thermodynamics on Drug Candidates via Molecular Building Blocks: a Strategy to Improve Ligand Design and Rationalize SAR,10.1021/acs.jmedchem.0c02115,2021-04-02,2021,Tlate,2021,2004.0,2021.0,0.0,295.0,887.0,0.9992,0.0008
-W3184473385,Determination of Ligand Binding Modes in Hydrated Viral Ion Channels to Foster Drug Design and Repositioning,10.1021/acs.jcim.1c00488,2021-07-27,2021,Tlate,2021,2004.0,2021.0,0.0,295.0,887.0,0.9986,0.0013999999999999
-W3196835307,Ligand binding: evaluating the contribution of the water molecules network using the Fragment Molecular Orbital method,10.1007/s10822-021-00416-3,2021-08-30,2021,Tlate,2021,2004.0,2021.0,0.0,295.0,887.0,0.9994,0.0006
-W4211166631,Enhancing Sampling of Water Rehydration on Ligand Binding: A Comparison of Techniques,10.1021/acs.jctc.1c00590,2022-02-11,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9872,0.0128
-W4220895494,Prediction of Water Distributions and Displacement at Protein–Ligand Interfaces,10.1021/acs.jcim.1c01266,2022-03-09,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9991,0.0009
-W4281775631,Water Networks Repopulate Protein–Ligand Interfaces with Temperature,10.1002/anie.202112919,2022-06-21,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9982,0.0018
-W4281779928,Water Networks Repopulate Protein–Ligand Interfaces with Temperature,10.1002/ange.202112919,2022-06-20,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9983,0.0017
-W4288053839,The Role of Water Network Chemistry in Proteins: A Structural Bioinformatics Perspective in Drug Discovery and Development,10.2174/1568026622666220726114407,2022-08-01,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9995,0.0004999999999999
-W4295079762,Systematic Improvement of the Performance of Machine Learning Scoring Functions by Incorporating Features of Protein-Bound Water Molecules,10.1021/acs.jcim.2c00916,2022-09-09,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,1.0,0.0
-W4300817063,Predicting Conserved Water Molecules in Binding Sites of Proteins Using Machine Learning Methods and Combining Features,10.1155/2022/5104464,2022-10-03,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9996,0.0003999999999999
-W4308737859,Conserved Water Networks Identification for Drug Design Using Density Clustering Approaches on Positional and Orientational Data,10.1021/acs.jcim.2c00801,2022-11-09,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9938,0.0061999999999999
-W4310784129,Water Networks in Complexes between Proteins and FDA-Approved Drugs,10.1021/acs.jcim.2c01225,2022-12-05,2022,Tlate,2022,2004.0,2022.0,0.0,295.0,887.0,0.9997,0.0002999999999999
-W4366816447,WaterKit: Thermodynamic Profiling of Protein Hydration Sites,10.1021/acs.jctc.2c01087,2023-04-24,2023,Tlate,2023,2004.0,2023.0,0.0,295.0,887.0,0.9991,0.0009
-W4383896266,HydraMap v.2: Prediction of Hydration Sites and Desolvation Energy with Refined Statistical Potentials,10.1021/acs.jcim.3c00408,2023-07-11,2023,Tlate,2023,2004.0,2023.0,0.0,295.0,887.0,0.9998,0.0001999999999999
-W4385225925,The Advances and Limitations of the Determination and Applications of Water Structure in Molecular Engineering,10.3390/ijms241411784,2023-07-22,2023,Tlate,2023,2004.0,2023.0,0.0,295.0,887.0,0.9978,0.0021999999999999
-W4401550381,Enthalpic Classification of Water Molecules in Target–Ligand Binding,10.1021/acs.jcim.4c00794,2024-08-12,2024,Tlate,2024,2019.0,2024.0,0.0,887.0,887.0,0.9994,0.0006
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2167564554,Water: How to evaluate its contribution in protein–ligand interactions,10.1002/qua.20812,2005-09-26,2005,Tlate,2005,2004.0,2005.0,0.0,281.0,930.0
+W2037392720,Mapping the Energetics of Water–Protein and Water–Ligand Interactions with the “Natural” HINT Forcefield: Predictive Tools for Characterizing the Roles of Water in Biomolecules,10.1016/j.jmb.2006.01.053,2006-04-01,2006,Tlate,2006,2004.0,2006.0,0.0,281.0,930.0
+W2023726487,Computational Approaches to Investigate How Biological Macromolecules Can Be Protected in Extreme Conditions,10.1111/j.1750-3841.2006.00242.x,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,281.0,930.0
+W2065009334,Classification of Water Molecules in Protein Binding Sites,10.1021/ja066980q,2007-02-09,2007,Tlate,2007,2004.0,2007.0,0.0,281.0,930.0
+W1971652848,Role of the Active-Site Solvent in the Thermodynamics of Factor Xa Ligand Binding,10.1021/ja0771033,2008-02-12,2008,Tlate,2008,2004.0,2008.0,0.0,281.0,930.0
+W2077556050,Robust Classification of “Relevant” Water Molecules in Putative Protein Binding Sites,10.1021/jm701023h,2008-01-31,2008,Tlate,2008,2004.0,2008.0,0.0,281.0,930.0
+W1998948060,Energetics of Displacing Water Molecules from Protein Binding Sites: Consequences for Ligand Optimization,10.1021/ja906058w,2009-09-24,2009,Tlate,2009,2004.0,2009.0,0.0,281.0,930.0
+W2080961736,Role of Water in Molecular Docking Simulations of Cytochrome P450 2D6,10.1021/ci900293e,2009-11-09,2009,Tlate,2009,2004.0,2009.0,0.0,281.0,930.0
+W2019436548,Accounting for water molecules in drug design,10.1517/17460441.2011.534452,2010-11-23,2010,Tlate,2010,2004.0,2010.0,0.0,281.0,930.0
+W2047234135,Quantifying Water-Mediated Protein-Ligand Interactions in a Glutamate Receptor,10.1016/j.bpj.2009.12.1315,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,281.0,930.0
+W2101993641,Systematic placement of structural water molecules for improved scoring of protein-ligand interactions,10.1093/protein/gzr036,2011-07-19,2011,Tlate,2011,2004.0,2011.0,0.0,281.0,930.0
+W2430133110,Accounting for Solvent in Structure-Based Drug Design,10.1007/978-1-61779-520-6_11,2011-12-07,2011,Tlate,2011,2004.0,2011.0,0.0,281.0,930.0
+W1978809115,Rapid and Accurate Prediction and Scoring of Water Molecules in Protein Binding Sites,10.1371/journal.pone.0032036,2012-03-01,2012,Tlate,2012,2004.0,2012.0,0.0,281.0,930.0
+W2086308487,Free enthalpies of replacing water molecules in protein binding pockets,10.1007/s10822-012-9620-8,2012-12-01,2012,Tlate,2012,2004.0,2012.0,0.0,281.0,930.0
+W2005204865,Combining Solvent Thermodynamic Profiles with Functionality Maps of the Hsp90 Binding Site to Predict the Displacement of Water Molecules,10.1021/ci4003409,2013-10-15,2013,Tlate,2013,2004.0,2013.0,0.0,281.0,930.0
+W2008870093,Approaches to efficiently estimate solvation and explicit water energetics in ligand binding: the use of WaterMap,10.1517/17460441.2013.749853,2013-01-04,2013,Tlate,2013,2004.0,2013.0,0.0,281.0,930.0
+W2023095911,"Hydration Properties of Ligands and Drugs in Protein Binding Sites: Tightly-Bound, Bridging Water Molecules and Their Effects and Consequences on Molecular Design Strategies",10.1021/ci3005786,2013-05-23,2013,Tlate,2013,2004.0,2013.0,0.0,281.0,930.0
+W2103394918,Contributions of water transfer energy to protein‐ligand association and dissociation barriers: Watermap analysis of a series of p38α MAP kinase inhibitors,10.1002/prot.24276,2013-07-02,2013,Tlate,2013,2004.0,2013.0,0.0,281.0,930.0
+W2015647581,Strategies to Calculate Water Binding Free Energies in Protein–Ligand Complexes,10.1021/ci400674k,2014-06-06,2014,Tlate,2014,2004.0,2014.0,0.0,281.0,930.0
+W2064491099,Effect of explicit water molecules on ligand-binding affinities calculated with the MM/GBSA approach,10.1007/s00894-014-2273-x,2014-05-29,2014,Tlate,2014,2004.0,2014.0,0.0,281.0,930.0
+W2085405156,Including Explicit Water Molecules as Part of the Protein Structure in MM/PBSA Calculations,10.1021/ci4001794,2014-01-16,2014,Tlate,2014,2004.0,2014.0,0.0,281.0,930.0
+W2107454442,Combining Water Percolation Analysis and Molecular Dynamics Simulations for Protein-Protein Binding Interface Prediction,10.1016/j.bpj.2013.11.2689,2014-01-01,2014,Tlate,2014,2004.0,2014.0,0.0,281.0,930.0
+W1793098745,The Molecules of Life,10.1007/978-1-4471-6702-0_11,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,281.0,930.0
+W2175361183,How Important is to Account for Water When Modeling Biomolecular Complexes,10.12691/ajmo-3-3-2,2015-10-31,2015,Tlate,2015,2004.0,2015.0,0.0,281.0,930.0
+W2399386526,Evaluating Free Energies of Binding and Conservation of Crystallographic Waters Using SZMAP,10.1021/ci500746d,2015-08-03,2015,Tlate,2015,2004.0,2015.0,0.0,281.0,930.0
+W2463108414,Solvation Methods for Protein–Ligand Docking,10.1007/978-1-4939-2486-8_1,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,281.0,930.0
+W2226515811,Exploration of Interfacial Hydration Networks of Target–Ligand Complexes,10.1021/acs.jcim.5b00638,2016-01-08,2016,Tlate,2016,2004.0,2016.0,0.0,281.0,930.0
+W2473001210,Exploring the role of water in molecular recognition: predicting protein ligandability using a combinatorial search of surface hydration sites,10.1088/0953-8984/28/34/344007,2016-07-01,2016,Tlate,2016,2004.0,2016.0,0.0,281.0,930.0
+W2549694484,AutoDock-GIST: Incorporating Thermodynamics of Active-Site Water into Scoring Function for Accurate Protein-Ligand Docking,10.3390/molecules21111604,2016-11-23,2016,Tlate,2016,2004.0,2016.0,0.0,281.0,930.0
+W2608872311,A Perspective on Water Site Prediction Methods for Structure Based Drug Design,10.2174/1568026617666170427095035,2017-08-08,2017,Tlate,2017,2004.0,2017.0,0.0,281.0,930.0
+W2609454166,Calculating Water Thermodynamics in the Binding Site of Proteins – Applications of WaterMap to Drug Discovery,10.2174/1568026617666170414141452,2017-08-08,2017,Tlate,2017,2004.0,2017.0,0.0,281.0,930.0
+W2625406232,"Statistical Analysis, Investigation, and Prediction of the Water Positions in the Binding Sites of Proteins",10.1021/acs.jcim.6b00620,2017-06-27,2017,Tlate,2017,2004.0,2017.0,0.0,281.0,930.0
+W2765659745,Filling Blank Spots on the Map: Identification of Ligand Binding Modes and Interacting Water Molecules for Brd4-BD1 by WaterLOGSY Titrations,10.1021/acs.jmedchem.7b01497,2017-10-30,2017,Tlate,2017,2004.0,2017.0,0.0,281.0,930.0
+W2770483985,AquaMMapS: An Alternative Tool to Monitor the Role of Water Molecules During Protein–Ligand Association,10.1002/cmdc.201700564,2018-01-25,2018,Tlate,2018,2004.0,2018.0,0.0,281.0,930.0
+W2777363962,Predicting Displaceable Water Sites Using Mixed-Solvent Molecular Dynamics,10.1021/acs.jcim.7b00268,2018-01-16,2018,Tlate,2018,2004.0,2018.0,0.0,281.0,930.0
+W2784075059,Prediction of Ordered Water Molecules in Protein Binding Sites from Molecular Dynamics Simulations: The Impact of Ligand Binding on Hydration Networks,10.1021/acs.jcim.7b00520,2018-01-08,2018,Tlate,2018,2004.0,2018.0,0.0,281.0,930.0
+W2883886126,Placement of Water Molecules in Protein Structures: From Large-Scale Evaluations to Single-Case Examples,10.1021/acs.jcim.8b00271,2018-07-23,2018,Tlate,2018,2004.0,2018.0,0.0,281.0,930.0
+W2889351965,Effective lead optimization targeting the displacement of bridging receptor–ligand water molecules,10.1039/c8cp04118k,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,281.0,930.0
+W2952251587,The Inclusion of Water Molecules in Residue Interaction Networks Identifies Additional Central Residues,10.3389/fmolb.2018.00088,2018-10-11,2018,Tlate,2018,2004.0,2018.0,0.0,281.0,930.0
+W2899991546,Exploring the Role of Water Molecules in the Ligand Binding Domain of PDE4B and PDE4D: Virtual Screening Based Molecular Docking of Some Active Scaffolds,10.2174/1573409914666181105153543,2019-07-01,2019,Tlate,2019,2004.0,2019.0,0.0,281.0,930.0
+W2996021258,Utilizing Grand Canonical Monte Carlo Methods in Drug Discovery,10.1021/acsmedchemlett.9b00499,2019-12-11,2019,Tlate,2019,2004.0,2019.0,0.0,281.0,930.0
+W2999401388,The oxygen-oxygen distance of water in crystallographic data sets,10.1016/j.dib.2019.105076,2020-02-01,2020,Tlate,2020,2004.0,2020.0,0.0,281.0,930.0
+W3005369651,Semi-explicit Solvation Improves Ligand Binding Site Design in an Allosteric Protein,10.1016/j.bpj.2019.11.2074,2020-02-01,2020,Tlate,2020,2004.0,2020.0,0.0,281.0,930.0
+W3096617040,GridSolvate: A Web Server for the Prediction of Biomolecular Hydration Properties,10.1021/acs.jcim.0c00779,2020-10-29,2020,Tlate,2020,2004.0,2020.0,0.0,281.0,930.0
+W3112214364,Tuning Local Hydration Enables a Deeper Understanding of Protein–Ligand Binding: The PP1-Src Kinase Case,10.1021/acs.jpclett.0c03075,2020-12-10,2020,Tlate,2020,2004.0,2020.0,0.0,281.0,930.0
+W3135049617,Analysis of the hydrogen bond network for binding sites identification,10.3390/ecmc2020-07452,2020-11-06,2020,Tlate,2020,2004.0,2020.0,0.0,281.0,930.0
+W3087002443,The role of water in ligand binding,10.1016/j.sbi.2020.08.002,2021-04-01,2021,Tlate,2021,2004.0,2021.0,0.0,281.0,930.0
+W3121804740,Water mapping: Analysis of binding site spaces to enhance binding,10.1016/b978-0-12-820546-4.00008-8,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,281.0,930.0
+W3130251274,Capturing Water Networks during Ligand Binding with the Site-Identification by Ligand Competitive Saturation-Monte Carlo Approach,10.1016/j.bpj.2020.11.1700,2021-02-01,2021,Tlate,2021,2004.0,2021.0,0.0,281.0,930.0
+W3144124796,Mapping Water Thermodynamics on Drug Candidates via Molecular Building Blocks: a Strategy to Improve Ligand Design and Rationalize SAR,10.1021/acs.jmedchem.0c02115,2021-04-02,2021,Tlate,2021,2004.0,2021.0,0.0,281.0,930.0
+W3184473385,Determination of Ligand Binding Modes in Hydrated Viral Ion Channels to Foster Drug Design and Repositioning,10.1021/acs.jcim.1c00488,2021-07-27,2021,Tlate,2021,2004.0,2021.0,0.0,281.0,930.0
+W3196835307,Ligand binding: evaluating the contribution of the water molecules network using the Fragment Molecular Orbital method,10.1007/s10822-021-00416-3,2021-08-30,2021,Tlate,2021,2004.0,2021.0,0.0,281.0,930.0
+W4211166631,Enhancing Sampling of Water Rehydration on Ligand Binding: A Comparison of Techniques,10.1021/acs.jctc.1c00590,2022-02-11,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4220895494,Prediction of Water Distributions and Displacement at Protein–Ligand Interfaces,10.1021/acs.jcim.1c01266,2022-03-09,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4281775631,Water Networks Repopulate Protein–Ligand Interfaces with Temperature,10.1002/anie.202112919,2022-06-21,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4281779928,Water Networks Repopulate Protein–Ligand Interfaces with Temperature,10.1002/ange.202112919,2022-06-20,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4288053839,The Role of Water Network Chemistry in Proteins: A Structural Bioinformatics Perspective in Drug Discovery and Development,10.2174/1568026622666220726114407,2022-08-01,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4295079762,Systematic Improvement of the Performance of Machine Learning Scoring Functions by Incorporating Features of Protein-Bound Water Molecules,10.1021/acs.jcim.2c00916,2022-09-09,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4308737859,Conserved Water Networks Identification for Drug Design Using Density Clustering Approaches on Positional and Orientational Data,10.1021/acs.jcim.2c00801,2022-11-09,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4310784129,Water Networks in Complexes between Proteins and FDA-Approved Drugs,10.1021/acs.jcim.2c01225,2022-12-05,2022,Tlate,2022,2004.0,2022.0,0.0,281.0,930.0
+W4366816447,WaterKit: Thermodynamic Profiling of Protein Hydration Sites,10.1021/acs.jctc.2c01087,2023-04-24,2023,Tlate,2023,2004.0,2023.0,0.0,281.0,930.0
+W4383896266,HydraMap v.2: Prediction of Hydration Sites and Desolvation Energy with Refined Statistical Potentials,10.1021/acs.jcim.3c00408,2023-07-11,2023,Tlate,2023,2004.0,2023.0,0.0,281.0,930.0
+W4385225925,The Advances and Limitations of the Determination and Applications of Water Structure in Molecular Engineering,10.3390/ijms241411784,2023-07-22,2023,Tlate,2023,2004.0,2023.0,0.0,281.0,930.0
+W4401550381,Enthalpic Classification of Water Molecules in Target–Ligand Binding,10.1021/acs.jcim.4c00794,2024-08-12,2024,Tlate,2024,2004.0,2024.0,0.0,281.0,930.0

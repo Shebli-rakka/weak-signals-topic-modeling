@@ -1,19 +1,21 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2080373372,Item Similarity Learning Methods for Collaborative Filtering Recommender Systems,10.1109/aina.2015.285,2015-03-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,120.0,,0.919,0.0809999999999999
-W2515144511,Convolutional Matrix Factorization for Document Context-Aware Recommendation,10.1145/2959100.2959165,2016-09-07,2016,TOAfirst,2016,2018.0,2018.0,2.0,120.0,,0.9833,0.0167
-W2654982261,Deep hybrid recommender systems via exploiting document context and statistics of items,10.1016/j.ins.2017.06.026,2017-11-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,120.0,,0.9638,0.0362
-W2740920897,Deep Matrix Factorization Models for Recommender Systems,10.24963/ijcai.2017/447,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,120.0,120.0,0.9809,0.0191
-W2767669124,A Neural Collaborative Filtering Model with Interaction-based Neighborhood,10.1145/3132847.3133083,2017-11-06,2017,TOAfirst,2017,2018.0,2018.0,1.0,120.0,,0.9842,0.0158
-W2769588344,Hybridization of PMF and LSTM for Recommendation of Intelligent Resource,10.1109/icgi.2017.17,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,120.0,,0.9854,0.0145999999999999
-W2771594808,Deep and Broad Learning on Content-Aware POI Recommendation,10.1109/cic.2017.00054,2017-10-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,120.0,,0.9797,0.0202999999999999
-W2782259251,Dual-regularized matrix factorization with deep neural networks for recommender systems,10.1016/j.knosys.2018.01.003,2018-04-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9822,0.0178
-W2804537577,TRSDL: Tag-Aware Recommender System Based on Deep Learning–Intelligent Computing Systems,10.3390/app8050799,2018-05-16,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9674,0.0325999999999999
-W2808482351,DELF: A Dual-Embedding based Deep Latent Factor Model for Recommendation,10.24963/ijcai.2018/462,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9917,0.0082999999999999
-W2808490894,CoupledCF: Learning Explicit and Implicit User-item Couplings in Recommendation for Deep Collaborative Filtering,10.24963/ijcai.2018/509,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9592,0.0407999999999999
-W2886412735,DeRec: A data-driven approach to accurate recommendation with deep learning and weighted loss function,10.1016/j.elerap.2018.08.001,2018-09-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9566,0.0433999999999999
-W2890264611,A Hybrid Neural Network Model with Non-linear Factorization Machines for Collaborative Recommendation,10.1007/978-3-030-01012-6_17,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9814,0.0185999999999999
-W2890508334,Deep Learning Modeling for Top-N Recommendation With Interests Exploring,10.1109/access.2018.2869924,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,,0.9595,0.0404999999999999
-W2892240940,Is Simple Better? Revisiting Non-Linear Matrix Factorization for Learning Incomplete Ratings,10.1109/icdmw.2018.00183,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9533,0.0466999999999999
-W2901109021,Deep Collaborative Filtering Combined with High-Level Feature Generation on Latent Factor Model,10.1007/978-3-030-04167-0_13,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9772,0.0228
-W2962712142,Outer Product-based Neural Collaborative Filtering,10.24963/ijcai.2018/308,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9816,0.0183999999999999
-W2964169350,NeuRec: On Nonlinear Transformation for Personalized Ranking,10.24963/ijcai.2018/510,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,120.0,120.0,0.9321,0.0678999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2295739661,Factorization Machines,10.1109/icdm.2010.127,2010-12-01,2010,TOAfirst,2010,2018.0,2018.0,8.0,122.0,122.0
+W2080373372,Item Similarity Learning Methods for Collaborative Filtering Recommender Systems,10.1109/aina.2015.285,2015-03-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,122.0,
+W2515144511,Convolutional Matrix Factorization for Document Context-Aware Recommendation,10.1145/2959100.2959165,2016-09-07,2016,TOAfirst,2016,2018.0,2018.0,2.0,122.0,
+W2654982261,Deep hybrid recommender systems via exploiting document context and statistics of items,10.1016/j.ins.2017.06.026,2017-11-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,122.0,249.0
+W2740920897,Deep Matrix Factorization Models for Recommender Systems,10.24963/ijcai.2017/447,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,122.0,122.0
+W2767669124,A Neural Collaborative Filtering Model with Interaction-based Neighborhood,10.1145/3132847.3133083,2017-11-06,2017,TOAfirst,2017,2018.0,2018.0,1.0,122.0,
+W2769588344,Hybridization of PMF and LSTM for Recommendation of Intelligent Resource,10.1109/icgi.2017.17,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,122.0,
+W2771594808,Deep and Broad Learning on Content-Aware POI Recommendation,10.1109/cic.2017.00054,2017-10-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,122.0,122.0
+W2782259251,Dual-regularized matrix factorization with deep neural networks for recommender systems,10.1016/j.knosys.2018.01.003,2018-04-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2804537577,TRSDL: Tag-Aware Recommender System Based on Deep Learning–Intelligent Computing Systems,10.3390/app8050799,2018-05-16,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2808482351,DELF: A Dual-Embedding based Deep Latent Factor Model for Recommendation,10.24963/ijcai.2018/462,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2808490894,CoupledCF: Learning Explicit and Implicit User-item Couplings in Recommendation for Deep Collaborative Filtering,10.24963/ijcai.2018/509,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2855803919,Deep Content-based Recommender Systems Exploiting Recurrent Neural Networks and Linked Open Data,10.1145/3213586.3225230,2018-07-02,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,
+W2886412735,DeRec: A data-driven approach to accurate recommendation with deep learning and weighted loss function,10.1016/j.elerap.2018.08.001,2018-09-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2890264611,A Hybrid Neural Network Model with Non-linear Factorization Machines for Collaborative Recommendation,10.1007/978-3-030-01012-6_17,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2890508334,Deep Learning Modeling for Top-N Recommendation With Interests Exploring,10.1109/access.2018.2869924,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2892240940,Is Simple Better? Revisiting Non-Linear Matrix Factorization for Learning Incomplete Ratings,10.1109/icdmw.2018.00183,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,
+W2901109021,Deep Collaborative Filtering Combined with High-Level Feature Generation on Latent Factor Model,10.1007/978-3-030-04167-0_13,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2962712142,Outer Product-based Neural Collaborative Filtering,10.24963/ijcai.2018/308,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0
+W2964169350,NeuRec: On Nonlinear Transformation for Personalized Ranking,10.24963/ijcai.2018/510,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,122.0,122.0

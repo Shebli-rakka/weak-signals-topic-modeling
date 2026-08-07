@@ -1,11 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4232670376,Counterpropagation networks,10.1364/ao.26.004979,1987-12-01,1987,TOAfirst,1987,2015.0,2015.0,28.0,845.0,,0.9986,0.0013999999999999
-W2134088379,Applications of counterpropagation networks,10.1016/0893-6080(88)90015-9,1988-01-01,1988,TOAfirst,1988,2015.0,2015.0,27.0,845.0,,0.9998,0.0001999999999999
-W1973191069,Counter propagation network: an interpretation,10.1109/ijcnn.1989.118352,1989-01-01,1989,TOAfirst,1989,2015.0,2015.0,26.0,845.0,,0.9405,0.0595
-W1915543267,Efficient gradient computation for continuous and discrete time-dependent neural networks,10.1109/ijcnn.1991.170737,1991-01-01,1991,TOAfirst,1991,2015.0,2015.0,24.0,845.0,,0.9999,9.9999999999989e-05
-W1965935740,Neural networks with counter-propagation learning strategy used for modelling,10.1016/0169-7439(95)80022-2,1995-02-01,1995,TOAfirst,1995,2015.0,2015.0,20.0,845.0,,0.9908,0.0091999999999999
-W2064716333,Counterpropagation neural network for modelling a continuous correlated process,10.1080/00207549508904788,1995-07-01,1995,TOAfirst,1995,2015.0,2015.0,20.0,845.0,,0.9954,0.0046
-W1922432925,A local linear modeling paradigm with a modified counterpropagation network,10.1109/ijcnn.2003.1223266,2004-02-03,2004,TOAfirst,2004,2015.0,2015.0,11.0,845.0,,0.9991,0.0009
-W2167008864,Counterpropagation with delays for financial prediction,10.1109/ijcnn.2004.1381098,2005-02-28,2005,TOAfirst,2005,2015.0,2015.0,10.0,845.0,,0.9996,0.0003999999999999
-W2066951579,A Novel Complex-Valued Counterpropagation Network,10.1109/cidm.2007.368856,2007-01-01,2007,TOAfirst,2007,2015.0,2015.0,8.0,845.0,,0.9999,9.9999999999989e-05
-W909055189,Counter propagation auto-associative neural network based data imputation,10.1016/j.ins.2015.07.016,2015-12-01,2015,Tfirst,2015,2015.0,2015.0,0.0,845.0,,0.9984,0.0016
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4232670376,Counterpropagation networks,10.1364/ao.26.004979,1987-12-01,1987,TOAfirst,1987,2000.0,2000.0,13.0,892.0,892.0
+W2134088379,Applications of counterpropagation networks,10.1016/0893-6080(88)90015-9,1988-01-01,1988,TOAfirst,1988,2000.0,2000.0,12.0,892.0,892.0
+W1973191069,Counter propagation network: an interpretation,10.1109/ijcnn.1989.118352,1989-01-01,1989,TOAfirst,1989,2000.0,2000.0,11.0,892.0,892.0
+W2108930303,Boundary region sensitive classification for the counter-propagation neural network,10.1109/ijcnn.2000.857819,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,892.0,892.0
+W2617342252,Classification of Faults in Uncertain Regions Using Counter-Propagation Neural Network,10.1016/s1474-6670(17)37390-1,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,892.0,892.0
+W2620217786,Improved Classification Algorithm for The Counter Propagation Network,10.1016/s1474-6670(17)36228-6,2000-09-01,2000,Tfirst,2000,2000.0,2000.0,0.0,892.0,892.0

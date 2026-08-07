@@ -1,22 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1991831316,Dynamic control of an artificial neural system: the property inheritance network,10.1364/ao.26.004961,1987-12-01,1987,TOAfirst,1987,1991.0,1991.0,4.0,104.0,1359.0,0.9915,0.0084999999999999
-W4250621041,ART 2: self-organization of stable category recognition codes for analog input patterns,10.1364/ao.26.004919,1987-12-01,1987,TOAfirst,1987,1991.0,1991.0,4.0,104.0,1359.0,0.9988,0.0011999999999999
-W2103026302,The resonance correlation network,10.1109/icnn.1988.23905,1988-01-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,104.0,1359.0,0.9998,0.0001999999999999
-W2106304233,The ART of adaptive pattern recognition by a self-organizing neural network,10.1109/2.33,1988-03-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,104.0,1359.0,0.9996,0.0003999999999999
-W1987193542,Search mechanisms for adaptive resonance theory (ART) architectures,10.1109/ijcnn.1989.118581,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,104.0,1359.0,0.9991,0.0009
-W177955396,Adaptive Resonance Structures in Hierarchical Receptive Field Pattern Recognition Machines,10.1016/b978-0-444-88400-8.50038-8,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,104.0,1359.0,0.9996,0.0003999999999999
-W1977867644,ART 3: Hierarchical search using chemical transmitters in self-organizing pattern recognition architectures,10.1016/0893-6080(90)90085-y,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,104.0,1359.0,0.9981,0.0019
-W2090935490,A comparative study of neural network models,10.1016/0895-7177(90)90195-s,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,104.0,1359.0,0.9999,9.9999999999989e-05
-W2096088428,Designing a layered network for context sensitive pattern classification,10.1016/0893-6080(90)90072-s,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,104.0,1359.0,0.9995,0.0004999999999999
-W2170831591,Convergence Properties of Learning in ART1,10.1162/neco.1990.2.4.502,1990-12-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,104.0,1359.0,0.9994,0.0006
-W1496193958,The analysis of the augmented ART1 neural network,10.1109/ijcnn.1991.170314,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9997,0.0002999999999999
-W1982895915,Properties of learning related to pattern diversity in ART1,10.1016/0893-6080(91)90055-a,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9999,9.9999999999989e-05
-W1991770581,ART 2-A: An adaptive resonance algorithm for rapid category learning and recognition,10.1016/0893-6080(91)90045-7,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9999,9.9999999999989e-05
-W2012611887,Fuzzy ART: Fast stable learning and categorization of analog patterns by an adaptive resonance system,10.1016/0893-6080(91)90056-b,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9997,0.0002999999999999
-W2015857587,ARTMAP: Supervised real-time learning and classification of nonstationary data by a self-organizing neural network,10.1016/0893-6080(91)90012-t,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9999,9.9999999999989e-05
-W2042397731,&lt;title&gt;Self-organizing leader clustering in a neural network using a fuzzy learning rule&lt;/title&gt;,10.1117/12.49788,1991-12-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9973,0.0027
-W2047165773,&lt;title&gt;Noise tolerance of adaptive resonance theory neural network for binary pattern recognition&lt;/title&gt;,10.1117/12.49787,1991-12-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9934,0.0066
-W2060992393,&lt;title&gt;Improved adaptive resonance theory&lt;/title&gt;,10.1117/12.25195,1991-02-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9522,0.0477999999999999
-W2062286700,Clustering characterization of adaptive resonance,10.1016/0893-6080(91)90044-6,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9994,0.0006
-W2097375456,Supervised adaptive resonance networks,10.1145/106965.126712,1991-05-29,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9993,0.0007
-W2132205946,Properties of learning in ART1,10.1109/ijcnn.1991.170329,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,104.0,1359.0,0.9998,0.0001999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1991831316,Dynamic control of an artificial neural system: the property inheritance network,10.1364/ao.26.004961,1987-12-01,1987,TOAfirst,1987,1990.0,1990.0,3.0,83.0,612.0
+W4250621041,ART 2: self-organization of stable category recognition codes for analog input patterns,10.1364/ao.26.004919,1987-12-01,1987,TOAfirst,1987,1990.0,1990.0,3.0,83.0,612.0
+W1969679257,Art 2: Self-Organization Of Stable Category Recognition Codes For Analog Input Patterns,10.1117/12.942747,1988-02-19,1988,TOAfirst,1988,1990.0,1990.0,2.0,83.0,612.0
+W2103026302,The resonance correlation network,10.1109/icnn.1988.23905,1988-01-01,1988,TOAfirst,1988,1990.0,1990.0,2.0,83.0,612.0
+W2106304233,The ART of adaptive pattern recognition by a self-organizing neural network,10.1109/2.33,1988-03-01,1988,TOAfirst,1988,1990.0,1990.0,2.0,83.0,612.0
+W1987193542,Search mechanisms for adaptive resonance theory (ART) architectures,10.1109/ijcnn.1989.118581,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,83.0,612.0
+W177955396,Adaptive Resonance Structures in Hierarchical Receptive Field Pattern Recognition Machines,10.1016/b978-0-444-88400-8.50038-8,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,83.0,612.0
+W1977867644,ART 3: Hierarchical search using chemical transmitters in self-organizing pattern recognition architectures,10.1016/0893-6080(90)90085-y,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,83.0,612.0
+W2090935490,A comparative study of neural network models,10.1016/0895-7177(90)90195-s,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,83.0,612.0
+W2096088428,Designing a layered network for context sensitive pattern classification,10.1016/0893-6080(90)90072-s,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,83.0,612.0
+W2170831591,Convergence Properties of Learning in ART1,10.1162/neco.1990.2.4.502,1990-12-01,1990,Tfirst,1990,1990.0,1990.0,0.0,83.0,612.0

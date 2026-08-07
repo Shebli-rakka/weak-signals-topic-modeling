@@ -1,159 +1,164 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2066915000,A constructive design method for two‐layer perceptrons and its applicatio to the design of modular neural networks,10.1111/j.1468-0394.1996.tb00118.x,1996-08-01,1996,Tlate,1996,1995.0,1996.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W1867065903,Task decomposition based on class relations: A modular neural network architecture for pattern classification,10.1007/bfb0032491,1997-01-01,1997,Tlate,1997,1995.0,1997.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W1974985590,"Modularity, Combining and Artificial Neural Nets",10.1080/095400997116702,1997-03-01,1997,Tlate,1997,1995.0,1997.0,0.0,230.0,712.0,0.9638,0.0362
-W2051668038,A self-generating modular neural network architecture for supervised learning,10.1016/s0925-2312(96)00057-4,1997-07-01,1997,Tlate,1997,1995.0,1997.0,0.0,230.0,712.0,0.9985,0.0014999999999999
-W2087402007,Colour image segmentation by modular neural network,10.1016/s0167-8655(97)00004-4,1997-02-01,1997,Tlate,1997,1995.0,1997.0,0.0,230.0,712.0,0.9922,0.0078
-W2093886880,CMNN: Cooperative Modular Neural Networks for pattern recognition,10.1016/s0167-8655(97)00108-6,1997-11-01,1997,Tlate,1997,1995.0,1997.0,0.0,230.0,712.0,0.9989,0.0010999999999999
-W398791692,Modifying Desired Outputs to Improve Pattern Recognition by Combining Subfeature-Input Neural Networks,10.1541/ieejeiss1987.117.6_805,1997-01-01,1997,Tlate,1997,1995.0,1997.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W2020960975,CMNN: Cooperative Modular Neural Networks,10.1016/s0925-2312(98)00013-7,1998-08-01,1998,Tlate,1998,1995.0,1998.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2053350517,Hybrid interior point training of modular neural networks,10.1016/s0893-6080(97)00119-6,1998-03-01,1998,Tlate,1998,1995.0,1998.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2518513194,Performance Verification Method on Modification Techniques of Desired Outputs for Back-Propagation Neural Networks,10.1541/ieejeiss1987.118.11_1617,1998-01-01,1998,Tlate,1998,1995.0,1998.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2160797610,AN ADAPTIVE MODULAR NEURAL NETWORK WITH APPLICATION TO UNCONSTRAINED CHARACTER RECOGNITION,10.1142/s0218001494000590,1994-10-01,1994,TOAlate,1994,1995.0,1999.0,5.0,230.0,712.0,0.9993,0.0007
-W1984230434,"Fuzzy models, modular networks, and hybrid learning",10.1016/0165-0114(95)00151-4,1996-04-01,1996,TODlate,1996,1995.0,1999.0,3.0,230.0,712.0,0.9995,0.0004999999999999
-W1996035835,&lt;title&gt;GAMLS: a generalized framework for associative modular learning systems&lt;/title&gt;,10.1117/12.342865,1999-03-22,1999,Tlate,1999,1995.0,1999.0,0.0,230.0,712.0,0.9919,0.0080999999999999
-W2045257906,MODULAR NEURAL NETWORKS: A SURVEY,10.1142/s0129065799000125,1999-04-01,1999,Tlate,1999,1995.0,1999.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2152610444,Feature-based decision aggregation in modular neural network classifiers,10.1016/s0167-8655(99)00106-3,1999-11-01,1999,Tlate,1999,1995.0,1999.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2153382583,Task decomposition and module combination based on class relations: a modular neural network for pattern classification,10.1109/72.788664,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,230.0,712.0,0.9941,0.0059
-W2170317651,Structurally adaptive modular networks for nonstationary environments,10.1109/72.737501,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,230.0,712.0,0.9826,0.0173999999999999
-W2317332738,A Modular-Type Neural Network with RBF Output Units.,10.3902/jnns.6.203,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W17655054,Self-Organizing Decomposition of Functions,10.1007/3-540-45014-9_24,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.9911,0.0089
-W2091692100,Modular neural networks for non-linearity recovering by the Haar approximation,10.1016/s0893-6080(00)00055-1,2000-12-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2101593450,A structure trainable neural network with embedded gating units and its learning algorithm,10.1109/ijcnn.2000.861312,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.9992,0.0008
-W2111671126,Emergence of learning: an approach to coping with NP-complete problems in learning,10.1109/ijcnn.2000.860766,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2538088269,Neural networks: the state of the art,10.1109/icm.2000.884793,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2618349387,Nonlinear System Modelling with Modular Neural Networks,10.1016/s1474-6670(17)36876-3,2000-09-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.999,0.001
-W794512309,Personal Verification with Hand Shapes Using a Modular-Type Neural Network with RBF Output Units,10.1007/978-3-7908-1844-4_51,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,230.0,712.0,0.9961,0.0039
-W1536493864,Massively Parallel Classification of EEG Signals Using Min-Max Modular Neural Networks,10.1007/3-540-44668-0_84,2001-01-01,2001,Tlate,2001,1995.0,2001.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W1808791452,Extension of HUMANN for Dealing with Noise and with Classes of Different Shape and Size: A Parametric Study,10.1007/3-540-45723-2_11,2001-01-01,2001,Tlate,2001,1995.0,2001.0,0.0,230.0,712.0,0.9992,0.0008
-W2039874900,MODULAR CONNECTIONIST MODELLING AND CLASSIFICATION APPROACHES FOR LOCAL DIAGNOSIS IN TELECOMMUNICATION TRAFFIC MANAGEMENT,10.1142/s146902680100007x,2001-03-01,2001,Tlate,2001,1995.0,2001.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2099741167,Divide-and-conquer learning and modular perceptron networks,10.1109/72.914522,2001-03-01,2001,Tlate,2001,1995.0,2001.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W2155258457,Generalization properties of modular networks: implementing the parity function,10.1109/72.963767,2001-01-01,2001,Tlate,2001,1995.0,2001.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W1494657455,A new neural network structure with cooperative modules,10.1109/icnn.1994.374472,2002-12-17,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W1498431009,On an efficient design algorithm for modular neural networks,10.1109/icnn.1995.487346,2002-11-19,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W1529231147,Learned representation normalization: attention focusing with multiple input modules,10.1109/nnsp.1991.239530,2002-12-09,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9973,0.0027
-W1558917119,Voting schemes for cooperative neural network classifiers,10.1109/icnn.1995.487332,2002-11-19,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W1570984485,A multi-sieving neural network architecture that decomposes learning tasks automatically,10.1109/icnn.1994.374475,2002-12-17,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W1572541564,PCMNN: a parallel cooperative modularised neural network architecture,10.1109/fuzz.2001.1007300,2002-11-14,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W1621642612,Design and implementation of modular neural networks based on the ALOPEX algorithm [face recognition application],10.1109/nebc.1996.503247,2002-12-23,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9929,0.0070999999999999
-W1635917241,Improvements on handwritten digit recognition by cooperation of modular neural networks,10.1109/icsmc.1998.727499,2002-11-27,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9952,0.0048
-W1821037262,Emergent on-line learning in min-max modular neural networks,10.1109/ijcnn.2001.938788,2002-11-13,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9989,0.0010999999999999
-W1915718467,Fuzzy modular networks for structural system identification,10.1109/nafips.1998.715511,2002-11-27,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9983,0.0017
-W1980083062,"FEATURE DECOMPOSITION ARCHITECTURES FOR NEURAL NETWORKS: ALGORITHMS, ERROR BOUNDS, AND APPLICATIONS",10.1142/s0129065702001011,2002-02-01,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W2021866945,Feature Selection for Modular Neural Network Classifiers,10.1515/jisys.2002.12.3.173,2002-01-01,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2074449159,A scalable parallel algorithm for training a hierarchical mixture of neural experts,10.1016/s0167-8191(02)00078-9,2002-06-01,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2096938594,Self organizing modular neural networks,10.1109/ijcnn.1991.155336,2002-12-09,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2100283156,Modular neural network architectures for classification,10.1109/icnn.1996.549082,2002-12-23,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W2103711004,Task decomposition based on output parallelism,10.1109/fuzz.2001.1007298,2002-11-14,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9948,0.0051999999999999
-W2114918782,EVOL: ensembles voting online,10.1109/ijcnn.1998.685972,2002-11-27,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9994,0.0006
-W2116122009,Cooperation and modularity for classification through neural network techniques,10.1109/icsmc.1993.385056,2002-12-30,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2120013429,Levenberg-Marquardt training for modular networks,10.1109/icnn.1996.548938,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9994,0.0006
-W2121994657,CMNN: cooperative modular neural network,10.1109/icnn.1997.611669,2002-11-22,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2127997447,A parallel and modular multi-sieving neural network architecture with multiple control networks,10.1109/icsmc.1996.571299,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2139463648,Parallel growing and training of neural networks using output parallelism,10.1109/tnn.2002.1000123,2002-05-01,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2139568123,System identification using modular neural network with improved learning,10.1109/nicrsp.1996.542743,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9959,0.0040999999999999
-W2147814909,Assembling engineering knowledge in a modular multi-layer perceptron neural network,10.1109/icnn.1997.611670,2002-11-22,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9961,0.0039
-W2149193538,CMHNN: a constructive modular hybrid neural network for classification,10.1109/icnn.1996.549052,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2151097927,Some enhancements of the constraint based decomposition training architecture,10.1109/icnn.1996.548911,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9474,0.0525999999999999
-W2153436198,Cooperation of neural nets and task decomposition,10.1109/ijcnn.1991.155397,2002-12-09,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W2171477698,Asymptotical analysis of a modular neural network,10.1109/icnn.1997.616167,2002-11-22,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2171525870,Modular neural network architecture using piece-wise linear mapping,10.1109/acssc.1996.599129,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W1547290399,Robot end-effector recognition using modular neural network for autonomous control,10.1109/ijcnn.1999.832697,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9952,0.0048
-W1558201422,Learning decision fusion in cooperative modular neural networks,10.1109/ijcnn.1999.833520,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.999,0.001
-W1830471556,A Probabilistic Model for the Cooperative Modular Neural Network,10.1007/978-3-540-44871-6_2,2003-01-01,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,1.0,0.0
-W1861674182,A partially recurrent mixture-of-experts model for task decomposition into temporal and static subtasks,10.1109/ijcnn.1999.832593,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9994,0.0006
-W1927375536,A modular neural network with RBF output units,10.1109/icsmc.1999.815573,2003-01-20,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W1963828109,Optimal Structure Design of Modular Neural Network,10.5391/jkiis.2003.13.1.006,2003-02-01,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.995,0.005
-W1982877907,Improved self-organization with an alternative inhibition gradient in CALMMap networks,10.1080/0954009031000105605,2003-03-01,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.997,0.003
-W2011527873,"BYY learning, regularized implementation, and model selection on modular networks with one hidden layer of binary units",10.1016/s0925-2312(02)00622-7,2003-04-01,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9992,0.0008
-W2038740239,A Parametric Study of Humann in Relation to the Noise: Application for the Identification of Compounds of Environmental Interest,10.1080/02329290310001600282,2003-09-01,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2097844546,On separable nonlinear least squares algorithms for neuro-fuzzy modular network learning,10.1109/ijcnn.2002.1007517,2003-06-25,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2103472624,Sizing of the multilayer perceptron via modular networks,10.1109/nnsp.1999.788140,2003-01-20,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2107382859,Weight estimation for the learning of modular perceptron networks,10.1109/nnsp.1999.788128,2003-01-20,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2114453796,Distributed decomposition architectures for neural decision-makers,10.1109/cdc.1999.831326,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9985,0.0014999999999999
-W2158485744,On model selection and the disability of neural networks to decompose tasks,10.1109/ijcnn.2002.1005477,2003-06-25,2003,Tlate,2003,1995.0,2003.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W1684874440,Submodular neural network is better than modular neural network and support vector machines for personal verification,10.1109/ijcnn.2003.1223741,2004-03-23,2004,Tlate,2004,1995.0,2004.0,0.0,230.0,712.0,0.9924,0.0076
-W2010783912,Task Decomposition Using Pattern Distributor,10.1515/jisys.2004.13.2.123,2004-01-01,2004,Tlate,2004,1995.0,2004.0,0.0,230.0,712.0,0.9974,0.0026
-W2044165990,"MIGA, A Software Tool for Nonlinear System Modelling with Modular Neural Networks",10.1023/b:apin.0000011140.39317.ab,2004-01-01,2004,Tlate,2004,1995.0,2004.0,0.0,230.0,712.0,0.9988,0.0011999999999999
-W2151333813,Classification Capacity of a Modular Neural Network Implementing Neurally Inspired Architecture and Training Rules,10.1109/tnn.2004.826225,2004-05-01,2004,Tlate,2004,1995.0,2004.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2536782023,Research on autonomous artificial neural network,10.1109/icmlc.2003.1259653,2004-06-03,2004,Tlate,2004,1995.0,2004.0,0.0,230.0,712.0,0.9977,0.0022999999999999
-W4242045454,An Experiment in Task Decomposition and Ensembling for a Modular Artificial Neural Network,10.1007/978-3-540-24677-0_11,2004-01-01,2004,Tlate,2004,1995.0,2004.0,0.0,230.0,712.0,0.9982,0.0018
-W1538285401,Distributed learning and cooperative learning,10.1109/ijcnn.1993.716971,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W1800368038,Sequential Bayesian Learning for Modular Neural Networks,10.1007/11427391_104,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9966,0.0033999999999999
-W1999902215,Fast Modular Network Implementation for Support Vector Machines,10.1109/tnn.2005.857952,2005-11-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2012201340,MODULAR NEURAL NETWORK DESIGN FOR THE PROBLEM OF ALPHABETIC CHARACTER RECOGNITION,10.1142/s0218001405004009,2005-03-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9994,0.0006
-W2027493638,A Task Decomposition Algorithm Based on the Distribution of Input Pattern Vectors for Classification Problems,10.1541/ieejeiss.125.1043,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9962,0.0038
-W2091375834,Tree-Like Multiple Neural Network Models Generator with a Complexity Estimation Based Decomposer,10.1109/idaacs.2005.282942,2005-09-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9979,0.0020999999999999
-W2107939033,An Algorithm for Pruning Redundant Modules in Min-Max Modular Network with GZC Function,10.1007/11539087_35,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9936,0.0063999999999999
-W2122242368,Typical Sample Selection and Redundancy Reduction for Min-Max Modular Network with GZC Function,10.1007/11427391_74,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9966,0.0033999999999999
-W2130698188,Composite neural network models and their application,10.1109/ijcnn.1993.714019,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9908,0.0091999999999999
-W2130933836,A fast modular implementation for neural networks,10.1109/icarcv.2004.1469785,2005-07-27,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2135501404,A Task Decomposition Algorithm Using Radial Basis Functions for Classification Problems,10.1109/dicta.2005.8,2005-12-01,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9991,0.0009
-W2136199218,Multi-modular neural network-hybrid architectures: a review,10.1109/ijcnn.1993.714170,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W2155605928,Automatic task decomposition in modular networks by structural learning with forgetting,10.1109/ijcnn.1993.716792,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9917,0.0082999999999999
-W2503874850,Modular Neural Networks,10.1007/978-3-540-32378-5_6,2005-02-26,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9778,0.0221999999999999
-W2541443664,Dimensionality reduction using modular perceptron networks,10.1109/mlsp.2004.1422977,2005-04-25,2005,Tlate,2005,1995.0,2005.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W1488948917,Task Decomposition and Modular Perceptons with Sigmoid Activation Functions for Solving the Two-Spirals Problem,10.1109/icnsc.2006.1673146,2006-08-15,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W1574597679,An algorithm for pruning redundant modules in min-ma modular network,10.1109/ijcnn.2005.1556184,2006-01-05,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9938,0.0061999999999999
-W2064330728,Designing a New Multilayer Feedforward Modular Network for Classification Problems,10.1109/ijcnn.2006.246840,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9966,0.0033999999999999
-W2110559404,Modular Neural Network Task Decomposition Via Entropic Clustering,10.1109/isda.2006.198,2006-10-01,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W2140583146,A Task Decomposition Algorithm Using Mixtures of Normal Distributions for Classification Problems,10.1109/his.2006.9,2006-12-13,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W2164589586,A New Supervised Clustering Algorithm Based on Min-Max Modular Network with Gaussian-Zero-Crossing Functions,10.1109/ijcnn.2006.246764,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9939,0.0060999999999999
-W3148711568,A Task Decomposition Algorithm Using Mixtures of Normal Distributions for Classification Problems,10.1109/his.2006.264911,2006-12-01,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9991,0.0009
-W4231408994,Designing a New Multilayer Feedforward Modular Network for Classification Problems,10.1109/ijcnn.2006.1716251,2006-10-30,2006,Tlate,2006,1995.0,2006.0,0.0,230.0,712.0,0.9733,0.0266999999999999
-W2145510526,Reduced Pattern Training Based on Task Decomposition Using Pattern Distributor,10.1109/tnn.2007.899711,2007-11-01,2007,Tlate,2007,1995.0,2007.0,0.0,230.0,712.0,0.9991,0.0009
-W2169448785,Competitive Decomposition of Input Space in a Competitive Modular Multinet System,10.1109/ijcnn.2007.4371364,2007-08-01,2007,Tlate,2007,1995.0,2007.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W1969895237,Modular neural network structure with fast training/recognition algorithm for pattern recognition,10.1109/grc.2008.4664783,2008-08-01,2008,Tlate,2008,1995.0,2008.0,0.0,230.0,712.0,0.999,0.001
-W2108100885,Self-splitting modular neural network - domain partitioning at boundaries of trained regions,10.1109/ijcnn.2008.4633934,2008-06-01,2008,Tlate,2008,1995.0,2008.0,0.0,230.0,712.0,0.9992,0.0008
-W2158729172,Application of a Hybrid Algorithm in the Modular Neural Nets Trainning with Multilayers Specialists in Electric Disturbance Classification,10.1109/ines.2008.4481280,2008-02-01,2008,Tlate,2008,1995.0,2008.0,0.0,230.0,712.0,0.9979,0.0020999999999999
-W2022575851,Modular neural networks with applications to pattern profiling problems,10.1016/j.neucom.2008.10.020,2009-06-01,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.9992,0.0008
-W2049273722,Some Issues of the Paradigm of Multi-Learning Machine - Modular Neural Networks,10.1080/15501320802540058,2009-01-01,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.9983,0.0017
-W2091374265,Modular neural networks with Hebbian learning rule,10.1016/j.neucom.2008.11.011,2009-06-01,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W2132046479,Recursive hybrid decomposition with reduced pattern training,10.3233/his-2009-0085,2009-10-09,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.999,0.001
-W2146875964,Implementation and Evaluation of Modular Neural Networks in a Multiple Processor System on Chip to Classify Electric Disturbance,10.1109/cse.2009.36,2009-01-01,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.9987,0.0012999999999999
-W2148337628,Partitioning strategies for modular neural networks,10.1109/ijcnn.2009.5178676,2009-06-01,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2152152502,Tree Architecture Pattern Distributor: a task decomposition classification approach,10.1109/ijcnn.2009.5178850,2009-06-01,2009,Tlate,2009,1995.0,2009.0,0.0,230.0,712.0,0.9985,0.0014999999999999
-W1963842514,A novel Bayesian learning method for information aggregation in modular neural networks,10.1016/j.eswa.2009.06.104,2010-03-01,2010,Tlate,2010,1995.0,2010.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W2002549830,A matrix modular neural network based on task decomposition with subspace division by adaptive affinity propagation clustering,10.1016/j.apm.2010.03.027,2010-12-01,2010,Tlate,2010,1995.0,2010.0,0.0,230.0,712.0,0.9994,0.0006
-W2098631436,A nonexclusive task decomposition method for modular neural networks,10.1109/ijcnn.2010.5596840,2010-07-01,2010,Tlate,2010,1995.0,2010.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2156413426,Classification using redundant mapping in modular neural networks,10.1109/nabic.2010.5716375,2010-12-01,2010,Tlate,2010,1995.0,2010.0,0.0,230.0,712.0,0.9985,0.0014999999999999
-W2027810248,NONLINEAR SYSTEM IDENTIFICATION AND CONTROL BASED ON MODULAR NEURAL NETWORKS,10.1142/s0129065711002869,2011-08-01,2011,Tlate,2011,1995.0,2011.0,0.0,230.0,712.0,0.9987,0.0012999999999999
-W2116153733,Modularity adaptation in cooperative coevolution of feedforward neural networks,10.1109/ijcnn.2011.6033287,2011-07-01,2011,Tlate,2011,1995.0,2011.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2119031599,Modular neural networks for multi-class object recognition,10.1109/icra.2011.5979822,2011-05-01,2011,Tlate,2011,1995.0,2011.0,0.0,230.0,712.0,0.9935,0.0064999999999999
-W2160343642,On exploiting sparsity in CANFIS neuro-fuzzy modular network learning by second-order stagewise backpropagation,10.1109/fskd.2011.6019560,2011-07-01,2011,Tlate,2011,1995.0,2011.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2073607188,A block-approximate local Hessian-matrix analysis for CANFIS neuro-fuzzy modular network learning,10.1109/fuzz-ieee.2012.6251277,2012-06-01,2012,Tlate,2012,1995.0,2012.0,0.0,230.0,712.0,0.9998,0.0001999999999999
-W2089109429,A Dimensionality Reduction Approach for Modular Neural Networks,10.1109/ictai.2012.166,2012-11-01,2012,Tlate,2012,1995.0,2012.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2142585258,A New MNN's Training Method with Empirical Study,10.1109/gcis.2012.35,2012-11-01,2012,Tlate,2012,1995.0,2012.0,0.0,230.0,712.0,0.9987,0.0012999999999999
-W2062316917,Face recognition using modular Neural Networks,10.1109/icste.2010.5608884,2010-10-01,2010,TODlate,2010,1995.0,2013.0,3.0,230.0,712.0,0.9992,0.0008
-W2009933819,A Novel Topology in Modular Ann Approach for Multi-Modal Concept Identification and Image Retrieval,10.1080/10798587.2013.863041,2013-12-04,2013,Tlate,2013,1995.0,2013.0,0.0,230.0,712.0,0.9977,0.0022999999999999
-W2036963452,Regression Analysis Using Modular Structured Neural Network,10.1109/candar.2013.45,2013-12-01,2013,Tlate,2013,1995.0,2013.0,0.0,230.0,712.0,0.9863,0.0137
-W2053104821,Be expert in multiple aspects and good at many modular neural network with reduced subnet relative training complexity,10.1109/icca.2013.6565054,2013-06-01,2013,Tlate,2013,1995.0,2013.0,0.0,230.0,712.0,0.9999,9.9999999999989e-05
-W2198615221,Architecture of Modular Neural Network in Pattern Recognition,10.1007/978-3-642-33021-6_17,2013-01-01,2013,Tlate,2013,1995.0,2013.0,0.0,230.0,712.0,0.9993,0.0007
-W1969050738,An online self-adaptive modular neural network for time-varying systems,10.1016/j.neucom.2012.09.038,2014-02-01,2014,Tlate,2014,1995.0,2014.0,0.0,230.0,712.0,0.9987,0.0012999999999999
-W1992713566,A brain-like multi-hierarchical modular neural network with applications to gas concentration forecasting,10.1109/ijcnn.2014.6889501,2014-07-01,2014,Tlate,2014,1995.0,2014.0,0.0,230.0,712.0,0.9977,0.0022999999999999
-W2084851223,RETRACTED: A modular neural network architecture with concept,10.1016/j.neucom.2012.06.051,2014-02-01,2014,Tlate,2014,1995.0,2014.0,0.0,230.0,712.0,0.9995,0.0004999999999999
-W2089161920,A modular neural network architecture that selects a different set of features per module,10.1109/ijcnn.2014.6889640,2014-07-01,2014,Tlate,2014,1995.0,2014.0,0.0,230.0,712.0,0.9997,0.0002999999999999
-W2732554084,MULTIPLE NEURAL NETWORK MODELS GENERATOR WITH COMPLEXITY ESTIMATION AND SELF-ORGANIZATION ABILITIES,10.47839/ijc.4.3.358,2014-08-01,2014,Tlate,2014,1995.0,2014.0,0.0,230.0,712.0,0.972,0.028
-W812183607,Modular neural networks with radial neural columnar architecture,10.1016/j.bica.2015.06.001,2015-07-01,2015,Tlate,2015,1995.0,2015.0,0.0,230.0,712.0,0.9996,0.0003999999999999
-W2556712984,Ant colony optimization for the design of Modular Neural Networks in pattern recognition,10.1109/ijcnn.2016.7727194,2016-07-01,2016,Tlate,2016,2005.0,2016.0,0.0,712.0,712.0,0.9994,0.0006
-W2586313160,Application of Unnormalized Neurostructural Models ANFIS for the Tasks of Binary Classification,10.1016/j.procs.2017.01.113,2017-01-01,2017,Tlate,2017,2005.0,2017.0,0.0,712.0,712.0,0.9972,0.0028
-W2765548310,Multi-task Modular Backpropagation for Feature-Based Pattern Classification,10.1007/978-3-319-70136-3_59,2017-01-01,2017,Tlate,2017,2005.0,2017.0,0.0,712.0,712.0,0.9982,0.0018
-W2791171521,Methodological Research for Modular Neural Networks Based on “an Expert With Other Capabilities”,10.4018/jgim.2018040105,2018-04-01,2018,Tlate,2018,2005.0,2018.0,0.0,712.0,712.0,0.9998,0.0001999999999999
-W2890971822,Coevolutionary multi-task learning for feature-based modular pattern classification,10.1016/j.neucom.2018.08.011,2018-11-01,2018,Tlate,2018,2005.0,2018.0,0.0,712.0,712.0,0.9975,0.0024999999999999
-W2962946550,DNN Architecture for High Performance Prediction on Natural Videos Loses Submodule’s Ability to Learn Discrete-World Dataset,10.1162/isal_a_00201,2019-01-01,2019,Tlate,2019,2005.0,2019.0,0.0,712.0,712.0,0.9752,0.0248
-W2993449774,A Selective Modular Neural Network Framework,10.1109/icawst.2019.8923334,2019-10-01,2019,Tlate,2019,2005.0,2019.0,0.0,712.0,712.0,0.9993,0.0007
-W3125175941,A review of modularization techniques in artificial neural networks,10.1007/s10462-019-09706-7,2019-04-04,2019,Tlate,2019,2005.0,2019.0,0.0,712.0,712.0,0.9979,0.0020999999999999
-W2983461979,A feature clustering-based adaptive modular neural network for nonlinear system modeling,10.1016/j.isatra.2019.11.015,2020-05-01,2020,Tlate,2020,2005.0,2020.0,0.0,712.0,712.0,0.9988,0.0011999999999999
-W2984927693,A Novel Cooperative Divide-and-Conquer Neural Networks Algorithm,10.4018/978-1-7998-1786-4.ch011,2020-01-01,2020,Tlate,2020,2005.0,2020.0,0.0,712.0,712.0,0.9984,0.0016
-W3037619791,Design of a self-organizing reciprocal modular neural network for nonlinear system modeling,10.1016/j.neucom.2020.06.056,2020-10-01,2020,Tlate,2020,2005.0,2020.0,0.0,712.0,712.0,0.9981,0.0019
-W3089988818,A Self-Organizing Modular Neural Network for Nonlinear System Modeling,10.1109/ijcnn48605.2020.9207263,2020-07-01,2020,Tlate,2020,2005.0,2020.0,0.0,712.0,712.0,0.9992,0.0008
-W3092033494,An online self-organizing modular neural network for nonlinear system modeling,10.1016/j.asoc.2020.106777,2020-12-01,2020,Tlate,2020,2005.0,2020.0,0.0,712.0,712.0,0.9997,0.0002999999999999
-W3114504573,A Self-adaptive Multi-hierarchical Modular Neural Network for Complex Problems,10.1007/978-3-030-65955-4_18,2020-01-01,2020,Tlate,2020,2005.0,2020.0,0.0,712.0,712.0,0.999,0.001
-W3176217998,Stabilization of the Modular Selective Neural Network Model Based on Inter-Class Correlation,10.1109/cybconf51991.2021.9464136,2021-06-08,2021,Tlate,2021,2005.0,2021.0,0.0,712.0,712.0,0.9999,9.9999999999989e-05
-W3202211871,Two phase learning technique in modular neural network for pattern classification of handwritten Hindi alphabets,10.1016/j.mlwa.2021.100174,2021-12-01,2021,Tlate,2021,2005.0,2021.0,0.0,712.0,712.0,0.9997,0.0002999999999999
-W4252623634,Design of a locally interconnected modular neural network,10.1109/cac53003.2021.9727439,2021-10-22,2021,Tlate,2021,2005.0,2021.0,0.0,712.0,712.0,0.9994,0.0006
-W3202786415,NOx Emissions Prediction With a Brain-Inspired Modular Neural Network in Municipal Solid Waste Incineration Processes,10.1109/tii.2021.3116528,2022-07-01,2022,Tlate,2022,2005.0,2022.0,0.0,712.0,712.0,0.9953,0.0047
-W4286267539,Design of a modular neural network based on an improved soft subspace clustering algorithm,10.1016/j.eswa.2022.118219,2022-12-01,2022,Tlate,2022,2005.0,2022.0,0.0,712.0,712.0,0.9972,0.0028
-W4312898580,Inductive Parallel Learning for Multiple Classification Problems,10.1109/ijcnn55064.2022.9892319,2022-07-18,2022,Tlate,2022,2005.0,2022.0,0.0,712.0,712.0,0.9925,0.0074999999999999
-W4324119329,Design of a self-organizing modular neural network with inter-module connections,10.1109/cac57257.2022.10055925,2022-11-25,2022,Tlate,2022,2005.0,2022.0,0.0,712.0,712.0,0.9997,0.0002999999999999
-W4389935880,Automated modeling of nonlinear systems using fuzzy modular neural network,10.3233/jifs-232396,2024-02-14,2024,Tlate,2024,2005.0,2024.0,0.0,712.0,712.0,0.9997,0.0002999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2066915000,A constructive design method for two‐layer perceptrons and its applicatio to the design of modular neural networks,10.1111/j.1468-0394.1996.tb00118.x,1996-08-01,1996,Tlate,1996,1995.0,1996.0,0.0,229.0,163.0
+W2160797610,AN ADAPTIVE MODULAR NEURAL NETWORK WITH APPLICATION TO UNCONSTRAINED CHARACTER RECOGNITION,10.1142/s0218001494000590,1994-10-01,1994,TOAlate,1994,1995.0,1997.0,3.0,229.0,163.0
+W1984230434,"Fuzzy models, modular networks, and hybrid learning",10.1016/0165-0114(95)00151-4,1996-04-01,1996,TODlate,1996,1995.0,1997.0,1.0,229.0,163.0
+W1867065903,Task decomposition based on class relations: A modular neural network architecture for pattern classification,10.1007/bfb0032491,1997-01-01,1997,Tlate,1997,1995.0,1997.0,0.0,229.0,163.0
+W1974985590,"Modularity, Combining and Artificial Neural Nets",10.1080/095400997116702,1997-03-01,1997,Tlate,1997,1995.0,1997.0,0.0,229.0,163.0
+W2051668038,A self-generating modular neural network architecture for supervised learning,10.1016/s0925-2312(96)00057-4,1997-07-01,1997,Tlate,1997,1995.0,1997.0,0.0,229.0,163.0
+W2087402007,Colour image segmentation by modular neural network,10.1016/s0167-8655(97)00004-4,1997-02-01,1997,Tlate,1997,1995.0,1997.0,0.0,229.0,163.0
+W2093886880,CMNN: Cooperative Modular Neural Networks for pattern recognition,10.1016/s0167-8655(97)00108-6,1997-11-01,1997,Tlate,1997,1995.0,1997.0,0.0,229.0,163.0
+W398791692,Modifying Desired Outputs to Improve Pattern Recognition by Combining Subfeature-Input Neural Networks,10.1541/ieejeiss1987.117.6_805,1997-01-01,1997,Tlate,1997,1995.0,1997.0,0.0,229.0,163.0
+W2020960975,CMNN: Cooperative Modular Neural Networks,10.1016/s0925-2312(98)00013-7,1998-08-01,1998,Tlate,1998,1995.0,1998.0,0.0,229.0,163.0
+W2053350517,Hybrid interior point training of modular neural networks,10.1016/s0893-6080(97)00119-6,1998-03-01,1998,Tlate,1998,1995.0,1998.0,0.0,229.0,163.0
+W2518513194,Performance Verification Method on Modification Techniques of Desired Outputs for Back-Propagation Neural Networks,10.1541/ieejeiss1987.118.11_1617,1998-01-01,1998,Tlate,1998,1995.0,1998.0,0.0,229.0,163.0
+W1996035835,&lt;title&gt;GAMLS: a generalized framework for associative modular learning systems&lt;/title&gt;,10.1117/12.342865,1999-03-22,1999,Tlate,1999,1995.0,1999.0,0.0,229.0,163.0
+W2045257906,MODULAR NEURAL NETWORKS: A SURVEY,10.1142/s0129065799000125,1999-04-01,1999,Tlate,1999,1995.0,1999.0,0.0,229.0,163.0
+W2152610444,Feature-based decision aggregation in modular neural network classifiers,10.1016/s0167-8655(99)00106-3,1999-11-01,1999,Tlate,1999,1995.0,1999.0,0.0,229.0,163.0
+W2153382583,Task decomposition and module combination based on class relations: a modular neural network for pattern classification,10.1109/72.788664,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,229.0,163.0
+W2170317651,Structurally adaptive modular networks for nonstationary environments,10.1109/72.737501,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,229.0,163.0
+W2317332738,A Modular-Type Neural Network with RBF Output Units.,10.3902/jnns.6.203,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,229.0,163.0
+W17655054,Self-Organizing Decomposition of Functions,10.1007/3-540-45014-9_24,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,229.0,163.0
+W2091692100,Modular neural networks for non-linearity recovering by the Haar approximation,10.1016/s0893-6080(00)00055-1,2000-12-01,2000,Tlate,2000,1995.0,2000.0,0.0,229.0,163.0
+W2111671126,Emergence of learning: an approach to coping with NP-complete problems in learning,10.1109/ijcnn.2000.860766,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,229.0,163.0
+W2538088269,Neural networks: the state of the art,10.1109/icm.2000.884793,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,229.0,163.0
+W2618349387,Nonlinear System Modelling with Modular Neural Networks,10.1016/s1474-6670(17)36876-3,2000-09-01,2000,Tlate,2000,1995.0,2000.0,0.0,229.0,163.0
+W794512309,Personal Verification with Hand Shapes Using a Modular-Type Neural Network with RBF Output Units,10.1007/978-3-7908-1844-4_51,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,229.0,163.0
+W1536493864,Massively Parallel Classification of EEG Signals Using Min-Max Modular Neural Networks,10.1007/3-540-44668-0_84,2001-01-01,2001,Tlate,2001,1992.0,2001.0,0.0,163.0,163.0
+W1808791452,Extension of HUMANN for Dealing with Noise and with Classes of Different Shape and Size: A Parametric Study,10.1007/3-540-45723-2_11,2001-01-01,2001,Tlate,2001,1992.0,2001.0,0.0,163.0,163.0
+W2039874900,MODULAR CONNECTIONIST MODELLING AND CLASSIFICATION APPROACHES FOR LOCAL DIAGNOSIS IN TELECOMMUNICATION TRAFFIC MANAGEMENT,10.1142/s146902680100007x,2001-03-01,2001,Tlate,2001,1992.0,2001.0,0.0,163.0,163.0
+W2099741167,Divide-and-conquer learning and modular perceptron networks,10.1109/72.914522,2001-03-01,2001,Tlate,2001,1992.0,2001.0,0.0,163.0,163.0
+W2155258457,Generalization properties of modular networks: implementing the parity function,10.1109/72.963767,2001-01-01,2001,Tlate,2001,1992.0,2001.0,0.0,163.0,163.0
+W1494657455,A new neural network structure with cooperative modules,10.1109/icnn.1994.374472,2002-12-17,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1498431009,On an efficient design algorithm for modular neural networks,10.1109/icnn.1995.487346,2002-11-19,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1529231147,Learned representation normalization: attention focusing with multiple input modules,10.1109/nnsp.1991.239530,2002-12-09,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1558917119,Voting schemes for cooperative neural network classifiers,10.1109/icnn.1995.487332,2002-11-19,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1570984485,A multi-sieving neural network architecture that decomposes learning tasks automatically,10.1109/icnn.1994.374475,2002-12-17,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1572541564,PCMNN: a parallel cooperative modularised neural network architecture,10.1109/fuzz.2001.1007300,2002-11-14,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1621642612,Design and implementation of modular neural networks based on the ALOPEX algorithm [face recognition application],10.1109/nebc.1996.503247,2002-12-23,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1635917241,Improvements on handwritten digit recognition by cooperation of modular neural networks,10.1109/icsmc.1998.727499,2002-11-27,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1821037262,Emergent on-line learning in min-max modular neural networks,10.1109/ijcnn.2001.938788,2002-11-13,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1915718467,Fuzzy modular networks for structural system identification,10.1109/nafips.1998.715511,2002-11-27,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1980083062,"FEATURE DECOMPOSITION ARCHITECTURES FOR NEURAL NETWORKS: ALGORITHMS, ERROR BOUNDS, AND APPLICATIONS",10.1142/s0129065702001011,2002-02-01,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2021866945,Feature Selection for Modular Neural Network Classifiers,10.1515/jisys.2002.12.3.173,2002-01-01,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2050378481,A Hierarchical Incremental Learning Approach to Task Decomposition,10.1515/jisys.2002.12.3.201,2002-01-01,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2074449159,A scalable parallel algorithm for training a hierarchical mixture of neural experts,10.1016/s0167-8191(02)00078-9,2002-06-01,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2096938594,Self organizing modular neural networks,10.1109/ijcnn.1991.155336,2002-12-09,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2100283156,Modular neural network architectures for classification,10.1109/icnn.1996.549082,2002-12-23,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2103711004,Task decomposition based on output parallelism,10.1109/fuzz.2001.1007298,2002-11-14,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2114918782,EVOL: ensembles voting online,10.1109/ijcnn.1998.685972,2002-11-27,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2116122009,Cooperation and modularity for classification through neural network techniques,10.1109/icsmc.1993.385056,2002-12-30,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2120013429,Levenberg-Marquardt training for modular networks,10.1109/icnn.1996.548938,2002-12-24,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2121994657,CMNN: cooperative modular neural network,10.1109/icnn.1997.611669,2002-11-22,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2127997447,A parallel and modular multi-sieving neural network architecture with multiple control networks,10.1109/icsmc.1996.571299,2002-12-24,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2133307003,"Fuzzy models, modular networks, and hybrid learning",10.1109/fuzzy.1995.409849,2002-11-19,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2139463648,Parallel growing and training of neural networks using output parallelism,10.1109/tnn.2002.1000123,2002-05-01,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2139568123,System identification using modular neural network with improved learning,10.1109/nicrsp.1996.542743,2002-12-24,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2147814909,Assembling engineering knowledge in a modular multi-layer perceptron neural network,10.1109/icnn.1997.611670,2002-11-22,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2149193538,CMHNN: a constructive modular hybrid neural network for classification,10.1109/icnn.1996.549052,2002-12-24,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2151097927,Some enhancements of the constraint based decomposition training architecture,10.1109/icnn.1996.548911,2002-12-24,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2153436198,Cooperation of neural nets and task decomposition,10.1109/ijcnn.1991.155397,2002-12-09,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2171477698,Asymptotical analysis of a modular neural network,10.1109/icnn.1997.616167,2002-11-22,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W2171525870,Modular neural network architecture using piece-wise linear mapping,10.1109/acssc.1996.599129,2002-12-24,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W4255817486,"Feature Decomposition Architectures for Neural Networks Algorithms, Error Bounds, and Applications",10.1016/s0129-0657(02)00101-1,2002-02-01,2002,Tlate,2002,1992.0,2002.0,0.0,163.0,163.0
+W1547290399,Robot end-effector recognition using modular neural network for autonomous control,10.1109/ijcnn.1999.832697,2003-01-22,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1558201422,Learning decision fusion in cooperative modular neural networks,10.1109/ijcnn.1999.833520,2003-01-22,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1830471556,A Probabilistic Model for the Cooperative Modular Neural Network,10.1007/978-3-540-44871-6_2,2003-01-01,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1861674182,A partially recurrent mixture-of-experts model for task decomposition into temporal and static subtasks,10.1109/ijcnn.1999.832593,2003-01-22,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1927375536,A modular neural network with RBF output units,10.1109/icsmc.1999.815573,2003-01-20,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1963828109,Optimal Structure Design of Modular Neural Network,10.5391/jkiis.2003.13.1.006,2003-02-01,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1982877907,Improved self-organization with an alternative inhibition gradient in CALMMap networks,10.1080/0954009031000105605,2003-03-01,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W2011527873,"BYY learning, regularized implementation, and model selection on modular networks with one hidden layer of binary units",10.1016/s0925-2312(02)00622-7,2003-04-01,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W2097844546,On separable nonlinear least squares algorithms for neuro-fuzzy modular network learning,10.1109/ijcnn.2002.1007517,2003-06-25,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W2103472624,Sizing of the multilayer perceptron via modular networks,10.1109/nnsp.1999.788140,2003-01-20,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W2107382859,Weight estimation for the learning of modular perceptron networks,10.1109/nnsp.1999.788128,2003-01-20,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W2114453796,Distributed decomposition architectures for neural decision-makers,10.1109/cdc.1999.831326,2003-01-22,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W2158485744,On model selection and the disability of neural networks to decompose tasks,10.1109/ijcnn.2002.1005477,2003-06-25,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W301481720,Character Recognition of Vehicle Number Plate using Modular Neural Network,10.5391/jkiis.2003.13.4.409,2003-08-01,2003,Tlate,2003,1992.0,2003.0,0.0,163.0,163.0
+W1684874440,Submodular neural network is better than modular neural network and support vector machines for personal verification,10.1109/ijcnn.2003.1223741,2004-03-23,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W1980414387,Experimental evaluation of performance improvements in abductive network classifiers with problem decomposition,10.1016/j.neucom.2003.11.003,2004-10-01,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W2010783912,Task Decomposition Using Pattern Distributor,10.1515/jisys.2004.13.2.123,2004-01-01,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W2044165990,"MIGA, A Software Tool for Nonlinear System Modelling with Modular Neural Networks",10.1023/b:apin.0000011140.39317.ab,2004-01-01,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W2151333813,Classification Capacity of a Modular Neural Network Implementing Neurally Inspired Architecture and Training Rules,10.1109/tnn.2004.826225,2004-05-01,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W2536782023,Research on autonomous artificial neural network,10.1109/icmlc.2003.1259653,2004-06-03,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W4242045454,An Experiment in Task Decomposition and Ensembling for a Modular Artificial Neural Network,10.1007/978-3-540-24677-0_11,2004-01-01,2004,Tlate,2004,1992.0,2004.0,0.0,163.0,163.0
+W1538285401,Distributed learning and cooperative learning,10.1109/ijcnn.1993.716971,2005-08-24,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W1800368038,Sequential Bayesian Learning for Modular Neural Networks,10.1007/11427391_104,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W1999902215,Fast Modular Network Implementation for Support Vector Machines,10.1109/tnn.2005.857952,2005-11-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2012201340,MODULAR NEURAL NETWORK DESIGN FOR THE PROBLEM OF ALPHABETIC CHARACTER RECOGNITION,10.1142/s0218001405004009,2005-03-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2027493638,A Task Decomposition Algorithm Based on the Distribution of Input Pattern Vectors for Classification Problems,10.1541/ieejeiss.125.1043,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2091375834,Tree-Like Multiple Neural Network Models Generator with a Complexity Estimation Based Decomposer,10.1109/idaacs.2005.282942,2005-09-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2107939033,An Algorithm for Pruning Redundant Modules in Min-Max Modular Network with GZC Function,10.1007/11539087_35,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2122242368,Typical Sample Selection and Redundancy Reduction for Min-Max Modular Network with GZC Function,10.1007/11427391_74,2005-01-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2130698188,Composite neural network models and their application,10.1109/ijcnn.1993.714019,2005-08-24,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2130933836,A fast modular implementation for neural networks,10.1109/icarcv.2004.1469785,2005-07-27,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2135501404,A Task Decomposition Algorithm Using Radial Basis Functions for Classification Problems,10.1109/dicta.2005.8,2005-12-01,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2136199218,Multi-modular neural network-hybrid architectures: a review,10.1109/ijcnn.1993.714170,2005-08-24,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2155605928,Automatic task decomposition in modular networks by structural learning with forgetting,10.1109/ijcnn.1993.716792,2005-08-24,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2503874850,Modular Neural Networks,10.1007/978-3-540-32378-5_6,2005-02-26,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W2541443664,Dimensionality reduction using modular perceptron networks,10.1109/mlsp.2004.1422977,2005-04-25,2005,Tlate,2005,1992.0,2005.0,0.0,163.0,163.0
+W1488948917,Task Decomposition and Modular Perceptons with Sigmoid Activation Functions for Solving the Two-Spirals Problem,10.1109/icnsc.2006.1673146,2006-08-15,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W1574597679,An algorithm for pruning redundant modules in min-ma modular network,10.1109/ijcnn.2005.1556184,2006-01-05,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W2064330728,Designing a New Multilayer Feedforward Modular Network for Classification Problems,10.1109/ijcnn.2006.246840,2006-01-01,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W2110559404,Modular Neural Network Task Decomposition Via Entropic Clustering,10.1109/isda.2006.198,2006-10-01,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W2140583146,A Task Decomposition Algorithm Using Mixtures of Normal Distributions for Classification Problems,10.1109/his.2006.9,2006-12-13,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W2164589586,A New Supervised Clustering Algorithm Based on Min-Max Modular Network with Gaussian-Zero-Crossing Functions,10.1109/ijcnn.2006.246764,2006-01-01,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W3148711568,A Task Decomposition Algorithm Using Mixtures of Normal Distributions for Classification Problems,10.1109/his.2006.264911,2006-12-01,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W4231408994,Designing a New Multilayer Feedforward Modular Network for Classification Problems,10.1109/ijcnn.2006.1716251,2006-10-30,2006,Tlate,2006,1992.0,2006.0,0.0,163.0,163.0
+W2145510526,Reduced Pattern Training Based on Task Decomposition Using Pattern Distributor,10.1109/tnn.2007.899711,2007-11-01,2007,Tlate,2007,1992.0,2007.0,0.0,163.0,163.0
+W2169448785,Competitive Decomposition of Input Space in a Competitive Modular Multinet System,10.1109/ijcnn.2007.4371364,2007-08-01,2007,Tlate,2007,1992.0,2007.0,0.0,163.0,163.0
+W1969895237,Modular neural network structure with fast training/recognition algorithm for pattern recognition,10.1109/grc.2008.4664783,2008-08-01,2008,Tlate,2008,1992.0,2008.0,0.0,163.0,163.0
+W2022752920,How to Learn Multiple Tasks,10.1162/biot.2008.3.1.30,2008-03-01,2008,Tlate,2008,1992.0,2008.0,0.0,163.0,163.0
+W2108100885,Self-splitting modular neural network - domain partitioning at boundaries of trained regions,10.1109/ijcnn.2008.4633934,2008-06-01,2008,Tlate,2008,1992.0,2008.0,0.0,163.0,163.0
+W2158729172,Application of a Hybrid Algorithm in the Modular Neural Nets Trainning with Multilayers Specialists in Electric Disturbance Classification,10.1109/ines.2008.4481280,2008-02-01,2008,Tlate,2008,1992.0,2008.0,0.0,163.0,163.0
+W2022575851,Modular neural networks with applications to pattern profiling problems,10.1016/j.neucom.2008.10.020,2009-06-01,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W2049273722,Some Issues of the Paradigm of Multi-Learning Machine - Modular Neural Networks,10.1080/15501320802540058,2009-01-01,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W2091374265,Modular neural networks with Hebbian learning rule,10.1016/j.neucom.2008.11.011,2009-06-01,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W2132046479,Recursive hybrid decomposition with reduced pattern training,10.3233/his-2009-0085,2009-10-09,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W2146875964,Implementation and Evaluation of Modular Neural Networks in a Multiple Processor System on Chip to Classify Electric Disturbance,10.1109/cse.2009.36,2009-01-01,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W2148337628,Partitioning strategies for modular neural networks,10.1109/ijcnn.2009.5178676,2009-06-01,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W2152152502,Tree Architecture Pattern Distributor: a task decomposition classification approach,10.1109/ijcnn.2009.5178850,2009-06-01,2009,Tlate,2009,1992.0,2009.0,0.0,163.0,163.0
+W1963842514,A novel Bayesian learning method for information aggregation in modular neural networks,10.1016/j.eswa.2009.06.104,2010-03-01,2010,Tlate,2010,1992.0,2010.0,0.0,163.0,163.0
+W2002549830,A matrix modular neural network based on task decomposition with subspace division by adaptive affinity propagation clustering,10.1016/j.apm.2010.03.027,2010-12-01,2010,Tlate,2010,1992.0,2010.0,0.0,163.0,163.0
+W2062316917,Face recognition using modular Neural Networks,10.1109/icste.2010.5608884,2010-10-01,2010,Tlate,2010,1992.0,2010.0,0.0,163.0,163.0
+W2098631436,A nonexclusive task decomposition method for modular neural networks,10.1109/ijcnn.2010.5596840,2010-07-01,2010,Tlate,2010,1992.0,2010.0,0.0,163.0,163.0
+W2156413426,Classification using redundant mapping in modular neural networks,10.1109/nabic.2010.5716375,2010-12-01,2010,Tlate,2010,1992.0,2010.0,0.0,163.0,163.0
+W2027810248,NONLINEAR SYSTEM IDENTIFICATION AND CONTROL BASED ON MODULAR NEURAL NETWORKS,10.1142/s0129065711002869,2011-08-01,2011,Tlate,2011,1992.0,2011.0,0.0,163.0,163.0
+W2116153733,Modularity adaptation in cooperative coevolution of feedforward neural networks,10.1109/ijcnn.2011.6033287,2011-07-01,2011,Tlate,2011,1992.0,2011.0,0.0,163.0,163.0
+W2119031599,Modular neural networks for multi-class object recognition,10.1109/icra.2011.5979822,2011-05-01,2011,Tlate,2011,1992.0,2011.0,0.0,163.0,163.0
+W2160343642,On exploiting sparsity in CANFIS neuro-fuzzy modular network learning by second-order stagewise backpropagation,10.1109/fskd.2011.6019560,2011-07-01,2011,Tlate,2011,1992.0,2011.0,0.0,163.0,163.0
+W2073607188,A block-approximate local Hessian-matrix analysis for CANFIS neuro-fuzzy modular network learning,10.1109/fuzz-ieee.2012.6251277,2012-06-01,2012,Tlate,2012,1992.0,2012.0,0.0,163.0,163.0
+W2089109429,A Dimensionality Reduction Approach for Modular Neural Networks,10.1109/ictai.2012.166,2012-11-01,2012,Tlate,2012,1992.0,2012.0,0.0,163.0,163.0
+W2142585258,A New MNN's Training Method with Empirical Study,10.1109/gcis.2012.35,2012-11-01,2012,Tlate,2012,1992.0,2012.0,0.0,163.0,163.0
+W2009933819,A Novel Topology in Modular Ann Approach for Multi-Modal Concept Identification and Image Retrieval,10.1080/10798587.2013.863041,2013-12-04,2013,Tlate,2013,1992.0,2013.0,0.0,163.0,163.0
+W2036963452,Regression Analysis Using Modular Structured Neural Network,10.1109/candar.2013.45,2013-12-01,2013,Tlate,2013,1992.0,2013.0,0.0,163.0,163.0
+W2053104821,Be expert in multiple aspects and good at many modular neural network with reduced subnet relative training complexity,10.1109/icca.2013.6565054,2013-06-01,2013,Tlate,2013,1992.0,2013.0,0.0,163.0,163.0
+W2198615221,Architecture of Modular Neural Network in Pattern Recognition,10.1007/978-3-642-33021-6_17,2013-01-01,2013,Tlate,2013,1992.0,2013.0,0.0,163.0,163.0
+W1969050738,An online self-adaptive modular neural network for time-varying systems,10.1016/j.neucom.2012.09.038,2014-02-01,2014,Tlate,2014,1992.0,2014.0,0.0,163.0,163.0
+W1992713566,A brain-like multi-hierarchical modular neural network with applications to gas concentration forecasting,10.1109/ijcnn.2014.6889501,2014-07-01,2014,Tlate,2014,1992.0,2014.0,0.0,163.0,163.0
+W2084851223,RETRACTED: A modular neural network architecture with concept,10.1016/j.neucom.2012.06.051,2014-02-01,2014,Tlate,2014,1992.0,2014.0,0.0,163.0,163.0
+W2089161920,A modular neural network architecture that selects a different set of features per module,10.1109/ijcnn.2014.6889640,2014-07-01,2014,Tlate,2014,1992.0,2014.0,0.0,163.0,163.0
+W2732554084,MULTIPLE NEURAL NETWORK MODELS GENERATOR WITH COMPLEXITY ESTIMATION AND SELF-ORGANIZATION ABILITIES,10.47839/ijc.4.3.358,2014-08-01,2014,Tlate,2014,1992.0,2014.0,0.0,163.0,163.0
+W812183607,Modular neural networks with radial neural columnar architecture,10.1016/j.bica.2015.06.001,2015-07-01,2015,Tlate,2015,1992.0,2015.0,0.0,163.0,163.0
+W2556712984,Ant colony optimization for the design of Modular Neural Networks in pattern recognition,10.1109/ijcnn.2016.7727194,2016-07-01,2016,Tlate,2016,1992.0,2016.0,0.0,163.0,163.0
+W2586313160,Application of Unnormalized Neurostructural Models ANFIS for the Tasks of Binary Classification,10.1016/j.procs.2017.01.113,2017-01-01,2017,Tlate,2017,1992.0,2017.0,0.0,163.0,163.0
+W2765548310,Multi-task Modular Backpropagation for Feature-Based Pattern Classification,10.1007/978-3-319-70136-3_59,2017-01-01,2017,Tlate,2017,1992.0,2017.0,0.0,163.0,163.0
+W2791171521,Methodological Research for Modular Neural Networks Based on “an Expert With Other Capabilities”,10.4018/jgim.2018040105,2018-04-01,2018,Tlate,2018,1992.0,2018.0,0.0,163.0,163.0
+W2890971822,Coevolutionary multi-task learning for feature-based modular pattern classification,10.1016/j.neucom.2018.08.011,2018-11-01,2018,Tlate,2018,1992.0,2018.0,0.0,163.0,163.0
+W2962946550,DNN Architecture for High Performance Prediction on Natural Videos Loses Submodule’s Ability to Learn Discrete-World Dataset,10.1162/isal_a_00201,2019-01-01,2019,Tlate,2019,1992.0,2019.0,0.0,163.0,163.0
+W2993449774,A Selective Modular Neural Network Framework,10.1109/icawst.2019.8923334,2019-10-01,2019,Tlate,2019,1992.0,2019.0,0.0,163.0,163.0
+W3125175941,A review of modularization techniques in artificial neural networks,10.1007/s10462-019-09706-7,2019-04-04,2019,Tlate,2019,1992.0,2019.0,0.0,163.0,163.0
+W2983461979,A feature clustering-based adaptive modular neural network for nonlinear system modeling,10.1016/j.isatra.2019.11.015,2020-05-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W2984927693,A Novel Cooperative Divide-and-Conquer Neural Networks Algorithm,10.4018/978-1-7998-1786-4.ch011,2020-01-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W3037619791,Design of a self-organizing reciprocal modular neural network for nonlinear system modeling,10.1016/j.neucom.2020.06.056,2020-10-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W3089988818,A Self-Organizing Modular Neural Network for Nonlinear System Modeling,10.1109/ijcnn48605.2020.9207263,2020-07-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W3092033494,An online self-organizing modular neural network for nonlinear system modeling,10.1016/j.asoc.2020.106777,2020-12-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W3094171094,Development and Testing of Approach for Separated Training of Branches of Multi-Task Convolutional Neural Networks,10.1109/ecai50035.2020.9223219,2020-06-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W3114504573,A Self-adaptive Multi-hierarchical Modular Neural Network for Complex Problems,10.1007/978-3-030-65955-4_18,2020-01-01,2020,Tlate,2020,1992.0,2020.0,0.0,163.0,163.0
+W3176217998,Stabilization of the Modular Selective Neural Network Model Based on Inter-Class Correlation,10.1109/cybconf51991.2021.9464136,2021-06-08,2021,Tlate,2021,1992.0,2021.0,0.0,163.0,163.0
+W3202211871,Two phase learning technique in modular neural network for pattern classification of handwritten Hindi alphabets,10.1016/j.mlwa.2021.100174,2021-12-01,2021,Tlate,2021,1992.0,2021.0,0.0,163.0,163.0
+W4252623634,Design of a locally interconnected modular neural network,10.1109/cac53003.2021.9727439,2021-10-22,2021,Tlate,2021,1992.0,2021.0,0.0,163.0,163.0
+W3202786415,NOx Emissions Prediction With a Brain-Inspired Modular Neural Network in Municipal Solid Waste Incineration Processes,10.1109/tii.2021.3116528,2022-07-01,2022,Tlate,2022,1992.0,2022.0,0.0,163.0,163.0
+W4286267539,Design of a modular neural network based on an improved soft subspace clustering algorithm,10.1016/j.eswa.2022.118219,2022-12-01,2022,Tlate,2022,1992.0,2022.0,0.0,163.0,163.0
+W4312898580,Inductive Parallel Learning for Multiple Classification Problems,10.1109/ijcnn55064.2022.9892319,2022-07-18,2022,Tlate,2022,1992.0,2022.0,0.0,163.0,163.0
+W4324119329,Design of a self-organizing modular neural network with inter-module connections,10.1109/cac57257.2022.10055925,2022-11-25,2022,Tlate,2022,1992.0,2022.0,0.0,163.0,163.0
+W4389935880,Automated modeling of nonlinear systems using fuzzy modular neural network,10.3233/jifs-232396,2024-02-14,2024,Tlate,2024,1992.0,2024.0,0.0,163.0,163.0

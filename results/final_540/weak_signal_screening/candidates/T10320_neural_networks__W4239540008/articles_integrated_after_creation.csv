@@ -1,1 +1,286 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1547211556,Knowledge Discovery from fMRI Brain Images by Logical Regression Analysis,10.1007/3-540-44418-1_17,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,335.0,335.0
+W2030808009,&lt;title&gt;Multivariate segmentation of fMRI for human brain mapping&lt;/title&gt;,10.1117/12.383410,2000-04-20,2000,Tlate,2000,1999.0,2000.0,0.0,335.0,335.0
+W2143084910,Comparison of two exploratory data analysis methods for fMRI: fuzzy clustering vs. principal component analysis,10.1016/s0730-725x(99)00102-2,2000-01-01,2000,Tlate,2000,1999.0,2000.0,0.0,335.0,335.0
+W4239821560,Estimation and detection of event‐related fMRI signals with temporally correlated noise: A statistically efficient and unbiased approach,10.1002/1097-0193(200012)11:43.3.co;2-x,2000-12-01,2000,Tlate,2000,1999.0,2000.0,0.0,335.0,335.0
+W1496995042,Hierarchical Clustering of Functional MRI Time-Series by Deterministic Annealing,10.1007/3-540-39949-6_8,2001-01-01,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W1969098987,Criteria for the rank ordering of fMRI independent components,10.1016/s1053-8119(01)91457-0,2001-06-01,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W2018949800,EvIdent™: a functional magnetic resonance image analysis system,10.1016/s0933-3657(00)00095-6,2001-01-01,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W2037689447,&lt;title&gt;Optimized knowledge-based motion correction of fMRI time series using parallel algorithms&lt;/title&gt;,10.1117/12.428155,2001-05-21,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W2049880769,Pitfalls in the Clustering of Neuroimage Data and Improvements by Global Optimization Strategies,10.1006/nimg.2001.0792,2001-07-01,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W2071321660,&lt;title&gt;Analysis of event-related fMRI using nonlinear regression self-organizing map neural network&lt;/title&gt;,10.1117/12.428153,2001-05-21,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W3165143807,Knowledge Discovery from Functional Brain Images by Logical Regression Analysis,10.1527/tjsai.16.212,2001-01-01,2001,Tlate,2001,1999.0,2001.0,0.0,335.0,335.0
+W1487924089,Model Based Spatial and Temporal Similarity Measures between Series of Functional Magnetic Resonance Images,10.1007/3-540-45787-9_64,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W1505022843,Supervised map ICA: applications to brain functional MRI,10.1109/iconip.2002.1201895,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W1586988059,Rule Discovery from fMRI Brain Images by Logical Regression Analysis,10.1007/3-540-45884-0_15,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W1971451140,Multivariate Model Specification for fMRI Data,10.1006/nimg.2002.1094,2002-08-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2016521099,Fuzzy clustering of fMRI data: toward a theoretical basis for choosing the fuzziness index,10.1117/12.467054,2002-05-15,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2040125807,Knowledge-based approach for functional MRI analysis by SOM neural network using prior labels from Talairach stereotaxic space,10.1117/12.463603,2002-04-22,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2073279929,Power spectrum ranked independent component analysis of a periodic fMRI complex motor paradigm,10.1002/hbm.10081,2002-12-02,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2081624156,Node merging in Kohonen’s self-organizing mapping of fMRI data,10.1016/s0933-3657(02)00006-4,2002-05-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2100802064,Spatio-temporal decorrelated activity patterns in functional MRI data during real and imagined motor tasks,10.1016/s0925-2312(02)00531-3,2002-12-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2105206669,On complex infomax applied to functional MRI data,10.1109/icassp.2002.5743965,2002-05-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2159190721,A hierarchical density-based clustering analysis of auditory fMRI activation data,10.1109/nnsp.2001.943106,2002-11-13,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W2350595282,Blind source separation for fmri signals using spatial independent component analysis,10.3321/j.issn:1000-6737.2003.01.015,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,335.0,335.0
+W1487053799,Peculiarity Oriented Mining in Multiple Human Brain Data,10.1007/978-3-540-45080-1_99,2003-01-01,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W1631310158,Dynamical components analysis of fMRI data,10.1109/isbi.2002.1029410,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W1900406160,Detection of non-stationarities in functional MRI data sets using the multilevel hypermap architecture,10.1109/ijcnn.1999.836270,2003-01-22,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W1947634546,Local-to-global topological methods in data analysis and applications to fMRI of human brain,10.1109/ijcnn.1999.831093,2003-01-22,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W1978350143,Analysis of brain fMRI time-series using HRF knowledge-based correlation classifier on unsupervised self-organizing neural network map,10.1117/12.480667,2003-05-02,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2016417402,Model-free functional MRI analysis using transformation-based methods,10.1117/12.487368,2003-04-04,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2041387778,Eliminating indeterminacy in ICA,10.1016/s0925-2312(01)00710-x,2003-01-01,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2064563223,Adaptive analysis of fMRI data,10.1016/s1053-8119(03)00077-6,2003-07-01,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2091278087,Dynamical components analysis of fMRI data through kernel PCA,10.1016/s1053-8119(03)00316-1,2003-09-01,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2103110216,An ICA algorithm for analyzing multiple data sets,10.1109/icip.2002.1040077,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2160392474,Independent component imaging of disease signatures,10.1109/isbi.2002.1029293,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2166861507,Comparison of two methods of analysis on hand motor functional MRI: statistical method and independent component analysis,10.1109/iembs.2002.1106216,2003-06-26,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W2531974280,A new composite ICA algorithm and its application in fMRI data processing,10.1109/icccas.2002.1178977,2003-08-27,2003,Tlate,2003,1999.0,2003.0,0.0,335.0,335.0
+W1499403614,Application of ICA Method for Detecting Functional MRI Activation Data,10.1007/978-3-540-28647-9_119,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1504489083,Spatial ICA of fMRI data in time windows,10.1063/1.1835228,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1540069849,Fuzzy cluster analysis of fMRI data on memory consolidated through elaborative rehearsal by the Method of Loci,10.1109/apbme.2003.1302619,2004-07-09,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1547027937,Solving Incrementally the Fitting and Detection Problems in fMRI Time Series,10.1007/978-3-540-30136-3_88,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1554964507,Blind processing in neuroimaging: application to FMRI,10.1109/icarcv.2002.1234940,2004-01-24,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1971575144,MODEL-FREE FUNCTIONAL MRI ANALYSIS USING TOPOGRAPHIC INDEPENDENT COMPONENT ANALYSIS,10.1142/s0129065704002017,2004-08-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1993744538,Improved Infomax algorithm of independent component analysis applied to fMRI data,10.1117/12.534673,2004-05-12,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W2019008328,Peculiarity oriented fMRI brain data analysis for studying human multi-perception mechanism,10.1016/j.cogsys.2004.03.005,2004-09-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W2043900368,A composite ICA algorithm and the application in localization of brain activities,10.1016/j.neucom.2003.08.002,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W2090664364,Validating the independent components of neuroimaging time series via clustering and visualization,10.1016/j.neuroimage.2004.03.027,2004-07-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W2138820388,Denoising of functional MRI using ICA,10.1109/ispa.2003.1296959,2004-07-09,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W2145617653,Robust centroid determination of noisy data using FCM and domain specific partitioning,10.1109/nafips.2003.1226788,2004-06-22,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W2541843830,Icasso: software for investigating the reliability of ICA estimates by clustering and visualization,10.1109/nnsp.2003.1318025,2004-10-19,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W4241115533,Validating the independent components of neuroimaging time series via clustering and visualization,10.1016/s1053-8119(04)00166-1,2004-05-01,2004,Tlate,2004,1999.0,2004.0,0.0,335.0,335.0
+W1492564612,Machine Learning for Analyzing Human Brain Function,10.1007/11430919_1,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W1518842243,Cognitive states classification from FMRI data using support vector machines,10.1109/icmlc.2004.1378531,2005-04-12,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W1527791496,Functional MRI Analysis by a Novel Spatiotemporal ICA Algorithm,10.1007/11550822_105,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W1554628949,Analysis of Event-Related fMRI Data Using Diffusion Maps,10.1007/11505730_54,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2017090785,Double Simulated Annealing for Functional MRI Analysis,10.29977/jciie.200511.0006,2005-11-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2018933598,Exploratory data analysis methods applied to fMRI,10.1117/12.601004,2005-03-28,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2035214161,"Analysis of ""Scanner Ferquency"" Noise in Fmri Timeseries",10.1109/iembs.2005.1615623,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2100087718,An Over-Complete Independent Component Analysis (ICA) Approach to Magnetic Resonance Image Analysis,10.1109/iembs.2005.1617133,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2107757737,Classifying cognitive states from fMRI data using neural networks,10.1109/ijcnn.2004.1381114,2005-03-21,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2129581147,Delay Correlation Subspace Decomposition Algorithm and Its Application in fMRI,10.1109/tmi.2005.859211,2005-12-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2138838210,Nonlinear Canonical Correlation Analysis of fMRI Signals Using HDR Models,10.1109/iembs.2005.1615832,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2144459449,Neuronal Clustering of Brain fMRI Images,10.1007/11590316_43,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2147788916,Activation detection on FMRI time series using hidden Markov model,10.1109/cne.2005.1419671,2005-04-19,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2157241411,3D spatial analysis of fMRI data: a comparison of ICA and GLM analysis on a word perception task,10.1109/ijcnn.2004.1381024,2005-01-31,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2163165533,Fuzzy canonical correlation and cluster analysis for brain mapping on long term memory consolidated by mnemonics,10.1109/fuzzy.2004.1375708,2005-02-22,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2534988866,Finding Hidden Factors in Large Spatiotemporal Data Sets,10.1109/icnnb.2005.1614534,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W2547578726,Bayesian radial basis function network for modeling fMRI data,10.1109/iembs.2004.1403191,2005-03-21,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W3142947178,Semi-blind ICA of FMRI: a method for utilizing hypothesis-derived time courses in a spatial ICA analysis,10.1109/mlsp.2004.1423005,2005-04-25,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W3143951085,DOUBLE SIMULATED ANNEALING FOR FUNCTIONAL MRI ANALYSIS,10.1080/10170660509509318,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W4242979215,Finding Hidden Factors in Large Spatiotemporal Data Sets,10.1109/icnnb.2005.1614696,2005-01-01,2005,Tlate,2005,1999.0,2005.0,0.0,335.0,335.0
+W1510455960,Region of Interest Based Independent Component Analysis,10.1007/11893028_117,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W1539734067,Stimulus Related Data Analysis by Structured Neural Networks,10.1007/11893295_29,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W1542406929,Unifying Genetic Algorithm and Clustering Method for Recognizing Activated fMRI Time Series,10.1007/11739685_25,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W1964819812,Estimation of the intrinsic dimensionality of fMRI data,10.1016/j.neuroimage.2005.07.054,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2011051356,IR principles for content-based indexing and retrieval of functional brain images,10.1145/1183614.1183751,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2027358085,Application of artificial neural network to fMRI regression analysis,10.1016/j.neuroimage.2005.08.002,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2097354388,An Optimal Independent Component Analysis Approach for Functional Magnetic Resonance Imaging Data,10.1109/iih-msp.2006.55,2006-12-18,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2100687471,SPATIO-TEMPORAL MODELING AND ANALYSIS OF fMRI DATA USING NARX NEURAL NETWORK,10.1142/s0129065706000561,2006-04-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2102894671,Peculiarity Oriented Multi-Aspect Brain Data Analysis for Studying Human Multi-Perception Mechanism,10.1109/saintw.2005.1620036,2006-05-06,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2107013217,Feature-selective ICA and Its Convergence Properties,10.1109/icassp.2005.1416291,2006-10-04,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2116139623,Hidden Markovian Modeling and Analysis of Multiple-Event-Sequence-Based Random Processes. Application to Robust Detection of Brain Functional Activation,10.1109/icassp.2006.1661471,2006-08-03,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2121202811,Sample Dependence Correction for Order Selection in fMRI Analysis,10.1109/isbi.2006.1625107,2006-05-25,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2131549735,NARX Neural Networks for Dynamical Modelling of fMRI Data,10.1109/ijcnn.2006.246729,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2133126504,Element Space Partially Adaptive Stap: A Method ROR Detecting Brain Activation Regions in Real Fmri Human Data,10.1109/nebc.2006.1629750,2006-05-25,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2145284222,Realtime fMRI pattern-classification using artificial neural networks,10.1055/s-2006-939327,2006-03-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2161181997,Hidden process models,10.1145/1143844.1143899,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2163152066,Exploratory Approach to fMRI Study with Fuzzy Clustering and General Linear Model,10.1109/fuzzy.2006.1681857,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2166853423,Model-free Region Of Interest Based Analysis of fMRI Data,10.1109/melcon.2006.1653142,2006-08-03,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W2544764252,Clustering Analysis for fMRI Dataset based on ISODATA Algorithm,10.1109/icnnb.2005.1614886,2006-04-28,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W4240405842,A Combined SPM-ICA Approach to fMRI,10.1109/iembs.2006.4397503,2006-08-01,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W4249793958,Spatial SVM for feature selection and fMRI activation detection,10.1109/ijcnn.2006.1716278,2006-10-30,2006,Tlate,2006,1999.0,2006.0,0.0,335.0,335.0
+W1511586888,Classification in Very High Dimensional Problems with Handfuls of Examples,10.1007/978-3-540-74976-9_22,2007-08-29,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W1564883724,A Toolbox for Model-Free Analysis of fMRI Data,10.1007/978-3-540-74494-8_27,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W1575416741,Hierarchical Models,10.1016/b978-012372560-8/50011-5,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W1963655132,Graphical Model-Based ICA Applied to the Analysis of fMRI and MRI Time Series,10.1109/ijcnn.2007.4371205,2007-08-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W1976772801,A Monospectral Approach for fMRI Analysis using Kohonen Self-Organized Networks,10.1109/isda.2007.19,2007-10-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2061095108,WITHDRAWN: Erratum to “Extending ICA for finding jointly dependent components from two related data sets” by J. Karhunen and T. Ukkonen [Neurocomputing 70 (2007) 2969–2979],10.1016/j.neucom.2007.10.001,2007-10-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2063950545,Detection of fine-scale activity patterns by integration of information in local regions,10.1117/12.710227,2007-03-08,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2082191514,Complex ICA of Brain Imaging Data [Life Sciences],10.1109/sp.2007.904742,2007-09-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2091793926,Exploratory analysis of functional MRI data using HSOM and HTMP,10.1117/12.720730,2007-04-09,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2096969249,Cognitive States Detection in fMRI using incremental P,10.1109/iccsa.2007.58,2007-08-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2116184082,Clustering Principal Components for Identification and Analysis of Prime Activity and Accompanying Activities in Scattered fMRI Data,10.1109/iccima.2007.128,2007-12-13,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2123577908,Interactive Mining of Functional MRI Data,10.1109/sitis.2007.151,2007-12-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2129142957,fMRI Brain Image Retrieval Based on ICA Components,10.1109/enc.2007.32,2007-09-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2129160962,Multivariate strategies in functional magnetic resonance imaging,10.1016/j.bandl.2006.12.004,2007-08-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2135865215,Toward content-based indexing and retrieval of brain images,10.5555/1931390.1931442,2007-05-30,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2156163061,Bilinear Discriminant Component Analysis,10.5555/1248659.1248696,2007-12-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2168307178,FMRI BASELINE DRIFT ESTIMATION METHOD BY MDL PRINCIPLE,10.1109/isbi.2007.356891,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2224564818,Feature extraction and matching in content-based retrieval of functional magnetic resonance images,10.7282/t3pg1s6q,2007-01-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W2268222633,Improving the Performance of ICA Algorithm for fMRI Simulated Data Analysis Using Temporal and Spatial Filters in the Preprocessing Phase,10.22038/ijmp.2007.7695,2007-06-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W4242041958,A Monospectral Approach for fMRI Analysis using Kohonen Self-Organized Networks,10.1109/isda.2007.4389601,2007-10-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W4248733830,fMRI Brain Image Retrieval Based on ICA Components,10.1109/enc.2007.4351419,2007-09-01,2007,Tlate,2007,1999.0,2007.0,0.0,335.0,335.0
+W1480005468,Probabilistic Anatomo-Functional Parcellation of the Cortex: How Many Regions?,10.1007/978-3-540-85990-1_48,2008-01-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W187063312,Multivariate Functional Data Discrimination Using ICA: Analysis of Hippocampal Differences in Alzheimer's Disease,10.1007/978-3-7908-2062-1_25,2008-01-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2057633983,Feature selection and classification of multiparametric medical images using bagging and SVM,10.1117/12.770615,2008-03-06,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2060499178,Independent component analysis of functional MRI data,10.1109/tencon.2008.4766666,2008-11-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2070447401,New methods for fMRI data processing based on locally linear embeddings,10.1117/12.776453,2008-02-14,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2101147896,Identification of Brain Image Biomarkers by Optimized Selection of Multimodal Independent Components,10.1109/ssiai.2008.4512285,2008-03-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2107612479,On ICA of complex-valued fMRI: Advantages and order selection,10.1109/icassp.2008.4517663,2008-03-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2107784829,Hyper-parameters Optimization and Validation of Brain Image Regression,10.1109/wcica.2008.4593303,2008-06-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2125329240,A monospectral approach for fMRI analysis using Kohonen self-organised networks and objective dialectical classifiers,10.1504/ijica.2008.026969,2008-01-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2126047801,Kernel methods for fMRI pattern prediction,10.1109/ijcnn.2008.4633870,2008-06-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2130230648,Hierarchical mutual information clustering for an improved classification of fMRI data,10.1055/s-2008-1072867,2008-03-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2153213853,Chapter 14: A Comparative Study of ICA Based Approaches for Separation of Components in Functional MRI Sequences,10.1109/gmai.2008.9,2008-07-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2160995269,Neural network approach towards pattern classification using fMRI activation maps,10.1109/iccce.2008.4580614,2008-05-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2162425079,Discriminate Brain States from fMRI Images Using Fuzzy Support Vector Machines,10.1109/iita.2008.163,2008-12-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W2188478027,A SUPERVISED SINGULAR VALUE DECOMPOSITION FOR INDEPENDENT COMPONENT ANALYSIS OF fMRI,10.17615/jvaa-4e57,2008-01-01,2008,Tlate,2008,1999.0,2008.0,0.0,335.0,335.0
+W1588144526,fMRI Activation Detection by MultiScale Hidden Markov Model,10.1007/978-3-642-00727-9_28,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W1852849668,Support Vector Machines and Neural Networks for the Alzheimer’s Disease Diagnosis Using PCA,10.1007/978-3-642-02267-8_16,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W1964179670,"An ICA framework for integrating fMRI, ERP and genetic data",10.1109/isbi.2009.5193177,2009-06-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2029318887,Temporal kernel CCA and its application in multimodal neuronal data analysis,10.1007/s10994-009-5153-3,2009-11-13,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2041182153,Estimating intrinsic dimensionality of fMRI dataset incorporating an AR(1) noise model with cubic spline interpolation,10.1016/j.neucom.2008.04.003,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2091759426,A group study of simulated driving fMRI data by multi-set canonical correlation analysis,10.1016/s1053-8119(09)71183-8,2009-07-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2097850441,PyMVPA: a Python Toolbox for Multivariate Pattern Analysis of fMRI Data,10.1007/s12021-008-9041-y,2009-01-28,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2099369243,Combined SVM and PCA to Recognize the Brain Function from fMRI Images,10.1109/icbbe.2009.5162526,2009-06-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2102610262,Arabica: Robust ICA in a Pipeline,10.1007/978-3-642-00599-2_48,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2110404213,Clustering method for fMRI activation detection using optimal number of clusters,10.1109/ner.2009.5109262,2009-04-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2160451891,Brain fMRI processing and classification based on combination of PCA and SVM,10.1109/ijcnn.2009.5179085,2009-06-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2164359826,Enhance fMRI Data Analysis by RAICAR,10.1109/icbbe.2009.5162775,2009-06-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2169972752,Extracting activated regions of fMRI data using unsupervised learning,10.1109/ijcnn.2009.5178805,2009-06-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W2487173620,Significance Estimation in fMRI from Random Matrices,10.4018/978-1-60566-314-2.ch006,2009-01-01,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W63798431,FuncICA for Time Series Pattern Discovery,10.1137/1.9781611972795.7,2009-04-30,2009,Tlate,2009,1999.0,2009.0,0.0,335.0,335.0
+W119175851,Application of Self-organizing Maps in Functional Magnetic Resonance Imaging,10.5220/0002951300720080,2010-01-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W1582673689,Unsupervised Learning of Brain States from fMRI Data,10.1007/978-3-642-15745-5_25,2010-01-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W1989136605,On-Line fMRI Data Classification Using Linear and Ensemble Classifiers,10.1109/icpr.2010.1048,2010-08-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2002368590,Noise and Outlier Filtering in Heterogeneous Medical Data Sources,10.1109/dexa.2010.42,2010-08-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2014874018,Order Selection of the Linear Mixing Model for Complex-Valued FMRI Data,10.1007/s11265-010-0509-2,2010-08-05,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2017546712,Flexible complex ICA of fMRI data,10.1109/icassp.2010.5495005,2010-03-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2055371284,Classifier ensembles for fMRI data analysis: an experiment,10.1016/j.mri.2009.12.021,2010-05-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2082419915,A lattice computing approach for on-line fMRI analysis,10.1016/j.imavis.2009.10.004,2010-07-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2110725167,Pattern Classification and Analysis of Brain Maps through fMRI data with Multiple Methods,10.5120/490-801,2010-02-25,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2129783901,Multi-Class Sparse Bayesian Regression for Neuroimaging Data Analysis,10.1007/978-3-642-15948-0_7,2010-01-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2148472418,Boosted Dynamic Cognitive Activity Recognition from Brain Images,10.1109/icmla.2010.60,2010-12-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2155515508,Canonical correlation analysis applied to functional connectivity in MEG,10.1109/isbi.2010.5490400,2010-01-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W2170971691,Behavior-Constrained Support Vector Machines for fMRI Data Analysis,10.1109/tnn.2010.2060353,2010-10-01,2010,Tlate,2010,1999.0,2010.0,0.0,335.0,335.0
+W171357966,Pattern Based Morphometry,10.1007/978-3-642-23629-7_56,2011-01-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W1964810308,Dynamic Spatial Discrimination Maps of Discriminative Activation between Different Tasks Based on Support Vector Machines,10.4236/am.2011.21010,2011-01-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W1996588193,Correction: Mapping Informative Clusters in a Hierarchial Framework of fMRI Multivariate Analysis,10.1371/annotation/0cca502f-3308-44a1-9536-be92153df9ea,2011-02-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2005348929,Testing the ICA mixing matrix based on inter-subject or inter-session consistency,10.1016/j.neuroimage.2011.05.086,2011-09-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2100823094,Structural analysis of the cerebral cortex using blind source separation,10.1109/isbi.2011.5872416,2011-03-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2116828114,Tackling the Cognitive Processes That Underlie Brands' Assessments Using Artificial Neural Networks and Whole Brain fMRI Acquisitions,10.1109/prni.2011.22,2011-05-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2124572907,Exploring Whole Brain fMRI Data with Unsupervised Artificial Neural Networks,10.1109/prni.2011.23,2011-05-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2128623652,Performance comparison of machine learning algorithms and number of independent components used in fMRI decoding of belief vs. disbelief,10.1016/j.neuroimage.2010.11.002,2011-05-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2134765652,Visualization of nonlinear kernel models in neuroimaging by sensitivity maps,10.1016/j.neuroimage.2010.12.035,2011-04-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W2144382539,Order detection for fMRI analysis: Joint estimation of downsampling depth and order by information theoretic criteria,10.1109/isbi.2011.5872574,2011-03-01,2011,Tlate,2011,1999.0,2011.0,0.0,335.0,335.0
+W1557378587,Visual Exploration of Functional MRI Data,10.5772/48551,2012-08-29,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W1816341171,A Canonical Correlation Analysis Based Method for Improving BSS of Two Related Data Sets,10.1007/978-3-642-28551-6_12,2012-01-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W1871745854,Deriving Statistical Significance Maps for SVM Based Image Classification and Group Comparisons,10.1007/978-3-642-33415-3_89,2012-01-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W1970289007,Structured Sparsity Models for Brain Decoding from fMRI Data,10.1109/prni.2012.31,2012-07-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W1980967690,The Study about Optimizing fMRI Data with Modified GA,10.1109/iccect.2012.65,2012-12-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2006176101,Complex-valued analysis and visualization of fMRI data for event-related and block-design paradigms,10.1109/mlsp.2012.6349790,2012-09-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2015169750,Poster evaluation of the level set method by using similarity criterion (KCC) for clustering and analysis of functional MRI data,10.1109/iccabs.2012.6182657,2012-02-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2062796649,Mesh learning approach for brain data modeling,10.1109/siu.2012.6204798,2012-04-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2072251556,PaMiNI: A comprehensive system for mining frequent neuronal patterns of the human brain,10.1109/cbms.2012.6266302,2012-06-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2088178530,Distinguishing cognitive states using iterative classification,10.1145/2425333.2425354,2012-12-16,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2188450110,Cognitive States from Brain Images : SVM Approach,10.47893/ijcct.2012.1129,2012-04-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W2217427258,On the Creation of Generic fMRI Feature Networks Using 3-D Moment Invariants,10.1007/978-3-642-35428-1_17,2012-01-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W942062665,Use of Pattern-Information Analysis in Vision Science: A Pragmatic Examination,10.1007/978-3-642-35428-1_13,2012-01-01,2012,Tlate,2012,1999.0,2012.0,0.0,335.0,335.0
+W1964782706,Brain Decoding Based on Functional Magnetic Resonance Imaging Using Machine Learning: A Comparative Study,10.7763/ijmlc.2013.v3.287,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W1969003444,Improving the performance of active voxel selection in the analysis of fMRI data using genetic algorithms,10.1145/2490257.2490261,2013-09-19,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W1991458215,Unsupervised Spatiotemporal Analysis of FMRI Data Using Graph-Based Visualizations of Self-Organizing Maps,10.1109/tbme.2013.2258344,2013-09-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W1998824073,Anatomically-Constrained PCA for Image Parcellation,10.1109/prni.2013.16,2013-06-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W1998877105,Single trial decoding of belief decision making from EEG and fMRI data using independent components features,10.3389/fnhum.2013.00392,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2010354666,Enhancing Local Linear Models Using Functional Connectivity for Brain State Decoding,10.4018/ijcini.2013070103,2013-07-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2016596093,Testing Independent Component Patterns by Inter-Subject or Inter-Session Consistency,10.3389/fnhum.2013.00094,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2032557788,Representation of cognitive processes using the minimum spanning tree of local meshes,10.1109/embc.2013.6611113,2013-07-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2062985069,Functional Mesh Learning for pattern analysis of cognitive processes,10.1109/icci-cc.2013.6622239,2013-07-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2063553534,Modeling fMRI Data: Challenges and Opportunities,10.1007/s11336-013-9332-6,2013-03-08,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2112227963,A Similarity Retrieval Tool for Functional Magnetic Resonance Imaging Statistical Maps,10.4303/ijbdm/235531,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2155367389,Localizing and Comparing Weight Maps Generated from Linear Kernel Machine Learning Models,10.1109/prni.2013.40,2013-06-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2181972346,A Modified Infomax ICA Algorithm for fMRI Data Source Separation,10.19026/rjaset.5.4333,2013-05-15,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2186059681,Independent Component Analysis of Functional Magnetic Resonance Imaging (fMRI) Data: A simple Approach,10.19026/rjaset.5.4226,2013-05-30,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2240610814,Feature Selection via Sparse Regression for Classification of Functional Brain Networks,10.1007/978-3-642-42057-3_70,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2318749990,Review of Independent Component Analysis Methods for Brain Functional Networks,10.3724/sp.j.1260.2013.30004,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2540566909,Comparison of classification and dimensionality reduction methods used in fMRI decoding,10.1109/iranianmvip.2013.6779973,2013-09-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W2792706544,Detection of Brain Activity in Functional Magnetic Resonance Imaging Data using Matrix Factorization,10.19026/rjaset.5.4237,2013-05-30,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W27971500,Impact of Circularity Analysis on Classification Results: A Case Study in the Detection of Cocaine Addiction Using Structural MRI,10.1007/978-3-642-42017-7_8,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W4394125162,"Multivariate fMRI Analysis using Canonical Correlation Analysis instead of Classifiers, Comment on Todd et al.",10.6084/m9.figshare.787696,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W91183886,Feature Selection for Decoding of Cognitive States in Multiple-Subject Functional Magnetic Resonance Imaging Data,10.1007/978-81-322-0740-5_121,2013-01-01,2013,Tlate,2013,1999.0,2013.0,0.0,335.0,335.0
+W1019599220,Sparse ICA Based on Infinite Norm for fMRI Analysis,10.1007/978-3-319-13461-1_36,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W110373692,A Review of Hybrid Machine Learning Approaches in Cognitive Classification,10.1007/978-81-322-1602-5_70,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W137974921,Autocovariance Based PCA Method for fMRI Data,10.1007/978-3-319-09891-3_8,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W1973968025,SOM and MCODE methods of defining functional clusters in MRI of the brain,10.1109/embc.2014.6943695,2014-08-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W1979064692,Second order blind identification on the cerebral cortex,10.1016/j.jneumeth.2013.11.023,2014-02-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W1991874398,"Data-driven fusion of EEG, functional and structural MRI: A comparison of two models",10.1109/ciss.2014.6814108,2014-03-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2011402106,On the interpretation of weight vectors of linear models in multivariate neuroimaging,10.1016/j.neuroimage.2013.10.067,2014-02-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2047835715,Research issues and mining techniques in Brain Informatics,10.1109/iadcc.2014.6779391,2014-02-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2086778220,Semi-supervised learning of brain functional networks,10.1109/isbi.2014.6867794,2014-04-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2091344007,'Mind Reading': Hitting Cognition by Using ANNs to Analyze fMRI Data in a Paradigm Exempted from Motor Responses,10.5220/0005126400450052,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2094177372,Application of genetic algorithms and Gaussian Na&amp;#x00EF;ve Bayesian approach in pipeline for cognitive state classification,10.1109/iadcc.2014.6779504,2014-02-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2102336469,Multiclass fMRI data decoding and visualization using supervised self-organizing maps,10.1016/j.neuroimage.2014.02.006,2014-08-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2325428263,Large Scale Functional Connectivity for Brain Decoding,10.2316/p.2014.818-059,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2478870781,Regression Mixture Modeling for fMRI Data Analysis,10.1142/9789814611107_0009,2014-09-03,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W2509433624,Self-organizing maps and entropy applied to data analysis of functional magnetic resonance images,10.12988/ams.2014.310585,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W33357168,A Robust Feature Selection Method for Classification of Cognitive States with fMRI Data,10.1007/978-3-642-41674-3_11,2014-01-01,2014,Tlate,2014,1999.0,2014.0,0.0,335.0,335.0
+W1523963722,Feature selection using genetic algorithm for classification of schizophrenia using fMRI data,10.5829/idosi.jaidm.2015.03.01.04,2015-01-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W1812808956,An empirical comparison of different LDA methods in fMRI-based brain states decoding,10.3233/bme-151415,2015-08-17,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2044685455,Data-driven HRF estimation for encoding and decoding models,10.1016/j.neuroimage.2014.09.060,2015-01-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2214647526,A hybrid method for classifying cognitive states from fMRI data,10.1142/s0219635215500223,2015-09-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2314248762,fMRG Verilerinde Temel Bile&amp;#x015F;enler Analizi ve &amp;#x00D6;zyinemeli Boyut Eliminasyonu Kullanarak Boyut K&amp;#x00FC;&amp;#x00E7;&amp;#x00FC;ltme,10.1109/siu.2015.7130375,2015-05-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2323247676,Bili&amp;#x015F;sel durum analizi i&amp;#x007E;in beyin A&amp;#x011F;i modeli,10.1109/siu.2015.7130177,2015-05-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2337624703,FSSIKM: a Novel Approach for BrainInteraction Patterns,10.15680/ijirset.2015.0403091,2015-07-10,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2344014225,Survey on Feature Subset Selection Algorithmin Brain Interaction Patterns,10.15680/ijircce.2015.0303041,2015-06-18,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W4394102569,"ICA maps for ""Modulatory interactions between the default mode network and task positive networks in resting-state""",10.6084/m9.figshare.1402207,2015-01-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W4394194644,"ICA maps for ""Dynamic brain functional connectivity modulated by resting-state networks""",10.6084/m9.figshare.1402240,2015-01-01,2015,Tlate,2015,1999.0,2015.0,0.0,335.0,335.0
+W2255526591,fMRI Data Analysis Using Dempster-Shafer Method with Estimating Voxel Selectivity by Belief Measure,10.14569/ijacsa.2016.070143,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,335.0,335.0
+W2287247733,Control-group feature normalization for multivariate pattern analysis of structural MRI data using the support vector machine,10.1016/j.neuroimage.2016.02.044,2016-05-01,2016,Tlate,2016,1999.0,2016.0,0.0,335.0,335.0
+W2316780152,Natural image classification driven by human brain activity,10.1117/12.2216752,2016-03-29,2016,Tlate,2016,1999.0,2016.0,0.0,335.0,335.0
+W2467158138,Multivariate Analysis of Magnetic Resonance Imaging Signals of the Human Brain,10.2174/1568026616666160413135303,2016-08-02,2016,Tlate,2016,1999.0,2016.0,0.0,335.0,335.0
+W2523723680,Content-Based fMRI Brain Maps Retrieval,10.1007/978-3-319-47103-7_17,2016-01-01,2016,Tlate,2016,1999.0,2016.0,0.0,335.0,335.0
+W2573594877,Machine learning approach for classifying the cognitive states of the human brain with functional magnetic resonance imaging (fMRI),10.1109/icias.2016.7824133,2016-08-01,2016,Tlate,2016,1999.0,2016.0,0.0,335.0,335.0
+W2587862394,Sparsity Is Better with Stability: Combining Accuracy and Stability for Model Selection in Brain Decoding,10.3389/fnins.2017.00062,2017-02-17,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2729697425,Searching for nonlinear relationships in fMRI data with symbolic regression,10.1145/3071178.3071209,2017-07-01,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2745217710,Sparsity constrained model for the semantic features selection,10.1504/ijamc.2017.10006891,2017-01-01,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2762112736,Cluster Analysis of Functional Neuroimages Using Data Reduction and Competitive Learning Algorithms,10.1007/978-3-319-68195-5_7,2017-10-13,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2767121578,[P4–229]: METHOD OF MULTIVARIATE TIME‐DERIVATIVES: MODELING NEURAL DEGENERATION AND ITS ETIOLOGIES,10.1016/j.jalz.2017.06.2097,2017-07-01,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2773264444,Word prediction from fMRI data based on C-SVC and a series classifier,10.1109/iccke.2017.8167941,2017-10-01,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2787397967,Sparse feature selection method by Pareto-front exploration — Extraction of functional brain network and ROI for fMRI data,10.1109/ssci.2017.8285246,2017-11-01,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W4245880110,Sparsity constrained model for the semantic features selection,10.1504/ijamc.2017.085938,2017-01-01,2017,Tlate,2017,1999.0,2017.0,0.0,335.0,335.0
+W2767904624,Reproducibility of importance extraction methods in neural network based fMRI classification,10.1016/j.neuroimage.2018.06.076,2018-11-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2792437735,Clustering fMRI data with a robust unsupervised learning algorithm for neuroscience data mining,10.1016/j.jneumeth.2018.02.007,2018-04-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2801452233,Predicting Word from Brain Activity Using Joint Sparse Embedding with Domain Adaptation,10.1007/978-981-13-0020-2_48,2018-01-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2881888212,Brain Visual State Classification of fMRI Data Using Fuzzy Support Vector Machine,10.1007/978-981-13-0224-4_15,2018-07-10,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2887565720,Multi-Objective Cognitive Model: a Supervised Approach for Multi-subject fMRI Analysis,10.1007/s12021-018-9394-9,2018-08-09,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2888872040,Pattern Recognition Pipeline for Neuroimaging Data,10.1007/978-3-319-99978-4_24,2018-01-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2891284476,Consecutive Independence and Correlation Transform for Multimodal Fusion: Application to Eeg and Fmri Data,10.1109/icassp.2018.8462031,2018-04-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2902803684,AN FMRI STUDY OF NEURAL DECISION MAKING USING SUPPORT VECTOR MACHINE,10.20472/bmc.2018.008.021,2018-01-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2943740146,Cognitive State Classification using Genetic Algorithm based Linear Collaborative Discriminant Regression,10.1109/icsccc.2018.8703280,2018-12-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W4234049867,Towards Classifier Visualisation in 3D Source Space,10.1109/smc.2018.00022,2018-10-01,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W4393645639,Dataset: Methods For Computing The Maximum Performance Of Computational Models Of Fmri Responses.,10.5281/zenodo.1317564,2018-07-20,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W4394052869,Dataset: Methods For Computing The Maximum Performance Of Computational Models Of Fmri Responses.,10.5281/zenodo.1317563,2018-07-20,2018,Tlate,2018,1999.0,2018.0,0.0,335.0,335.0
+W2902180148,Multiway canonical correlation analysis of brain data,10.1016/j.neuroimage.2018.11.026,2019-02-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2938681215,Disjoint Subspaces for Common and Distinct Component Analysis: Application to Task FMRI Data,10.1109/ciss.2019.8693045,2019-03-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2945780177,Brain and Artificial Intelligence: From the Viewpoint of Spontaneous and Task-Evoked Brain Dynamics,10.1166/jctn.2019.8000,2019-03-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2947185659,Clustering Functional MRI Patterns with Fuzzy and Competitive Algorithms,10.1007/978-3-030-20805-9_12,2019-01-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2949305676,Sign-Consistency Based Variable Importance for Machine Learning in Brain Imaging,10.1007/s12021-019-9415-3,2019-03-27,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2951934357,Stochastic Rank Aggregation for the Identification of Functional Neuromarkers,10.1007/s12021-018-9412-y,2019-01-02,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2952662516,Voxelwise encoding models with non-spherical multivariate normal priors,10.1016/j.neuroimage.2019.04.012,2019-08-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2979307356,Nu Support Vector Machine in Prediction of Fluid Intelligence Using MRI Data,10.1007/978-3-030-31901-4_11,2019-01-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W2982630543,Semi-supervised Discriminative CCA for Estimating Viewed Image Categories from fMRI Data,10.1109/lifetech.2019.8884039,2019-03-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W3012096285,Modified Principal Component Analysis in sliding windowed fMRI data,10.1109/southeastcon42311.2019.9020664,2019-04-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W4310746865,Correlated Components Analysis - Extracting Reliable Dimensions in Multivariate Data,10.51628/001c.7125,2019-01-29,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W4394141472,Dataset for: Covariate-Adjusted Region-Referenced Generalized Functional Linear Model for EEG Data,10.6084/m9.figshare.9808412,2019-01-01,2019,Tlate,2019,1999.0,2019.0,0.0,335.0,335.0
+W3005279103,A heuristic information cluster search approach for precise functional brain mapping,10.1002/hbm.24944,2020-02-07,2020,Tlate,2020,1999.0,2020.0,0.0,335.0,335.0
+W3047823615,Detecting and visualizing differences in brain structures with SPHARM and functional data analysis,10.1016/j.neuroimage.2020.117209,2020-11-01,2020,Tlate,2020,1999.0,2020.0,0.0,335.0,335.0
+W3085991902,Application of the Kalman Filter in Functional Magnetic Resonance Image Data,10.31686/ijier.vol8.iss9.2657,2020-09-01,2020,Tlate,2020,1999.0,2020.0,0.0,335.0,335.0
+W3104392736,Exploration of Mapper-A Method for Topological Data Analysis,10.1109/ispds51347.2020.00036,2020-08-01,2020,Tlate,2020,1999.0,2020.0,0.0,335.0,335.0
+W3135521519,Efficient Feature Selection Technique based on Fast Fourier Transform with PSO-GA for Functional Magnetic Resonance Imaging,10.1109/iccakm50778.2021.9357742,2021-01-19,2021,Tlate,2021,1999.0,2021.0,0.0,335.0,335.0
+W3173406736,Towards Effective Classification of aMCI Based on Resting-State Multiscale Brain Features and Machine Learning Approaches,10.1155/2021/9975237,2021-01-01,2021,Tlate,2021,1999.0,2021.0,0.0,335.0,335.0
+W4210337607,Cognitive State Classification using Optimized Feature Selection Approach,10.1109/indicon52576.2021.9691622,2021-12-19,2021,Tlate,2021,1999.0,2021.0,0.0,335.0,335.0
+W4213285990,fMRI Neurofeedback: Brain State Classification in Real Time,10.1109/ispras53967.2021.00032,2021-12-01,2021,Tlate,2021,1999.0,2021.0,0.0,335.0,335.0
+W4393836233,"Datasets related to article ""Electrophysiological signatures of resting state networks predict cognitive deficits in stroke""",10.5281/zenodo.5385623,2021-09-02,2021,Tlate,2021,1999.0,2021.0,0.0,335.0,335.0
+W3135812869,Feature-Specific Denoising of Neural Activity for Natural Image Identification,10.1109/tcds.2021.3062067,2022-06-01,2022,Tlate,2022,1999.0,2022.0,0.0,335.0,335.0
+W4206120510,Kimesurface representation and tensor linear modeling of longitudinal data,10.1007/s00521-021-06789-8,2022-01-16,2022,Tlate,2022,1999.0,2022.0,0.0,335.0,335.0
+W4225123933,Depression Classification Using Frequent Subgraph Mining Based on Pattern Growth of Frequent Edge in Functional Magnetic Resonance Imaging Uncertain Network,10.3389/fnins.2022.889105,2022-04-29,2022,Tlate,2022,1999.0,2022.0,0.0,335.0,335.0
+W4309048042,Automatic diagnosis of schizophrenia and attention deficit hyperactivity disorder in rs-fMRI modality using convolutional autoencoder model and interval type-2 fuzzy regression,10.1007/s11571-022-09897-w,2022-11-12,2022,Tlate,2022,1999.0,2022.0,0.0,335.0,335.0
+W4318975545,Optimizing multivariate pattern classification in rapid event-related designs,10.1016/j.jneumeth.2023.109808,2023-03-01,2023,Tlate,2023,1999.0,2023.0,0.0,335.0,335.0
+W4385543279,Analyzing Task-based fMRI Time Series using Machine Learning,10.58530/2022/1909,2023-08-03,2023,Tlate,2023,1999.0,2023.0,0.0,335.0,335.0
+W4392552570,Predicting individual traits from models of brain dynamics accurately and reliably using the Fisher kernel,10.7554/elife.95125,2024-03-07,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0
+W4393229305,Protocol for predicting multivariate change of brain patterns using model-informed fMRI activations,10.1016/j.xpro.2024.102978,2024-06-01,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0
+W4394807658,Exploring an EM-algorithm for banded regression in computational neuroscience,10.1162/imag_a_00155,2024-05-01,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0
+W4396214721,singR: An R Package for Simultaneous Non-Gaussian Component Analysis for Data Integration,10.32614/rj-2023-084,2024-04-11,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0
+W4400942727,Constrained Independent Vector Analysis with Reference for Multi-Subject fMRI Analysis,10.1109/tbme.2024.3432273,2024-01-01,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0
+W4401070015,Identifying the Relationship Structure among Multiple Datasets Using Independent Vector Analysis: Application to Multi-task fMRI Data,10.1109/access.2024.3435526,2024-01-01,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0
+W4401636890,Generative Dynamical Models for Classification of rsfMRI Data,10.1162/netn_a_00412,2024-08-13,2024,Tlate,2024,1999.0,2024.0,0.0,335.0,335.0

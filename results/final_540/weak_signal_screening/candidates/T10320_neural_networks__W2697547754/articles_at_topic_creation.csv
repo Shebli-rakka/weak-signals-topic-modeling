@@ -1,6 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1986908562,"Recursive estimation: A unified approach to the identification estimation, and forecasting of hydrological systems",10.1016/0096-3003(85)90039-6,1985-11-01,1985,TOAfirst,1985,1988.0,1988.0,3.0,43.0,,0.9799,0.0201
-W2015624251,Identification and Analysis of Climatic Fields through Dot-Density Shading,10.1175/1520-0426(1986)0032.0.co;2,1986-09-01,1986,TOAfirst,1986,1988.0,1988.0,2.0,43.0,,0.9034,0.0966
-W2697547754,Updating of Daily Load Prediction in Power Systems Using AR-Models,10.1016/s1474-6670(17)59802-x,1986-05-01,1986,TOAfirst,1986,1988.0,1988.0,2.0,43.0,952.0,0.989,0.011
-W2119282819,Bus load modelling and forecasting,10.1109/59.192915,1988-05-01,1988,Tfirst,1988,1988.0,1988.0,0.0,43.0,952.0,0.9414,0.0585999999999999
-W2564069940,MODELING OF WEATHER DATA FOR HEATING AND COOLING LOAD CALUCULATION : A study on the component of diurnally periodic temperature,10.3130/aijax.391.0_39,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,43.0,952.0,0.9805,0.0194999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2023715426,Design and Implementation of An on-Line Load Forecasting Algorithm,10.1109/tpas.1982.317536,1982-09-01,1982,TOAfirst,1982,1989.0,1989.0,7.0,63.0,583.0
+W2319802628,Application of an MRAS Identifier to One-Day-Ahead Load Forecasting,10.9746/sicetr1965.19.787,1983-01-01,1983,TOAfirst,1983,1989.0,1989.0,6.0,63.0,583.0
+W2697547754,Updating of Daily Load Prediction in Power Systems Using AR-Models,10.1016/s1474-6670(17)59802-x,1986-05-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,63.0,583.0
+W1987270996,Maximizing long-term gas industry profits in two minutes in Lotus using neural network methods,10.1109/21.31036,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,63.0,
+W2169548144,Analysis and evaluation of five short-term load forecasting techniques,10.1109/59.41700,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,63.0,
+W2331818543,Precipitation process and analysis,10.1016/0004-6981(89)90078-4,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,63.0,
+W3216524591,An integrated load forecasting-load management simulator: its design and performance,10.1109/59.32476,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,63.0,583.0

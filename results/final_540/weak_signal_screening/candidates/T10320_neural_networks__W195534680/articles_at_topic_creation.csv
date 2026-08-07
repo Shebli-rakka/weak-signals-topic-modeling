@@ -1,8 +1,17 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W80774095,TAMPOPO: An Evolutionary Learning Machine Based on the Principle of Realtime Minimum Skyline Detection,10.1016/b978-0-12-037105-1.50011-7,1993-01-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,888.0,888.0,0.9897,0.0102999999999999
-W70449568,The ECOS Framework and the ECO Learning Method for Evolving Connectionist Systems,10.20965/jaciii.1998.p0195,1998-12-20,1998,TOAfirst,1998,2001.0,2001.0,3.0,888.0,888.0,0.9723,0.0276999999999999
-W1590519848,"Adaptive, Evolving, Hybrid Connectionist Systems for Image Pattern Recognition",10.1007/978-3-7908-1858-1_13,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,888.0,888.0,0.9972,0.0028
-W177933433,The Application of Hybrid Evolving Connectionist Systems to Image Classification,10.20965/jaciii.2000.p0057,2000-01-20,2000,TOAfirst,2000,2001.0,2001.0,1.0,888.0,888.0,0.9987,0.0012999999999999
-W195534680,ECOS — Evolving Connectionist Systems — a New/Old Paradigm for On-line Learning and Knowledge Engineering,10.1007/978-3-7908-1856-7_1,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,888.0,888.0,0.9956,0.0043999999999999
-W2144276202,Evolving fuzzy neural networks for supervised/unsupervised online knowledge-based learning,10.1109/3477.969494,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,888.0,,0.9981,0.0019
-W2462270045,"Brain-like Functions in Evolving Connectionist Systems for On-line, Knowledge-Based Learning",10.1142/9789812810304_0005,2001-02-01,2001,Tfirst,2001,2001.0,2001.0,0.0,888.0,888.0,0.9981,0.0019
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W80774095,TAMPOPO: An Evolutionary Learning Machine Based on the Principle of Realtime Minimum Skyline Detection,10.1016/b978-0-12-037105-1.50011-7,1993-01-01,1993,TOAfirst,1993,2003.0,2003.0,10.0,577.0,503.0
+W70449568,The ECOS Framework and the ECO Learning Method for Evolving Connectionist Systems,10.20965/jaciii.1998.p0195,1998-12-20,1998,TOAfirst,1998,2003.0,2003.0,5.0,577.0,503.0
+W1590519848,"Adaptive, Evolving, Hybrid Connectionist Systems for Image Pattern Recognition",10.1007/978-3-7908-1858-1_13,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,577.0,503.0
+W177933433,The Application of Hybrid Evolving Connectionist Systems to Image Classification,10.20965/jaciii.2000.p0057,2000-01-20,2000,TOAfirst,2000,2003.0,2003.0,3.0,577.0,503.0
+W195534680,ECOS — Evolving Connectionist Systems — a New/Old Paradigm for On-line Learning and Knowledge Engineering,10.1007/978-3-7908-1856-7_1,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,577.0,503.0
+W2462270045,"Brain-like Functions in Evolving Connectionist Systems for On-line, Knowledge-Based Learning",10.1142/9789812810304_0005,2001-02-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,577.0,503.0
+W1917891741,Representing a generalizations distribution table by connectionist networks for evolutionary rule discovery,10.1109/afss.1996.583626,2002-12-24,2002,TOAfirst,2002,2003.0,2003.0,1.0,577.0,503.0
+W1004567858,Evolving Processes and Evolving Connectionist Systems,10.1007/978-1-4471-3740-5_1,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W104394101,Evolving Connectionist-based Decision Support Systems,10.1007/978-3-540-37008-6_3,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W1580810813,Evolving Connectionist Systems for Supervised Learning,10.1007/978-1-4471-3740-5_3,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W2013457284,Adaptive speech recognition with evolving connectionist systems,10.1016/s0020-0255(03)00165-8,2003-11-01,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W2095885318,Evolving connectionist systems: A theory and a case study on adaptive speech recognition,10.1109/ijcnn.1999.836007,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W2150197630,Evolutionary optimisation of evolving connectionist systems,10.1109/cec.2002.1006995,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W2163175363,"Evolving connectionist systems for adaptive learning and knowledge discovery: Methods, tools, applications",10.1109/is.2002.1044223,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W2493364698,Evolving Connectionist Systems,10.1007/978-1-4471-3740-5,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0
+W4252429523,Evolving Connectionist Systems for Unsupervised Learning,10.1007/978-1-4471-3740-5_2,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,577.0,503.0

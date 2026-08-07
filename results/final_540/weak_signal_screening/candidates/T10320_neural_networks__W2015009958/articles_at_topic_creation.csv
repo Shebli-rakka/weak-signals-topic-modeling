@@ -1,8 +1,10 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2015009958,Granger-causality in multiple time series,10.1016/0304-4076(81)90024-5,1981-11-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,703.0,703.0,0.9678,0.0322
-W2122309280,A time‐series analysis method based on the directed transinformation,10.1002/ecja.4400670602,1984-01-01,1984,TOAfirst,1984,2001.0,2001.0,17.0,703.0,,0.9828,0.0171999999999999
-W2991332992,Causal analysis and statistical inference on possibly non-stationary time series,10.1017/cbo9781139051996.001,1997-02-20,1997,TOAfirst,1997,2001.0,2001.0,4.0,703.0,703.0,0.9464,0.0535999999999999
-W1996779446,Using partial directed coherence to describe neuronal ensemble interactions,10.1016/s0165-0270(99)00128-4,1999-12-01,1999,TOAfirst,1999,2001.0,2001.0,2.0,703.0,1704.0,0.9895,0.0104999999999999
-W1594370780,Chapter 3 Overcoming the limitations of correlation analysis for many simultaneously processed neural structures,10.1016/s0079-6123(01)30004-3,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,703.0,,0.9748,0.0252
-W2160909463,Temporal dynamics of information flow in the cerebral cortex,10.1016/s0925-2312(01)00517-3,2001-06-01,2001,Tfirst,2001,2001.0,2001.0,0.0,703.0,,0.9896,0.0103999999999999
-W2752377966,Granger causality graphs for multivariate time series,10.11588/heidok.00020749,2001-06-01,2001,Tfirst,2001,2001.0,2001.0,0.0,703.0,703.0,0.9615,0.0384999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2015009958,Granger-causality in multiple time series,10.1016/0304-4076(81)90024-5,1981-11-01,1981,TOAfirst,1981,2002.0,2002.0,21.0,868.0,1372.0
+W2122309280,A time‐series analysis method based on the directed transinformation,10.1002/ecja.4400670602,1984-01-01,1984,TOAfirst,1984,2002.0,2002.0,18.0,868.0,868.0
+W2991332992,Causal analysis and statistical inference on possibly non-stationary time series,10.1017/cbo9781139051996.001,1997-02-20,1997,TOAfirst,1997,2002.0,2002.0,5.0,868.0,1372.0
+W1996779446,Using partial directed coherence to describe neuronal ensemble interactions,10.1016/s0165-0270(99)00128-4,1999-12-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,868.0,1372.0
+W2062556296,Dose and time as variables of toxicity,10.1016/s0300-483x(99)00204-8,2000-04-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,868.0,868.0
+W1594370780,Chapter 3 Overcoming the limitations of correlation analysis for many simultaneously processed neural structures,10.1016/s0079-6123(01)30004-3,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,868.0,1372.0
+W2752377966,Granger causality graphs for multivariate time series,10.11588/heidok.00020749,2001-06-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,868.0,1372.0
+W2034018616,Multidimensional Directed Information and Its Application,10.1002/ecjc.1086,2002-01-04,2002,Tfirst,2002,2002.0,2002.0,0.0,868.0,1372.0
+W2121542264,Deconvolution of causal pulse and transient data,10.1109/imtc.1990.66011,2002-12-04,2002,Tfirst,2002,2002.0,2002.0,0.0,868.0,1372.0

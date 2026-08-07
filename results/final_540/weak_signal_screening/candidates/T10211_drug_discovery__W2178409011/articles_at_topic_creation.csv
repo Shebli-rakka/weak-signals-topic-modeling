@@ -1,7 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2178409011,Genetic Mechanisms Controlling the Induction of Polysubstrate Monooxygenase (P-450) Activities,10.1146/annurev.pa.21.040181.002243,1981-04-01,1981,TOAfirst,1981,1997.0,1997.0,16.0,407.0,675.0,0.9935,0.0064999999999999
-W2166260496,The Regulation of Cytochrome P-450 Gene Expression,10.1146/annurev.pa.26.040186.002001,1986-04-01,1986,TOAfirst,1986,1997.0,1997.0,11.0,407.0,675.0,0.9971,0.0029
-W2098008357,Characterization of Human Microsomal Cytochrome P-450 Enzymes,10.1146/annurev.pa.29.040189.001325,1989-04-01,1989,TOAfirst,1989,1997.0,1997.0,8.0,407.0,675.0,0.9959,0.0040999999999999
-W2121633072,Structural Basis of Selective Cytochrome P450 Inhibition,10.1146/annurev.pa.35.040195.000333,1995-04-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,407.0,,0.9956,0.0043999999999999
-W4250664271,Structural Basis of Selective Cytochrome P450 Inhibition,10.1146/annurev.pharmtox.35.1.29,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,407.0,,0.9526,0.0474
-W2006195537,P.1.100 Mirtazapine: An evaluation of the tolerability of initial doses of 15 and 30 mg in patients with major depressive disorder,10.1016/s0924-977x(97)88549-5,1997-09-01,1997,Tfirst,1997,1997.0,1997.0,0.0,407.0,675.0,0.9929,0.0070999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2085265284,Information Retrieval in Toxicology,10.1146/annurev.pa.20.040180.001441,1980-04-01,1980,TOAfirst,1980,1983.0,1983.0,3.0,45.0,45.0
+W2099403081,Advances in Ocular Pharmacology,10.1146/annurev.pa.20.040180.002215,1980-04-01,1980,TOAfirst,1980,1983.0,1983.0,3.0,45.0,45.0
+W1895067531,Mechanism of Action of Barbiturates,10.1146/annurev.pa.21.040181.000503,1981-04-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,45.0,45.0
+W2043194007,Receptor Adaptations to Centrally Acting Drugs,10.1146/annurev.pa.21.040181.002041,1981-04-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,45.0,45.0
+W2178409011,Genetic Mechanisms Controlling the Induction of Polysubstrate Monooxygenase (P-450) Activities,10.1146/annurev.pa.21.040181.002243,1981-04-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,45.0,45.0
+W2156217322,Pharmacodynamic Considerations in the Use of Diuretics,10.1146/annurev.pa.23.040183.000401,1983-04-01,1983,Tfirst,1983,1983.0,1983.0,0.0,45.0,45.0
+W2174557534,Mechanisms of Calcium Antagonist-Induced Vasodilation,10.1146/annurev.pa.23.040183.002105,1983-04-01,1983,Tfirst,1983,1983.0,1983.0,0.0,45.0,45.0

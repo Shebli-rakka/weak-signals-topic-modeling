@@ -1,13 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1976681019,Information graph model and application to online advertising,10.1145/2512875.2512878,2013-11-01,2013,TOAfirst,2013,2020.0,2020.0,7.0,175.0,,0.9934,0.0066
-W2524673005,Ad Recommendation for Sponsored Search Engine via Composite Long-Short Term Memory,10.1145/2964284.2967254,2016-10-01,2016,TOAfirst,2016,2020.0,2020.0,4.0,175.0,,0.9954,0.0046
-W2742322672,Local Algorithm for User Action Prediction Towards Display Ads,10.1145/3097983.3098089,2017-08-13,2017,TOAfirst,2017,2020.0,2020.0,3.0,175.0,,0.967,0.033
-W2945017395,ClickGraph: Web Page Embedding using Clickstream Data for Multitask Learning,10.1145/3308560.3314198,2019-05-13,2019,TOAfirst,2019,2020.0,2020.0,1.0,175.0,,0.9897,0.0102999999999999
-W2955380732,Graph Intention Network for Click-through Rate Prediction in Sponsored Search,10.1145/3331184.3331283,2019-07-18,2019,TOAfirst,2019,2020.0,2020.0,1.0,175.0,,0.9955,0.0044999999999999
-W2963250478,Beyond Keyword Targeting,10.1145/3331184.3331429,2019-07-18,2019,TOAfirst,2019,2020.0,2020.0,1.0,175.0,,0.9817,0.0182999999999999
-W2982902390,Multi-Interest Network with Dynamic Routing for Recommendation at Tmall,10.1145/3357384.3357814,2019-11-03,2019,TOAfirst,2019,2020.0,2020.0,1.0,175.0,,0.995,0.005
-W2994695002,Res-embedding for deep learning based click-through rate prediction modeling,10.1145/3326937.3341252,2019-08-05,2019,TOAfirst,2019,2020.0,2020.0,1.0,175.0,,0.9924,0.0076
-W3034246682,Metadata Matters in User Engagement Prediction,10.1145/3397271.3401201,2020-07-25,2020,Tfirst,2020,2020.0,2020.0,0.0,175.0,392.0,0.9959,0.0040999999999999
-W3081613822,FINET: Fine-grained Feature Interaction Network for Click-through Rate Prediction,10.1109/icaci49185.2020.9177810,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,175.0,392.0,0.9663,0.0336999999999999
-W3093601757,Deep Multifaceted Transformers for Multi-objective Ranking in Large-Scale E-commerce Recommender Systems,10.1145/3340531.3412697,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,175.0,,0.987,0.013
-W3099473271,GFEN: Graph Feature Extract Network for Click-Through Rate Prediction,10.1007/978-3-030-63836-8_37,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,175.0,392.0,0.9771,0.0229
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2955380732,Graph Intention Network for Click-through Rate Prediction in Sponsored Search,10.1145/3331184.3331283,2019-07-18,2019,TOAfirst,2019,2020.0,2020.0,1.0,297.0,297.0
+W2994695002,Res-embedding for deep learning based click-through rate prediction modeling,10.1145/3326937.3341252,2019-08-05,2019,TOAfirst,2019,2020.0,2020.0,1.0,297.0,297.0
+W2966123616,Deep Multi-Interest Network for Click-through Rate Prediction,10.1145/3340531.3412092,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W2996976629,Learning Feature Interactions with Lorentzian Factorization Machine,10.1609/aaai.v34i04.6119,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W2997024057,Deep Match to Rank Model for Personalized Click-Through Rate Prediction,10.1609/aaai.v34i01.5346,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W3081613822,FINET: Fine-grained Feature Interaction Network for Click-through Rate Prediction,10.1109/icaci49185.2020.9177810,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W3088827525,User Sequential Behavior Classification for Click-Through Rate Prediction,10.1007/978-3-030-59413-8_22,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W3092542003,Recommendation of Community Correction Measures Based on FFM-FTRL,10.1007/978-981-15-8462-6_71,2020-10-06,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W3093476971,Deep Interaction Machine,10.1145/3340531.3412077,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0
+W3099473271,GFEN: Graph Feature Extract Network for Click-Through Rate Prediction,10.1007/978-3-030-63836-8_37,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,297.0,297.0

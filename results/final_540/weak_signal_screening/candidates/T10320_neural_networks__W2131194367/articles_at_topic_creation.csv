@@ -1,8 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2131194367,"Neural networks, error-correcting codes, and polynomials over the binary n-cube",10.1109/18.42215,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,237.0,,0.9894,0.0106
-W1973859813,&lt;title&gt;Neural network application to error control coding&lt;/title&gt;,10.1117/12.21201,1990-08-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,237.0,237.0,0.9891,0.0109
-W1991264890,&lt;title&gt;High-order neural models for error-correcting code&lt;/title&gt;,10.1117/12.21202,1990-08-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,237.0,237.0,0.9954,0.0046
-W2031326818,A neural network architecture for the decoding of long constraint length convolutional codes,10.1109/ijcnn.1990.137556,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,237.0,1412.0,0.9976,0.0023999999999999
-W2040414844,&lt;title&gt;Performance evaluation of different neural network training algorithms in error control coding&lt;/title&gt;,10.1117/12.45008,1991-08-01,1991,Tfirst,1991,1991.0,1991.0,0.0,237.0,237.0,0.9968,0.0031999999999999
-W2101642095,On the use of neural networks for Hamming coding,10.1109/iscas.1991.176685,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,237.0,237.0,0.9984,0.0016
-W2173034275,A CELP codebook and search technique using a Hopfield net,10.1109/icassp.1991.150432,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,237.0,237.0,0.9953,0.0047
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4249489202,Bernoulli methods for predicting communication processor performance,10.1145/800201.807793,1982-01-01,1982,TOAfirst,1982,1990.0,1990.0,8.0,211.0,
+W3022641099,Error Detection,10.1016/b978-1-4831-8400-5.50017-6,1988-01-01,1988,TOAfirst,1988,1990.0,1990.0,2.0,211.0,
+W2131194367,"Neural networks, error-correcting codes, and polynomials over the binary n-cube",10.1109/18.42215,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,211.0,
+W1973859813,&lt;title&gt;Neural network application to error control coding&lt;/title&gt;,10.1117/12.21201,1990-08-01,1990,Tfirst,1990,1990.0,1990.0,0.0,211.0,211.0
+W1991264890,&lt;title&gt;High-order neural models for error-correcting code&lt;/title&gt;,10.1117/12.21202,1990-08-01,1990,Tfirst,1990,1990.0,1990.0,0.0,211.0,211.0
+W2031326818,A neural network architecture for the decoding of long constraint length convolutional codes,10.1109/ijcnn.1990.137556,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,211.0,1121.0

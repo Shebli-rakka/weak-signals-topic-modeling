@@ -1,6 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2043194007,Receptor Adaptations to Centrally Acting Drugs,10.1146/annurev.pa.21.040181.002041,1981-04-01,1981,TOAfirst,1981,1985.0,1985.0,4.0,95.0,3419.0,0.9906,0.0093999999999999
-W1982993250,Therapy selection in an expert medical consultation system for ocular herpes simplex,10.1016/0010-4825(84)90030-1,1984-01-01,1984,TOAfirst,1984,1985.0,1985.0,1.0,95.0,,0.9315,0.0685
-W2029278737,Clinically Desirable Drug Interactions,10.1146/annurev.pa.25.040185.000435,1985-04-01,1985,Tfirst,1985,1985.0,1985.0,0.0,95.0,,0.9878,0.0121999999999999
-W2939714402,Wenn wir schlafen und traumens,10.1016/0005-7967(85)90186-x,1985-01-01,1985,Tfirst,1985,1985.0,1985.0,0.0,95.0,1503.0,0.9935,0.0064999999999999
-W4236721941,Clinically Desirable Drug Interactions,10.1146/annurev.pharmtox.25.1.67,1985-01-01,1985,Tfirst,1985,1985.0,1985.0,0.0,95.0,,0.9759,0.0241
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2085265284,Information Retrieval in Toxicology,10.1146/annurev.pa.20.040180.001441,1980-04-01,1980,TOAfirst,1980,1983.0,1983.0,3.0,63.0,63.0
+W2099403081,Advances in Ocular Pharmacology,10.1146/annurev.pa.20.040180.002215,1980-04-01,1980,TOAfirst,1980,1983.0,1983.0,3.0,63.0,63.0
+W1895067531,Mechanism of Action of Barbiturates,10.1146/annurev.pa.21.040181.000503,1981-04-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,63.0,63.0
+W2043194007,Receptor Adaptations to Centrally Acting Drugs,10.1146/annurev.pa.21.040181.002041,1981-04-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,63.0,63.0
+W2156217322,Pharmacodynamic Considerations in the Use of Diuretics,10.1146/annurev.pa.23.040183.000401,1983-04-01,1983,Tfirst,1983,1983.0,1983.0,0.0,63.0,63.0
+W2174557534,Mechanisms of Calcium Antagonist-Induced Vasodilation,10.1146/annurev.pa.23.040183.002105,1983-04-01,1983,Tfirst,1983,1983.0,1983.0,0.0,63.0,63.0

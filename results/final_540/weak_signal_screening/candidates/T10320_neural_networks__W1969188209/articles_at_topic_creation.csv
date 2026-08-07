@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2335736974,Fault diagnosis of power cables by neural network.,10.1541/ieejias.110.273,1990-01-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,335.0,335.0,0.9872,0.0128
-W1969188209,Discrimination of partial discharge patterns using a neural network,10.1109/14.142718,1992-06-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,335.0,335.0,0.9913,0.0087
-W2027908261,Recognition of partial discharge pattern of electrode voids by neural network,10.1002/eej.4391120212,1992-01-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,335.0,335.0,0.9929,0.0070999999999999
-W1971278729,Partial discharge pattern classification using multilayer neural networks,10.1049/ip-a-3.1993.0049,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,335.0,335.0,0.9904,0.0096
-W2129562842,Neural networks as a tool for recognition of partial discharges,10.1109/14.249372,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,335.0,335.0,0.9957,0.0042999999999999
-W2161660876,PD pattern recognition with neural networks using the multilayer perceptron technique,10.1109/14.249382,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,335.0,335.0,0.9926,0.0073999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1969188209,Discrimination of partial discharge patterns using a neural network,10.1109/14.142718,1992-06-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,393.0,1347.0
+W2027908261,Recognition of partial discharge pattern of electrode voids by neural network,10.1002/eej.4391120212,1992-01-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,393.0,1347.0
+W1971278729,Partial discharge pattern classification using multilayer neural networks,10.1049/ip-a-3.1993.0049,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,393.0,1347.0
+W2108217496,Use of hidden Markov models for partial discharge pattern classification,10.1109/14.212242,1993-04-01,1993,Tfirst,1993,1993.0,1993.0,0.0,393.0,1347.0
+W2129562842,Neural networks as a tool for recognition of partial discharges,10.1109/14.249372,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,393.0,1347.0
+W2161660876,PD pattern recognition with neural networks using the multilayer perceptron technique,10.1109/14.249382,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,393.0,1347.0

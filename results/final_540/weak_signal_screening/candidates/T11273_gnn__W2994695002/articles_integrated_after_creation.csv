@@ -1,68 +1,45 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W3093108579,Attentive capsule network for click-through rate and conversion rate prediction in online advertising,10.1016/j.knosys.2020.106522,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9936,0.0063999999999999
-W3117719172,Learning User Representations with Hypercuboids for Recommender Systems,10.1145/3437963.3441768,2021-03-08,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9766,0.0233999999999999
-W3147226625,DFILAN: Domain-Based Feature Interactions Learning via Attention Networks for CTR Prediction,10.1007/978-3-030-73197-7_33,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9748,0.0252
-W3153143494,Explicit Sparse Self-Attentive Network for CTR Prediction,10.1016/j.procs.2021.02.116,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9734,0.0265999999999999
-W3153597579,XCrossNet: Feature Structure-Oriented Learning for Click-Through Rate Prediction,10.1007/978-3-030-75765-6_35,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9907,0.0092999999999999
-W3162861012,Click-Through Rate Prediction Using Feature Engineered Boosting Algorithms,10.1109/csicc52343.2021.9420546,2021-03-03,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.985,0.015
-W3169602754,Architecture and Operation Adaptive Network for Online Recommendations,10.1145/3447548.3467133,2021-08-14,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9882,0.0118
-W3188689587,Meta-Wrapper: Differentiable Wrapping Operator for User Interest Selection in CTR Prediction,10.1109/tpami.2021.3103741,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9883,0.0117
-W3194217854,Self-residual Embedding for Click-Through Rate Prediction,10.1007/978-3-030-85899-5_24,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9935,0.0064999999999999
-W3200972437,MMNet: Multi-granularity Multi-mode Network for Item-Level Share Rate Prediction,10.1007/978-3-030-86517-7_13,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9988,0.0011999999999999
-W3202034343,GCN-Int: A Click-Through Rate Prediction Model Based on Graph Convolutional Network Interaction,10.1109/access.2021.3116705,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.993,0.007
-W3209943551,One Model to Serve All,10.1145/3459637.3481941,2021-10-26,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9837,0.0162999999999999
-W3215928985,SELNN: Effective Crossover Features by Attention Mechanism and Logarithmic Conversion for CTR,10.1088/1742-6596/2113/1/012010,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9961,0.0039
-W4206038241,Exploiting Intra and Inter-field Feature Interaction with Self-Attentive Network for CTR Prediction,10.1007/978-3-030-91560-5_3,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,190.0,190.0,0.9915,0.0084999999999999
-W4236506679,Dual Attention-based Interest Network for Personalized Recommendation System,10.1109/bigdatase53435.2021.00010,2021-10-01,2021,TODlate,2021,2020.0,2022.0,1.0,190.0,190.0,0.9966,0.0033999999999999
-W3181463251,Self-Attention Mechanism Enhanced User Interests Modeling for Personalized Recommendation Services in Cyber-Physical-Social Systems,10.1109/tnse.2021.3093782,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9712,0.0288
-W3192708477,"Memorize, Factorize, or be Naive: Learning Optimal Feature Interaction Methods for CTR Prediction",10.1109/icde53745.2022.00113,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9852,0.0148
-W4212836229,Joint Learning of E-commerce Search and Recommendation with a Unified Graph Neural Network,10.1145/3488560.3498414,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9981,0.0019
-W4212881694,Triangle Graph Interest Network for Click-through Rate Prediction,10.1145/3488560.3498458,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9857,0.0142999999999999
-W4220819549,Deep Interest Highlight Network for Click-Through Rate Prediction in Trigger-Induced Recommendation,10.1145/3485447.3511970,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9798,0.0201999999999999
-W4226544593,MISS: Multi-Interest Self-Supervised Learning Framework for Click-Through Rate Prediction,10.1109/icde53745.2022.00059,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9973,0.0027
-W4283698545,AdaSparse: Learning Adaptively Sparse Structures for Multi-Domain Click-Through Rate Prediction,10.1145/3511808.3557541,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9729,0.0271
-W4284666777,Deep Multi-Representational Item Network for CTR Prediction,10.1145/3477495.3531845,2022-07-06,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9781,0.0219
-W4284673697,User-Aware Multi-Interest Learning for Candidate Matching in Recommenders,10.1145/3477495.3532073,2022-07-06,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9775,0.0224999999999999
-W4284687367,CTnoCVR,10.1145/3477495.3531843,2022-07-06,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9991,0.0009
-W4285310315,MARF: User-Item Mutual Aware Representation with Feedback,10.1007/978-3-031-09917-5_1,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9972,0.0028
-W4285821828,Deep User Multi-interest Network for Click-Through Rate Prediction,10.1007/978-3-031-10986-7_5,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9895,0.0104999999999999
-W4289836183,A CTR prediction model based on attention mechanism and logarithmic transformation,10.1117/12.2641350,2022-08-04,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9897,0.0102999999999999
-W4290996603,Multi-head Self-attention Recommendation Model based on Feature Interaction Enhancement,10.1109/icc45855.2022.9839284,2022-05-16,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9688,0.0312
-W4292387844,Time-aware Multi-layer Interest Extraction Network for Click-Through Rate Prediction,10.1109/cacml55074.2022.00136,2022-03-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9746,0.0253999999999999
-W4296992779,Deep Interest Context Network for Click-Through Rate,10.3390/app12199531,2022-09-22,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.994,0.006
-W4297099957,Multi-task Learning Model based on Multiple Characteristics and Multiple Interests for CTR prediction,10.1109/dsc54232.2022.9888898,2022-06-22,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9941,0.0059
-W4306316932,KRAF: A Flexible Advertising Framework using Knowledge Graph-Enriched Multi-Agent Reinforcement Learning,10.1145/3511808.3557373,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9961,0.0039
-W4306316984,GIFT: Graph-guIded Feature Transfer for Cold-Start Video Click-Through Rate Prediction,10.1145/3511808.3557120,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9823,0.0177
-W4306317040,MNCM: Multi-level Network Cascades Model for Multi-Task Learning,10.1145/3511808.3557644,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9953,0.0047
-W4306317367,Graph Based Long-Term And Short-Term Interest Model for Click-Through Rate Prediction,10.1145/3511808.3557336,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9886,0.0113999999999999
-W4310476844,A click-through rate prediction model incorporating user review text and behavior sequence,10.1117/12.2659364,2022-11-30,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9822,0.0178
-W4311153842,Graph Attention Interaction Aggregation Network for Click-Through Rate Prediction,10.3390/s22249691,2022-12-10,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9901,0.0099
-W4312480197,A CTR Prediction Model With Double Matrix-Level Cross-Features,10.1109/access.2022.3211656,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9611,0.0389
-W4313348997,PHN: Parallel Heterogeneous Network with Soft Gating for CTR Prediction,10.1007/978-3-031-20500-2_34,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.9856,0.0143999999999999
-W4319309424,Multi-Kernel-FM: A Multi-Embedding &amp; Kernelization Factorization Machine Framework for CTR Prediction,10.1109/ickg55886.2022.00043,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.97,0.03
-W4366966744,An Entire Space Multi-gate Mixture-of-Experts Model for Recommender Systems,10.1109/wi-iat55865.2022.00047,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,190.0,190.0,0.993,0.007
-W3209543143,SMAD,10.1145/3459637.3482183,2021-10-26,2021,TODlate,2021,2020.0,2023.0,2.0,190.0,190.0,0.9994,0.0006
-W3213702890,AIM: Automatic Interaction Machine for Click-Through Rate Prediction,10.1109/tkde.2021.3134985,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9766,0.0233999999999999
-W4309037404,Causality-based CTR prediction using graph neural networks,10.1016/j.ipm.2022.103137,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9715,0.0284999999999999
-W4367046995,Optimizing Feature Set for Click-Through Rate Prediction,10.1145/3543507.3583545,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9861,0.0139
-W4367191003,Reformulating CTR Prediction: Learning Invariant Feature Interactions for Recommendation,10.1145/3539618.3591755,2023-07-18,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.992,0.008
-W4384655873,BKD: A Bridge-based Knowledge Distillation Method for Click-Through Rate Prediction,10.1145/3539618.3591958,2023-07-18,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9884,0.0116
-W4385832640,Deep Multi-interaction Hidden Interest Evolution Network for Click-Through Rate Prediction,10.1007/978-3-031-39821-6_39,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9915,0.0084999999999999
-W4386319090,A novel graph-based feature interaction model for click-through rate prediction,10.1016/j.ins.2023.119615,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.989,0.011
-W4386729004,Co-occurrence Embedding Enhancement for Long-tail Problem in Multi-Interest Recommendation,10.1145/3604915.3608835,2023-09-14,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9622,0.0377999999999999
-W4386798597,OptMSM: Optimizing Multi-Scenario Modeling for Click-Through Rate Prediction,10.1007/978-3-031-43427-3_34,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9852,0.0148
-W4387005813,A Multi-task Learning Based Interest Fusion Model for Recommendation,10.1109/icosse58936.2023.00021,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9913,0.0087
-W4387846572,DAE: Distribution-Aware Embedding for Numerical Features in Click-Through Rate Prediction,10.1145/3583780.3615212,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9904,0.0096
-W4388340535,ProtoMix: Learnable Data Augmentation on Few-Shot Features with Vector Quantization in CTR Prediction,10.1007/978-3-031-46661-8_47,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9926,0.0073999999999999
-W4388348991,Feature Representation Enhancing by Context Sensitive Information in CTR Prediction,10.1007/978-3-031-46661-8_46,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.996,0.004
-W4389000527,GACE: Learning Graph-Based Cross-Page Ads Embedding for Click-Through Rate Prediction,10.1007/978-981-99-8184-7_33,2023-11-26,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9743,0.0256999999999999
-W4391307201,Multi-Granularity Interest Learning for Click-Through Rate Prediction,10.1109/smc53992.2023.10394295,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.9909,0.0090999999999999
-W4394864343,Research on Negative Transfer Problem Caused by Cascading Auxiliary Tasks in Ad Ranking,10.1145/3650215.3650247,2023-10-27,2023,Tlate,2023,2020.0,2023.0,0.0,190.0,190.0,0.994,0.006
-W3035635264,Octopus,10.1145/3397271.3401088,2020-07-25,2020,TODlate,2020,2020.0,2024.0,4.0,190.0,190.0,0.9973,0.0027
-W4389060253,DMMP: A distillation-based multi-task multi-tower learning model for personalized recommendation,10.1016/j.knosys.2023.111236,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.9914,0.0086
-W4390502719,Disentangled self-attention neural network based on information sharing for click-through rate prediction,10.7717/peerj-cs.1764,2024-01-02,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.9959,0.0040999999999999
-W4392367737,Deep Evolutional Instant Interest Network for CTR Prediction in Trigger-Induced Recommendation,10.1145/3616855.3635829,2024-03-04,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.9807,0.0192999999999999
-W4396843640,Scaling User Modeling: Large-scale Online User Representations for Ads Personalization in Meta,10.1145/3589335.3648301,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.9778,0.0221999999999999
-W4399509396,GMINN: Gate‐enhanced multi‐space interaction neural networks for click‐through rate prediction,10.1111/coin.12645,2024-06-01,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.974,0.026
-W4401510630,CETN: Contrast-enhanced Through Network for Click-Through Rate Prediction,10.1145/3688571,2024-08-12,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.994,0.006
-W4401863381,Residual Multi-Task Learner for Applied Ranking,10.1145/3637528.3671523,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,190.0,190.0,0.9854,0.0145999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W3093476971,Deep Interaction Machine,10.1145/3340531.3412077,2020-10-19,2020,TOAfirst,2020,2021.0,2021.0,1.0,485.0,485.0
+W3132689780,RankFromSets: Scalable set recommendation with optimal recall,10.1002/sta4.363,2021-03-22,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3147226625,DFILAN: Domain-Based Feature Interactions Learning via Attention Networks for CTR Prediction,10.1007/978-3-030-73197-7_33,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3153143494,Explicit Sparse Self-Attentive Network for CTR Prediction,10.1016/j.procs.2021.02.116,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3153597579,XCrossNet: Feature Structure-Oriented Learning for Click-Through Rate Prediction,10.1007/978-3-030-75765-6_35,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3162861012,Click-Through Rate Prediction Using Feature Engineered Boosting Algorithms,10.1109/csicc52343.2021.9420546,2021-03-03,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3194217854,Self-residual Embedding for Click-Through Rate Prediction,10.1007/978-3-030-85899-5_24,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3202034343,GCN-Int: A Click-Through Rate Prediction Model Based on Graph Convolutional Network Interaction,10.1109/access.2021.3116705,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3209943551,One Model to Serve All,10.1145/3459637.3481941,2021-10-26,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3215928985,SELNN: Effective Crossover Features by Attention Mechanism and Logarithmic Conversion for CTR,10.1088/1742-6596/2113/1/012010,2021-11-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W4206038241,Exploiting Intra and Inter-field Feature Interaction with Self-Attentive Network for CTR Prediction,10.1007/978-3-030-91560-5_3,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,485.0,485.0
+W3192708477,"Memorize, Factorize, or be Naive: Learning Optimal Feature Interaction Methods for CTR Prediction",10.1109/icde53745.2022.00113,2022-05-01,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4226544593,MISS: Multi-Interest Self-Supervised Learning Framework for Click-Through Rate Prediction,10.1109/icde53745.2022.00059,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,386.0,485.0
+W4284666777,Deep Multi-Representational Item Network for CTR Prediction,10.1145/3477495.3531845,2022-07-06,2022,Tlate,2022,2020.0,2022.0,0.0,386.0,485.0
+W4284687367,CTnoCVR,10.1145/3477495.3531843,2022-07-06,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4289836183,A CTR prediction model based on attention mechanism and logarithmic transformation,10.1117/12.2641350,2022-08-04,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4290996603,Multi-head Self-attention Recommendation Model based on Feature Interaction Enhancement,10.1109/icc45855.2022.9839284,2022-05-16,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4297099957,Multi-task Learning Model based on Multiple Characteristics and Multiple Interests for CTR prediction,10.1109/dsc54232.2022.9888898,2022-06-22,2022,Tlate,2022,2020.0,2022.0,0.0,386.0,485.0
+W4306316984,GIFT: Graph-guIded Feature Transfer for Cold-Start Video Click-Through Rate Prediction,10.1145/3511808.3557120,2022-10-17,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4306317040,MNCM: Multi-level Network Cascades Model for Multi-Task Learning,10.1145/3511808.3557644,2022-10-17,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4310476844,A click-through rate prediction model incorporating user review text and behavior sequence,10.1117/12.2659364,2022-11-30,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4311153842,Graph Attention Interaction Aggregation Network for Click-Through Rate Prediction,10.3390/s22249691,2022-12-10,2022,Tlate,2022,2020.0,2022.0,0.0,386.0,485.0
+W4312480197,A CTR Prediction Model With Double Matrix-Level Cross-Features,10.1109/access.2022.3211656,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4313348997,PHN: Parallel Heterogeneous Network with Soft Gating for CTR Prediction,10.1007/978-3-031-20500-2_34,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4319309424,Multi-Kernel-FM: A Multi-Embedding &amp; Kernelization Factorization Machine Framework for CTR Prediction,10.1109/ickg55886.2022.00043,2022-11-01,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4366966744,An Entire Space Multi-gate Mixture-of-Experts Model for Recommender Systems,10.1109/wi-iat55865.2022.00047,2022-11-01,2022,Tlate,2022,2021.0,2022.0,0.0,485.0,485.0
+W4283698545,AdaSparse: Learning Adaptively Sparse Structures for Multi-Domain Click-Through Rate Prediction,10.1145/3511808.3557541,2022-10-17,2022,TODlate,2022,2021.0,2023.0,1.0,485.0,485.0
+W3213702890,AIM: Automatic Interaction Machine for Click-Through Rate Prediction,10.1109/tkde.2021.3134985,2023-04-01,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4367046995,Optimizing Feature Set for Click-Through Rate Prediction,10.1145/3543507.3583545,2023-04-30,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4367191003,Reformulating CTR Prediction: Learning Invariant Feature Interactions for Recommendation,10.1145/3539618.3591755,2023-07-18,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4384655873,BKD: A Bridge-based Knowledge Distillation Method for Click-Through Rate Prediction,10.1145/3539618.3591958,2023-07-18,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4386319090,A novel graph-based feature interaction model for click-through rate prediction,10.1016/j.ins.2023.119615,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4386798597,OptMSM: Optimizing Multi-Scenario Modeling for Click-Through Rate Prediction,10.1007/978-3-031-43427-3_34,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4387005813,A Multi-task Learning Based Interest Fusion Model for Recommendation,10.1109/icosse58936.2023.00021,2023-04-01,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4387846572,DAE: Distribution-Aware Embedding for Numerical Features in Click-Through Rate Prediction,10.1145/3583780.3615212,2023-10-21,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4388340535,ProtoMix: Learnable Data Augmentation on Few-Shot Features with Vector Quantization in CTR Prediction,10.1007/978-3-031-46661-8_47,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4388348991,Feature Representation Enhancing by Context Sensitive Information in CTR Prediction,10.1007/978-3-031-46661-8_46,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4394864343,Research on Negative Transfer Problem Caused by Cascading Auxiliary Tasks in Ad Ranking,10.1145/3650215.3650247,2023-10-27,2023,Tlate,2023,2021.0,2023.0,0.0,485.0,485.0
+W4285310315,MARF: User-Item Mutual Aware Representation with Feedback,10.1007/978-3-031-09917-5_1,2022-01-01,2022,TODlate,2022,2020.0,2024.0,2.0,386.0,485.0
+W4389060253,DMMP: A distillation-based multi-task multi-tower learning model for personalized recommendation,10.1016/j.knosys.2023.111236,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,386.0,485.0
+W4390502719,Disentangled self-attention neural network based on information sharing for click-through rate prediction,10.7717/peerj-cs.1764,2024-01-02,2024,Tlate,2024,2020.0,2024.0,0.0,386.0,485.0
+W4399509396,GMINN: Gate‐enhanced multi‐space interaction neural networks for click‐through rate prediction,10.1111/coin.12645,2024-06-01,2024,Tlate,2024,2020.0,2024.0,0.0,386.0,485.0
+W4401510630,CETN: Contrast-enhanced Through Network for Click-Through Rate Prediction,10.1145/3688571,2024-08-12,2024,Tlate,2024,2020.0,2024.0,0.0,386.0,485.0
+W4401863381,Residual Multi-Task Learner for Applied Ranking,10.1145/3637528.3671523,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,386.0,485.0

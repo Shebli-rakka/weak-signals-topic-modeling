@@ -8,8 +8,17 @@
 #SBATCH --array=0-539%3
 
 set -euo pipefail
-SLURM_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-source "${SLURM_DIR}/../scripts/project_env.sh"
+REPO_DIR="${SLURM_SUBMIT_DIR:-}"
+
+if [[ -z "${REPO_DIR}" || ! -f "${REPO_DIR}/scripts/project_env.sh" ]]; then
+    echo "ERROR: repository root not found." >&2
+    echo "SLURM_SUBMIT_DIR=${SLURM_SUBMIT_DIR:-<unset>}" >&2
+    echo "Submit this job from the repository root." >&2
+    exit 1
+fi
+
+export PROJECT_DIR="${REPO_DIR}"
+source "${PROJECT_DIR}/scripts/project_env.sh"
 cd "${PROJECT_DIR}"
 echo "hostname: $(hostname)"
 echo "pwd: $(pwd)"

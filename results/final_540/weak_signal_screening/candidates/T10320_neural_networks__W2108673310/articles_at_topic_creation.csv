@@ -1,13 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2108673310,A neural network model for survival data,10.1002/sim.4780140108,1995-01-15,1995,TOAfirst,1995,2003.0,2003.0,8.0,546.0,546.0,0.9859,0.0141
-W350700918,A review of tree-based prognostic models,10.1007/978-1-4615-2009-2_6,1995-01-01,1995,TOAfirst,1995,2003.0,2003.0,8.0,546.0,,0.98,0.02
-W2141563299,Bayesian Neural Network Models for Censored Data,10.1002/bimj.4710390502,1997-01-01,1997,TOAfirst,1997,2003.0,2003.0,6.0,546.0,546.0,0.9987,0.0012999999999999
-W1990594967,Neural network procedures for experimental analysis with censored data,10.1108/13598539810229221,1998-09-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,546.0,546.0,0.9958,0.0041999999999999
-W1966689159,A neural-Bayesian approach to survival analysis,10.1049/cp:19991215,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,546.0,546.0,0.9997,0.0002999999999999
-W187953288,Survival Analysis: A Neural-Bayesian Approach,10.1007/978-1-4471-0513-8_23,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,546.0,546.0,0.9988,0.0011999999999999
-W2109116465,Comparison of the performance of neural network methods and Cox regression for censored survival data,10.1016/s0167-9473(99)00098-5,2000-08-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,546.0,546.0,0.993,0.007
-W2011995986,A general framework for neural network models on censored survival data,10.1016/s0893-6080(01)00131-9,2002-03-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,546.0,546.0,0.9988,0.0011999999999999
-W2162191125,Approximate algorithms for neural-Bayesian approaches,10.1016/s0304-3975(02)00132-9,2002-09-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,546.0,546.0,0.9992,0.0008
-W2029124046,A novel neural network-based survival analysis model,10.1016/s0893-6080(03)00098-4,2003-06-01,2003,Tfirst,2003,2003.0,2003.0,0.0,546.0,546.0,0.9824,0.0175999999999999
-W2133903185,Dealing with censorship in neural network models,10.1109/ijcnn.1999.836273,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,546.0,546.0,0.987,0.013
-W53907728,Evaluation of Dipolar Neural Networks in Survival Time Prediction,10.1007/978-3-7908-1902-1_32,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,546.0,546.0,0.9992,0.0008
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2108673310,A neural network model for survival data,10.1002/sim.4780140108,1995-01-15,1995,TOAfirst,1995,2003.0,2003.0,8.0,585.0,585.0
+W2141563299,Bayesian Neural Network Models for Censored Data,10.1002/bimj.4710390502,1997-01-01,1997,TOAfirst,1997,2003.0,2003.0,6.0,585.0,585.0
+W1990594967,Neural network procedures for experimental analysis with censored data,10.1108/13598539810229221,1998-09-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,585.0,585.0
+W1966689159,A neural-Bayesian approach to survival analysis,10.1049/cp:19991215,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,585.0,585.0
+W1633152601,Reti neurali artificiali per lo studio di fenomeni complessi: limiti e vantaggi delle applicazioni in biostatistica,10.6092/issn.1973-2201/1160,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,585.0,585.0
+W187953288,Survival Analysis: A Neural-Bayesian Approach,10.1007/978-1-4471-0513-8_23,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,585.0,585.0
+W2109116465,Comparison of the performance of neural network methods and Cox regression for censored survival data,10.1016/s0167-9473(99)00098-5,2000-08-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,585.0,585.0
+W2011995986,A general framework for neural network models on censored survival data,10.1016/s0893-6080(01)00131-9,2002-03-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W2162191125,Approximate algorithms for neural-Bayesian approaches,10.1016/s0304-3975(02)00132-9,2002-09-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,585.0
+W2029124046,A novel neural network-based survival analysis model,10.1016/s0893-6080(03)00098-4,2003-06-01,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,585.0
+W2133903185,Dealing with censorship in neural network models,10.1109/ijcnn.1999.836273,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,585.0
+W53907728,Evaluation of Dipolar Neural Networks in Survival Time Prediction,10.1007/978-3-7908-1902-1_32,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,585.0

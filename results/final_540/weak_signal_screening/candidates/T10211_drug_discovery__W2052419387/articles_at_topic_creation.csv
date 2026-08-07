@@ -1,15 +1,4 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1541478257,Effect of heart rate and autonomic tone on the QT interval.,10.1161/circ.66.2.7094254,1982-08-01,1982,TOAfirst,1982,2004.0,2004.0,22.0,264.0,912.0,0.9013,0.0987
-W2052419387,"The QT interval and cycle length: the influence of atropine, hyoscine and exercise.",10.1111/j.1365-2125.1983.tb02230.x,1983-12-01,1983,TOAfirst,1983,2004.0,2004.0,21.0,264.0,912.0,0.9017,0.0983
-W2029852347,Constrained Simultaneous Confidence Intervals for Multiple Comparisons with the Best,10.1214/aos/1176346732,1984-09-01,1984,TOAfirst,1984,2004.0,2004.0,20.0,264.0,,0.9958,0.0041999999999999
-W2519193668,"Evaluation of Emit Qst assay with the use of tobramycin, gentamicin and amikacin.",10.5649/jjphcs1975.12.345,1986-01-01,1986,TOAfirst,1986,2004.0,2004.0,18.0,264.0,912.0,0.9742,0.0258
-W2018633234,QT dispersion ratio in patients with unstable angina pectoris (A new risk factor?),10.1002/clc.4960200605,1997-06-01,1997,TOAfirst,1997,2004.0,2004.0,7.0,264.0,912.0,0.963,0.037
-W1984734201,Predictive Factors of Ventricular Fibrillation Triggered by Pause-Dependent Torsades de Pointes Associated with Acquired Long QT Interval:.,10.1111/j.1540-8167.2000.tb00171.x,2000-09-01,2000,TOAfirst,2000,2004.0,2004.0,4.0,264.0,912.0,0.9289,0.0711
-W2328740330,Relation of QT interval and QT dispersion to echocardiographic left ventricular hypertrophy and geometric pattern in hypertensive patients. The LIFE study.,10.1097/00004872-200110000-00025,2001-10-01,2001,TOAfirst,2001,2004.0,2004.0,3.0,264.0,912.0,0.9313,0.0686999999999999
-W2058708558,A maximum likelihood approach for estimating the QT correction factor using mixed effects model,10.1002/sim.1434,2003-05-06,2003,TOAfirst,2003,2004.0,2004.0,1.0,264.0,912.0,0.9489,0.0511
-W2158604806,New Generation Antipsychotic Drugs and QTc Interval Prolongation,10.4088/pcc.v05n0504,2003-10-01,2003,TOAfirst,2003,2004.0,2004.0,1.0,264.0,912.0,0.9683,0.0316999999999999
-W1963504200,Sensitivity/reliability of the time-matched baseline subtraction method in assessment of QTc interval prolongation,10.1016/j.clpt.2003.11.211,2004-02-01,2004,Tfirst,2004,2004.0,2004.0,0.0,264.0,912.0,0.954,0.046
-W2071683305,Experience evaluating QT prolongation data,10.1016/j.clpt.2003.11.026,2004-02-01,2004,Tfirst,2004,2004.0,2004.0,0.0,264.0,912.0,0.9589,0.0411
-W2101202052,Prediction of Torsade-Causing Potential of Drugs by Support Vector Machine Approach No funding was used to assist in conducting the study and the authors do not have any conflicts of interest directly relevant to the contents of the manuscript.,10.1093/toxsci/kfh082,2004-05-01,2004,Tfirst,2004,2004.0,2004.0,0.0,264.0,1105.0,1.0,0.0
-W2150462358,REGULATORY UPDATES: ICH E14 draft consensus guideline on clinical evaluation of QT/QTc interval prolongation,10.1002/pst.142,2004-10-01,2004,Tfirst,2004,2004.0,2004.0,0.0,264.0,912.0,0.9191,0.0808999999999999
-W2170538421,The chaotic QT interval variabilities on risk assessment trial designs,10.1016/j.clpt.2003.11.210,2004-02-01,2004,Tfirst,2004,2004.0,2004.0,0.0,264.0,912.0,0.9206,0.0794
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2052419387,"The QT interval and cycle length: the influence of atropine, hyoscine and exercise.",10.1111/j.1365-2125.1983.tb02230.x,1983-12-01,1983,TOAfirst,1983,1997.0,1997.0,14.0,431.0,
+W2002575451,Is localization of acute myocardial infarction time related?,10.1002/clc.4960110116,1988-01-01,1988,TOAfirst,1988,1997.0,1997.0,9.0,431.0,431.0
+W2018633234,QT dispersion ratio in patients with unstable angina pectoris (A new risk factor?),10.1002/clc.4960200605,1997-06-01,1997,Tfirst,1997,1997.0,1997.0,0.0,431.0,431.0

@@ -1,14 +1,21 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2131931322,Automated recognition of partial discharges,10.1109/94.469976,1995-01-01,1995,Tlate,1995,1993.0,1995.0,0.0,335.0,335.0,0.9838,0.0161999999999999
-W2512258251,An Analog Parallel Neural Network Circuit for Auto-Detection of Partial Discharges in Power Cables,10.1541/ieejpes1990.118.11_1271,1998-01-01,1998,Tlate,1998,1993.0,1998.0,0.0,335.0,335.0,0.9259,0.0741
-W2108418787,Modelling of discharge inception and extinction in dielectric voids using artificial neural network,10.1109/icpadm.1997.617572,2002-11-22,2002,Tlate,2002,1993.0,2002.0,0.0,335.0,335.0,0.9857,0.0142999999999999
-W2122654984,Artificial intelligence methodology for separation and classification of partial discharge signals,10.1109/ceidp.2000.884013,2002-11-08,2002,Tlate,2002,1993.0,2002.0,0.0,335.0,335.0,0.9877,0.0122999999999999
-W2128194590,Piecewise linear factor analysis by four layer neural networks and its application for modeling the partial discharge data,10.1109/ann.1993.264303,2002-12-31,2002,Tlate,2002,1993.0,2002.0,0.0,335.0,335.0,0.9994,0.0006
-W2170246640,Evaluation of electrical insulation using genetically evolved artificial neural nets,10.1109/eeic.1997.651095,2002-11-22,2002,Tlate,2002,1993.0,2002.0,0.0,335.0,335.0,0.9948,0.0051999999999999
-W1942566408,Analysing the 2-D surface tracking patterns by using cellular neural networks,10.1109/ceidp.1999.804614,2003-01-20,2003,Tlate,2003,1993.0,2003.0,0.0,335.0,335.0,0.9968,0.0031999999999999
-W1580806478,Application of neural nets for modelling partial discharge phenomenon,10.1109/icit.2000.854132,2005-08-29,2005,Tlate,2005,1993.0,2005.0,0.0,335.0,335.0,0.9873,0.0127
-W2133871791,Analysis of Partial Discharge Measurement Data Using a Support Vector Machine,10.1109/scored.2007.4451430,2007-01-01,2007,Tlate,2007,1993.0,2007.0,0.0,335.0,335.0,0.9806,0.0193999999999999
-W833934021,Classification and recognition of electrical tracking signal by means of LabVIEW,10.5370/kiee.2010.59.4.779,2010-01-01,2010,Tlate,2010,1993.0,2010.0,0.0,335.0,335.0,0.9861,0.0139
-W2892823647,An investigative study on the influence of correlation of PD statistical features on PD pattern recognition,10.1109/icd.2018.8514755,2018-07-01,2018,Tlate,2018,1993.0,2018.0,0.0,335.0,335.0,0.9803,0.0197
-W3137285414,The Streamers Dynamics Study by an Intelligent System Based on Neural Networks,10.46300/91016.2021.8.1,2021-03-19,2021,Tlate,2021,1993.0,2021.0,0.0,335.0,335.0,0.9854,0.0145999999999999
-W4280560687,Methods on the Determination of the Circuit Parameters in an Underwater Spark Discharge,10.1155/2022/7168375,2022-05-18,2022,Tlate,2022,1993.0,2022.0,0.0,335.0,335.0,0.9935,0.0064999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2131931322,Automated recognition of partial discharges,10.1109/94.469976,1995-01-01,1995,Tlate,1995,1993.0,1995.0,0.0,393.0,1347.0
+W2513406723,Study of Time Transition Measurement of Electrode Discharge Phenomena and Application Models,10.1541/ieejeiss1987.117.11_1600,1997-01-01,1997,Tlate,1997,1993.0,1997.0,0.0,393.0,1347.0
+W2108418787,Modelling of discharge inception and extinction in dielectric voids using artificial neural network,10.1109/icpadm.1997.617572,2002-11-22,2002,Tlate,2002,1996.0,2002.0,0.0,627.0,1347.0
+W2122654984,Artificial intelligence methodology for separation and classification of partial discharge signals,10.1109/ceidp.2000.884013,2002-11-08,2002,Tlate,2002,1996.0,2002.0,0.0,627.0,1347.0
+W2133767060,Dynamics of partial discharge process from inter-spike intervals,10.1109/elinsl.2000.845542,2002-11-07,2002,Tlate,2002,1996.0,2002.0,0.0,627.0,1347.0
+W2135682605,Discharge currents prediction by neural network,10.1109/iseim.1998.741826,2002-11-27,2002,Tlate,2002,1996.0,2002.0,0.0,627.0,1347.0
+W2170246640,Evaluation of electrical insulation using genetically evolved artificial neural nets,10.1109/eeic.1997.651095,2002-11-22,2002,Tlate,2002,1996.0,2002.0,0.0,627.0,1347.0
+W1820162649,Stationary and deterministic analysis of partial discharge interpulse intervals,10.1109/icdl.1999.798944,2003-01-20,2003,Tlate,2003,1996.0,2003.0,0.0,627.0,1347.0
+W1942566408,Analysing the 2-D surface tracking patterns by using cellular neural networks,10.1109/ceidp.1999.804614,2003-01-20,2003,Tlate,2003,1996.0,2003.0,0.0,627.0,1347.0
+W1580806478,Application of neural nets for modelling partial discharge phenomenon,10.1109/icit.2000.854132,2005-08-29,2005,Tlate,2005,1996.0,2005.0,0.0,627.0,1347.0
+W2133871791,Analysis of Partial Discharge Measurement Data Using a Support Vector Machine,10.1109/scored.2007.4451430,2007-01-01,2007,Tlate,2007,1996.0,2007.0,0.0,627.0,1347.0
+W1973831540,Recurrent plot analysis of discharge sequences in tracking test of polybutylene polymers,10.1088/0022-3727/41/19/195412,2008-09-19,2008,Tlate,2008,1996.0,2008.0,0.0,627.0,1347.0
+W2019250796,Prediction of Partial Discharge Pulse Height Distribution Parameters using Linear Prediction Method,10.1109/ceidp.2008.4772936,2008-10-01,2008,Tlate,2008,1996.0,2008.0,0.0,627.0,1347.0
+W2098714661,A Dynamic Model for a Gas-Liquid Corona Discharge Using Neural Networks,10.1109/tpwrd.2008.2005880,2009-07-01,2009,Tlate,2009,1996.0,2009.0,0.0,627.0,1347.0
+W2153760019,Combining Artificial Neural Network for diagnosing polluted insulators,10.1109/ijcnn.2009.5178792,2009-06-01,2009,Tlate,2009,1996.0,2009.0,0.0,627.0,1347.0
+W2083120144,Ultra-sound and artificial intelligence applied to the diagnostic of insulations in the field,10.1109/ichve.2010.5640798,2010-10-01,2010,Tlate,2010,1996.0,2010.0,0.0,627.0,1347.0
+W2086165963,Cellular Neural Network on Digital Signal Processor: An Algorithm for Object Recognition,10.1080/15325001003652892,2010-07-29,2010,Tlate,2010,1996.0,2010.0,0.0,627.0,1347.0
+W2892823647,An investigative study on the influence of correlation of PD statistical features on PD pattern recognition,10.1109/icd.2018.8514755,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,1347.0,1347.0
+W3137285414,The Streamers Dynamics Study by an Intelligent System Based on Neural Networks,10.46300/91016.2021.8.1,2021-03-19,2021,Tlate,2021,2003.0,2021.0,0.0,1347.0,1347.0
+W4388838136,Convolutional neural network battery pack classification - Gramian angular field vs. Markov transition field,10.1049/icp.2023.2705,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,1347.0,1347.0

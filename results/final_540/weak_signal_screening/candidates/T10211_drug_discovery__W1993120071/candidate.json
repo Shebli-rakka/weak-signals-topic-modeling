@@ -3,15 +3,14 @@
   "candidate_id": "T10211_drug_discovery__W1993120071",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 1,
-      "Tlate": 145
+      "Tlate": 45
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 156,
-    "articles_integrated_after_creation": 146,
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 50,
+    "articles_integrated_after_creation": 45,
     "creation_taxonomy_counts": {
-      "TOAfirst": 6,
-      "Tfirst": 5
+      "TOAfirst": 9,
+      "Tfirst": 3
     }
   },
   "date": "1981-01-01",
@@ -19,27 +18,27 @@
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
   "max_toafirst_votes": 8,
-  "max_toalate_votes": 4,
+  "max_toalate_votes": 1,
   "n_supporting_settings": 8,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 465,
+    "config_id": 533,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
-    "model_slug": "bge_m3",
+    "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs10",
+    "setting_id": "d20_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10211_drug_discovery/bge_m3/d5_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 1981,
-    "TI": 1995.0,
-    "TT": 1995.0,
-    "final_global_topic_id": 67.0,
-    "global_topic_id_at_TI": 121.0,
-    "integration_delay_years": 14.0,
+    "TI": 1983.0,
+    "TT": 1983.0,
+    "final_global_topic_id": 12.0,
+    "global_topic_id_at_TI": 32.0,
+    "integration_delay_years": 2.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Substrates for Phagocytes in Joints",

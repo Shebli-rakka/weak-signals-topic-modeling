@@ -1,9 +1,158 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1835211210,Bond rating formulas derived through simplifying a trained neural network,10.1109/ijcnn.1991.170629,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,198.0,1301.0,0.9991,0.0009
-W2164643894,Neural networks as bond rating tools,10.1109/hicss.1992.183393,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,198.0,1301.0,0.996,0.004
-W2136592420,"Expert systems for bond rating: a comparative analysis of statistical, rule‐based and neural network systems",10.1111/j.1468-0394.1993.tb00093.x,1993-08-01,1993,Tlate,1993,1990.0,1993.0,0.0,198.0,1301.0,0.988,0.012
-W2008238226,Application of sensitivity analysis to neural network determination of financial variable relationships,10.1002/(sici)1099-0747(199709/12)13:3/43.0.co;2-v,1997-09-01,1997,Tlate,1997,1990.0,1997.0,0.0,198.0,1301.0,0.9621,0.0379
-W2101454823,Training neural networks for deriving bond rating formulas,10.1109/ijcnn.1991.155488,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,198.0,1301.0,0.9057,0.0943
-W2133130435,Selecting neural network architectures via the prediction risk: application to corporate bond rating prediction,10.1109/aiaws.1991.236576,2002-12-10,2002,Tlate,2002,1990.0,2002.0,0.0,198.0,1301.0,0.9995,0.0004999999999999
-W2111480085,Initializing multilayer neural networks with fuzzy logic,10.1109/ijcnn.1992.287129,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,1301.0,1301.0,0.9232,0.0767999999999999
-W4312845282,Modeling path-dependent state transitions by a recurrent neural network,10.3934/bdia.2022001,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,1301.0,1301.0,0.9143,0.0857
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1596728080,An application of a multiple neural network learning system to emulation of mortgage underwriting judgements,10.1109/icnn.1988.23960,1988-01-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,120.0,589.0
+W2008724782,Neural networks for bond rating improved by multiple hidden layers,10.1109/ijcnn.1990.137709,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,120.0,589.0
+W2083264201,A comparative study of recursive partitioning algorithm and analog concept learning system,10.1016/0957-4174(90)90049-z,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,120.0,589.0
+W1557493520,On the use of hard neural networks for symbolic learning application to company evaluation,10.1109/ijcnn.1991.170452,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,120.0,589.0
+W1835211210,Bond rating formulas derived through simplifying a trained neural network,10.1109/ijcnn.1991.170629,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,120.0,589.0
+W2004983867,Neural network models and the prediction of bank bankruptcy,10.1016/0305-0483(91)90060-7,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,120.0,589.0
+W2077788978,"Decision making on creditworthiness, using a fuzzy connectionist model",10.1016/0165-0114(92)90248-3,1992-05-01,1992,Tlate,1992,1991.0,1992.0,0.0,120.0,589.0
+W2164643894,Neural networks as bond rating tools,10.1109/hicss.1992.183393,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,120.0,589.0
+W2223808045,Neural Model Based Approach for Loan Evaluation,10.2139/ssrn.2172243,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,120.0,589.0
+W1601469263,Application of the Fuzzy ARTMAP neural network architecture to bank failure predictions,10.1007/3-540-56798-4_227,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,120.0,589.0
+W2098871005,Improving scoring techniques in banking applications,10.1002/asm.3150090304,1993-09-01,1993,Tlate,1993,1991.0,1993.0,0.0,120.0,589.0
+W2108905704,Artificial Neural Networks Applied to Ratio Analysis in the Analytical Review Process,10.1002/j.1099-1174.1993.tb00032.x,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,120.0,589.0
+W2136592420,"Expert systems for bond rating: a comparative analysis of statistical, rule‐based and neural network systems",10.1111/j.1468-0394.1993.tb00093.x,1993-08-01,1993,Tlate,1993,1991.0,1993.0,0.0,120.0,589.0
+W1491140879,A neural networks application in auditing: an experimental study,10.1109/icnn.1994.374926,1994-01-01,1994,Tlate,1994,1991.0,1994.0,0.0,120.0,589.0
+W2011586792,A Comparative Analysis of Artificial Neural Networks Using Financial Distress Prediction,10.1002/j.1099-1174.1994.tb00068.x,1994-12-01,1994,Tlate,1994,1991.0,1994.0,0.0,120.0,589.0
+W2016003050,Integrating Neurocomputing and Auditing Expertise,10.1108/02686909410054745,1994-05-01,1994,Tlate,1994,1991.0,1994.0,0.0,120.0,589.0
+W1996480835,Early bankruptcy detection using neural networks,10.1145/206913.206999,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W2014647052,A neural network for classifying the financial health of a firm,10.1016/0377-2217(93)e0274-2,1995-08-01,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W2040042058,Using pattern analysis methods to supplement attention directing analytical procedures,10.1016/0957-4174(95)00021-6,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W2084752481,Refining a neural network credit application vetting system with a genetic algorithm,10.1006/jmca.1995.0018,1995-07-01,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W2102557181,Analysis of Small-Business Financial Statements Using Neural Nets,10.1177/0148558x9501000111,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W2130319872,Detection of Management Fraud: A Neural Network Approach,10.1002/j.1099-1174.1995.tb00084.x,1995-06-01,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W3180112478,Early bankruptcy detection using neural networks,10.1145/206944.206999,1995-06-08,1995,Tlate,1995,1991.0,1995.0,0.0,120.0,589.0
+W2005510983,A comparison of neural networks and linear scoring models in the credit union environment,10.1016/0377-2217(95)00246-4,1996-11-01,1996,Tlate,1996,1991.0,1996.0,0.0,120.0,589.0
+W2042351117,Self organizing neural networks for financial diagnosis,10.1016/0167-9236(95)00033-x,1996-07-01,1996,Tlate,1996,1991.0,1996.0,0.0,120.0,589.0
+W2064962889,A multilayered perceptron approach to prediction of the SEC's investigation targets,10.1109/72.536321,1996-09-01,1996,Tlate,1996,1991.0,1996.0,0.0,120.0,589.0
+W2100810913,An ontogenic neural network for bankruptcy classification,10.1093/imaman/7.4.313,1996-10-01,1996,Tlate,1996,1991.0,1996.0,0.0,120.0,589.0
+W1991369118,Neural networks and the auditor,10.1016/s0960-2593(97)87190-x,1997-10-01,1997,Tlate,1997,1991.0,1997.0,0.0,120.0,589.0
+W1999103701,Financial decision support with hybrid genetic and neural based modeling tools,10.1016/s0377-2217(97)00124-0,1997-12-01,1997,Tlate,1997,1991.0,1997.0,0.0,120.0,589.0
+W2008238226,Application of sensitivity analysis to neural network determination of financial variable relationships,10.1002/(sici)1099-0747(199709/12)13:3/43.0.co;2-v,1997-09-01,1997,Tlate,1997,1991.0,1997.0,0.0,120.0,589.0
+W2009891711,Feedforward neural networks in the classification of financial information,10.1080/135184797337426,1997-09-01,1997,Tlate,1997,1991.0,1997.0,0.0,120.0,589.0
+W2089201796,Supporting a complex audit judgment task: An expert network approach,10.1016/s0377-2217(97)00125-2,1997-12-01,1997,Tlate,1997,1991.0,1997.0,0.0,120.0,589.0
+W2167374789,Neural fraud detection in credit card operations,10.1109/72.595879,1997-07-01,1997,Tlate,1997,1991.0,1997.0,0.0,120.0,589.0
+W18351248,Credit Assessment Using Evolutionary MLP Networks,10.1007/978-1-4615-5625-1_28,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,120.0,589.0
+W2143998022,Mining multi-dimensional data for decision support,10.1007/bfb0037176,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,120.0,589.0
+W2303248428,The Ex-ante Classification of Takeover Targets Using Neural Networks,10.1007/978-1-4615-5625-1_30,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,120.0,589.0
+W2069192349,Logical second order models: Achieving synergy between computer power and human reason,10.1016/s0020-0255(98)10059-2,1999-03-01,1999,Tlate,1999,1991.0,1999.0,0.0,120.0,589.0
+W2040666503,A New Technology of Financial Analysis.,10.5057/kei.1.4_57,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,120.0,589.0
+W2476472931,Detecting Payment Card Fraud with Neural Networks,10.1142/9789812813312_0009,2000-08-01,2000,Tlate,2000,1991.0,2000.0,0.0,120.0,589.0
+W1539985701,Multiple Classifier Systems Based on Interpretable Linear Classifiers,10.1007/3-540-48219-9_14,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,120.0,589.0
+W1580110454,Generalisation Improvement of Radial Basis Function Networks Based on Qualitative Input Conditioning for Financial Credit Risk Prediction,10.1007/3-540-44668-0_18,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,120.0,589.0
+W1920308602,Comparative Analysis of Artificial Neural Network Models: Application in Bankruptcy Prediction,10.2139/ssrn.251082,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,120.0,589.0
+W2000904627,Selecting the neural network topology for student modelling of prediction of corporate bankruptcy,10.1108/10650740110364390,2001-03-01,2001,Tlate,2001,1991.0,2001.0,0.0,120.0,589.0
+W2050312581,An early warning system for loan risk assessment using artificial neural networks,10.1016/s0950-7051(01)00110-1,2001-08-01,2001,Tlate,2001,1991.0,2001.0,0.0,120.0,589.0
+W1664147347,Mining the customer credit by using the neural network model with classification and regression tree approach,10.1109/nafips.2001.944728,2002-11-13,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W1684103486,Risk classifiers and generalized perceptrons,10.1109/kes.2000.884147,2002-11-08,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W1871972245,Neural networks and the mathematics of chaos-an investigation of these methodologies as accurate predictors of corporate bankruptcy,10.1109/aiaws.1991.236574,2002-12-10,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W1915222264,Mortgage data mining,10.1109/cifer.1997.618942,2002-11-22,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W2101454823,Training neural networks for deriving bond rating formulas,10.1109/ijcnn.1991.155488,2002-12-09,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W2117009346,A hybrid intelligent system applied to financial statement analysis,10.1109/fuzzy.1996.552316,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W2133130435,Selecting neural network architectures via the prediction risk: application to corporate bond rating prediction,10.1109/aiaws.1991.236576,2002-12-10,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W2143271710,Evolutionary design of MLP neural network architectures,10.1109/sbrn.1997.645849,2002-11-23,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W2151846504,Using symbolic and connectionist algorithms to knowledge acquisition for credit evaluation,10.1109/ijcnn.1998.682277,2002-11-27,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W2476473547,Credit Scoring Using Supervised and Unsupervised Neural Networks,10.4018/978-1-930708-31-0.ch010,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W77794546,Extreme Sample Classification and Credit Card Fraud Detection,10.1007/978-3-7908-1779-9_9,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,120.0,589.0
+W1505111003,How Neural Networks Can Help Loan Officers to Make Better Informed Application Decisions,10.28945/2602,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,589.0,589.0
+W2100091528,Credit assessment using constructive neural networks,10.1109/iccima.1999.798498,2003-01-20,2003,Tfirst,2003,2003.0,2003.0,0.0,589.0,589.0
+W2111480085,Initializing multilayer neural networks with fuzzy logic,10.1109/ijcnn.1992.287129,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,589.0,589.0
+W2153590938,Credit analysis using radial basis function networks,10.1109/iccima.1999.798517,2003-01-20,2003,Tfirst,2003,2003.0,2003.0,0.0,589.0,589.0
+W1519389858,Neural Networks vs Logistic Regression: a Comparative Study on a Large Data Set,10.1109/icpr.2004.616,2004-08-23,2004,Tlate,2004,2003.0,2004.0,0.0,589.0,589.0
+W2117250158,Support Vector Machines Approach to Pattern Detection in Bankruptcy Prediction and Its Contingency,10.1007/978-3-540-30499-9_195,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,120.0,589.0
+W4234034778,Neural network ensemble strategies for financial decision applications,10.1016/s0305-0548(04)00069-3,2004-05-01,2004,Tlate,2004,2003.0,2004.0,0.0,589.0,589.0
+W116665068,Financial Fraud Identification Using MF-ARTMAP Neural Networkα,10.1007/978-3-7908-1902-1_13,2003-01-01,2003,TODlate,2003,2003.0,2005.0,2.0,589.0,589.0
+W128409614,Credit Scoring Using Splines,10.5351/kjas.2005.18.3.543,2005-11-01,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W1489004168,"Scoring systems, classifiers, default probabilities, and kernel methods",10.1109/icmla.2004.1383505,2005-04-06,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W1977531313,Merger Premium Predictions Using a Neural Network Approach,10.2308/jeta.2005.2.1.61,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W2025125829,Forecasting business profitability by using classification techniques: A comparative analysis based on a Spanish case,10.1016/j.ejor.2004.02.018,2005-12-01,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W2027645392,A comparison of supervised and unsupervised neural networks in predicting bankruptcy of Korean firms,10.1016/j.eswa.2005.01.004,2005-07-01,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W2096223915,An application of pattern recognition on scoring Chinese corporations financial conditions based on backpropagation neural network,10.1016/j.cor.2003.09.015,2005-05-01,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W2115682519,An application of support vector machines in bankruptcy prediction model,10.1016/j.eswa.2004.08.009,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,589.0,589.0
+W1575456056,Bond rating using support vector machine,10.3233/ida-2006-10307,2006-06-14,2006,Tlate,2006,2003.0,2006.0,0.0,589.0,589.0
+W2057604649,A Modified Genetic Fuzzy Neural Network with Application to Financial Distress Analysis,10.1109/cimca.2006.16,2006-11-01,2006,Tlate,2006,2003.0,2006.0,0.0,589.0,589.0
+W2110712520,A NEW BINARY SUPPORT VECTOR SYSTEM FOR INCREASING DETECTION RATE OF CREDIT CARD FRAUD,10.1142/s0218001406004624,2006-03-01,2006,Tlate,2006,2003.0,2006.0,0.0,589.0,589.0
+W1576400689,Effectiveness of Feature Space Selection on Credit Engineering on Multi-group Classification Cases,10.1007/978-3-540-71618-1_93,2007-07-03,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W1649918400,Relational Neural Evolution Approach to Bank Failure Prediction,10.1063/1.2835943,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W1860339985,Hybrid neural systems for large scale credit risk assessment applications,10.3233/ifs-2007-00367,2007-10-01,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W1977811383,Financial characteristics and prediction on targets of M&amp;A based on SOM- Hopfield neural network,10.1109/ieem.2007.4419155,2007-12-01,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W2017064439,Robust neural modeling for the cross-sectional analysis of accounting information,10.1016/j.ejor.2005.10.064,2007-03-01,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W2054578695,Warning signals for potential accounting frauds in blue chip companies – An application of adaptive resonance theory,10.1016/j.ins.2007.03.034,2007-10-01,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W2088368357,Functional-link net with fuzzy integral for bankruptcy prediction,10.1016/j.neucom.2006.10.111,2007-10-01,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W3123142397,New Evolutionary Classifier Based on Genetic Algorithms and Neural Networks: Application to the Bankruptcy Forecasting Problem,10.46298/arima.1879,2007-11-19,2007,Tlate,2007,2003.0,2007.0,0.0,589.0,589.0
+W2016366123,Financial decision support using neural networks and support vector machines,10.1111/j.1468-0394.2008.00449.x,2008-08-13,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W2059285391,Incorporating a non-additive decision making method into multi-layer neural networks and its application to financial distress analysis,10.1016/j.knosys.2008.02.002,2008-07-01,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W2065923723,FCMAC-EWS: A bank failure early warning system based on a novel localized pattern learning and semantically associative fuzzy neural network,10.1016/j.eswa.2006.10.027,2008-02-01,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W2080098816,Research on credit risk evaluation model based on LVQ neural network,10.1109/ical.2008.4636406,2008-09-01,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W2148589503,Research on comparison of credit risk evaluation models based on SOM and LVQ neural network,10.1109/wcica.2008.4593270,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W2162331081,Discovering causes of financial distress by combining evolutionary algorithms and artificial neural networks,10.1145/1389095.1389337,2008-07-12,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W2576436359,Municipal Creditworthiness Modelling by Kohonen’s Self-organizing Feature Maps and LVQ Neural Networks,10.1007/978-3-540-69731-2_6,2008-08-12,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W3034403273,"Support vector machines, Decision Trees and Neural Networks for auditor selection",10.5555/1412344.1412348,2008-08-01,2008,Tlate,2008,2003.0,2008.0,0.0,589.0,589.0
+W1575494439,On an Ant Colony-Based Approach for Business Fraud Detection,10.1007/978-3-642-04070-2_116,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W1731648544,Municipal Creditworthiness Modelling by Radial Basis Function Neural Networks and Sensitive Analysis of Their Input Parameters,10.1007/978-3-642-04277-5_51,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W1988372508,Comparative analysis of logistic regression and neural network for credit risk assessment,10.4314/ijonas.v3i4.36205,2009-02-11,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W2019267424,Prediction of credit delinquents using locally transductive multi-layer perceptron,10.1016/j.neucom.2009.02.025,2009-12-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W2117036968,On Small Sample Prediction of Financial Crisis,10.1109/icapr.2009.102,2009-02-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W2128258877,A MLP based PD estimation model for SME credits,10.1109/iscis.2009.5291824,2009-09-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W2139378670,A Neural Approach for SME’s Credit Risk Analysis in Turkey,10.1007/978-3-642-03070-3_56,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W2161465467,An Application of Hopfield Neural Network in Target Selection of Mergers and Acquisitions,10.1109/bife.2009.17,2009-07-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W82554344,BANKRUPTCY PREDICTION BASED ON INDEPENDENT COMPONENT ANALYSIS,10.5220/0001536301500155,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,589.0,589.0
+W1581718246,Comparing the performance of some neural fraud detectors in telecommunications,10.23919/ecc.2003.7085198,2003-09-01,2003,TODlate,2003,2003.0,2010.0,7.0,589.0,589.0
+W2150702790,Parallel granular neural networks for fast credit card fraud detection,10.1109/fuzz.2002.1005055,2003-06-25,2003,TODlate,2003,2003.0,2010.0,7.0,589.0,589.0
+W1670397524,The Preliminary Exploration on Identifying the Financial Reporting Fraud by the Radial Basis Function Neural Network,10.1109/itapp.2010.5566472,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W1923530156,Classification of companies with theassistance of self-learning neural networks,10.17221/60/2009-agricecon,2010-02-28,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W1963999708,Credit Evaluation Model and Application Based on Fuzzy Neural Network,10.1109/bife.2010.22,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W1988125998,Forecasting classification of operating performance of enterprises by probabilistic neural network,10.1080/02522667.2010.10699963,2010-03-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W1992306630,Neural Networks for Prediction of Loan Default Using Attribute Relevance Analysis,10.1109/icsap.2010.10,2010-02-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W2036234292,Improved CPSO-LSSVM in predicting financial distress,10.1109/iita-grs.2010.5602592,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W2066390703,Credit evaluation model and applications based on probabilistic neural network,10.1109/wcica.2010.5554321,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W2130346227,Applying support vector machines and mutual information to book losses prediction,10.1109/ijcnn.2010.5596710,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W2487601963,A Confidence-Based RBF Neural Network Ensemble Learning Paradigm with Application to Delinquent Prediction for Credit Risk Management,10.4018/978-1-61520-629-2.ch006,2010-05-26,2010,Tlate,2010,2003.0,2010.0,0.0,589.0,589.0
+W1997061643,A research on the credit assessment of corporation borrower of commercial bank based on state space analysis,10.1109/icebeg.2011.5881263,2011-05-01,2011,Tlate,2011,2003.0,2011.0,0.0,589.0,589.0
+W2014799374,COMPARISON OF DIMENSIONALITY REDUCTION TECHNIQUES USING A BACKPROPAGATION NEURAL NETWORK BASED CLASSIFIER,10.1142/s0219878911002410,2011-06-01,2011,Tlate,2011,2003.0,2011.0,0.0,589.0,589.0
+W2026572648,Knowledge discovery using neural approach for SME’s credit risk analysis problem in Turkey,10.1016/j.eswa.2011.01.012,2011-08-01,2011,Tlate,2011,2003.0,2011.0,0.0,589.0,589.0
+W2069660059,Evolutionary Algorithms for Selecting the Architecture of a MLP Neural Network: A Credit Scoring Case,10.1109/icdmw.2011.80,2011-12-01,2011,Tlate,2011,2003.0,2011.0,0.0,589.0,589.0
+W2132966115,Detection of financial statement fraud and feature selection using data mining techniques,10.1016/j.dss.2010.11.006,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,589.0,589.0
+W4252766387,The Effect of Training Set Distributions for Supervised Learning Artificial Neural Networks on Classification Accuracy,10.4018/9781931777414.ch007,2011-01-18,2011,Tlate,2011,2003.0,2011.0,0.0,589.0,589.0
+W1978113911,Creditworthiness decision-making system based on self-organising maps,10.1109/sisy.2012.6339509,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,589.0,589.0
+W2016819657,The prediction approach with Growing Hierarchical Self-Organizing Map,10.1109/ijcnn.2012.6252479,2012-06-01,2012,Tlate,2012,2003.0,2012.0,0.0,589.0,589.0
+W2057661752,Echo state network-based credit rating system,10.1109/lindi.2012.6319485,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,589.0,589.0
+W2145319145,A Modified Adaptive Genetic BP Neural Network with Application to Financial Distress Analysis,10.1109/wgec.2008.46,2008-09-01,2008,TODlate,2008,2003.0,2013.0,5.0,589.0,589.0
+W19772896,Estimation Methods of Presumed Income,10.1007/978-3-642-42042-9_30,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,589.0,589.0
+W1996449142,Predictive modeling for default risk using a multilayered feedforward neural network with Bayesian regularization,10.1109/ijcnn.2013.6706745,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,589.0,589.0
+W2004988978,A Sampling Diagnostics Model for Neural System Training Optimization,10.1109/itng.2013.138,2013-04-01,2013,Tlate,2013,2003.0,2013.0,0.0,589.0,589.0
+W2041255922,A multi-industry bankruptcy prediction model using back-propagation neural network and multivariate discriminant analysis,10.1016/j.eswa.2012.12.009,2013-06-01,2013,Tlate,2013,2003.0,2013.0,0.0,589.0,589.0
+W2043956603,Linear versus nonlinear dimensionality reduction for banks’ credit rating prediction,10.1016/j.knosys.2013.03.001,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,589.0,589.0
+W2226735372,Making Accurate Credit Risk Predictions with Cost-Sensitive MLP Neural Networks,10.1007/978-3-319-00569-0_1,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,589.0,589.0
+W2023933938,Credit Rating Using Type-2 Fuzzy Neural Networks,10.1155/2014/460916,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,768.0,589.0
+W2114931909,An Intelligent Decision Support System Using Adaptive NetworkBased Fuzzy Inference System (ANFIS) For Choosing Suitable Bank Loan Installments,10.9790/0661-1634130137,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,768.0,589.0
+W2407256308,The Study on Risk Rating Model of Commercial Bank Credit Based on SVM,10.1007/978-3-642-54927-4_76,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,768.0,589.0
+W2466390477,Decision Making by a Novel Ensemble Mechanism,10.3966/199553922014090802003,2014-09-01,2014,Tlate,2014,2006.0,2014.0,0.0,768.0,589.0
+W2144178563,A Neural Network Approach for Microfinance Credit Scoring,10.1080/09720510.2014.961767,2015-03-04,2015,Tlate,2015,2003.0,2015.0,0.0,589.0,589.0
+W2995941228,Session 6: Algorithm and simulation A hybrid filter-wrapper feature selection algorithm for SVM classification and its application to credit risk analysis,10.1201/b17732-140,2015-01-19,2015,Tlate,2015,2003.0,2015.0,0.0,589.0,589.0
+W1977482198,Credit based network management by discriminate analysis,10.1145/1853079.1853100,2010-06-16,2010,TODlate,2010,2003.0,2016.0,6.0,589.0,589.0
+W2057225880,Fuzzy support vector machine in credit rating systems,10.1109/cinti.2011.6108521,2011-11-01,2011,TODlate,2011,2003.0,2016.0,5.0,589.0,589.0
+W2341983589,Financial distress prediction using the hybrid associative memory with translation,10.1016/j.asoc.2016.04.005,2016-07-01,2016,Tlate,2016,2003.0,2016.0,0.0,589.0,589.0
+W2565146082,Predictive modeling of corporate credit ratings using a semi-supervised random forest regression,10.1109/ieem.2016.7797911,2016-12-01,2016,Tlate,2016,2003.0,2016.0,0.0,589.0,589.0
+W38044144,A Neural Network Based Solution for the Credit Risk Assessment Problem,10.21528/cbrn1999-063,2016-03-17,2016,Tlate,2016,2003.0,2016.0,0.0,589.0,589.0
+W2615743202,Grey wolf optimization evolving kernel extreme learning machine: Application to bankruptcy prediction,10.1016/j.engappai.2017.05.003,2017-08-01,2017,Tlate,2017,2003.0,2017.0,0.0,589.0,589.0
+W2773834911,Optimizing Support Vector Machine Parameters with Genetic Algorithm for Credit Risk Assessment,10.1088/1742-6596/930/1/012026,2017-12-01,2017,Tlate,2017,2003.0,2017.0,0.0,589.0,589.0
+W1990179744,Credit Card Fraud Detection Using Self-Organizing Maps,10.11610/isij.1803,2006-01-01,2006,TODlate,2006,2003.0,2018.0,12.0,589.0,589.0
+W2119223193,Applying Kernel Logistic Regression in data mining to classify credit risk,10.1109/itsim.2008.4631725,2008-01-01,2008,TODlate,2008,2003.0,2018.0,10.0,589.0,589.0
+W2163694033,A New Support Vector Machine with Fuzzy Hyper-Plane and Its Application to Evaluate Credit Risk,10.1109/isda.2008.172,2008-11-01,2008,TODlate,2008,2003.0,2018.0,10.0,589.0,589.0
+W126746888,Municipal Creditworthiness Modelling by Kernel-Based Approaches with Supervised and Semi-supervised Learning,10.1007/978-3-642-03969-0_4,2009-01-01,2009,TODlate,2009,2003.0,2018.0,9.0,589.0,589.0
+W2314118876,Intelligent Credit Assessment System by Kernel Locality Preserving Projections and Manifold-Regularized SVM Models,10.7763/ijmo.2014.v4.405,2014-10-01,2014,TODlate,2014,2003.0,2018.0,4.0,589.0,589.0
+W2613772735,A novel fuzzy SVM based on fuzzy c-means for credit scoring,10.1109/compcomm.2016.7924924,2016-10-01,2016,TODlate,2016,2003.0,2018.0,2.0,589.0,589.0
+W2791718900,Discriminating Input Variables for Fraud Detection using Radial Basis Function Network,10.22632/ccs-2017-252-70,2018-01-25,2018,Tlate,2018,2003.0,2018.0,0.0,589.0,589.0
+W2792725260,A Pruning Neural Network Model in Credit Classification Analysis,10.1155/2018/9390410,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,589.0,589.0
+W2805497051,Discovering the optimal set of ratios to use in accounting-based models,10.1504/ijsss.2018.10013669,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,589.0,589.0
+W2854243379,Stationary Mahalanobis kernel SVM for credit risk evaluation,10.1016/j.asoc.2018.07.005,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,589.0,589.0
+W3016665712,Predicting financial distress using hybrid feedforward neural network with cuckoo search algorithm,10.1016/j.procs.2020.03.054,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,589.0,589.0
+W3082908280,Improving Classification Accuracy of Ensemble Learning for Symbolic Data Trough Neural Networks’ Feature Extraction,10.1007/978-3-030-52348-0_5,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,589.0,589.0
+W3109446245,Building up Explainability in Multi-layer Perceptrons for Credit Risk Modeling,10.1109/dsaa49011.2020.00103,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,589.0,589.0
+W3117857040,PERSONAL CREDIT RATING FORECASTING USING ML.NET,10.15589/znp2020.3(481).8,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,589.0,589.0
+W3165595426,Insurance Fraud Detection using Spiking Neural Network along with NormAD Algorithm,10.17762/turcomat.v12i11.5859,2021-05-10,2021,Tlate,2021,2003.0,2021.0,0.0,589.0,589.0
+W4226459255,A Sine Cosine Learning Algorithm for Performance Improvement of a CPNN Based CCFD Model,10.1007/978-981-16-9873-6_19,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,589.0,589.0
+W4312845282,Modeling path-dependent state transitions by a recurrent neural network,10.3934/bdia.2022001,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,589.0,589.0
+W4316660092,Enhancing performance of a LENN based CCFD model with a hybrid TOPSIS-ReliefF based feature selection technique,10.1109/odicon54453.2022.10009935,2022-11-11,2022,Tlate,2022,2003.0,2022.0,0.0,589.0,589.0
+W4399783453,EFFECTIVENESS OF VARIABLE SELECTION METHODS FOR MACHINE LEARNING AND CLASSICAL STATISTICAL MODELS,10.22630/mibe.2024.25.2.6,2024-06-18,2024,Tlate,2024,2003.0,2024.0,0.0,589.0,589.0

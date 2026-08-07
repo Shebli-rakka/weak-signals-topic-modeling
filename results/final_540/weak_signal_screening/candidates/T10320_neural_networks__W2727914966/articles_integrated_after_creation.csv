@@ -1,8 +1,17 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1800137349,Sliding Mode Algorithm for Online Learning in Analog Multilayer Feedforward Neural Networks,10.1007/3-540-44989-2_127,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9889,0.0110999999999999
-W2099558321,Sliding mode backpropagation: control theory applied to neural network learning,10.1109/ijcnn.1999.832646,2003-01-22,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9997,0.0002999999999999
-W2110967409,Control of generalization with a bi-objective sliding mode control algorithm,10.1109/sbrn.2002.1181432,2003-06-26,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9986,0.0013999999999999
-W2164572720,Training neural networks with a multi-objective sliding mode control algorithm,10.1016/s0925-2312(02)00697-5,2003-04-01,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9985,0.0014999999999999
-W1543699452,Variable structure systems approach for on-line learning in multilayer artificial neural networks,10.1109/iecon.2003.1280724,2004-07-08,2004,Tlate,2004,2002.0,2004.0,0.0,934.0,934.0,0.9982,0.0018
-W2167733904,A sliding mode strategy for adaptive learning in multilayer feedforward neural networks with a scalar output,10.1109/icsmc.2003.1244647,2004-04-23,2004,Tlate,2004,2002.0,2004.0,0.0,934.0,934.0,0.9985,0.0014999999999999
-W2068453882,Convergence analysis of sliding mode trajectories in multi-objective neural networks learning,10.1016/j.neunet.2012.04.006,2012-09-01,2012,Tlate,2012,2002.0,2012.0,0.0,934.0,934.0,0.9999,9.9999999999989e-05
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2098374781,Sliding mode-based adaptive learning in dynamical-filter-weights neurons,10.1080/002071700403448,2000-01-01,2000,Tlate,2000,1996.0,2000.0,0.0,636.0,1275.0
+W2128494870,Neural Networks Learning With Sliding Mode Control: The Sliding Mode Backpropagation Algorithm,10.1142/s0129065799000174,1999-06-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,1269.0,1275.0
+W2122551375,Variable structure control based on-line learning design for continuous time multilayer networks,10.1109/isic.1996.556260,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,1269.0,1275.0
+W2170886524,Sliding mode-based adaptive learning in dynamical Adalines,10.1109/cdc.1997.657563,2002-11-22,2002,Tfirst,2002,2002.0,2002.0,0.0,1269.0,1275.0
+W2143460795,Improving backpropagation with sliding mode control,10.1109/sbrn.1998.730986,2002-11-27,2002,TODlate,2002,2002.0,2003.0,1.0,1269.0,1275.0
+W1800137349,Sliding Mode Algorithm for Online Learning in Analog Multilayer Feedforward Neural Networks,10.1007/3-540-44989-2_127,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,1269.0,1275.0
+W1855778675,Improved generalization learning with sliding mode control and the Levenberg-Marquadt algorithm,10.1109/sbrn.2002.1181433,2003-06-26,2003,Tlate,2003,2002.0,2003.0,0.0,1269.0,1275.0
+W2099558321,Sliding mode backpropagation: control theory applied to neural network learning,10.1109/ijcnn.1999.832646,2003-01-22,2003,Tlate,2003,2002.0,2003.0,0.0,1269.0,1275.0
+W2110967409,Control of generalization with a bi-objective sliding mode control algorithm,10.1109/sbrn.2002.1181432,2003-06-26,2003,Tlate,2003,2002.0,2003.0,0.0,1269.0,1275.0
+W2164572720,Training neural networks with a multi-objective sliding mode control algorithm,10.1016/s0925-2312(02)00697-5,2003-04-01,2003,Tlate,2003,2002.0,2003.0,0.0,1269.0,1275.0
+W1543699452,Variable structure systems approach for on-line learning in multilayer artificial neural networks,10.1109/iecon.2003.1280724,2004-07-08,2004,Tlate,2004,2002.0,2004.0,0.0,1269.0,1275.0
+W2167733904,A sliding mode strategy for adaptive learning in multilayer feedforward neural networks with a scalar output,10.1109/icsmc.2003.1244647,2004-04-23,2004,Tlate,2004,2002.0,2004.0,0.0,1269.0,1275.0
+W2017358747,Improving generalization of MLPs with sliding mode control and the Levenberg–Marquardt algorithm,10.1016/j.neucom.2006.09.003,2007-03-01,2007,Tlate,2007,2002.0,2007.0,0.0,1269.0,1275.0
+W2069690620,On-line neural training algorithm with sliding mode control and adaptive learning rate,10.1016/j.neucom.2006.07.019,2007-10-01,2007,Tlate,2007,2002.0,2007.0,0.0,1269.0,1275.0
+W1544216806,Sliding Mode Control Approach for Training On-line Neural Networks with Adaptive Learning Rate,10.5772/15918,2011-04-11,2011,Tlate,2011,2002.0,2011.0,0.0,1275.0,1275.0
+W2068453882,Convergence analysis of sliding mode trajectories in multi-objective neural networks learning,10.1016/j.neunet.2012.04.006,2012-09-01,2012,Tlate,2012,2002.0,2012.0,0.0,1275.0,1275.0

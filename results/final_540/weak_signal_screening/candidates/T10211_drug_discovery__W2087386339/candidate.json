@@ -3,23 +3,23 @@
   "candidate_id": "T10211_drug_discovery__W2087386339",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 79
+      "Tlate": 89
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 87,
-    "articles_integrated_after_creation": 79,
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 93,
+    "articles_integrated_after_creation": 89,
     "creation_taxonomy_counts": {
-      "TOAfirst": 9,
-      "Tfirst": 2
+      "TOAfirst": 8,
+      "Tfirst": 5
     }
   },
   "date": "1985-02-01",
   "doi": "10.1016/0278-6915(85)90010-9",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
-  "max_toafirst_votes": 7,
-  "max_toalate_votes": 2,
-  "n_supporting_settings": 8,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
     "config_id": 533,
@@ -29,16 +29,16 @@
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d20_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 1985,
-    "TI": 1989.0,
-    "TT": 1989.0,
-    "final_global_topic_id": 83.0,
-    "global_topic_id_at_TI": 83.0,
-    "integration_delay_years": 4.0,
+    "TI": 1986.0,
+    "TT": 1986.0,
+    "final_global_topic_id": 56.0,
+    "global_topic_id_at_TI": 56.0,
+    "integration_delay_years": 1.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Assessment of the validity of animal techniques in eye-irritation testing",

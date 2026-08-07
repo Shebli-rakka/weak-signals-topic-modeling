@@ -1,12 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2056404823,Ophthalmic solution buffer systems I. The effect of buffer concentration on the ocular absorption of pilocarpine,10.1016/0378-5173(82)90072-2,1982-03-01,1982,TOAfirst,1982,1997.0,1997.0,15.0,207.0,,0.9903,0.0097
-W4211156112,Ocular Pharmacokinetics,10.1007/978-3-642-69222-2_2,1984-01-01,1984,TOAfirst,1984,1997.0,1997.0,13.0,207.0,14.0,0.9754,0.0245999999999999
-W1990667033,"Ocular Effects of a N,N-Disubstituted 5-OH Aminotetralin (N-0437): Evidence for a Dual Mechanism of Action",10.3109/02713688708997557,1987-01-01,1987,TOAfirst,1987,1997.0,1997.0,10.0,207.0,14.0,0.9739,0.0261
-W2022005265,Factorial designs in ophthalmic formulation development of Enalkiren,10.1016/0378-5173(90)90143-r,1990-11-01,1990,TOAfirst,1990,1997.0,1997.0,7.0,207.0,14.0,0.9688,0.0312
-W2040355620,Modeling the Kinetics of Topically Applied Ophthalmic Agents,10.1097/00006324-199108000-00013,1991-08-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,207.0,14.0,0.9644,0.0355999999999999
-W2049198753,Designing Safer Ophthalmic Drugs by Soft Drug Approaches,10.1089/jop.1994.10.3,1994-01-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,207.0,14.0,0.9913,0.0087
-W2084253806,Drug targeting and retrometabolic drug design approaches Introduction,10.1016/0169-409x(94)90036-1,1994-06-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,207.0,1369.0,0.9986,0.0013999999999999
-W2052148024,Retrometabolic drug design concepts in ophthalmic target-specific drug delivery,10.1016/0169-409x(95)00011-u,1995-08-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,207.0,,0.997,0.003
-W4255754094,Computer-Aided Design of New Drugs Based on Retrometabolic Concepts,10.1021/bk-1995-0589.ch007,1995-03-31,1995,TOAfirst,1995,1997.0,1997.0,2.0,207.0,1369.0,0.9989,0.0010999999999999
-W2503214501,Design of Biologically Safer Chemicals Based on Retrometabolic Concepts,10.1021/bk-1996-0640.ch005,1996-05-05,1996,TOAfirst,1996,1997.0,1997.0,1.0,207.0,1369.0,0.9948,0.0051999999999999
-W2060432355,Drug targeting via retrometabolic approaches,10.1016/s0163-7258(97)00098-3,1997-10-01,1997,Tfirst,1997,1997.0,1997.0,0.0,207.0,1369.0,0.9972,0.0028
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2049198753,Designing Safer Ophthalmic Drugs by Soft Drug Approaches,10.1089/jop.1994.10.3,1994-01-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,311.0,311.0
+W2084253806,Drug targeting and retrometabolic drug design approaches Introduction,10.1016/0169-409x(94)90036-1,1994-06-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,311.0,311.0
+W2052148024,Retrometabolic drug design concepts in ophthalmic target-specific drug delivery,10.1016/0169-409x(95)00011-u,1995-08-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,311.0,311.0
+W4255754094,Computer-Aided Design of New Drugs Based on Retrometabolic Concepts,10.1021/bk-1995-0589.ch007,1995-03-31,1995,TOAfirst,1995,1997.0,1997.0,2.0,311.0,311.0
+W2503214501,Design of Biologically Safer Chemicals Based on Retrometabolic Concepts,10.1021/bk-1996-0640.ch005,1996-05-05,1996,TOAfirst,1996,1997.0,1997.0,1.0,311.0,311.0
+W2060432355,Drug targeting via retrometabolic approaches,10.1016/s0163-7258(97)00098-3,1997-10-01,1997,Tfirst,1997,1997.0,1997.0,0.0,311.0,311.0

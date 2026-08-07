@@ -1,0 +1,51 @@
+{
+  "TA": "1998",
+  "candidate_id": "T10211_drug_discovery__W2077418576",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 3,
+      "Tfirst": 2,
+      "Tlate": 10
+    },
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 17,
+    "articles_integrated_after_creation": 15,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 1
+    }
+  },
+  "date": "1998-05-01",
+  "doi": "10.3892/or.5.3.741",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 1,
+  "max_toalate_votes": 7,
+  "n_supporting_settings": 1,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "config_id": 502,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p7_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/bge_small_en_v1_5/d2_align0p7_mcs5/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1998,
+    "TI": 2007.0,
+    "TT": 2007.0,
+    "final_global_topic_id": 2069.0,
+    "global_topic_id_at_TI": 946.0,
+    "integration_delay_years": 9.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Relationship between the oncogene activation profiles and the tumor suppressor gene inactivation profiles in 19 human neoplasias - a regression analysis study of the intercancer linkage with the world cancer incidence data.",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2077418576",
+  "year": 1998
+}

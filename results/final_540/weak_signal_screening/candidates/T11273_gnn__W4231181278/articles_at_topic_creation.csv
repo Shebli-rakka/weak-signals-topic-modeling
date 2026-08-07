@@ -1,6 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1972222248,A multithreaded algorithm for network alignment via approximate matching,10.5555/2388996.2389083,2012-11-10,2012,TOAfirst,2012,2023.0,2023.0,11.0,643.0,643.0,0.9949,0.0050999999999999
-W4231181278,A multithreaded algorithm for network alignment via approximate matching,10.1109/sc.2012.8,2012-11-01,2012,TOAfirst,2012,2023.0,2023.0,11.0,643.0,643.0,0.9951,0.0049
-W1966667379,Fast parallel algorithms for graph similarity and matching,10.1016/j.jpdc.2013.12.010,2014-05-01,2014,TOAfirst,2014,2023.0,2023.0,9.0,643.0,643.0,0.9727,0.0272999999999999
-W2898173508,SiNA: A Scalable Iterative Network Aligner,10.1109/asonam.2018.8508468,2018-08-01,2018,TOAfirst,2018,2023.0,2023.0,5.0,643.0,643.0,0.9961,0.0039
-W4388581044,cuAlign: Scalable Network Alignment on GPU Accelerators,10.1145/3624062.3625129,2023-11-12,2023,Tfirst,2023,2023.0,2023.0,0.0,643.0,643.0,0.9906,0.0093999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2148486413,A matrix alignment approach for link prediction,10.1109/icpr.2008.4761444,2008-12-01,2008,TOAfirst,2008,2013.0,2013.0,5.0,43.0,
+W2104690989,"Algorithms for Large, Sparse Network Alignment Problems",10.1109/icdm.2009.135,2009-12-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,43.0,97.0
+W1963904415,Finding web appearances of social network users via latent factor model,10.1145/2348283.2348477,2012-08-12,2012,TOAfirst,2012,2013.0,2013.0,1.0,43.0,
+W1972222248,A multithreaded algorithm for network alignment via approximate matching,10.5555/2388996.2389083,2012-11-10,2012,TOAfirst,2012,2013.0,2013.0,1.0,43.0,263.0
+W2014374374,Network Similarity Decomposition (NSD): A Fast and Scalable Approach to Network Alignment,10.1109/tkde.2011.174,2012-12-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,43.0,
+W4231181278,A multithreaded algorithm for network alignment via approximate matching,10.1109/sc.2012.8,2012-11-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,43.0,263.0
+W1971015183,Eighth ACM workshop on digital identity management (DIM 2013),10.1145/2508859.2509036,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,43.0,43.0
+W1974682889,BIG-ALIGN: Fast Bipartite Graph Alignment,10.1109/icdm.2013.152,2013-12-01,2013,Tfirst,2013,2013.0,2013.0,0.0,43.0,
+W2036643272,User identification based on multiple attribute decision making in social networks,10.1109/cc.2013.6723877,2013-12-01,2013,Tfirst,2013,2013.0,2013.0,0.0,43.0,43.0
+W2047532797,Inferring anchor links across multiple heterogeneous social networks,10.1145/2505515.2505531,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,43.0,43.0
+W8932922,An Ontology-Based Technique for Online Profile Resolution,10.1007/978-3-319-03260-3_25,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,43.0,43.0

@@ -1,5 +1,5 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4221114051,Development of an in silico consensus model for the prediction of the phospholipigenic potential of small molecules,10.1016/j.comtox.2022.100226,2022-05-01,2022,Tlate,2022,2008.0,2022.0,0.0,505.0,505.0,0.9976,0.0023999999999999
-W4387343342,A machine learning and live-cell imaging tool kit uncovers small molecules induced phospholipidosis,10.1016/j.chembiol.2023.09.003,2023-12-01,2023,Tlate,2023,2008.0,2023.0,0.0,505.0,505.0,0.9938,0.0061999999999999
-W4390095333,AMALPHI: A Machine Learning Platform for Predicting Drug-Induced PhospholIpidosis,10.1021/acs.molpharmaceut.3c00964,2023-12-22,2023,Tlate,2023,2008.0,2023.0,0.0,505.0,505.0,0.9863,0.0137
-W4396807788,Construction of discrimination models of cationic drugs for phospholipidosis induction potential by using interaction data with immobilized artificial membrane as well as physicochemical properties.,10.1016/j.xphs.2024.05.002,2024-05-01,2024,Tlate,2024,2008.0,2024.0,0.0,505.0,505.0,0.9996,0.0003999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4221114051,Development of an in silico consensus model for the prediction of the phospholipigenic potential of small molecules,10.1016/j.comtox.2022.100226,2022-05-01,2022,Tlate,2022,2019.0,2022.0,0.0,1157.0,1157.0
+W4387343342,A machine learning and live-cell imaging tool kit uncovers small molecules induced phospholipidosis,10.1016/j.chembiol.2023.09.003,2023-12-01,2023,Tlate,2023,2019.0,2023.0,0.0,1157.0,1157.0
+W4390095333,AMALPHI: A Machine Learning Platform for Predicting Drug-Induced PhospholIpidosis,10.1021/acs.molpharmaceut.3c00964,2023-12-22,2023,Tlate,2023,2019.0,2023.0,0.0,1157.0,1157.0
+W4396807788,Construction of discrimination models of cationic drugs for phospholipidosis induction potential by using interaction data with immobilized artificial membrane as well as physicochemical properties.,10.1016/j.xphs.2024.05.002,2024-05-01,2024,Tlate,2024,2019.0,2024.0,0.0,1157.0,1157.0

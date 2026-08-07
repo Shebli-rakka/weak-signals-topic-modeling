@@ -1,492 +1,515 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1987678770,Sufficient condition for convergence of a relaxation algorithm in actual single-layer neural networks,10.1109/72.80268,1990-01-01,1990,TODlate,1990,1990.0,1992.0,2.0,99.0,554.0,0.9999,9.9999999999989e-05
-W2078031563,Cross-coupled Hopfield nets via generalized-delta-rule-based internetworks,10.1109/ijcnn.1990.137724,1990-01-01,1990,TODlate,1990,1990.0,1992.0,2.0,99.0,554.0,0.9999,9.9999999999989e-05
-W2001757739,Stability regions of recurrent type neural networks,10.1049/el:19920649,1992-05-21,1992,Tlate,1992,1990.0,1992.0,0.0,99.0,554.0,1.0,0.0
-W2014897004,&lt;title&gt;New class of Hopfield neural networks&lt;/title&gt;,10.1117/12.131590,1992-11-01,1992,Tlate,1992,1990.0,1992.0,0.0,99.0,554.0,0.9984,0.0016
-W2017092211,Asymptotic stability of systems operating on a closed hypercube,10.1016/0167-6911(92)90066-2,1992-10-01,1992,Tlate,1992,1990.0,1992.0,0.0,99.0,554.0,0.9897,0.0102999999999999
-W2038892684,Absolute stability of neural networks,10.1002/scj.4690230309,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,99.0,554.0,0.9999,9.9999999999989e-05
-W2087831875,Stability conditions for nonlinear continuous neural networks with asymmetric connection weights,10.1016/0893-6080(92)90011-7,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,99.0,554.0,0.9996,0.0003999999999999
-W2161486462,A condition for global convergence of a class of symmetric neural circuits,10.1109/81.153645,1992-06-01,1992,Tlate,1992,1990.0,1992.0,0.0,99.0,554.0,0.9998,0.0001999999999999
-W1513936227,Maximal Domains of Attraction in a Hopfield Neural Network with Learning,10.23919/acc.1993.4793428,1993-06-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9999,9.9999999999989e-05
-W1723772152,Robustness and Perturbation Analysis of a Class of Nonlinear Systems with Applications to Neural Networks,10.23919/acc.1993.4793432,1993-06-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9997,0.0002999999999999
-W1988317900,Asymptotic stability of equilibrium points in dynamical neural networks,10.1049/ip-g-2.1993.0065,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9978,0.0021999999999999
-W2011492192,Stability properties of the Hopfield-type neural networks,10.1080/02681119308806157,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9997,0.0002999999999999
-W2043792361,Equilibrium point basins of analog neural networks,10.1016/0375-9601(93)90081-a,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9998,0.0001999999999999
-W2088243363,Stability of Feedback-Type Neural Networks Having Nonsymmetric Interconnections,10.1143/jjap.32.l300,1993-02-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9997,0.0002999999999999
-W2109653785,Location and stability of the high-gain equilibria of nonlinear neural networks,10.1109/72.238320,1993-07-01,1993,Tlate,1993,1990.0,1993.0,0.0,99.0,554.0,0.9998,0.0001999999999999
-W1978055055,"Dynamics of Discrete Time, Continuous State Hopfield Networks",10.1162/neco.1994.6.3.459,1994-05-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9968,0.0031999999999999
-W1985822351,Robustness and perturbation analysis of a class of nonlinear systems with applications to neural networks,10.1109/81.260216,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9998,0.0001999999999999
-W2007972622,Stability of analogue neural classification networks,10.1080/00207729408928942,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9998,0.0001999999999999
-W2034904233,Robustness and perturbation analysis of a class of artificial neural networks,10.1016/0893-6080(94)90019-1,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9934,0.0066
-W2050882209,Absolute stability criterion for discrete time neural networks,10.1088/0305-4470/27/24/004,1994-12-21,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9998,0.0001999999999999
-W2053549665,An application of Liapunov's method for the analysis of neural networks,10.1016/0377-0427(94)90318-2,1994-05-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9992,0.0008
-W2059406925,Stability of the Barto-Sutton Network under Rational Control Orbits,10.1177/1045389x9400500205,1994-03-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9991,0.0009
-W2063492807,Designing the Hopfield neural network via pole assignment,10.1080/00207729408928988,1994-04-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9998,0.0001999999999999
-W2103074333,Necessary and sufficient condition for absolute stability of neural networks,10.1109/81.298364,1994-07-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9999,9.9999999999989e-05
-W2112576769,On a class of globally stable neural circuits,10.1109/81.269055,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9998,0.0001999999999999
-W2161560697,Second-order bounds on the domain of attraction and the rate of convergence of nonlinear dynamical systems and neural networks,10.1109/72.298225,1994-07-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9996,0.0003999999999999
-W2167854081,Exponential stability and oscillation of Hopfield graded response neural network,10.1109/72.317724,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,191.0,554.0,0.9999,9.9999999999989e-05
-W1607953861,Fail-Safe Stability for Neural Network Controlled Systems,10.1016/s1474-6670(17)45712-0,1994-12-01,1994,TODlate,1994,1988.0,1995.0,1.0,51.0,554.0,0.9997,0.0002999999999999
-W1864059416,Global stability for a class of dynamical neural networks,10.1109/acc.1995.532352,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1983950583,Stability analysis and synthesis algorithm of a class of discrete-time neural networks,10.1016/0895-7177(94)00193-r,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2099877920,"Comments on ""Necessary and sufficient condition for absolute stability of neural networks""",10.1109/81.404065,1995-08-01,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2109320703,Fixed points incompatibility in neural networks with local interactions,10.1109/81.390274,1995-06-01,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9991,0.0009
-W2121752938,New conditions for global stability of neural networks with application to linear and quadratic programming problems,10.1109/81.401145,1995-07-01,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2167935382,A learning scheme for dynamic neural networks: Equilibrium manifold and connective stability,10.1016/0893-6080(95)00007-m,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W52673114,Global exponential stability of Hopfield-type neural network and its applications,10.1360/ya1995-38-6-757,1995-06-20,1995,Tlate,1995,1988.0,1995.0,0.0,51.0,554.0,0.9983,0.0017
-W2116733726,Absolute stability conditions for discrete-time recurrent neural networks,10.1109/72.329693,1994-01-01,1994,TODlate,1994,1988.0,1996.0,2.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1971790431,Global attractivity and forward neural networks,10.1016/0893-9659(96)00055-9,1996-07-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9985,0.0014999999999999
-W2000647458,Stability analysis of dynamical neural networks,10.1109/72.508941,1996-07-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9991,0.0009
-W2000898466,&lt;title&gt;Local and global stability analysis methods of multitime scale neural networks&lt;/title&gt;,10.1117/12.235916,1996-03-22,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9775,0.0224999999999999
-W2006028715,On the stability of a family of nonlinear time-varying systems,10.1109/81.508171,1996-07-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2039269102,Modeling and qualitative analysis of continuous-time neural networks under pure structural variations,10.1016/0378-4754(95)00004-6,1996-05-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2067472042,Existence and stability of a unique equilibrium in continuous-valued discrete-time asynchronous Hopfield neural networks,10.1109/72.501720,1996-05-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2113173391,A note on neural networks with multiple equilibrium points,10.1109/81.503261,1996-06-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9953,0.0047
-W2116930657,Globally asymptotical stability of discrete-time analog neural networks,10.1109/72.508944,1996-07-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W2167412017,Equilibrium capacity of analog feedback neural networks,10.1109/72.501736,1996-05-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2331208284,Relations Between Hopfield-Type Continuous Networks and Discrete-Time Binary Networks,10.1080/03772063.1996.11415928,1996-07-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.999,0.001
-W2729025893,Sufficient Conditions for Stability of a Class of Neural Circuits,10.1016/s1474-6670(17)58061-1,1996-06-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2730357973,Global Stability of Dynamic Neural Networks,10.1016/s1474-6670(17)58064-7,1996-06-01,1996,Tlate,1996,1988.0,1996.0,0.0,51.0,554.0,0.9976,0.0023999999999999
-W3023683941,Fail-Safe Stability for Neural Network Controlled Systems,10.1016/b978-0-08-042374-6.50015-8,1995-01-01,1995,TODlate,1995,1988.0,1997.0,2.0,51.0,554.0,0.9995,0.0004999999999999
-W2100295588,An approach to stability criteria of neural-network control systems,10.1109/72.501721,1996-05-01,1996,TODlate,1996,1988.0,1997.0,1.0,51.0,554.0,0.9996,0.0003999999999999
-W1570939139,Nonlinear H∞ control for continuous-time recurrent neural networks,10.23919/ecc.1997.7082137,1997-07-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W173465825,Convergence of a Class of Neural Networks,10.1007/978-1-4615-6099-9_33,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9935,0.0064999999999999
-W1984474015,Lower bounds for the spectral radius of a matrix,10.1016/s0024-3795(96)00539-3,1997-09-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9993,0.0007
-W2013932791,&lt;title&gt;Dynamical analysis of variable-structure neural systems&lt;/title&gt;,10.1117/12.271524,1997-04-04,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9975,0.0024999999999999
-W2068242083,Stability Analysis of a Class of Noise Perturbed Neural Networks,10.1142/s0129065797000306,1997-06-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2120391194,"On the ""Identification and control of dynamical systems using neural networks""",10.1109/tnn.1997.557703,1997-03-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9975,0.0024999999999999
-W2133769410,The Stability of the Generalized Hopfield Networks in Randomly Asynchronous Mode,10.1016/s0893-6080(97)00026-9,1997-08-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9974,0.0026
-W2139084529,Lyapunov Functions for Neural Nets with Nondifferentiable Input-Output Characteristics,10.1162/neco.1997.9.1.43,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2145601591,NL/sub q/ theory: checking and imposing stability of recurrent neural networks for nonlinear modeling,10.1109/78.650094,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2162095532,"Comments on ""New conditions for global stability of neural networks with application to linear and quadratic programming problems""",10.1109/81.641813,1997-11-01,1997,Tlate,1997,1988.0,1997.0,0.0,51.0,554.0,0.999,0.001
-W1494962542,Asymptotic behaviour of neural networks,10.1063/1.56328,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W1980738715,&lt;title&gt;Quantitative analysis of exponential stability of nonlinear continuous neural networks&lt;/title&gt;,10.1117/12.323602,1998-09-25,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9879,0.0121
-W2065058892,Global properties for a class of dynamical neural circuits,10.1016/s0016-0032(96)00108-1,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2090959459,Robustness analysis of a class of discrete-time recurrent neural networks under perturbations,10.1109/acc.1998.694627,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9944,0.0056
-W2135701084,"On the dynamics of discrete-time, continuous-state Hopfield neural networks",10.1109/82.686695,1998-06-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2137732976,New sufficient conditions for absolute stability of neural networks,10.1109/81.668873,1998-05-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9993,0.0007
-W2150088320,"A comment on ""Comments on 'Necessary and sufficient condition for absolute stability of neural networks'""",10.1109/81.668876,1998-05-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2150888140,"A comment on ""Comments on 'Necessary and sufficient condition for absolute stability of neural networks'""",10.1109/81.668877,1998-05-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2152615294,A simple proof of a necessary and sufficient condition for absolute stability of symmetric neural networks,10.1109/81.721271,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1988594368,Fail-safe stability for dynamic systems using neural-network controllers,10.1016/0952-1976(95)00046-1,1995-12-01,1995,TODlate,1995,1988.0,1999.0,4.0,51.0,554.0,0.9994,0.0006
-W2027436120,Using neural networks to estimate regions of stability,10.1109/acc.1997.611036,1997-01-01,1997,TODlate,1997,1988.0,1999.0,2.0,51.0,554.0,0.9945,0.0054999999999999
-W2055653106,NL q Theory: A Neural Control Framework with Global Asymptotic Stability Criteria,10.1016/s0893-6080(96)00104-9,1997-06-01,1997,TODlate,1997,1988.0,1999.0,2.0,51.0,554.0,0.9994,0.0006
-W1971873204,The basins of attraction of a new Hopfield learning rule,10.1016/s0893-6080(99)00038-6,1999-07-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9979,0.0020999999999999
-W2011190235,STABILITY OF EQUILIBRIA OF NEURAL NETWORKS,10.1142/s0218127499001413,1999-10-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9982,0.0018
-W2061145139,ASYMPTOTIC HYPERSTABILITY OF A CLASS OF NEURAL NETWORKS,10.1142/s0129065799000095,1999-04-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2096623404,New stability conditions for Hopfield networks in partial simultaneous update mode,10.1109/72.774276,1999-07-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9959,0.0040999999999999
-W2100239781,On Popov-type stability criteria for neural networks,10.14232/ejqtde.1999.5.23,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9993,0.0007
-W2101714428,On the analysis of neural networks with asymmetric connection weights or noninvertible transfer functions,10.1109/3477.790447,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2109145213,Estimate of exponential convergence rate and exponential stability for neural networks,10.1109/72.809094,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9988,0.0011999999999999
-W2119158876,Bounds of the induced norm and model reduction errors for systems with repeated scalar nonlinearities,10.1109/9.751342,1999-03-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2141850254,Stability analysis of Hopfield-type neural networks,10.1109/72.809081,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2144125678,Lur'e systems with multilayer perceptron and recurrent neural networks: absolute stability and dissipativity,10.1109/9.754815,1999-04-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2145891212,Robustness analysis of a class of discrete-time recurrent neural networks under perturbations,10.1109/81.809550,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.996,0.004
-W2156637159,Global asymptotic convergence of nonlinear relaxation equations realised through a recurrent perceptron,10.1109/icassp.1999.759885,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2161890918,Global exponential stability of a class of neural circuits,10.1109/81.768832,1999-06-01,1999,Tlate,1999,1988.0,1999.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1978398136,Stability constraints for oscillatory neural networks,10.1016/s0925-2312(00)00215-0,2000-06-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9964,0.0036
-W1997149905,Max–min fuzzy Hopfield neural networks and an efficient learning algorithm,10.1016/s0165-0114(98)00091-8,2000-05-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2013733161,Cycle-symmetric matrices and convergent neural networks,10.1016/s0167-2789(00)00134-2,2000-11-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2037939005,Global asymptotic stability for a linear system in a saturated mode,10.1016/s0167-6911(99)00117-6,2000-05-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2069744263,Asymptotic stability of differential systems of neutral type,10.1016/s0893-9659(00)00089-6,2000-11-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9974,0.0026
-W2077782961,DYNAMICAL PROPERTIES OF MIN-MAX NETWORKS,10.1142/s0129065700000387,2000-12-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9994,0.0006
-W2103975765,Global asymptotic stability of a class of dynamical neural networks,10.1109/81.841858,2000-04-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.998,0.002
-W2119348028,Absolute exponential stability of neural networks with a general class of activation functions,10.1109/81.873882,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9981,0.0019
-W2122931404,A proof of Kaszkurewicz and Bhaya's conjecture on absolute stability of neural networks in two-neuron case,10.1109/81.841868,2000-04-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W2124767424,Robust local stability of multilayer recurrent neural networks,10.1109/72.822525,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2139827365,"On equilibria, stability, and instability of Hopfield neural networks",10.1109/72.839023,2000-03-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2140960688,"A comment on ""On equilibria, stability, and instability of Hopfield neural networks"" [and reply]",10.1109/72.883485,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9993,0.0007
-W2154987323,A sufficient condition for absolute stability of a larger class of dynamical neural networks,10.1109/81.847881,2000-05-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9994,0.0006
-W2158115711,Equivalence between local exponential stability of the unique equilibrium point and global stability for Hopfield-type neural networks with two neurons,10.1109/72.870051,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9994,0.0006
-W2158671941,"Comments on ""Robustifying nonlinear systems using high-order neural network controllers""",10.1109/9.855579,2000-05-01,2000,Tlate,2000,1988.0,2000.0,0.0,51.0,554.0,0.9968,0.0031999999999999
-W1543235762,Exponential Transients in Continuous-Time Symmetric Hopfield Nets,10.1007/3-540-44668-0_112,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1970523910,Convergence in discrete-time neural networks with specific performance,10.1103/physreve.63.051904,2001-04-12,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1975328040,Computing with continuous-time Liapunov systems,10.1145/380752.380878,2001-07-06,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9977,0.0022999999999999
-W2029336238,"Comments on ""Lur'e systems with multilayer perceptron and recurrent neural networks: absolute stability and dissipativity",10.1109/9.917716,2001-04-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.998,0.002
-W2040472624,Analyses of equilibrium by fuzzy connection networks related to max–min fuzzy Hopfield networks,10.1016/s0165-0114(98)00433-3,2001-04-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.998,0.002
-W2067940263,Stability analysis of Hopfield neural networks with uncertainty,10.1016/s0895-7177(01)00067-x,2001-08-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2075138713,Global exponential stability of Hopfield neural networks,10.1080/00207720117783,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9979,0.0020999999999999
-W2085982859,New theorems on global convergence of some dynamical systems,10.1016/s0893-6080(00)00100-3,2001-04-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2101928083,Global exponential stability of neural networks with globally Lipschitz continuous activations and its application to linear variational inequality problem,10.1109/72.914529,2001-03-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9988,0.0011999999999999
-W2126681784,Stability of asymmetric Hopfield networks,10.1109/72.896806,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2148830696,Dynamical Stability Conditions for Recurrent Neural Networks with Unsaturating Piecewise Linear Transfer Functions,10.1162/08997660152469350,2001-08-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2161164942,Global stability analysis of discrete-time recurrent neural networks,10.1109/acc.2001.945696,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2166588786,Nonlinear measures: a new approach to exponential stability analysis for Hopfield-type neural networks,10.1109/72.914530,2001-03-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W4248863009,Global exponential stability of Hopfield neural networks,10.1080/002077201750053119,2001-02-01,2001,Tlate,2001,1988.0,2001.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W1481026421,Existence and stability of a unique equilibrium in continuous-valued discrete-time asynchronous Hopfield neural networks,10.1109/iscas.1995.520345,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1482804306,Analysis and synthesis of a class of discrete-time neural networks described on hypercubes,10.1109/iscas.1990.112175,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1500168241,Stability analysis of neural networks via Lyapunov approach,10.1109/icnn.1995.487296,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1500546048,Asymptotic hyperstability for the Hopfield model of neural networks,10.1109/icnn.1994.374602,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1502396940,Some sufficient conditions for the stability of nonlinear continuous neural networks,10.1109/ciccas.1991.184281,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1520179642,Stabilization and structure optimization of asymmetric neural networks,10.1109/ciccas.1991.184336,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1535472682,Trainability analysis of a Hopfield neural network based on interacting basins of attraction,10.1109/melcon.1994.380919,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9991,0.0009
-W1550112318,Stability analysis for dynamical neural network systems,10.1109/icnn.1994.374311,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1550407564,Stability analysis on a class of nonlinear continuous neural networks,10.1109/icnn.1994.374323,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9958,0.0041999999999999
-W1550499897,Robust NL/sub q/ neural control theory,10.1109/icnn.1997.614443,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W1551072309,Stability analysis techniques for competitive neural networks with different time-scales,10.1109/icnn.1995.487300,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9777,0.0222999999999999
-W1576565793,Global asymptotic stability criteria for multilayer recurrent neural networks with applications to modelling and control,10.1109/icnn.1995.487569,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9993,0.0007
-W1580449848,A learning scheme for dynamic neural networks: equilibrium manifold and connective stability,10.1109/cdc.1993.325902,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1596514494,Quadratic-type Lyapunov functions for competitive neural networks with different time-scales,10.1109/icnn.1995.487299,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9993,0.0007
-W1659086083,Stability analysis of Hopfield neural networks,10.1109/icosp.1998.770855,2002-11-28,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W1774756297,Hopfield networks with an infinite number of cells,10.1109/iscas.2001.921354,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1785177813,Vector field analysis of single layer feedback neural networks,10.1109/mwscas.1990.140642,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1821431806,Global stability of Hopfield neural networks,10.1109/icosp.1998.770857,2002-11-28,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1826939536,On global asymptotic stability of fully connected recurrent neural networks,10.1109/icassp.2000.860132,2002-11-07,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1828951789,Recurrent neural networks for dynamic system modeling,10.1109/isic.1993.397686,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1846273502,On the stability of LAPART,10.1109/icsmc.1997.638162,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1864017312,New Lyapunov methodology: asymptotic stability of Hopfield neural networks,10.1109/isie.1996.548404,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1866402637,Uniqueness and stability of equilibria of a class of neural networks with applications to the Hopfield model,10.1109/cdc.1997.652470,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9958,0.0041999999999999
-W1877298606,Further results on the global asymptotic stability of neural networks,10.1109/iscas.2001.921378,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9983,0.0017
-W1918186909,Global asymptotic stability for a class of nonsymmetric neural networks,10.1109/iscas.1993.394293,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1921175330,Persistence of equilibria under weight variation of feedback continuous-time neural network,10.1109/iscas.1993.394186,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1924405928,A topological approach to analyze equilibrium configurations of neural network circuits,10.1109/mwscas.1994.519370,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W1938956559,On Lyapunov stability of a family of nonlinear time-varying systems,10.1109/cdc.1994.411418,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1941006247,Conditions for global stability of some classes of nonsymmetric neural networks,10.1109/cdc.1994.411515,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W1948294742,Global asymptotic stability for RNNs with a bipolar activation function,10.1109/neurel.2000.902379,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1953077318,Estimate of the number of equilibria in continuous-time Hopfield neural networks,10.1109/icosp.2000.893408,2002-11-08,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1958864844,Connective stability of neural networks,10.1109/ciccas.1991.184337,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W1959681085,The stability of the analog Hopfield neural network with iterative dynamics,10.1109/icips.1997.672821,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2022698997,Recurrent neural dynamic models for equilibrium and eigenvalue problems,10.1016/s0895-7177(01)00161-3,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2045545498,TWO-LAYER STABILIZATION OF CONTINUOUS NEURAL NETWORKS WITH FEEDBACKS,10.1080/01969720290040623,2002-06-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9994,0.0006
-W2062870868,Local stability of recurrent networks with time-varying weights and inputs,10.1016/s0925-2312(01)00657-9,2002-10-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9994,0.0006
-W2097101759,Asymptotical stability in discrete-time neural networks,10.1109/tcsi.2002.803352,2002-10-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9988,0.0011999999999999
-W2098179628,A condition for a unique equilibrium point in a recurrent neural network,10.1109/icnn.1996.549087,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2098882519,Global Convergence Rate of Recurrently Connected Neural Networks,10.1162/089976602760805359,2002-12-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2104634576,The most general framework of continuous Hopfield neural networks,10.1109/nicrsp.1996.542749,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2105343630,Global asymptotic stability of discrete-time recurrent neural networks,10.1109/cdc.2000.912881,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2108968988,Bounds of the induced norm and model reduction errors for a class of nonlinear systems,10.1109/cdc.1996.577462,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2115850598,Stability criteria of discrete-time analog neural networks,10.1109/cdc.1995.478609,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9981,0.0019
-W2121794946,Global equilibrium stability of discrete-time analog neural networks,10.1109/fuzzy.1995.409946,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9992,0.0008
-W2126451292,Input-to-state stability (ISS) analysis for dynamic neural networks,10.1109/icnn.1997.616191,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9994,0.0006
-W2128649106,Qualitative analysis of neural networks under structural perturbations,10.1109/iscas.1990.112054,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2129725185,Non-monotone network dynamics; preliminary results,10.1109/icnn.1997.616129,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2141209458,Stability analysis for a class of neural networks,10.1109/isic.1995.525093,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2143908132,Global asymptotic stability and global exponential stability of continuous-time recurrent neural networks,10.1109/tac.2002.1000277,2002-05-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9991,0.0009
-W2144049525,Perturbation analysis of a class of neural networks,10.1109/icnn.1997.616130,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9994,0.0006
-W2144905348,Stability of fully asynchronous discrete-time discrete-state dynamic networks,10.1109/tnn.2002.805751,2002-11-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2147574189,Lipschitz continuous neural networks on L/sub p/,10.1109/cdc.2000.912251,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2147906280,Dynamics and stability of multilayered recurrent neural networks,10.1109/icnn.1993.298717,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2152945867,Global stability of a class of discrete-time recurrent neural networks,10.1109/tcsi.2002.801284,2002-08-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2153716067,A new result on the global convergence of Hopfield neural networks,10.1109/tcsi.2002.803358,2002-10-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2155130590,On complete stability of linear and quadratic programming neural networks,10.1002/cta.209,2002-09-24,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2155390857,A note on the global stability of dynamical neural networks,10.1109/81.995665,2002-04-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9992,0.0008
-W2156149542,Qualitative theory for dynamical systems with saturation nonlinearities,10.1109/cdc.1991.261328,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2157486682,Stability analysis of nonlinear neural network models,10.1109/iscas.1996.542156,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9991,0.0009
-W2158196780,Recognition of stability domain of nonlinear dynamical system using multilayer feed-forward artificial neural network approach,10.1109/ssst.1991.138550,2002-12-10,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2158773148,Stability analysis of discrete-time recurrent neural networks,10.1109/72.991416,2002-03-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2162752804,Global stability of a larger class of dynamical neural networks,10.1109/iscas.1998.703947,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2162950537,Absolute stability and dissipativity of continuous time multilayer recurrent neural networks,10.1109/iscas.1997.608791,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2168368306,A Lyapunov function for additive neural networks and nonlinear integral equations of Hammerstein type,10.1109/nnsp.1993.471889,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2168574177,Property analysis of the equilibria of Hopfield neural networks,10.1109/ciccas.1991.184280,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2171235712,Absolute stability of nonsymmetric neural networks,10.1109/iscas.1996.541628,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2176659860,A controller to improve the convergence of a neural network,10.1109/secon.1990.117772,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2316736058,ABSOLUTE EXPONENTIAL STABILITY OF A CLASS OF NEURAL NETWORKS,10.3182/20020721-6-es-1901.00723,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.998,0.002
-W2476390833,On the sufficient conditions for the stability of nonlinear continuous neural networks,10.1109/iecon.1990.149316,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W4239829831,Bounds of the incremental gain for discrete-time recurrent neural networks,10.1109/.2001.980685,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W1486103138,Convergence of recurrent networks as contraction mappings,10.1109/ijcnn.1992.227131,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9991,0.0009
-W1534881177,Refined qualitative analysis for a class of neural networks,10.23919/ecc.2003.7085260,2003-09-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W1559492231,Spurious minima and basins of attraction in higher-order Hopfield networks,10.1007/3-540-44868-3_45,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W1596753317,Two alternative stability criteria for discrete-time RMLP,10.1109/cdc.2002.1184780,2003-08-27,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9984,0.0016
-W1658355140,Stationary points of single-layer feedback neural networks,10.1109/iscas.1992.230015,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1818923569,Exponential stability of additive neural networks,10.1109/ijcnn.1992.227272,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1860094164,Some properties of dynamic feedback neural nets,10.1109/cdc.1988.194324,2003-01-06,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1863343919,Increase the number of stable equilibrium points in a Hopfield-type neural network,10.1109/ijcnn.1999.831532,2003-01-22,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1920392681,Output convergence analysis of continuous-time recurrent neural networks,10.1109/iscas.2003.1205057,2003-11-20,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1938035305,Synthesis for symmetric weight matrices of neural networks,10.1109/iscas.2003.1206403,2003-11-04,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1961446517,On global stability of Hopfield neural networks with discontinuous neuron activations,10.1109/iscas.2003.1205060,2003-11-20,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.993,0.007
-W1968735903,Exponential transients in continuous-time Liapunov systems,10.1016/s0304-3975(03)00310-4,2003-09-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2045720375,Necessary and sufficient condition for absolute stability of normal neural networks,10.1016/s0893-6080(03)00075-3,2003-10-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2075540575,Global stability analysis in hopfield neural networks,10.1016/s0893-9659(03)90018-8,2003-08-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.999,0.001
-W2096167676,A reference model approach to stability analysis of neural networks,10.1109/tsmcb.2002.804368,2003-12-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9994,0.0006
-W2096990079,Stability analysis on continuous neural networks with slowly synapse-varying structure,10.1109/iscas.1992.229918,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9932,0.0068
-W2099812237,On oscillations in a class of nearly symmetric neural networks,10.1109/cdc.2001.980686,2003-07-10,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9992,0.0008
-W2101540364,Continuous time NLq theory: absolute stability criteria,10.1109/ijcnn.1999.832587,2003-01-22,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9993,0.0007
-W2105891037,Bounds of the incremental gain for discrete-time recurrent neural networks,10.1109/cdc.2001.980685,2003-07-10,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W2111699987,Sensitivity and perturbation analysis of artificial feedback neural networks,10.1109/icsmc.1992.271601,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2128983003,New condition for global exponential stability of neural networks,10.1109/wcica.2002.1021426,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2130837362,Multistability Analysis for Recurrent Neural Networks with Unsaturating Piecewise Linear Transfer Functions,10.1162/089976603321192112,2003-03-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2131555752,A neural-network approach to modeling and analysis,10.1109/tai.2002.1180843,2003-06-26,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2137588151,Qualitative analysis of neural networks,10.1109/iscas.1988.15090,2003-01-06,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9973,0.0027
-W2137753056,Continuous-Time Symmetric Hopfield Nets Are Computationally Universal,10.1162/089976603321192130,2003-03-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9972,0.0028
-W2139545685,Event-driven discontinuities for continuous-time systems,10.1109/cdc.1989.70229,2003-01-07,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9955,0.0044999999999999
-W2141742322,Analyzing stability of equilibrium points in neural networks: a general approach,10.1016/s0893-6080(03)00136-9,2003-12-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9993,0.0007
-W2147560873,Absolute exponential stability of a class of continuous-time recurrent neural networks,10.1109/tnn.2002.806954,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2159313028,Flow invariance for competitive neural networks with different time-scales,10.1109/ijcnn.2002.1005586,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2167173169,Fixed point analysis for discrete-time recurrent neural networks,10.1109/ijcnn.1992.227277,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9993,0.0007
-W2167894893,Extreme conditions for one step convergence of the Hopfield neural network,10.1109/icsmc.1989.71284,2003-01-13,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2169896701,Stability analysis of neural-network interconnected systems,10.1109/tnn.2002.806643,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9974,0.0026
-W2535301028,Some dynamical properties for a class of discrete recurrent neural networks,10.1109/icccas.2002.1179088,2003-08-27,2003,Tlate,2003,1988.0,2003.0,0.0,51.0,554.0,0.9992,0.0008
-W1955731562,Nonlinear neural field filters,10.1109/ijcnn.1991.170642,1991-01-01,1991,TODlate,1991,1988.0,2004.0,13.0,51.0,554.0,0.9959,0.0040999999999999
-W1487164437,Stability analysis OS discrete-time recurrently connected neural network,10.1109/iconip.2002.1202196,2004-03-22,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W1494302354,An online algorithm for the stability and regulation of discrete-time recurrent neural networks,10.1109/icarcv.2002.1238572,2004-03-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9988,0.0011999999999999
-W1593898832,Exponential stability of the steady state solution of Hopfield neural networks with reaction-diffusion terms under the L/sub 2/ norm,10.1109/iconip.2002.1202795,2004-04-23,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9982,0.0018
-W1964055056,Exponential stability of discrete-time Hopfield neural networks,10.1016/s0898-1221(04)90119-8,2004-04-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9969,0.0030999999999999
-W1987881287,Local exponential stability of competitive neural networks with different time scales,10.1016/j.engappai.2004.02.010,2004-04-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9992,0.0008
-W2010141219,Absolute Stability of Analytic Neural Networks: An Approach Based on Finite Trajectory Length,10.1109/tcsi.2004.838143,2004-12-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2022838531,Flow-Invariance and Stability Analysis for a Class Of Nonlinear Systems with Slope Conditions,10.3166/ejc.10.352-364,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2052647477,ON THE EFFECT OF NEURON ACTIVATION GAIN ON ROBUSTNESS OF COMPLETE STABILITY,10.1142/s0218127404010059,2004-05-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2054708090,Existence and stability of equilibria of the continuous-time Hopfield neural network,10.1016/j.cam.2003.11.014,2004-08-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2094843491,A comparative study of two modeling approaches in neural networks,10.1016/s0893-6080(03)00192-8,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2115783458,A class of connection patterns for neural networks with absolute stability,10.1109/cdc.2004.1429595,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2125986114,Stability analysis of discrete-time recurrent multilayer neural networks,10.1109/cdc.2004.1429592,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.999,0.001
-W2145581742,Multistability of Discrete-Time Recurrent Neural Networks With Unsaturating Piecewise Linear Activation Functions,10.1109/tnn.2004.824272,2004-03-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9986,0.0013999999999999
-W2148618716,Flow invariance for competitive multi-modal neural networks,10.1109/ijcnn.2003.1224067,2004-06-22,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2151207210,Global Output Convergence of a Class of Continuous-Time Recurrent Neural Networks With Time-Varying Thresholds,10.1109/tcsii.2004.824041,2004-04-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2161364414,Analysis of discrete time competitive-cooperative neural networks,10.1109/wcica.2004.1340545,2004-11-08,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2486697635,Convergence Analysis of Recurrent Neural Networks,10.1007/978-1-4757-3819-3,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9007,0.0993
-W2494762355,On Absolute Stability of Convergence for Nonlinear Neural Network Models,10.1007/978-3-540-45056-6_13,2004-05-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9993,0.0007
-W2940712147,Existence and Global Attractivity of Stable Solutions in Neural Networks,10.5167/uzh-52093,2004-08-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9986,0.0013999999999999
-W40497680,Other Models of Continuous Time Recurrent Neural Networks,10.1007/978-1-4757-3819-3_7,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,51.0,554.0,0.9762,0.0238
-W1510401468,Estimation of the basins of attraction of recurrent type analog neural networks,10.1109/cdc.1992.371201,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1567676097,Some stability properties of recurrent neural networks,10.1109/acc.1994.735194,2005-08-25,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1607407491,Lyapunov functions for rotor neural networks,10.1109/acc.1994.735196,2005-08-25,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1776348714,Global Stability Conditions of Locally Recurrent Neural Networks,10.1007/11550907_31,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1964856397,On the global output convergence of a class of recurrent neural networks with time-varying inputs,10.1016/j.neunet.2004.10.005,2005-03-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9991,0.0009
-W1974609262,Dynamical behaviors of Hopfield neural network with multilevel activation functions,10.1016/j.chaos.2004.11.069,2005-09-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9992,0.0008
-W2041497887,Some Generalized Sufficient Convergence Criteria for Nonlinear Continuous Neural Networks,10.1162/0899766054026701,2005-08-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2095649580,Stability Conditions for Discrete Neural Networks in Partial Simultaneous Updating Mode,10.1007/11427391_39,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9997,0.0002999999999999
-W2108971323,Convergence of discrete neural networks in asynchronous updating mode,10.1109/icmlc.2005.1527677,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2116968117,On the controllability of the continuous-time Hopfield-type neural networks,10.1109/synasc.2005.53,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2118370349,Global exponential stability of fuzzy neural networks,10.1109/icia.2004.1373315,2005-04-06,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9985,0.0014999999999999
-W2133419206,Multistability of competitive neural networks with different time scales,10.1109/icccas.2005.1495263,2005-08-16,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9984,0.0016
-W2149018240,Stability analysis of a self-organizing neural network with feedforward and feedback dynamics,10.1109/ijcnn.2004.1380176,2005-04-05,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2150430546,Stability Prediction of Nonlinear System Using Multilayer Feed-forward Artificial Neural Network,10.1109/ssst.1992.712167,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9991,0.0009
-W2150742196,General inter-connected neural network: the analysis of its stability,10.1109/ijcnn.1993.714204,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9991,0.0009
-W2161945208,A critical analysis on global convergence of Hopfield-type neural networks,10.1109/tcsi.2005.844366,2005-04-01,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9992,0.0008
-W4247409191,New Necessary and Sufficient Conditions for Absolute Stability of Neural Networks,10.1109/icca.2005.1528187,2005-11-15,2005,Tlate,2005,1988.0,2005.0,0.0,51.0,554.0,0.9977,0.0022999999999999
-W117425234,Stability Properties of Neural Networks,10.1007/0-387-29485-6_5,2006-03-11,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9992,0.0008
-W1497174734,A result on global convergence in finite time for nonsmooth neural networks,10.1109/iscas.2006.1692696,2006-09-22,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9988,0.0011999999999999
-W1549353445,Convergence Analysis of Continuous-Time Neural Networks,10.1007/11759966_15,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9999,9.9999999999989e-05
-W1571446283,Global Exponential Stability in Lagrange Sense of Continuous-Time Recurrent Neural Networks,10.1007/11759966_17,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9987,0.0012999999999999
-W1811824646,Convergence and Periodicity of Solutions for a Class of Discrete-Time Recurrent Neural Network with Two Neurons,10.1007/11759966_45,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9993,0.0007
-W1958729492,Matrix framework for analysis of invariant sets,10.1109/isscs.2005.1509883,2006-10-04,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9993,0.0007
-W1966864455,THE ŁOJASIEWICZ EXPONENT AT AN EQUILIBRIUM POINT OF A STANDARD CNN IS 1/2,10.1142/s0218127406016008,2006-08-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9681,0.0319
-W2038198620,Global exponential stability of high order Hopfield type neural networks,10.1016/j.amc.2005.03.020,2006-03-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9975,0.0024999999999999
-W2077456355,SOME NEW STABILITY PROPERTIES OF DYNAMIC NEURAL NETWORKS WITH DIFFERENT TIME-SCALES,10.1142/s0129065706000603,2006-06-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9997,0.0002999999999999
-W2110975419,Sufficient and necessary conditions for global exponential stability of discrete-time recurrent neural networks,10.1109/tcsi.2006.874179,2006-06-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9991,0.0009
-W2113444670,Some New Criterions for Stability of Hopfield Type Neural Network Systems Based on Subpositive Definite Matrices,10.1109/wcica.2006.1712852,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9997,0.0002999999999999
-W2119225797,A novel approach to stability analysis of multivariable Lur'e systems,10.1109/icma.2005.1626547,2006-08-15,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9947,0.0052999999999999
-W2119297641,Global Exponential Stability of Multitime Scale Competitive Neural Networks With Nonsmooth Functions,10.1109/tnn.2006.875995,2006-09-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9966,0.0033999999999999
-W2121075354,Time-Dependent Invariant Sets in System Dynamics,10.1109/cacsd-cca-isic.2006.4776992,2006-10-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9992,0.0008
-W2126886774,Robust Stability Analysis of a Class of Noise Perturbed Two&amp;amp;#8211;Time Scale Neural Networks,10.1109/ijcnn.2006.246800,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9995,0.0004999999999999
-W2129525969,Basins of Attraction in Fully Asynchronous Discrete-Time Discrete-State Dynamic Networks,10.1109/tnn.2005.863413,2006-03-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9997,0.0002999999999999
-W2132723283,Generalized Lyapunov approach for convergence of neural networks with discontinuous or non-Lipschitz activations,10.1016/j.physd.2005.12.006,2006-02-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9955,0.0044999999999999
-W2136218461,Stability analysis of an unsupervised neural network with feedforward and feedback dynamics,10.1016/j.neucom.2006.02.015,2006-12-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9988,0.0011999999999999
-W2145489379,Some stability properties of dynamic neural networks with different time-scales,10.1109/ijcnn.2006.246992,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9996,0.0003999999999999
-W2157571755,New estimate on the domains of attraction of equilibrium points in continuous Hopfield neural networks,10.1016/j.physleta.2005.10.091,2006-02-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9999,9.9999999999989e-05
-W2160396196,Absolute Stability of Hopfield Neural Network,10.1007/11759966_38,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9999,9.9999999999989e-05
-W2163744605,Intelligent Analysis of Stability Criterion for Self Sustaining Oscillations,10.1109/ssst.2006.1619103,2006-04-28,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9811,0.0189
-W2165485986,Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/ijcnn.2006.246799,2006-01-01,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9997,0.0002999999999999
-W2539392509,Global Attractivity of Discrete-Time Recurrent Neural Networks With Lnsaturating Piecewise Linear Activation Functions,10.1109/icnnb.2005.1614584,2006-04-28,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9983,0.0017
-W4229751414,Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/ijcnn.2006.1716210,2006-10-30,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9961,0.0039
-W4231240728,Some stability properties of dynamic neural networks with different time-scales,10.1109/ijcnn.2006.1716681,2006-10-30,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9896,0.0103999999999999
-W4233145869,Stability of Equilibrium Points and Storage Capacity of Hopfield Neural Networks with Higher Order Nonlinearity,10.1109/ijcnn.2006.1716578,2006-10-30,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9981,0.0019
-W4252158548,Robust Stability Analysis of a Class of Noise Perturbed Two–Time Scale Neural Networks,10.1109/ijcnn.2006.1716211,2006-10-30,2006,Tlate,2006,2005.0,2006.0,0.0,720.0,554.0,0.9961,0.0039
-W1593660944,New Critical Analysis on Global Convergence of Recurrent Neural Networks with Projection Mappings,10.1007/978-3-540-72395-0_18,2007-07-16,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9993,0.0007
-W1965102521,A new stability criterion for discrete-time neural networks: Nonlinear spectral radius,10.1016/j.chaos.2005.09.075,2007-01-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9974,0.0026
-W1992381023,Robust stability analysis of competitive neural networks with different time-scales under perturbations,10.1016/j.neucom.2007.08.014,2007-12-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9987,0.0012999999999999
-W2006553211,Stability Analysis of Fuzzy Hopfield Networks Based on Weakly Continuous T-Norms,10.1109/fskd.2007.529,2007-01-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9942,0.0058
-W2016755496,Global Asymptotic Stability Analysis of Both Matched and Unmatched Uncertain Neural Networks,10.1109/ijcnn.2007.4371208,2007-08-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9991,0.0009
-W2017466594,Global stability analysis of competitive neural networks under perturbations,10.1117/12.719318,2007-04-27,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9969,0.0030999999999999
-W2045096640,Exponential stability of neural networks with asymmetric connection weights,10.1016/j.chaos.2006.03.076,2007-10-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9984,0.0016
-W2060823591,STABILITY OF NEURAL FIELD,10.1142/s0129065707000919,2007-02-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9976,0.0023999999999999
-W2093218055,EXISTENCE AND STABILITY OF MULTIBUMP SOLUTIONS OF AN INTEGRAL-DIFFERENTIAL EQUATION,10.1142/s0218127407019883,2007-11-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9961,0.0039
-W2108419243,Study on the Global Asymptotic Stability of Hopfield Neural Networks,10.1109/icca.2007.4376868,2007-05-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2115053995,Discrete-Time Analogs for a Class of Continuous-Time Recurrent Neural Networks,10.1109/tnn.2007.891593,2007-09-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2161026336,New necessary and sufficient conditions for absolute stability of neural networks,10.1016/j.neunet.2006.06.003,2007-01-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9993,0.0007
-W2168543201,Stability Analysis and the Stabilization of a Class of Discrete-Time Dynamic Neural Networks,10.1109/tnn.2007.891199,2007-05-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9993,0.0007
-W3017052904,M-matrices and global convergence of discontinuous neural networks,10.5555/1228695.1228696,2007-03-01,2007,Tlate,2007,1988.0,2007.0,0.0,51.0,554.0,0.9981,0.0019
-W1981230633,Stability analysis of high-order Hopfield type neural networks with uncertainty,10.1016/j.neucom.2007.03.014,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9989,0.0010999999999999
-W1992332809,New results on input-to-state convergence for recurrent neural networks with variable inputs,10.1016/j.nonrwa.2007.03.019,2008-09-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1996267230,Stability analysis for the generalized Hopfield neural networks with multi-level activation functions,10.1016/j.neucom.2008.06.002,2008-10-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W2021445515,Absolute exponential stability analysis of recurrent neural networks with generalized activation function: An LMI approach,10.1109/iske.2008.4731046,2008-11-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9975,0.0024999999999999
-W2043197501,Convergence of Completely Connected Recursive Neural Networks,10.1109/csse.2008.283,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9988,0.0011999999999999
-W2051536516,Stability criteria for three-layer locally recurrent networks,10.3182/20080706-5-kr-1001.00918,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W2057337187,Study on Stability of Equilibrium Point of Asymmetrical Internet Neural Network,10.1109/icacia.2008.4770043,2008-12-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9912,0.0088
-W2076733928,Multistability of neural networks with discontinuous activation function,10.1016/j.cnsns.2007.07.005,2008-12-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9979,0.0020999999999999
-W2115074771,Stability Analysis of Discrete Hopfield Neural Network,10.1109/icacte.2008.105,2008-12-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2121058879,Absolute Exponential Stability of Recurrent Neural Networks With Generalized Activation Function,10.1109/tnn.2007.2000060,2008-06-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.999,0.001
-W2124171971,Convergence analysis of background neural networks with two subnetworks,10.1109/iccis.2008.4670913,2008-09-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9991,0.0009
-W2134114905,Local and Global Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/tnn.2007.908626,2008-02-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9988,0.0011999999999999
-W2156564598,Convergence Analysis of a Class of Nonsmooth Gradient Systems,10.1109/tcsi.2008.925816,2008-12-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9987,0.0012999999999999
-W2167320656,Convergence of a Subclass of Cohen–Grossberg Neural Networks via the Łojasiewicz Inequality,10.1109/tsmcb.2007.907041,2008-02-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9963,0.0037
-W2167404438,Existence and Stability of Non-zero Steady State Solutions for Discrete Neutral Networks,10.1109/icnc.2008.24,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,51.0,554.0,0.9994,0.0006
-W2013228786,Configurations of steady states for Hopfield-type neural networks,10.1016/j.amc.2006.04.054,2006-11-01,2006,TODlate,2006,1988.0,2009.0,3.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2153424091,Construction of Neural Network Based Lyapunov Functions,10.1109/ijcnn.2006.247233,2006-01-01,2006,TODlate,2006,1988.0,2009.0,3.0,51.0,554.0,0.9997,0.0002999999999999
-W127996939,Invariance Properties of Recurrent Neural Networks,10.1007/978-3-642-01885-5_6,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W1489265601,Multistability of Neural Networks with a Class of Activation Functions,10.1007/978-3-642-01507-6_38,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1502687235,Solving the CLM Problem by Discrete-Time Linear Threshold Recurrent Neural Networks,10.1007/978-3-642-04274-4_102,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9965,0.0034999999999999
-W1528164969,Stability Analysis of a General Class of Continuous-Time Recurrent Neural Networks,10.1007/978-3-642-01507-6_40,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,1.0,0.0
-W1585108877,The Dahlquist Constant Approach to Stability Analysis of the Static Neural Networks,10.1007/978-3-642-01507-6_35,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9996,0.0003999999999999
-W1969699298,Global exponential stability for a class of neural networks,10.1016/j.aml.2009.01.036,2009-08-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9994,0.0006
-W1971189422,Standard neural network model for robust stabilization of recurrent neural networks,10.1109/icicisys.2009.5357634,2009-11-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9995,0.0004999999999999
-W1980120854,Global asymptotic stability of neural networks with discontinuous activations,10.1016/j.neunet.2009.04.004,2009-09-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9959,0.0040999999999999
-W2003330960,A critical global convergence analysis of recurrent neural networks with general projection mappings,10.1016/j.neucom.2008.06.006,2009-03-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9992,0.0008
-W2050042734,Limit set trichotomy and dichotomy for skew-product semiflows with applications,10.1016/j.na.2009.01.135,2009-10-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9994,0.0006
-W2090760063,Some multistability properties of bidirectional associative memory recurrent neural networks with unsaturating piecewise linear transfer functions,10.1016/j.neucom.2009.05.008,2009-10-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9978,0.0021999999999999
-W2095605031,The stability of a class of generalized fuzzy Hopfield networks,10.1109/icacia.2009.5361139,2009-10-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9985,0.0014999999999999
-W2101996968,Discrete-Time Recurrent Neural Networks With Complex-Valued Linear Threshold Neurons,10.1109/tcsii.2009.2025625,2009-08-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2145456480,Permitted and Forbidden Sets in Discrete-Time Linear Threshold Recurrent Neural Networks,10.1109/tnn.2009.2014373,2009-06-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W2148531209,A New Approach for Estimating the Attraction Domain for Hopfield-Type Neural Networks,10.1162/neco.2009.11-07-637,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9999,9.9999999999989e-05
-W2153821684,Some Characterizations of Global Exponential Stability of a Generic Class of Continuous-Time Recurrent Neural Networks,10.1109/tsmcb.2008.2009225,2009-06-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9931,0.0069
-W2160968380,Stability analysis for equilibrium point of nonsymmetrical interconnected neural network,10.1109/icacia.2009.5361141,2009-10-01,2009,Tlate,2009,1988.0,2009.0,0.0,51.0,554.0,0.9998,0.0001999999999999
-W1966072818,Study of exponential stability of equilibrium neural networks,10.1109/iceie.2010.5560615,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9987,0.0012999999999999
-W1973052050,On index sum of continuous time neural network,10.1109/icnc.2010.5583213,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W1994173832,Competitive Layer Model of Discrete-Time Recurrent Neural Networks with LT Neurons,10.1162/neco_a_00004-zhou,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9997,0.0002999999999999
-W1994682880,Stability analysis of recurrent neural networks with piecewise constant argument of generalized type,10.1016/j.neunet.2010.05.006,2010-09-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.999,0.001
-W2019378777,Robust stabilising controller synthesis for discrete-time recurrent neural networks via state feedback,10.1504/ijmic.2010.035277,2010-01-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9948,0.0051999999999999
-W2026872822,Improved Concave-Convex procedure and its application to analysis for the stability of Hopfield neural network,10.1109/icacte.2010.5579263,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9984,0.0016
-W2026936217,On the P-critical dynamics analysis of projection recurrent neural networks,10.1016/j.neucom.2010.04.008,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9991,0.0009
-W2027925926,Robustness of stability regions of nonlinear circuits and systems under parameter variation,10.1109/iscas.2010.5537569,2010-05-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9992,0.0008
-W2039628913,Local stability conditions for discrete-time cascade locally recurrent neural networks,10.2478/v10006-010-0002-x,2010-03-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2041013595,Local uniform stability of competitive neural networks with different time-scales under vanishing perturbations,10.1016/j.neucom.2009.10.003,2010-01-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2067439538,Traveling Waves of a Class of Simplified Background Neural Networks,10.1109/icbecs.2010.5462292,2010-04-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9993,0.0007
-W2071410910,Coexistence and local stability of multiple equilibria in neural networks with piecewise linear nondecreasing activation functions,10.1016/j.neunet.2009.11.010,2010-03-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9995,0.0004999999999999
-W2085188791,Improved neural network for checking the stability of multidimensional systems,10.1109/neurel.2010.5644086,2010-09-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9888,0.0111999999999999
-W2118580492,Multistability of Recurrent Neural Networks With Time-varying Delays and the Piecewise Linear Activation Function,10.1109/tnn.2010.2054106,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2133073681,ℒ 2 —ℒ ∞ learning of dynamic neural networks,10.1088/1674-1056/19/10/100201,2010-10-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2139662816,A New Robust Training Law for Dynamic Neural Networks with External Disturbance: An LMI Approach,10.1155/2010/415895,2010-01-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2146177005,Discrete-Time Recurrent Neural Networks for Medical Image Segmentation Based on Competitive Layer Model with LT Neurons,10.1109/icbecs.2010.5462290,2010-04-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9947,0.0052999999999999
-W2287559333,Convergent Properties of Arbitrary Order Neural Networks,10.1007/978-3-642-15660-1_60,2010-01-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2540560779,Dynamic stability analysis of a class of recurrent neural networks with uniform firing rate,10.1109/icise.2010.5691648,2010-12-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9982,0.0018
-W3011538757,Study of load distribution in fully connected client server network using feedback neural network architecture,10.5897/jetr.9000087,2010-04-30,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9921,0.0079
-W47991307,On Model Order Reduction of Perturbed Nonlinear Neural Networks with Feedback,10.1007/978-3-642-12294-1_71,2010-01-01,2010,Tlate,2010,2009.0,2010.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W192039166,Systems with Slope Restricted Nonlinearities and Neural Networks Dynamics,10.1007/978-3-642-21498-1_71,2011-01-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9912,0.0088
-W1985602287,Globally Exponentially Stability of Discrete-Time Recurrent Neural Networks with Unsaturating Linear Activation Functions,10.4028/www.scientific.net/kem.467-469.731,2011-02-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9985,0.0014999999999999
-W1988411963,Exponential convergence for high-order recurrent neural networks with a class of general activation functions,10.1016/j.apm.2010.05.011,2011-01-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9991,0.0009
-W1991653136,Stability analysis of recurrent neural networks with time-varying activation functions,10.1109/inds.2011.6024816,2011-07-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2016212748,A Special Criteria to Globally Exponentially Stability for Discrete-Time Recurrent Neural Networks,10.4028/www.scientific.net/amr.181-182.293,2011-01-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9993,0.0007
-W2114892698,Estimating the Ultimate Bound and Positively Invariant Set for a Class of Hopfield Networks,10.1109/tnn.2011.2166275,2011-11-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9987,0.0012999999999999
-W2121250538,Limit Set Dichotomy and Convergence of Cooperative Piecewise Linear Neural Networks,10.1109/tcsi.2010.2091194,2011-05-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9992,0.0008
-W2129634721,Stability and Convergence Analysis for a Class of Neural Networks,10.1109/tnn.2011.2167760,2011-11-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9993,0.0007
-W2147347068,Standard representation and stability analysis of dynamic artificial neural networks: A unified approach,10.1109/cacsd.2011.6044536,2011-09-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2154434845,Selectable and Unselectable Sets of Neurons in Recurrent Neural Networks With Saturated Piecewise Linear Transfer Function,10.1109/tnn.2011.2132762,2011-07-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2159765810,Lyapunov Stability Analysis of Gradient Descent-Learning Algorithm in Network Training,10.5402/2011/145801,2011-07-05,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9983,0.0017
-W2169692024,L-infinity analysis of Hopfield networks,10.1109/cica.2011.5945751,2011-04-01,2011,Tlate,2011,2009.0,2011.0,0.0,910.0,554.0,0.9915,0.0084999999999999
-W122080237,Limit Cycle Structure for Block-Sequential Threshold Systems,10.1007/978-3-642-33350-7_69,2012-01-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.992,0.008
-W165700492,Study on Stability of Continuous-Time Hopfield Network,10.1007/978-3-642-27311-7_75,2012-01-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9935,0.0064999999999999
-W2050664739,Discussion of stability on recurrent neural networks for nonlinear dynamic systems,10.1109/iccse.2012.6295045,2012-07-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9997,0.0002999999999999
-W2058824665,Critical dynamics study on recurrent neural networks: Globally exponential stability,10.1016/j.neucom.2011.09.008,2012-02-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.998,0.002
-W2059162909,Multistability of Neural Networks With Mexican-Hat-Type Activation Functions,10.1109/tnnls.2012.2210732,2012-11-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9975,0.0024999999999999
-W2064976316,Variational approach to positive and negative steady state solutions of a circular neural network,10.1080/10236190902813975,2012-02-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.963,0.037
-W2158348181,Hopfield Neural Networks with Unbounded Monotone Activation Functions,10.1155/2012/571358,2012-12-31,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2420509822,Feasible Convergence Analysis for RNNs with Linear Saturation Operator under the Negative Definition Condition,10.1109/iceice.2012.602,2012-04-06,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.999,0.001
-W2803737360,Group of Continuous Time Recurrent Neural Networks,10.26483/ijarcs.v3i3.1140,2012-01-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9654,0.0345999999999999
-W44280897,A New Approach in Stability Analysis of Hopfield-Type Neural Networks: Almost Stability,10.1007/978-3-642-32909-8_40,2012-01-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W63369589,Stability Analysis of Multiple Equilibria for Recurrent Neural Networks,10.1007/978-3-642-31346-2_23,2012-01-01,2012,Tlate,2012,2009.0,2012.0,0.0,910.0,554.0,0.9983,0.0017
-W1981499991,A model of feedback control system on network and its stability analysis,10.1016/j.cnsns.2012.10.018,2013-07-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9948,0.0051999999999999
-W1986087178,The stability analysis for a novel feedback neural network with partial connection,10.1016/j.neucom.2011.10.044,2013-09-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W1986332954,Dynamical analysis on the multistability of high-order neural networks,10.1016/j.neucom.2012.11.028,2013-06-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9985,0.0014999999999999
-W1998844502,Stable analysis for neural networks: Set-valued mapping method,10.1016/j.amc.2013.06.001,2013-09-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9993,0.0007
-W2016456622,Without Diagonal Nonlinear Requirements: The More GeneralP-Critical Dynamical Analysis for UPPAM Recurrent Neural Networks,10.1155/2013/760293,2013-01-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9991,0.0009
-W2030624780,Robustness analysis for connection weight matrix of global exponential stability recurrent neural networks,10.1016/j.neucom.2012.08.016,2013-02-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.995,0.005
-W2039375846,Multistability of Two Kinds of Recurrent Neural Networks With Activation Functions Symmetrical About the Origin on the Phase Plane,10.1109/tnnls.2013.2262638,2013-11-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9887,0.0112999999999999
-W2078357317,The UPPAM continuous-time RNN model and its critical dynamics study,10.1016/j.neucom.2012.10.026,2013-04-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9997,0.0002999999999999
-W2132325448,Peak-to-peak exponential direct learning of continuous-time recurrent neural network models: a matrix inequality approach,10.1186/1029-242x-2013-68,2013-02-25,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9921,0.0079
-W2163937777,Local stability analysis of high-order recurrent neural networks with multi-step piecewise linear activation functions,10.1109/adprl.2013.6614981,2013-04-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9961,0.0039
-W2501576219,A computational study of the upper Lyapunov exponent and the uniform persistence for monotone skew-product semiflows,10.1201/b15963-38,2013-08-15,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.998,0.002
-W2539521309,The Research on the GC Property for RNNs with Limited Matrix 2-Norm,10.1109/gcis.2013.19,2013-12-01,2013,Tlate,2013,2009.0,2013.0,0.0,910.0,554.0,0.9997,0.0002999999999999
-W1976138769,Convergence Theory for Unified Discrete-Time RNNs with Quasi-Symmetric Connection,10.4028/www.scientific.net/amm.538.167,2014-04-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W1976249000,A new stability condition for discrete time recurrent neural networks with complex-valued linear threshold neurons,10.1109/ijcnn.2014.6889621,2014-07-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W1984919441,Stability analysis on neural networks with a class of Mexican-hat-type activation functions,10.1109/infoseee.2014.6947851,2014-04-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9995,0.0004999999999999
-W1992265234,Stability condition for discrete time multi-valued recurrent neural networks in asynchronous update mode,10.1109/ijcnn.2014.6889619,2014-07-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9997,0.0002999999999999
-W1999893907,Multistability and Instability of Competitive Neural Networks with Mexican-Hat-Type Activation Functions,10.1155/2014/901519,2014-01-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9923,0.0077
-W2005752883,A new stability condition for discrete time linear threshold recurrent neural networks,10.1109/icicip.2014.7010321,2014-08-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2038219426,Stability of Hopfield neural networks with event-triggered feedbacks,10.1109/ijcnn.2014.6889570,2014-07-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9995,0.0004999999999999
-W2054498229,Dynamical stability analysis of delayed recurrent neural networks with ring structure,10.1142/s0217979214501185,2014-06-12,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9953,0.0047
-W2066873299,Discussion forH-Matrices and It’s Application,10.1155/2014/870592,2014-01-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9959,0.0040999999999999
-W2074474916,Necessary and sufficient condition for multistability of neural networks evolving on a closed hypercube,10.1016/j.neunet.2014.02.010,2014-06-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9931,0.0069
-W2082312966,Continuous attractors of higher-order recurrent neural networks with infinite neurons,10.1016/j.neucom.2013.10.004,2014-05-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9956,0.0043999999999999
-W2113817184,On the stability of the Cartesian product of a neural ring and an arbitrary neural network,10.1186/1687-1847-2014-176,2014-07-18,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9987,0.0012999999999999
-W2134079778,Dynamical Nonlinear Neural Networks with Perturbations Modeling and Global Robust Stability Analysis,10.5120/14917-3479,2014-01-16,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.999,0.001
-W2200107847,On multistability of competitive neural networks with discontinuous activation functions,10.1109/aucc.2014.7358690,2014-11-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9975,0.0024999999999999
-W361572471,Stability of Modular Recurrent Trainable Neural Networks,10.1007/978-3-319-13650-9_9,2014-01-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W55809570,Multiple -stability of neural networks with unbounded time-varying delays,10.1016/j.neunet.2014.02.001,2014-05-01,2014,Tlate,2014,2009.0,2014.0,0.0,910.0,554.0,0.9859,0.0141
-W1532121411,Multistability and instability of neural networks with non-monotonic piecewise linear activation functions,10.1109/icaci.2015.7184767,2015-03-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W1602781045,Dynamic analysis of winner-take-all neural networks with global inhibitory feedback,10.1109/chicc.2015.7260178,2015-07-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9992,0.0008
-W1623819170,Complete Stability of Neural Networks With Nonmonotonic Piecewise Linear Activation Functions,10.1109/tcsii.2015.2436131,2015-10-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9989,0.0010999999999999
-W1939048443,Multistability and Instability of Neural Networks With Discontinuous Nonmonotonic Piecewise Linear Activation Functions,10.1109/tnnls.2015.2458978,2015-11-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2001478061,A new class of multi-stable neural networks: Stability analysis and learning process,10.1016/j.neunet.2015.01.010,2015-05-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2031218765,Sufficient conditions for global attractivity of a class of neutral Hopfield-type neural networks,10.1016/j.neucom.2014.11.049,2015-04-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9995,0.0004999999999999
-W2044149508,New stability condition for discrete-time fully coupled neural networks with multivalued neurons,10.1016/j.neucom.2015.04.036,2015-10-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2071373908,Finite-time stability analysis of discrete-time fuzzy Hopfield neural network,10.1016/j.neucom.2015.01.051,2015-07-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9992,0.0008
-W2072147513,Multistability and complete convergence analysis on high-order neural networks with a class of nonsmooth activation functions,10.1016/j.neucom.2014.10.075,2015-03-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9966,0.0033999999999999
-W2092183423,Towards establishing a meaningful and practical dynamics results for the unified RNN model,10.1016/j.neucom.2014.12.007,2015-06-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9993,0.0007
-W2171543731,Applications to Finite-Dimensional Dynamical Systems,10.1007/978-3-319-15275-2_8,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2313170035,Continuous separation for monotone skew-product semiflows: From theoretical to numerical results,10.3934/dcdsb.2015.20.915,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9994,0.0006
-W2397162959,A Topological Method for Finding Invariant Sets of Continuous Systems,10.1007/978-3-319-24537-9_7,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9562,0.0437999999999999
-W2489807513,Survey of Dynamics of Cohen–Grossberg-Type RNNs,10.1007/978-3-662-47484-6_3,2015-07-19,2015,Tlate,2015,2009.0,2015.0,0.0,910.0,554.0,0.9994,0.0006
-W1964251919,Delay-dependent multistability in recurrent neural networks,10.1016/j.neunet.2009.10.004,2010-03-01,2010,TODlate,2010,2009.0,2016.0,6.0,910.0,554.0,0.9979,0.0020999999999999
-W1631735240,Stability of discrete time recurrent neural networks and nonlinear optimization problems,10.1016/j.neunet.2015.10.013,2016-02-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W1833026566,The general critical analysis for continuous-time UPPAM recurrent neural networks,10.1016/j.neucom.2015.09.103,2016-01-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9979,0.0020999999999999
-W2034828267,Dynamical Behaviors of Multiple Equilibria in Competitive Neural Networks With Discontinuous Nonmonotonic Piecewise Linear Activation Functions,10.1109/tcyb.2015.2413212,2016-03-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9967,0.0032999999999999
-W2182501063,Stability of Analytic Neural Networks With Event-Triggered Synaptic Feedbacks,10.1109/tnnls.2015.2488903,2016-02-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2234175076,Multistability of a Class of Fuzzy Neural Networks,10.12677/dsc.2016.51001,2016-01-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9927,0.0072999999999999
-W2283971849,Global asymptotical stability analysis for a kind of discrete-time recurrent neural network with discontinuous activation functions,10.1016/j.neucom.2016.02.017,2016-06-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9992,0.0008
-W2306429512,Multistability of Recurrent Neural Networks With Nonmonotonic Activation Functions and Mixed Time Delays,10.1109/tsmc.2015.2461191,2016-04-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9922,0.0078
-W2344296589,Linear Threshold Discrete-Time Recurrent Neural Networks: Stability and Globally Attractive Sets,10.1109/tac.2015.2503360,2016-09-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2416581454,Discontinuous Neural Networks for Finite-Time Solution of Time-Dependent Linear Equations,10.1109/tcyb.2015.2479118,2016-11-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9978,0.0021999999999999
-W2505702157,Multistability of recurrent neural networks with time-varying delays and nonincreasing activation function,10.1016/j.neucom.2016.07.032,2016-12-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2513905384,Complete stability control on the high-order neural networks,10.1109/chicc.2016.7553317,2016-07-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9998,0.0001999999999999
-W2517453836,Stabilization of distributed parameter Hopfield neural networks based on operator spectral theory,10.1109/chicc.2016.7553293,2016-07-01,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9991,0.0009
-W2791481997,Stabilization control of generalized type neural networks with piecewise constant argument,10.22436/jnsa.009.06.12,2016-06-05,2016,Tlate,2016,2009.0,2016.0,0.0,910.0,554.0,0.9979,0.0020999999999999
-W2556205324,Exponentially Long Orbits in Hopfield Neural Networks,10.1162/neco_a_00919,2017-02-01,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9995,0.0004999999999999
-W2581224169,Asymptotical properties of social network dynamics on time scales,10.1016/j.cam.2017.01.031,2017-08-01,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9918,0.0081999999999999
-W2604536020,Region stability analysis for switched discrete-time recurrent neural network with multiple equilibria,10.1016/j.neucom.2017.03.065,2017-08-01,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9997,0.0002999999999999
-W2750341332,Critical dynamical analysis for α-UAM RNNs without diagonal nonlinear requirements,10.3233/jifs-16986,2017-08-24,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9897,0.0102999999999999
-W2764200635,Analysis of the equilibrium points of background neural networks with uniform firing rate,10.1186/s13662-017-1322-z,2017-10-06,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9914,0.0086
-W2766067446,"Popov-like criterion for the complex-variable systems 1 1The work was supported by the SPbSU grant 6.38.230.2015. The Lyapunov function existence criterion (Section 4.1) was obtained in IPME RAS under sole support of RSF, grant 14-29-00142.",10.1016/j.ifacol.2017.08.1262,2017-07-01,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9978,0.0021999999999999
-W2767521338,Robustness analysis of global exponential stability in neural networks evoked by deviating argument and stochastic disturbance,10.22436/jnsa.010.11.04,2017-11-10,2017,Tlate,2017,2009.0,2017.0,0.0,910.0,554.0,0.9964,0.0036
-W2762057394,Multistability and instability analysis of recurrent neural networks with time-varying delays,10.1016/j.neunet.2017.09.013,2018-01-01,2018,Tlate,2018,2009.0,2018.0,0.0,910.0,554.0,0.9988,0.0011999999999999
-W2802435856,Some Local Stability Properties of an Autonomous Long Short-Term Memory Neural Network Model,10.1109/iscas.2018.8350958,2018-05-01,2018,Tlate,2018,2009.0,2018.0,0.0,910.0,554.0,0.9995,0.0004999999999999
-W2803242253,(L)-type activation functions in a system of ordinary differential equations,10.1080/02522667.2017.1383661,2018-05-21,2018,Tlate,2018,2009.0,2018.0,0.0,910.0,554.0,0.9969,0.0030999999999999
-W2884086969,An Application of the Lurie Problem in Hopfield Neural Networks,10.1007/978-3-319-91217-2_26,2018-07-19,2018,Tlate,2018,2009.0,2018.0,0.0,910.0,554.0,0.9999,9.9999999999989e-05
-W2902491739,Mean-square exponential stability for the hysteretic Hopfield neural networks with stochastic disturbances,10.1080/21642583.2018.1552899,2018-01-01,2018,Tlate,2018,2009.0,2018.0,0.0,910.0,554.0,0.9996,0.0003999999999999
-W2943046362,Long-Short Term Memory Neural Network Stability and Stabilization using Linear Matrix Inequalities,10.1109/iscas.2019.8702629,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,554.0,554.0,0.9997,0.0002999999999999
-W2972248432,Subclass of Special Matrices and Its Application on the Stability of Neural Networks,10.1088/1742-6596/1302/2/022066,2019-08-01,2019,Tlate,2019,2003.0,2019.0,0.0,554.0,554.0,0.9427,0.0573
-W2995221390,Discontinuity at fixed points with applications,10.36045/bbms/1576206358,2019-11-01,2019,Tlate,2019,2003.0,2019.0,0.0,554.0,554.0,0.9985,0.0014999999999999
-W3034407806,Developments in exploring set invariance for Hopfield neural networks,10.1109/saci46893.2019.9111524,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,554.0,554.0,0.9997,0.0002999999999999
-W2885704392,Multistability of Recurrent Neural Networks With Piecewise-Linear Radial Basis Functions and State-Dependent Switching Parameters,10.1109/tsmc.2018.2853138,2020-11-01,2020,Tlate,2020,2003.0,2020.0,0.0,554.0,554.0,0.9992,0.0008
-W2906650120,On Complete Stability of Recurrent Neural Networks With Time-Varying Delays and General Piecewise Linear Activation Functions,10.1109/tcyb.2018.2884836,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,554.0,554.0,0.9916,0.0083999999999999
-W2981607767,Multistability and attraction basins of discrete-time neural networks with nonmonotonic piecewise linear activation functions,10.1016/j.neunet.2019.10.005,2020-02-01,2020,Tlate,2020,2003.0,2020.0,0.0,554.0,554.0,0.9961,0.0039
-W3035897091,Interval Methods for Seeking Fixed Points of Recurrent Neural Networks,10.1007/978-3-030-50420-5_30,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,554.0,554.0,0.995,0.005
-W3097811248,Robust Exponential Stability of Recurrent Neural Networks with Deviating Argument and Stochastic Disturbance,10.29020/nybg.ejpam.v13i4.3848,2020-10-31,2020,Tlate,2020,2003.0,2020.0,0.0,554.0,554.0,0.9974,0.0026
-W3112305788,Global Asymptotic Stability of Competitive Neural Networks,10.1201/9781003072140-17,2020-12-17,2020,Tlate,2020,2003.0,2020.0,0.0,554.0,554.0,0.9913,0.0087
-W3012407635,Multiple and Complete Stability of Recurrent Neural Networks With Sinusoidal Activation Function,10.1109/tnnls.2020.2978267,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9985,0.0014999999999999
-W3102807666,On the stability properties of Gated Recurrent Units neural networks,10.1016/j.sysconle.2021.105049,2021-11-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.997,0.003
-W3113036890,Prescribed convergence analysis of recurrent neural networks with parameter variations,10.1016/j.matcom.2020.12.010,2021-04-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9999,9.9999999999989e-05
-W3133804164,Finite time stability for neural networks with supremum,10.1063/5.0040098,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9959,0.0040999999999999
-W3160256827,Dynamic Preservation for a Class of Semi-Discrete Recurrent Neural Networks,10.1109/access.2021.3080981,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9994,0.0006
-W3164367199,Multistability of Hopfield neural networks with a designed discontinuous sawtooth-type activation function,10.1016/j.neucom.2021.05.045,2021-09-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9987,0.0012999999999999
-W3184392673,Exploration on Robustness of Exponentially Global Stability of Recurrent Neural Networks with Neutral Terms and Generalized Piecewise Constant Arguments,10.1155/2021/9941881,2021-07-23,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9973,0.0027
-W3186470529,Stability of a Nonautonomous Recurrent Neural Network Model with Piecewise Constant Argument of Generalized Type,10.1007/978-3-030-79357-9_51,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9992,0.0008
-W3199834215,Further Results on Exponentially Robust Stability of Uncertain Connection Weights of Neutral-Type Recurrent Neural Networks,10.1155/2021/6941701,2021-09-23,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9997,0.0002999999999999
-W3204580472,Lyapunov exponent analysis for multilayer neural networks,10.1587/nolta.12.674,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9986,0.0013999999999999
-W3205146184,Hopfield-type neural ordinary differential equation for robust machine learning,10.1016/j.patrec.2021.10.008,2021-12-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9984,0.0016
-W3214519744,"Neural Networks for Control: A Tutorial and Survey of Stability-Analysis Methods, Properties, and Discussions",10.1109/iceccme52200.2021.9590912,2021-10-07,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9996,0.0003999999999999
-W3216458408,Robustness of Hopfield Neural Networks Described by Differential Algebraic Systems of Index-1 under the Conditions of Deviation Argument and Stochastic Disturbance,10.1155/2021/1829466,2021-11-29,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9999,9.9999999999989e-05
-W4200037300,Dynamical behavior of recurrent neural networks with different external inputs,10.1142/s1793524522500103,2021-12-20,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9972,0.0028
-W4200587394,Neural Networks in Engineering Design: Robust Practical Stability Analysis,10.2478/cait-2021-0039,2021-12-01,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9946,0.0053999999999999
-W4210462514,Stability Analysis of Recurrent Neural Networks by IQC with Copositive Mutipliers,10.1109/cdc45484.2021.9683530,2021-12-14,2021,Tlate,2021,2003.0,2021.0,0.0,554.0,554.0,0.9961,0.0039
-W4224280989,Multistability analysis of delayed recurrent neural networks with a class of piecewise nonlinear activation functions,10.1016/j.neunet.2022.04.015,2022-08-01,2022,Tlate,2022,2003.0,2022.0,0.0,554.0,554.0,0.9977,0.0022999999999999
-W4225289728,Stability of Solutions to Systems of Nonlinear Differential Equations with Discontinuous Right-Hand Sides: Applications to Hopfield Artificial Neural Networks,10.3390/math10091524,2022-05-02,2022,Tlate,2022,2003.0,2022.0,0.0,554.0,554.0,0.9999,9.9999999999989e-05
-W4292070304,Integral Quadratic Constraints for Neural Networks,10.23919/ecc55457.2022.9838065,2022-07-12,2022,Tlate,2022,2003.0,2022.0,0.0,554.0,554.0,0.9955,0.0044999999999999
-W4308273715,Attractivity Analysis for Recurrent Neural Networks with State-dependent External Input,10.1109/icist55546.2022.9926830,2022-10-14,2022,Tlate,2022,2003.0,2022.0,0.0,554.0,554.0,0.9998,0.0001999999999999
-W4313018611,Stability of A Class of RNN Controllers for First-order Uncertain Systems,10.23919/ccc55666.2022.9901646,2022-07-25,2022,Tlate,2022,2003.0,2022.0,0.0,554.0,554.0,0.9991,0.0009
-W3198721837,An Overview of the Stability Analysis of Recurrent Neural Networks With Multiple Equilibria,10.1109/tnnls.2021.3105519,2023-03-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9989,0.0010999999999999
-W3213389543,Letter on Convergence of In-Parameter-Linear Nonlinear Neural Architectures With Gradient Learnings,10.1109/tnnls.2021.3123533,2023-08-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9994,0.0006
-W4225966222,Comments on ``Convergence Analysis of Adaptive Exponential Functional Link Network'',10.1109/tnnls.2021.3123540,2023-09-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9947,0.0052999999999999
-W4293143932,Multistability of Fuzzy Neural Networks With a General Class of Activation Functions and State-Dependent Switching Rules,10.1109/tfuzz.2022.3187166,2023-02-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9869,0.0131
-W4313476053,Global attractive set of neural networks with neutral item,10.15388/namc.2023.28.30517,2023-01-02,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9883,0.0117
-W4365807584,Stability Analysis of Continuous-Time Recurrent Neural Networks by IQC with Copositive Multipliers,10.5687/iscie.36.17,2023-01-15,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9971,0.0029
-W4379526002,Stability of Generalized Continuous Hopfield Network,10.1109/iccect57938.2023.10140255,2023-04-28,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.999,0.001
-W4381198721,Strengthened Circle and Popov Criteria for the Stability Analysis of Feedback Systems With ReLU Neural Networks,10.1109/lcsys.2023.3287494,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9991,0.0009
-W4383955498,Stability Analysis of Recurrent-Neural-Based Controllers Using Dissipativity Domain,10.3390/math11143050,2023-07-10,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9995,0.0004999999999999
-W4385453246,Errata on “Strengthened Circle and Popov Criteria for the Stability Analysis of Feedback Systems With ReLU Neural Networks”,10.1109/lcsys.2023.3295973,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.999,0.001
-W4385574710,Improved Criteria for Stability of a Class of Recurrent Neural Networks With Generalized Piecewise Constant Argument,10.1109/tsmc.2023.3295837,2023-11-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9967,0.0032999999999999
-W4389609967,Forward Invariance in Neural Network Controlled Systems,10.1109/lcsys.2023.3341980,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,554.0,554.0,0.9961,0.0039
-W4385843760,On the Geometry of Fixed Points and Discontinuity,10.15672/hujms.1149843,2024-02-29,2024,Tlate,2024,2003.0,2024.0,0.0,554.0,554.0,0.9635,0.0364999999999999
-W4388191815,An Incremental Input-to-State Stability Condition for a Class of Recurrent Neural Networks,10.1109/tac.2023.3327937,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,554.0,554.0,0.989,0.011
-W4388290091,Generalized Lyapunov stability theory of continuous-time and discrete-time nonlinear distributed-order systems and its application to boundedness and attractiveness for networks models,10.1016/j.cnsns.2023.107664,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,554.0,554.0,0.9996,0.0003999999999999
-W4391708448,Multistability analysis of complex-valued recurrent neural networks with sine and cosine activation functions,10.1016/j.neucom.2024.127382,2024-04-01,2024,Tlate,2024,2003.0,2024.0,0.0,554.0,554.0,0.9998,0.0001999999999999
-W4398198625,Strengthened Circle and Popov Criteria and the Analysis of ReLU Neural Networks,10.1109/control60310.2024.10531900,2024-04-10,2024,Tlate,2024,2003.0,2024.0,0.0,554.0,554.0,0.9363,0.0636999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W573177134,Local stability analysis of nets with finitely many neurons,10.1007/978-3-642-45517-9_5,1980-01-01,1980,TOAlate,1980,1990.0,1991.0,11.0,105.0,560.0
+W1996090135,Exponential stability and trajectory bounds of neural networks under structural variations,10.1109/cdc.1990.203913,1990-01-01,1990,TODlate,1990,1990.0,1991.0,1.0,105.0,560.0
+W1578276390,Location and stability of the equilibria of nonlinear neural networks,10.1109/ijcnn.1991.170664,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2039916609,STABILITY OF MULTILAYERED NEURAL NETWORKS,10.1142/s0129065791000133,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2059528966,Exponential stability and trajectory bounds of neural networks under structural variations,10.1109/31.97538,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2093403639,State evaluation functions and Lyapunov functions for neural networks,10.1016/0893-6080(91)90046-8,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2104105340,Absolute stability of asymmetric Hopfield neural network,10.1109/ijcnn.1991.170713,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2123668517,On the analysis of dynamic feedback neural nets,10.1109/31.68297,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2129755448,High-order absolutely stable neural networks,10.1109/31.101303,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2140831702,Quasi-symmetric logic networks have Lyapunov functions,10.1109/ijcnn.1991.170592,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W2186771411,Stability of Asynchronous Systems and Nonsymmetric Neural Networks,10.1007/978-1-4612-0439-8_54,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,105.0,560.0
+W1987678770,Sufficient condition for convergence of a relaxation algorithm in actual single-layer neural networks,10.1109/72.80268,1990-01-01,1990,TODlate,1990,1990.0,1992.0,2.0,105.0,560.0
+W2001757739,Stability regions of recurrent type neural networks,10.1049/el:19920649,1992-05-21,1992,Tlate,1992,1990.0,1992.0,0.0,105.0,560.0
+W2017092211,Asymptotic stability of systems operating on a closed hypercube,10.1016/0167-6911(92)90066-2,1992-10-01,1992,Tlate,1992,1990.0,1992.0,0.0,105.0,560.0
+W2038892684,Absolute stability of neural networks,10.1002/scj.4690230309,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,105.0,560.0
+W2087831875,Stability conditions for nonlinear continuous neural networks with asymmetric connection weights,10.1016/0893-6080(92)90011-7,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,105.0,560.0
+W2161486462,A condition for global convergence of a class of symmetric neural circuits,10.1109/81.153645,1992-06-01,1992,Tlate,1992,1990.0,1992.0,0.0,105.0,560.0
+W1723772152,Robustness and Perturbation Analysis of a Class of Nonlinear Systems with Applications to Neural Networks,10.23919/acc.1993.4793432,1993-06-01,1993,Tlate,1993,1990.0,1993.0,0.0,105.0,560.0
+W1988317900,Asymptotic stability of equilibrium points in dynamical neural networks,10.1049/ip-g-2.1993.0065,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,105.0,560.0
+W2011492192,Stability properties of the Hopfield-type neural networks,10.1080/02681119308806157,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,105.0,560.0
+W2043792361,Equilibrium point basins of analog neural networks,10.1016/0375-9601(93)90081-a,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,105.0,560.0
+W2088243363,Stability of Feedback-Type Neural Networks Having Nonsymmetric Interconnections,10.1143/jjap.32.l300,1993-02-01,1993,Tlate,1993,1990.0,1993.0,0.0,105.0,560.0
+W2109653785,Location and stability of the high-gain equilibria of nonlinear neural networks,10.1109/72.238320,1993-07-01,1993,Tlate,1993,1990.0,1993.0,0.0,105.0,560.0
+W1978055055,"Dynamics of Discrete Time, Continuous State Hopfield Networks",10.1162/neco.1994.6.3.459,1994-05-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W1985822351,Robustness and perturbation analysis of a class of nonlinear systems with applications to neural networks,10.1109/81.260216,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2007972622,Stability of analogue neural classification networks,10.1080/00207729408928942,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2034904233,Robustness and perturbation analysis of a class of artificial neural networks,10.1016/0893-6080(94)90019-1,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2050882209,Absolute stability criterion for discrete time neural networks,10.1088/0305-4470/27/24/004,1994-12-21,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2059406925,Stability of the Barto-Sutton Network under Rational Control Orbits,10.1177/1045389x9400500205,1994-03-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2063492807,Designing the Hopfield neural network via pole assignment,10.1080/00207729408928988,1994-04-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2103074333,Necessary and sufficient condition for absolute stability of neural networks,10.1109/81.298364,1994-07-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2112576769,On a class of globally stable neural circuits,10.1109/81.269055,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2161560697,Second-order bounds on the domain of attraction and the rate of convergence of nonlinear dynamical systems and neural networks,10.1109/72.298225,1994-07-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W2167854081,Exponential stability and oscillation of Hopfield graded response neural network,10.1109/72.317724,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,105.0,560.0
+W1864059416,Global stability for a class of dynamical neural networks,10.1109/acc.1995.532352,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W1983950583,Stability analysis and synthesis algorithm of a class of discrete-time neural networks,10.1016/0895-7177(94)00193-r,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W2099877920,"Comments on ""Necessary and sufficient condition for absolute stability of neural networks""",10.1109/81.404065,1995-08-01,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W2109320703,Fixed points incompatibility in neural networks with local interactions,10.1109/81.390274,1995-06-01,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W2121752938,New conditions for global stability of neural networks with application to linear and quadratic programming problems,10.1109/81.401145,1995-07-01,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W2167935382,A learning scheme for dynamic neural networks: Equilibrium manifold and connective stability,10.1016/0893-6080(95)00007-m,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W52673114,Global exponential stability of Hopfield-type neural network and its applications,10.1360/ya1995-38-6-757,1995-06-20,1995,Tlate,1995,1990.0,1995.0,0.0,105.0,560.0
+W2102240278,Matrix tests for period 1 and 2 limit cycles in discrete threshold networks,10.1109/21.155955,1992-01-01,1992,TODlate,1992,1990.0,1996.0,4.0,105.0,560.0
+W1607953861,Fail-Safe Stability for Neural Network Controlled Systems,10.1016/s1474-6670(17)45712-0,1994-12-01,1994,TODlate,1994,1990.0,1996.0,2.0,105.0,560.0
+W2053549665,An application of Liapunov's method for the analysis of neural networks,10.1016/0377-0427(94)90318-2,1994-05-01,1994,TODlate,1994,1990.0,1996.0,2.0,105.0,560.0
+W2116733726,Absolute stability conditions for discrete-time recurrent neural networks,10.1109/72.329693,1994-01-01,1994,TODlate,1994,1990.0,1996.0,2.0,105.0,560.0
+W1988594368,Fail-safe stability for dynamic systems using neural-network controllers,10.1016/0952-1976(95)00046-1,1995-12-01,1995,TODlate,1995,1990.0,1996.0,1.0,105.0,560.0
+W3023683941,Fail-Safe Stability for Neural Network Controlled Systems,10.1016/b978-0-08-042374-6.50015-8,1995-01-01,1995,TODlate,1995,1990.0,1996.0,1.0,105.0,560.0
+W1971790431,Global attractivity and forward neural networks,10.1016/0893-9659(96)00055-9,1996-07-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W1984380505,A METHOD FOR CALCULATING THE RADIUS OF CONVERGENCE OF AN EQUILIBRIUM POINT OF A CONTINUOUS FEEDBACK NEURAL NETWORK,10.1142/s0218126696000297,1996-08-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2000647458,Stability analysis of dynamical neural networks,10.1109/72.508941,1996-07-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2000898466,&lt;title&gt;Local and global stability analysis methods of multitime scale neural networks&lt;/title&gt;,10.1117/12.235916,1996-03-22,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2006028715,On the stability of a family of nonlinear time-varying systems,10.1109/81.508171,1996-07-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2039269102,Modeling and qualitative analysis of continuous-time neural networks under pure structural variations,10.1016/0378-4754(95)00004-6,1996-05-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2067472042,Existence and stability of a unique equilibrium in continuous-valued discrete-time asynchronous Hopfield neural networks,10.1109/72.501720,1996-05-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2100295588,An approach to stability criteria of neural-network control systems,10.1109/72.501721,1996-05-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2113173391,A note on neural networks with multiple equilibrium points,10.1109/81.503261,1996-06-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2116930657,Globally asymptotical stability of discrete-time analog neural networks,10.1109/72.508944,1996-07-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2167412017,Equilibrium capacity of analog feedback neural networks,10.1109/72.501736,1996-05-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2331208284,Relations Between Hopfield-Type Continuous Networks and Discrete-Time Binary Networks,10.1080/03772063.1996.11415928,1996-07-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2729025893,Sufficient Conditions for Stability of a Class of Neural Circuits,10.1016/s1474-6670(17)58061-1,1996-06-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W2730357973,Global Stability of Dynamic Neural Networks,10.1016/s1474-6670(17)58064-7,1996-06-01,1996,Tlate,1996,1990.0,1996.0,0.0,105.0,560.0
+W173465825,Convergence of a Class of Neural Networks,10.1007/978-1-4615-6099-9_33,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W1984474015,Lower bounds for the spectral radius of a matrix,10.1016/s0024-3795(96)00539-3,1997-09-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2013932791,&lt;title&gt;Dynamical analysis of variable-structure neural systems&lt;/title&gt;,10.1117/12.271524,1997-04-04,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2068242083,Stability Analysis of a Class of Noise Perturbed Neural Networks,10.1142/s0129065797000306,1997-06-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2120391194,"On the ""Identification and control of dynamical systems using neural networks""",10.1109/tnn.1997.557703,1997-03-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2133769410,The Stability of the Generalized Hopfield Networks in Randomly Asynchronous Mode,10.1016/s0893-6080(97)00026-9,1997-08-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2139084529,Lyapunov Functions for Neural Nets with Nondifferentiable Input-Output Characteristics,10.1162/neco.1997.9.1.43,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2145601591,NL/sub q/ theory: checking and imposing stability of recurrent neural networks for nonlinear modeling,10.1109/78.650094,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W2162095532,"Comments on ""New conditions for global stability of neural networks with application to linear and quadratic programming problems""",10.1109/81.641813,1997-11-01,1997,Tlate,1997,1990.0,1997.0,0.0,105.0,560.0
+W1494962542,Asymptotic behaviour of neural networks,10.1063/1.56328,1998-01-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W1980738715,&lt;title&gt;Quantitative analysis of exponential stability of nonlinear continuous neural networks&lt;/title&gt;,10.1117/12.323602,1998-09-25,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2041337802,Incorporation of Long-Range Feedback in Neural Networks Under Stability Conditions,10.1016/s0893-6080(97)00096-8,1998-01-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2065058892,Global properties for a class of dynamical neural circuits,10.1016/s0016-0032(96)00108-1,1998-01-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2090959459,Robustness analysis of a class of discrete-time recurrent neural networks under perturbations,10.1109/acc.1998.694627,1998-01-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2135701084,"On the dynamics of discrete-time, continuous-state Hopfield neural networks",10.1109/82.686695,1998-06-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2137732976,New sufficient conditions for absolute stability of neural networks,10.1109/81.668873,1998-05-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2150088320,"A comment on ""Comments on 'Necessary and sufficient condition for absolute stability of neural networks'""",10.1109/81.668876,1998-05-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2150888140,"A comment on ""Comments on 'Necessary and sufficient condition for absolute stability of neural networks'""",10.1109/81.668877,1998-05-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W2152615294,A simple proof of a necessary and sufficient condition for absolute stability of symmetric neural networks,10.1109/81.721271,1998-01-01,1998,Tlate,1998,1990.0,1998.0,0.0,105.0,560.0
+W1570939139,Nonlinear H∞ control for continuous-time recurrent neural networks,10.23919/ecc.1997.7082137,1997-07-01,1997,TODlate,1997,1990.0,1999.0,2.0,105.0,560.0
+W2011190235,STABILITY OF EQUILIBRIA OF NEURAL NETWORKS,10.1142/s0218127499001413,1999-10-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2061145139,ASYMPTOTIC HYPERSTABILITY OF A CLASS OF NEURAL NETWORKS,10.1142/s0129065799000095,1999-04-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2096623404,New stability conditions for Hopfield networks in partial simultaneous update mode,10.1109/72.774276,1999-07-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2100239781,On Popov-type stability criteria for neural networks,10.14232/ejqtde.1999.5.23,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2101714428,On the analysis of neural networks with asymmetric connection weights or noninvertible transfer functions,10.1109/3477.790447,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2109145213,Estimate of exponential convergence rate and exponential stability for neural networks,10.1109/72.809094,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2119158876,Bounds of the induced norm and model reduction errors for systems with repeated scalar nonlinearities,10.1109/9.751342,1999-03-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2134392857,Online stabilization of block-diagonal recurrent neural networks,10.1109/72.737503,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2141850254,Stability analysis of Hopfield-type neural networks,10.1109/72.809081,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2144125678,Lur'e systems with multilayer perceptron and recurrent neural networks: absolute stability and dissipativity,10.1109/9.754815,1999-04-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2145891212,Robustness analysis of a class of discrete-time recurrent neural networks under perturbations,10.1109/81.809550,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2156637159,Global asymptotic convergence of nonlinear relaxation equations realised through a recurrent perceptron,10.1109/icassp.1999.759885,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W2161890918,Global exponential stability of a class of neural circuits,10.1109/81.768832,1999-06-01,1999,Tlate,1999,1990.0,1999.0,0.0,105.0,560.0
+W1955731562,Nonlinear neural field filters,10.1109/ijcnn.1991.170642,1991-01-01,1991,TODlate,1991,1990.0,2000.0,9.0,105.0,560.0
+W2027436120,Using neural networks to estimate regions of stability,10.1109/acc.1997.611036,1997-01-01,1997,TODlate,1997,1990.0,2000.0,3.0,105.0,560.0
+W2055653106,NL q Theory: A Neural Control Framework with Global Asymptotic Stability Criteria,10.1016/s0893-6080(96)00104-9,1997-06-01,1997,TODlate,1997,1990.0,2000.0,3.0,105.0,560.0
+W1971873204,The basins of attraction of a new Hopfield learning rule,10.1016/s0893-6080(99)00038-6,1999-07-01,1999,TODlate,1999,1990.0,2000.0,1.0,105.0,560.0
+W1978398136,Stability constraints for oscillatory neural networks,10.1016/s0925-2312(00)00215-0,2000-06-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W1997149905,Max–min fuzzy Hopfield neural networks and an efficient learning algorithm,10.1016/s0165-0114(98)00091-8,2000-05-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2013733161,Cycle-symmetric matrices and convergent neural networks,10.1016/s0167-2789(00)00134-2,2000-11-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2037939005,Global asymptotic stability for a linear system in a saturated mode,10.1016/s0167-6911(99)00117-6,2000-05-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2069744263,Asymptotic stability of differential systems of neutral type,10.1016/s0893-9659(00)00089-6,2000-11-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2077782961,DYNAMICAL PROPERTIES OF MIN-MAX NETWORKS,10.1142/s0129065700000387,2000-12-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2103975765,Global asymptotic stability of a class of dynamical neural networks,10.1109/81.841858,2000-04-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2119348028,Absolute exponential stability of neural networks with a general class of activation functions,10.1109/81.873882,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2122931404,A proof of Kaszkurewicz and Bhaya's conjecture on absolute stability of neural networks in two-neuron case,10.1109/81.841868,2000-04-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2124767424,Robust local stability of multilayer recurrent neural networks,10.1109/72.822525,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2139827365,"On equilibria, stability, and instability of Hopfield neural networks",10.1109/72.839023,2000-03-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2140960688,"A comment on ""On equilibria, stability, and instability of Hopfield neural networks"" [and reply]",10.1109/72.883485,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2154987323,A sufficient condition for absolute stability of a larger class of dynamical neural networks,10.1109/81.847881,2000-05-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2158115711,Equivalence between local exponential stability of the unique equilibrium point and global stability for Hopfield-type neural networks with two neurons,10.1109/72.870051,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W2158671941,"Comments on ""Robustifying nonlinear systems using high-order neural network controllers""",10.1109/9.855579,2000-05-01,2000,Tlate,2000,1990.0,2000.0,0.0,105.0,560.0
+W1543235762,Exponential Transients in Continuous-Time Symmetric Hopfield Nets,10.1007/3-540-44668-0_112,2001-01-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W1970523910,Convergence in discrete-time neural networks with specific performance,10.1103/physreve.63.051904,2001-04-12,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2029336238,"Comments on ""Lur'e systems with multilayer perceptron and recurrent neural networks: absolute stability and dissipativity",10.1109/9.917716,2001-04-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2040472624,Analyses of equilibrium by fuzzy connection networks related to max–min fuzzy Hopfield networks,10.1016/s0165-0114(98)00433-3,2001-04-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2067940263,Stability analysis of Hopfield neural networks with uncertainty,10.1016/s0895-7177(01)00067-x,2001-08-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2075138713,Global exponential stability of Hopfield neural networks,10.1080/00207720117783,2001-01-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2085982859,New theorems on global convergence of some dynamical systems,10.1016/s0893-6080(00)00100-3,2001-04-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2101928083,Global exponential stability of neural networks with globally Lipschitz continuous activations and its application to linear variational inequality problem,10.1109/72.914529,2001-03-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2126681784,Stability of asymmetric Hopfield networks,10.1109/72.896806,2001-01-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2148830696,Dynamical Stability Conditions for Recurrent Neural Networks with Unsaturating Piecewise Linear Transfer Functions,10.1162/08997660152469350,2001-08-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2161164942,Global stability analysis of discrete-time recurrent neural networks,10.1109/acc.2001.945696,2001-01-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W2166588786,Nonlinear measures: a new approach to exponential stability analysis for Hopfield-type neural networks,10.1109/72.914530,2001-03-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W4248863009,Global exponential stability of Hopfield neural networks,10.1080/002077201750053119,2001-02-01,2001,Tlate,2001,1990.0,2001.0,0.0,105.0,560.0
+W1481026421,Existence and stability of a unique equilibrium in continuous-valued discrete-time asynchronous Hopfield neural networks,10.1109/iscas.1995.520345,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1500168241,Stability analysis of neural networks via Lyapunov approach,10.1109/icnn.1995.487296,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1500546048,Asymptotic hyperstability for the Hopfield model of neural networks,10.1109/icnn.1994.374602,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1502396940,Some sufficient conditions for the stability of nonlinear continuous neural networks,10.1109/ciccas.1991.184281,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1520179642,Stabilization and structure optimization of asymmetric neural networks,10.1109/ciccas.1991.184336,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1535472682,Trainability analysis of a Hopfield neural network based on interacting basins of attraction,10.1109/melcon.1994.380919,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1550112318,Stability analysis for dynamical neural network systems,10.1109/icnn.1994.374311,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1550407564,Stability analysis on a class of nonlinear continuous neural networks,10.1109/icnn.1994.374323,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1550499897,Robust NL/sub q/ neural control theory,10.1109/icnn.1997.614443,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1551072309,Stability analysis techniques for competitive neural networks with different time-scales,10.1109/icnn.1995.487300,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1576565793,Global asymptotic stability criteria for multilayer recurrent neural networks with applications to modelling and control,10.1109/icnn.1995.487569,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1580449848,A learning scheme for dynamic neural networks: equilibrium manifold and connective stability,10.1109/cdc.1993.325902,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1596514494,Quadratic-type Lyapunov functions for competitive neural networks with different time-scales,10.1109/icnn.1995.487299,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1659086083,Stability analysis of Hopfield neural networks,10.1109/icosp.1998.770855,2002-11-28,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1821431806,Global stability of Hopfield neural networks,10.1109/icosp.1998.770857,2002-11-28,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1826939536,On global asymptotic stability of fully connected recurrent neural networks,10.1109/icassp.2000.860132,2002-11-07,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1828951789,Recurrent neural networks for dynamic system modeling,10.1109/isic.1993.397686,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1846273502,On the stability of LAPART,10.1109/icsmc.1997.638162,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1864017312,New Lyapunov methodology: asymptotic stability of Hopfield neural networks,10.1109/isie.1996.548404,2002-12-23,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1866402637,Uniqueness and stability of equilibria of a class of neural networks with applications to the Hopfield model,10.1109/cdc.1997.652470,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1877298606,Further results on the global asymptotic stability of neural networks,10.1109/iscas.2001.921378,2002-11-13,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1918186909,Global asymptotic stability for a class of nonsymmetric neural networks,10.1109/iscas.1993.394293,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1921175330,Persistence of equilibria under weight variation of feedback continuous-time neural network,10.1109/iscas.1993.394186,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1938956559,On Lyapunov stability of a family of nonlinear time-varying systems,10.1109/cdc.1994.411418,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1941006247,Conditions for global stability of some classes of nonsymmetric neural networks,10.1109/cdc.1994.411515,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1948294742,Global asymptotic stability for RNNs with a bipolar activation function,10.1109/neurel.2000.902379,2002-11-11,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1953077318,Estimate of the number of equilibria in continuous-time Hopfield neural networks,10.1109/icosp.2000.893408,2002-11-08,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1958864844,Connective stability of neural networks,10.1109/ciccas.1991.184337,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1959681085,The stability of the analog Hopfield neural network with iterative dynamics,10.1109/icips.1997.672821,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2022698997,Recurrent neural dynamic models for equilibrium and eigenvalue problems,10.1016/s0895-7177(01)00161-3,2002-01-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2045545498,TWO-LAYER STABILIZATION OF CONTINUOUS NEURAL NETWORKS WITH FEEDBACKS,10.1080/01969720290040623,2002-06-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2062870868,Local stability of recurrent networks with time-varying weights and inputs,10.1016/s0925-2312(01)00657-9,2002-10-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2097101759,Asymptotical stability in discrete-time neural networks,10.1109/tcsi.2002.803352,2002-10-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2098179628,A condition for a unique equilibrium point in a recurrent neural network,10.1109/icnn.1996.549087,2002-12-24,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2098882519,Global Convergence Rate of Recurrently Connected Neural Networks,10.1162/089976602760805359,2002-12-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2104634576,The most general framework of continuous Hopfield neural networks,10.1109/nicrsp.1996.542749,2002-12-24,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2105343630,Global asymptotic stability of discrete-time recurrent neural networks,10.1109/cdc.2000.912881,2002-11-11,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2108968988,Bounds of the induced norm and model reduction errors for a class of nonlinear systems,10.1109/cdc.1996.577462,2002-12-24,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2115850598,Stability criteria of discrete-time analog neural networks,10.1109/cdc.1995.478609,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2121794946,Global equilibrium stability of discrete-time analog neural networks,10.1109/fuzzy.1995.409946,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2126451292,Input-to-state stability (ISS) analysis for dynamic neural networks,10.1109/icnn.1997.616191,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2128649106,Qualitative analysis of neural networks under structural perturbations,10.1109/iscas.1990.112054,2002-12-04,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2141209458,Stability analysis for a class of neural networks,10.1109/isic.1995.525093,2002-11-19,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2143908132,Global asymptotic stability and global exponential stability of continuous-time recurrent neural networks,10.1109/tac.2002.1000277,2002-05-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2144049525,Perturbation analysis of a class of neural networks,10.1109/icnn.1997.616130,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2144905348,Stability of fully asynchronous discrete-time discrete-state dynamic networks,10.1109/tnn.2002.805751,2002-11-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2147574189,Lipschitz continuous neural networks on L/sub p/,10.1109/cdc.2000.912251,2002-11-11,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2147906280,Dynamics and stability of multilayered recurrent neural networks,10.1109/icnn.1993.298717,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2151173951,Robustness analysis of Hopfield and modified Hopfield neural networks in time domain,10.1109/cdc.1998.760835,2002-11-27,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2152945867,Global stability of a class of discrete-time recurrent neural networks,10.1109/tcsi.2002.801284,2002-08-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2153716067,A new result on the global convergence of Hopfield neural networks,10.1109/tcsi.2002.803358,2002-10-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2155130590,On complete stability of linear and quadratic programming neural networks,10.1002/cta.209,2002-09-24,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2155390857,A note on the global stability of dynamical neural networks,10.1109/81.995665,2002-04-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2156149542,Qualitative theory for dynamical systems with saturation nonlinearities,10.1109/cdc.1991.261328,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2157486682,Stability analysis of nonlinear neural network models,10.1109/iscas.1996.542156,2002-12-24,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2158196780,Recognition of stability domain of nonlinear dynamical system using multilayer feed-forward artificial neural network approach,10.1109/ssst.1991.138550,2002-12-10,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2158773148,Stability analysis of discrete-time recurrent neural networks,10.1109/72.991416,2002-03-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2159959423,A module neural network and its basic behaviors,10.1109/icnn.1997.616223,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2162752804,Global stability of a larger class of dynamical neural networks,10.1109/iscas.1998.703947,2002-11-27,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2162950537,Absolute stability and dissipativity of continuous time multilayer recurrent neural networks,10.1109/iscas.1997.608791,2002-11-22,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2168368306,A Lyapunov function for additive neural networks and nonlinear integral equations of Hammerstein type,10.1109/nnsp.1993.471889,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2168574177,Property analysis of the equilibria of Hopfield neural networks,10.1109/ciccas.1991.184280,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2171235712,Absolute stability of nonsymmetric neural networks,10.1109/iscas.1996.541628,2002-12-23,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W2316736058,ABSOLUTE EXPONENTIAL STABILITY OF A CLASS OF NEURAL NETWORKS,10.3182/20020721-6-es-1901.00723,2002-01-01,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W4239829831,Bounds of the incremental gain for discrete-time recurrent neural networks,10.1109/.2001.980685,2002-11-13,2002,Tlate,2002,1990.0,2002.0,0.0,105.0,560.0
+W1486103138,Convergence of recurrent networks as contraction mappings,10.1109/ijcnn.1992.227131,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1534881177,Refined qualitative analysis for a class of neural networks,10.23919/ecc.2003.7085260,2003-09-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1559492231,Spurious minima and basins of attraction in higher-order Hopfield networks,10.1007/3-540-44868-3_45,2003-01-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1596753317,Two alternative stability criteria for discrete-time RMLP,10.1109/cdc.2002.1184780,2003-08-27,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1658355140,Stationary points of single-layer feedback neural networks,10.1109/iscas.1992.230015,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1818923569,Exponential stability of additive neural networks,10.1109/ijcnn.1992.227272,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1860094164,Some properties of dynamic feedback neural nets,10.1109/cdc.1988.194324,2003-01-06,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1920392681,Output convergence analysis of continuous-time recurrent neural networks,10.1109/iscas.2003.1205057,2003-11-20,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1938035305,Synthesis for symmetric weight matrices of neural networks,10.1109/iscas.2003.1206403,2003-11-04,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1961446517,On global stability of Hopfield neural networks with discontinuous neuron activations,10.1109/iscas.2003.1205060,2003-11-20,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1968735903,Exponential transients in continuous-time Liapunov systems,10.1016/s0304-3975(03)00310-4,2003-09-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2045720375,Necessary and sufficient condition for absolute stability of normal neural networks,10.1016/s0893-6080(03)00075-3,2003-10-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2075540575,Global stability analysis in hopfield neural networks,10.1016/s0893-9659(03)90018-8,2003-08-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2096167676,A reference model approach to stability analysis of neural networks,10.1109/tsmcb.2002.804368,2003-12-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2096990079,Stability analysis on continuous neural networks with slowly synapse-varying structure,10.1109/iscas.1992.229918,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2099812237,On oscillations in a class of nearly symmetric neural networks,10.1109/cdc.2001.980686,2003-07-10,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2101540364,Continuous time NLq theory: absolute stability criteria,10.1109/ijcnn.1999.832587,2003-01-22,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2105891037,Bounds of the incremental gain for discrete-time recurrent neural networks,10.1109/cdc.2001.980685,2003-07-10,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2111699987,Sensitivity and perturbation analysis of artificial feedback neural networks,10.1109/icsmc.1992.271601,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2128983003,New condition for global exponential stability of neural networks,10.1109/wcica.2002.1021426,2003-06-25,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2130837362,Multistability Analysis for Recurrent Neural Networks with Unsaturating Piecewise Linear Transfer Functions,10.1162/089976603321192112,2003-03-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2131555752,A neural-network approach to modeling and analysis,10.1109/tai.2002.1180843,2003-06-26,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2137588151,Qualitative analysis of neural networks,10.1109/iscas.1988.15090,2003-01-06,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2139545685,Event-driven discontinuities for continuous-time systems,10.1109/cdc.1989.70229,2003-01-07,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2141742322,Analyzing stability of equilibrium points in neural networks: a general approach,10.1016/s0893-6080(03)00136-9,2003-12-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2147560873,Absolute exponential stability of a class of continuous-time recurrent neural networks,10.1109/tnn.2002.806954,2003-01-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2159313028,Flow invariance for competitive neural networks with different time-scales,10.1109/ijcnn.2002.1005586,2003-06-25,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2167173169,Fixed point analysis for discrete-time recurrent neural networks,10.1109/ijcnn.1992.227277,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2167894893,Extreme conditions for one step convergence of the Hopfield neural network,10.1109/icsmc.1989.71284,2003-01-13,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2169896701,Stability analysis of neural-network interconnected systems,10.1109/tnn.2002.806643,2003-01-01,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W2535301028,Some dynamical properties for a class of discrete recurrent neural networks,10.1109/icccas.2002.1179088,2003-08-27,2003,Tlate,2003,1990.0,2003.0,0.0,105.0,560.0
+W1487164437,Stability analysis OS discrete-time recurrently connected neural network,10.1109/iconip.2002.1202196,2004-03-22,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W1494302354,An online algorithm for the stability and regulation of discrete-time recurrent neural networks,10.1109/icarcv.2002.1238572,2004-03-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W1593898832,Exponential stability of the steady state solution of Hopfield neural networks with reaction-diffusion terms under the L/sub 2/ norm,10.1109/iconip.2002.1202795,2004-04-23,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W1964055056,Exponential stability of discrete-time Hopfield neural networks,10.1016/s0898-1221(04)90119-8,2004-04-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W1987881287,Local exponential stability of competitive neural networks with different time scales,10.1016/j.engappai.2004.02.010,2004-04-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2010141219,Absolute Stability of Analytic Neural Networks: An Approach Based on Finite Trajectory Length,10.1109/tcsi.2004.838143,2004-12-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2022838531,Flow-Invariance and Stability Analysis for a Class Of Nonlinear Systems with Slope Conditions,10.3166/ejc.10.352-364,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2052647477,ON THE EFFECT OF NEURON ACTIVATION GAIN ON ROBUSTNESS OF COMPLETE STABILITY,10.1142/s0218127404010059,2004-05-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2054708090,Existence and stability of equilibria of the continuous-time Hopfield neural network,10.1016/j.cam.2003.11.014,2004-08-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2061481477,Global Asymptotic Stability Condition for Complex-valued Recurrent Neural Networks and Its Application,10.1541/ieejeiss.124.1847,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2094843491,A comparative study of two modeling approaches in neural networks,10.1016/s0893-6080(03)00192-8,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2115783458,A class of connection patterns for neural networks with absolute stability,10.1109/cdc.2004.1429595,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2125986114,Stability analysis of discrete-time recurrent multilayer neural networks,10.1109/cdc.2004.1429592,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2145581742,Multistability of Discrete-Time Recurrent Neural Networks With Unsaturating Piecewise Linear Activation Functions,10.1109/tnn.2004.824272,2004-03-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2148618716,Flow invariance for competitive multi-modal neural networks,10.1109/ijcnn.2003.1224067,2004-06-22,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2151207210,Global Output Convergence of a Class of Continuous-Time Recurrent Neural Networks With Time-Varying Thresholds,10.1109/tcsii.2004.824041,2004-04-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2161364414,Analysis of discrete time competitive-cooperative neural networks,10.1109/wcica.2004.1340545,2004-11-08,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2494762355,On Absolute Stability of Convergence for Nonlinear Neural Network Models,10.1007/978-3-540-45056-6_13,2004-05-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W2940712147,Existence and Global Attractivity of Stable Solutions in Neural Networks,10.5167/uzh-52093,2004-08-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W35058465,Recurrent Neural Networks with Unsaturating Piecewise Linear Activation Functions,10.1007/978-1-4757-3819-3_4,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W40497680,Other Models of Continuous Time Recurrent Neural Networks,10.1007/978-1-4757-3819-3_7,2004-01-01,2004,Tlate,2004,1990.0,2004.0,0.0,105.0,560.0
+W1510401468,Estimation of the basins of attraction of recurrent type analog neural networks,10.1109/cdc.1992.371201,2005-08-24,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W1541005350,A new neural network model and its application,10.1109/icsmc.2004.1401131,2005-03-31,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W1567676097,Some stability properties of recurrent neural networks,10.1109/acc.1994.735194,2005-08-25,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W1776348714,Global Stability Conditions of Locally Recurrent Neural Networks,10.1007/11550907_31,2005-01-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W1964856397,On the global output convergence of a class of recurrent neural networks with time-varying inputs,10.1016/j.neunet.2004.10.005,2005-03-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W1974609262,Dynamical behaviors of Hopfield neural network with multilevel activation functions,10.1016/j.chaos.2004.11.069,2005-09-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2041497887,Some Generalized Sufficient Convergence Criteria for Nonlinear Continuous Neural Networks,10.1162/0899766054026701,2005-08-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2108971323,Convergence of discrete neural networks in asynchronous updating mode,10.1109/icmlc.2005.1527677,2005-01-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2116968117,On the controllability of the continuous-time Hopfield-type neural networks,10.1109/synasc.2005.53,2005-01-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2118370349,Global exponential stability of fuzzy neural networks,10.1109/icia.2004.1373315,2005-04-06,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2133419206,Multistability of competitive neural networks with different time scales,10.1109/icccas.2005.1495263,2005-08-16,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2149018240,Stability analysis of a self-organizing neural network with feedforward and feedback dynamics,10.1109/ijcnn.2004.1380176,2005-04-05,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2150430546,Stability Prediction of Nonlinear System Using Multilayer Feed-forward Artificial Neural Network,10.1109/ssst.1992.712167,2005-08-24,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2150742196,General inter-connected neural network: the analysis of its stability,10.1109/ijcnn.1993.714204,2005-08-24,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W2161945208,A critical analysis on global convergence of Hopfield-type neural networks,10.1109/tcsi.2005.844366,2005-04-01,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W4247409191,New Necessary and Sufficient Conditions for Absolute Stability of Neural Networks,10.1109/icca.2005.1528187,2005-11-15,2005,Tlate,2005,1990.0,2005.0,0.0,105.0,560.0
+W117425234,Stability Properties of Neural Networks,10.1007/0-387-29485-6_5,2006-03-11,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1497174734,A result on global convergence in finite time for nonsmooth neural networks,10.1109/iscas.2006.1692696,2006-09-22,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1549353445,Convergence Analysis of Continuous-Time Neural Networks,10.1007/11759966_15,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1571446283,Global Exponential Stability in Lagrange Sense of Continuous-Time Recurrent Neural Networks,10.1007/11759966_17,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1811824646,Convergence and Periodicity of Solutions for a Class of Discrete-Time Recurrent Neural Network with Two Neurons,10.1007/11759966_45,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1958729492,Matrix framework for analysis of invariant sets,10.1109/isscs.2005.1509883,2006-10-04,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1966864455,THE ŁOJASIEWICZ EXPONENT AT AN EQUILIBRIUM POINT OF A STANDARD CNN IS 1/2,10.1142/s0218127406016008,2006-08-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2038198620,Global exponential stability of high order Hopfield type neural networks,10.1016/j.amc.2005.03.020,2006-03-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2077456355,SOME NEW STABILITY PROPERTIES OF DYNAMIC NEURAL NETWORKS WITH DIFFERENT TIME-SCALES,10.1142/s0129065706000603,2006-06-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2109799408,Stability of Equilibrium Points and Storage Capacity of Hopfield Neural Networks with Higher Order Nonlinearity,10.1109/ijcnn.2006.247356,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2110975419,Sufficient and necessary conditions for global exponential stability of discrete-time recurrent neural networks,10.1109/tcsi.2006.874179,2006-06-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2113444670,Some New Criterions for Stability of Hopfield Type Neural Network Systems Based on Subpositive Definite Matrices,10.1109/wcica.2006.1712852,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2119225797,A novel approach to stability analysis of multivariable Lur'e systems,10.1109/icma.2005.1626547,2006-08-15,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2119297641,Global Exponential Stability of Multitime Scale Competitive Neural Networks With Nonsmooth Functions,10.1109/tnn.2006.875995,2006-09-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2121075354,Time-Dependent Invariant Sets in System Dynamics,10.1109/cacsd-cca-isic.2006.4776992,2006-10-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2126886774,Robust Stability Analysis of a Class of Noise Perturbed Two&amp;amp;#8211;Time Scale Neural Networks,10.1109/ijcnn.2006.246800,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2129525969,Basins of Attraction in Fully Asynchronous Discrete-Time Discrete-State Dynamic Networks,10.1109/tnn.2005.863413,2006-03-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2132723283,Generalized Lyapunov approach for convergence of neural networks with discontinuous or non-Lipschitz activations,10.1016/j.physd.2005.12.006,2006-02-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2136218461,Stability analysis of an unsupervised neural network with feedforward and feedback dynamics,10.1016/j.neucom.2006.02.015,2006-12-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2145489379,Some stability properties of dynamic neural networks with different time-scales,10.1109/ijcnn.2006.246992,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2153424091,Construction of Neural Network Based Lyapunov Functions,10.1109/ijcnn.2006.247233,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2157571755,New estimate on the domains of attraction of equilibrium points in continuous Hopfield neural networks,10.1016/j.physleta.2005.10.091,2006-02-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2160396196,Absolute Stability of Hopfield Neural Network,10.1007/11759966_38,2006-01-01,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2163744605,Intelligent Analysis of Stability Criterion for Self Sustaining Oscillations,10.1109/ssst.2006.1619103,2006-04-28,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W2539392509,Global Attractivity of Discrete-Time Recurrent Neural Networks With Lnsaturating Piecewise Linear Activation Functions,10.1109/icnnb.2005.1614584,2006-04-28,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W4231240728,Some stability properties of dynamic neural networks with different time-scales,10.1109/ijcnn.2006.1716681,2006-10-30,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W4233145869,Stability of Equilibrium Points and Storage Capacity of Hopfield Neural Networks with Higher Order Nonlinearity,10.1109/ijcnn.2006.1716578,2006-10-30,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W4238634155,Construction of Neural Network Based Lyapunov Functions,10.1109/ijcnn.2006.1716804,2006-10-30,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W4252158548,Robust Stability Analysis of a Class of Noise Perturbed Two–Time Scale Neural Networks,10.1109/ijcnn.2006.1716211,2006-10-30,2006,Tlate,2006,1990.0,2006.0,0.0,105.0,560.0
+W1593660944,New Critical Analysis on Global Convergence of Recurrent Neural Networks with Projection Mappings,10.1007/978-3-540-72395-0_18,2007-07-16,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W1965102521,A new stability criterion for discrete-time neural networks: Nonlinear spectral radius,10.1016/j.chaos.2005.09.075,2007-01-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W1992381023,Robust stability analysis of competitive neural networks with different time-scales under perturbations,10.1016/j.neucom.2007.08.014,2007-12-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2006553211,Stability Analysis of Fuzzy Hopfield Networks Based on Weakly Continuous T-Norms,10.1109/fskd.2007.529,2007-01-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2016755496,Global Asymptotic Stability Analysis of Both Matched and Unmatched Uncertain Neural Networks,10.1109/ijcnn.2007.4371208,2007-08-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2017466594,Global stability analysis of competitive neural networks under perturbations,10.1117/12.719318,2007-04-27,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2045096640,Exponential stability of neural networks with asymmetric connection weights,10.1016/j.chaos.2006.03.076,2007-10-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2060823591,STABILITY OF NEURAL FIELD,10.1142/s0129065707000919,2007-02-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2108419243,Study on the Global Asymptotic Stability of Hopfield Neural Networks,10.1109/icca.2007.4376868,2007-05-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2115053995,Discrete-Time Analogs for a Class of Continuous-Time Recurrent Neural Networks,10.1109/tnn.2007.891593,2007-09-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2161026336,New necessary and sufficient conditions for absolute stability of neural networks,10.1016/j.neunet.2006.06.003,2007-01-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W2168543201,Stability Analysis and the Stabilization of a Class of Discrete-Time Dynamic Neural Networks,10.1109/tnn.2007.891199,2007-05-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W3017052904,M-matrices and global convergence of discontinuous neural networks,10.5555/1228695.1228696,2007-03-01,2007,Tlate,2007,1990.0,2007.0,0.0,105.0,560.0
+W1973690452,GLOBAL DYNAMICS OF A CLASS OF COMPLEX VALUED NEURAL NETWORKS,10.1142/s0129065708001476,2008-04-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W1981230633,Stability analysis of high-order Hopfield type neural networks with uncertainty,10.1016/j.neucom.2007.03.014,2008-01-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W1992332809,New results on input-to-state convergence for recurrent neural networks with variable inputs,10.1016/j.nonrwa.2007.03.019,2008-09-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W1996267230,Stability analysis for the generalized Hopfield neural networks with multi-level activation functions,10.1016/j.neucom.2008.06.002,2008-10-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2021445515,Absolute exponential stability analysis of recurrent neural networks with generalized activation function: An LMI approach,10.1109/iske.2008.4731046,2008-11-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2043197501,Convergence of Completely Connected Recursive Neural Networks,10.1109/csse.2008.283,2008-01-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2051536516,Stability criteria for three-layer locally recurrent networks,10.3182/20080706-5-kr-1001.00918,2008-01-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2057337187,Study on Stability of Equilibrium Point of Asymmetrical Internet Neural Network,10.1109/icacia.2008.4770043,2008-12-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2076733928,Multistability of neural networks with discontinuous activation function,10.1016/j.cnsns.2007.07.005,2008-12-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2115074771,Stability Analysis of Discrete Hopfield Neural Network,10.1109/icacte.2008.105,2008-12-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2121058879,Absolute Exponential Stability of Recurrent Neural Networks With Generalized Activation Function,10.1109/tnn.2007.2000060,2008-06-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2124171971,Convergence analysis of background neural networks with two subnetworks,10.1109/iccis.2008.4670913,2008-09-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2156564598,Convergence Analysis of a Class of Nonsmooth Gradient Systems,10.1109/tcsi.2008.925816,2008-12-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2167320656,Convergence of a Subclass of Cohen–Grossberg Neural Networks via the Łojasiewicz Inequality,10.1109/tsmcb.2007.907041,2008-02-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2167404438,Existence and Stability of Non-zero Steady State Solutions for Discrete Neutral Networks,10.1109/icnc.2008.24,2008-01-01,2008,Tlate,2008,1990.0,2008.0,0.0,105.0,560.0
+W2134114905,Local and Global Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/tnn.2007.908626,2008-02-01,2008,TODlate,2008,1990.0,2009.0,1.0,105.0,560.0
+W127996939,Invariance Properties of Recurrent Neural Networks,10.1007/978-3-642-01885-5_6,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1489265601,Multistability of Neural Networks with a Class of Activation Functions,10.1007/978-3-642-01507-6_38,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1502687235,Solving the CLM Problem by Discrete-Time Linear Threshold Recurrent Neural Networks,10.1007/978-3-642-04274-4_102,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1528164969,Stability Analysis of a General Class of Continuous-Time Recurrent Neural Networks,10.1007/978-3-642-01507-6_40,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1585108877,The Dahlquist Constant Approach to Stability Analysis of the Static Neural Networks,10.1007/978-3-642-01507-6_35,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1969699298,Global exponential stability for a class of neural networks,10.1016/j.aml.2009.01.036,2009-08-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1971189422,Standard neural network model for robust stabilization of recurrent neural networks,10.1109/icicisys.2009.5357634,2009-11-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1980120854,Global asymptotic stability of neural networks with discontinuous activations,10.1016/j.neunet.2009.04.004,2009-09-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2003151924,A class of discrete time recurrent neural networks with multivalued neurons,10.1016/j.neucom.2009.05.015,2009-10-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2003330960,A critical global convergence analysis of recurrent neural networks with general projection mappings,10.1016/j.neucom.2008.06.006,2009-03-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2050042734,Limit set trichotomy and dichotomy for skew-product semiflows with applications,10.1016/j.na.2009.01.135,2009-10-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2090760063,Some multistability properties of bidirectional associative memory recurrent neural networks with unsaturating piecewise linear transfer functions,10.1016/j.neucom.2009.05.008,2009-10-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2095605031,The stability of a class of generalized fuzzy Hopfield networks,10.1109/icacia.2009.5361139,2009-10-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2100471656,Activity Invariant Sets and Exponentially Stable Attractors of Linear Threshold Discrete-Time Recurrent Neural Networks,10.1109/tac.2009.2015552,2009-06-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2101996968,Discrete-Time Recurrent Neural Networks With Complex-Valued Linear Threshold Neurons,10.1109/tcsii.2009.2025625,2009-08-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W210804858,Global Stability Analysis for Complex-Valued Recurrent Neural Networks and Its Application to Convex Optimization Problems,10.4018/978-1-60566-214-5.ch005,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2119893335,A class of discrete-time recurrent neural networks with multivalued neurons,10.1109/ijcnn.2009.5178721,2009-06-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2125477418,Analysis for a Class of Information Systems,10.1109/iis.2009.60,2009-04-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2129194909,Protection ellipsoids for stability analysis of feedforward neural-net controllers,10.1109/ijcnn.2009.5179051,2009-06-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2145456480,Permitted and Forbidden Sets in Discrete-Time Linear Threshold Recurrent Neural Networks,10.1109/tnn.2009.2014373,2009-06-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2148531209,A New Approach for Estimating the Attraction Domain for Hopfield-Type Neural Networks,10.1162/neco.2009.11-07-637,2009-01-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2153821684,Some Characterizations of Global Exponential Stability of a Generic Class of Continuous-Time Recurrent Neural Networks,10.1109/tsmcb.2008.2009225,2009-06-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W2160968380,Stability analysis for equilibrium point of nonsymmetrical interconnected neural network,10.1109/icacia.2009.5361141,2009-10-01,2009,Tlate,2009,1990.0,2009.0,0.0,105.0,560.0
+W1964251919,Delay-dependent multistability in recurrent neural networks,10.1016/j.neunet.2009.10.004,2010-03-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W1966072818,Study of exponential stability of equilibrium neural networks,10.1109/iceie.2010.5560615,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W1973052050,On index sum of continuous time neural network,10.1109/icnc.2010.5583213,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W1994173832,Competitive Layer Model of Discrete-Time Recurrent Neural Networks with LT Neurons,10.1162/neco_a_00004-zhou,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W1994682880,Stability analysis of recurrent neural networks with piecewise constant argument of generalized type,10.1016/j.neunet.2010.05.006,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2019378777,Robust stabilising controller synthesis for discrete-time recurrent neural networks via state feedback,10.1504/ijmic.2010.035277,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2026872822,Improved Concave-Convex procedure and its application to analysis for the stability of Hopfield neural network,10.1109/icacte.2010.5579263,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2026936217,On the P-critical dynamics analysis of projection recurrent neural networks,10.1016/j.neucom.2010.04.008,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2027925926,Robustness of stability regions of nonlinear circuits and systems under parameter variation,10.1109/iscas.2010.5537569,2010-05-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2039628913,Local stability conditions for discrete-time cascade locally recurrent neural networks,10.2478/v10006-010-0002-x,2010-03-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2041013595,Local uniform stability of competitive neural networks with different time-scales under vanishing perturbations,10.1016/j.neucom.2009.10.003,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2067439538,Traveling Waves of a Class of Simplified Background Neural Networks,10.1109/icbecs.2010.5462292,2010-04-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2071410910,Coexistence and local stability of multiple equilibria in neural networks with piecewise linear nondecreasing activation functions,10.1016/j.neunet.2009.11.010,2010-03-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2085188791,Improved neural network for checking the stability of multidimensional systems,10.1109/neurel.2010.5644086,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2118580492,Multistability of Recurrent Neural Networks With Time-varying Delays and the Piecewise Linear Activation Function,10.1109/tnn.2010.2054106,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2133073681,ℒ 2 —ℒ ∞ learning of dynamic neural networks,10.1088/1674-1056/19/10/100201,2010-10-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2139662816,A New Robust Training Law for Dynamic Neural Networks with External Disturbance: An LMI Approach,10.1155/2010/415895,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2146177005,Discrete-Time Recurrent Neural Networks for Medical Image Segmentation Based on Competitive Layer Model with LT Neurons,10.1109/icbecs.2010.5462290,2010-04-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2287559333,Convergent Properties of Arbitrary Order Neural Networks,10.1007/978-3-642-15660-1_60,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W2540560779,Dynamic stability analysis of a class of recurrent neural networks with uniform firing rate,10.1109/icise.2010.5691648,2010-12-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W3011538757,Study of load distribution in fully connected client server network using feedback neural network architecture,10.5897/jetr.9000087,2010-04-30,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W47991307,On Model Order Reduction of Perturbed Nonlinear Neural Networks with Feedback,10.1007/978-3-642-12294-1_71,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,647.0,560.0
+W192039166,Systems with Slope Restricted Nonlinearities and Neural Networks Dynamics,10.1007/978-3-642-21498-1_71,2011-01-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W1985602287,Globally Exponentially Stability of Discrete-Time Recurrent Neural Networks with Unsaturating Linear Activation Functions,10.4028/www.scientific.net/kem.467-469.731,2011-02-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W1988411963,Exponential convergence for high-order recurrent neural networks with a class of general activation functions,10.1016/j.apm.2010.05.011,2011-01-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W1991653136,Stability analysis of recurrent neural networks with time-varying activation functions,10.1109/inds.2011.6024816,2011-07-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2011263449,Dynamic system for solving saddle point problems in Hilbert spaces and its application to neural computing,10.1016/s1007-0214(11)70046-3,2011-06-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2016212748,A Special Criteria to Globally Exponentially Stability for Discrete-Time Recurrent Neural Networks,10.4028/www.scientific.net/amr.181-182.293,2011-01-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2113636112,Some properties of a class of fuzzy neural networks,10.5897/ijps11.646,2011-08-18,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2114892698,Estimating the Ultimate Bound and Positively Invariant Set for a Class of Hopfield Networks,10.1109/tnn.2011.2166275,2011-11-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2121250538,Limit Set Dichotomy and Convergence of Cooperative Piecewise Linear Neural Networks,10.1109/tcsi.2010.2091194,2011-05-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2129634721,Stability and Convergence Analysis for a Class of Neural Networks,10.1109/tnn.2011.2167760,2011-11-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2147347068,Standard representation and stability analysis of dynamic artificial neural networks: A unified approach,10.1109/cacsd.2011.6044536,2011-09-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2154434845,Selectable and Unselectable Sets of Neurons in Recurrent Neural Networks With Saturated Piecewise Linear Transfer Function,10.1109/tnn.2011.2132762,2011-07-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2159765810,Lyapunov Stability Analysis of Gradient Descent-Learning Algorithm in Network Training,10.5402/2011/145801,2011-07-05,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W2169692024,L-infinity analysis of Hopfield networks,10.1109/cica.2011.5945751,2011-04-01,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W4254709919,Global Stability Analysis for Complex-Valued Recurrent Neural Networks and Its Application to Convex Optimization Problems,10.4018/9781605662145.ch005,2011-01-18,2011,Tlate,2011,2001.0,2011.0,0.0,392.0,560.0
+W122080237,Limit Cycle Structure for Block-Sequential Threshold Systems,10.1007/978-3-642-33350-7_69,2012-01-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2050664739,Discussion of stability on recurrent neural networks for nonlinear dynamic systems,10.1109/iccse.2012.6295045,2012-07-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2058824665,Critical dynamics study on recurrent neural networks: Globally exponential stability,10.1016/j.neucom.2011.09.008,2012-02-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2059162909,Multistability of Neural Networks With Mexican-Hat-Type Activation Functions,10.1109/tnnls.2012.2210732,2012-11-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2064976316,Variational approach to positive and negative steady state solutions of a circular neural network,10.1080/10236190902813975,2012-02-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2158348181,Hopfield Neural Networks with Unbounded Monotone Activation Functions,10.1155/2012/571358,2012-12-31,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2420509822,Feasible Convergence Analysis for RNNs with Linear Saturation Operator under the Negative Definition Condition,10.1109/iceice.2012.602,2012-04-06,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W2803737360,Group of Continuous Time Recurrent Neural Networks,10.26483/ijarcs.v3i3.1140,2012-01-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W44280897,A New Approach in Stability Analysis of Hopfield-Type Neural Networks: Almost Stability,10.1007/978-3-642-32909-8_40,2012-01-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W63369589,Stability Analysis of Multiple Equilibria for Recurrent Neural Networks,10.1007/978-3-642-31346-2_23,2012-01-01,2012,Tlate,2012,2001.0,2012.0,0.0,392.0,560.0
+W1981499991,A model of feedback control system on network and its stability analysis,10.1016/j.cnsns.2012.10.018,2013-07-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W1986087178,The stability analysis for a novel feedback neural network with partial connection,10.1016/j.neucom.2011.10.044,2013-09-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W1986332954,Dynamical analysis on the multistability of high-order neural networks,10.1016/j.neucom.2012.11.028,2013-06-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W1998844502,Stable analysis for neural networks: Set-valued mapping method,10.1016/j.amc.2013.06.001,2013-09-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2016456622,Without Diagonal Nonlinear Requirements: The More GeneralP-Critical Dynamical Analysis for UPPAM Recurrent Neural Networks,10.1155/2013/760293,2013-01-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2030624780,Robustness analysis for connection weight matrix of global exponential stability recurrent neural networks,10.1016/j.neucom.2012.08.016,2013-02-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2039375846,Multistability of Two Kinds of Recurrent Neural Networks With Activation Functions Symmetrical About the Origin on the Phase Plane,10.1109/tnnls.2013.2262638,2013-11-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2078357317,The UPPAM continuous-time RNN model and its critical dynamics study,10.1016/j.neucom.2012.10.026,2013-04-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2132325448,Peak-to-peak exponential direct learning of continuous-time recurrent neural network models: a matrix inequality approach,10.1186/1029-242x-2013-68,2013-02-25,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2163937777,Local stability analysis of high-order recurrent neural networks with multi-step piecewise linear activation functions,10.1109/adprl.2013.6614981,2013-04-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2501576219,A computational study of the upper Lyapunov exponent and the uniform persistence for monotone skew-product semiflows,10.1201/b15963-38,2013-08-15,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W2539521309,The Research on the GC Property for RNNs with Limited Matrix 2-Norm,10.1109/gcis.2013.19,2013-12-01,2013,Tlate,2013,2001.0,2013.0,0.0,392.0,560.0
+W1976138769,Convergence Theory for Unified Discrete-Time RNNs with Quasi-Symmetric Connection,10.4028/www.scientific.net/amm.538.167,2014-04-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1976249000,A new stability condition for discrete time recurrent neural networks with complex-valued linear threshold neurons,10.1109/ijcnn.2014.6889621,2014-07-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1977225820,Multistability of complex-valued recurrent neural networks with real-imaginary-type activation functions,10.1016/j.amc.2013.12.027,2014-02-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1984919441,Stability analysis on neural networks with a class of Mexican-hat-type activation functions,10.1109/infoseee.2014.6947851,2014-04-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1985287182,"Local Stability Analysis of Discrete-Time, Continuous-State, Complex-Valued Recurrent Neural Networks With Inner State Feedback",10.1109/tnnls.2013.2281217,2014-04-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1992265234,Stability condition for discrete time multi-valued recurrent neural networks in asynchronous update mode,10.1109/ijcnn.2014.6889619,2014-07-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1999893907,Multistability and Instability of Competitive Neural Networks with Mexican-Hat-Type Activation Functions,10.1155/2014/901519,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2005752883,A new stability condition for discrete time linear threshold recurrent neural networks,10.1109/icicip.2014.7010321,2014-08-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2038219426,Stability of Hopfield neural networks with event-triggered feedbacks,10.1109/ijcnn.2014.6889570,2014-07-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2054498229,Dynamical stability analysis of delayed recurrent neural networks with ring structure,10.1142/s0217979214501185,2014-06-12,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2066873299,Discussion forH-Matrices and It’s Application,10.1155/2014/870592,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2074474916,Necessary and sufficient condition for multistability of neural networks evolving on a closed hypercube,10.1016/j.neunet.2014.02.010,2014-06-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2082312966,Continuous attractors of higher-order recurrent neural networks with infinite neurons,10.1016/j.neucom.2013.10.004,2014-05-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2113817184,On the stability of the Cartesian product of a neural ring and an arbitrary neural network,10.1186/1687-1847-2014-176,2014-07-18,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2134079778,Dynamical Nonlinear Neural Networks with Perturbations Modeling and Global Robust Stability Analysis,10.5120/14917-3479,2014-01-16,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W2200107847,On multistability of competitive neural networks with discontinuous activation functions,10.1109/aucc.2014.7358690,2014-11-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W361572471,Stability of Modular Recurrent Trainable Neural Networks,10.1007/978-3-319-13650-9_9,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W55809570,Multiple -stability of neural networks with unbounded time-varying delays,10.1016/j.neunet.2014.02.001,2014-05-01,2014,Tlate,2014,2006.0,2014.0,0.0,766.0,560.0
+W1574878188,Empirical approximation for Lyapunov functions with artificial neural nets,10.1109/ijcnn.2005.1555943,2006-01-05,2006,TODlate,2006,2006.0,2015.0,9.0,766.0,560.0
+W2049147586,Can we work around Complex Numerical Methods? An Insight,10.1109/ccece.2006.277425,2006-05-01,2006,TODlate,2006,2006.0,2015.0,9.0,766.0,560.0
+W1532121411,Multistability and instability of neural networks with non-monotonic piecewise linear activation functions,10.1109/icaci.2015.7184767,2015-03-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W1602781045,Dynamic analysis of winner-take-all neural networks with global inhibitory feedback,10.1109/chicc.2015.7260178,2015-07-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W1623819170,Complete Stability of Neural Networks With Nonmonotonic Piecewise Linear Activation Functions,10.1109/tcsii.2015.2436131,2015-10-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W1939048443,Multistability and Instability of Neural Networks With Discontinuous Nonmonotonic Piecewise Linear Activation Functions,10.1109/tnnls.2015.2458978,2015-11-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2001478061,A new class of multi-stable neural networks: Stability analysis and learning process,10.1016/j.neunet.2015.01.010,2015-05-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2031218765,Sufficient conditions for global attractivity of a class of neutral Hopfield-type neural networks,10.1016/j.neucom.2014.11.049,2015-04-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2044149508,New stability condition for discrete-time fully coupled neural networks with multivalued neurons,10.1016/j.neucom.2015.04.036,2015-10-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2071373908,Finite-time stability analysis of discrete-time fuzzy Hopfield neural network,10.1016/j.neucom.2015.01.051,2015-07-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2072147513,Multistability and complete convergence analysis on high-order neural networks with a class of nonsmooth activation functions,10.1016/j.neucom.2014.10.075,2015-03-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2092183423,Towards establishing a meaningful and practical dynamics results for the unified RNN model,10.1016/j.neucom.2014.12.007,2015-06-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2171543731,Applications to Finite-Dimensional Dynamical Systems,10.1007/978-3-319-15275-2_8,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2313170035,Continuous separation for monotone skew-product semiflows: From theoretical to numerical results,10.3934/dcdsb.2015.20.915,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W2397162959,A Topological Method for Finding Invariant Sets of Continuous Systems,10.1007/978-3-319-24537-9_7,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,766.0,560.0
+W1631735240,Stability of discrete time recurrent neural networks and nonlinear optimization problems,10.1016/j.neunet.2015.10.013,2016-02-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W1833026566,The general critical analysis for continuous-time UPPAM recurrent neural networks,10.1016/j.neucom.2015.09.103,2016-01-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2034828267,Dynamical Behaviors of Multiple Equilibria in Competitive Neural Networks With Discontinuous Nonmonotonic Piecewise Linear Activation Functions,10.1109/tcyb.2015.2413212,2016-03-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2182501063,Stability of Analytic Neural Networks With Event-Triggered Synaptic Feedbacks,10.1109/tnnls.2015.2488903,2016-02-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2234175076,Multistability of a Class of Fuzzy Neural Networks,10.12677/dsc.2016.51001,2016-01-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2283971849,Global asymptotical stability analysis for a kind of discrete-time recurrent neural network with discontinuous activation functions,10.1016/j.neucom.2016.02.017,2016-06-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2306429512,Multistability of Recurrent Neural Networks With Nonmonotonic Activation Functions and Mixed Time Delays,10.1109/tsmc.2015.2461191,2016-04-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2344296589,Linear Threshold Discrete-Time Recurrent Neural Networks: Stability and Globally Attractive Sets,10.1109/tac.2015.2503360,2016-09-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2416581454,Discontinuous Neural Networks for Finite-Time Solution of Time-Dependent Linear Equations,10.1109/tcyb.2015.2479118,2016-11-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2505702157,Multistability of recurrent neural networks with time-varying delays and nonincreasing activation function,10.1016/j.neucom.2016.07.032,2016-12-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2513905384,Complete stability control on the high-order neural networks,10.1109/chicc.2016.7553317,2016-07-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2517453836,Stabilization of distributed parameter Hopfield neural networks based on operator spectral theory,10.1109/chicc.2016.7553293,2016-07-01,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2791481997,Stabilization control of generalized type neural networks with piecewise constant argument,10.22436/jnsa.009.06.12,2016-06-05,2016,Tlate,2016,2006.0,2016.0,0.0,766.0,560.0
+W2581224169,Asymptotical properties of social network dynamics on time scales,10.1016/j.cam.2017.01.031,2017-08-01,2017,Tlate,2017,2006.0,2017.0,0.0,766.0,560.0
+W2604536020,Region stability analysis for switched discrete-time recurrent neural network with multiple equilibria,10.1016/j.neucom.2017.03.065,2017-08-01,2017,Tlate,2017,2006.0,2017.0,0.0,766.0,560.0
+W2750341332,Critical dynamical analysis for α-UAM RNNs without diagonal nonlinear requirements,10.3233/jifs-16986,2017-08-24,2017,Tlate,2017,2006.0,2017.0,0.0,766.0,560.0
+W2764200635,Analysis of the equilibrium points of background neural networks with uniform firing rate,10.1186/s13662-017-1322-z,2017-10-06,2017,Tlate,2017,2006.0,2017.0,0.0,766.0,560.0
+W2766067446,"Popov-like criterion for the complex-variable systems 1 1The work was supported by the SPbSU grant 6.38.230.2015. The Lyapunov function existence criterion (Section 4.1) was obtained in IPME RAS under sole support of RSF, grant 14-29-00142.",10.1016/j.ifacol.2017.08.1262,2017-07-01,2017,Tlate,2017,2006.0,2017.0,0.0,766.0,560.0
+W2767521338,Robustness analysis of global exponential stability in neural networks evoked by deviating argument and stochastic disturbance,10.22436/jnsa.010.11.04,2017-11-10,2017,Tlate,2017,2006.0,2017.0,0.0,766.0,560.0
+W2762057394,Multistability and instability analysis of recurrent neural networks with time-varying delays,10.1016/j.neunet.2017.09.013,2018-01-01,2018,Tlate,2018,2006.0,2018.0,0.0,766.0,560.0
+W2802435856,Some Local Stability Properties of an Autonomous Long Short-Term Memory Neural Network Model,10.1109/iscas.2018.8350958,2018-05-01,2018,Tlate,2018,2006.0,2018.0,0.0,766.0,560.0
+W2803242253,(L)-type activation functions in a system of ordinary differential equations,10.1080/02522667.2017.1383661,2018-05-21,2018,Tlate,2018,2006.0,2018.0,0.0,766.0,560.0
+W2884086969,An Application of the Lurie Problem in Hopfield Neural Networks,10.1007/978-3-319-91217-2_26,2018-07-19,2018,Tlate,2018,2006.0,2018.0,0.0,766.0,560.0
+W2902491739,Mean-square exponential stability for the hysteretic Hopfield neural networks with stochastic disturbances,10.1080/21642583.2018.1552899,2018-01-01,2018,Tlate,2018,2006.0,2018.0,0.0,766.0,560.0
+W2943046362,Long-Short Term Memory Neural Network Stability and Stabilization using Linear Matrix Inequalities,10.1109/iscas.2019.8702629,2019-05-01,2019,Tlate,2019,2006.0,2019.0,0.0,766.0,560.0
+W2972248432,Subclass of Special Matrices and Its Application on the Stability of Neural Networks,10.1088/1742-6596/1302/2/022066,2019-08-01,2019,Tlate,2019,2006.0,2019.0,0.0,766.0,560.0
+W2995221390,Discontinuity at fixed points with applications,10.36045/bbms/1576206358,2019-11-01,2019,Tlate,2019,2006.0,2019.0,0.0,766.0,560.0
+W3034407806,Developments in exploring set invariance for Hopfield neural networks,10.1109/saci46893.2019.9111524,2019-05-01,2019,Tlate,2019,2006.0,2019.0,0.0,766.0,560.0
+W2885704392,Multistability of Recurrent Neural Networks With Piecewise-Linear Radial Basis Functions and State-Dependent Switching Parameters,10.1109/tsmc.2018.2853138,2020-11-01,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W2906650120,On Complete Stability of Recurrent Neural Networks With Time-Varying Delays and General Piecewise Linear Activation Functions,10.1109/tcyb.2018.2884836,2020-05-01,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W2981607767,Multistability and attraction basins of discrete-time neural networks with nonmonotonic piecewise linear activation functions,10.1016/j.neunet.2019.10.005,2020-02-01,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3035897091,Interval Methods for Seeking Fixed Points of Recurrent Neural Networks,10.1007/978-3-030-50420-5_30,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3043476194,Efficient Construction of Neural Networks Lyapunov Functions with Domain of Attraction Maximization,10.5220/0009883401740180,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3082666238,Lyapunov-based Methods for Maximizing the Domain of Attraction,10.15837/ijccc.2020.5.3898,2020-08-30,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3097811248,Robust Exponential Stability of Recurrent Neural Networks with Deviating Argument and Stochastic Disturbance,10.29020/nybg.ejpam.v13i4.3848,2020-10-31,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3112305788,Global Asymptotic Stability of Competitive Neural Networks,10.1201/9781003072140-17,2020-12-17,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3117618911,Stability of Neural Ordinary Differential Equations with Power Nonlinearities,10.15421/1420o5,2020-11-07,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3152887102,Stability Analysis of Neural Network Models in Engineering Design,10.35940/ijeat.c5562.029320,2020-02-28,2020,Tlate,2020,2002.0,2020.0,0.0,560.0,560.0
+W3012407635,Multiple and Complete Stability of Recurrent Neural Networks With Sinusoidal Activation Function,10.1109/tnnls.2020.2978267,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3037593164,Formal Synthesis of Lyapunov Neural Networks,10.1109/lcsys.2020.3005328,2021-07-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3102807666,On the stability properties of Gated Recurrent Units neural networks,10.1016/j.sysconle.2021.105049,2021-11-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3113036890,Prescribed convergence analysis of recurrent neural networks with parameter variations,10.1016/j.matcom.2020.12.010,2021-04-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3133804164,Finite time stability for neural networks with supremum,10.1063/5.0040098,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3160256827,Dynamic Preservation for a Class of Semi-Discrete Recurrent Neural Networks,10.1109/access.2021.3080981,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3164367199,Multistability of Hopfield neural networks with a designed discontinuous sawtooth-type activation function,10.1016/j.neucom.2021.05.045,2021-09-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3184392673,Exploration on Robustness of Exponentially Global Stability of Recurrent Neural Networks with Neutral Terms and Generalized Piecewise Constant Arguments,10.1155/2021/9941881,2021-07-23,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3186470529,Stability of a Nonautonomous Recurrent Neural Network Model with Piecewise Constant Argument of Generalized Type,10.1007/978-3-030-79357-9_51,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3199834215,Further Results on Exponentially Robust Stability of Uncertain Connection Weights of Neutral-Type Recurrent Neural Networks,10.1155/2021/6941701,2021-09-23,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3200876105,Stable Neural Network Control Systems Using the Multiple-nonlinearity Popov Criterion,10.4324/9781315784076-29,2021-09-09,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3204580472,Lyapunov exponent analysis for multilayer neural networks,10.1587/nolta.12.674,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3205146184,Hopfield-type neural ordinary differential equation for robust machine learning,10.1016/j.patrec.2021.10.008,2021-12-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3214519744,"Neural Networks for Control: A Tutorial and Survey of Stability-Analysis Methods, Properties, and Discussions",10.1109/iceccme52200.2021.9590912,2021-10-07,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3215745522,Liapunov functions for neural network models,10.7153/dea-2021-13-19,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W3216458408,Robustness of Hopfield Neural Networks Described by Differential Algebraic Systems of Index-1 under the Conditions of Deviation Argument and Stochastic Disturbance,10.1155/2021/1829466,2021-11-29,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W4200037300,Dynamical behavior of recurrent neural networks with different external inputs,10.1142/s1793524522500103,2021-12-20,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W4200587394,Neural Networks in Engineering Design: Robust Practical Stability Analysis,10.2478/cait-2021-0039,2021-12-01,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W4210462514,Stability Analysis of Recurrent Neural Networks by IQC with Copositive Mutipliers,10.1109/cdc45484.2021.9683530,2021-12-14,2021,Tlate,2021,2002.0,2021.0,0.0,560.0,560.0
+W4200217955,Convergence and robustness of bounded recurrent neural networks for solving dynamic Lyapunov equations,10.1016/j.ins.2021.12.039,2022-04-01,2022,Tlate,2022,2002.0,2022.0,0.0,560.0,560.0
+W4224280989,Multistability analysis of delayed recurrent neural networks with a class of piecewise nonlinear activation functions,10.1016/j.neunet.2022.04.015,2022-08-01,2022,Tlate,2022,2002.0,2022.0,0.0,560.0,560.0
+W4225289728,Stability of Solutions to Systems of Nonlinear Differential Equations with Discontinuous Right-Hand Sides: Applications to Hopfield Artificial Neural Networks,10.3390/math10091524,2022-05-02,2022,Tlate,2022,2002.0,2022.0,0.0,560.0,560.0
+W4308273715,Attractivity Analysis for Recurrent Neural Networks with State-dependent External Input,10.1109/icist55546.2022.9926830,2022-10-14,2022,Tlate,2022,2002.0,2022.0,0.0,560.0,560.0
+W4313018611,Stability of A Class of RNN Controllers for First-order Uncertain Systems,10.23919/ccc55666.2022.9901646,2022-07-25,2022,Tlate,2022,2002.0,2022.0,0.0,560.0,560.0
+W3186772170,Overcoming the curse of dimensionality for approximating Lyapunov functions with deep neural networks under a small-gain condition,10.1016/j.ifacol.2021.06.152,2021-01-01,2021,TODlate,2021,2002.0,2023.0,2.0,560.0,560.0
+W4315489198,Lyapunov-Net: A Deep Neural Network Architecture for Lyapunov Function Approximation,10.1109/cdc51059.2022.9993006,2022-12-06,2022,TODlate,2022,2002.0,2023.0,1.0,560.0,560.0
+W3198721837,An Overview of the Stability Analysis of Recurrent Neural Networks With Multiple Equilibria,10.1109/tnnls.2021.3105519,2023-03-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W3213389543,Letter on Convergence of In-Parameter-Linear Nonlinear Neural Architectures With Gradient Learnings,10.1109/tnnls.2021.3123533,2023-08-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4225966222,Comments on ``Convergence Analysis of Adaptive Exponential Functional Link Network'',10.1109/tnnls.2021.3123540,2023-09-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4293143932,Multistability of Fuzzy Neural Networks With a General Class of Activation Functions and State-Dependent Switching Rules,10.1109/tfuzz.2022.3187166,2023-02-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4294891449,Multistability of Fuzzy Neural Networks With Rectified Linear Units and State-Dependent Switching Rules,10.1109/tfuzz.2022.3204895,2023-05-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4313476053,Global attractive set of neural networks with neutral item,10.15388/namc.2023.28.30517,2023-01-02,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4365807584,Stability Analysis of Continuous-Time Recurrent Neural Networks by IQC with Copositive Multipliers,10.5687/iscie.36.17,2023-01-15,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4379526002,Stability of Generalized Continuous Hopfield Network,10.1109/iccect57938.2023.10140255,2023-04-28,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4381198721,Strengthened Circle and Popov Criteria for the Stability Analysis of Feedback Systems With ReLU Neural Networks,10.1109/lcsys.2023.3287494,2023-01-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4383955498,Stability Analysis of Recurrent-Neural-Based Controllers Using Dissipativity Domain,10.3390/math11143050,2023-07-10,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4385453246,Errata on “Strengthened Circle and Popov Criteria for the Stability Analysis of Feedback Systems With ReLU Neural Networks”,10.1109/lcsys.2023.3295973,2023-01-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4385574710,Improved Criteria for Stability of a Class of Recurrent Neural Networks With Generalized Piecewise Constant Argument,10.1109/tsmc.2023.3295837,2023-11-01,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4391020510,Towards Learning and Verifying Maximal Neural Lyapunov Functions,10.1109/cdc49753.2023.10383299,2023-12-13,2023,Tlate,2023,2002.0,2023.0,0.0,560.0,560.0
+W4327639797,Examples for separable control Lyapunov functions and their neural network approximation,10.1016/j.ifacol.2023.02.004,2023-01-01,2023,TODlate,2023,2002.0,2024.0,1.0,560.0,560.0
+W4388191815,An Incremental Input-to-State Stability Condition for a Class of Recurrent Neural Networks,10.1109/tac.2023.3327937,2024-01-01,2024,Tlate,2024,2002.0,2024.0,0.0,560.0,560.0
+W4388290091,Generalized Lyapunov stability theory of continuous-time and discrete-time nonlinear distributed-order systems and its application to boundedness and attractiveness for networks models,10.1016/j.cnsns.2023.107664,2024-01-01,2024,Tlate,2024,2002.0,2024.0,0.0,560.0,560.0
+W4391708448,Multistability analysis of complex-valued recurrent neural networks with sine and cosine activation functions,10.1016/j.neucom.2024.127382,2024-04-01,2024,Tlate,2024,2002.0,2024.0,0.0,560.0,560.0
+W4398198625,Strengthened Circle and Popov Criteria and the Analysis of ReLU Neural Networks,10.1109/control60310.2024.10531900,2024-04-10,2024,Tlate,2024,2002.0,2024.0,0.0,560.0,560.0

@@ -1,46 +1,57 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2983995706,KagNet: Knowledge-Aware Graph Networks for Commonsense Reasoning,10.18653/v1/d19-1282,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,215.0,342.0,0.9998,0.0001999999999999
-W2985797697,Understanding Commonsense Inference Aptitude of Deep Contextual Representations,10.18653/v1/d19-6001,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,215.0,342.0,0.996,0.004
-W2977567532,Knowledge Adaptive Neural Network for Natural Language Inference,10.1109/ijcnn.2019.8851884,2019-07-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,342.0,342.0,0.9748,0.0252
-W2998374885,Graph-Based Reasoning over Heterogeneous External Knowledge for Commonsense Question Answering,10.1609/aaai.v34i05.6364,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,342.0,0.9665,0.0334999999999999
-W3015553975,Bert is Not All You Need for Commonsense Inference,10.1109/icassp40776.2020.9054147,2020-05-01,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,342.0,0.9928,0.0071999999999999
-W3100103516,Incorporating Commonsense Knowledge Graph in Pretrained Models for Social Commonsense Tasks,10.18653/v1/2020.deelio-1.9,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,342.0,0.998,0.002
-W3105192994,Social Commonsense Reasoning with Multi-Head Knowledge Attention,10.18653/v1/2020.findings-emnlp.267,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,342.0,0.9815,0.0184999999999999
-W3114584238,ECNU-SenseMaker at SemEval-2020 Task 4: Leveraging Heterogeneous Knowledge Resources for Commonsense Validation and Explanation,10.18653/v1/2020.semeval-1.48,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,342.0,0.9986,0.0013999999999999
-W3115965961,Improving Commonsense Question Answering by Graph-based Iterative Retrieval over Multiple Knowledge Sources,10.18653/v1/2020.coling-main.232,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,342.0,342.0,0.9898,0.0101999999999999
-W3121967837,Knowledge graph augmented advanced learning models for commonsense reasoning,10.1088/1757-899x/1022/1/012038,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9993,0.0007
-W3154463028,"Identify, Align, and Integrate: Matching Knowledge Graphs to Commonsense Reasoning Tasks",10.18653/v1/2021.eacl-main.192,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9904,0.0096
-W3173771700,Neural-Symbolic Commonsense Reasoner with Relation Predictors,10.18653/v1/2021.acl-short.100,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9992,0.0008
-W3174531908,Fusing Context Into Knowledge Graph for Commonsense Question Answering,10.18653/v1/2021.findings-acl.102,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9929,0.0070999999999999
-W3174660442,Dynamic Neuro-Symbolic Knowledge Graph Construction for Zero-shot Commonsense Question Answering,10.1609/aaai.v35i6.16625,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9811,0.0189
-W3174738170,Learning Contextualized Knowledge Structures for Commonsense Reasoning,10.18653/v1/2021.findings-acl.354,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9989,0.0010999999999999
-W3175808471,Do Language Models Perform Generalizable Commonsense Inference?,10.18653/v1/2021.findings-acl.322,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9899,0.0100999999999999
-W3199885074,Benchmarking Commonsense Knowledge Base Population with an Effective Evaluation Dataset,10.18653/v1/2021.emnlp-main.705,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,342.0,0.9992,0.0008
-W4200629408,JointLK: Joint Reasoning with Language Models and Knowledge Graphs for Commonsense Question Answering,10.18653/v1/2022.naacl-main.372,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9912,0.0088
-W4221147232,elBERto: Self-supervised commonsense learning for question answering,10.1016/j.knosys.2022.109964,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9944,0.0056
-W4226042724,Relevant CommonSense Subgraphs for “What if...” Procedural Reasoning,10.18653/v1/2022.findings-acl.152,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9914,0.0086
-W4285120654,Learning from Missing Relations: Contrastive Learning with Commonsense Knowledge Graphs for Commonsense Inference,10.18653/v1/2022.findings-acl.119,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9737,0.0262999999999999
-W4285228269,Generating Contextual Weighted Commonsense Knowledge Graphs,10.1007/978-3-031-08971-8_49,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9956,0.0043999999999999
-W4285606726,Human Parity on CommonsenseQA: Augmenting Self-Attention with External Attention,10.24963/ijcai.2022/383,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9823,0.0177
-W4285818553,ECCKG: An Eventuality-Centric Commonsense Knowledge Graph,10.1007/978-3-031-10983-6_44,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9999,9.9999999999989e-05
-W4287850285,Commonsense Generative Model for Chinese Automatic Knowledge Graph Construction,10.1109/icetci55101.2022.9832371,2022-05-27,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9989,0.0010999999999999
-W4287855170,Great~Truths~are ~Always ~Simple: A Rather Simple Knowledge Encoder for Enhancing the Commonsense Reasoning Capacity of Pre-Trained Models A Rather Simple Knowledge Encoder for Enhancing the Commonsense Reasoning Capacity of Pre-Trained Models,10.18653/v1/2022.findings-naacl.131,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9948,0.0051999999999999
-W4287888013,GraDA: Graph Generative Data Augmentation for Commonsense Reasoning,10.18653/v1/2022.dlg4nlp-1.6,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9771,0.0229
-W4292409471,Utilizing Language Models to Expand Vision-Based Commonsense Knowledge Graphs,10.3390/sym14081715,2022-08-17,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.995,0.005
-W4312672781,Commonsense Knowledge Construction with Concept and Pretrained Model,10.1007/978-3-031-20309-1_4,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9882,0.0118
-W4328027965,Can Pretrained Language Models Reason on Sparse Commonsense Knowledge Graph?,10.1109/iccc56324.2022.10065877,2022-12-09,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9998,0.0001999999999999
-W4385573630,ACENet: Attention Guided Commonsense Reasoning on Hybrid Knowledge Graph,10.18653/v1/2022.emnlp-main.579,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9584,0.0415999999999999
-W4385573998,MICO: A Multi-alternative Contrastive Learning Framework for Commonsense Knowledge Representation,10.18653/v1/2022.findings-emnlp.96,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.981,0.019
-W4385574026,Faithful Knowledge Graph Explanations in Commonsense Question Answering,10.18653/v1/2022.emnlp-main.743,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9985,0.0014999999999999
-W4385574146,CN-AutoMIC: Distilling Chinese Commonsense Knowledge from Pretrained Language Models,10.18653/v1/2022.emnlp-main.628,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,342.0,0.9861,0.0139
-W4385278011,Retrieval-Augmented Knowledge Graph Reasoning for Commonsense Question Answering,10.3390/math11153269,2023-07-25,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.9985,0.0014999999999999
-W4385570833,Free Lunch for Efficient Textual Commonsense Integration in Language Models,10.18653/v1/2023.acl-long.208,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.9925,0.0074999999999999
-W4386365737,LMGFuse: Language Models and Graph reasoning Fuse deeply for question answering,10.18293/seke2023-023,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.9741,0.0259
-W4389519419,Knowledge Graph Compression Enhances Diverse Commonsense Generation,10.18653/v1/2023.emnlp-main.37,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.9914,0.0086
-W4389519827,Gold: A Global and Local-aware Denoising Framework for Commonsense Knowledge Graph Noise Detection,10.18653/v1/2023.findings-emnlp.232,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.9868,0.0131999999999999
-W4389523711,Dialogue Chain-of-Thought Distillation for Commonsense-aware Conversational Agents,10.18653/v1/2023.emnlp-main.342,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.9308,0.0692
-W4391306694,A Dynamic Global Semantic Fusion GNN Model For Commonsense Question Answering,10.1109/smc53992.2023.10394522,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,342.0,342.0,0.994,0.006
-W4390940912,Information bottleneck based knowledge selection for commonsense reasoning,10.1016/j.ins.2024.120134,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,342.0,342.0,0.9991,0.0009
-W4391653183,Commonsense Knowledge in Foundation and Large Language Models,10.48175/ijarsct-15389,2024-02-08,2024,Tlate,2024,2020.0,2024.0,0.0,342.0,342.0,0.9948,0.0051999999999999
-W4392843852,Context-Aware Commonsense Knowledge Graph Reasoning With Path-Guided Explanations,10.1109/tkde.2024.3365103,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,342.0,342.0,0.9974,0.0026
-W4393156701,Reverse Multi-Choice Dialogue Commonsense Inference with Graph-of-Thought,10.1609/aaai.v38i17.29942,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,342.0,342.0,0.9979,0.0020999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2792026792,Commonsense Knowledge in Machine Intelligence,10.1145/3186549.3186562,2018-02-22,2018,TODlate,2018,2018.0,2019.0,1.0,245.0,499.0
+W2977567532,Knowledge Adaptive Neural Network for Natural Language Inference,10.1109/ijcnn.2019.8851884,2019-07-01,2019,Tlate,2019,2018.0,2019.0,0.0,245.0,499.0
+W2983995706,KagNet: Knowledge-Aware Graph Networks for Commonsense Reasoning,10.18653/v1/d19-1282,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,245.0,499.0
+W2985797697,Understanding Commonsense Inference Aptitude of Deep Contextual Representations,10.18653/v1/d19-6001,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,245.0,499.0
+W2998374885,Graph-Based Reasoning over Heterogeneous External Knowledge for Commonsense Question Answering,10.1609/aaai.v34i05.6364,2020-04-03,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3015553975,Bert is Not All You Need for Commonsense Inference,10.1109/icassp40776.2020.9054147,2020-05-01,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3035583586,CapableOf Reasoning: A Step Towards Commonsense Oracle,10.1145/3397271.3401251,2020-07-25,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3094101859,Logic Enhanced Commonsense Inference with Chain Transformer,10.1145/3340531.3411895,2020-10-19,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3100103516,Incorporating Commonsense Knowledge Graph in Pretrained Models for Social Commonsense Tasks,10.18653/v1/2020.deelio-1.9,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3105192994,Social Commonsense Reasoning with Multi-Head Knowledge Attention,10.18653/v1/2020.findings-emnlp.267,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3114584238,ECNU-SenseMaker at SemEval-2020 Task 4: Leveraging Heterogeneous Knowledge Resources for Commonsense Validation and Explanation,10.18653/v1/2020.semeval-1.48,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3115558379,CSKG: The CommonSense Knowledge Graph,10.5281/zenodo.4331372,2020-12-17,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W4393684081,CSKG: The CommonSense Knowledge Graph,10.5281/zenodo.4331371,2020-12-17,2020,Tlate,2020,2018.0,2020.0,0.0,245.0,499.0
+W3115965961,Improving Commonsense Question Answering by Graph-based Iterative Retrieval over Multiple Knowledge Sources,10.18653/v1/2020.coling-main.232,2020-01-01,2020,TODlate,2020,2018.0,2021.0,1.0,245.0,499.0
+W3121967837,Knowledge graph augmented advanced learning models for commonsense reasoning,10.1088/1757-899x/1022/1/012038,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3154463028,"Identify, Align, and Integrate: Matching Knowledge Graphs to Commonsense Reasoning Tasks",10.18653/v1/2021.eacl-main.192,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3173771700,Neural-Symbolic Commonsense Reasoner with Relation Predictors,10.18653/v1/2021.acl-short.100,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3174531908,Fusing Context Into Knowledge Graph for Commonsense Question Answering,10.18653/v1/2021.findings-acl.102,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3174660442,Dynamic Neuro-Symbolic Knowledge Graph Construction for Zero-shot Commonsense Question Answering,10.1609/aaai.v35i6.16625,2021-05-18,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3174738170,Learning Contextualized Knowledge Structures for Commonsense Reasoning,10.18653/v1/2021.findings-acl.354,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3175808471,Do Language Models Perform Generalizable Commonsense Inference?,10.18653/v1/2021.findings-acl.322,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3175910413,UNICORN on RAINBOW: A Universal Commonsense Reasoning Model on a New Multitask Benchmark,10.1609/aaai.v35i15.17590,2021-05-18,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3199885074,Benchmarking Commonsense Knowledge Base Population with an Effective Evaluation Dataset,10.18653/v1/2021.emnlp-main.705,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W3213785694,Relation-aware Bidirectional Path Reasoning for Commonsense Question Answering,10.18653/v1/2021.conll-1.35,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,245.0,499.0
+W4200629408,JointLK: Joint Reasoning with Language Models and Knowledge Graphs for Commonsense Question Answering,10.18653/v1/2022.naacl-main.372,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4221147232,elBERto: Self-supervised commonsense learning for question answering,10.1016/j.knosys.2022.109964,2022-12-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4226042724,Relevant CommonSense Subgraphs for “What if...” Procedural Reasoning,10.18653/v1/2022.findings-acl.152,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4285120654,Learning from Missing Relations: Contrastive Learning with Commonsense Knowledge Graphs for Commonsense Inference,10.18653/v1/2022.findings-acl.119,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4285228269,Generating Contextual Weighted Commonsense Knowledge Graphs,10.1007/978-3-031-08971-8_49,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4285606726,Human Parity on CommonsenseQA: Augmenting Self-Attention with External Attention,10.24963/ijcai.2022/383,2022-07-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4285818553,ECCKG: An Eventuality-Centric Commonsense Knowledge Graph,10.1007/978-3-031-10983-6_44,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4287850285,Commonsense Generative Model for Chinese Automatic Knowledge Graph Construction,10.1109/icetci55101.2022.9832371,2022-05-27,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4287855170,Great~Truths~are ~Always ~Simple: A Rather Simple Knowledge Encoder for Enhancing the Commonsense Reasoning Capacity of Pre-Trained Models A Rather Simple Knowledge Encoder for Enhancing the Commonsense Reasoning Capacity of Pre-Trained Models,10.18653/v1/2022.findings-naacl.131,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4287888013,GraDA: Graph Generative Data Augmentation for Commonsense Reasoning,10.18653/v1/2022.dlg4nlp-1.6,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4292409471,Utilizing Language Models to Expand Vision-Based Commonsense Knowledge Graphs,10.3390/sym14081715,2022-08-17,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4292963003,UnCommonSense: Informative Negative Knowledge about Everyday Concepts,10.1145/3511808.3557484,2022-10-17,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4312672781,Commonsense Knowledge Construction with Concept and Pretrained Model,10.1007/978-3-031-20309-1_4,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4328027965,Can Pretrained Language Models Reason on Sparse Commonsense Knowledge Graph?,10.1109/iccc56324.2022.10065877,2022-12-09,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4385573630,ACENet: Attention Guided Commonsense Reasoning on Hybrid Knowledge Graph,10.18653/v1/2022.emnlp-main.579,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4385573998,MICO: A Multi-alternative Contrastive Learning Framework for Commonsense Knowledge Representation,10.18653/v1/2022.findings-emnlp.96,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4385574013,KE-GCL: Knowledge Enhanced Graph Contrastive Learning for Commonsense Question Answering,10.18653/v1/2022.findings-emnlp.6,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4385574026,Faithful Knowledge Graph Explanations in Commonsense Question Answering,10.18653/v1/2022.emnlp-main.743,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,499.0,499.0
+W4385574146,CN-AutoMIC: Distilling Chinese Commonsense Knowledge from Pretrained Language Models,10.18653/v1/2022.emnlp-main.628,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,245.0,499.0
+W4327927978,Improving Generation of Sentiment Commonsense by Bias Mitigation,10.1109/bigcomp57234.2023.00061,2023-02-01,2023,Tlate,2023,2018.0,2023.0,0.0,245.0,499.0
+W4385278011,Retrieval-Augmented Knowledge Graph Reasoning for Commonsense Question Answering,10.3390/math11153269,2023-07-25,2023,Tlate,2023,2022.0,2023.0,0.0,499.0,499.0
+W4385570833,Free Lunch for Efficient Textual Commonsense Integration in Language Models,10.18653/v1/2023.acl-long.208,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,245.0,499.0
+W4386365737,LMGFuse: Language Models and Graph reasoning Fuse deeply for question answering,10.18293/seke2023-023,2023-07-01,2023,Tlate,2023,2022.0,2023.0,0.0,499.0,499.0
+W4389519419,Knowledge Graph Compression Enhances Diverse Commonsense Generation,10.18653/v1/2023.emnlp-main.37,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,245.0,499.0
+W4389519827,Gold: A Global and Local-aware Denoising Framework for Commonsense Knowledge Graph Noise Detection,10.18653/v1/2023.findings-emnlp.232,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,245.0,499.0
+W4391306694,A Dynamic Global Semantic Fusion GNN Model For Commonsense Question Answering,10.1109/smc53992.2023.10394522,2023-10-01,2023,Tlate,2023,2022.0,2023.0,0.0,499.0,499.0
+W4389523711,Dialogue Chain-of-Thought Distillation for Commonsense-aware Conversational Agents,10.18653/v1/2023.emnlp-main.342,2023-01-01,2023,TODlate,2023,2022.0,2024.0,1.0,499.0,499.0
+W4390940912,Information bottleneck based knowledge selection for commonsense reasoning,10.1016/j.ins.2024.120134,2024-03-01,2024,Tlate,2024,2022.0,2024.0,0.0,499.0,499.0
+W4391653183,Commonsense Knowledge in Foundation and Large Language Models,10.48175/ijarsct-15389,2024-02-08,2024,Tlate,2024,2022.0,2024.0,0.0,499.0,499.0
+W4392843852,Context-Aware Commonsense Knowledge Graph Reasoning With Path-Guided Explanations,10.1109/tkde.2024.3365103,2024-08-01,2024,Tlate,2024,2022.0,2024.0,0.0,499.0,499.0
+W4393156701,Reverse Multi-Choice Dialogue Commonsense Inference with Graph-of-Thought,10.1609/aaai.v38i17.29942,2024-03-24,2024,Tlate,2024,2022.0,2024.0,0.0,499.0,499.0
+W4399418463,G-SAP: Graph-based Structure-Aware Prompt Learning over Heterogeneous Knowledge for Commonsense Reasoning,10.1145/3652583.3658040,2024-05-30,2024,Tlate,2024,2022.0,2024.0,0.0,499.0,499.0

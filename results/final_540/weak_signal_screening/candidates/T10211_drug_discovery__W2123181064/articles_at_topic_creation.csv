@@ -1,12 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2067252625,Active principles of plants of traditional medicine as models of new drugs,10.1016/0378-8741(80)90008-2,1980-06-01,1980,TOAfirst,1980,1999.0,1999.0,19.0,238.0,559.0,0.9926,0.0073999999999999
-W4365797578,Tests of activity in pulmonary tuberculosis in elderly patients: serum angiotensin converting enzyme and serum albumin,10.1111/j.1742-1241.1986.tb08031.x,1986-11-01,1986,TOAfirst,1986,1999.0,1999.0,13.0,238.0,,0.951,0.049
-W1965481829,Pyrazinamidase activity of Mycobacterium tuberculosis—A test of sensitivity to pyrazinamide,10.1016/0041-3879(87)90058-4,1987-09-01,1987,TOAfirst,1987,1999.0,1999.0,12.0,238.0,,0.9662,0.0338
-W2014163375,Experimental Short-course Preventive Therapy of Tuberculosis with Rifampin and Pyrazinamide,10.1164/ajrccm/140.5.1189,1989-11-01,1989,TOAfirst,1989,1999.0,1999.0,10.0,238.0,,0.986,0.014
-W2023773618,Superoxide dismutase activity of Mycobacterium tuberculosis isolated from tuberculosis patients and the immunoreactivity of superoxide dismutase from M. tuberculosis H37Rv,10.1016/0962-8479(93)90082-9,1993-12-01,1993,TOAfirst,1993,1999.0,1999.0,6.0,238.0,,0.9555,0.0444999999999999
-W2123181064,Tuberculosis: The Return of an Old Enemy,10.3109/10408419309113520,1993-01-01,1993,TOAfirst,1993,1999.0,1999.0,6.0,238.0,1372.0,0.9911,0.0089
-W2066902363,"RES-701-1, comparative study of the synthetic and the microbial-origin compounds",10.1016/0960-894x(95)00264-t,1995-08-01,1995,TOAfirst,1995,1999.0,1999.0,4.0,238.0,,0.9838,0.0161999999999999
-W2057776971,Multiple Drug Resistance in Tuberculosis,10.1378/chest.112.3.855,1997-09-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,238.0,899.0,0.9346,0.0654
-W2076174684,Host Responses and Antigens Involved in Protective Immunity to Mycobacterium tuberculosis,10.1046/j.1365-3083.1997.d01-380.x,1997-02-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,238.0,,0.938,0.062
-W2025256967,Cardiac performance and lipid metabolism of alloxan-induced diabetic rats: Effect of global ischemia,10.1016/s0928-4680(98)80396-9,1998-06-01,1998,TOAfirst,1998,1999.0,1999.0,1.0,238.0,899.0,0.9885,0.0114999999999999
-W2039303340,Tuberculosis Remains an Important Factor in the Morbidity and Mortality of Hemodialysis Patients,10.1016/s0041-1345(98)00073-6,1998-05-01,1998,TOAfirst,1998,1999.0,1999.0,1.0,238.0,,0.9973,0.0027
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2067252625,Active principles of plants of traditional medicine as models of new drugs,10.1016/0378-8741(80)90008-2,1980-06-01,1980,TOAfirst,1980,1998.0,1998.0,18.0,215.0,1129.0
+W4365797578,Tests of activity in pulmonary tuberculosis in elderly patients: serum angiotensin converting enzyme and serum albumin,10.1111/j.1742-1241.1986.tb08031.x,1986-11-01,1986,TOAfirst,1986,1998.0,1998.0,12.0,215.0,1129.0
+W1965481829,Pyrazinamidase activity of Mycobacterium tuberculosis—A test of sensitivity to pyrazinamide,10.1016/0041-3879(87)90058-4,1987-09-01,1987,TOAfirst,1987,1998.0,1998.0,11.0,215.0,1129.0
+W2014163375,Experimental Short-course Preventive Therapy of Tuberculosis with Rifampin and Pyrazinamide,10.1164/ajrccm/140.5.1189,1989-11-01,1989,TOAfirst,1989,1998.0,1998.0,9.0,215.0,1129.0
+W2023773618,Superoxide dismutase activity of Mycobacterium tuberculosis isolated from tuberculosis patients and the immunoreactivity of superoxide dismutase from M. tuberculosis H37Rv,10.1016/0962-8479(93)90082-9,1993-12-01,1993,TOAfirst,1993,1998.0,1998.0,5.0,215.0,1129.0
+W2123181064,Tuberculosis: The Return of an Old Enemy,10.3109/10408419309113520,1993-01-01,1993,TOAfirst,1993,1998.0,1998.0,5.0,215.0,1129.0
+W2424459820,Enoyl-acyl-carrier-protein reductase and Mycobacterium tuberculosis InhA do not conserve the Tyr-Xaa-Xaa-Xaa-Lys motif in mammalian 11 β- and 17 β-hydroxysteroid dehydrogenases and Drosophila alcohol dehydrogenase,10.1042/bj3091029,1995-08-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,215.0,1129.0
+W1993760989,Treatment of Multidrug-Resistant Tuberculosis in Indonesia,10.1159/000239511,1996-01-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,215.0,1129.0
+W2057776971,Multiple Drug Resistance in Tuberculosis,10.1378/chest.112.3.855,1997-09-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,215.0,1129.0
+W2076174684,Host Responses and Antigens Involved in Protective Immunity to Mycobacterium tuberculosis,10.1046/j.1365-3083.1997.d01-380.x,1997-02-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,215.0,1129.0
+W2025256967,Cardiac performance and lipid metabolism of alloxan-induced diabetic rats: Effect of global ischemia,10.1016/s0928-4680(98)80396-9,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,215.0,1129.0
+W2039303340,Tuberculosis Remains an Important Factor in the Morbidity and Mortality of Hemodialysis Patients,10.1016/s0041-1345(98)00073-6,1998-05-01,1998,Tfirst,1998,1998.0,1998.0,0.0,215.0,1129.0

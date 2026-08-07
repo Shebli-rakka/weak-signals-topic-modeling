@@ -1,0 +1,90 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2809496930,I Know You'll Be Back,10.1145/3219819.3219821,2018-07-19,2018,TOAfirst,2018,2020.0,2020.0,2.0,165.0,165.0
+W2902466293,Systematic Biases in Link Prediction: Comparing Heuristic and Graph Embedding Based Methods,10.1007/978-3-030-05411-3_7,2018-12-02,2018,TOAfirst,2018,2020.0,2020.0,2.0,165.0,165.0
+W2964965220,Semi-supervised User Profiling with Heterogeneous Graph Attention Networks,10.24963/ijcai.2019/293,2019-08-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,165.0,165.0
+W2966133050,Fairwalk: Towards Fair Graph Embedding,10.24963/ijcai.2019/456,2019-08-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,165.0,165.0
+W2997837569,Bursting the Filter Bubble: Fairness-Aware Network Link Prediction,10.1609/aaai.v34i01.5429,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,165.0,165.0
+W3098101986,Debiasing knowledge graph embeddings,10.18653/v1/2020.emnlp-main.595,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,165.0,165.0
+W3140314308,Bias in knowledge graph embeddings,10.1109/asonam49781.2020.9341859,2020-12-07,2020,Tfirst,2020,2020.0,2020.0,0.0,165.0,165.0
+W3151422998,Debiasing Graph Representations via Metadata-Orthogonal Training,10.1109/asonam49781.2020.9381348,2020-12-07,2020,Tfirst,2020,2020.0,2020.0,0.0,165.0,165.0
+W3194733996,Report on the first workshop on bias in automatic knowledge graph construction at AKBC 2020,10.1145/3483382.3483393,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,165.0,165.0
+W4240015404,Bias in Knowledge Graph Embeddings,10.1109/asonam49781.2020.9381459,2020-12-07,2020,Tfirst,2020,2020.0,2020.0,0.0,165.0,165.0
+W3117178429,Say No to the Discrimination: Learning Fair Graph Neural Networks with Limited Sensitive Attribute Information,10.1145/3437963.3441752,2021-03-08,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W3152796751,Fair Representation Learning for Heterogeneous Information Networks,10.1609/icwsm.v15i1.18111,2021-05-22,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W3171764584,Individual Fairness for Graph Neural Networks,10.1145/3447548.3467266,2021-08-14,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W3199555870,Quota-based debiasing can decrease representation of the most under-represented groups,10.1098/rsos.210821,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W3200530856,The KL-Divergence Between a Graph Model and its Fair I-Projection as a Fairness Regularizer,10.1007/978-3-030-86520-7_22,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W4205344534,HAMLET: Hierarchical Attention-based Model with muLti-task sElf-Training for user profiling,10.1109/bigdata52589.2021.9671313,2021-12-15,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W4206559394,Towards Automatic Bias Detection in Knowledge Graphs,10.18653/v1/2021.findings-emnlp.321,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W4206912256,A Multi-view Confidence-calibrated Framework for Fair and Stable Graph Representation Learning,10.1109/icdm51629.2021.00194,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,165.0,165.0
+W3158511434,CrossWalk: Fairness-Enhanced Node Representation Learning,10.1609/aaai.v36i11.21454,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W3192448376,EDITS: Modeling and Mitigating Data Bias for Graph Neural Networks,10.1145/3485447.3512173,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W3194430516,EqGNN: Equalized Node Opportunity in Graphs,10.1609/aaai.v36i8.20808,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W3210658351,Unbiased Graph Embedding with Biased Graph Observations,10.1145/3485447.3512189,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4206323856,FairDrop: Biased Edge Dropout for Enhancing Fairness in Graph Representation Learning,10.1109/tai.2021.3133818,2022-06-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4213199213,Learning Fair Node Representations with Graph Counterfactual Fairness,10.1145/3488560.3498391,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4213383934,Fair Graph Representation Learning with Imbalanced and Biased Data,10.1145/3488560.3502218,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4220900167,RawlsGCN: Towards Rawlsian Difference Principle on Graph Convolutional Network,10.1145/3485447.3512169,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4224923629,Fairness-Aware Selective Sampling on Attributed Graphs,10.1109/icassp43922.2022.9746661,2022-05-23,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4281861579,Improving Fairness in Graph Neural Networks via Mitigating Sensitive Attribute Leakage,10.1145/3534678.3539404,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4283661164,On Structural Explanation of Bias in Graph Neural Networks,10.1145/3534678.3539319,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4283783556,Beyond-Accuracy Perspectives on Graph Neural Network-Based Models for Behavioural User Profiling,10.1145/3503252.3534361,2022-07-04,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4285066126,FLiB: Fair Link Prediction in Bipartite Network,10.1007/978-3-031-05936-0_38,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4285283644,Fair Contrastive Learning on Graphs,10.1109/tsipn.2022.3174953,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4285605537,Allocating Opportunities in a Dynamic Model of Intergenerational Mobility (Extended Abstract),10.24963/ijcai.2022/737,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4287889752,StereoKG: Data-Driven Knowledge Graph Construction For Cultural Knowledge and Stereotypes,10.18653/v1/2022.woah-1.7,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4289176749,Fairness-Aware Predictive Graph Learning in Social Networks,10.3390/math10152696,2022-07-29,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4290878493,GUIDE: Group Equality Informed Individual Fairness in Graph Neural Networks,10.1145/3534678.3539346,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4297838890,Biased Edge Dropout in NIFTY for Fair Graph Representation Learning,10.14428/esann/2022.es2022-99,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4306316860,Do Graph Neural Networks Build Fair User Models? Assessing Disparate Impact and Mistreatment in Behavioural User Profiling,10.1145/3511808.3557584,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4312227878,BiaScope: Visual Unfairness Diagnosis for Graph Embeddings,10.1109/vds57266.2022.00008,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4312668266,Fairness-aware Adaptive Network Link Prediction,10.23919/eusipco55093.2022.9909546,2022-08-29,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4312773157,FairLP: Towards Fair Link Prediction on Social Network Graphs,10.1609/icwsm.v16i1.19321,2022-05-31,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4313051040,FACS-GCN: Fairness-Aware Cost-Sensitive Boosting of Graph Convolutional Networks,10.1109/ijcnn55064.2022.9892919,2022-07-18,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4318147775,Obtaining Dyadic Fairness by Optimal Transport,10.1109/bigdata55660.2022.10020550,2022-12-17,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4319586100,Towards Fair Representation Learning in Knowledge Graph with Stable Adversarial Debiasing,10.1109/icdmw58026.2022.00119,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4320024141,Trade less Accuracy for Fairness and Trade-off Explanation for GNN,10.1109/bigdata55660.2022.10020318,2022-12-17,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4323520976,Fairness-aware Graph Attention Networks,10.1109/ieeeconf56349.2022.10052007,2022-10-31,2022,Tlate,2022,2020.0,2022.0,0.0,165.0,165.0
+W4365802840,FairHELP: Fairness-Aware Heterogeneous Information Network Embedding for Link Prediction,10.1007/978-3-031-30675-4_22,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4367046460,Diversity matters: Robustness of bias measurements in Wikidata,10.1145/3578503.3583620,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4367046779,Fair Graph Representation Learning via Diverse Mixture-of-Experts,10.1145/3543507.3583207,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4367318849,Efficient Fair Graph Representation Learning Using a Multi-level Framework,10.1145/3543873.3587369,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4372189900,Dynamic Fair Node Representation Learning,10.1109/icassp49357.2023.10094834,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4381163857,Tutorial on User Profiling with Graph Neural Networks and Related Beyond-Accuracy Perspectives,10.1145/3565472.3595616,2023-06-18,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4382239201,Interpreting Unfairness in Graph Neural Networks via Training Node Attribution,10.1609/aaai.v37i6.25905,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4384303213,What Are We Missing in Algorithmic Fairness? Discussing Open Challenges for Fairness Analysis in User Profiling with Graph Neural Networks,10.1007/978-3-031-37249-0_14,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4385568431,Fairness-Aware Continuous Predictions of Multiple Analytics Targets in Dynamic Networks,10.1145/3580305.3599341,2023-08-04,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4385758684,GCARe: Mitigating Subgroup Unfairness in Graph Condensation through Adversarial Regularization,10.3390/app13169166,2023-08-11,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4385880787,Drop edges and adapt: A fairness enforcing fine-tuning for graph neural networks,10.1016/j.neunet.2023.08.002,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4386566458,Model-Agnostic Bias Measurement in Link Prediction,10.18653/v1/2023.findings-eacl.121,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4386804603,$$\mathrm FG^2AN$$: Fairness-Aware Graph Generative Adversarial Networks,10.1007/978-3-031-43415-0_16,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4387172170,CAFIN: Centrality Aware Fairness Inducing IN-Processing for Unsupervised Representation Learning on Graphs,10.3233/faia230259,2023-09-28,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4387847128,FairGraph: Automated Graph Debiasing with Gradient Matching,10.1145/3583780.3615176,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4387847130,Leveraging Graph Neural Networks for User Profiling: Recent Advances and Open Challenges,10.1145/3583780.3615292,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4387848665,Towards Fair Financial Services for All: A Temporal GNN Approach for Individual Fairness on Transaction Networks,10.1145/3583780.3615091,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4387848821,"Disparity, Inequality, and Accuracy Tradeoffs in Graph Neural Networks for Node Classification",10.1145/3583780.3614847,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4388406459,Gender Bias Analysis in Commonsense Knowledge Graph Embeddings,10.1109/kse59128.2023.10299485,2023-10-18,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4388407405,IFGNN: An Individual Fairness Awareness Model for Missing Sensitive Information Graphs,10.1007/978-3-031-47843-7_20,2023-11-07,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4391528864,Mitigating Multisource Biases in Graph Neural Networks via Real Counterfactual Samples,10.1109/icdm58522.2023.00073,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4391549764,Equipping Federated Graph Neural Networks with Structure-aware Group Fairness,10.1109/icdm58522.2023.00111,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,165.0,165.0
+W4366083537,Demystifying and Mitigating Bias for Node Representation Learning,10.1109/tnnls.2023.3265370,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4387818183,Fair graph representation learning: Empowering NIFTY via Biased Edge Dropout and Fair Attribute Preprocessing,10.1016/j.neucom.2023.126948,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4388553381,Learning fair representations via rebalancing graph structure,10.1016/j.ipm.2023.103570,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4390691943,Fairness-Aware Optimal Graph Filter Design,10.1109/jstsp.2024.3350508,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4391419073,Variational Perspective on Fair Edge Prediction,10.1007/978-3-031-58547-0_8,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4391753841,FairGAT: Fairness-aware Graph Attention Networks,10.1145/3645096,2024-02-12,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4392019328,Endowing Pre-trained Graph Models with Provable Fairness,10.1145/3589334.3645703,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4392131519,Fairness-Aware Graph Neural Networks: A Survey,10.1145/3649142,2024-04-12,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4393146624,Chasing Fairness in Graphs: A GNN Architecture Perspective,10.1609/aaai.v38i19.30115,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4393160837,Generating Diagnostic and Actionable Explanations for Fair Graph Neural Networks,10.1609/aaai.v38i19.30168,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4393906348,Migrate demographic group for fair Graph Neural Networks,10.1016/j.neunet.2024.106264,2024-07-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4396672724,Contextual knowledge graph approach to bias-reduced decision support systems,10.1080/12460125.2024.2349436,2024-05-05,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4396843972,PyGDebias: A Python Library for Debiasing in Graph Learning,10.1145/3589335.3651239,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4400734818,Toward a Responsible Fairness Analysis: From Binary to Multiclass and Multigroup Assessment in Graph Neural Network-Based User Modeling Tasks,10.1007/s11023-024-09685-x,2024-07-17,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401024786,FairGT: A Fairness-aware Graph Transformer,10.24963/ijcai.2024/50,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401170163,Fair-RGNN: Mitigating Relational Bias on Knowledge Graphs,10.1145/3681792,2024-07-31,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401856727,Addressing Shortcomings in Fair Graph Learning Datasets: Towards a New Benchmark,10.1145/3637528.3671616,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401857063,One Fits All: Learning Fair Graph Neural Networks for Various Sensitive Attributes,10.1145/3637528.3672029,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401857188,Rethinking Fair Graph Neural Networks from Re-balancing,10.1145/3637528.3671826,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401857238,FUGNN: Harmonizing Fairness and Utility in Graph Neural Networks,10.1145/3637528.3671834,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0
+W4401863623,Toward Structure Fairness in Dynamic Graph Embedding: A Trend-aware Dual Debiasing Approach,10.1145/3637528.3671848,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,165.0,165.0

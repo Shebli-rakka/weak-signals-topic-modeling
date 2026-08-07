@@ -1,15 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1985690652,Histamine antagonists and asthma,10.1016/0163-7258(82)90015-8,1982-01-01,1982,TOAfirst,1982,2007.0,2007.0,25.0,451.0,451.0,0.9983,0.0017
-W1498711768,From monotherapy to multiple drug therapy through long-term pharmacology,10.1016/s0165-7208(97)80065-7,1997-01-01,1997,TOAfirst,1997,2007.0,2007.0,10.0,451.0,451.0,0.997,0.003
-W2074216570,"Codominant interference, antieffectors, and multitarget drugs",10.1073/pnas.95.5.2094,1998-03-03,1998,TOAfirst,1998,2007.0,2007.0,9.0,451.0,451.0,0.9971,0.0029
-W2144072611,Multivalent Binding in the Design of Bioactive Compounds,10.2174/1385272013374806,2001-11-01,2001,TOAfirst,2001,2007.0,2007.0,6.0,451.0,451.0,0.9941,0.0059
-W2078164787,Superselective Labelling of Proteins: Approaches and Techniques,10.1080/07391102.2003.10506905,2003-08-01,2003,TOAfirst,2003,2007.0,2007.0,4.0,451.0,451.0,0.9837,0.0162999999999999
-W1981433258,From magic bullets to designed multiple ligands,10.1016/s1359-6446(04)03163-0,2004-08-01,2004,TOAfirst,2004,2007.0,2007.0,3.0,451.0,451.0,0.9999,9.9999999999989e-05
-W2015356564,High-Throughput Screening Assay for the Tunable Selection of Protein Ligands,10.1021/cc034051e,2004-01-22,2004,TOAfirst,2004,2007.0,2007.0,3.0,451.0,,0.999,0.001
-W2027161653,SpeedScreen: label-free liquid chromatography–mass spectrometry-based high-throughput screening for the discovery of orphan protein ligands,10.1016/j.ab.2003.09.040,2004-01-01,2004,TOAfirst,2004,2007.0,2007.0,3.0,451.0,451.0,0.9965,0.0034999999999999
-W2050623316,Detection of Noncovalent Complexes in Biological Samples by Intensity Fading and High-Mass Detection MALDI-TOF Mass Spectrometry,10.1021/pr060202f,2006-08-30,2006,TOAfirst,2006,2007.0,2007.0,1.0,451.0,451.0,0.9904,0.0096
-W2074593965,The Physicochemical Challenges of Designing Multiple Ligands,10.1021/jm0603015,2006-07-15,2006,TOAfirst,2006,2007.0,2007.0,1.0,451.0,451.0,0.9997,0.0002999999999999
-W2118934018,A Chemoinformatics Analysis of Hit Lists Obtained from High-Throughput Affinity-Selection Screening,10.1177/1087057105283579,2006-03-01,2006,TOAfirst,2006,2007.0,2007.0,1.0,451.0,451.0,0.9998,0.0001999999999999
-W2128581376,A detergent-based assay for the detection of promiscuous inhibitors,10.1038/nprot.2006.77,2006-06-27,2006,TOAfirst,2006,2007.0,2007.0,1.0,451.0,,0.9992,0.0008
-W1991980634,How to design multi-target drugs,10.1517/17460441.2.6.799,2007-06-01,2007,Tfirst,2007,2007.0,2007.0,0.0,451.0,451.0,0.9995,0.0004999999999999
-W2140595402,Multi-target therapeutics: when the whole is greater than the sum of the parts,10.1016/j.drudis.2006.11.008,2007-01-01,2007,Tfirst,2007,2007.0,2007.0,0.0,451.0,451.0,0.9977,0.0022999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1985690652,Histamine antagonists and asthma,10.1016/0163-7258(82)90015-8,1982-01-01,1982,TOAfirst,1982,2004.0,2004.0,22.0,774.0,774.0
+W2144072611,Multivalent Binding in the Design of Bioactive Compounds,10.2174/1385272013374806,2001-11-01,2001,TOAfirst,2001,2004.0,2004.0,3.0,774.0,774.0
+W2078164787,Superselective Labelling of Proteins: Approaches and Techniques,10.1080/07391102.2003.10506905,2003-08-01,2003,TOAfirst,2003,2004.0,2004.0,1.0,774.0,1080.0
+W1981433258,From magic bullets to designed multiple ligands,10.1016/s1359-6446(04)03163-0,2004-08-01,2004,Tfirst,2004,2004.0,2004.0,0.0,774.0,774.0
+W2015356564,High-Throughput Screening Assay for the Tunable Selection of Protein Ligands,10.1021/cc034051e,2004-01-22,2004,Tfirst,2004,2004.0,2004.0,0.0,774.0,1080.0
+W2027161653,SpeedScreen: label-free liquid chromatography–mass spectrometry-based high-throughput screening for the discovery of orphan protein ligands,10.1016/j.ab.2003.09.040,2004-01-01,2004,Tfirst,2004,2004.0,2004.0,0.0,774.0,1080.0

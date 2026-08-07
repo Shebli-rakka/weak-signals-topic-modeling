@@ -3,42 +3,43 @@
   "candidate_id": "T10211_drug_discovery__W2033070711",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 81
+      "TOAlate": 1,
+      "Tlate": 87
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 88,
-    "articles_integrated_after_creation": 81,
+    "articles_at_topic_creation": 7,
+    "articles_in_same_final_topic": 92,
+    "articles_integrated_after_creation": 88,
     "creation_taxonomy_counts": {
-      "TOAfirst": 9,
-      "Tfirst": 2
+      "TOAfirst": 4,
+      "Tfirst": 3
     }
   },
   "date": "1985-02-01",
   "doi": "10.1016/0278-6915(85)90028-6",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
   "max_toafirst_votes": 8,
-  "max_toalate_votes": 2,
-  "n_supporting_settings": 12,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 8,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 525,
-    "hdbscan_min_cluster_size": 10,
-    "hdbscan_min_samples": 10,
+    "config_id": 524,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs10",
+    "setting_id": "d5_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs5/document_trajectories.parquet",
     "umap_dim": 5
   },
   "reference_temporal_information": {
     "TA": 1985,
-    "TI": 1989.0,
-    "TT": 1989.0,
-    "final_global_topic_id": 90.0,
-    "global_topic_id_at_TI": 90.0,
-    "integration_delay_years": 4.0,
+    "TI": 1986.0,
+    "TT": 1986.0,
+    "final_global_topic_id": 1895.0,
+    "global_topic_id_at_TI": 126.0,
+    "integration_delay_years": 1.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Prediction of the eye irritation potential of shampoos using the in vitro SIRC cell toxicity test",

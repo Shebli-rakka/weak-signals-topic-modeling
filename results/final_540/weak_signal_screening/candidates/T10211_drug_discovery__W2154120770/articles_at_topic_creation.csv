@@ -1,13 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2063520107,"Ligand Recognition by Drug-Activated Nuclear Receptors PXR and CAR: Structural, Site-Directed Mutagenesis and Molecular Modeling Studies",10.2174/138955706777935008,2006-08-01,2006,TOAfirst,2006,2010.0,2010.0,4.0,421.0,10.0,0.997,0.003
-W2154120770,In Silico Prediction of Pregnane X Receptor Activators by Machine Learning Approache,10.1124/mol.106.027623,2006-09-26,2006,TOAfirst,2006,2010.0,2010.0,4.0,421.0,10.0,0.9922,0.0078
-W1967989141,Hybrid Scoring and Classification Approaches to Predict Human Pregnane X Receptor Activators,10.1007/s11095-008-9809-7,2008-12-30,2008,TOAfirst,2008,2010.0,2010.0,2.0,421.0,10.0,0.9993,0.0007
-W2021966374,Ligand Specificity of Constitutive Androstane Receptor as Probed by Induced-Fit Docking and Mutagenesis,10.1021/jm800337r,2008-10-31,2008,TOAfirst,2008,2010.0,2010.0,2.0,421.0,140.0,0.9972,0.0028
-W2027530941,"231 – Grey matter excess in basal ganglia after early treatment in neuroleptic naïve, newly diagnosed schizophrenia",10.1016/j.schres.2007.12.298,2008-02-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,421.0,10.0,0.9445,0.0554999999999999
-W2080509419,Insights into Ligand-Elicited Activation of Human Constitutive Androstane Receptor Based on Novel Agonists and Three-Dimensional Quantitative Structure−Activity Relationship,10.1021/jm800731b,2008-11-05,2008,TOAfirst,2008,2010.0,2010.0,2.0,421.0,140.0,0.9993,0.0007
-W2267399451,Distinct pharmacological activities associated with naturally occurring splice variants of the human constitutive androstane receptor,10.1096/fasebj.22.1_supplement.921.10,2008-03-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,421.0,140.0,0.9782,0.0218
-W1987604649,Multiplexing a High-Throughput Liability Assay to Leverage Efficiencies,10.1089/adt.2008.184,2009-06-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,421.0,10.0,0.9955,0.0044999999999999
-W2109157111,Hybrid Scoring and Classification Using Shape-Based Approaches to Predict Human PXR Activators,10.1016/j.bpj.2008.12.2285,2009-02-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,421.0,10.0,0.9995,0.0004999999999999
-W2171398711,Challenges Predicting Ligand-Receptor Interactions of Promiscuous Proteins: The Nuclear Receptor PXR,10.1371/journal.pcbi.1000594,2009-12-11,2009,TOAfirst,2009,2010.0,2010.0,1.0,421.0,10.0,0.9989,0.0010999999999999
-W1983610113,Dietary Flavonoids Activate the Constitutive Androstane Receptor (CAR),10.1021/jf903711q,2010-01-25,2010,Tfirst,2010,2010.0,2010.0,0.0,421.0,140.0,0.9926,0.0073999999999999
-W2042250216,Evaluation of Computational Docking to Identify Pregnane X Receptor Agonists in the ToxCast Database,10.1289/ehp.1001930,2010-10-01,2010,Tfirst,2010,2010.0,2010.0,0.0,421.0,10.0,0.9984,0.0016
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2123826120,A Host-Vector System for an Arthrobacter Species,10.1099/00221287-134-4-903,1988-04-01,1988,TOAfirst,1988,2009.0,2009.0,21.0,418.0,
+W2063520107,"Ligand Recognition by Drug-Activated Nuclear Receptors PXR and CAR: Structural, Site-Directed Mutagenesis and Molecular Modeling Studies",10.2174/138955706777935008,2006-08-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,418.0,418.0
+W2154120770,In Silico Prediction of Pregnane X Receptor Activators by Machine Learning Approache,10.1124/mol.106.027623,2006-09-26,2006,TOAfirst,2006,2009.0,2009.0,3.0,418.0,418.0
+W1967989141,Hybrid Scoring and Classification Approaches to Predict Human Pregnane X Receptor Activators,10.1007/s11095-008-9809-7,2008-12-30,2008,TOAfirst,2008,2009.0,2009.0,1.0,418.0,418.0
+W2021966374,Ligand Specificity of Constitutive Androstane Receptor as Probed by Induced-Fit Docking and Mutagenesis,10.1021/jm800337r,2008-10-31,2008,TOAfirst,2008,2009.0,2009.0,1.0,418.0,738.0
+W2027530941,"231 – Grey matter excess in basal ganglia after early treatment in neuroleptic naïve, newly diagnosed schizophrenia",10.1016/j.schres.2007.12.298,2008-02-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,418.0,418.0
+W2080509419,Insights into Ligand-Elicited Activation of Human Constitutive Androstane Receptor Based on Novel Agonists and Three-Dimensional Quantitative Structure−Activity Relationship,10.1021/jm800731b,2008-11-05,2008,TOAfirst,2008,2009.0,2009.0,1.0,418.0,738.0
+W2267399451,Distinct pharmacological activities associated with naturally occurring splice variants of the human constitutive androstane receptor,10.1096/fasebj.22.1_supplement.921.10,2008-03-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,418.0,738.0
+W1987604649,Multiplexing a High-Throughput Liability Assay to Leverage Efficiencies,10.1089/adt.2008.184,2009-06-01,2009,Tfirst,2009,2009.0,2009.0,0.0,418.0,418.0
+W2109157111,Hybrid Scoring and Classification Using Shape-Based Approaches to Predict Human PXR Activators,10.1016/j.bpj.2008.12.2285,2009-02-01,2009,Tfirst,2009,2009.0,2009.0,0.0,418.0,418.0
+W2171398711,Challenges Predicting Ligand-Receptor Interactions of Promiscuous Proteins: The Nuclear Receptor PXR,10.1371/journal.pcbi.1000594,2009-12-11,2009,Tfirst,2009,2009.0,2009.0,0.0,418.0,418.0

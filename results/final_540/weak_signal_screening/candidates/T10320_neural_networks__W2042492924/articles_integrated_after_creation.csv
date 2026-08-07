@@ -1,179 +1,102 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1483705859,MULTILAYER FEEDFORWARD NEURAL NETWORKS II: OPTIMIZING LEARNING METHODS,10.1016/b978-0-12-546090-3.50012-7,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9997,0.0002999999999999
-W1516411112,Learning in neural networks,10.1007/3-540-52347-2_22,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9998,0.0001999999999999
-W1756157595,"Connectionist Models: Proceedings of the Summer School Held in San Diego, California on 1990",10.21236/ada239606,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9928,0.0071999999999999
-W1982647060,Simulated annealing and boltzmann machines: A stochastic approach to combinatorial optimization and neural computing,10.1016/0166-218x(90)90039-f,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9325,0.0675
-W2000520505,A Boltzmann machine for the organization of intelligent machines,10.1109/21.59972,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9882,0.0118
-W2004492858,A global state driven cooling schema for simulated annealing used with Boltzman machine,10.1109/ijcnn.1990.137902,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9956,0.0043999999999999
-W2005369574,Logistic regression and the Boltzmann machine,10.1109/ijcnn.1990.137845,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9976,0.0023999999999999
-W2030377865,The Boltzmann Perceptron Network: A soft classifier,10.1016/0893-6080(90)90090-8,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9996,0.0003999999999999
-W2049602266,Stochastic vs. Deterministic Neural Networks for Pattern Recognition,10.1088/0031-8949/1990/t33/019,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9998,0.0001999999999999
-W2127144532,Stochastic Dynamics and Learning Rules in Layered Neural Networks,10.1143/ptp.83.693,1990-04-01,1990,Tlate,1990,1989.0,1990.0,0.0,71.0,128.0,0.9999,9.9999999999989e-05
-W1525728416,A multivalued Boltzmann machine,10.1109/ijcnn.1991.170772,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.997,0.003
-W1968450737,Learning by parallel Boltzmann machines,10.1109/18.87009,1991-07-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9992,0.0008
-W1986528342,Optimization in cascaded Boltzmann machines with a temperature gradient: an alternative to simulated annealing,10.1145/106965.106968,1991-05-29,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9963,0.0037
-W1989691430,"Mean Field Theory Neural Networks for Feature Recognition, Content Addressable Memory and Optimization",10.1080/09540099108946571,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9973,0.0027
-W2024580993,ON DERIVING DETERMINISTIC LEARNING RULES FROM STOCHASTIC SYSTEMS,10.1142/s012906579100025x,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9985,0.0014999999999999
-W2120883657,Learning by Asymmetric Parallel Boltzmann Machines,10.1162/neco.1991.3.3.402,1991-09-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9993,0.0007
-W2122840852,Clamping in Boltzmann machines,10.1109/72.80301,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9963,0.0037
-W2133493166,Some experiments on the use of genetic algorithms in a Boltzmann machine,10.1109/ijcnn.1991.170327,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9899,0.0100999999999999
-W2143384840,Parallel Boltzmann machines: A mathematical model,10.1016/0743-7315(91)90110-u,1991-09-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9903,0.0097
-W78255010,A Global Minimum Convergence Acceleration Technique Using a k–out–of–n Network Design Rule,10.1016/b978-0-444-89178-5.50187-1,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9994,0.0006
-W95473978,Implementing Boltzmann Machines,10.1016/b978-0-12-481005-1.50033-8,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9958,0.0041999999999999
-W95629291,Deterministic Boltzmann Learning in Networks with Asymmetric Connectivity,10.1016/b978-1-4832-1448-1.50006-8,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,71.0,128.0,0.9986,0.0013999999999999
-W1486094779,Boltzmann Machines : High-Order Interactions and Synchronous Learning,10.1007/978-1-4612-2920-9_2,1992-01-01,1992,Tlate,1992,1991.0,1992.0,0.0,128.0,128.0,0.9976,0.0023999999999999
-W2036033337,&lt;title&gt;Boltzmann distributions and neural networks: models of unbalanced interpretations of reversible patterns&lt;/title&gt;,10.1117/12.140093,1992-07-01,1992,Tlate,1992,1991.0,1992.0,0.0,128.0,128.0,0.9962,0.0038
-W2080115704,Bounds on the number of hidden units of boltzmann machines,10.1016/s0893-6080(05)80087-5,1992-11-01,1992,Tlate,1992,1991.0,1992.0,0.0,128.0,128.0,0.9584,0.0415999999999999
-W2104983284,Alternating minimization and Boltzmann machine learning,10.1109/72.143375,1992-07-01,1992,Tlate,1992,1991.0,1992.0,0.0,128.0,128.0,0.9995,0.0004999999999999
-W1989042713,&lt;title&gt;Pattern recognition using stochastic neural networks&lt;/title&gt;,10.1117/12.150171,1993-08-20,1993,Tlate,1993,1991.0,1993.0,0.0,128.0,128.0,0.9951,0.0049
-W2002649600,&lt;title&gt;Two new classes of Boltzmann machines&lt;/title&gt;,10.1117/12.152648,1993-08-19,1993,Tlate,1993,1991.0,1993.0,0.0,128.0,128.0,0.9919,0.0080999999999999
-W2042586647,Synchronous Boltzmann machines and curve identification tasks,10.1088/0954-898x_4_4_004,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,128.0,128.0,0.999,0.001
-W2110508258,A METHOD FOR PARALLEL SEARCH UNDER HIGHER-ORDER CONSTRAINTS,10.1142/s0218001493000200,1993-06-01,1993,Tlate,1993,1991.0,1993.0,0.0,128.0,128.0,0.9738,0.0262
-W2110553242,The limitations of deterministic Boltzmann machine learning,10.1088/0954-898x_4_3_007,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,128.0,128.0,0.9949,0.0050999999999999
-W2157891302,Efficient implementation of the Boltzmann machine algorithm,10.1109/72.182711,1993-01-01,1993,Tlate,1993,1991.0,1993.0,0.0,128.0,128.0,0.9947,0.0052999999999999
-W2109019087,Multiple-valued energy function in neural networks with asymmetric connections,10.1103/physreve.49.4616,1994-05-01,1994,Tlate,1994,1991.0,1994.0,0.0,128.0,128.0,0.9987,0.0012999999999999
-W2129302526,"Pattern recognition using neural networks. Technical report, August 1, 1994--September 11, 1994",10.2172/184308,1994-12-31,1994,Tlate,1994,1991.0,1994.0,0.0,128.0,128.0,0.9347,0.0653
-W2167794538,Learning in Boltzmann Trees,10.1162/neco.1994.6.6.1174,1994-11-01,1994,Tlate,1994,1991.0,1994.0,0.0,128.0,128.0,0.9973,0.0027
-W254850126,Using Boltzmann Machines for probability estimation: A general framework for neural network learning,10.1016/b978-0-444-81892-8.50031-6,1994-01-01,1994,Tlate,1994,1991.0,1994.0,0.0,128.0,128.0,0.9999,9.9999999999989e-05
-W1497857095,High Order Boltzmann Machines with continuous units: Some experimental results,10.1007/3-540-59497-3_168,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9987,0.0012999999999999
-W1976237789,Deterministic learning rules for boltzmann machines,10.1016/0893-6080(94)00112-y,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9995,0.0004999999999999
-W2015555882,&lt;title&gt;Boltzmann machines for image block coding&lt;/title&gt;,10.1117/12.205245,1995-03-28,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9685,0.0314999999999999
-W2021581547,A study on the characteristics in a symmetry Boltzmann machine composed of two Boltzmann machines,10.1016/0895-7177(95)00204-f,1995-11-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9915,0.0084999999999999
-W2029059418,Information theory and local learning rules in a self-organizing network of Ising spins,10.1103/physreve.52.2860,1995-09-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9998,0.0001999999999999
-W2047464147,Continuous Boltzmann machine with rotor neurons,10.1016/0893-6080(94)00074-v,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9999,9.9999999999989e-05
-W2059932101,Unsupervised learning for Boltzman Machines,10.1088/0954-898x_6_3_009,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9955,0.0044999999999999
-W2060257243,Lending direction to neural networks,10.1016/0893-6080(94)00094-3,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9988,0.0011999999999999
-W2077226704,Learning Process of a Stochastic Feed-Forward Neural Network,10.1143/jpsj.64.757,1995-03-15,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9999,9.9999999999989e-05
-W2126235503,Beyond the binary Boltzmann machine,10.1109/72.410364,1995-01-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9996,0.0003999999999999
-W2156827191,The high-order Boltzmann machine: learned distribution and topology,10.1109/72.377984,1995-05-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9985,0.0014999999999999
-W2163328874,A multi-valued Boltzmann machine,10.1109/21.370198,1995-04-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9986,0.0013999999999999
-W4246907647,Unsupervised learning for Boltzman Machines,10.1088/0954-898x/6/3/009,1995-08-01,1995,Tlate,1995,1991.0,1995.0,0.0,128.0,128.0,0.9993,0.0007
-W1885831826,Learning structure with Many-Take-All networks,10.1007/3-540-61510-5_20,1996-01-01,1996,Tlate,1996,1991.0,1996.0,0.0,128.0,128.0,0.9968,0.0031999999999999
-W2017308473,Learning Algorithms of Multilayer Neural Networks.,10.4036/iis.1996.145,1996-01-01,1996,Tlate,1996,1991.0,1996.0,0.0,128.0,128.0,0.9982,0.0018
-W2042735494,Convergence Properties of High-order Boltzmann Machines,10.1016/s0893-6080(96)00026-3,1996-12-01,1996,Tlate,1996,1991.0,1996.0,0.0,128.0,128.0,0.9919,0.0080999999999999
-W2066612702,Mean Field Approach to Bayes Learning in Feed-Forward Neural Networks,10.1103/physrevlett.76.1964,1996-03-11,1996,Tlate,1996,1991.0,1996.0,0.0,128.0,128.0,0.9976,0.0023999999999999
-W1496723472,Learning a Markov process with a synchronous Boltzmann machine,10.1007/bfb0032506,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9964,0.0036
-W1520877269,Accelerated learning in Boltzmann Machines using mean field theory,10.1007/bfb0020171,1997-01-01,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9998,0.0001999999999999
-W1966221033,Mean-Field Theory for Batched TD(λ),10.1162/neco.1997.9.7.1403,1997-10-01,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9981,0.0019
-W1971827639,&lt;title&gt;Character and image recognition and image retrieval using the Boltzmann machine&lt;/title&gt;,10.1117/12.271533,1997-04-04,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9933,0.0067
-W1977744564,&lt;title&gt;High-order polytomous Boltzmann machine and forecasting time series I&lt;/title&gt;,10.1117/12.271502,1997-04-04,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9883,0.0117
-W2098719125,Symmetry Breaking and Training from Incomplete Data with Radial Basis Boltzmann Machines,10.1142/s0129065797000318,1997-06-01,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.998,0.002
-W2142146041,Mean field approach to learning in Boltzmann Machines,10.1016/s0167-8655(97)00096-2,1997-11-01,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9982,0.0018
-W2560572760,ANALYSIS OF THE SIMULATED ANNEALING METHOD IN CLASSIC BOLTZMANN MACHINES,10.17770/etr1997vol1.1857,1997-06-27,1997,Tlate,1997,1991.0,1997.0,0.0,128.0,128.0,0.9905,0.0094999999999999
-W2071989482,Mean-field theory of Boltzmann machine learning,10.1103/physreve.58.2302,1998-08-01,1998,Tlate,1998,1991.0,1998.0,0.0,128.0,128.0,0.9972,0.0028
-W2109091716,Efficient Learning in Boltzmann Machines Using Linear Response Theory,10.1162/089976698300017386,1998-07-01,1998,Tlate,1998,1991.0,1998.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W2571676086,Learning Higher Order Boltzmann Machines using Linear Response,10.1007/978-1-4471-1599-1_76,1998-01-01,1998,Tlate,1998,1991.0,1998.0,0.0,128.0,128.0,0.9989,0.0010999999999999
-W1988582864,Theoretical study of mean-field Boltzmann machine learning by information geometry,10.1002/(sici)1520-6440(199908)82:83.0.co;2-z,1999-08-01,1999,Tlate,1999,1991.0,1999.0,0.0,128.0,128.0,0.9982,0.0018
-W2002179180,A framework for a discrete valued Helmholtz machine,10.1049/cp:19991083,1999-01-01,1999,Tlate,1999,1991.0,1999.0,0.0,128.0,128.0,0.9956,0.0043999999999999
-W2066141075,Validity of TAP equations in neural networks,10.1049/cp:19991146,1999-01-01,1999,Tlate,1999,1991.0,1999.0,0.0,128.0,128.0,0.99,0.01
-W2105435664,Stimulus segmentation in a stochastic neural network with exogenous signals,10.1049/cp:19991198,1999-01-01,1999,Tlate,1999,1991.0,1999.0,0.0,128.0,128.0,0.9982,0.0018
-W2139815717,Global Boltzmann perceptron network for online learning of conditional distributions,10.1109/72.788649,1999-01-01,1999,Tlate,1999,1991.0,1999.0,0.0,128.0,128.0,0.9989,0.0010999999999999
-W4233063369,Theoretical study of mean‐field Boltzmann machine learning by information geometry,10.1002/(sici)1520-6440(199908)82:83.3.co;2-q,1999-08-01,1999,Tlate,1999,1991.0,1999.0,0.0,128.0,128.0,0.9889,0.0110999999999999
-W1974274543,INSTABILITIES AND OSCILLATION IN THE DETERMINISTIC BOLTZMANN MACHINE,10.1142/s0129065700000284,2000-08-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W1986596030,Errors in a nonlinear graphic-semantic mapping task resulting from lesions in Boltzmann machine: Is it relevant to dyslexia?,10.1017/s135561770065511x,2000-07-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9187,0.0813
-W1990314284,Information Geometry of Mean-Field Approximation,10.1162/089976600300015213,2000-08-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9929,0.0070999999999999
-W2005167785,Neural learning for distributions on categorical data,10.1016/s0925-2312(00)00291-5,2000-09-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9999,9.9999999999989e-05
-W2029295869,Learning in higher order Boltzmann machines using linear response,10.1016/s0893-6080(00)00011-3,2000-04-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W2098454133,Characteristics of small scale nonmonotonic neuron networks having large potentiality for learning,10.1109/ijcnn.2000.860768,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9992,0.0008
-W2139255482,A neural network unification,10.1111/1467-9574.00140,2000-07-01,2000,Tlate,2000,1991.0,2000.0,0.0,128.0,128.0,0.9701,0.0299
-W1552557829,Analyzing Boltzmann Machine Parameters for Fast Convergence,10.1007/3-540-45723-2_17,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,128.0,128.0,0.945,0.055
-W1570232859,On the Relationship between Learning Capability and the Boltzmann-Formula,10.1007/3-540-45517-5_26,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,128.0,128.0,0.997,0.003
-W2162995719,A Tighter Bound for Graphical Models,10.1162/089976601750399344,2001-09-01,2001,Tlate,2001,1991.0,2001.0,0.0,128.0,128.0,0.9985,0.0014999999999999
-W2166752978,Probabilistic data modelling with adaptive TAP mean-field theory,10.1016/s0378-4371(01)00447-2,2001-12-01,2001,Tlate,2001,1991.0,2001.0,0.0,128.0,128.0,0.9991,0.0009
-W2496523396,13. Boltzmann Machines and Combinatorial Optimization,10.1137/1.9780898718539.ch13,2001-01-01,2001,Tlate,2001,1991.0,2001.0,0.0,128.0,128.0,0.9289,0.0711
-W1485957958,Using an effective Boltzmann machine to learn context dependencies of a sequence,10.1109/icnn.1995.488184,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.9996,0.0003999999999999
-W1593863122,Stochastic and deterministic neural networks with a continuous state space and a connectivity greater than two,10.1109/icnn.1994.374304,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.999,0.001
-W1603152151,A New Learning Algorithm for Mean Field Boltzmann Machines,10.1007/3-540-46084-5_57,2002-01-01,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.9959,0.0040999999999999
-W1759170342,A multiple population Boltzmann machine,10.1109/icec.1994.349923,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.9864,0.0135999999999999
-W2104771561,Learning algorithms for extended models of Boltzmann machines,10.1109/icpr.1994.577053,2002-12-17,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.9969,0.0030999999999999
-W2108438604,Pattern recognition using Boltzmann machine,10.1109/secon.1995.513051,2002-11-19,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.9991,0.0009
-W2128418474,The effect of the temperature parameter on convergence in the Boltzmann machines,10.1109/eeis.1996.566929,2002-12-24,2002,Tlate,2002,1991.0,2002.0,0.0,128.0,128.0,0.9998,0.0001999999999999
-W1498108429,Complex Boltzmann networks and one stage learning,10.1109/ijcnn.1992.227221,2003-01-02,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9944,0.0056
-W1574055871,A study on DBM network with non-monotonic neurons,10.1109/ijcnn.1999.833432,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9991,0.0009
-W1593889871,Analytic formulation of intelligent machines as neural nets,10.1109/isic.1988.65399,2003-01-06,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9922,0.0078
-W1726878083,Acceleration for both Boltzmann machine learning and mean field theory learning,10.1109/ijcnn.1992.287107,2003-01-02,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9988,0.0011999999999999
-W1816783926,Learning algorithms for Boltzmann machines,10.1109/cdc.1988.194417,2003-01-06,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9959,0.0040999999999999
-W1907896924,The Boltzmann machine,10.1109/ijcnn.1999.830883,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9546,0.0453999999999999
-W1922575586,Exploration of mean-field approximation for feedforward networks,10.1109/ijcnn.1999.831548,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9957,0.0042999999999999
-W2110010738,Covariance phasor neural network,10.1109/ijcnn.2002.1007613,2003-06-25,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9998,0.0001999999999999
-W2116666064,Why a window-based learning algorithm using an Effective Boltzmann machine is superior to the original BM learning algorithm,10.1109/iconip.1999.844656,2003-01-22,2003,Tlate,2003,1991.0,2003.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W1507201330,Covariance phasor neural network as a mean field model,10.1109/iconip.2002.1202790,2004-04-23,2004,Tlate,2004,1991.0,2004.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W1848466864,Linear quadratic dynamic optimal control with boltzmann machines,10.1109/wcica.2004.1340595,2004-11-08,2004,Tlate,2004,1991.0,2004.0,0.0,128.0,128.0,0.9994,0.0006
-W2127566452,Boltzmann algorithms to partition and map software for computational grids,10.1109/ipdps.2004.1303356,2004-06-10,2004,Tlate,2004,1991.0,2004.0,0.0,128.0,128.0,0.9932,0.0068
-W1500261653,Speech processing with a Boltzmann machine,10.1109/icassp.1986.1169204,2005-03-24,2005,Tlate,2005,1991.0,2005.0,0.0,128.0,128.0,0.9954,0.0046
-W2140931260,A stochastic network with rotor neurons,10.1109/ijcnn.1993.716805,2005-08-24,2005,Tlate,2005,1991.0,2005.0,0.0,128.0,128.0,0.9999,9.9999999999989e-05
-W2073522073,Consistency of Pseudolikelihood Estimation of Fully Visible Boltzmann Machines,10.1162/neco.2006.18.10.2283,2006-10-01,2006,Tlate,2006,1991.0,2006.0,0.0,128.0,128.0,0.9915,0.0084999999999999
-W2127666754,Global Reinforcement Learning in Neural Networks with Stochastic Synapses,10.1109/ijcnn.2006.246658,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W4236553244,Global Reinforcement Learning in Neural Networks with Stochastic Synapses,10.1109/ijcnn.2006.1716069,2006-10-30,2006,Tlate,2006,1991.0,2006.0,0.0,128.0,128.0,0.9757,0.0242999999999999
-W1522356616,Hopfield Neural Network and Boltzmann Machine Applied to Hardware Resource Distribution on Chips,10.1007/978-3-540-73053-8_39,2007-06-29,2007,Tlate,2007,1991.0,2007.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W2132244213,Global Reinforcement Learning in Neural Networks,10.1109/tnn.2006.888376,2007-03-01,2007,Tlate,2007,1991.0,2007.0,0.0,128.0,128.0,0.9964,0.0036
-W2150695717,Boltzmann Machines with Bounded Continuous Random Variables,10.4036/iis.2007.25,2007-01-01,2007,Tlate,2007,1991.0,2007.0,0.0,128.0,128.0,0.9925,0.0074999999999999
-W2154836814,Unsupervised High Order Boltzmann Machine and Its Application on Medicine,10.1109/icnc.2007.793,2007-01-01,2007,Tlate,2007,1991.0,2007.0,0.0,128.0,128.0,0.9891,0.0109
-W2028660548,Boltzmann Machines with Identified States,10.1093/ietfec/e91-a.3.887,2008-03-01,2008,Tlate,2008,1991.0,2008.0,0.0,128.0,128.0,0.9938,0.0061999999999999
-W2105861230,Optimal Control with Boltzmann Machines,10.1109/icnc.2008.692,2008-01-01,2008,Tlate,2008,1991.0,2008.0,0.0,128.0,128.0,0.997,0.003
-W2124549588,Boltzmann Machines Reduction by High-Order Decimation,10.1109/tnn.2008.2003249,2008-10-01,2008,Tlate,2008,1991.0,2008.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W2148355455,Structural learning approach to replacing unreliable units in a power system,10.1109/cmd.2008.4580352,2008-01-01,2008,Tlate,2008,1991.0,2008.0,0.0,128.0,128.0,0.984,0.016
-W2166076191,Global Optimization Using Meta-Controlled Boltzmann Machine,10.1109/icgec.2010.18,2010-12-01,2010,Tlate,2010,1991.0,2010.0,0.0,128.0,128.0,0.9991,0.0009
-W1977436723,Adaptive Cluster Expansion for Inferring Boltzmann Machines with Noisy Data,10.1103/physrevlett.106.090601,2011-03-02,2011,Tlate,2011,1991.0,2011.0,0.0,128.0,128.0,0.9939,0.0060999999999999
-W2027576313,Structural learning of the Boltzmann machine and its application to life cycle management,10.1016/j.neucom.2011.02.018,2011-06-01,2011,Tlate,2011,1991.0,2011.0,0.0,128.0,128.0,0.9982,0.0018
-W2115033894,Structural Learning Model of the Neural Network and Its Application to LEDs Signal Retrofit,10.1007/978-3-642-11739-8_3,2011-01-01,2011,Tlate,2011,1991.0,2011.0,0.0,128.0,128.0,0.9992,0.0008
-W2146321916,Combined local search strategy for learning in networks of binary synapses,10.1209/0295-5075/96/58003,2011-11-16,2011,Tlate,2011,1991.0,2011.0,0.0,128.0,128.0,0.9893,0.0107
-W1559609010,Pseudo Temperature of Observed Data,10.4036/iis.2012.185,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,128.0,128.0,0.953,0.047
-W2031645217,An efficient annealing in Boltzmann machine in Hopfield neural network,10.1063/1.4757506,2012-01-01,2012,Tlate,2012,1991.0,2012.0,0.0,128.0,128.0,0.9955,0.0044999999999999
-W2125150881,On the equivalence of Hopfield networks and Boltzmann Machines,10.1016/j.neunet.2012.06.003,2012-10-01,2012,Tlate,2012,1991.0,2012.0,0.0,128.0,128.0,0.9974,0.0026
-W2060719094,Origin of the computational hardness for learning with binary synapses,10.1103/physreve.90.052813,2014-11-17,2014,Tlate,2014,1991.0,2014.0,0.0,128.0,128.0,0.9993,0.0007
-W2087325212,"Multilayer perceptrons, Hopfield’s associative memories, and restricted Boltzmann machines",10.1186/1471-2202-15-s1-p223,2014-07-01,2014,Tlate,2014,1991.0,2014.0,0.0,128.0,128.0,0.9993,0.0007
-W2962708008,Effective Mean-Field Inference Method for Nonnegative Boltzmann Machines,10.1109/icpr.2014.619,2014-08-01,2014,Tlate,2014,1991.0,2014.0,0.0,128.0,128.0,0.9883,0.0117
-W3185416665,An Overview of Hopfield Network and Boltzmann Machine,10.26706/ijceae.1.1.20141205,2014-12-30,2014,Tlate,2014,1991.0,2014.0,0.0,128.0,128.0,0.9622,0.0377999999999999
-W4210280497,Boltzmann Learning☆,10.1016/b978-0-12-409548-9.09375-1,2014-01-01,2014,Tlate,2014,1991.0,2014.0,0.0,128.0,128.0,0.9992,0.0008
-W2221386746,Integration of Boltzmann machine and reverse analysis method,10.1063/1.4932432,2015-01-01,2015,Tlate,2015,1991.0,2015.0,0.0,128.0,128.0,0.9872,0.0128
-W2239461856,Mean Field Theory in Doing Logic Programming Using Hopfield Network,10.5539/mas.v10n1p154,2015-12-20,2015,Tlate,2015,1991.0,2015.0,0.0,128.0,128.0,0.998,0.002
-W2244231658,Structural Learning of Boltzmann Machine: An Application,10.4028/www.scientific.net/amm.793.657,2015-09-01,2015,Tlate,2015,1991.0,2015.0,0.0,128.0,128.0,0.9868,0.0131999999999999
-W4235832056,Structural Learning of Boltzmann Machine and its Application,10.4028/www.scientific.net/amm.785.63,2015-08-01,2015,Tlate,2015,1991.0,2015.0,0.0,128.0,128.0,0.9962,0.0038
-W2315961990,Information geometry of rotor Boltzmann machines,10.1587/nolta.7.266,2016-01-01,2016,Tlate,2016,1991.0,2016.0,0.0,128.0,128.0,0.9999,9.9999999999989e-05
-W2402196265,Temperature based Restricted Boltzmann Machines,10.1038/srep19133,2016-01-13,2016,Tlate,2016,1991.0,2016.0,0.0,128.0,128.0,0.9928,0.0071999999999999
-W2418689459,Learning thermodynamics with Boltzmann machines,10.1103/physrevb.94.165134,2016-10-17,2016,Tlate,2016,1991.0,2016.0,0.0,128.0,128.0,0.996,0.004
-W2607768644,On the magnitude of parameters of RBMs being universal approximators,10.1109/icpr.2016.7900007,2016-12-01,2016,Tlate,2016,1991.0,2016.0,0.0,128.0,128.0,0.9977,0.0022999999999999
-W3099245689,Boltzmann-Machine Learning of Prior Distributions of Binarized Natural Images,10.7566/jpsj.85.114803,2016-11-15,2016,Tlate,2016,1991.0,2016.0,0.0,128.0,128.0,0.9929,0.0070999999999999
-W2490183153,Mean-field message-passing equations in the Hopfield model and its generalizations,10.1103/physreve.95.022117,2017-02-14,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.9956,0.0043999999999999
-W2567167069,Phase transitions in restricted Boltzmann machines with generic priors,10.1103/physreve.96.042156,2017-10-27,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.9966,0.0033999999999999
-W2625964562,An Improved Boltzmann Machine for Strategic Investment Planning in Power System Environment,10.11591/ijeecs.v6.i2.pp259-267,2017-05-01,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.9889,0.0110999999999999
-W2769068614,Spectral dynamics of learning in restricted Boltzmann machines,10.1209/0295-5075/119/60001,2017-09-01,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.9988,0.0011999999999999
-W2962705117,Temporal-Related Convolutional-Restricted-Boltzmann-Machine Capable of Learning Relational Order via Reinforcement Learning Procedure,10.18178/ijmlc.2017.7.1.610,2017-02-01,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.997,0.003
-W3104798141,Statistical mechanics of unsupervised feature learning in a restricted Boltzmann machine with binary synapses,10.1088/1742-5468/aa6ddc,2017-05-12,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.9954,0.0046
-W3105021091,Comparing Information-Theoretic Measures of Complexity in Boltzmann Machines,10.3390/e19070310,2017-07-03,2017,Tlate,2017,1991.0,2017.0,0.0,128.0,128.0,0.998,0.002
-W2900361049,Consideration on crystalizing simulated annealing for boltzmann machine,10.1145/3281375.3281401,2018-09-25,2018,Tlate,2018,1991.0,2018.0,0.0,128.0,128.0,0.9795,0.0204999999999999
-W2903792389,"Square Neurons, Power Neurons, and Their Learning Algorithms",10.4236/ajcm.2018.84024,2018-01-01,2018,Tlate,2018,1991.0,2018.0,0.0,128.0,128.0,0.9549,0.0451
-W2910453298,Linear Neurons and Their Learning Algorithms,10.15640/jcsit.v6n2a1,2018-01-01,2018,Tlate,2018,1991.0,2018.0,0.0,128.0,128.0,0.9758,0.0242
-W2912743347,BoltzMM: an R package for maximum pseudolikelihood estimation of fully-visible Boltzmann machines,10.21105/joss.01193,2019-02-15,2019,Tlate,2019,1991.0,2019.0,0.0,128.0,128.0,0.9727,0.0272999999999999
-W2945646263,Crystalizing Effect of Simulated Annealing on Boltzmann Machine,10.20965/jaciii.2019.p0474,2019-05-20,2019,Tlate,2019,1991.0,2019.0,0.0,128.0,128.0,0.994,0.006
-W3102055153,"Free energies of Boltzmann machines: self-averaging, annealed and replica symmetric approximations in the thermodynamic limit",10.1088/1742-5468/ab02ef,2019-03-05,2019,Tlate,2019,1991.0,2019.0,0.0,128.0,128.0,0.985,0.015
-W2779962782,Riemann-Theta Boltzmann machine,10.1016/j.neucom.2020.01.011,2020-05-01,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.9957,0.0042999999999999
-W3000556538,Learning the Ising model with generative neural networks,10.1103/physrevresearch.2.023266,2020-06-02,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.9918,0.0081999999999999
-W3067424705,Variational mean-field theory for training restricted Boltzmann machines with binary synapses,10.1103/physreve.102.030301,2020-09-01,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.9981,0.0019
-W3095006753,A dynamical mean-field theory for learning in restricted Boltzmann machines,10.1088/1742-5468/abb8c9,2020-10-01,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.9978,0.0021999999999999
-W3099499532,Mean-field inference methods for neural networks,10.1088/1751-8121/ab7f65,2020-05-13,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.9993,0.0007
-W3116923736,Boltzmann Machines as Generalized Hopfield Networks: A Review of Recent Results and Outlooks,10.3390/e23010034,2020-12-29,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.9984,0.0016
-W4244630301,Stochastic Networks,10.1007/978-3-030-36721-3_20,2020-01-01,2020,Tlate,2020,1991.0,2020.0,0.0,128.0,128.0,0.987,0.013
-W3041292591,A review on generative Boltzmann networks applied to dynamic systems,10.1016/j.ymssp.2020.107072,2021-01-01,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9939,0.0060999999999999
-W3102766317,Dynamical mean-field theory for stochastic gradient descent in Gaussian mixture classification*,10.1088/1742-5468/ac3a80,2021-12-01,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9991,0.0009
-W3130232313,Efficient training of energy-based models via spin-glass control,10.1088/2632-2153/abe807,2021-04-15,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9948,0.0051999999999999
-W3156867879,Restricted Boltzmann machine: Recent advances and mean-field theory*,10.1088/1674-1056/abd160,2021-04-01,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9965,0.0034999999999999
-W3173484311,On the effective initialisation for restricted Boltzmann machines via duality with Hopfield model,10.1016/j.neunet.2021.06.017,2021-11-01,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9913,0.0087
-W3204609915,Inverse problems for structured datasets using parallel TAP equations and restricted Boltzmann machines,10.1038/s41598-021-99353-2,2021-10-07,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9971,0.0029
-W3209333113,Learning and Retrieval Operational Modes for Three-Layer Restricted Boltzmann Machines,10.1007/s10955-021-02841-y,2021-10-23,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9971,0.0029
-W4205863035,Stochastic Backpropagation through Fourier Transforms,10.23919/eusipco54536.2021.9616294,2021-08-23,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9989,0.0010999999999999
-W4285328594,An Approach on an Autonomous Grading System using Adaptive Booster Gradient Technique,10.1109/iccmst54943.2021.00035,2021-12-01,2021,Tlate,2021,1991.0,2021.0,0.0,128.0,128.0,0.9658,0.0342
-W4210620801,The emergence of a concept in shallow neural networks,10.1016/j.neunet.2022.01.017,2022-04-01,2022,Tlate,2022,1991.0,2022.0,0.0,128.0,128.0,0.9968,0.0031999999999999
-W4229439871,Full-Span Log-Linear Model and Fast Learning Algorithm,10.1162/neco_a_01496,2022-05-19,2022,Tlate,2022,1991.0,2022.0,0.0,128.0,128.0,0.9988,0.0011999999999999
-W2759892999,Fuzzy Restricted Boltzmann Machines,10.1007/978-3-319-67137-6_43,2017-09-30,2017,TODlate,2017,1991.0,2023.0,6.0,128.0,128.0,0.9993,0.0007
-W4309866921,Supervised Hebbian learning,10.1209/0295-5075/aca55f,2023-01-01,2023,Tlate,2023,1991.0,2023.0,0.0,128.0,128.0,0.9992,0.0008
-W4383957700,Attention in a Family of Boltzmann Machines Emerging From Modern Hopfield Networks,10.1162/neco_a_01597,2023-07-12,2023,Tlate,2023,1991.0,2023.0,0.0,128.0,128.0,0.9992,0.0008
-W4385438032,Hopfield model with planted patterns: A teacher-student self-supervised learning model,10.1016/j.amc.2023.128253,2023-12-01,2023,Tlate,2023,1991.0,2023.0,0.0,128.0,128.0,0.9997,0.0002999999999999
-W4386542021,From Optimal Control to Mean Field Optimal Transport via Stochastic Neural Networks,10.3390/sym15091724,2023-09-08,2023,Tlate,2023,1991.0,2023.0,0.0,128.0,128.0,0.9966,0.0033999999999999
-W4387639503,The autoregressive neural network architecture of the Boltzmann distribution of pairwise interacting spins systems,10.1038/s42005-023-01416-5,2023-10-14,2023,Tlate,2023,1991.0,2023.0,0.0,128.0,128.0,0.9985,0.0014999999999999
-W3026488073,Solving statistical mechanics on sparse graphs with feedback-set variational autoregressive networks,10.1103/physreve.103.012103,2021-01-05,2021,TODlate,2021,1991.0,2024.0,3.0,128.0,128.0,0.9932,0.0068
-W4283272532,Outperforming RBM Feature-Extraction Capabilities by “Dreaming” Mechanism,10.1109/tnnls.2022.3182882,2024-01-01,2024,Tlate,2024,1991.0,2024.0,0.0,128.0,128.0,0.9987,0.0012999999999999
-W4393356445,Physics-Informed Graph Neural Operator for Mean Field Games on Graph: A Scalable Learning Approach,10.3390/g15020012,2024-03-30,2024,Tlate,2024,1991.0,2024.0,0.0,128.0,128.0,0.99,0.01
-W4398765386,Probabilistic Graph Networks for Learning Physics Simulations,10.1016/j.jcp.2024.113137,2024-09-01,2024,Tlate,2024,1991.0,2024.0,0.0,128.0,128.0,0.9738,0.0262
-W4399843533,Unlearning regularization for Boltzmann Machines,10.1088/2632-2153/ad5a5f,2024-06-20,2024,Tlate,2024,1991.0,2024.0,0.0,128.0,128.0,0.9736,0.0263999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1483705859,MULTILAYER FEEDFORWARD NEURAL NETWORKS II: OPTIMIZING LEARNING METHODS,10.1016/b978-0-12-546090-3.50012-7,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,74.0,1443.0
+W1516411112,Learning in neural networks,10.1007/3-540-52347-2_22,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,74.0,1443.0
+W2000520505,A Boltzmann machine for the organization of intelligent machines,10.1109/21.59972,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,74.0,1443.0
+W2005369574,Logistic regression and the Boltzmann machine,10.1109/ijcnn.1990.137845,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,74.0,1443.0
+W2030377865,The Boltzmann Perceptron Network: A soft classifier,10.1016/0893-6080(90)90090-8,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,74.0,1443.0
+W2049602266,Stochastic vs. Deterministic Neural Networks for Pattern Recognition,10.1088/0031-8949/1990/t33/019,1990-01-01,1990,Tlate,1990,1989.0,1990.0,0.0,74.0,1443.0
+W1968450737,Learning by parallel Boltzmann machines,10.1109/18.87009,1991-07-01,1991,Tlate,1991,1989.0,1991.0,0.0,74.0,1443.0
+W2024580993,ON DERIVING DETERMINISTIC LEARNING RULES FROM STOCHASTIC SYSTEMS,10.1142/s012906579100025x,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,74.0,1443.0
+W2120883657,Learning by Asymmetric Parallel Boltzmann Machines,10.1162/neco.1991.3.3.402,1991-09-01,1991,Tlate,1991,1989.0,1991.0,0.0,74.0,1443.0
+W2122840852,Clamping in Boltzmann machines,10.1109/72.80301,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,74.0,1443.0
+W2143384840,Parallel Boltzmann machines: A mathematical model,10.1016/0743-7315(91)90110-u,1991-09-01,1991,Tlate,1991,1989.0,1991.0,0.0,74.0,1443.0
+W95629291,Deterministic Boltzmann Learning in Networks with Asymmetric Connectivity,10.1016/b978-1-4832-1448-1.50006-8,1991-01-01,1991,Tlate,1991,1989.0,1991.0,0.0,74.0,1443.0
+W1486094779,Boltzmann Machines : High-Order Interactions and Synchronous Learning,10.1007/978-1-4612-2920-9_2,1992-01-01,1992,Tlate,1992,1989.0,1992.0,0.0,74.0,1443.0
+W2002649600,&lt;title&gt;Two new classes of Boltzmann machines&lt;/title&gt;,10.1117/12.152648,1993-08-19,1993,Tlate,1993,1989.0,1993.0,0.0,74.0,1443.0
+W2042586647,Synchronous Boltzmann machines and curve identification tasks,10.1088/0954-898x_4_4_004,1993-01-01,1993,Tlate,1993,1989.0,1993.0,0.0,74.0,1443.0
+W2110553242,The limitations of deterministic Boltzmann machine learning,10.1088/0954-898x_4_3_007,1993-01-01,1993,Tlate,1993,1989.0,1993.0,0.0,74.0,1443.0
+W2167794538,Learning in Boltzmann Trees,10.1162/neco.1994.6.6.1174,1994-11-01,1994,Tlate,1994,1989.0,1994.0,0.0,74.0,1443.0
+W254850126,Using Boltzmann Machines for probability estimation: A general framework for neural network learning,10.1016/b978-0-444-81892-8.50031-6,1994-01-01,1994,Tlate,1994,1989.0,1994.0,0.0,74.0,1443.0
+W1497857095,High Order Boltzmann Machines with continuous units: Some experimental results,10.1007/3-540-59497-3_168,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W1976237789,Deterministic learning rules for boltzmann machines,10.1016/0893-6080(94)00112-y,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2015555882,&lt;title&gt;Boltzmann machines for image block coding&lt;/title&gt;,10.1117/12.205245,1995-03-28,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2021581547,A study on the characteristics in a symmetry Boltzmann machine composed of two Boltzmann machines,10.1016/0895-7177(95)00204-f,1995-11-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2047464147,Continuous Boltzmann machine with rotor neurons,10.1016/0893-6080(94)00074-v,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2059932101,Unsupervised learning for Boltzman Machines,10.1088/0954-898x_6_3_009,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2060257243,Lending direction to neural networks,10.1016/0893-6080(94)00094-3,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2126235503,Beyond the binary Boltzmann machine,10.1109/72.410364,1995-01-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W2156827191,The high-order Boltzmann machine: learned distribution and topology,10.1109/72.377984,1995-05-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W4246907647,Unsupervised learning for Boltzman Machines,10.1088/0954-898x/6/3/009,1995-08-01,1995,Tlate,1995,1989.0,1995.0,0.0,74.0,1443.0
+W1885831826,Learning structure with Many-Take-All networks,10.1007/3-540-61510-5_20,1996-01-01,1996,Tlate,1996,1989.0,1996.0,0.0,74.0,1443.0
+W2042735494,Convergence Properties of High-order Boltzmann Machines,10.1016/s0893-6080(96)00026-3,1996-12-01,1996,Tlate,1996,1989.0,1996.0,0.0,74.0,1443.0
+W1496723472,Learning a Markov process with a synchronous Boltzmann machine,10.1007/bfb0032506,1997-01-01,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W1520877269,Accelerated learning in Boltzmann Machines using mean field theory,10.1007/bfb0020171,1997-01-01,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W1971827639,&lt;title&gt;Character and image recognition and image retrieval using the Boltzmann machine&lt;/title&gt;,10.1117/12.271533,1997-04-04,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W1977744564,&lt;title&gt;High-order polytomous Boltzmann machine and forecasting time series I&lt;/title&gt;,10.1117/12.271502,1997-04-04,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W1982774304,Multilayer Extension of Two-Dimensional Solvable Statistical Models to Three Dimensions,10.1142/s021797929700023x,1997-01-20,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W2098719125,Symmetry Breaking and Training from Incomplete Data with Radial Basis Boltzmann Machines,10.1142/s0129065797000318,1997-06-01,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W2142146041,Mean field approach to learning in Boltzmann Machines,10.1016/s0167-8655(97)00096-2,1997-11-01,1997,Tlate,1997,1995.0,1997.0,0.0,249.0,1443.0
+W2071989482,Mean-field theory of Boltzmann machine learning,10.1103/physreve.58.2302,1998-08-01,1998,Tlate,1998,1995.0,1998.0,0.0,249.0,1443.0
+W2109091716,Efficient Learning in Boltzmann Machines Using Linear Response Theory,10.1162/089976698300017386,1998-07-01,1998,Tlate,1998,1995.0,1998.0,0.0,249.0,1443.0
+W2571676086,Learning Higher Order Boltzmann Machines using Linear Response,10.1007/978-1-4471-1599-1_76,1998-01-01,1998,Tlate,1998,1995.0,1998.0,0.0,249.0,1443.0
+W1988582864,Theoretical study of mean-field Boltzmann machine learning by information geometry,10.1002/(sici)1520-6440(199908)82:83.0.co;2-z,1999-08-01,1999,Tlate,1999,1995.0,1999.0,0.0,249.0,1443.0
+W2066141075,Validity of TAP equations in neural networks,10.1049/cp:19991146,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,249.0,1443.0
+W2105435664,Stimulus segmentation in a stochastic neural network with exogenous signals,10.1049/cp:19991198,1999-01-01,1999,Tlate,1999,1995.0,1999.0,0.0,249.0,1443.0
+W4233063369,Theoretical study of mean‐field Boltzmann machine learning by information geometry,10.1002/(sici)1520-6440(199908)82:83.3.co;2-q,1999-08-01,1999,Tlate,1999,1995.0,1999.0,0.0,249.0,1443.0
+W1974274543,INSTABILITIES AND OSCILLATION IN THE DETERMINISTIC BOLTZMANN MACHINE,10.1142/s0129065700000284,2000-08-01,2000,Tlate,2000,1995.0,2000.0,0.0,249.0,1443.0
+W1986596030,Errors in a nonlinear graphic-semantic mapping task resulting from lesions in Boltzmann machine: Is it relevant to dyslexia?,10.1017/s135561770065511x,2000-07-01,2000,Tlate,2000,1995.0,2000.0,0.0,249.0,1443.0
+W1990314284,Information Geometry of Mean-Field Approximation,10.1162/089976600300015213,2000-08-01,2000,Tlate,2000,1995.0,2000.0,0.0,249.0,1443.0
+W2029295869,Learning in higher order Boltzmann machines using linear response,10.1016/s0893-6080(00)00011-3,2000-04-01,2000,Tlate,2000,1995.0,2000.0,0.0,249.0,1443.0
+W2098454133,Characteristics of small scale nonmonotonic neuron networks having large potentiality for learning,10.1109/ijcnn.2000.860768,2000-01-01,2000,Tlate,2000,1995.0,2000.0,0.0,249.0,1443.0
+W1547224907,Learning and Relearning in Boltzmann Machines,10.7551/mitpress/3349.003.0005,2001-10-12,2001,Tlate,2001,1995.0,2001.0,0.0,249.0,1443.0
+W1552557829,Analyzing Boltzmann Machine Parameters for Fast Convergence,10.1007/3-540-45723-2_17,2001-01-01,2001,Tlate,2001,1995.0,2001.0,0.0,249.0,1443.0
+W2496523396,13. Boltzmann Machines and Combinatorial Optimization,10.1137/1.9780898718539.ch13,2001-01-01,2001,Tlate,2001,1995.0,2001.0,0.0,249.0,1443.0
+W1485957958,Using an effective Boltzmann machine to learn context dependencies of a sequence,10.1109/icnn.1995.488184,2002-11-19,2002,Tlate,2002,1995.0,2002.0,0.0,249.0,1443.0
+W1603152151,A New Learning Algorithm for Mean Field Boltzmann Machines,10.1007/3-540-46084-5_57,2002-01-01,2002,Tlate,2002,1995.0,2002.0,0.0,249.0,1443.0
+W2104771561,Learning algorithms for extended models of Boltzmann machines,10.1109/icpr.1994.577053,2002-12-17,2002,Tlate,2002,1995.0,2002.0,0.0,249.0,1443.0
+W2108438604,Pattern recognition using Boltzmann machine,10.1109/secon.1995.513051,2002-11-19,2002,Tlate,2002,1995.0,2002.0,0.0,249.0,1443.0
+W2128418474,The effect of the temperature parameter on convergence in the Boltzmann machines,10.1109/eeis.1996.566929,2002-12-24,2002,Tlate,2002,1995.0,2002.0,0.0,249.0,1443.0
+W1574055871,A study on DBM network with non-monotonic neurons,10.1109/ijcnn.1999.833432,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,249.0,1443.0
+W1726878083,Acceleration for both Boltzmann machine learning and mean field theory learning,10.1109/ijcnn.1992.287107,2003-01-02,2003,Tlate,2003,1995.0,2003.0,0.0,249.0,1443.0
+W1816783926,Learning algorithms for Boltzmann machines,10.1109/cdc.1988.194417,2003-01-06,2003,Tlate,2003,1995.0,2003.0,0.0,249.0,1443.0
+W1907896924,The Boltzmann machine,10.1109/ijcnn.1999.830883,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,249.0,1443.0
+W2110010738,Covariance phasor neural network,10.1109/ijcnn.2002.1007613,2003-06-25,2003,Tlate,2003,1995.0,2003.0,0.0,249.0,1443.0
+W2116666064,Why a window-based learning algorithm using an Effective Boltzmann machine is superior to the original BM learning algorithm,10.1109/iconip.1999.844656,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,249.0,1443.0
+W1507201330,Covariance phasor neural network as a mean field model,10.1109/iconip.2002.1202790,2004-04-23,2004,Tlate,2004,1995.0,2004.0,0.0,249.0,1443.0
+W1848466864,Linear quadratic dynamic optimal control with boltzmann machines,10.1109/wcica.2004.1340595,2004-11-08,2004,Tlate,2004,1995.0,2004.0,0.0,249.0,1443.0
+W1500261653,Speech processing with a Boltzmann machine,10.1109/icassp.1986.1169204,2005-03-24,2005,Tlate,2005,1995.0,2005.0,0.0,249.0,1443.0
+W2140931260,A stochastic network with rotor neurons,10.1109/ijcnn.1993.716805,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,249.0,1443.0
+W2073522073,Consistency of Pseudolikelihood Estimation of Fully Visible Boltzmann Machines,10.1162/neco.2006.18.10.2283,2006-10-01,2006,Tlate,2006,1995.0,2006.0,0.0,249.0,1443.0
+W2150695717,Boltzmann Machines with Bounded Continuous Random Variables,10.4036/iis.2007.25,2007-01-01,2007,Tlate,2007,1995.0,2007.0,0.0,249.0,1443.0
+W2154836814,Unsupervised High Order Boltzmann Machine and Its Application on Medicine,10.1109/icnc.2007.793,2007-01-01,2007,Tlate,2007,1995.0,2007.0,0.0,249.0,1443.0
+W2028660548,Boltzmann Machines with Identified States,10.1093/ietfec/e91-a.3.887,2008-03-01,2008,Tlate,2008,1995.0,2008.0,0.0,249.0,1443.0
+W2105861230,Optimal Control with Boltzmann Machines,10.1109/icnc.2008.692,2008-01-01,2008,Tlate,2008,1995.0,2008.0,0.0,249.0,1443.0
+W2148355455,Structural learning approach to replacing unreliable units in a power system,10.1109/cmd.2008.4580352,2008-01-01,2008,Tlate,2008,1995.0,2008.0,0.0,249.0,1443.0
+W2027576313,Structural learning of the Boltzmann machine and its application to life cycle management,10.1016/j.neucom.2011.02.018,2011-06-01,2011,Tlate,2011,1995.0,2011.0,0.0,249.0,1443.0
+W2115033894,Structural Learning Model of the Neural Network and Its Application to LEDs Signal Retrofit,10.1007/978-3-642-11739-8_3,2011-01-01,2011,Tlate,2011,1995.0,2011.0,0.0,249.0,1443.0
+W1559609010,Pseudo Temperature of Observed Data,10.4036/iis.2012.185,2012-01-01,2012,Tlate,2012,1995.0,2012.0,0.0,249.0,1443.0
+W2125150881,On the equivalence of Hopfield networks and Boltzmann Machines,10.1016/j.neunet.2012.06.003,2012-10-01,2012,Tlate,2012,1995.0,2012.0,0.0,249.0,1443.0
+W2962708008,Effective Mean-Field Inference Method for Nonnegative Boltzmann Machines,10.1109/icpr.2014.619,2014-08-01,2014,Tlate,2014,1995.0,2014.0,0.0,249.0,1443.0
+W4210280497,Boltzmann Learning☆,10.1016/b978-0-12-409548-9.09375-1,2014-01-01,2014,Tlate,2014,1995.0,2014.0,0.0,249.0,1443.0
+W2221386746,Integration of Boltzmann machine and reverse analysis method,10.1063/1.4932432,2015-01-01,2015,Tlate,2015,1995.0,2015.0,0.0,249.0,1443.0
+W2244231658,Structural Learning of Boltzmann Machine: An Application,10.4028/www.scientific.net/amm.793.657,2015-09-01,2015,Tlate,2015,1995.0,2015.0,0.0,249.0,1443.0
+W4235832056,Structural Learning of Boltzmann Machine and its Application,10.4028/www.scientific.net/amm.785.63,2015-08-01,2015,Tlate,2015,1995.0,2015.0,0.0,249.0,1443.0
+W2607768644,On the magnitude of parameters of RBMs being universal approximators,10.1109/icpr.2016.7900007,2016-12-01,2016,Tlate,2016,1995.0,2016.0,0.0,249.0,1443.0
+W3099245689,Boltzmann-Machine Learning of Prior Distributions of Binarized Natural Images,10.7566/jpsj.85.114803,2016-11-15,2016,Tlate,2016,1995.0,2016.0,0.0,249.0,1443.0
+W2567167069,Phase transitions in restricted Boltzmann machines with generic priors,10.1103/physreve.96.042156,2017-10-27,2017,Tlate,2017,1995.0,2017.0,0.0,249.0,1443.0
+W2625964562,An Improved Boltzmann Machine for Strategic Investment Planning in Power System Environment,10.11591/ijeecs.v6.i2.pp259-267,2017-05-01,2017,Tlate,2017,1995.0,2017.0,0.0,249.0,1443.0
+W2900361049,Consideration on crystalizing simulated annealing for boltzmann machine,10.1145/3281375.3281401,2018-09-25,2018,Tlate,2018,1995.0,2018.0,0.0,249.0,1443.0
+W2903792389,"Square Neurons, Power Neurons, and Their Learning Algorithms",10.4236/ajcm.2018.84024,2018-01-01,2018,Tlate,2018,1995.0,2018.0,0.0,249.0,1443.0
+W2910453298,Linear Neurons and Their Learning Algorithms,10.15640/jcsit.v6n2a1,2018-01-01,2018,Tlate,2018,1995.0,2018.0,0.0,249.0,1443.0
+W2945646263,Crystalizing Effect of Simulated Annealing on Boltzmann Machine,10.20965/jaciii.2019.p0474,2019-05-20,2019,Tlate,2019,1995.0,2019.0,0.0,249.0,1443.0
+W3102055153,"Free energies of Boltzmann machines: self-averaging, annealed and replica symmetric approximations in the thermodynamic limit",10.1088/1742-5468/ab02ef,2019-03-05,2019,Tlate,2019,1995.0,2019.0,0.0,249.0,1443.0
+W2779962782,Riemann-Theta Boltzmann machine,10.1016/j.neucom.2020.01.011,2020-05-01,2020,Tlate,2020,1995.0,2020.0,0.0,249.0,1443.0
+W3095006753,A dynamical mean-field theory for learning in restricted Boltzmann machines,10.1088/1742-5468/abb8c9,2020-10-01,2020,Tlate,2020,1995.0,2020.0,0.0,249.0,1443.0
+W3041292591,A review on generative Boltzmann networks applied to dynamic systems,10.1016/j.ymssp.2020.107072,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,1443.0,1443.0
+W3156867879,Restricted Boltzmann machine: Recent advances and mean-field theory*,10.1088/1674-1056/abd160,2021-04-01,2021,Tlate,2021,2020.0,2021.0,0.0,1443.0,1443.0
+W3173484311,On the effective initialisation for restricted Boltzmann machines via duality with Hopfield model,10.1016/j.neunet.2021.06.017,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,1443.0,1443.0
+W3204609915,Inverse problems for structured datasets using parallel TAP equations and restricted Boltzmann machines,10.1038/s41598-021-99353-2,2021-10-07,2021,Tlate,2021,2020.0,2021.0,0.0,1443.0,1443.0
+W3209333113,Learning and Retrieval Operational Modes for Three-Layer Restricted Boltzmann Machines,10.1007/s10955-021-02841-y,2021-10-23,2021,Tlate,2021,2020.0,2021.0,0.0,1443.0,1443.0
+W4285328594,An Approach on an Autonomous Grading System using Adaptive Booster Gradient Technique,10.1109/iccmst54943.2021.00035,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,1443.0,1443.0
+W4229439871,Full-Span Log-Linear Model and Fast Learning Algorithm,10.1162/neco_a_01496,2022-05-19,2022,Tlate,2022,2020.0,2022.0,0.0,1443.0,1443.0
+W4283272532,Outperforming RBM Feature-Extraction Capabilities by “Dreaming” Mechanism,10.1109/tnnls.2022.3182882,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,1443.0,1443.0

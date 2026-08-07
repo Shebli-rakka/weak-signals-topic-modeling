@@ -1,5 +1,10 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2022751218,Chemical delivery systems and soft drugs: Retrometabolic approaches of drug design,10.1016/j.jsps.2013.04.004,2014-09-01,2014,Tlate,2014,2011.0,2014.0,0.0,464.0,623.0,0.9995,0.0004999999999999
-W2580679487,Retrometabolic Approach for Designing Personalized Anti- Cancer Drug Molecules for Controlling Breast Cancer Resulted by BRCA1 Mutations,10.2174/1875692115666161221113743,2017-01-16,2017,Tlate,2017,2011.0,2017.0,0.0,464.0,623.0,0.9315,0.0685
-W3209608358,The first 40 years of soft anticholinergic agents,10.33224/rrch.2021.66.2.03,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,623.0,623.0,0.9957,0.0042999999999999
-W4385813861,Metabophore-mediated retro-metabolic (‘MeMeReMe’) approach in drug design,10.1016/j.drudis.2023.103736,2023-10-01,2023,Tlate,2023,2014.0,2023.0,0.0,623.0,623.0,0.9967,0.0032999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2084243222,Recent advances in retrometabolic design approaches,10.1016/s0168-3659(99)00040-1,1999-11-01,1999,Tlate,1999,1998.0,1999.0,0.0,476.0,476.0
+W2002126352,Soft drug design: General principles and recent applications,10.1002/(sici)1098-1128(200001)20:13.0.co;2-x,2000-01-01,2000,Tlate,2000,1998.0,2000.0,0.0,476.0,476.0
+W4243259154,Soft drug design: General principles and recent applications,10.1002/(sici)1098-1128(200001)20:13.3.co;2-o,2000-01-01,2000,Tlate,2000,1998.0,2000.0,0.0,476.0,476.0
+W2083145626,DRUG TARGETING BY RETROMETABOLIC DESIGN: SOFT DRUGS AND CHEMICAL DELIVERY SYSTEMS,10.1081/rrs-100107431,2001-01-01,2001,Tlate,2001,1998.0,2001.0,0.0,476.0,476.0
+W2121392167,Computer-aided retrometabolic drug design: soft drugs,10.1517/17460441.2.7.923,2007-07-01,2007,Tlate,2007,1998.0,2007.0,0.0,476.0,476.0
+W2162430592,Retrometabolic drug design: Principles and recent developments,10.1351/pac200880081669,2008-01-01,2008,Tlate,2008,1998.0,2008.0,0.0,476.0,476.0
+W2022751218,Chemical delivery systems and soft drugs: Retrometabolic approaches of drug design,10.1016/j.jsps.2013.04.004,2014-09-01,2014,Tlate,2014,1998.0,2014.0,0.0,476.0,476.0
+W3209608358,The first 40 years of soft anticholinergic agents,10.33224/rrch.2021.66.2.03,2021-01-01,2021,Tlate,2021,1998.0,2021.0,0.0,476.0,476.0
+W4386779349,Drug design: optimizing access to the target,10.1093/hesc/9780198866664.003.0018,2023-03-16,2023,Tlate,2023,1998.0,2023.0,0.0,476.0,476.0

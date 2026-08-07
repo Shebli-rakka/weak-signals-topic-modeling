@@ -1,12 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1523952463,Odorant-binding protein. Characterization of ligand binding.,10.1016/s0021-9258(19)39300-7,1990-04-01,1990,TOAfirst,1990,2010.0,2010.0,20.0,557.0,114.0,0.9957,0.0042999999999999
-W2055834267,Synthesis of thiazole and selenazole derivatives with affinity for the odorant-binding protein.,10.1016/s0960-894x(00)80439-4,1992-12-01,1992,TOAfirst,1992,2010.0,2010.0,18.0,557.0,114.0,0.9921,0.0079
-W1993440494,"Affinities of Nutty and Green-smelling Pyrazines and Thiazoles to Odorant-binding Proteins, in Relation with their Lipophilicity",10.1093/chemse/20.6.601,1995-01-01,1995,TOAfirst,1995,2010.0,2010.0,15.0,557.0,114.0,0.9799,0.0201
-W2023267278,Towards structural models of molecular recognition in olfactory receptors,10.1016/s0300-9084(98)80019-9,1998-02-01,1998,TOAfirst,1998,2010.0,2010.0,12.0,557.0,114.0,0.993,0.007
-W2053158124,Porcine odorant-binding protein: structural stability and ligand affinities measured by Fourier-transform infrared spectroscopy and fluorescence spectroscopy,10.1016/s0167-4838(99)00037-0,1999-04-01,1999,TOAfirst,1999,2010.0,2010.0,11.0,557.0,114.0,0.9904,0.0096
-W2125599261,Chemical communication in a post-genomic world,10.1073/pnas.2335883100,2003-11-25,2003,TOAfirst,2003,2010.0,2010.0,7.0,557.0,114.0,0.9342,0.0657999999999999
-W1533336780,Investigating the molecular basis of ligand binding to and activation of olfactory receptors in living cells,10.5075/epfl-thesis-3668,2006-01-01,2006,TOAfirst,2006,2010.0,2010.0,4.0,557.0,114.0,0.9914,0.0086
-W1996133164,Mutant bovine odorant‐binding protein: Temperature affects the protein stability and dynamics as revealed by infrared spectroscopy and molecular dynamics simulations,10.1002/prot.21966,2008-02-07,2008,TOAfirst,2008,2010.0,2010.0,2.0,557.0,114.0,0.9892,0.0108
-W2135293196,Exploring the Odorant Binding Site of a G-Protein-Coupled Olfactory Receptor,10.2174/157340908784533247,2008-06-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,557.0,114.0,0.9696,0.0303999999999999
-W2000408380,Computational molecular biology approaches to ligand‐target interactions,10.2976/1.3092784,2009-08-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,557.0,114.0,0.9981,0.0019
-W2026985282,Owner behavior and its relationships with characteristics of the owner and the dog,10.1016/j.jveb.2009.10.042,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,557.0,114.0,0.9535,0.0464999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1523952463,Odorant-binding protein. Characterization of ligand binding.,10.1016/s0021-9258(19)39300-7,1990-04-01,1990,TOAfirst,1990,2010.0,2010.0,20.0,529.0,529.0
+W2055834267,Synthesis of thiazole and selenazole derivatives with affinity for the odorant-binding protein.,10.1016/s0960-894x(00)80439-4,1992-12-01,1992,TOAfirst,1992,2010.0,2010.0,18.0,529.0,529.0
+W1993440494,"Affinities of Nutty and Green-smelling Pyrazines and Thiazoles to Odorant-binding Proteins, in Relation with their Lipophilicity",10.1093/chemse/20.6.601,1995-01-01,1995,TOAfirst,1995,2010.0,2010.0,15.0,529.0,529.0
+W2023267278,Towards structural models of molecular recognition in olfactory receptors,10.1016/s0300-9084(98)80019-9,1998-02-01,1998,TOAfirst,1998,2010.0,2010.0,12.0,529.0,529.0
+W2053158124,Porcine odorant-binding protein: structural stability and ligand affinities measured by Fourier-transform infrared spectroscopy and fluorescence spectroscopy,10.1016/s0167-4838(99)00037-0,1999-04-01,1999,TOAfirst,1999,2010.0,2010.0,11.0,529.0,529.0
+W2125599261,Chemical communication in a post-genomic world,10.1073/pnas.2335883100,2003-11-25,2003,TOAfirst,2003,2010.0,2010.0,7.0,529.0,529.0
+W1533336780,Investigating the molecular basis of ligand binding to and activation of olfactory receptors in living cells,10.5075/epfl-thesis-3668,2006-01-01,2006,TOAfirst,2006,2010.0,2010.0,4.0,529.0,529.0
+W1996133164,Mutant bovine odorant‐binding protein: Temperature affects the protein stability and dynamics as revealed by infrared spectroscopy and molecular dynamics simulations,10.1002/prot.21966,2008-02-07,2008,TOAfirst,2008,2010.0,2010.0,2.0,529.0,529.0
+W2135293196,Exploring the Odorant Binding Site of a G-Protein-Coupled Olfactory Receptor,10.2174/157340908784533247,2008-06-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,529.0,529.0
+W2000408380,Computational molecular biology approaches to ligand‐target interactions,10.2976/1.3092784,2009-08-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,529.0,529.0
+W2026985282,Owner behavior and its relationships with characteristics of the owner and the dog,10.1016/j.jveb.2009.10.042,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,529.0,529.0

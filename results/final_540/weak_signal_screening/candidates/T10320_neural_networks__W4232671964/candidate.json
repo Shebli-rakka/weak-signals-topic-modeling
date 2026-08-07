@@ -1,0 +1,49 @@
+{
+  "TA": "2012",
+  "candidate_id": "T10320_neural_networks__W4232671964",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 19
+    },
+    "articles_at_topic_creation": 14,
+    "articles_in_same_final_topic": 34,
+    "articles_integrated_after_creation": 19,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 5
+    }
+  },
+  "date": "2012-10-01",
+  "doi": "10.1142/s0218488512970069",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 177,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2012,
+    "TI": 2013.0,
+    "TT": 2013.0,
+    "final_global_topic_id": 1188.0,
+    "global_topic_id_at_TI": 1150.0,
+    "integration_delay_years": 1.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Interval Methods in Knowledge Representation",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W4232671964",
+  "year": 2012
+}

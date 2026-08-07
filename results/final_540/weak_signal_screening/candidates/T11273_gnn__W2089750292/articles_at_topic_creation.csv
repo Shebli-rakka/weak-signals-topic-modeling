@@ -1,12 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2109865732,Measuring Proximity on Graphs with Side Information,10.1109/icdm.2008.42,2008-12-01,2008,TOAfirst,2008,2018.0,2018.0,10.0,135.0,135.0,0.9995,0.0004999999999999
-W2089750292,IRWR,10.1145/2484028.2484114,2013-07-28,2013,TOAfirst,2013,2018.0,2018.0,5.0,135.0,135.0,0.9945,0.0054999999999999
-W2208804791,Fast Nearest Neighbor Search on Large Time-Evolving Graphs,10.1007/978-3-662-44848-9_2,2014-01-01,2014,TOAfirst,2014,2018.0,2018.0,4.0,135.0,135.0,0.9943,0.0057
-W625752252,Efficient Processing Node Proximity via Random Walk with Restart,10.1007/978-3-319-11116-2_50,2014-01-01,2014,TOAfirst,2014,2018.0,2018.0,4.0,135.0,135.0,0.9996,0.0003999999999999
-W2171774716,BEAR,10.1145/2723372.2723716,2015-05-27,2015,TOAfirst,2015,2018.0,2018.0,3.0,135.0,135.0,0.9952,0.0048
-W2324748616,Fast Top-K Path-Based Relevance Query on Massive Graphs,10.1109/tkde.2015.2509973,2016-05-01,2016,TOAfirst,2016,2018.0,2018.0,2.0,135.0,,0.9984,0.0016
-W2482081925,Evaluating accuracy and performance of GPU-accelerated random walk computation on heterogeneous networks,10.1109/snpd.2016.7515955,2016-05-01,2016,TOAfirst,2016,2018.0,2018.0,2.0,135.0,135.0,0.996,0.004
-W2583482010,Random Walk with Restart over Dynamic Graphs,10.1109/icdm.2016.0070,2016-12-01,2016,TOAfirst,2016,2018.0,2018.0,2.0,135.0,135.0,0.9978,0.0021999999999999
-W2613777234,BePI,10.1145/3035918.3035950,2017-05-09,2017,TOAfirst,2017,2018.0,2018.0,1.0,135.0,135.0,0.9993,0.0007
-W2799662636,Fast Flow-based Random Walk with Restart in a Multi-query Setting,10.1137/1.9781611975321.39,2018-05-07,2018,Tfirst,2018,2018.0,2018.0,0.0,135.0,135.0,0.9997,0.0002999999999999
-W2963553269,Fast and Accurate Random Walk with Restart on Dynamic Graphs with Guarantees,10.1145/3178876.3186107,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,135.0,135.0,0.996,0.004
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2109865732,Measuring Proximity on Graphs with Side Information,10.1109/icdm.2008.42,2008-12-01,2008,TOAfirst,2008,2018.0,2018.0,10.0,129.0,129.0
+W2089750292,IRWR,10.1145/2484028.2484114,2013-07-28,2013,TOAfirst,2013,2018.0,2018.0,5.0,129.0,129.0
+W2208804791,Fast Nearest Neighbor Search on Large Time-Evolving Graphs,10.1007/978-3-662-44848-9_2,2014-01-01,2014,TOAfirst,2014,2018.0,2018.0,4.0,129.0,129.0
+W625752252,Efficient Processing Node Proximity via Random Walk with Restart,10.1007/978-3-319-11116-2_50,2014-01-01,2014,TOAfirst,2014,2018.0,2018.0,4.0,129.0,129.0
+W2171774716,BEAR,10.1145/2723372.2723716,2015-05-27,2015,TOAfirst,2015,2018.0,2018.0,3.0,129.0,129.0
+W2389126562,Compact and Scalable Graph Neighborhood Sketching,10.1145/2939672.2939762,2016-08-13,2016,TOAfirst,2016,2018.0,2018.0,2.0,129.0,129.0
+W2583482010,Random Walk with Restart over Dynamic Graphs,10.1109/icdm.2016.0070,2016-12-01,2016,TOAfirst,2016,2018.0,2018.0,2.0,129.0,129.0
+W2613777234,BePI,10.1145/3035918.3035950,2017-05-09,2017,TOAfirst,2017,2018.0,2018.0,1.0,129.0,129.0
+W2799662636,Fast Flow-based Random Walk with Restart in a Multi-query Setting,10.1137/1.9781611975321.39,2018-05-07,2018,Tfirst,2018,2018.0,2018.0,0.0,129.0,129.0
+W2963553269,Fast and Accurate Random Walk with Restart on Dynamic Graphs with Guarantees,10.1145/3178876.3186107,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,129.0,129.0

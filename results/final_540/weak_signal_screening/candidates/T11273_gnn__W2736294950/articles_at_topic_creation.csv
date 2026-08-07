@@ -1,7 +1,6 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2736294950,Signal processing on heterogeneous network based on tensor decomposition,10.1109/icnidc.2016.7974564,2016-09-01,2016,TOAfirst,2016,2021.0,2021.0,5.0,440.0,440.0,0.9912,0.0088
-W2885713624,LEARNING FROM SIGNALS DEFINED OVER SIMPLICIAL COMPLEXES,10.1109/dsw.2018.8439885,2018-06-01,2018,TOAfirst,2018,2021.0,2021.0,3.0,440.0,440.0,0.9855,0.0144999999999999
-W3090942365,Hypergraph-Based Image Processing,10.1109/icip40778.2020.9190874,2020-10-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,440.0,440.0,0.9978,0.0021999999999999
-W3105663757,Introducing Hypergraph Signal Processing: Theoretical Foundation and Practical Applications,10.1109/jiot.2019.2950213,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,440.0,440.0,0.9963,0.0037
-W3120623710,Signal processing on higher-order networks: Livin’ on the edge... and beyond,10.1016/j.sigpro.2021.108149,2021-10-01,2021,Tfirst,2021,2021.0,2021.0,0.0,440.0,440.0,0.9956,0.0043999999999999
-W4206132394,Finite Impulse Response Filters for Simplicial Complexes,10.23919/eusipco54536.2021.9616185,2021-08-23,2021,Tfirst,2021,2021.0,2021.0,0.0,440.0,440.0,0.9984,0.0016
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2736294950,Signal processing on heterogeneous network based on tensor decomposition,10.1109/icnidc.2016.7974564,2016-09-01,2016,TOAfirst,2016,2020.0,2020.0,4.0,371.0,371.0
+W2885713624,LEARNING FROM SIGNALS DEFINED OVER SIMPLICIAL COMPLEXES,10.1109/dsw.2018.8439885,2018-06-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,371.0,380.0
+W3090942365,Hypergraph-Based Image Processing,10.1109/icip40778.2020.9190874,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,371.0,
+W3097117490,Multiway Graph Signal Processing on Tensors: Integrative Analysis of Irregular Geometries,10.1109/msp.2020.3013555,2020-11-01,2020,Tfirst,2020,2020.0,2020.0,0.0,371.0,380.0
+W3105663757,Introducing Hypergraph Signal Processing: Theoretical Foundation and Practical Applications,10.1109/jiot.2019.2950213,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,371.0,371.0

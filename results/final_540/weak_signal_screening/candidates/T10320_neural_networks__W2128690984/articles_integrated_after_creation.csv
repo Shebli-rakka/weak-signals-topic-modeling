@@ -1,1 +1,31 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2008307553,Unifying the Tank and Hopfield linear programming circuit and the canonical nonlinear programming circuit of Chua and Lin,10.1109/tcs.1987.1086095,1987-02-01,1987,Tlate,1987,1986.0,1987.0,0.0,97.0,2816.0
+W2097113878,Neural networks for nonlinear programming,10.1109/31.1783,1988-05-01,1988,Tlate,1988,1986.0,1988.0,0.0,97.0,2816.0
+W2048178191,Stability of linear programming neural network for problems with hypercube feasible region,10.1109/ijcnn.1990.137929,1990-01-01,1990,Tlate,1990,1986.0,1990.0,0.0,97.0,2816.0
+W2108134127,Neural implementation of Karmarkar algorithm,10.1109/iscas.1991.176692,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,97.0,2816.0
+W1515558740,On Solving Constrained Optimization Problems with Neural Networks: A Penalty Function Method Approach,10.23919/acc.1992.4792228,1992-06-01,1992,Tlate,1992,1986.0,1992.0,0.0,97.0,2816.0
+W1917449920,The network of dynamic digital neuronlike processors to solve incorrect problems of the linear programming,10.1109/rnns.1992.268611,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,97.0,2816.0
+W1973079268,Analysis and design of a recurrent neural network for linear programming,10.1109/81.244913,1993-01-01,1993,Tlate,1993,1986.0,1993.0,0.0,97.0,2816.0
+W1976726863,Qualitative analysis of electronic linear programming neural networks,10.1080/00207219308907123,1993-09-01,1993,Tlate,1993,1986.0,1993.0,0.0,97.0,2816.0
+W2065001413,On solving constrained optimization problems with neural networks: a penalty method approach,10.1109/72.286888,1993-01-01,1993,Tlate,1993,1986.0,1993.0,0.0,97.0,2816.0
+W2072915961,A new neural network for solving linear programming problems,10.1016/0377-2217(96)00044-6,1996-09-01,1996,Tlate,1996,1986.0,1996.0,0.0,97.0,2816.0
+W2117182821,Gradient Projection Network: Analog Solver for Linearly Constrained Nonlinear Programming,10.1162/neco.1996.8.5.1061,1996-07-01,1996,Tlate,1996,1986.0,1996.0,0.0,97.0,2816.0
+W2098054629,Analog neural optimization for ATM resource management,10.1109/49.552066,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,97.0,2816.0
+W2099201372,Analog neural nonderivative optimizers,10.1109/72.701176,1998-07-01,1998,Tlate,1998,1986.0,1998.0,0.0,97.0,2816.0
+W73452467,A Linear Programming Neural Circuit Model,10.1007/978-1-4471-1599-1_82,1998-01-01,1998,Tlate,1998,1986.0,1998.0,0.0,97.0,2816.0
+W1858082715,A neural implementation of robust broadband adaptive array,10.1109/icr.1996.574465,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,725.0,2816.0
+W2097033564,Neural network compensation of optimization circuit for minimax path problems,10.1109/icnn.1996.548945,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,725.0,2816.0
+W1964104793,A neural network representation of linear programming,10.1016/s0377-2217(99)00376-8,2000-07-01,2000,TODlate,2000,1998.0,2003.0,3.0,725.0,2816.0
+W2096252678,Converting general nonlinear programming problems into separable programming problems with feedforward neural networks,10.1016/s0893-6080(02)00234-4,2003-09-01,2003,Tlate,2003,1998.0,2003.0,0.0,725.0,2816.0
+W2131650160,Solving nonlinear programming problems through simulations of neural networks on a personal computer,10.1109/ssst.1989.72507,2003-01-07,2003,Tlate,2003,1998.0,2003.0,0.0,725.0,2816.0
+W2154581389,"An analog neural network for linear programming: analysis, design and simulation",10.1109/iscas.1992.230643,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,725.0,2816.0
+W2166365069,Neural network architecture for linear programming,10.1109/ijcnn.1992.227185,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,725.0,2816.0
+W4246827804,Converting general nonlinear programming problems into separable programming problems with feedforward neural networks,10.1016/s0893608002002344,2003-02-25,2003,Tlate,2003,1998.0,2003.0,0.0,725.0,2816.0
+W1948611023,VLSI implementable neural network for solving linear programming problems efficiently,10.1109/ace.1990.762629,2005-08-25,2005,Tlate,2005,1993.0,2005.0,0.0,410.0,2816.0
+W1990165789,Problem solution of linear programming using dual simplex method neural network,10.1109/icems.2005.202921,2005-01-01,2005,Tlate,2005,1993.0,2005.0,0.0,410.0,2816.0
+W1497807250,Hardware Implementation of an Analog Neural Nonderivative Optimizer,10.1007/11893295_125,2006-01-01,2006,Tlate,2006,1993.0,2006.0,0.0,410.0,2816.0
+W2072321326,Constraint modules: An introduction,10.1109/iscas.2008.4541368,2008-05-01,2008,Tlate,2008,2001.0,2008.0,0.0,960.0,2816.0
+W2542749873,A DVCC-based non-linear analog circuit for solving linear programming problems,10.1109/icpces.2010.5698617,2010-11-01,2010,Tlate,2010,2001.0,2010.0,0.0,960.0,2816.0
+W168237188,Non-Linear Feedback Neural Circuits for Linear and Quadratic Programming,10.1007/978-81-322-1563-9_5,2013-09-03,2013,Tlate,2013,2001.0,2013.0,0.0,960.0,2816.0
+W2018079926,Solving Nonlinear Equality Constrained Multiobjective Optimization Problems Using Neural Networks,10.1109/tnnls.2015.2388511,2015-10-01,2015,Tlate,2015,2003.0,2015.0,0.0,1404.0,2816.0
+W2885813180,Parametric Circuit Optimization with Reinforcement Learning,10.1109/isvlsi.2018.00045,2018-07-01,2018,Tlate,2018,2010.0,2018.0,0.0,2332.0,2816.0

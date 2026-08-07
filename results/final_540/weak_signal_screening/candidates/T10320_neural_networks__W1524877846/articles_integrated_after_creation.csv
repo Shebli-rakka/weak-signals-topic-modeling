@@ -1,16 +1,21 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1560215624,Self-organizing neural grove and its applications,10.1109/ijcnn.2005.1556025,2006-01-05,2006,Tlate,2006,2005.0,2006.0,0.0,682.0,682.0,0.9998,0.0001999999999999
-W2543750079,Iteration Learning SGNN,10.1109/icnnb.2005.1614998,2006-04-28,2006,Tlate,2006,2005.0,2006.0,0.0,682.0,682.0,0.9998,0.0001999999999999
-W1509312543,Efficient Incremental Learning Using Self-Organizing Neural Grove,10.1007/978-3-540-69158-7_79,2008-07-31,2008,Tlate,2008,2005.0,2008.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W1694393360,Self-Organizing Neural Grove: Efficient Multiple Classifier System with Pruned Self-Generating Neural Trees,10.1007/978-3-540-87536-9_63,2008-09-05,2008,Tlate,2008,2005.0,2008.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W1567426937,Self-Organizing Neural Grove and Its Parallel and Distributed Performance,10.1007/978-3-642-10684-2_92,2009-01-01,2009,Tlate,2009,2005.0,2009.0,0.0,682.0,682.0,0.9999,9.9999999999989e-05
-W2132705425,Self-Organizing Neural Grove: Efficient Multiple Classifier System with Pruned Self-Generating Neural Trees,10.1007/978-3-642-04512-7_15,2009-01-01,2009,Tlate,2009,2005.0,2009.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W1584924463,Self-Organizing Neural Grove and Its Distributed Performance,10.1007/978-3-642-13136-3_15,2010-01-01,2010,Tlate,2010,2005.0,2010.0,0.0,682.0,682.0,0.9999,9.9999999999989e-05
-W2109250960,Incremental Learning Using Self-Organizing Neural Grove,10.1007/978-3-642-15825-4_77,2010-01-01,2010,Tlate,2010,2005.0,2010.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W2034228783,Incremental learning using self-organizing neural grove,10.1109/ijcnn.2013.6706778,2013-08-01,2013,Tlate,2013,2005.0,2013.0,0.0,682.0,682.0,0.9992,0.0008
-W2102660282,Self-Organizing Neural Grove and Its Application to Incremental Learning,10.1007/978-3-642-38067-9_10,2013-01-01,2013,Tlate,2013,2005.0,2013.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W3086222922,Self-organizing neural grove,10.1109/idaacs.2013.6662697,2013-09-01,2013,Tlate,2013,2005.0,2013.0,0.0,682.0,682.0,0.9993,0.0007
-W2043972087,Self-organizing Neural Grove,10.1007/978-3-319-12637-1_18,2014-01-01,2014,Tlate,2014,2005.0,2014.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W2051525588,Incremental learning with self-organizing neural grove,10.1109/scis-isis.2014.7044638,2014-12-01,2014,Tlate,2014,2005.0,2014.0,0.0,682.0,682.0,0.9997,0.0002999999999999
-W2730667754,SELF-ORGANIZING NEURAL GROVE: EFFICIENT NEURAL NETWORK ENSEMBLES USING PRUNED SELF-GENERATIONG NEURAL TREES,10.47839/ijc.12.3.601,2014-08-01,2014,Tlate,2014,2005.0,2014.0,0.0,682.0,682.0,0.9508,0.0492
-W2587096506,Self-organizing neural grove: SONG,10.1109/tencon.2016.7847949,2016-11-01,2016,Tlate,2016,2005.0,2016.0,0.0,682.0,682.0,0.9996,0.0003999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2126006054,Effective online pruning method for ensembel self-generating neural networks,10.1109/mwscas.2004.1354297,2004-12-23,2004,Tlate,2004,2003.0,2004.0,0.0,1356.0,1356.0
+W2585111511,Self-organizing Neural Grove: Efficient Multiple Classifier System Using Pruned Self-generating Neural Trees,10.1007/978-3-540-30217-9_112,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,1356.0,1356.0
+W2104679756,A pruning structure of self-organizing HCMAC neural network classifier,10.1109/ijcnn.2004.1380042,2005-04-05,2005,Tlate,2005,2003.0,2005.0,0.0,1356.0,1356.0
+W2481072895,Self-Organizing Neural Grove: Effective Multiple Classifier System with Pruned Self-Generating Neural Trees,10.1109/iscas.2005.1465134,2005-07-27,2005,Tlate,2005,2003.0,2005.0,0.0,1356.0,1356.0
+W4242015007,Incremental leaming using self-organizing neural grove,10.1109/nsip.2005.1502290,2005-09-12,2005,Tlate,2005,2003.0,2005.0,0.0,1356.0,1356.0
+W1560215624,Self-organizing neural grove and its applications,10.1109/ijcnn.2005.1556025,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,1356.0,1356.0
+W2543750079,Iteration Learning SGNN,10.1109/icnnb.2005.1614998,2006-04-28,2006,Tlate,2006,2003.0,2006.0,0.0,1356.0,1356.0
+W1509312543,Efficient Incremental Learning Using Self-Organizing Neural Grove,10.1007/978-3-540-69158-7_79,2008-07-31,2008,Tlate,2008,2003.0,2008.0,0.0,1356.0,1356.0
+W1694393360,Self-Organizing Neural Grove: Efficient Multiple Classifier System with Pruned Self-Generating Neural Trees,10.1007/978-3-540-87536-9_63,2008-09-05,2008,Tlate,2008,2003.0,2008.0,0.0,1356.0,1356.0
+W1567426937,Self-Organizing Neural Grove and Its Parallel and Distributed Performance,10.1007/978-3-642-10684-2_92,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,1356.0,1356.0
+W2132705425,Self-Organizing Neural Grove: Efficient Multiple Classifier System with Pruned Self-Generating Neural Trees,10.1007/978-3-642-04512-7_15,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,1356.0,1356.0
+W1584924463,Self-Organizing Neural Grove and Its Distributed Performance,10.1007/978-3-642-13136-3_15,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,1356.0,1356.0
+W2109250960,Incremental Learning Using Self-Organizing Neural Grove,10.1007/978-3-642-15825-4_77,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,1356.0,1356.0
+W2034228783,Incremental learning using self-organizing neural grove,10.1109/ijcnn.2013.6706778,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,1356.0,1356.0
+W2102660282,Self-Organizing Neural Grove and Its Application to Incremental Learning,10.1007/978-3-642-38067-9_10,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,1356.0,1356.0
+W3086222922,Self-organizing neural grove,10.1109/idaacs.2013.6662697,2013-09-01,2013,Tlate,2013,2003.0,2013.0,0.0,1356.0,1356.0
+W2043972087,Self-organizing Neural Grove,10.1007/978-3-319-12637-1_18,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,1356.0,1356.0
+W2051525588,Incremental learning with self-organizing neural grove,10.1109/scis-isis.2014.7044638,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,1356.0,1356.0
+W2730667754,SELF-ORGANIZING NEURAL GROVE: EFFICIENT NEURAL NETWORK ENSEMBLES USING PRUNED SELF-GENERATIONG NEURAL TREES,10.47839/ijc.12.3.601,2014-08-01,2014,Tlate,2014,2003.0,2014.0,0.0,1356.0,1356.0
+W2587096506,Self-organizing neural grove: SONG,10.1109/tencon.2016.7847949,2016-11-01,2016,Tlate,2016,2003.0,2016.0,0.0,1356.0,1356.0

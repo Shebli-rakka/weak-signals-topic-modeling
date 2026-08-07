@@ -1,133 +1,399 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1491564078,An Investigation into the Effect of Ensemble Size and Voting Threshold on the Accuracy of Neural Network Ensembles,10.1007/3-540-46695-9_23,1999-01-01,1999,Tlate,1999,1996.0,1999.0,0.0,584.0,908.0,0.9988,0.0011999999999999
-W3021787434,Popular ensemble methods,10.5555/3013545.3013549,1999-07-01,1999,Tlate,1999,1996.0,1999.0,0.0,584.0,908.0,0.9977,0.0022999999999999
-W1534477342,Ensemble Methods in Machine Learning,10.1007/3-540-45014-9_1,2000-01-01,2000,Tlate,2000,1996.0,2000.0,0.0,584.0,908.0,0.9983,0.0017
-W108000721,Ensembles of Similarity-Based Models,10.1007/978-3-7908-1813-0_7,2001-01-01,2001,Tlate,2001,1996.0,2001.0,0.0,584.0,908.0,0.9922,0.0078
-W1538843956,Wrapping Boosters against Noise,10.1007/3-540-45656-2_35,2001-01-01,2001,Tlate,2001,1996.0,2001.0,0.0,584.0,908.0,0.997,0.003
-W1854064769,Using Diversity in Preparing Ensembles of Classifiers Based on Different Feature Subsets to Minimize Generalization Error,10.1007/3-540-44795-4_49,2001-01-01,2001,Tlate,2001,1996.0,2001.0,0.0,584.0,908.0,0.9914,0.0086
-W1509092951,Ensembles of Learning Machines,10.1007/3-540-45808-5_1,2002-01-01,2002,Tlate,2002,1996.0,2002.0,0.0,584.0,908.0,0.9997,0.0002999999999999
-W1567297177,Explaining Bagging with Monte Carlo Theory,10.1007/978-3-540-39853-0_16,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,1077.0,908.0,0.9963,0.0037
-W1572187623,Decimated input ensembles for improved generalization,10.1109/ijcnn.1999.836048,2003-01-22,2003,Tlate,2003,1996.0,2003.0,0.0,584.0,908.0,0.9978,0.0021999999999999
-W2135850590,Multistrategy ensemble learning: reducing error by combining ensemble learning techniques,10.1109/tkde.2004.29,2004-08-01,2004,Tlate,2004,2002.0,2004.0,0.0,1077.0,908.0,0.9973,0.0027
-W2088252796,Experimental comparison between bagging and Monte Carlo ensemble classification,10.1145/1102351.1102378,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,1317.0,908.0,0.9913,0.0087
-W1502833320,Bagging with Adaptive Costs,10.1109/icdm.2005.32,2006-01-05,2006,Tfirst,2006,2006.0,2006.0,0.0,1783.0,908.0,0.997,0.003
-W1586305629,Hypothesis Diversity in Ensemble Classification,10.1007/11875604_73,2006-01-01,2006,Tfirst,2006,2006.0,2006.0,0.0,1782.0,908.0,0.9979,0.0020999999999999
-W1995276998,Pruning in ordered bagging ensembles,10.1145/1143844.1143921,2006-01-01,2006,Tfirst,2006,2006.0,2006.0,0.0,1783.0,908.0,0.993,0.007
-W2150446468,Getting the Most Out of Ensemble Selection,10.1109/icdm.2006.76,2006-12-01,2006,TODlate,2006,2006.0,2007.0,1.0,1783.0,908.0,0.9917,0.0082999999999999
-W1574593387,An Ensemble Dependence Measure,10.1007/978-3-540-74690-4_34,2007-01-01,2007,Tlate,2007,2006.0,2007.0,0.0,1783.0,908.0,0.9576,0.0423999999999999
-W1583221431,Selection of Decision Stumps in Bagging Ensembles,10.1007/978-3-540-74690-4_33,2007-01-01,2007,Tlate,2007,2006.0,2007.0,0.0,1783.0,908.0,0.9939,0.0060999999999999
-W1588644892,Influence of Resampling and Weighting on Diversity and Accuracy of Classifier Ensembles,10.1007/978-3-540-72849-8_32,2007-01-01,2007,Tlate,2007,2006.0,2007.0,0.0,1783.0,908.0,0.9639,0.0361
-W1589830551,Two Bagging Algorithms with Coupled Learners to Encourage Diversity,10.1007/978-3-540-74825-0_12,2007-08-21,2007,Tlate,2007,2006.0,2007.0,0.0,1783.0,908.0,0.9586,0.0413999999999999
-W2065165463,Using boosting to prune bagging ensembles,10.1016/j.patrec.2006.06.018,2007-01-01,2007,Tlate,2007,2006.0,2007.0,0.0,1783.0,908.0,0.9957,0.0042999999999999
-W2102540575,Creating Diversity in Ensembles using Clustering Method from Libraries of Models,10.1109/icmlc.2006.258656,2006-01-01,2006,TODlate,2006,2006.0,2008.0,2.0,1783.0,908.0,0.9979,0.0020999999999999
-W1502101035,A Boost Voting Strategy for Knowledge Integration and Decision Making,10.1007/978-3-540-87732-5_53,2008-09-04,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9991,0.0009
-W2115247801,Applying Static and Dynamic Weight Measures in Ensemble Systems,10.1109/sbrn.2008.35,2008-10-01,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9949,0.0050999999999999
-W2126172356,Investigation of Diversity Strategies in SVM Ensemble Learning,10.1109/icnc.2008.340,2008-01-01,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9669,0.0331
-W2129446985,On the Use of Accuracy and Diversity Measures for Evaluating and Selecting Ensembles of Classifiers,10.1109/icmla.2008.102,2008-01-01,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9693,0.0306999999999999
-W2150899260,Margin-based Diversity Measures for Ensemble Classifiers,10.1007/3-540-32390-2_6,2008-10-29,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9985,0.0014999999999999
-W2150951726,Bagging with Adaptive Costs,10.1109/tkde.2007.190724,2008-05-01,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9983,0.0017
-W2170407469,Some fundamental issues in ensemble methods,10.1109/ijcnn.2008.4634108,2008-06-01,2008,Tlate,2008,2006.0,2008.0,0.0,1783.0,908.0,0.9981,0.0019
-W1542433634,A Fast Ensemble Pruning Algorithm Based on Pattern Mining Process,10.1007/978-3-642-04180-8_19,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,1783.0,908.0,0.9852,0.0148
-W1558050284,Ensemble Data Mining Methods,10.4018/978-1-60566-010-3.ch119,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,1782.0,908.0,0.985,0.015
-W2004014581,Taxonomy for characterizing ensemble methods in classification tasks: A review and annotated bibliography,10.1016/j.csda.2009.07.017,2009-10-01,2009,Tlate,2009,2006.0,2009.0,0.0,1782.0,908.0,0.9964,0.0036
-W2014129089,Augmented BAN Classifier,10.1109/cise.2009.5363314,2009-12-01,2009,Tlate,2009,2006.0,2009.0,0.0,1783.0,908.0,0.9727,0.0272999999999999
-W2022733315,Using Boosting to prune Double-Bagging ensembles,10.1016/j.csda.2008.10.040,2009-02-01,2009,Tlate,2009,2006.0,2009.0,0.0,1783.0,908.0,0.9929,0.0070999999999999
-W2046602115,Collective-agreement-based pruning of ensembles,10.1016/j.csda.2008.12.001,2009-02-01,2009,Tlate,2009,2006.0,2009.0,0.0,1783.0,908.0,0.9949,0.0050999999999999
-W2134215770,Statistical Instance-Based Pruning in Ensembles of Independent Classifiers,10.1109/tpami.2008.204,2009-02-01,2009,Tlate,2009,2006.0,2009.0,0.0,1783.0,908.0,0.9973,0.0027
-W2260726026,Testing of Diversity Strategy and Ensemble Strategy in SVM-Based Multiagent Ensemble Learning,10.1007/978-3-540-89619-7_42,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,1783.0,908.0,0.9895,0.0104999999999999
-W2148669107,A Probabilistic Ensemble Pruning Algorithm,10.1109/icdmw.2006.18,2006-01-01,2006,TODlate,2006,2006.0,2010.0,4.0,1783.0,908.0,0.9984,0.0016
-W1997189422,Using parallel partitioning strategy to create diversity for ensemble learning,10.1109/iccsit.2009.5234490,2009-01-01,2009,TODlate,2009,2006.0,2010.0,1.0,1783.0,908.0,0.994,0.006
-W2163787796,Predictive Ensemble Pruning by Expectation Propagation,10.1109/tkde.2009.62,2009-07-01,2009,TODlate,2009,2006.0,2010.0,1.0,1783.0,908.0,0.9966,0.0033999999999999
-W1539376383,Multi-information Ensemble Diversity,10.1007/978-3-642-12127-2_14,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.9931,0.0069
-W1972944982,An ensemble uncertainty aware measure for directed hill climbing ensemble pruning,10.1007/s10994-010-5172-0,2010-05-19,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.9898,0.0101999999999999
-W1978115068,Selective Ensemble Learning Algorithm,10.1109/icece.2010.457,2010-06-01,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.9971,0.0029
-W1981739091,Out-of-bag estimation of the optimal sample size in bagging,10.1016/j.patcog.2009.05.010,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.9905,0.0094999999999999
-W1987288681,Using the confusion matrix for improving ensemble classifiers,10.1109/eeei.2010.5662159,2010-11-01,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.9878,0.0121999999999999
-W2107641306,Ensemble Methods in Data Mining: Improving Accuracy Through Combining Predictions,10.2200/s00240ed1v01y200912dmk002,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.9976,0.0023999999999999
-W2463352380,On the evolutionary design of heterogeneous Bagging models,10.1016/j.neucom.2010.07.008,2010-10-01,2010,Tlate,2010,2006.0,2010.0,0.0,1783.0,908.0,0.98,0.02
-W2008416470,Input decimated ensembles,10.1007/s10044-002-0181-7,2003-04-22,2003,TOAlate,2003,2006.0,2011.0,8.0,1782.0,908.0,0.9881,0.0119
-W1577983635,An Ensemble Pruning Primer,10.1007/978-3-642-03999-7_1,2009-01-01,2009,TODlate,2009,2006.0,2011.0,2.0,1782.0,908.0,0.9927,0.0072999999999999
-W128558568,Ensemble Pruning via Base-Classifier Replacement,10.1007/978-3-642-23535-1_43,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9961,0.0039
-W1495402577,Comparative performance evaluation of global-local hybrid ensemble,10.3233/his-2011-0122,2011-05-04,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9623,0.0376999999999999
-W1552288176,Using Bagging and Cross-Validation to Improve Ensembles Based on Penalty Terms,10.1007/978-3-642-24958-7_68,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9962,0.0038
-W2037871874,A New Ensemble System using Dynamic Weighting Method,10.6109/jkiice.2011.15.6.1213,2011-06-30,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.995,0.005
-W2098433694,An Experimental Evaluation of Ensemble Methods for Pattern Classification,10.1109/cicsyn.2011.15,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9959,0.0040999999999999
-W2128603004,Classifier ensembles using Boosting with Mixed Learner Models (BMLM),10.1109/icrtit.2011.5972325,2011-06-01,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9953,0.0047
-W2159441091,Regularization based ordering for ensemble pruning,10.1109/fskd.2011.6019643,2011-07-01,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9987,0.0012999999999999
-W37976715,A New Classifier Ensembles Framework,10.1007/978-3-642-23851-2_12,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,1782.0,908.0,0.9951,0.0049
-W1573125143,Building Ensembles of Neural Networks with Class-Switching,10.1007/11840817_19,2006-01-01,2006,TODlate,2006,2006.0,2012.0,6.0,1782.0,908.0,0.9996,0.0003999999999999
-W157606727,CDEBMTE: Creation of Diverse Ensemble Based on Manipulation of Training Examples,10.1007/978-3-642-28765-7_15,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.9961,0.0039
-W1934570606,Diversity Regularized Ensemble Pruning,10.1007/978-3-642-33460-3_27,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.999,0.001
-W194226874,Energy-Based Metric for Ensemble Selection,10.1007/978-3-642-29253-8_26,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.9972,0.0028
-W1946975159,Low Training Strength High Capacity Classifiers for Accurate Ensembles Using Walsh Coefficients,10.1007/978-3-642-34166-3_77,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.9994,0.0006
-W2161211660,Creating ensemble of diverse maximum entropy models,10.1109/icassp.2012.6289004,2012-03-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.9963,0.0037
-W3023094106,A design heuristic for hybrid classification ensembles in machine learning,10.5555/2608507.2608513,2012-03-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.9529,0.0471
-W39313296,Classifier Ensemble Framework Based on Clustering Method,10.1007/978-3-642-28962-0_33,2012-01-01,2012,Tlate,2012,2006.0,2012.0,0.0,1782.0,908.0,0.9938,0.0061999999999999
-W13924619,Diversity in Classifier Ensembles: Fertile Concept or Dead End?,10.1007/978-3-642-38067-9_4,2013-01-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9365,0.0635
-W1974207438,Margin-based ordered aggregation for ensemble pruning,10.1016/j.patrec.2013.01.003,2013-04-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9966,0.0033999999999999
-W1976507318,Model for measuring accuracies of majority voting of ensemble classifier with COB and genetic algorithm,10.1109/icices.2013.6508317,2013-02-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9899,0.0100999999999999
-W1981719884,Human-inspired ensemble pruning using hill climbing algorithm,10.1109/rios.2013.6595309,2013-04-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9939,0.0060999999999999
-W2010830063,Ensemble Pruning Using Spectral Coefficients,10.1109/tnnls.2013.2239659,2013-04-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9981,0.0019
-W202955748,An Integrated Pruning Criterion for Ensemble Learning Based on Classification Accuracy and Diversity,10.1007/978-3-642-30867-3_5,2013-01-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9854,0.0145999999999999
-W2054622122,The Classification of Environmental Audio with Ensemble Learning,10.2991/icacsei.2013.93,2013-01-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9542,0.0457999999999999
-W2091069140,Diversity in task decomposition: A strategy for combining mixtures of experts,10.1109/ijcnn.2013.6706984,2013-08-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9972,0.0028
-W2107845753,Increasing Classifier Ensemble Efficiency using KSBC Algorithm,10.5120/12025-8088,2013-05-17,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9983,0.0017
-W2137625224,A new ensemble classifier creation method by creating new training set for each base classifier,10.1109/ikt.2013.6620081,2013-05-01,2013,Tlate,2013,2001.0,2013.0,0.0,908.0,908.0,0.9874,0.0125999999999999
-W1968308639,An Empirical Evaluation of Boosting-BAN and Boosting-MultiTAN,10.4028/www.scientific.net/amm.513-517.506,2014-02-06,2014,Tlate,2014,2001.0,2014.0,0.0,908.0,908.0,0.9864,0.0135999999999999
-W2044722928,Integrating complementary techniques for promoting diversity in classifier ensembles: A systematic study,10.1016/j.neucom.2014.01.027,2014-08-01,2014,Tlate,2014,2001.0,2014.0,0.0,908.0,908.0,0.9819,0.0181
-W2046975922,Ensemble Classifiers and Their Applications: A Review,10.14445/22312803/ijctt-v10p107,2014-04-25,2014,Tlate,2014,2001.0,2014.0,0.0,908.0,908.0,0.999,0.001
-W2081091664,Ensemble Learning based on Parametric Triangular Norms,10.2174/1874444301406010997,2014-12-31,2014,Tlate,2014,2001.0,2014.0,0.0,908.0,908.0,0.9994,0.0006
-W2115577809,"Review on the Architecture, Algorithm and Fusion Strategies in Ensemble Learning",10.5120/18932-0337,2014-12-18,2014,Tlate,2014,2001.0,2014.0,0.0,908.0,908.0,0.9836,0.0163999999999999
-W2183812863,CCE: An Approach to Improve the Accuracy in Ensembles by Using Diverse Base Learners,10.1007/978-3-319-07617-1_55,2014-01-01,2014,Tlate,2014,2001.0,2014.0,0.0,908.0,908.0,0.998,0.002
-W89333826,A Heuristically Perturbation of Dataset to Achieve a Diverse Ensemble of Classifiers,10.1007/978-3-642-31149-9_20,2012-01-01,2012,TODlate,2012,2001.0,2015.0,3.0,908.0,908.0,0.9991,0.0009
-W2144910496,Generic Subclass Ensemble: A Novel Approach to Ensemble Classification,10.1109/icpr.2014.225,2014-08-01,2014,TODlate,2014,2001.0,2015.0,1.0,908.0,908.0,0.9907,0.0092999999999999
-W1982712747,Accurate ensemble pruning with PL-bagging,10.1016/j.csda.2014.09.003,2015-03-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9981,0.0019
-W2040303975,A Novel Diversity-Based Semi-Supervised Learning Framework with Related Theoretical Analysis,10.1142/s0218213015500116,2015-06-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9955,0.0044999999999999
-W2081364686,Finding the Real Differences Between Learning Algorithms,10.1142/s0218213015500013,2015-06-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9937,0.0062999999999999
-W2134950834,Rule Based Ensembles Using Pair Wise Neural Network Classifiers,10.5815/ijisa.2015.04.05,2015-03-08,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9983,0.0017
-W2188108284,Ensemble learning methods for decision making: Status and future prospects,10.1109/icmlc.2015.7340924,2015-07-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9975,0.0024999999999999
-W2240326247,Hybrid Ensemble of classifiers using voting,10.1109/icgciot.2015.7380496,2015-10-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9944,0.0056
-W2292982615,Class noise removal and correction for image classification using ensemble margin,10.1109/icip.2015.7351698,2015-09-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.978,0.022
-W2589678152,Classifier ensemble – recent research directions,10.17814/mechanik.2015.10.507,2015-10-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.986,0.014
-W657603694,Collaborative Decision Making by Ensemble Rule Based Classification Systems,10.1007/978-3-319-16829-6_10,2015-01-01,2015,Tlate,2015,2001.0,2015.0,0.0,908.0,908.0,0.9426,0.0574
-W2273278181,Combining diversity measures for ensemble pruning,10.1016/j.patrec.2016.01.029,2016-04-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9909,0.0090999999999999
-W2300934327,Cost-effectiveness of classification ensembles,10.1016/j.patcog.2016.03.017,2016-09-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.99,0.01
-W2340411134,Dynamic ensemble selection methods for heterogeneous data mining,10.1109/wcica.2016.7578244,2016-06-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9839,0.0161
-W2410128724,Self-correcting ensemble using a latent consensus model,10.1016/j.asoc.2016.04.037,2016-10-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9962,0.0038
-W2513433426,"Local Learning for Multi-layer, Multi-component Predictive System",10.1016/j.procs.2016.08.256,2016-01-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9991,0.0009
-W2552132622,Complementary prioritized ensemble selection,10.1109/ijcnn.2016.7727290,2016-07-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9949,0.0050999999999999
-W2563633466,A Classifier Ensemble Framework for Multimedia Big Data Classification,10.1109/iri.2016.88,2016-07-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9867,0.0132999999999999
-W2599596755,Improved ensemble learning for classification techniques based on majority voting,10.1109/icsess.2016.7883026,2016-08-01,2016,Tlate,2016,2001.0,2016.0,0.0,908.0,908.0,0.9952,0.0048
-W2600414966,A parameter randomization approach for constructing classifier ensembles,10.1016/j.patcog.2017.03.031,2017-09-01,2017,Tlate,2017,2001.0,2017.0,0.0,908.0,908.0,0.9934,0.0066
-W2610293732,Optimising ensemble combination based on maximisation of diversity,10.1049/el.2017.0795,2017-07-01,2017,Tlate,2017,2001.0,2017.0,0.0,908.0,908.0,0.9838,0.0161999999999999
-W2615531271,Pre-emphasizing Binarized Ensembles to Improve Classification Performance,10.1007/978-3-319-59153-7_30,2017-01-01,2017,Tlate,2017,2001.0,2017.0,0.0,908.0,908.0,0.9996,0.0003999999999999
-W2704050264,Ensemble classification based on Random linear base classifiers,10.1109/icassp.2017.7952648,2017-03-01,2017,Tlate,2017,2001.0,2017.0,0.0,908.0,908.0,0.9996,0.0003999999999999
-W2789455105,Diversity-induced weighted classifier ensemble learning,10.1109/icip.2017.8296478,2017-09-01,2017,Tlate,2017,2001.0,2017.0,0.0,908.0,908.0,0.9982,0.0018
-W2810346253,Hierarchical hypothesis structure for ensemble learning,10.1109/fskd.2017.8393044,2017-07-01,2017,Tlate,2017,2001.0,2017.0,0.0,908.0,908.0,0.9986,0.0013999999999999
-W2789553255,Classifier Ensemble by Exploring Supplementary Ordering Information,10.1109/tkde.2018.2818138,2018-01-01,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9981,0.0019
-W2793015149,The Apparent Paradox of Complexity in Ensemble Modeling *,10.1016/b978-0-12-416632-5.00016-5,2018-01-01,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9698,0.0302
-W2808605338,Combining weak-link co-evolution binary artificial fish swarm algorithm and complementarity measure for ensemble pruning,10.3233/jifs-169685,2018-08-26,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9463,0.0536999999999999
-W2813978197,Comparative analysis of ensemble learning methods for signal classification,10.1109/siu.2018.8404601,2018-05-01,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9963,0.0037
-W2886126675,Nature-inspired framework of ensemble learning for collaborative classification in granular computing context,10.1007/s41066-018-0122-5,2018-07-30,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9965,0.0034999999999999
-W2893817499,Energy-Based Clustering for Pruning Heterogeneous Ensembles,10.1007/978-3-030-01418-6_34,2018-01-01,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9948,0.0051999999999999
-W2894075669,Measuring Diversity and Accuracy in ANN Ensembles,10.1007/978-3-030-00374-6_11,2018-01-01,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9963,0.0037
-W2904340577,Ensembles of Rough Set–Based Classifiers,10.1007/978-3-030-03895-3_7,2018-12-18,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9835,0.0164999999999999
-W2905156999,Bagged ensembles with tunable parameters,10.1111/coin.12198,2018-12-18,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9988,0.0011999999999999
-W2943808191,Softmax Regression by Using Unsupervised Ensemble Learning,10.1109/paap.2018.00041,2018-12-01,2018,Tlate,2018,2001.0,2018.0,0.0,908.0,908.0,0.9957,0.0042999999999999
-W2888098137,Approximation of Ensemble Boundary Using Spectral Coefficients,10.1109/tnnls.2018.2861579,2019-04-01,2019,Tlate,2019,2001.0,2019.0,0.0,908.0,908.0,0.9839,0.0161
-W2936772191,Advancing Ensemble Learning Performance through data transformation and classifiers fusion in granular computing context,10.1016/j.eswa.2019.04.051,2019-10-01,2019,Tlate,2019,2001.0,2019.0,0.0,908.0,908.0,0.988,0.012
-W2954268824,Vertical and Horizontal Data Partitioning for Classifier Ensemble Learning,10.1007/978-3-030-19738-4_10,2019-05-08,2019,Tlate,2019,2001.0,2019.0,0.0,908.0,908.0,0.9978,0.0021999999999999
-W2997283894,Research on Sampling Diversity Method in Ensemble Learning Base on Margin,10.1109/mlbdbi48998.2019.00071,2019-11-01,2019,Tlate,2019,2001.0,2019.0,0.0,908.0,908.0,0.9323,0.0676999999999999
-W2808106560,Ensemble Pruning Based on Objection Maximization With a General Distributed Framework,10.1109/tnnls.2019.2945116,2020-09-01,2020,Tlate,2020,2001.0,2020.0,0.0,908.0,908.0,0.9938,0.0061999999999999
-W2969625665,Advances in Machine Learning Modeling Reviewing Hybrid and Ensemble Methods,10.1007/978-3-030-36841-8_21,2020-01-01,2020,Tlate,2020,2001.0,2020.0,0.0,908.0,908.0,0.9968,0.0031999999999999
-W3023009576,Ensemble Method Combination: Bagging and Boosting,10.1007/978-981-15-3242-9_38,2020-01-01,2020,Tlate,2020,2001.0,2020.0,0.0,908.0,908.0,0.9967,0.0032999999999999
-W3035269684,Special Issue on Ensemble Learning and Applications,10.3390/a13060140,2020-06-11,2020,Tlate,2020,2001.0,2020.0,0.0,908.0,908.0,0.9673,0.0326999999999999
-W3137259102,Enhanced Ensemble Models for Predictive Modeling: A Conceptual Framework,10.1109/cspa52141.2021.9377299,2021-03-05,2021,Tlate,2021,2001.0,2021.0,0.0,908.0,908.0,0.9644,0.0355999999999999
-W3143192222,Optimising Diversity in Classifier Ensembles of Classification Trees,10.1007/978-3-030-72699-7_40,2021-01-01,2021,Tlate,2021,2001.0,2021.0,0.0,908.0,908.0,0.9948,0.0051999999999999
-W3177691784,Quit When You Can: Efficient Evaluation of Ensembles by Optimized Ordering,10.1145/3451209,2021-07-14,2021,Tlate,2021,2001.0,2021.0,0.0,908.0,908.0,0.9942,0.0058
-W4237787662,Temporal bagging: a new method for time-based ensemble learning,10.3906/elk-2011-41,2022-01-19,2022,Tlate,2022,2001.0,2022.0,0.0,908.0,908.0,0.9548,0.0452
-W4320063293,Ensemble Methods and Their Applications,10.4018/978-1-7998-9220-5.ch109,2022-10-14,2022,Tlate,2022,2001.0,2022.0,0.0,908.0,908.0,0.9937,0.0062999999999999
-W4378903690,Boosting With Prior for Accurate Classification,10.1109/access.2023.3281685,2023-01-01,2023,Tlate,2023,2001.0,2023.0,0.0,908.0,908.0,0.97,0.03
-W4385767982,Differentiable Model Selection for Ensemble Learning,10.24963/ijcai.2023/217,2023-08-01,2023,Tlate,2023,2001.0,2023.0,0.0,908.0,908.0,0.9797,0.0202999999999999
-W4386822411,Ensemble Learning Based on Group Decision Making Using Projection Method,10.23919/ccc58697.2023.10239728,2023-07-24,2023,Tlate,2023,2001.0,2023.0,0.0,908.0,908.0,0.9949,0.0050999999999999
-W4389041629,Fusion Ensemble Modeling Method Using Bayesian Inference and Binary Tree Algorithm,10.1109/iai59504.2023.10327587,2023-08-21,2023,Tlate,2023,2001.0,2023.0,0.0,908.0,908.0,0.9732,0.0268
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1979213306,Efficient Partition of Learning Data Sets for Neural Network Training,10.1016/s0893-6080(97)00005-1,1997-11-01,1997,Tlate,1997,1996.0,1997.0,0.0,272.0,1396.0
+W1964638812,Global and local neural network ensembles,10.1016/s0167-8655(98)00042-7,1998-06-01,1998,Tlate,1998,1996.0,1998.0,0.0,272.0,1396.0
+W4238141533,Large Ensemble Averaging,10.1007/3-540-49430-8_7,1998-01-01,1998,Tlate,1998,1996.0,1998.0,0.0,272.0,1396.0
+W4246615933,Impact of model resolution and ensemble size on the performance of an Ensemble Prediction System,10.1256/smsqj.55007,1998-07-15,1998,Tlate,1998,1996.0,1998.0,0.0,272.0,1396.0
+W1491564078,An Investigation into the Effect of Ensemble Size and Voting Threshold on the Accuracy of Neural Network Ensembles,10.1007/3-540-46695-9_23,1999-01-01,1999,Tlate,1999,1996.0,1999.0,0.0,272.0,1396.0
+W3021787434,Popular ensemble methods,10.5555/3013545.3013549,1999-07-01,1999,Tlate,1999,1996.0,1999.0,0.0,272.0,1396.0
+W1484503530,Improving Generalization Ability of Self-Generating Neural Networks Through Ensemble Averaging,10.1007/3-540-45571-x_22,2000-01-01,2000,Tlate,2000,1996.0,2000.0,0.0,272.0,1396.0
+W1509207276,Observational Learning with Modular Networks,10.1007/3-540-44491-2_19,2000-01-01,2000,Tlate,2000,1996.0,2000.0,0.0,272.0,1396.0
+W1534477342,Ensemble Methods in Machine Learning,10.1007/3-540-45014-9_1,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,360.0,1396.0
+W1608052929,The “Test and Select” Approach to Ensemble Combination,10.1007/3-540-45014-9_3,2000-01-01,2000,Tlate,2000,1996.0,2000.0,0.0,272.0,1396.0
+W1992019612,Input selection based on an ensemble,10.1016/s0925-2312(00)00294-0,2000-09-01,2000,Tlate,2000,1996.0,2000.0,0.0,272.0,1396.0
+W2098160455,TUNING DIVERSITY IN BAGGED ENSEMBLES,10.1142/s0129065700000272,2000-08-01,2000,Tlate,2000,1996.0,2000.0,0.0,272.0,1396.0
+W4210866990,Combining Predictors,10.7146/dpb.v29i550.7203,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,360.0,1396.0
+W108000721,Ensembles of Similarity-Based Models,10.1007/978-3-7908-1813-0_7,2001-01-01,2001,Tlate,2001,2000.0,2001.0,0.0,360.0,1396.0
+W1538843956,Wrapping Boosters against Noise,10.1007/3-540-45656-2_35,2001-01-01,2001,Tlate,2001,2000.0,2001.0,0.0,360.0,1396.0
+W1594263877,Model Generation of Neural Network Ensembles Using Two-Level Cross-Validation,10.1007/3-540-45718-6_99,2001-01-01,2001,Tlate,2001,2000.0,2001.0,0.0,360.0,1396.0
+W1854064769,Using Diversity in Preparing Ensembles of Classifiers Based on Different Feature Subsets to Minimize Generalization Error,10.1007/3-540-44795-4_49,2001-01-01,2001,Tlate,2001,2000.0,2001.0,0.0,360.0,1396.0
+W1985337939,A Learning Algorithm For Neural Network Ensembles,10.4114/ia.v5i12.710,2001-04-01,2001,Tlate,2001,2000.0,2001.0,0.0,360.0,1396.0
+W2058307353,Design of effective neural network ensembles for image classification purposes,10.1016/s0262-8856(01)00045-2,2001-08-01,2001,Tlate,2001,2000.0,2001.0,0.0,360.0,1396.0
+W4212883601,Bagging predictors,10.1007/bf00058655,1996-08-01,1996,TOAlate,1996,2000.0,2002.0,6.0,360.0,1396.0
+W1509092951,Ensembles of Learning Machines,10.1007/3-540-45808-5_1,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W1514365828,Solving Regression Problems Using Competitive Ensemble Models,10.1007/3-540-36187-1_45,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W1515538404,Multi-layer perceptron ensembles for pattern recognition: some experiments,10.1109/icnn.1994.374945,2002-12-17,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W1549312697,Variance Optimized Bagging,10.1007/3-540-36755-1_6,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W2100128988,Ensembling neural networks: Many could be better than all,10.1016/s0004-3702(02)00190-x,2002-05-01,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W2120599892,Optimal artificial neural network architecture selection for bagging,10.1109/ijcnn.2001.939460,2002-11-13,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W2139232432,Ensemble pruning algorithms for accelerated training,10.1109/icnn.1996.548873,2002-12-23,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W2148514132,Model Clustering for Neural Network Ensembles,10.1007/3-540-46084-5_62,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W2157708568,Bagging in computer vision,10.1109/cvpr.1998.698601,2002-11-27,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W2160767324,An adaptive training algorithm for an ensemble of networks,10.1109/ijcnn.2001.938778,2002-11-13,2002,Tlate,2002,2000.0,2002.0,0.0,360.0,1396.0
+W1505721743,Ensemble Methods for Multilayer Feedforward: An Experimental Study,10.1007/3-540-44869-1_18,2003-01-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1559176732,Modelling correlation of an ensemble,10.1109/host.1999.778756,2003-01-20,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1567297177,Explaining Bagging with Monte Carlo Theory,10.1007/978-3-540-39853-0_16,2003-01-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1602402285,Pareto Neuro-Ensembles,10.1007/978-3-540-24581-0_47,2003-01-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1735528214,Ensemble Construction via Designed Output Distortion,10.1007/3-540-44938-8_29,2003-01-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1828416536,Beam Search Extraction and Forgetting Strategies on Shared Ensembles,10.1007/3-540-44938-8_21,2003-01-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1914423061,On the variance reduction of neural networks-experimental results for an automotive application,10.1109/ijcnn.1999.836200,2003-01-22,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1959631624,Neural network ensemble with temperature control,10.1109/ijcnn.1999.830813,2003-01-22,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1972860770,Clustering ensembles of neural network models,10.1016/s0893-6080(02)00187-9,2003-03-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1996964006,The Generalization Paradox of Ensembles,10.1198/1061860032733,2003-12-01,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W2008416470,Input decimated ensembles,10.1007/s10044-002-0181-7,2003-04-22,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W2161344039,Aggregation algorithms for neural network ensemble construction,10.1109/sbrn.2002.1181466,2003-06-26,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W4235922548,Ensemble learning using observational learning theory,10.1109/ijcnn.1999.831147,2003-01-22,2003,Tlate,2003,2000.0,2003.0,0.0,360.0,1396.0
+W1488604877,A Parallel Learning Approach for Neural Network Ensemble,10.1007/978-3-540-30549-1_123,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1519253709,Classification by Multilayer Feedforward Ensembles,10.1007/978-3-540-28647-9_140,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1585680390,Editing Training Data for kNN Classifiers with Neural Network Ensemble,10.1007/978-3-540-28647-9_60,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1586597347,Multilayer Feedforward Ensembles for Classification Problems,10.1007/978-3-540-30499-9_114,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1594588104,Dynamic Integration of Regression Models,10.1007/978-3-540-25966-4_16,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1600469680,DIVACE: Diverse and Accurate Ensemble Learning Algorithm,10.1007/978-3-540-28651-6_91,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1640109986,A comparison of ensemble methods for multilayer feedforward networks,10.1109/ijcnn.2003.1223986,2004-06-22,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W2085338768,Generalized1∕k-ensemble algorithm,10.1103/physreve.69.066701,2004-06-14,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W2115004886,A hybrid neural network learning system,10.1109/cit.2004.1357329,2004-12-23,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W2135850590,Multistrategy ensemble learning: reducing error by combining ensemble learning techniques,10.1109/tkde.2004.29,2004-08-01,2004,Tfirst,2004,2004.0,2004.0,0.0,687.0,1396.0
+W2148987048,A Monte Carlo analysis of ensemble classification,10.1145/1015330.1015386,2004-01-01,2004,Tlate,2004,2000.0,2004.0,0.0,360.0,1396.0
+W1573593513,Bagging Decision Multi-trees,10.1007/978-3-540-25966-4_4,2004-01-01,2004,TODlate,2004,2004.0,2005.0,1.0,687.0,1396.0
+W1515876458,Self-poised Ensemble Learning,10.1007/11552253_25,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1517011433,New Results on Ensembles of Multilayer Feedforward,10.1007/11550907_23,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1522290282,Using Artificial Neural Network Ensembles to Extract Data Content from Noisy Data,10.1007/11553939_137,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1526606150,A Greedy Algorithm for Selecting Models in Ensembles,10.1109/icdm.2004.10009,2005-03-31,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1535783347,A SOM Based Model Combination Strategy,10.1007/11427391_73,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1539915528,Ensembles of Multilayer Feedforward: Some New Results,10.1007/11494669_74,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1543108124,Ensemble of Linear Perceptrons with Confidence Level Output,10.1109/ichis.2004.41,2005-03-31,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1552211690,Data Partitioning Evaluation Measures for Classifier Ensembles,10.1007/11494683_31,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1554670668,A Framework for Grid-based Neural Networks,10.1109/dfma.2005.5,2005-04-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W1580150424,Learning with Ensemble of Linear Perceptrons,10.1007/11550907_19,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2022747340,Neural network ensembles: evaluation of aggregation algorithms,10.1016/j.artint.2004.09.006,2005-04-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2044276792,Clustering-based selective neural network ensemble,10.1007/bf02839405,2005-05-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2088252796,Experimental comparison between bagging and Monte Carlo ensemble classification,10.1145/1102351.1102378,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2100816293,A selective approach to neural network ensemble based on clustering technology,10.1109/icmlc.2004.1378592,2005-04-12,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2124951716,Managing Diversity in Regression Ensembles,10.5555/1046920.1194899,2005-12-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2145911606,Ensemble learning using observational learning theory,10.1109/ijcnn.1999.831146,2005-08-24,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2154417649,Reduced ensemble size stacking [ensemble learning],10.1109/ictai.2004.105,2005-02-22,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2155720957,Ensembling Local Learners Through Multimodal Perturbation,10.1109/tsmcb.2005.845396,2005-08-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2167055186,Diversity creation methods: a survey and categorisation,10.1016/j.inffus.2004.04.004,2005-03-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2913681044,Cascade Ensembles,10.1007/11494669_73,2005-01-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W3033852242,Neural network ensembles,10.5555/1195810.1644632,2005-04-01,2005,Tlate,2005,2004.0,2005.0,0.0,687.0,1396.0
+W2913221758,Dependency Bagging,10.1007/11548669_51,2005-01-01,2005,TOAfirst,2005,2006.0,2006.0,1.0,787.0,1396.0
+W1480280796,Subnet Weight Modification Algorithm for Ensemble,10.1007/11816157_60,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1485323461,New experiments on ensembles of multilayer feedforward for classification problems,10.1109/ijcnn.2005.1556010,2006-01-05,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1502833320,Bagging with Adaptive Costs,10.1109/icdm.2005.32,2006-01-05,2006,Tfirst,2006,2006.0,2006.0,0.0,787.0,1396.0
+W1511510672,Selective Neural Network Ensemble Based on Clustering,10.1007/11759966_81,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1538336230,Pruning extensions to stacking,10.3233/ida-2006-10104,2006-03-06,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1573125143,Building Ensembles of Neural Networks with Class-Switching,10.1007/11840817_19,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1573870668,Aggregating Regressive Estimators: Gradient-Based Neural Network Ensemble,10.1007/11925231_30,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1586305629,Hypothesis Diversity in Ensemble Classification,10.1007/11875604_73,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1587726581,Integrated Neural Network Ensemble Algorithm Based on Clustering Technology,10.1007/11893028_80,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1995276998,Pruning in ordered bagging ensembles,10.1145/1143844.1143921,2006-01-01,2006,Tfirst,2006,2006.0,2006.0,0.0,787.0,1396.0
+W2046181526,Ensembles of Multilayer Perceptron and Modular Neural Networks for Fast and Accurate Learning,10.1109/micai.2006.13,2006-11-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2111494630,A Hybrid Algorithm for Compact Neural Network Ensemble,10.1109/cimca.2005.1631309,2006-05-25,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2126002088,Gradient Learning Algorithm for Ensembling Neural Network,10.1109/icarcv.2006.345247,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2127236386,Analysis of the Performance of Ensemble of Perceptrons,10.1109/ijcnn.2006.247248,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2128618191,Ensemble as a Piecewise Linear Classifier,10.1109/his.2006.24,2006-12-13,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2140618259,Adaptive Neural Network Ensemble Algorithm,10.1109/wcica.2006.1712858,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2154513332,Improving a Neural Network Classifier Ensemble with Multi-Task Learning,10.1109/ijcnn.2006.247247,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2538073050,A survey of neural network ensembles,10.1109/icnnb.2005.1614650,2006-04-28,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W2539377658,A Dynamic Method That Emphasizes Diversity for Constructing Ensembles of Neural Network Classiilers,10.1109/icnnb.2005.1614737,2006-04-28,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W3144638135,Ensemble as a Piecewise Linear Classifier,10.1109/his.2006.264915,2006-12-01,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W4241032203,Analysis of the Performance of Ensemble of Perceptrons,10.1109/ijcnn.2006.1716819,2006-10-30,2006,Tlate,2006,2004.0,2006.0,0.0,687.0,1396.0
+W1970295782,Pruning in Ordered Regression Bagging Ensembles,10.1109/ijcnn.2006.246837,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W2126089203,Migration Analysis: An Alternative Approach for Analyzing Learning Performance,10.1109/icpr.2006.798,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W2148669107,A Probabilistic Ensemble Pruning Algorithm,10.1109/icdmw.2006.18,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W2150446468,Getting the Most Out of Ensemble Selection,10.1109/icdm.2006.76,2006-12-01,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W2171772330,Model Selection in an Ensemble Framework,10.1109/ijcnn.2006.247012,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W4232515134,Improving a Neural Network Classifier Ensemble with Multi-Task Learning,10.1109/ijcnn.2006.1716818,2006-10-30,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W4239059384,Model Selection in an Ensemble Framework,10.1109/ijcnn.2006.1716382,2006-10-30,2006,TODlate,2006,2004.0,2007.0,1.0,687.0,1396.0
+W144429020,A Minimal Neural Network Ensemble Construction Method: A Constructive Approach,10.20965/jaciii.2007.p0582,2007-07-20,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W1574593387,An Ensemble Dependence Measure,10.1007/978-3-540-74690-4_34,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W1583221431,Selection of Decision Stumps in Bagging Ensembles,10.1007/978-3-540-74690-4_33,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W1588644892,Influence of Resampling and Weighting on Diversity and Accuracy of Classifier Ensembles,10.1007/978-3-540-72849-8_32,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W1589830551,Two Bagging Algorithms with Coupled Learners to Encourage Diversity,10.1007/978-3-540-74825-0_12,2007-08-21,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W1974003465,Ensemble Learning Based on the Output Sensitivity of Multilayer Perceptrons,10.1109/ijcnn.2007.4371106,2007-08-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2002204774,Agnostic Learning with Ensembles of Classifiers,10.1109/ijcnn.2007.4371418,2007-08-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2013587448,Function approximation model ensembles and their application to the simultaneous determination of sample categories and positions,10.1109/ijcnn.2007.4371251,2007-08-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2022719050,Non-strict heterogeneous Stacking,10.1016/j.patrec.2007.01.018,2007-07-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2065165463,Using boosting to prune bagging ensembles,10.1016/j.patrec.2006.06.018,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2079163835,Learning from imperfect data,10.1016/j.asoc.2005.07.005,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2091225205,A weighted combination of stacking and dynamic integration,10.1016/j.patcog.2006.10.008,2007-04-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2119716776,An Improved Bagging Neural Network Ensemble Algorithm and Its Application,10.1109/icnc.2007.207,2007-08-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2128666642,Performance Analysis of Classifier Ensembles: Neural Networks Versus Nearest Neighbor Rule,10.1007/978-3-540-72847-4_15,2007-07-03,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2143770484,Analysis of sampling methods in the learning process of ensemble neural networks,10.1109/nafips.2007.383909,2007-06-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2161963497,Study of Models Clustering and its Application to Ensemble Learning,10.1109/icnc.2007.685,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2164721402,Constructive neural network ensemble for regression tasks in high dimensional spaces,10.1109/icmla.2007.82,2007-12-01,2007,Tlate,2007,2004.0,2007.0,0.0,687.0,1396.0
+W2109701649,An information-theoretic measure to evaluate data partitions in multiple classifiers,10.1109/icsmc.2004.1401295,2005-04-06,2005,TODlate,2005,2004.0,2008.0,3.0,687.0,1396.0
+W120542796,A Novel Ensemble Approach for Improving Generalization Ability of Neural Networks,10.1007/978-3-540-88906-9_21,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1495401206,Adding Diversity in Ensembles of Neural Networks by Reordering the Training Set,10.1007/978-3-540-87536-9_29,2008-09-05,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1502101035,A Boost Voting Strategy for Knowledge Integration and Decision Making,10.1007/978-3-540-87732-5_53,2008-09-04,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1536457695,Local Decision Bagging of Binary Neural Classifiers,10.1007/978-3-540-68825-9_1,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1775617519,The use of entropy to measure structural diversity,10.1109/icccyb.2008.4721376,2008-11-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1940098242,Classifier Ensemble Generation for the Majority Vote Rule,10.1007/978-3-540-85920-8_42,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1979182863,A NOVEL FEATURE GROUPING METHOD FOR ENSEMBLE NEURAL NETWORK USING LOCALIZED GENERALIZATION ERROR MODEL,10.1142/s0218001408006041,2008-02-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2058628198,UChooBoost: Ensemble-based algorithm using extended data expression,10.1109/icadiwt.2008.4664337,2008-08-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2061913380,Class-switching neural network ensembles,10.1016/j.neucom.2007.11.041,2008-08-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2067422543,Design of ensemble neural network using the Akaike information criterion,10.1016/j.engappai.2008.02.007,2008-12-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2069337288,Reduced bootstrap aggregating of learning algorithms,10.1016/j.patrec.2007.10.002,2008-02-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2099036839,Neural Network Ensemble with Combination Weights Adaptive Modulation,10.1109/iciea.2008.4582622,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2100460230,The problem with ranking ensembles based on training or validation performance,10.1109/ijcnn.2008.4634255,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2101799834,Investigating the influence of RePART in ensemble systems designed by boosting,10.1109/ijcnn.2008.4634207,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2115247801,Applying Static and Dynamic Weight Measures in Ensemble Systems,10.1109/sbrn.2008.35,2008-10-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2126172356,Investigation of Diversity Strategies in SVM Ensemble Learning,10.1109/icnc.2008.340,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2127148679,Combining neural-based regression predictors using an unbiased and normalized linear ensemble model,10.1109/ijcnn.2008.4634366,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2129446985,On the Use of Accuracy and Diversity Measures for Evaluating and Selecting Ensembles of Classifiers,10.1109/icmla.2008.102,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2131294002,Accuracy and Diversity in Ensemble Systems Composed of ARTMAP-Based Models,10.1109/his.2008.110,2008-09-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2150899260,Margin-based Diversity Measures for Ensemble Classifiers,10.1007/3-540-32390-2_6,2008-10-29,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2150951726,Bagging with Adaptive Costs,10.1109/tkde.2007.190724,2008-05-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2154615166,Neural Network Ensembles Using Clustering Ensemble and Genetic Algorithm,10.1109/iccit.2008.329,2008-11-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W2170407469,Some fundamental issues in ensemble methods,10.1109/ijcnn.2008.4634108,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W80788665,Using Feature Distribution Methods in Ensemble Systems Combined by Fusion and Selection-Based Methods,10.1007/978-3-540-87536-9_26,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,687.0,1396.0
+W1487645960,Investigating Ensemble Weight and the Certainty Distributions for Indicating Structural Diversity,10.1007/978-3-642-03040-6_63,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1542433634,A Fast Ensemble Pruning Algorithm Based on Pattern Mining Process,10.1007/978-3-642-04180-8_19,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1558050284,Ensemble Data Mining Methods,10.4018/978-1-60566-010-3.ch119,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1560199564,The Diversity of Regression Ensembles Combining Bagging and Random Subspace Method,10.1007/978-3-642-03040-6_111,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1577983635,An Ensemble Pruning Primer,10.1007/978-3-642-03999-7_1,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1997189422,Using parallel partitioning strategy to create diversity for ensemble learning,10.1109/iccsit.2009.5234490,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1998298671,A Novel Neural Network Ensemble Method Based on Affinity Propagation Clustering and Lagrange Multiplier,10.1109/cise.2009.5365229,2009-12-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2004014581,Taxonomy for characterizing ensemble methods in classification tasks: A review and annotated bibliography,10.1016/j.csda.2009.07.017,2009-10-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2022733315,Using Boosting to prune Double-Bagging ensembles,10.1016/j.csda.2008.10.040,2009-02-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2046602115,Collective-agreement-based pruning of ensembles,10.1016/j.csda.2008.12.001,2009-02-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2107101981,Ensembles of neural networks with generalization capabilities for vehicle fault diagnostics,10.1109/ijcnn.2009.5178857,2009-06-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2115405795,A COMPARATIVE STUDY OF DATA SAMPLING TECHNIQUES FOR CONSTRUCTING NEURAL NETWORK ENSEMBLES,10.1142/s0129065709001859,2009-04-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2134215770,Statistical Instance-Based Pruning in Ensembles of Independent Classifiers,10.1109/tpami.2008.204,2009-02-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2135026821,A New Ensemble Learning Algorithm Based on Improved K-Means for Training Neural Network Ensembles,10.1109/iitsi.2009.8,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2163787796,Predictive Ensemble Pruning by Expectation Propagation,10.1109/tkde.2009.62,2009-07-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2170869201,Neural Network Ensembles from Training Set Expansions,10.1007/978-3-642-10268-4_74,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2260726026,Testing of Diversity Strategy and Ensemble Strategy in SVM-Based Multiagent Ensemble Learning,10.1007/978-3-540-89619-7_42,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2476829185,Model Complexity (and How Ensembles Help),10.1016/b978-0-12-374765-5.00018-8,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W2538948326,Neural network ensembles based on Artificial Training Examples,10.1109/iccit.2009.5407262,2009-12-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W25760945,Ensemble Learning for Regression,10.4018/978-1-60566-010-3.ch120,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W87564900,Pattern Classification Using Ensemble Methods,10.1142/7238,2009-11-01,2009,Tlate,2009,2004.0,2009.0,0.0,687.0,1396.0
+W1539376383,Multi-information Ensemble Diversity,10.1007/978-3-642-12127-2_14,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W1599811869,An Empirical Study of Multilayer Perceptron Ensembles for Regression Tasks,10.1007/978-3-642-13025-0_12,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W1972944982,An ensemble uncertainty aware measure for directed hill climbing ensemble pruning,10.1007/s10994-010-5172-0,2010-05-19,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W1981739091,Out-of-bag estimation of the optimal sample size in bagging,10.1016/j.patcog.2009.05.010,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2006865252,An instances sampling approach based on cellular automata for ensemble learning,10.1109/bicta.2010.5645186,2010-09-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2007882608,A neural network ensemble method with new definition of diversity based on output error curve,10.1109/iciss.2010.5655353,2010-10-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2015915931,Bagging different instead of similar models for regression and classification problems,10.1504/ijcat.2010.030472,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2068447514,An adaptive optimal ensemble classifier via bagging and rank aggregation with applications to high dimensional data,10.1186/1471-2105-11-427,2010-08-18,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2074152860,A novel approach on control simulation using neural network ensemble,10.1109/icmlc.2010.5581036,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2107580158,Comparing methods for generating diverse ensembles of artificial neural networks,10.1109/ijcnn.2010.5596763,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2107641306,Ensemble Methods in Data Mining: Improving Accuracy Through Combining Predictions,10.2200/s00240ed1v01y200912dmk002,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2117946510,Creating ensembles of classifiers via fuzzy clustering and deflection,10.1016/j.fss.2009.11.013,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2122811202,Neural network with ensembles,10.1109/ijcnn.2010.5596574,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2141642853,Ensembles of Artificial Example based Neural Networks,10.4304/jcp.5.12.1819-1827,2010-12-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2162413507,Optimization of bagging classifiers based on SBCB algorithm,10.1109/icmlc.2010.5581054,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2463352380,On the evolutionary design of heterogeneous Bagging models,10.1016/j.neucom.2010.07.008,2010-10-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W325660062,The Committee of Experts Approach: Ensemble Learning,10.1007/978-3-642-16205-3_3,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W4301480657,Ensembles Discovered,10.1007/978-3-031-01899-2_1,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W4302596785,Ensemble Methods in Data Mining,10.1007/978-3-031-01899-2,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,687.0,1396.0
+W2152640125,Local Random Subspace Method for Constructing Multiple Decision Stumps,10.1109/icife.2009.22,2009-04-01,2009,TODlate,2009,2004.0,2011.0,2.0,687.0,1396.0
+W104570582,Introducing Reordering Algorithms to Classic Well-Known Ensembles to Improve Their Performance,10.1007/978-3-642-24958-7_66,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W125873013,An Ensemble of Degraded Neural Networks,10.1007/978-3-642-21587-2_30,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W1495402577,Comparative performance evaluation of global-local hybrid ensemble,10.3233/his-2011-0122,2011-05-04,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W1552288176,Using Bagging and Cross-Validation to Improve Ensembles Based on Penalty Terms,10.1007/978-3-642-24958-7_68,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W1578047458,A Novel Classifier Ensemble Method Based on Class Weightening in Huge Dataset,10.1007/978-3-642-21090-7_17,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W1899912479,A Comparison of Random Forest with ECOC-Based Classifiers,10.1007/978-3-642-21557-5_23,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2019122452,Weighted bagging: a modification of AdaBoost from the perspective of importance sampling,10.1080/02664760903456418,2011-03-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2069369409,The build of n-Bits Binary Coding ICBP Ensemble System,10.1016/j.neucom.2011.06.005,2011-10-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2074872866,Classifiers selection for ensemble learning based on accuracy and diversity,10.1016/j.proeng.2011.08.800,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2074899045,Ensembles of Neural Networks through crossover based pattern generation,10.1109/iccitechn.2011.6164833,2011-12-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2091777626,Inference on the prediction of ensembles of infinite size,10.1016/j.patcog.2010.12.021,2011-07-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2098433694,An Experimental Evaluation of Ensemble Methods for Pattern Classification,10.1109/cicsyn.2011.15,2011-07-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2128603004,Classifier ensembles using Boosting with Mixed Learner Models (BMLM),10.1109/icrtit.2011.5972325,2011-06-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2132698288,ELITE: Ensemble of Optimal Input-Pruned Neural Networks Using TRUST-TECH,10.1109/tnn.2010.2087354,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2147564534,Novel Layered Clustering-Based Approach for Generating Ensemble of Classifiers,10.1109/tnn.2011.2118765,2011-05-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2159441091,Regularization based ordering for ensemble pruning,10.1109/fskd.2011.6019643,2011-07-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2162233951,Ensemble of perceptrons with confidence measure for piecewise linear decomposition,10.1109/ijcnn.2011.6033282,2011-07-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2174468353,Probabilistic Approach to the Dynamic Ensemble Selection Using Measures of Competence and Diversity of Base Classifiers,10.1007/978-3-642-21222-2_28,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W2494379831,Ensembles in Machine Learning Applications,10.1007/978-3-642-22910-7,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W54735186,Neural Network Ensembles with Missing Data Processing and Data Fusion Capacities: Applications in Medicine and in the Environment,10.1007/978-3-642-21498-1_22,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,687.0,1396.0
+W1468534573,Tri-training Based on Neural Network Ensemble Algorithm,10.1007/978-3-642-31919-8_6,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W1551708200,Large Ensemble Averaging,10.1007/978-3-642-35289-8_9,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W157606727,CDEBMTE: Creation of Diverse Ensemble Based on Manipulation of Training Examples,10.1007/978-3-642-28765-7_15,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W1930720625,Improving Neural Networks Classification through Chaining,10.1007/978-3-642-33266-1_36,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W1934570606,Diversity Regularized Ensemble Pruning,10.1007/978-3-642-33460-3_27,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W194226874,Energy-Based Metric for Ensemble Selection,10.1007/978-3-642-29253-8_26,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W1984162631,Ensembles of diverse classifiers using synthetic training data,10.1109/iccce.2012.6271158,2012-07-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W1993444184,Random optimized geometric ensembles,10.1016/j.neucom.2012.03.005,2012-10-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W2015745559,Improving classification through ensemble neural networks,10.1109/icnc.2012.6234540,2012-05-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W2033144154,ENSEMBLES OF NEURAL NETWORKS BASED ON THE ALTERATION OF INPUT FEATURE VALUES,10.1142/s0129065712003079,2012-02-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W2044102457,Classification by ensembles of neural networks,10.1134/s2070046612010049,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W2094400288,A New Diverse Measure in Ensemble Learning Using Unlabeled Data,10.1109/cicsyn.2012.14,2012-07-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W2114818855,Quadratic programming algorithms for ensemble models,10.1002/wics.1237,2012-12-26,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W2160339034,Margin distribution based bagging pruning,10.1016/j.neucom.2011.12.030,2012-05-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W2161211660,Creating ensemble of diverse maximum entropy models,10.1109/icassp.2012.6289004,2012-03-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W2324476189,Learning of Neural Network with Reduced Interference – An Ensemble Approach,10.7763/ijmlc.2012.v2.237,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,687.0,1396.0
+W3023094106,A design heuristic for hybrid classification ensembles in machine learning,10.5555/2608507.2608513,2012-03-01,2012,Tlate,2012,2010.0,2012.0,0.0,993.0,1396.0
+W13924619,Diversity in Classifier Ensembles: Fertile Concept or Dead End?,10.1007/978-3-642-38067-9_4,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W1974207438,Margin-based ordered aggregation for ensemble pruning,10.1016/j.patrec.2013.01.003,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W1976507318,Model for measuring accuracies of majority voting of ensemble classifier with COB and genetic algorithm,10.1109/icices.2013.6508317,2013-02-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W1979056922,The move ensemble method,10.1109/ccdc.2013.6561405,2013-05-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W1981719884,Human-inspired ensemble pruning using hill climbing algorithm,10.1109/rios.2013.6595309,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2010830063,Ensemble Pruning Using Spectral Coefficients,10.1109/tnnls.2013.2239659,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2028704274,Ensemble Methods: Foundations and Algorithms by Zhi‐Hua Zhou,10.1111/insr.12042_10,2013-11-24,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W202955748,An Integrated Pruning Criterion for Ensemble Learning Based on Classification Accuracy and Diversity,10.1007/978-3-642-30867-3_5,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2029950324,Comparison among Methods of Ensemble Learning,10.1109/isbast.2013.50,2013-07-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2030774950,Input Space Partitioning for Neural Network Learning,10.4018/jaec.2013040105,2013-04-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W2048933698,Impact of variability in data on accuracy and diversity of neural network based ensemble classifiers,10.1109/ijcnn.2013.6706986,2013-08-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2054622122,The Classification of Environmental Audio with Ensemble Learning,10.2991/icacsei.2013.93,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2058836363,Research on Improve the Generalization Ability of Neural Network Ensemble System,10.4028/www.scientific.net/amm.303-306.1444,2013-02-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W2069252539,"Effect of Varying Hidden Neurons and Data Size on Clusters, Layers, Diversity and Accuracy in Neural Ensemble Classifier",10.1109/cse.2013.212,2013-12-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W2075157159,Effective Neural Network Ensemble Approach for Improving Generalization Performance,10.1109/tnnls.2013.2246578,2013-06-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W2077068641,A Framework towards the Unification of Ensemble Classification Methods,10.1109/icmla.2013.147,2013-12-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2079179726,Ensemble approach for improving generalization ability of neural networks,10.1109/iciev.2013.6572579,2013-05-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W2091069140,Diversity in task decomposition: A strategy for combining mixtures of experts,10.1109/ijcnn.2013.6706984,2013-08-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2137625224,A new ensemble classifier creation method by creating new training set for each base classifier,10.1109/ikt.2013.6620081,2013-05-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2145836532,A NEW ENSEMBLE LEARNING ALGORITHM USING REGIONAL CLASSIFIERS,10.1142/s0218213013500255,2013-08-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2293704547,Random brains,10.1109/ijcnn.2013.6707026,2013-08-01,2013,Tlate,2013,2004.0,2013.0,0.0,687.0,1396.0
+W2318714094,Ensemble Learning For Increasing Accuracy Data Models,10.9790/0661-0913537,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,993.0,1396.0
+W2044722928,Integrating complementary techniques for promoting diversity in classifier ensembles: A systematic study,10.1016/j.neucom.2014.01.027,2014-08-01,2014,Tlate,2014,2010.0,2014.0,0.0,993.0,1396.0
+W2046975922,Ensemble Classifiers and Their Applications: A Review,10.14445/22312803/ijctt-v10p107,2014-04-25,2014,Tlate,2014,2010.0,2014.0,0.0,993.0,1396.0
+W2059019633,An Optimized Classification Algorithm by Neural Network Ensemble Based on PLS and OLS,10.1155/2014/395263,2014-01-01,2014,Tlate,2014,2004.0,2014.0,0.0,687.0,1396.0
+W2063320116,A spectral clustering based ensemble pruning approach,10.1016/j.neucom.2014.02.030,2014-09-01,2014,Tlate,2014,2010.0,2014.0,0.0,993.0,1396.0
+W2081091664,Ensemble Learning based on Parametric Triangular Norms,10.2174/1874444301406010997,2014-12-31,2014,Tlate,2014,2010.0,2014.0,0.0,993.0,1396.0
+W2115577809,"Review on the Architecture, Algorithm and Fusion Strategies in Ensemble Learning",10.5120/18932-0337,2014-12-18,2014,Tlate,2014,2010.0,2014.0,0.0,993.0,1396.0
+W2183812863,CCE: An Approach to Improve the Accuracy in Ensembles by Using Diverse Base Learners,10.1007/978-3-319-07617-1_55,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,993.0,1396.0
+W1173338600,Preliminary Experiments with Ensembles of Neurally Diverse Artificial Neural Networks for Pattern Recognition,10.1007/978-3-319-19024-2_9,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,687.0,1396.0
+W1534105771,"A new ensemble model based on linear mapping, nonlinear mapping, and probability theory for classification problems",10.1109/jcsse.2015.7219776,2015-07-01,2015,Tlate,2015,2004.0,2015.0,0.0,687.0,1396.0
+W1982712747,Accurate ensemble pruning with PL-bagging,10.1016/j.csda.2014.09.003,2015-03-01,2015,Tlate,2015,2014.0,2015.0,0.0,1188.0,1396.0
+W2060541277,Selective neural network ensembles in reinforcement learning: Taking the advantage of many agents,10.1016/j.neucom.2014.11.075,2015-12-01,2015,Tlate,2015,2004.0,2015.0,0.0,687.0,1396.0
+W2081364686,Finding the Real Differences Between Learning Algorithms,10.1142/s0218213015500013,2015-06-01,2015,Tlate,2015,2010.0,2015.0,0.0,993.0,1396.0
+W2268098179,Supervised Neural Networks and Ensemble Methods,10.1007/978-1-4471-6735-8_8,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,993.0,1396.0
+W2293802184,Model Based Sampling - Fitting an Ensemble of Models into a Single Model,10.1109/csci.2015.27,2015-12-01,2015,Tlate,2015,2010.0,2015.0,0.0,993.0,1396.0
+W2295309601,Hybrid Dynamic Learning Systems for Regression,10.1007/978-3-319-19222-2_39,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,687.0,1396.0
+W2589678152,Classifier ensemble – recent research directions,10.17814/mechanik.2015.10.507,2015-10-01,2015,Tlate,2015,2010.0,2015.0,0.0,993.0,1396.0
+W657603694,Collaborative Decision Making by Ensemble Rule Based Classification Systems,10.1007/978-3-319-16829-6_10,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,993.0,1396.0
+W873302520,Ensemble of Minimal Learning Machines for Pattern Classification,10.1007/978-3-319-19222-2_12,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,993.0,1396.0
+W2275193110,Research of multi-sided multi-granular neural network ensemble optimization method,10.1016/j.neucom.2016.02.013,2016-07-01,2016,Tlate,2016,2004.0,2016.0,0.0,687.0,1396.0
+W2300934327,Cost-effectiveness of classification ensembles,10.1016/j.patcog.2016.03.017,2016-09-01,2016,Tlate,2016,2010.0,2016.0,0.0,993.0,1396.0
+W2340411134,Dynamic ensemble selection methods for heterogeneous data mining,10.1109/wcica.2016.7578244,2016-06-01,2016,Tlate,2016,2010.0,2016.0,0.0,993.0,1396.0
+W2410128724,Self-correcting ensemble using a latent consensus model,10.1016/j.asoc.2016.04.037,2016-10-01,2016,Tlate,2016,2010.0,2016.0,0.0,993.0,1396.0
+W2493781167,A Novel Margin-Based Measure for Directed Hill Climbing Ensemble Pruning,10.1155/2016/3845131,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,993.0,1396.0
+W2571364184,The Reconstructed Heterogeneity to Enhance Ensemble Neural Network for Large Data,10.1007/978-3-319-51281-5_45,2016-12-29,2016,Tlate,2016,2004.0,2016.0,0.0,687.0,1396.0
+W2188108284,Ensemble learning methods for decision making: Status and future prospects,10.1109/icmlc.2015.7340924,2015-07-01,2015,TODlate,2015,2010.0,2017.0,2.0,993.0,1396.0
+W2347180969,Ensemble Learning for Underwater Target Classification,10.9717/kmms.2015.18.11.1261,2015-11-30,2015,TODlate,2015,2010.0,2017.0,2.0,993.0,1396.0
+W2599596755,Improved ensemble learning for classification techniques based on majority voting,10.1109/icsess.2016.7883026,2016-08-01,2016,TODlate,2016,2010.0,2017.0,1.0,993.0,1396.0
+W2739726746,Signal prediction based on boosting and decision stump,10.1504/ijcse.2016.10006637,2016-01-01,2016,TODlate,2016,2010.0,2017.0,1.0,993.0,1396.0
+W2600414966,A parameter randomization approach for constructing classifier ensembles,10.1016/j.patcog.2017.03.031,2017-09-01,2017,Tlate,2017,2010.0,2017.0,0.0,993.0,1396.0
+W2610293732,Optimising ensemble combination based on maximisation of diversity,10.1049/el.2017.0795,2017-07-01,2017,Tlate,2017,2010.0,2017.0,0.0,993.0,1396.0
+W2615531271,Pre-emphasizing Binarized Ensembles to Improve Classification Performance,10.1007/978-3-319-59153-7_30,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,993.0,1396.0
+W2810346253,Hierarchical hypothesis structure for ensemble learning,10.1109/fskd.2017.8393044,2017-07-01,2017,Tlate,2017,2010.0,2017.0,0.0,993.0,1396.0
+W2104013430,A Dynamic Classifier Selection Method to Build Ensembles using Accuracy and Diversity,10.1109/sbrn.2006.1,2006-10-01,2006,TODlate,2006,2004.0,2018.0,12.0,687.0,1396.0
+W2140638728,Using Accuracy and Diversity to Select Classifiers to Build Ensembles,10.1109/ijcnn.2006.246844,2006-01-01,2006,TODlate,2006,2004.0,2018.0,12.0,687.0,1396.0
+W128558568,Ensemble Pruning via Base-Classifier Replacement,10.1007/978-3-642-23535-1_43,2011-01-01,2011,TODlate,2011,2004.0,2018.0,7.0,687.0,1396.0
+W158153773,Classifier Ensemble Framework Based on Clustering,10.1007/978-3-642-28765-7_89,2012-01-01,2012,TODlate,2012,2004.0,2018.0,6.0,687.0,1396.0
+W2067035760,An empirical bias–variance analysis of DECORATE ensemble method at different training sample sizes,10.1080/02664763.2011.620949,2012-04-01,2012,TODlate,2012,2004.0,2018.0,6.0,687.0,1396.0
+W2490559115,Neural Network Based Classifier Ensembles,10.4018/978-1-4666-1833-6.ch014,2012-01-01,2012,TODlate,2012,2004.0,2018.0,6.0,687.0,1396.0
+W89333826,A Heuristically Perturbation of Dataset to Achieve a Diverse Ensemble of Classifiers,10.1007/978-3-642-31149-9_20,2012-01-01,2012,TODlate,2012,2004.0,2018.0,6.0,687.0,1396.0
+W174045470,Methods of Learning Classifier Competence Applied to the Dynamic Ensemble Selection,10.1007/978-3-319-00969-8_15,2013-01-01,2013,TODlate,2013,2004.0,2018.0,5.0,687.0,1396.0
+W1994316907,Sorting-Based Dynamic Classifier Ensemble Selection,10.1109/icdar.2013.138,2013-08-01,2013,TODlate,2013,2004.0,2018.0,5.0,687.0,1396.0
+W2070018446,Ensemble Methods: Foundations and Algorithms [Book Review],10.1109/mci.2012.2228600,2013-02-01,2013,TODlate,2013,2004.0,2018.0,5.0,687.0,1396.0
+W2315561461,A Novel Approach for Generating Clustered Based Ensemble of Classifiers,10.7763/ijmlc.2013.v3.288,2013-01-01,2013,TODlate,2013,2004.0,2018.0,5.0,687.0,1396.0
+W2058162228,A Double Pruning Scheme for Boosting Ensembles,10.1109/tcyb.2014.2313638,2014-12-01,2014,TODlate,2014,2004.0,2018.0,4.0,687.0,1396.0
+W2134121102,A Survey on Ensemble Combination Schemes of Neural Network,10.5120/16679-6784,2014-06-18,2014,TODlate,2014,2004.0,2018.0,4.0,687.0,1396.0
+W2183542377,Dynamic Ensemble Selection and Instantaneous Pruning for Regression Used in Signal Calibration,10.1007/978-3-319-11179-7_60,2014-01-01,2014,TODlate,2014,2004.0,2018.0,4.0,687.0,1396.0
+W1164085369,Classifier ensemble creation via false labelling,10.1016/j.knosys.2015.07.009,2015-11-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W1613647457,Improving deep neural network ensembles using reconstruction error,10.1109/ijcnn.2015.7280524,2015-07-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W1617053488,An analysis of diversity measures for the dynamic design of ensemble of classifiers,10.1109/ijcnn.2015.7280849,2015-07-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2003645218,Mapreduce Based Selective Neural Network Ensembles Using GA,10.12733/jics20105314,2015-01-20,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2012579961,Improving over-fitting in ensemble regression by imprecise probabilities,10.1016/j.ins.2015.04.037,2015-10-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2040303975,A Novel Diversity-Based Semi-Supervised Learning Framework with Related Theoretical Analysis,10.1142/s0218213015500116,2015-06-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2192176479,Diversity Based Improved Bagging Algorithm,10.1145/2832987.2833043,2015-09-24,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2209342641,Multi-stage dynamic ensemble selection using heterogeneous learning algorithms: application on classification problems,10.1504/ijkms.2015.071648,2015-01-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2293794625,An Hybrid Ensemble Method Based on Data Clustering and Weak Learners Reliabilities Estimated Through Neural Networks,10.1007/978-3-319-19222-2_34,2015-01-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2296256670,Input Filters Implementing Diversity in Ensemble of Neural Networks,10.1007/978-3-319-19644-2_26,2015-01-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W590207141,Method of Static Classifiers Selection Using the Weights of Base Classifiers,10.1007/978-3-319-15147-2_8,2015-01-01,2015,TODlate,2015,2004.0,2018.0,3.0,687.0,1396.0
+W2398252148,Locally Weighted Ensemble Learning for Regression,10.1007/978-3-319-31753-3_6,2016-01-01,2016,TODlate,2016,2004.0,2018.0,2.0,687.0,1396.0
+W2513433426,"Local Learning for Multi-layer, Multi-component Predictive System",10.1016/j.procs.2016.08.256,2016-01-01,2016,TODlate,2016,2004.0,2018.0,2.0,687.0,1396.0
+W2552132622,Complementary prioritized ensemble selection,10.1109/ijcnn.2016.7727290,2016-07-01,2016,TODlate,2016,2004.0,2018.0,2.0,687.0,1396.0
+W2553029681,Granular computing-based approach for classification towards reduction of bias in ensemble learning,10.1007/s41066-016-0034-1,2016-11-11,2016,TODlate,2016,2004.0,2018.0,2.0,687.0,1396.0
+W2608306993,Ensemble-based local learning for high-dimensional data regression,10.1109/icpr.2016.7900033,2016-12-01,2016,TODlate,2016,2004.0,2018.0,2.0,687.0,1396.0
+W2587077738,Heterogeneous AdaBoost with stochastic algorithm selection,10.1145/3022227.3022266,2017-01-05,2017,TODlate,2017,2004.0,2018.0,1.0,687.0,1396.0
+W2609897125,Enhanced ensemble-based classifier with boosting for pattern recognition,10.1016/j.amc.2017.04.019,2017-10-01,2017,TODlate,2017,2004.0,2018.0,1.0,687.0,1396.0
+W2762958719,"Diversity and Locality in Multi-Component, Multi-Layer Predictive Systems: A Mutual Information Based Approach",10.1007/978-3-319-69179-4_22,2017-01-01,2017,TODlate,2017,2004.0,2018.0,1.0,687.0,1396.0
+W2784251365,ENRICHMENT OF ENSEMBLE LEARNING USING K-MODES RANDOM SAMPLING,10.21917/ijsc.2017.0217,2017-10-01,2017,TODlate,2017,2004.0,2018.0,1.0,687.0,1396.0
+W2789455105,Diversity-induced weighted classifier ensemble learning,10.1109/icip.2017.8296478,2017-09-01,2017,TODlate,2017,2004.0,2018.0,1.0,687.0,1396.0
+W2775379093,Locally linear ensemble for regression,10.1016/j.ins.2017.12.022,2018-03-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2786234252,Trained Neural Networks Ensembles Weight Connections Analysis,10.1007/978-3-319-74690-6_24,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2791103717,An Ensemble-Based Approach for the Development of DSS,10.1007/978-981-10-7512-4_39,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2802750511,An Analysis of Large Data Classification using Ensemble Neural Network,10.14419/ijet.v7i2.14.11155,2018-04-06,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2808605338,Combining weak-link co-evolution binary artificial fish swarm algorithm and complementarity measure for ensemble pruning,10.3233/jifs-169685,2018-08-26,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2811081924,CovSel,10.1145/3205455.3205570,2018-07-02,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2886126675,Nature-inspired framework of ensemble learning for collaborative classification in granular computing context,10.1007/s41066-018-0122-5,2018-07-30,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2893497403,Using Bag-of-Little Bootstraps for Efficient Ensemble Learning,10.1007/978-3-030-01418-6_53,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,1188.0,1396.0
+W2893817499,Energy-Based Clustering for Pruning Heterogeneous Ensembles,10.1007/978-3-030-01418-6_34,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2895303784,Using Stacking Approaches for Machine Learning Models,10.1109/dsmp.2018.8478522,2018-08-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2899734404,EMnGA: Entropy Measure and Genetic Algorithms Based Method for Heterogeneous Ensembles Selection,10.1007/978-3-030-03496-2_30,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2903256290,Prediction confidence‐based dynamic selection and weighted integration,10.1002/cpe.5055,2018-11-28,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2904340577,Ensembles of Rough Set–Based Classifiers,10.1007/978-3-030-03895-3_7,2018-12-18,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2905156999,Bagged ensembles with tunable parameters,10.1111/coin.12198,2018-12-18,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2914956865,STRUCTURAL SYNTHESIS OF HYBRID NEURAL NETWORKS ENSEMBLES,10.18372/1990-5548.57.13242,2018-12-29,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2936174175,SSE: A New Selective Initialization Strategy for Snapshot Ensembling,10.1109/ccis.2018.8691356,2018-11-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2943808191,Softmax Regression by Using Unsupervised Ensemble Learning,10.1109/paap.2018.00041,2018-12-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W4233121299,Ensemble Methods,10.1007/978-3-319-93752-6_6,2018-06-21,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W4242380336,Signal prediction based on boosting and decision stump,10.1504/ijcse.2018.090450,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,687.0,1396.0
+W2808106560,Ensemble Pruning Based on Objection Maximization With a General Distributed Framework,10.1109/tnnls.2019.2945116,2020-09-01,2020,Tlate,2020,2004.0,2020.0,0.0,687.0,1396.0
+W2969625665,Advances in Machine Learning Modeling Reviewing Hybrid and Ensemble Methods,10.1007/978-3-030-36841-8_21,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,687.0,1396.0
+W3035269684,Special Issue on Ensemble Learning and Applications,10.3390/a13060140,2020-06-11,2020,Tlate,2020,2004.0,2020.0,0.0,687.0,1396.0
+W3035810670,Why Ensemble Techniques Are Needed,10.1007/978-1-4842-5940-5_1,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,687.0,1396.0
+W3039116728,Efficiency Analysis of Neural Networks Ensembles Using Synthetic Data,10.1109/weconf48837.2020.9131495,2020-06-01,2020,Tlate,2020,2019.0,2020.0,0.0,1396.0,1396.0
+W3066036727,Ensemble Regression Method with Pairwise Complementary Models,10.1109/wccct49810.2020.9170004,2020-05-01,2020,Tlate,2020,2004.0,2020.0,0.0,687.0,1396.0
+W3095249068,Ensembles of Networks Produced from Neural Architecture Search,10.1007/978-3-030-59851-8_14,2020-01-01,2020,Tlate,2020,2019.0,2020.0,0.0,1396.0,1396.0
+W3121876351,Random Net Implementation of MLP and LSTMs Using Averaging Ensembles of Deep Learning Models,10.1109/dasa51403.2020.9317015,2020-11-08,2020,Tlate,2020,2019.0,2020.0,0.0,1396.0,1396.0
+W4229548110,Ensemble Algorithms and Their Applications,10.3390/books978-3-03936-959-1,2020-09-16,2020,Tlate,2020,2004.0,2020.0,0.0,687.0,1396.0
+W2997283894,Research on Sampling Diversity Method in Ensemble Learning Base on Margin,10.1109/mlbdbi48998.2019.00071,2019-11-01,2019,TODlate,2019,2004.0,2021.0,2.0,687.0,1396.0
+W3121361649,Online EM-Based Ensemble Classification With Correlated Agents,10.1109/lsp.2021.3052135,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,687.0,1396.0
+W3131995483,Balancing accuracy and diversity in ensemble learning using a two-phase artificial bee colony approach,10.1016/j.asoc.2021.107212,2021-07-01,2021,Tlate,2021,2004.0,2021.0,0.0,687.0,1396.0
+W3137259102,Enhanced Ensemble Models for Predictive Modeling: A Conceptual Framework,10.1109/cspa52141.2021.9377299,2021-03-05,2021,Tlate,2021,2004.0,2021.0,0.0,687.0,1396.0
+W3143192222,Optimising Diversity in Classifier Ensembles of Classification Trees,10.1007/978-3-030-72699-7_40,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,687.0,1396.0
+W3177691784,Quit When You Can: Efficient Evaluation of Ensembles by Optimized Ordering,10.1145/3451209,2021-07-14,2021,Tlate,2021,2004.0,2021.0,0.0,687.0,1396.0
+W3198567210,Sparsely Ensembled Convolutional Neural Network Classifiers via Reinforcement Learning,10.1145/3468891.3468906,2021-04-23,2021,Tlate,2021,2019.0,2021.0,0.0,1396.0,1396.0
+W4213090800,HYBRID METHOD FOR IMAGE CLASSIFICATION,10.36713/epra9564,2022-02-21,2022,Tlate,2022,2004.0,2022.0,0.0,687.0,1396.0
+W4237787662,Temporal bagging: a new method for time-based ensemble learning,10.3906/elk-2011-41,2022-01-19,2022,Tlate,2022,2004.0,2022.0,0.0,687.0,1396.0
+W4308112567,A Survey on ensemble learning under the era of deep learning,10.1007/s10462-022-10283-5,2022-11-02,2022,Tlate,2022,2019.0,2022.0,0.0,1396.0,1396.0
+W4320063293,Ensemble Methods and Their Applications,10.4018/978-1-7998-9220-5.ch109,2022-10-14,2022,Tlate,2022,2004.0,2022.0,0.0,687.0,1396.0
+W4376852387,Effective Training-Time Stacking for Ensembling of Deep Neural Networks,10.1145/3573942.3573954,2022-09-23,2022,Tlate,2022,2019.0,2022.0,0.0,1396.0,1396.0
+W2098216970,Combining Diversity and Classification Accuracy for Ensemble Selection in Random Subspaces,10.1109/ijcnn.2006.246986,2006-01-01,2006,TOAlate,2006,2019.0,2023.0,17.0,1396.0,1396.0
+W2101758397,Choosing Parameters for Random Subspace Ensembles for fMRI Classification,10.1007/978-3-642-12127-2_6,2010-01-01,2010,TOAlate,2010,2019.0,2023.0,13.0,1396.0,1396.0
+W2027548619,An ensemble learning algorithm based on generalized attribute value partitioning,10.1117/12.902971,2011-11-20,2011,TOAlate,2011,2019.0,2023.0,12.0,1396.0,1396.0
+W1980697140,GRAMOFON: General model-selection framework based on networks,10.1016/j.neucom.2011.02.026,2012-01-01,2012,TOAlate,2012,2019.0,2023.0,11.0,1396.0,1396.0
+W2103753941,A study on the importance of selection pressure and low dimensional weak learners to produce robust ensembles,10.1145/2464576.2480775,2013-07-06,2013,TOAlate,2013,2019.0,2023.0,10.0,1396.0,1396.0
+W1968308639,An Empirical Evaluation of Boosting-BAN and Boosting-MultiTAN,10.4028/www.scientific.net/amm.513-517.506,2014-02-06,2014,TOAlate,2014,2019.0,2023.0,9.0,1396.0,1396.0
+W2094449417,Boosting of Neural Networks over MNIST Data,10.5220/0005131802560263,2014-01-01,2014,TOAlate,2014,2019.0,2023.0,9.0,1396.0,1396.0
+W4394085624,Appendix C. Model metrics correlating strength of component and ensemble density feedbacks across magnitudes of statistical support for ensemble (EREN) and component (ERCF) feedback.,10.6084/m9.figshare.3553782,2016-01-01,2016,TOAlate,2016,2019.0,2023.0,7.0,1396.0,1396.0
+W2784247833,A comparative study of ensemble back-propagation neural network for the regression problems,10.1109/incit.2017.8257853,2017-11-01,2017,TOAlate,2017,2019.0,2023.0,6.0,1396.0,1396.0
+W2791691546,Deep Super Learner: A Deep Ensemble for Classification Problems,10.1007/978-3-319-89656-4_7,2018-01-01,2018,TOAlate,2018,2019.0,2023.0,5.0,1396.0,1396.0
+W2793015149,The Apparent Paradox of Complexity in Ensemble Modeling *,10.1016/b978-0-12-416632-5.00016-5,2018-01-01,2018,TOAlate,2018,2019.0,2023.0,5.0,1396.0,1396.0
+W2888098137,Approximation of Ensemble Boundary Using Spectral Coefficients,10.1109/tnnls.2018.2861579,2019-04-01,2019,TODlate,2019,2019.0,2023.0,4.0,1396.0,1396.0
+W2938102507,A comprehensive study in assembling deep convolutional neural networks for image classification,10.1117/12.2516143,2019-04-17,2019,TODlate,2019,2019.0,2023.0,4.0,1396.0,1396.0
+W2941628744,A novel ensembling method to boost performance of neural networks,10.1080/0952813x.2019.1610799,2019-04-26,2019,TODlate,2019,2019.0,2023.0,4.0,1396.0,1396.0
+W2954268824,Vertical and Horizontal Data Partitioning for Classifier Ensemble Learning,10.1007/978-3-030-19738-4_10,2019-05-08,2019,TODlate,2019,2019.0,2023.0,4.0,1396.0,1396.0
+W2968809299,Complexity Approximation of Classification Task for Large Dataset Ensemble Artificial Neural Networks,10.1007/978-981-13-1799-6_21,2019-01-01,2019,TODlate,2019,2019.0,2023.0,4.0,1396.0,1396.0
+W3102888966,The MBPEP: a deep ensemble pruning algorithm providing high quality uncertainty prediction,10.1007/s10489-019-01421-8,2019-02-13,2019,TODlate,2019,2019.0,2023.0,4.0,1396.0,1396.0
+W3008660552,The NN-Stacking: Feature weighted linear stacking through neural networks,10.1016/j.neucom.2020.02.073,2020-07-01,2020,TODlate,2020,2019.0,2023.0,3.0,1396.0,1396.0
+W3008725296,Random Cropping Ensemble Neural Network for Image Classification in a Robotic Arm Grasping System,10.1109/tim.2020.2976420,2020-09-01,2020,TODlate,2020,2019.0,2023.0,3.0,1396.0,1396.0
+W3023009576,Ensemble Method Combination: Bagging and Boosting,10.1007/978-981-15-3242-9_38,2020-01-01,2020,TODlate,2020,2019.0,2023.0,3.0,1396.0,1396.0
+W3047356309,When the average model knows best,10.1063/10.0001749,2020-08-03,2020,TODlate,2020,2019.0,2023.0,3.0,1396.0,1396.0
+W3196445820,Machine Learning and Ensemble Methods,10.1007/978-981-16-4702-4_2,2021-08-29,2021,TODlate,2021,2019.0,2023.0,2.0,1396.0,1396.0
+W3201425943,A Novel Ensemble Method of RVFL For Classification Problem,10.1109/ijcnn52387.2021.9533836,2021-07-18,2021,TODlate,2021,2019.0,2023.0,2.0,1396.0,1396.0
+W3207782763,Building heterogeneous ensembles by pooling homogeneous ensembles,10.1007/s13042-021-01442-1,2021-10-13,2021,TODlate,2021,2019.0,2023.0,2.0,1396.0,1396.0
+W4200390302,Ensemble Learning,10.1017/9781108938051.012,2021-10-31,2021,TODlate,2021,2019.0,2023.0,2.0,1396.0,1396.0
+W4213344362,Metalearning in Ensemble Methods,10.1007/978-3-030-67024-5_10,2022-01-01,2022,TODlate,2022,2019.0,2023.0,1.0,1396.0,1396.0
+W4306316980,Ensemble Learning Methods for Dirty Data,10.1145/3511808.3558584,2022-10-17,2022,TODlate,2022,2019.0,2023.0,1.0,1396.0,1396.0
+W4378903690,Boosting With Prior for Accurate Classification,10.1109/access.2023.3281685,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4382599672,A Method for Improving the Performance of Ensemble Neural Networks by Introducing Randomization into Their Training Data,10.3390/knowledge3030021,2023-06-28,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4383873493,Adaptive neural network ensemble using prediction frequency,10.1093/jcde/qwad071,2023-07-04,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4385767982,Differentiable Model Selection for Ensemble Learning,10.24963/ijcai.2023/217,2023-08-01,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4386773967,Transfer Learning and Ensemble Learning,10.1007/978-981-99-4823-9_7,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4386822411,Ensemble Learning Based on Group Decision Making Using Projection Method,10.23919/ccc58697.2023.10239728,2023-07-24,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4390905755,Annealing-Based Optimization for Selecting Training Space in Ensemble Learning,10.1109/icaicta59291.2023.10390142,2023-10-07,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4391093881,Neural Networks Voting for Projection Based Ensemble Classifiers,10.1109/bigdata59044.2023.10386944,2023-12-15,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4391549732,Exploring Model Learning Heterogeneity for Boosting Ensemble Robustness,10.1109/icdm58522.2023.00074,2023-12-01,2023,Tlate,2023,2019.0,2023.0,0.0,1396.0,1396.0
+W4384787431,Bagging and Boosting Fine-Tuning for Ensemble Learning,10.1109/tai.2023.3296685,2024-04-01,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4388664281,Star algorithm for neural network ensembling,10.1016/j.neunet.2023.11.020,2024-02-01,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4392405612,Efficient Ensemble via Rotation-Based Self-Supervised Learning Technique and Multi-Input Multi-Output Network,10.1109/access.2024.3373692,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4392504297,DESReg: Dynamic Ensemble Selection library for Regression tasks,10.1016/j.neucom.2024.127487,2024-05-01,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4393372941,Ensemble Aggregation Approaches for Functional Optimization,10.1007/978-3-031-47686-0_18,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4396670486,Reducing the volume of computations when building analogs of neural networks for the first stage of an ensemble classifier with stacking,10.15587/1729-4061.2024.299734,2024-04-30,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4396860666,Making a Better Logistic Regression Model Using Ensemble Learning,10.22214/ijraset.2024.61846,2024-05-31,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0
+W4399418695,Direct vs. Cross-Validated Stacking in Ensemble Learning: Evaluating the Trade-Off between Inference Time and Generalizability on Fashion-MNIST,10.1145/3651671.3651764,2024-02-02,2024,Tlate,2024,2019.0,2024.0,0.0,1396.0,1396.0

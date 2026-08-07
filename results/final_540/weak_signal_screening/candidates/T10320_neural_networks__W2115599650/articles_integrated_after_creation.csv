@@ -1,13 +1,35 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1571413273,Minimally disturbing learning,10.1007/bfb0035891,1991-01-01,1991,TOAlate,1991,2002.0,2004.0,13.0,531.0,539.0,0.9995,0.0004999999999999
-W2005477044,Reassessment of catastrophic interference,10.1097/00001756-200410250-00024,2004-10-01,2004,Tlate,2004,2002.0,2004.0,0.0,531.0,539.0,0.9782,0.0218
-W2094045709,Are multi-layer backpropagation networks catastrophically amnesic?,10.1111/j.1467-9450.2004.00417.x,2004-11-01,2004,Tlate,2004,2002.0,2004.0,0.0,531.0,539.0,0.992,0.008
-W2127104373,Sequential learning in neural networks: A review and a discussion of pseudorehearsal based methods,10.3233/ida-2004-8306,2004-08-13,2004,Tlate,2004,2002.0,2004.0,0.0,531.0,539.0,0.9882,0.0118
-W1971697411,Mitigation of catastrophic interference in neural networks using a fixed expansion layer,10.1109/mwscas.2012.6292123,2012-08-01,2012,Tlate,2012,2002.0,2012.0,0.0,531.0,539.0,0.9999,9.9999999999989e-05
-W1980326979,Neuron clustering for mitigating catastrophic forgetting in feedforward neural networks,10.1109/cidue.2014.7007868,2014-12-01,2014,Tlate,2014,2002.0,2014.0,0.0,531.0,539.0,0.9997,0.0002999999999999
-W1996340400,Unsupervised neuron selection for mitigating catastrophic forgetting in neural networks,10.1109/mwscas.2014.6908585,2014-08-01,2014,Tlate,2014,2002.0,2014.0,0.0,531.0,539.0,0.9991,0.0009
-W2296394872,Sequential Covariance-Matrix Estimation with Application to Mitigating Catastrophic Forgetting,10.1109/icmla.2015.109,2015-12-01,2015,Tlate,2015,2002.0,2015.0,0.0,531.0,539.0,0.9965,0.0034999999999999
-W2607273677,Avoiding Catastrophic Forgetting,10.1016/j.tics.2017.04.001,2017-06-01,2017,Tlate,2017,2002.0,2017.0,0.0,539.0,539.0,0.9709,0.0291
-W2798692738,Reduction of catastrophic forgetting for multilayer neural networks trained by no-prop algorithm,10.1109/icoiact.2018.8350665,2018-03-01,2018,Tlate,2018,2002.0,2018.0,0.0,539.0,539.0,0.9979,0.0020999999999999
-W3162882561,Implementation of Genetic Pseudo Rehearsal,10.1007/978-3-030-76423-4_13,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,539.0,539.0,0.9926,0.0073999999999999
-W4200019856,The Role Weights Play in Catastrophic Forgetting,10.1109/iscmi53840.2021.9654815,2021-11-26,2021,Tlate,2021,2002.0,2021.0,0.0,539.0,539.0,0.9877,0.0122999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2105472281,Hypertransfer in Neural Networks,10.1080/095400996116901,1996-06-01,1996,Tlate,1996,1995.0,1996.0,0.0,563.0,351.0
+W435593358,Inward relearning: A step towards long-term memory,10.1007/3-540-61510-5_149,1996-01-01,1996,Tlate,1996,1995.0,1996.0,0.0,563.0,351.0
+W113579815,Local Learning Algorithms for Sequential Tasks in Neural Networks,10.20965/jaciii.1998.p0221,1998-12-20,1998,Tlate,1998,1992.0,1998.0,0.0,351.0,351.0
+W1977544285,Pseudo-recurrent Connectionist Networks: An Approach to the 'Sensitivity-Stability' Dilemma,10.1080/095400997116595,1997-12-01,1997,TODlate,1997,1992.0,1999.0,2.0,351.0,351.0
+W2052089281,Catastrophic forgetting in simple networks: an analysis of the pseudorehearsal solution,10.1088/0954-898x_10_3_302,1999-01-01,1999,Tlate,1999,1992.0,1999.0,0.0,351.0,351.0
+W2060277733,Catastrophic forgetting in connectionist networks,10.1016/s1364-6613(99)01294-2,1999-04-01,1999,Tlate,1999,1992.0,1999.0,0.0,351.0,351.0
+W4252768795,Catastrophic forgetting in simple networks: an analysis of the pseudorehearsal solution,10.1088/0954-898x/10/3/302,1999-08-01,1999,Tlate,1999,1992.0,1999.0,0.0,351.0,351.0
+W1828300757,Interference and discrimination in trained networks by the backpropagation algorithm,10.1109/annes.1993.323082,2002-12-30,2002,Tlate,2002,1992.0,2002.0,0.0,351.0,351.0
+W2110048843,Using Noise to Compute Error Surfaces in Connectionist Networks: A Novel Means of Reducing Catastrophic Forgetting,10.1162/08997660260028700,2002-07-01,2002,Tlate,2002,1992.0,2002.0,0.0,351.0,351.0
+W2150595230,Catastrophic forgetting in neural networks: the role of rehearsal mechanisms,10.1109/annes.1993.323080,2002-12-30,2002,Tlate,2002,1992.0,2002.0,0.0,351.0,351.0
+W2162377113,Maintaining stability during new learning in neural networks,10.1109/icsmc.1997.633048,2002-11-23,2002,Tlate,2002,1992.0,2002.0,0.0,351.0,351.0
+W1995360159,Size invariance does not hold for connectionist models: dangers of using a toy model,10.1097/00001756-200403010-00036,2004-03-01,2004,Tlate,2004,1992.0,2004.0,0.0,351.0,351.0
+W2005477044,Reassessment of catastrophic interference,10.1097/00001756-200410250-00024,2004-10-01,2004,Tlate,2004,1992.0,2004.0,0.0,351.0,351.0
+W2094045709,Are multi-layer backpropagation networks catastrophically amnesic?,10.1111/j.1467-9450.2004.00417.x,2004-11-01,2004,Tlate,2004,1992.0,2004.0,0.0,351.0,351.0
+W2127104373,Sequential learning in neural networks: A review and a discussion of pseudorehearsal based methods,10.3233/ida-2004-8306,2004-08-13,2004,Tlate,2004,1992.0,2004.0,0.0,351.0,351.0
+W2169969772,Self-refreshing memory in artificial neural networks: learning temporal sequences without catastrophic forgetting,10.1080/09540090412331271199,2004-06-01,2004,Tlate,2004,1992.0,2004.0,0.0,351.0,351.0
+W3006236509,Sequential learning in neural networks: A review and a discussion of pseudorehearsal based methods,10.5555/1293831.1293837,2004-08-01,2004,Tlate,2004,1992.0,2004.0,0.0,351.0,351.0
+W1971697411,Mitigation of catastrophic interference in neural networks using a fixed expansion layer,10.1109/mwscas.2012.6292123,2012-08-01,2012,TODlate,2012,1992.0,2014.0,2.0,351.0,351.0
+W1980326979,Neuron clustering for mitigating catastrophic forgetting in feedforward neural networks,10.1109/cidue.2014.7007868,2014-12-01,2014,Tlate,2014,1992.0,2014.0,0.0,351.0,351.0
+W1996340400,Unsupervised neuron selection for mitigating catastrophic forgetting in neural networks,10.1109/mwscas.2014.6908585,2014-08-01,2014,Tlate,2014,1992.0,2014.0,0.0,351.0,351.0
+W2080515731,Multilayered neural network with structural lateral inhibition for incremental learning and conceptualization,10.1016/j.biosystems.2014.01.006,2014-04-01,2014,Tlate,2014,1992.0,2014.0,0.0,351.0,351.0
+W2296394872,Sequential Covariance-Matrix Estimation with Application to Mitigating Catastrophic Forgetting,10.1109/icmla.2015.109,2015-12-01,2015,Tlate,2015,1992.0,2015.0,0.0,351.0,351.0
+W1988241771,Recurrent neural network architecture with pre-synaptic inhibition for incremental learning,10.1016/j.neunet.2006.06.005,2006-10-01,2006,TODlate,2006,1992.0,2017.0,11.0,351.0,351.0
+W2607273677,Avoiding Catastrophic Forgetting,10.1016/j.tics.2017.04.001,2017-06-01,2017,Tlate,2017,1992.0,2017.0,0.0,351.0,351.0
+W2792568620,Note on the quadratic penalties in elastic weight consolidation,10.1073/pnas.1717042115,2018-02-20,2018,Tlate,2018,1992.0,2018.0,0.0,351.0,351.0
+W2798692738,Reduction of catastrophic forgetting for multilayer neural networks trained by no-prop algorithm,10.1109/icoiact.2018.8350665,2018-03-01,2018,Tlate,2018,1992.0,2018.0,0.0,351.0,351.0
+W3011396305,Prevention of catastrophic interference and imposing active forgetting with generative methods,10.1016/j.neucom.2020.03.024,2020-08-01,2020,Tlate,2020,1992.0,2020.0,0.0,351.0,351.0
+W3097118174,Supplementary Materials Sections 1 and 2 from Integration of new information in memory: new insights from a complementary learning systems perspective,10.6084/m9.figshare.11912121.v2,2020-03-17,2020,Tlate,2020,1992.0,2020.0,0.0,351.0,351.0
+W1571413273,Minimally disturbing learning,10.1007/bfb0035891,1991-01-01,1991,TOAlate,1991,1992.0,2021.0,30.0,351.0,351.0
+W3111937515,"Learn More, Forget Less: Cues from Human Brain",10.1007/978-3-030-69538-5_12,2021-01-01,2021,Tlate,2021,1992.0,2021.0,0.0,351.0,351.0
+W3125325580,Prediction Error-Driven Memory Consolidation for Continual Learning: On the Case of Adaptive Greenhouse Models,10.1007/s13218-020-00700-8,2021-01-27,2021,Tlate,2021,1992.0,2021.0,0.0,351.0,351.0
+W3162882561,Implementation of Genetic Pseudo Rehearsal,10.1007/978-3-030-76423-4_13,2021-01-01,2021,Tlate,2021,1992.0,2021.0,0.0,351.0,351.0
+W4200019856,The Role Weights Play in Catastrophic Forgetting,10.1109/iscmi53840.2021.9654815,2021-11-26,2021,Tlate,2021,1992.0,2021.0,0.0,351.0,351.0
+W4283583520,Learning in deep neural networks and brains with similarity-weighted interleaved learning,10.1073/pnas.2115229119,2022-06-27,2022,Tlate,2022,1992.0,2022.0,0.0,351.0,351.0

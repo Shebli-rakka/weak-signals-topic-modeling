@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2005444247,Learning algorithms for neural networks with ternary weights,10.1016/0893-6080(88)90203-1,1988-01-01,1988,TOAfirst,1988,1993.0,1993.0,5.0,346.0,,0.9896,0.0103999999999999
-W1984170997,Enhancing U.S. competitiveness through federal scientific and technical information: Issues and opportunities,10.1016/0740-624x(90)90057-u,1990-01-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,346.0,,0.9858,0.0141999999999999
-W2040593995,Analysis of effects of quantisation in multilayer neural networks using statistical model,10.1049/el:19910745,1991-01-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,346.0,346.0,0.9961,0.0039
-W2127665191,Effects of limited precision weight values on the accuracy of feedforward networks,10.1109/ijcnn.1991.155644,1991-01-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,346.0,,0.9597,0.0403
-W2102696274,Analysis of the effects of quantization in multilayer neural networks using a statistical model,10.1109/72.125876,1992-03-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,346.0,346.0,0.9954,0.0046
-W1988495645,Neural network processing to minimize quantization losses,10.1117/12.160462,1993-11-01,1993,Tfirst,1993,1993.0,1993.0,0.0,346.0,,0.9938,0.0061999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2005444247,Learning algorithms for neural networks with ternary weights,10.1016/0893-6080(88)90203-1,1988-01-01,1988,TOAfirst,1988,1993.0,1993.0,5.0,393.0,
+W1984170997,Enhancing U.S. competitiveness through federal scientific and technical information: Issues and opportunities,10.1016/0740-624x(90)90057-u,1990-01-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,393.0,1999.0
+W2040593995,Analysis of effects of quantisation in multilayer neural networks using statistical model,10.1049/el:19910745,1991-01-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,393.0,2454.0
+W2127665191,Effects of limited precision weight values on the accuracy of feedforward networks,10.1109/ijcnn.1991.155644,1991-01-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,393.0,
+W2102696274,Analysis of the effects of quantization in multilayer neural networks using a statistical model,10.1109/72.125876,1992-03-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,393.0,2454.0
+W1988495645,Neural network processing to minimize quantization losses,10.1117/12.160462,1993-11-01,1993,Tfirst,1993,1993.0,1993.0,0.0,393.0,

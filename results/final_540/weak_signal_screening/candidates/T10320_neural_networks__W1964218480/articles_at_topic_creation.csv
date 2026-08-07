@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2120062326,Learning internal representations in the Coulomb energy network,10.1109/icnn.1988.23857,1988-01-01,1988,TOAfirst,1988,1999.0,1999.0,11.0,721.0,721.0,0.9998,0.0001999999999999
-W2156341247,Invariant object recognition based on a neural network of cascaded RCE nets,10.1109/ijcnn.1990.137800,1990-01-01,1990,TOAfirst,1990,1999.0,1999.0,9.0,721.0,721.0,0.9938,0.0061999999999999
-W2008659271,Neural network model for realtime adaptation to rapidly changing environments,10.1002/scj.4690221305,1991-01-01,1991,TOAfirst,1991,1999.0,1999.0,8.0,721.0,721.0,0.999,0.001
-W1964218480,Modified restricted Coulomb energy neural network,10.1049/el:19931307,1993-01-01,1993,TOAfirst,1993,1999.0,1999.0,6.0,721.0,721.0,0.9988,0.0011999999999999
-W2312094638,Coulomb Potential Learning,10.1142/9789812795885_0022,1995-09-01,1995,TOAfirst,1995,1999.0,1999.0,4.0,721.0,721.0,0.9989,0.0010999999999999
-W2725226683,Hyper Rectangular Fuzzy set Learning Network,10.1016/s1474-6670(17)56931-1,1999-07-01,1999,Tfirst,1999,1999.0,1999.0,0.0,721.0,721.0,0.9919,0.0080999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2120062326,Learning internal representations in the Coulomb energy network,10.1109/icnn.1988.23857,1988-01-01,1988,TOAfirst,1988,1999.0,1999.0,11.0,811.0,811.0
+W2156341247,Invariant object recognition based on a neural network of cascaded RCE nets,10.1109/ijcnn.1990.137800,1990-01-01,1990,TOAfirst,1990,1999.0,1999.0,9.0,811.0,811.0
+W2008659271,Neural network model for realtime adaptation to rapidly changing environments,10.1002/scj.4690221305,1991-01-01,1991,TOAfirst,1991,1999.0,1999.0,8.0,811.0,811.0
+W1964218480,Modified restricted Coulomb energy neural network,10.1049/el:19931307,1993-01-01,1993,TOAfirst,1993,1999.0,1999.0,6.0,811.0,811.0
+W2312094638,Coulomb Potential Learning,10.1142/9789812795885_0022,1995-09-01,1995,TOAfirst,1995,1999.0,1999.0,4.0,811.0,811.0
+W2725226683,Hyper Rectangular Fuzzy set Learning Network,10.1016/s1474-6670(17)56931-1,1999-07-01,1999,Tfirst,1999,1999.0,1999.0,0.0,811.0,811.0

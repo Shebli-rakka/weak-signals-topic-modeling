@@ -1,12 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2117936065,The Principle of Minimum Chemical Distance(PMCD),10.1002/anie.198004953,1980-07-01,1980,TOAfirst,1980,1996.0,1996.0,16.0,200.0,,0.9952,0.0048
-W2046158554,Automatic perception of reactivity characteristics of molecular structures directed to the planning of organic synthesis,10.1016/0898-5529(88)90007-3,1988-01-01,1988,TOAfirst,1988,1996.0,1996.0,8.0,200.0,1311.0,0.9965,0.0034999999999999
-W1992956987,A group contribution approach to computer‐aided molecular design,10.1002/aic.690370905,1991-09-01,1991,TOAfirst,1991,1996.0,1996.0,5.0,200.0,1311.0,0.9951,0.0049
-W2021588253,A combinatorial optimization approach to molecular design,10.1088/0957-4484/2/3/006,1991-07-01,1991,TOAfirst,1991,1996.0,1996.0,5.0,200.0,1311.0,0.999,0.001
-W417718006,Molecular Design - Chemical Structure Generation from the Properties of Pure Organic Compounds,10.1016/c2009-0-10089-2,1992-01-01,1992,TOAfirst,1992,1996.0,1996.0,4.0,200.0,1311.0,0.9514,0.0485999999999999
-W2110025831,Computer aided molecular and mixture design with specified property constraints,10.1016/0378-3812(93)87126-l,1993-02-01,1993,TOAfirst,1993,1996.0,1996.0,3.0,200.0,1311.0,0.9978,0.0021999999999999
-W2068110511,Computer-aided molecular design using genetic algorithms,10.1016/0098-1354(93)e0023-3,1994-09-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,200.0,1311.0,0.9949,0.0050999999999999
-W1592747335,Searching Spaces of Discrete Solutions: The Design of Molecules Possessing Desired Physical Properties,10.1016/s0065-2377(08)60075-7,1995-01-01,1995,TOAfirst,1995,1996.0,1996.0,1.0,200.0,1311.0,0.9998,0.0001999999999999
-W1971989870,Novel Mathematical Programming Model for Computer Aided Molecular Design,10.1021/ie9601920,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,200.0,1311.0,0.9769,0.0231
-W2088515272,Optimal Computer-Aided Molecular Design: A Polymer Design Case Study,10.1021/ie960096z,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,200.0,1311.0,0.9965,0.0034999999999999
-W2134272838,Molecular structure based estimation of properties for process design,10.1016/0378-3812(95)02874-9,1996-03-01,1996,Tfirst,1996,1996.0,1996.0,0.0,200.0,1311.0,0.995,0.005
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2046158554,Automatic perception of reactivity characteristics of molecular structures directed to the planning of organic synthesis,10.1016/0898-5529(88)90007-3,1988-01-01,1988,TOAfirst,1988,1998.0,1998.0,10.0,234.0,234.0
+W1992956987,A group contribution approach to computer‐aided molecular design,10.1002/aic.690370905,1991-09-01,1991,TOAfirst,1991,1998.0,1998.0,7.0,234.0,234.0
+W2021588253,A combinatorial optimization approach to molecular design,10.1088/0957-4484/2/3/006,1991-07-01,1991,TOAfirst,1991,1998.0,1998.0,7.0,234.0,234.0
+W417718006,Molecular Design - Chemical Structure Generation from the Properties of Pure Organic Compounds,10.1016/c2009-0-10089-2,1992-01-01,1992,TOAfirst,1992,1998.0,1998.0,6.0,234.0,234.0
+W2110025831,Computer aided molecular and mixture design with specified property constraints,10.1016/0378-3812(93)87126-l,1993-02-01,1993,TOAfirst,1993,1998.0,1998.0,5.0,234.0,234.0
+W2068110511,Computer-aided molecular design using genetic algorithms,10.1016/0098-1354(93)e0023-3,1994-09-01,1994,TOAfirst,1994,1998.0,1998.0,4.0,234.0,234.0
+W1592747335,Searching Spaces of Discrete Solutions: The Design of Molecules Possessing Desired Physical Properties,10.1016/s0065-2377(08)60075-7,1995-01-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,234.0,234.0
+W1971989870,Novel Mathematical Programming Model for Computer Aided Molecular Design,10.1021/ie9601920,1996-01-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,234.0,234.0
+W1991619291,The Coding of the Three-Dimensional Structure of Molecules by Molecular Transforms and Its Application to Structure-Spectra Correlations and Studies of Biological Activity,10.1021/ci950164c,1996-01-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,234.0,
+W2088515272,Optimal Computer-Aided Molecular Design: A Polymer Design Case Study,10.1021/ie960096z,1996-01-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,234.0,234.0
+W2134272838,Molecular structure based estimation of properties for process design,10.1016/0378-3812(95)02874-9,1996-03-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,234.0,234.0
+W2132895267,Optimal molecular design under property prediction uncertainty,10.1002/aic.690430514,1997-05-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,234.0,234.0
+W2062878440,Computer-aided molecular design with simulated annealing and molecular graphs,10.1016/s0098-1354(98)00108-2,1998-03-01,1998,Tfirst,1998,1998.0,1998.0,0.0,234.0,234.0
+W2072922906,A combinatorial approach for generating candidate molecules with desired properties based on group contribution,10.1016/s0098-1354(97)00253-6,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,234.0,234.0
+W2149714238,Optimization in product design with properties correlated with topological indices,10.1016/s0098-1354(97)00257-3,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,234.0,234.0

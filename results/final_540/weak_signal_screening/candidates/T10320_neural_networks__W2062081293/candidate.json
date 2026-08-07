@@ -3,44 +3,44 @@
   "candidate_id": "T10320_neural_networks__W2062081293",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 1,
-      "Tfirst": 4,
-      "Tlate": 38
+      "TODlate": 8,
+      "Tfirst": 1,
+      "Tlate": 39
     },
-    "articles_at_topic_creation": 30,
+    "articles_at_topic_creation": 7,
     "articles_in_same_final_topic": 49,
-    "articles_integrated_after_creation": 43,
+    "articles_integrated_after_creation": 48,
     "creation_taxonomy_counts": {
-      "TOAfirst": 19,
-      "Tfirst": 11
+      "TOAfirst": 5,
+      "Tfirst": 2
     }
   },
   "date": "1981-12-01",
   "doi": "10.1016/0020-0190(81)90124-1",
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
-  "max_toafirst_votes": 9,
-  "max_toalate_votes": 3,
-  "n_supporting_settings": 19,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 6,
+  "n_supporting_settings": 10,
   "reference_configuration": {
-    "alignment_threshold": 0.7,
-    "config_id": 167,
-    "hdbscan_min_cluster_size": 10,
-    "hdbscan_min_samples": 10,
+    "alignment_threshold": 0.5,
+    "config_id": 172,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p7_mcs10",
+    "setting_id": "d20_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p7_mcs10/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d20_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 1981,
-    "TI": 2010.0,
-    "TT": 2010.0,
-    "final_global_topic_id": 383.0,
-    "global_topic_id_at_TI": 921.0,
-    "integration_delay_years": 29.0,
+    "TI": 2002.0,
+    "TT": 2002.0,
+    "final_global_topic_id": 2758.0,
+    "global_topic_id_at_TI": 1081.0,
+    "integration_delay_years": 21.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "On the complexity of vector computations in binary tree machines",

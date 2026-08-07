@@ -1,7 +1,19 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2119897049,Urinary concentrations of ADAM 12 from breast cancer patients pre- and post-surgery vs. cancer-free controls: a clinical study for biomarker validation,10.1186/1477-5751-13-5,2014-04-01,2014,Tlate,2014,2012.0,2014.0,0.0,677.0,677.0,0.981,0.019
-W2106061166,The Effect of ADAM8 on the Proliferation and Apoptosis of Hepatocytes and Hepatoma Carcinoma Cells,10.1002/jbt.21737,2015-08-21,2015,Tlate,2015,2012.0,2015.0,0.0,677.0,677.0,0.9956,0.0043999999999999
-W2367342910,An improved fluorescent substrate for assaying soluble and membrane-associated ADAM family member activities,10.1016/j.ab.2016.05.001,2016-08-01,2016,Tlate,2016,2012.0,2016.0,0.0,677.0,677.0,0.9966,0.0033999999999999
-W3127394519,Contribution of ADAM17 and related ADAMs in cardiovascular diseases,10.1007/s00018-021-03779-w,2021-02-11,2021,Tlate,2021,2012.0,2021.0,0.0,677.0,677.0,0.985,0.015
-W3157086785,Expression of a Disintegrin and Metalloprotease 10 Gene Polymorphisms in a Cohort of Egyptian Patients with Hepatocellular Carcinoma,10.2174/1573394717666210427122703,2021-11-01,2021,Tlate,2021,2012.0,2021.0,0.0,677.0,677.0,0.9586,0.0413999999999999
-W4362567009,Pan-cancer analysis of ADAMs: A promising biomarker for prognosis and response to chemotherapy and immunotherapy,10.3389/fgene.2023.1105900,2023-04-04,2023,Tlate,2023,2012.0,2023.0,0.0,677.0,677.0,0.9995,0.0004999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2027315769,A Computational Model for Predicting ADAM17 Substrate Specificity,10.4028/www.scientific.net/amr.740.525,2013-08-01,2013,Tlate,2013,1995.0,2013.0,0.0,181.0,1280.0
+W2036126523,Binding as a Rate-Limiting Step for Substrate Recognition of ADAM17,10.4028/www.scientific.net/amr.717.244,2013-07-01,2013,Tlate,2013,1995.0,2013.0,0.0,181.0,1280.0
+W2253614332,Selective Arylsulfonamide Inhibitors of ADAM-17: Hit Optimization and Activity in Ovarian Cancer Cell Models,10.1021/jm4011753,2013-10-04,2013,Tlate,2013,1995.0,2013.0,0.0,181.0,1280.0
+W2311866358,SMARTer design of a novel structure‐based ADAM8 inhibitor to combat pancreatic cancer,10.1096/fasebj.27.1_supplement.lb177,2013-04-01,2013,Tlate,2013,1995.0,2013.0,0.0,181.0,1280.0
+W2023096887,Molecular interaction network and pathway studies of ADAM33 potentially relevant to asthma,10.1016/j.anai.2014.07.009,2014-10-01,2014,Tlate,2014,1995.0,2014.0,0.0,181.0,1280.0
+W2119897049,Urinary concentrations of ADAM 12 from breast cancer patients pre- and post-surgery vs. cancer-free controls: a clinical study for biomarker validation,10.1186/1477-5751-13-5,2014-04-01,2014,Tlate,2014,1995.0,2014.0,0.0,181.0,1280.0
+W2106061166,The Effect of ADAM8 on the Proliferation and Apoptosis of Hepatocytes and Hepatoma Carcinoma Cells,10.1002/jbt.21737,2015-08-21,2015,Tlate,2015,1995.0,2015.0,0.0,181.0,1280.0
+W2201728328,Deletions in the cytoplasmic domain of iRhom1 and iRhom2 promote shedding of the TNF receptor by the protease ADAM17,10.1126/scisignal.aac5356,2015-11-03,2015,Tlate,2015,1995.0,2015.0,0.0,181.0,1280.0
+W2367342910,An improved fluorescent substrate for assaying soluble and membrane-associated ADAM family member activities,10.1016/j.ab.2016.05.001,2016-08-01,2016,Tlate,2016,1995.0,2016.0,0.0,181.0,1280.0
+W2808015636,In Search of Selectivity in Inhibition of ADAM10,10.1021/acsmedchemlett.8b00163,2018-06-11,2018,Tlate,2018,1995.0,2018.0,0.0,181.0,1280.0
+W2916253897,Structural exploration of arylsulfonamide-based ADAM17 inhibitors through validated comparative multi-QSAR modelling studies,10.1016/j.molstruc.2019.02.081,2019-06-01,2019,Tlate,2019,1995.0,2019.0,0.0,181.0,1280.0
+W3127394519,Contribution of ADAM17 and related ADAMs in cardiovascular diseases,10.1007/s00018-021-03779-w,2021-02-11,2021,Tfirst,2021,2021.0,2021.0,0.0,1280.0,1280.0
+W3157086785,Expression of a Disintegrin and Metalloprotease 10 Gene Polymorphisms in a Cohort of Egyptian Patients with Hepatocellular Carcinoma,10.2174/1573394717666210427122703,2021-11-01,2021,Tfirst,2021,2021.0,2021.0,0.0,1280.0,1280.0
+W3195282258,In-silicoevidence of ADAM metalloproteinase pathology in cancer signaling networks,10.1080/07391102.2021.1964602,2021-08-17,2021,Tfirst,2021,2021.0,2021.0,0.0,1280.0,1280.0
+W4210449127,In Silico and Experimental ADAM17 Kinetic Modeling as Basis for Future Screening System for Modulators,10.3390/ijms23031368,2022-01-25,2022,Tlate,2022,2021.0,2022.0,0.0,1280.0,1280.0
+W4307189929,Identification of Molecular Determinants in iRhoms1 and 2 That Contribute to the Substrate Selectivity of Stimulated ADAM17,10.3390/ijms232112796,2022-10-24,2022,Tlate,2022,2021.0,2022.0,0.0,1280.0,1280.0
+W4309072593,In Silico Evaluation of Nonsynonymous SNPs in Human ADAM33: The Most Common Form of Genetic Association to Asthma Susceptibility,10.1155/2022/1089722,2022-11-12,2022,Tlate,2022,2021.0,2022.0,0.0,1280.0,1280.0
+W4362567009,Pan-cancer analysis of ADAMs: A promising biomarker for prognosis and response to chemotherapy and immunotherapy,10.3389/fgene.2023.1105900,2023-04-04,2023,Tlate,2023,2021.0,2023.0,0.0,1280.0,1280.0

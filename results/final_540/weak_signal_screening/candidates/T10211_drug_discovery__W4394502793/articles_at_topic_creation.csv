@@ -1,7 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4394353203,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v4,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,1827.0,1827.0,0.9719,0.0281
-W4394502793,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v3,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,1827.0,1827.0,0.9718,0.0282
-W2410091626,Benchmarking the next generation of homology inference tools,10.1093/bioinformatics/btw305,2016-06-01,2016,Tfirst,2016,2016.0,2016.0,0.0,1827.0,1827.0,0.977,0.023
-W2511037353,Reenacting of Phylogenetic Tree for Cyclooxygenase DNA Sequences by using MUSCLE,10.17485/ijst/2016/v9i30/99059,2016-08-19,2016,Tfirst,2016,2016.0,2016.0,0.0,1827.0,1827.0,0.9896,0.0103999999999999
-W4394165292,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v6,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,1827.0,1827.0,0.9719,0.0281
-W4394394823,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v5,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,1827.0,1827.0,0.9718,0.0282
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2003090712,pANT: A Method for the Pairwise Assessment of Nonfunctionalization Times of Processed Pseudogenes,10.1093/molbev/msg202,2003-06-27,2003,TOAfirst,2003,2016.0,2016.0,13.0,1865.0,1865.0
+W2143074467,Do Older Taxa Have Older Proteins?,10.1515/znc-2004-5-629,2004-06-01,2004,TOAfirst,2004,2016.0,2016.0,12.0,1865.0,1865.0
+W2071227369,Population Genetics of Translational Robustness,10.1534/genetics.105.051300,2006-05-01,2006,TOAfirst,2006,2016.0,2016.0,10.0,1865.0,1865.0
+W2156521200,Positive selection drives a correlation between non-synonymous/synonymous divergence and functional divergence,10.1093/bioinformatics/btn205,2008-04-28,2008,TOAfirst,2008,2016.0,2016.0,8.0,1865.0,1865.0
+W4394353203,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v4,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,1865.0,1865.0
+W4394502793,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v3,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,1865.0,1865.0
+W2410091626,Benchmarking the next generation of homology inference tools,10.1093/bioinformatics/btw305,2016-06-01,2016,Tfirst,2016,2016.0,2016.0,0.0,1865.0,1865.0
+W2511037353,Reenacting of Phylogenetic Tree for Cyclooxygenase DNA Sequences by using MUSCLE,10.17485/ijst/2016/v9i30/99059,2016-08-19,2016,Tfirst,2016,2016.0,2016.0,0.0,1865.0,1865.0
+W4394165292,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v6,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,1865.0,1865.0
+W4394394823,"GenFamClust: An accurate, synteny-aware and reliable homology inference algorithm",10.6084/m9.figshare.1536467.v5,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,1865.0,1865.0

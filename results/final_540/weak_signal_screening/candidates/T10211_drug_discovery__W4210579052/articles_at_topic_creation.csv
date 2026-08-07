@@ -1,12 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2016706284,"Racquets, Hoppers, and Felt Boards--Low-Tech Devices for Processing Seeds",10.1353/npj.2004.0013,2004-01-01,2004,TOAfirst,2004,2014.0,2014.0,10.0,782.0,782.0,0.9943,0.0057
-W2005541552,"INTERMITTENT DHT ADMINISTRATION ENHANCES EFFECT OF DOCETAXEL IN A XENOGRAFT MODEL BY MODULATION OF ERβ, AR AND NEK2",10.1016/s1569-9056(08)60824-6,2008-03-01,2008,TOAfirst,2008,2014.0,2014.0,6.0,782.0,782.0,0.9494,0.0505999999999999
-W2067400543,Thermodynamic analysis of protein-ligand binding interactions in complex biological mixtures using the stability of proteins from rates of oxidation,10.1038/nprot.2012.146,2012-12-20,2012,TOAfirst,2012,2014.0,2014.0,2.0,782.0,782.0,0.9993,0.0007
-W1993251792,Monitoring Drug Target Engagement in Cells and Tissues Using the Cellular Thermal Shift Assay,10.1126/science.1233606,2013-07-05,2013,TOAfirst,2013,2014.0,2014.0,1.0,782.0,782.0,0.9999,9.9999999999989e-05
-W4210579052,Faculty Opinions recommendation of Monitoring drug target engagement in cells and tissues using the cellular thermal shift assay.,10.3410/f.718025942.793479702,2013-07-05,2013,TOAfirst,2013,2014.0,2014.0,1.0,782.0,782.0,0.9908,0.0091999999999999
-W4237979927,Tracking Drugs,10.1056/nejmcibr1308868,2013-09-19,2013,TOAfirst,2013,2014.0,2014.0,1.0,782.0,782.0,0.999,0.001
-W1590606028,Abstract 3479: The cellular thermal shift assay as a tool for setting indivual treatment schemes,10.1158/1538-7445.am2014-3479,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,782.0,782.0,0.9849,0.0151
-W2020457916,Mapping Human Drug Targets in the Cell,10.1126/scisignal.2005994,2014-10-07,2014,Tfirst,2014,2014.0,2014.0,0.0,782.0,782.0,0.9846,0.0153999999999999
-W2131321938,Tracking cancer drugs in living cells by thermal profiling of the proteome,10.1126/science.1255784,2014-10-03,2014,Tfirst,2014,2014.0,2014.0,0.0,782.0,782.0,0.9983,0.0017
-W2329881905,Mapping human drug targets in the cell,10.1126/science.346.6205.50-m,2014-10-02,2014,Tfirst,2014,2014.0,2014.0,0.0,782.0,782.0,0.9852,0.0148
-W4254257483,Cellular thermal shift assay (CETSA) to identify drug targets,10.1038/scibx.2014.1248,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,782.0,782.0,0.9975,0.0024999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2047132220,High-Density Miniaturized Thermal Shift Assays as a General Strategy for Drug Discovery,10.1177/108705710100600609,2001-12-01,2001,TOAfirst,2001,2014.0,2014.0,13.0,781.0,1302.0
+W2016706284,"Racquets, Hoppers, and Felt Boards--Low-Tech Devices for Processing Seeds",10.1353/npj.2004.0013,2004-01-01,2004,TOAfirst,2004,2014.0,2014.0,10.0,781.0,781.0
+W2005541552,"INTERMITTENT DHT ADMINISTRATION ENHANCES EFFECT OF DOCETAXEL IN A XENOGRAFT MODEL BY MODULATION OF ERβ, AR AND NEK2",10.1016/s1569-9056(08)60824-6,2008-03-01,2008,TOAfirst,2008,2014.0,2014.0,6.0,781.0,781.0
+W2067400543,Thermodynamic analysis of protein-ligand binding interactions in complex biological mixtures using the stability of proteins from rates of oxidation,10.1038/nprot.2012.146,2012-12-20,2012,TOAfirst,2012,2014.0,2014.0,2.0,781.0,
+W1993251792,Monitoring Drug Target Engagement in Cells and Tissues Using the Cellular Thermal Shift Assay,10.1126/science.1233606,2013-07-05,2013,TOAfirst,2013,2014.0,2014.0,1.0,781.0,781.0
+W4210579052,Faculty Opinions recommendation of Monitoring drug target engagement in cells and tissues using the cellular thermal shift assay.,10.3410/f.718025942.793479702,2013-07-05,2013,TOAfirst,2013,2014.0,2014.0,1.0,781.0,781.0
+W4237979927,Tracking Drugs,10.1056/nejmcibr1308868,2013-09-19,2013,TOAfirst,2013,2014.0,2014.0,1.0,781.0,781.0
+W1590606028,Abstract 3479: The cellular thermal shift assay as a tool for setting indivual treatment schemes,10.1158/1538-7445.am2014-3479,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,781.0,781.0
+W2020457916,Mapping Human Drug Targets in the Cell,10.1126/scisignal.2005994,2014-10-07,2014,Tfirst,2014,2014.0,2014.0,0.0,781.0,781.0
+W2131321938,Tracking cancer drugs in living cells by thermal profiling of the proteome,10.1126/science.1255784,2014-10-03,2014,Tfirst,2014,2014.0,2014.0,0.0,781.0,781.0
+W2329881905,Mapping human drug targets in the cell,10.1126/science.346.6205.50-m,2014-10-02,2014,Tfirst,2014,2014.0,2014.0,0.0,781.0,781.0
+W4254257483,Cellular thermal shift assay (CETSA) to identify drug targets,10.1038/scibx.2014.1248,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,781.0,781.0

@@ -1,7 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W197865394,Neocognitron: A Self-Organizing Neural Network Model for a Mechanism of Visual Pattern Recognition,10.1007/978-3-642-46466-9_18,1982-01-01,1982,TOAfirst,1982,1987.0,1987.0,5.0,115.0,,0.9913,0.0087
-W2070105606,Emergent intelligent properties of progressively structured pattern recognition nets,10.1016/0167-8655(83)90075-2,1983-07-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,115.0,,0.9996,0.0003999999999999
-W2054750549,A neural network model for selective attention in visual pattern recognition,10.1016/0921-8696(86)90375-0,1986-01-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,115.0,1142.0,0.9536,0.0464
-W2065981956,Neural network model for selective attention in visual pattern recognition and associative recall,10.1364/ao.26.004985,1987-12-01,1987,Tfirst,1987,1987.0,1987.0,0.0,115.0,1142.0,0.9978,0.0021999999999999
-W2082306260,Associative learning of scene parameters from images,10.1364/ao.26.004999,1987-12-01,1987,Tfirst,1987,1987.0,1987.0,0.0,115.0,,0.9916,0.0083999999999999
-W271727123,Self-organizing Neural Network Models for Visual Pattern Recognition,10.1007/978-3-7091-8945-0_8,1987-01-01,1987,Tfirst,1987,1987.0,1987.0,0.0,115.0,1142.0,0.9656,0.0343999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W197865394,Neocognitron: A Self-Organizing Neural Network Model for a Mechanism of Visual Pattern Recognition,10.1007/978-3-642-46466-9_18,1982-01-01,1982,TOAfirst,1982,1988.0,1988.0,6.0,59.0,27.0
+W2091987367,Neocognitron: A new algorithm for pattern recognition tolerant of deformations and shifts in position,10.1016/0031-3203(82)90024-3,1982-01-01,1982,TOAfirst,1982,1988.0,1988.0,6.0,59.0,27.0
+W2256679588,Neocognitron: A neural network model for a mechanism of visual pattern recognition,10.1109/tsmc.1983.6313076,1983-09-01,1983,TOAfirst,1983,1988.0,1988.0,5.0,59.0,27.0
+W2066465927,Pattern Recognition With A Neural Net,10.1117/12.976259,1986-03-23,1986,TOAfirst,1986,1988.0,1988.0,2.0,59.0,27.0
+W2408156984,A neural network model for the mechanism of pattern information processing,10.1063/1.36229,1986-01-01,1986,TOAfirst,1986,1988.0,1988.0,2.0,59.0,27.0
+W271727123,Self-organizing Neural Network Models for Visual Pattern Recognition,10.1007/978-3-7091-8945-0_8,1987-01-01,1987,TOAfirst,1987,1988.0,1988.0,1.0,59.0,27.0
+W1969779243,A Connectionist Structured Object Recognizer For Noisy Images,10.1117/12.946993,1988-03-29,1988,Tfirst,1988,1988.0,1988.0,0.0,59.0,27.0
+W1995126575,Classification of patterns using a self-organizing neural network,10.1016/0893-6080(88)90026-3,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,59.0,27.0
+W2000785967,Simulation and implementation considerations with classification networks,10.1016/0893-6080(88)90565-5,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,59.0,27.0
+W2020190181,Feature extraction in the Neocognitron,10.1109/icnn.1988.23919,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,59.0,
+W2068470708,Neocognitron: A hierarchical neural network capable of visual pattern recognition,10.1016/0893-6080(88)90014-7,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,59.0,27.0

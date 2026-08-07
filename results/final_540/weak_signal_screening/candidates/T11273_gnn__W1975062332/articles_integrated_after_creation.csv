@@ -1,110 +1,116 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1805220623,When can association graphs admit a causal interpretation?,10.1007/978-1-4612-2660-4_21,1994-01-01,1994,Tlate,1994,1993.0,1994.0,0.0,1.0,6.0,0.9394,0.0605999999999999
-W73166197,Causal inference in artificial intelligence,10.1007/978-1-4612-2660-4_19,1994-01-01,1994,Tlate,1994,1993.0,1994.0,0.0,1.0,6.0,0.9448,0.0552
-W2139759157,The discovery of causal models with small samples,10.1109/anziis.1996.573881,2002-12-23,2002,Tlate,2002,2000.0,2002.0,0.0,6.0,6.0,0.9625,0.0374999999999999
-W2154128375,Computation and Causation,10.1111/1467-9973.00223,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,6.0,6.0,0.9535,0.0464999999999999
-W2144312323,Complexity results for explanations in the structural-model approach,10.1016/j.artint.2003.06.002,2004-04-01,2004,Tlate,2004,2000.0,2004.0,0.0,6.0,6.0,0.9589,0.0411
-W1965315715,Decomposition of structural learning about directed acyclic graphs,10.1016/j.artint.2005.12.004,2006-04-01,2006,Tlate,2006,2000.0,2006.0,0.0,6.0,6.0,0.9758,0.0242
-W2049931818,Causes and explanations in the structural-model approach: Tractable cases,10.1016/j.artint.2005.12.003,2006-05-01,2006,Tlate,2006,2000.0,2006.0,0.0,6.0,6.0,0.9808,0.0191999999999999
-W1491105692,The Evolution of Causal Models: A Comparison of Bayesian Metrics and Structure Priors,10.1007/3-540-48912-6_57,2010-03-29,2010,Tlate,2010,2000.0,2010.0,0.0,6.0,6.0,0.9685,0.0314999999999999
-W1775988660,Assessing Statistical Reliability of LiNGAM via Multiscale Bootstrap,10.1007/978-3-642-15825-4_40,2010-01-01,2010,Tlate,2010,2000.0,2010.0,0.0,6.0,6.0,0.9824,0.0175999999999999
-W2053043513,Causal analysis with Chain Event Graphs,10.1016/j.artint.2010.05.004,2010-08-01,2010,Tlate,2010,2000.0,2010.0,0.0,6.0,6.0,0.9637,0.0363
-W2133091666,Local Causal and Markov Blanket Induction for Causal Discovery and Feature Selection for Classification Part I: Algorithms and Empirical Evaluation,10.5555/1756006.1756013,2010-03-01,2010,Tlate,2010,2000.0,2010.0,0.0,6.0,6.0,0.9637,0.0363
-W2137743830,A Fast HITON_PC Algorithm,10.1109/cis.2010.17,2010-12-01,2010,Tlate,2010,2000.0,2010.0,0.0,6.0,6.0,0.9754,0.0245999999999999
-W2116405250,Structural Learning about Directed Acyclic Graphs from Multiple Databases,10.1155/2012/579543,2012-01-01,2012,Tlate,2012,2000.0,2012.0,0.0,6.0,6.0,0.9758,0.0242
-W2013181156,Completing causal networks by meta-level abduction,10.1007/s10994-013-5341-z,2013-04-03,2013,Tlate,2013,2000.0,2013.0,0.0,6.0,6.0,0.9876,0.0123999999999999
-W2397741759,A Statistic Criterion for Reducing Indeterminacy in Linear Causal Modeling,10.5220/0004254301590166,2013-01-01,2013,Tlate,2013,2000.0,2013.0,0.0,6.0,6.0,0.9857,0.0142999999999999
-W2009187154,Incremental causal network construction over event streams,10.1016/j.ins.2013.09.022,2014-03-01,2014,Tlate,2014,2000.0,2014.0,0.0,6.0,6.0,0.9754,0.0245999999999999
-W2014887862,Discovering and orienting the edges connected to a target variable in a DAG via a sequential local learning approach,10.1016/j.csda.2014.03.003,2014-09-01,2014,Tlate,2014,2000.0,2014.0,0.0,6.0,6.0,0.9791,0.0209
-W2069919250,Causal Inference in Social Media Using Convergent Cross Mapping,10.1109/jisic.2014.50,2014-09-01,2014,Tlate,2014,2000.0,2014.0,0.0,6.0,6.0,0.965,0.035
-W378809991,Enhanced Fast Causal Network Inference over Event Streams,10.1007/978-3-662-46335-2_3,2015-01-01,2015,Tlate,2015,2000.0,2015.0,0.0,6.0,6.0,0.965,0.035
-W2347112004,Understanding Social Causalities Behind Human Action Sequences,10.1109/tnnls.2016.2556724,2017-08-01,2017,Tlate,2017,2000.0,2017.0,0.0,6.0,6.0,0.9921,0.0079
-W2565310788,Causal effect identification in acyclic directed mixed graphs and gated models,10.1016/j.ijar.2017.06.015,2017-11-01,2017,Tlate,2017,2000.0,2017.0,0.0,6.0,6.0,0.9923,0.0077
-W2775081120,Translating literature into causal graphs: Toward automated experiment selection,10.1109/bibm.2017.8217713,2017-11-01,2017,Tlate,2017,2000.0,2017.0,0.0,6.0,6.0,0.9875,0.0124999999999999
-W2890709993,Challenges of Using Text Classifiers for Causal Inference,10.18653/v1/d18-1488,2018-01-01,2018,Tlate,2018,2000.0,2018.0,0.0,6.0,6.0,0.9973,0.0027
-W2896693520,Causal discovery from sequential data in ALS disease based on entropy criteria,10.1016/j.jbi.2018.10.004,2019-01-01,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.9206,0.0794
-W2910676349,Data-driven discovery of causal interactions,10.1007/s41060-018-0168-0,2019-01-12,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.9919,0.0080999999999999
-W2972323282,Local Learning Approaches for Finding Effects of a Specified Cause and Their Causal Paths,10.1145/3313147,2019-09-12,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.9605,0.0394999999999999
-W2978869516,Discovering context specific causal relationships,10.3233/ida-184010,2019-09-26,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.9814,0.0185999999999999
-W2982024950,Beyond Cause-Effect Pairs,10.1007/978-3-030-21810-2_6,2019-01-01,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.976,0.024
-W2989285747,Scalable Causal Graph Learning through a Deep Neural Network,10.1145/3357384.3357864,2019-11-03,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.9966,0.0033999999999999
-W3007476383,Parallel Gradient Boosting based Granger Causality Learning,10.1109/bigdata47090.2019.9005690,2019-12-01,2019,Tlate,2019,2000.0,2019.0,0.0,6.0,6.0,0.9849,0.0151
-W2999666580,Distinguish Markov Equivalence Classes from Large-Scale Linear Non-Gaussian Data,10.1109/access.2020.2965093,2020-01-01,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.9581,0.0419
-W3095849274,Inference and Search on Graph-Structured Spaces,10.1007/s42113-020-00091-x,2020-11-02,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.9358,0.0642
-W3098416739,Recovering Causal Structures from Low-Order Conditional Independencies,10.1609/aaai.v34i06.6593,2020-04-03,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.961,0.039
-W3103025281,MrPC: Causal Structure Learning in Distributed Systems,10.1007/978-3-030-63820-7_10,2020-01-01,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.9756,0.0243999999999999
-W3112591652,A New Ensemble Learning Algorithm Combined with Causal Analysis for Bayesian Network Structural Learning,10.3390/sym12122054,2020-12-11,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.9464,0.0535999999999999
-W4243994664,Learning a causal structure: a Bayesian Random Graph approach,10.52591/lxai202012121,2020-12-12,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.9952,0.0048
-W4244875873,Fast causal division for supporting robust causal discovery,10.1504/ijics.2020.109478,2020-01-01,2020,Tlate,2020,2000.0,2020.0,0.0,6.0,6.0,0.957,0.043
-W3047729842,Variable Definition and Independent Components,10.1086/715218,2021-12-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9864,0.0135999999999999
-W3097273900,Integer Programming for Learning Directed Acyclic Graphs from Continuous Data,10.1287/ijoo.2019.0040,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9266,0.0734
-W3126180043,Testing Piecewise Structural Equations Models in the Presence of Latent Variables and Including Correlated Errors,10.1080/10705511.2020.1871355,2021-02-04,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9722,0.0278
-W3161588177,Flow-Based Attribution in Graphical Models: A Recursive Shapley Approach,10.2139/ssrn.3845526,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.942,0.058
-W3188252770,Causal Discovery with Multi-Domain LiNGAM for Latent Factors,10.24963/ijcai.2021/289,2021-08-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9314,0.0686
-W3195031553,Scalable and Flexible Two-Phase Ensemble Algorithms for Causality Discovery,10.1016/j.bdr.2021.100252,2021-11-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9541,0.0459
-W3198749684,Proceedings of the 2021 SIAM International Conference on Data Mining (SDM),10.1137/1.9781611976700,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9964,0.0036
-W3204324480,Toward Self-Aware Machines: Insights of Causal Reasoning in Artificial Intelligence,10.1109/infotech52438.2021.9548511,2021-09-16,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9728,0.0272
-W4200233687,Incorporating Proportional Sparse Penalty for Causal Structure Learning,10.1109/ictai52525.2021.00023,2021-11-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9822,0.0178
-W4205314599,Improving Gradient-based DAG Learning by Structural Asymmetry,10.1109/ickg52313.2021.00022,2021-12-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9571,0.0429
-W4205756166,Causal Structure Learning With One-Dimensional Convolutional Neural Networks,10.1109/access.2021.3133496,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.9954,0.0046
-W4225968207,Comparison between traditional model and causal intervention model: A case study baesd on directed acyclic graph,10.1109/mlbdbi54094.2021.00043,2021-12-01,2021,Tlate,2021,2000.0,2021.0,0.0,6.0,6.0,0.958,0.042
-W2980630660,Masked Gradient-Based Causal Structure Learning,10.1137/1.9781611977172.48,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.971,0.029
-W3130442785,A local method for identifying causal relations under Markov equivalence,10.1016/j.artint.2022.103669,2022-04-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9604,0.0395999999999999
-W4210909814,CausalKG: Causal Knowledge Graph Explainability Using Interventional and Counterfactual Reasoning,10.1109/mic.2021.3133551,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9492,0.0507999999999999
-W4283801413,A Hybrid Causal Structure Learning Algorithm for Mixed-Type Data,10.1609/aaai.v36i7.20707,2022-06-28,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9022,0.0978
-W4285157969,A New Skeleton-Neural DAG Learning Approach,10.1007/978-3-031-05933-9_49,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9362,0.0637999999999999
-W4289261842,Causal Structure Learning: A Combinatorial Perspective,10.1007/s10208-022-09581-9,2022-08-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9759,0.0241
-W4290943920,Learning Causal Effects on Hypergraphs,10.1145/3534678.3539299,2022-08-14,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9707,0.0292999999999999
-W4292387972,Connecting Data to Mechanisms with Meta Structural Causal Model,10.1109/cacml55074.2022.00050,2022-03-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9852,0.0148
-W4294555408,Introduction,10.1007/978-4-431-55784-5_1,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9858,0.0141999999999999
-W4294770369,From undirected dependence to directed causality: A novel Bayesian learning approach,10.3233/ida-216114,2022-09-05,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9631,0.0369
-W4295037412,Kernel-Based Causal Discovery in Large Time Series Datasets,10.1109/bigdia56350.2022.9874142,2022-08-24,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9756,0.0243999999999999
-W4295346149,A Survey on Causal Discovery: Theory and Practice,10.1016/j.ijar.2022.09.004,2022-12-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9799,0.0201
-W4295991169,A Review and Roadmap of Deep Learning Causal Discovery in Different Variable Paradigms,10.48550/arxiv.2209.06367,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9562,0.0437999999999999
-W4306317407,Estimating Causal Effects on Networked Observational Data via Representation Learning,10.1145/3511808.3557311,2022-10-17,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9912,0.0088
-W4312072425,Half-trek criterion for identifiability of latent variable models,10.1214/22-aos2221,2022-12-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9498,0.0502
-W4312479372,A Genetic Algorithm for Causal Discovery Based on Structural Causal Model,10.1007/978-3-031-20503-3_4,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9884,0.0116
-W4313181991,A Survey on Causal Discovery,10.1007/978-981-19-7596-7_10,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9634,0.0365999999999999
-W4318147390,STCD: A Spatio-Temporal Causal Discovery Framework for Hydrological Systems,10.1109/bigdata55660.2022.10020845,2022-12-17,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9879,0.0121
-W4318828991,Fast Causal Orientation Learning in Directed Acyclic Graphs,10.2139/ssrn.4143678,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,6.0,6.0,0.9433,0.0566999999999999
-W4316591958,Incorporating Normalized L1 Penalty and Eigenvalue Constraint for Causal Structure Learning,10.1142/s0218213023600084,2023-08-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9897,0.0102999999999999
-W4320039048,Research on the multi-source causal feature selection method based on multiple causal relevance,10.1016/j.knosys.2023.110334,2023-04-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9767,0.0232999999999999
-W4323312523,Causal Discovery via Causal Star Graphs,10.1145/3586997,2023-04-14,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9603,0.0396999999999999
-W4327928285,DAG-GCN: Directed Acyclic Causal Graph Discovery from Real World Data using Graph Convolutional Networks,10.1109/bigcomp57234.2023.00065,2023-02-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9988,0.0011999999999999
-W4364322759,Adaptive Skeleton Construction for Accurate DAG Learning,10.1109/tkde.2023.3265015,2023-10-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9959,0.0040999999999999
-W4365395068,ML4C: Seeing Causality Through Latent Vicinity,10.1137/1.9781611977653.ch26,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9761,0.0239
-W4376562393,From Graphs to DAGs: A Low-Complexity Model and a Scalable Algorithm,10.1007/978-3-031-26419-1_7,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9881,0.0119
-W4382202749,Efficient Enumeration of Markov Equivalent DAGs,10.1609/aaai.v37i10.26451,2023-06-26,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9322,0.0677999999999999
-W4382202790,Vector Causal Inference between Two Groups of Variables,10.1609/aaai.v37i10.26450,2023-06-26,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9367,0.0633
-W4382202856,Reinforcement Causal Structure Learning on Order Graph,10.1609/aaai.v37i9.26274,2023-06-26,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9639,0.0361
-W4382239756,Directed Acyclic Graph Structure Learning from Dynamic Graphs,10.1609/aaai.v37i6.25913,2023-06-26,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9932,0.0068
-W4382681112,A metaheuristic causal discovery method in directed acyclic graphs space,10.1016/j.knosys.2023.110749,2023-09-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9684,0.0315999999999999
-W4383723404,Quantifying Causal Path-Specific Importance in Structural Causal Model,10.3390/computation11070133,2023-07-07,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9835,0.0164999999999999
-W4385568048,Discovering Dynamic Causal Space for DAG Structure Learning,10.1145/3580305.3599309,2023-08-04,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9784,0.0215999999999999
-W4385764560,On the Complexity of Counterfactual Reasoning,10.24963/ijcai.2023/630,2023-08-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9532,0.0467999999999999
-W4386996066,Key Influencing Factors Identification in Complex Systems Based on Heuristic Causal Inference,10.3390/app131910575,2023-09-22,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9475,0.0524999999999999
-W4387172104,Heteroscedastic Causal Structure Learning,10.3233/faia230321,2023-09-28,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9147,0.0853
-W4387713111,A WGAN-based Missing Data Causal Discovery Method,10.1109/icbaie59714.2023.10281345,2023-08-25,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9587,0.0413
-W4387847472,Causal Discovery in Temporal Domain from Interventional Data,10.1145/3583780.3615177,2023-10-21,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9815,0.0184999999999999
-W4387847699,Generalization Bound for Estimating Causal Effects from Observational Network Data,10.1145/3583780.3614892,2023-10-21,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9921,0.0079
-W4388328919,A Review and Roadmap of Deep Causal Model from Different Causal Structures and Representations,10.48550/arxiv.2311.00923,2023-01-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9622,0.0377999999999999
-W4390871837,iDAG: Invariant DAG Searching for Domain Generalization,10.1109/iccv51070.2023.01756,2023-10-01,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9854,0.0145999999999999
-W4391097749,Efficient Estimation of Local Causal Effects in Graphs via Neighborhood Pooling,10.1109/bigdata59044.2023.10386978,2023-12-15,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9976,0.0023999999999999
-W4391097767,Causal Associations between Temporal Events,10.1109/bigdata59044.2023.10386289,2023-12-15,2023,Tlate,2023,2000.0,2023.0,0.0,6.0,6.0,0.9769,0.0231
-W4318624505,Gradient-Based Local Causal Structure Learning,10.1109/tcyb.2023.3237635,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.96,0.04
-W4388907060,Coresets for fast causal discovery with the additive noise model,10.1016/j.patcog.2023.110149,2024-04-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9738,0.0262
-W4390187117,Learning Causal Chain Graph Structure via Alternate Learning and Double Pruning,10.1109/tbdata.2023.3346712,2024-08-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9557,0.0443
-W4390535923,Efficient computation of counterfactual bounds,10.1016/j.ijar.2023.109111,2024-08-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9672,0.0328
-W4390782506,"Dagma-DCE: Interpretable, Non-Parametric Differentiable Causal Discovery",10.1109/ojsp.2024.3351593,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9759,0.0241
-W4391057630,Causal Discovery for Observational Image Datasets: A Vision Paper,10.54941/ahfe1004476,2024-01-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9579,0.0421
-W4391256018,Estimation of a causal directed acyclic graph process using non-gaussianity,10.1016/j.dsp.2024.104400,2024-03-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9956,0.0043999999999999
-W4391427683,A causal representation learning based model for time series prediction under external interference,10.1016/j.ins.2024.120270,2024-03-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9857,0.0142999999999999
-W4392911148,Learning Signals and Graphs from Time-Series Graph Data with Few Causes,10.1109/icassp48485.2024.10447768,2024-04-14,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9843,0.0157
-W4393020918,A survey of causal discovery based on functional causal model,10.1016/j.engappai.2024.108258,2024-07-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9845,0.0154999999999999
-W4393146368,When Causal Inference Meets Graph Machine Learning,10.1609/aaai.v38i20.30292,2024-03-24,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9559,0.0441
-W4393865480,Small dataset augmentation with radial basis function approximation for causal discovery using constraint‐based method,10.4218/etrij.2023-0397,2024-04-02,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9691,0.0309
-W4394878033,DAGOR: Learning DAGs via Topological Sorts and QR Factorization,10.3390/math12081198,2024-04-17,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9972,0.0028
-W4396217751,Conditional Independence Collapsibility for Acyclic Directed Mixed Graph Models,10.1016/j.ijar.2024.109208,2024-04-01,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9753,0.0247
-W4399266548,Block Domain Knowledge-Driven Learning of Chain Graphs Structure,10.1613/jair.1.14435,2024-05-31,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9229,0.0770999999999999
-W4399467076,A generic causality‐informed neural network (CINN) methodology for quantitative risk analytics and decision support,10.1111/risa.14347,2024-06-08,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9922,0.0078
-W4399651095,causalHyperGraph: Drawing Causal Hypergraphs,10.32614/cran.package.causalhypergraph,2024-03-21,2024,Tlate,2024,2000.0,2024.0,0.0,6.0,6.0,0.9919,0.0080999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1750871836,Deciding Morality of Graphs is NP-complete,10.1016/b978-1-4832-1451-1.50052-4,1993-01-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,2.0,129.0
+W1805220623,When can association graphs admit a causal interpretation?,10.1007/978-1-4612-2660-4_21,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,2.0,129.0
+W73166197,Causal inference in artificial intelligence,10.1007/978-1-4612-2660-4_19,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,2.0,129.0
+W2139759157,The discovery of causal models with small samples,10.1109/anziis.1996.573881,2002-12-23,2002,Tlate,2002,1994.0,2002.0,0.0,2.0,129.0
+W2154128375,Computation and Causation,10.1111/1467-9973.00223,2002-01-01,2002,Tlate,2002,1994.0,2002.0,0.0,2.0,129.0
+W2144312323,Complexity results for explanations in the structural-model approach,10.1016/j.artint.2003.06.002,2004-04-01,2004,Tlate,2004,1994.0,2004.0,0.0,2.0,129.0
+W1965315715,Decomposition of structural learning about directed acyclic graphs,10.1016/j.artint.2005.12.004,2006-04-01,2006,Tlate,2006,2002.0,2006.0,0.0,5.0,129.0
+W2049931818,Causes and explanations in the structural-model approach: Tractable cases,10.1016/j.artint.2005.12.003,2006-05-01,2006,Tlate,2006,2002.0,2006.0,0.0,5.0,129.0
+W1491105692,The Evolution of Causal Models: A Comparison of Bayesian Metrics and Structure Priors,10.1007/3-540-48912-6_57,2010-03-29,2010,Tlate,2010,2002.0,2010.0,0.0,5.0,129.0
+W1775988660,Assessing Statistical Reliability of LiNGAM via Multiscale Bootstrap,10.1007/978-3-642-15825-4_40,2010-01-01,2010,Tlate,2010,2002.0,2010.0,0.0,5.0,129.0
+W2053043513,Causal analysis with Chain Event Graphs,10.1016/j.artint.2010.05.004,2010-08-01,2010,Tlate,2010,2002.0,2010.0,0.0,5.0,129.0
+W2133091666,Local Causal and Markov Blanket Induction for Causal Discovery and Feature Selection for Classification Part I: Algorithms and Empirical Evaluation,10.5555/1756006.1756013,2010-03-01,2010,Tlate,2010,2002.0,2010.0,0.0,5.0,129.0
+W2137743830,A Fast HITON_PC Algorithm,10.1109/cis.2010.17,2010-12-01,2010,Tlate,2010,2002.0,2010.0,0.0,5.0,129.0
+W2116405250,Structural Learning about Directed Acyclic Graphs from Multiple Databases,10.1155/2012/579543,2012-01-01,2012,Tlate,2012,2002.0,2012.0,0.0,5.0,129.0
+W2013181156,Completing causal networks by meta-level abduction,10.1007/s10994-013-5341-z,2013-04-03,2013,Tlate,2013,2002.0,2013.0,0.0,5.0,129.0
+W2397741759,A Statistic Criterion for Reducing Indeterminacy in Linear Causal Modeling,10.5220/0004254301590166,2013-01-01,2013,Tlate,2013,2002.0,2013.0,0.0,5.0,129.0
+W2009187154,Incremental causal network construction over event streams,10.1016/j.ins.2013.09.022,2014-03-01,2014,Tlate,2014,2002.0,2014.0,0.0,5.0,129.0
+W2014887862,Discovering and orienting the edges connected to a target variable in a DAG via a sequential local learning approach,10.1016/j.csda.2014.03.003,2014-09-01,2014,Tlate,2014,2002.0,2014.0,0.0,5.0,129.0
+W2069919250,Causal Inference in Social Media Using Convergent Cross Mapping,10.1109/jisic.2014.50,2014-09-01,2014,Tlate,2014,2002.0,2014.0,0.0,5.0,129.0
+W378809991,Enhanced Fast Causal Network Inference over Event Streams,10.1007/978-3-662-46335-2_3,2015-01-01,2015,Tlate,2015,2002.0,2015.0,0.0,5.0,129.0
+W2347112004,Understanding Social Causalities Behind Human Action Sequences,10.1109/tnnls.2016.2556724,2017-08-01,2017,Tlate,2017,2002.0,2017.0,0.0,5.0,129.0
+W2565310788,Causal effect identification in acyclic directed mixed graphs and gated models,10.1016/j.ijar.2017.06.015,2017-11-01,2017,Tlate,2017,2002.0,2017.0,0.0,5.0,129.0
+W2746299314,"[Directed acyclic graphs: languages, rules and applications].",10.3760/cma.j.issn.0254-6450.2017.08.029,2017-08-10,2017,Tlate,2017,2002.0,2017.0,0.0,5.0,129.0
+W2775081120,Translating literature into causal graphs: Toward automated experiment selection,10.1109/bibm.2017.8217713,2017-11-01,2017,Tlate,2017,2002.0,2017.0,0.0,5.0,129.0
+W2890709993,Challenges of Using Text Classifiers for Causal Inference,10.18653/v1/d18-1488,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,5.0,129.0
+W2896693520,Causal discovery from sequential data in ALS disease based on entropy criteria,10.1016/j.jbi.2018.10.004,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,5.0,129.0
+W2910676349,Data-driven discovery of causal interactions,10.1007/s41060-018-0168-0,2019-01-12,2019,Tlate,2019,2002.0,2019.0,0.0,5.0,129.0
+W2972323282,Local Learning Approaches for Finding Effects of a Specified Cause and Their Causal Paths,10.1145/3313147,2019-09-12,2019,Tlate,2019,2002.0,2019.0,0.0,5.0,129.0
+W2982024950,Beyond Cause-Effect Pairs,10.1007/978-3-030-21810-2_6,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,5.0,129.0
+W2989285747,Scalable Causal Graph Learning through a Deep Neural Network,10.1145/3357384.3357864,2019-11-03,2019,Tlate,2019,2002.0,2019.0,0.0,5.0,129.0
+W3007476383,Parallel Gradient Boosting based Granger Causality Learning,10.1109/bigdata47090.2019.9005690,2019-12-01,2019,Tlate,2019,2002.0,2019.0,0.0,5.0,129.0
+W2991501928,Reliable and Efficient Anytime Skeleton Learning,10.1609/aaai.v34i06.6569,2020-04-03,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W2999666580,Distinguish Markov Equivalence Classes from Large-Scale Linear Non-Gaussian Data,10.1109/access.2020.2965093,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W3098416739,Recovering Causal Structures from Low-Order Conditional Independencies,10.1609/aaai.v34i06.6593,2020-04-03,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W3103025281,MrPC: Causal Structure Learning in Distributed Systems,10.1007/978-3-030-63820-7_10,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W3112591652,A New Ensemble Learning Algorithm Combined with Causal Analysis for Bayesian Network Structural Learning,10.3390/sym12122054,2020-12-11,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W4243994664,Learning a causal structure: a Bayesian Random Graph approach,10.52591/lxai202012121,2020-12-12,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W4244875873,Fast causal division for supporting robust causal discovery,10.1504/ijics.2020.109478,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,5.0,129.0
+W3047729842,Variable Definition and Independent Components,10.1086/715218,2021-12-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3097273900,Integer Programming for Learning Directed Acyclic Graphs from Continuous Data,10.1287/ijoo.2019.0040,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3126180043,Testing Piecewise Structural Equations Models in the Presence of Latent Variables and Including Correlated Errors,10.1080/10705511.2020.1871355,2021-02-04,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3161588177,Flow-Based Attribution in Graphical Models: A Recursive Shapley Approach,10.2139/ssrn.3845526,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3188252770,Causal Discovery with Multi-Domain LiNGAM for Latent Factors,10.24963/ijcai.2021/289,2021-08-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3195031553,Scalable and Flexible Two-Phase Ensemble Algorithms for Causality Discovery,10.1016/j.bdr.2021.100252,2021-11-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3198749684,Proceedings of the 2021 SIAM International Conference on Data Mining (SDM),10.1137/1.9781611976700,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W3204324480,Toward Self-Aware Machines: Insights of Causal Reasoning in Artificial Intelligence,10.1109/infotech52438.2021.9548511,2021-09-16,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W4200233687,Incorporating Proportional Sparse Penalty for Causal Structure Learning,10.1109/ictai52525.2021.00023,2021-11-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W4205314599,Improving Gradient-based DAG Learning by Structural Asymmetry,10.1109/ickg52313.2021.00022,2021-12-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W4205756166,Causal Structure Learning With One-Dimensional Convolutional Neural Networks,10.1109/access.2021.3133496,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W4225968207,Comparison between traditional model and causal intervention model: A case study baesd on directed acyclic graph,10.1109/mlbdbi54094.2021.00043,2021-12-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W4394529134,Flexible Extensions to Structural Equation Models Using Computation Graphs,10.6084/m9.figshare.16862956.v1,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,5.0,129.0
+W2980630660,Masked Gradient-Based Causal Structure Learning,10.1137/1.9781611977172.48,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W3130442785,A local method for identifying causal relations under Markov equivalence,10.1016/j.artint.2022.103669,2022-04-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W3175673618,Learning Large DAGs by Combining Continuous Optimization and Feedback Arc Set Heuristics,10.1609/aaai.v36i6.20626,2022-06-28,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4283801413,A Hybrid Causal Structure Learning Algorithm for Mixed-Type Data,10.1609/aaai.v36i7.20707,2022-06-28,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4285157969,A New Skeleton-Neural DAG Learning Approach,10.1007/978-3-031-05933-9_49,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4289261842,Causal Structure Learning: A Combinatorial Perspective,10.1007/s10208-022-09581-9,2022-08-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4290943920,Learning Causal Effects on Hypergraphs,10.1145/3534678.3539299,2022-08-14,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4292387972,Connecting Data to Mechanisms with Meta Structural Causal Model,10.1109/cacml55074.2022.00050,2022-03-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4294555408,Introduction,10.1007/978-4-431-55784-5_1,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4294770369,From undirected dependence to directed causality: A novel Bayesian learning approach,10.3233/ida-216114,2022-09-05,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4295037412,Kernel-Based Causal Discovery in Large Time Series Datasets,10.1109/bigdia56350.2022.9874142,2022-08-24,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4295346149,A Survey on Causal Discovery: Theory and Practice,10.1016/j.ijar.2022.09.004,2022-12-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4295991169,A Review and Roadmap of Deep Learning Causal Discovery in Different Variable Paradigms,10.48550/arxiv.2209.06367,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4306317407,Estimating Causal Effects on Networked Observational Data via Representation Learning,10.1145/3511808.3557311,2022-10-17,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4312072425,Half-trek criterion for identifiability of latent variable models,10.1214/22-aos2221,2022-12-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4312479372,A Genetic Algorithm for Causal Discovery Based on Structural Causal Model,10.1007/978-3-031-20503-3_4,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4313181991,A Survey on Causal Discovery,10.1007/978-981-19-7596-7_10,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4318147390,STCD: A Spatio-Temporal Causal Discovery Framework for Hydrological Systems,10.1109/bigdata55660.2022.10020845,2022-12-17,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4318828991,Fast Causal Orientation Learning in Directed Acyclic Graphs,10.2139/ssrn.4143678,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W4394114878,Flexible Extensions to Structural Equation Models Using Computation Graphs,10.6084/m9.figshare.16862956,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,5.0,129.0
+W3207841299,Graph-Attention-Based Casual Discovery With Trust Region-Navigated Clipping Policy Optimization,10.1109/tcyb.2021.3116762,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4316591958,Incorporating Normalized L1 Penalty and Eigenvalue Constraint for Causal Structure Learning,10.1142/s0218213023600084,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4320039048,Research on the multi-source causal feature selection method based on multiple causal relevance,10.1016/j.knosys.2023.110334,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4323312523,Causal Discovery via Causal Star Graphs,10.1145/3586997,2023-04-14,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4327928285,DAG-GCN: Directed Acyclic Causal Graph Discovery from Real World Data using Graph Convolutional Networks,10.1109/bigcomp57234.2023.00065,2023-02-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4364322759,Adaptive Skeleton Construction for Accurate DAG Learning,10.1109/tkde.2023.3265015,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4365395068,ML4C: Seeing Causality Through Latent Vicinity,10.1137/1.9781611977653.ch26,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4365397963,Causal Discovery by Graph Attention Reinforcement Learning,10.1137/1.9781611977653.ch4,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4372334477,[The directionality of measurement bias: a directed acyclic graph-based structural perspective].,10.3760/cma.j.cn112338-20220906-00765,2023-04-10,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4376562393,From Graphs to DAGs: A Low-Complexity Model and a Scalable Algorithm,10.1007/978-3-031-26419-1_7,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4382202790,Vector Causal Inference between Two Groups of Variables,10.1609/aaai.v37i10.26450,2023-06-26,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4382202856,Reinforcement Causal Structure Learning on Order Graph,10.1609/aaai.v37i9.26274,2023-06-26,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4382239063,Robust Causal Graph Representation Learning against Confounding Effects,10.1609/aaai.v37i6.25925,2023-06-26,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4382681112,A metaheuristic causal discovery method in directed acyclic graphs space,10.1016/j.knosys.2023.110749,2023-09-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4383723404,Quantifying Causal Path-Specific Importance in Structural Causal Model,10.3390/computation11070133,2023-07-07,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4385568048,Discovering Dynamic Causal Space for DAG Structure Learning,10.1145/3580305.3599309,2023-08-04,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4385764560,On the Complexity of Counterfactual Reasoning,10.24963/ijcai.2023/630,2023-08-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4386996066,Key Influencing Factors Identification in Complex Systems Based on Heuristic Causal Inference,10.3390/app131910575,2023-09-22,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4387007229,Causal Inspired Trustworthy Machine Learning,10.1145/3603165.3607365,2023-07-28,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4387172104,Heteroscedastic Causal Structure Learning,10.3233/faia230321,2023-09-28,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4387713111,A WGAN-based Missing Data Causal Discovery Method,10.1109/icbaie59714.2023.10281345,2023-08-25,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4387847472,Causal Discovery in Temporal Domain from Interventional Data,10.1145/3583780.3615177,2023-10-21,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4387847699,Generalization Bound for Estimating Causal Effects from Observational Network Data,10.1145/3583780.3614892,2023-10-21,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4388328919,A Review and Roadmap of Deep Causal Model from Different Causal Structures and Representations,10.48550/arxiv.2311.00923,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4390871837,iDAG: Invariant DAG Searching for Domain Generalization,10.1109/iccv51070.2023.01756,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4391097749,Efficient Estimation of Local Causal Effects in Graphs via Neighborhood Pooling,10.1109/bigdata59044.2023.10386978,2023-12-15,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4391097767,Causal Associations between Temporal Events,10.1109/bigdata59044.2023.10386289,2023-12-15,2023,Tlate,2023,2018.0,2023.0,0.0,129.0,129.0
+W4318624505,Gradient-Based Local Causal Structure Learning,10.1109/tcyb.2023.3237635,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4388907060,Coresets for fast causal discovery with the additive noise model,10.1016/j.patcog.2023.110149,2024-04-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4390187117,Learning Causal Chain Graph Structure via Alternate Learning and Double Pruning,10.1109/tbdata.2023.3346712,2024-08-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4390535923,Efficient computation of counterfactual bounds,10.1016/j.ijar.2023.109111,2024-08-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4390782506,"Dagma-DCE: Interpretable, Non-Parametric Differentiable Causal Discovery",10.1109/ojsp.2024.3351593,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4391057630,Causal Discovery for Observational Image Datasets: A Vision Paper,10.54941/ahfe1004476,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4391427683,A causal representation learning based model for time series prediction under external interference,10.1016/j.ins.2024.120270,2024-03-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4393020918,A survey of causal discovery based on functional causal model,10.1016/j.engappai.2024.108258,2024-07-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4393146368,When Causal Inference Meets Graph Machine Learning,10.1609/aaai.v38i20.30292,2024-03-24,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4393156449,Rethinking Causal Relationships Learning in Graph Neural Networks,10.1609/aaai.v38i11.29103,2024-03-24,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4393160103,A Twist for Graph Classification: Optimizing Causal Information Flow in Graph Neural Networks,10.1609/aaai.v38i15.29648,2024-03-24,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4393865480,Small dataset augmentation with radial basis function approximation for causal discovery using constraint‐based method,10.4218/etrij.2023-0397,2024-04-02,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4394878033,DAGOR: Learning DAGs via Topological Sorts and QR Factorization,10.3390/math12081198,2024-04-17,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4396217751,Conditional Independence Collapsibility for Acyclic Directed Mixed Graph Models,10.1016/j.ijar.2024.109208,2024-04-01,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4399266548,Block Domain Knowledge-Driven Learning of Chain Graphs Structure,10.1613/jair.1.14435,2024-05-31,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4399467076,A generic causality‐informed neural network (CINN) methodology for quantitative risk analytics and decision support,10.1111/risa.14347,2024-06-08,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0
+W4399651095,causalHyperGraph: Drawing Causal Hypergraphs,10.32614/cran.package.causalhypergraph,2024-03-21,2024,Tlate,2024,2018.0,2024.0,0.0,129.0,129.0

@@ -1,87 +1,66 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2949734777,ChemInform Abstract: Prediction of Biological Activity for High‐Throughput Screening Using Binary Kernel Discrimination.,10.1002/chin.200148231,2001-11-27,2001,TOAlate,2001,2004.0,2005.0,4.0,363.0,659.0,0.9996,0.0003999999999999
-W2049353177,Prediction of antifungal activity by support vector machine approach,10.1016/j.theochem.2005.06.032,2005-10-01,2005,Tlate,2005,2004.0,2005.0,0.0,363.0,659.0,0.9998,0.0001999999999999
-W2177508090,Virtual Screening of Molecular Databases Using a Support Vector Machine,10.1021/ci049641u,2005-04-16,2005,Tlate,2005,2004.0,2005.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2020756525,Virtual Screening Using Binary Kernel Discrimination: Analysis of Pesticide Data,10.1021/ci050397w,2006-02-21,2006,Tlate,2006,2004.0,2006.0,0.0,363.0,659.0,0.9975,0.0024999999999999
-W2054886599,Virtual Screening Using Binary Kernel Discrimination: Effect of Noisy Training Data and the Optimization of Performance,10.1021/ci0505426,2006-02-21,2006,Tlate,2006,2004.0,2006.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W1968506227,Evaluation of machine-learning methods for ligand-based virtual screening,10.1007/s10822-006-9096-5,2007-01-05,2007,Tlate,2007,2004.0,2007.0,0.0,363.0,659.0,1.0,0.0
-W2151394536,Optimization of the SVM Screening Kernel-Application to Hit Definition in Compound Screening,10.1007/978-3-540-75175-5_28,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,363.0,659.0,0.999,0.001
-W2950481841,"One‐ to Four‐Dimensional Kernels for Virtual Screening and the Prediction of Physical, Chemical, and Biological Properties.",10.1002/chin.200733219,2007-07-25,2007,Tlate,2007,2004.0,2007.0,0.0,363.0,659.0,0.9829,0.0171
-W2030322724,Evaluation of Virtual Screening Performance of Support Vector Machines Trained by Sparsely Distributed Active Compounds,10.1021/ci800022e,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,363.0,659.0,1.0,0.0
-W2062145093,How To Winnow Actives from Inactives: Introducing Molecular Orthogonal Sparse Bigrams (MOSBs) and Multiclass Winnow,10.1021/ci700350n,2008-01-26,2008,Tlate,2008,2004.0,2008.0,0.0,363.0,659.0,1.0,0.0
-W2104092073,Using subspace-based learning methods for medical drug design and characterization,10.1109/icsmc.2008.4811603,2008-10-01,2008,Tlate,2008,2004.0,2008.0,0.0,363.0,659.0,0.9935,0.0064999999999999
-W2146508360,Improving prediction accuracy of drug activities by utilising unlabelled instances with feature selection,10.1504/ijcbdd.2008.018706,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2953171566,ChemInform Abstract: Evaluation of Virtual Screening Performance of Support Vector Machines Trained by Sparsely Distributed Active Compounds.,10.1002/chin.200835216,2008-08-04,2008,Tlate,2008,2004.0,2008.0,0.0,363.0,659.0,0.9997,0.0002999999999999
-W2145784250,Target Specific Compound Identification Using a Support Vector Machine,10.2174/138620707780126705,2007-03-01,2007,TODlate,2007,2004.0,2009.0,2.0,363.0,659.0,0.9992,0.0008
-W2146248261,TVscreen: Trend Vector Virtual SCREENing of Large Commercial Compounds Collections,10.1109/biotechno.2008.15,2008-06-01,2008,TODlate,2008,2004.0,2009.0,1.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2076412827,"Searching for Target-Selective Compounds Using Different Combinations of Multiclass Support Vector Machine Ranking Methods, Kernel Functions, and Fingerprint Descriptors",10.1021/ci800441c,2009-02-27,2009,Tlate,2009,2004.0,2009.0,0.0,363.0,659.0,1.0,0.0
-W2082252201,Target Fishing for Chemical Compounds Using Target-Ligand Activity Data and Ranking Based Methods,10.1021/ci9000376,2009-09-18,2009,Tlate,2009,2004.0,2009.0,0.0,363.0,659.0,1.0,0.0
-W2105029490,Performance of Machine Learning Methods for Ligand-Based Virtual Screening,10.2174/138620709788167962,2009-05-01,2009,Tlate,2009,2004.0,2009.0,0.0,363.0,659.0,0.9993,0.0007
-W2125335678,Virtual screening of bioassay data,10.1186/1758-2946-1-21,2009-12-01,2009,Tlate,2009,2004.0,2009.0,0.0,363.0,659.0,0.9993,0.0007
-W1506509537,Learning Improved Feature Rankings through Decremental Input Pruning for Support Vector Based Drug Activity Prediction,10.1007/978-3-642-13025-0_67,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2021630848,Ranking Chemical Structures for Drug Discovery: A New Machine Learning Approach,10.1021/ci9003865,2010-04-13,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2058984761,Using Machine Learning Methods to Predict Experimental High Throughput Screening Data,10.2174/138620710791292958,2010-06-01,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,0.9996,0.0003999999999999
-W2108058314,New learning approach for drug design,10.1109/siu.2010.5651756,2010-04-01,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2126255586,StructRank: A New Approach for Ligand-Based Virtual Screening,10.1021/ci100308f,2010-12-17,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,1.0,0.0
-W2165557159,Potency‐Directed Similarity Searching Using Support Vector Machines,10.1111/j.1747-0285.2010.01059.x,2010-11-29,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,1.0,0.0
-W2419105462,Application of Support Vector Machine-Based Ranking Strategies to Search for Target-Selective Compounds,10.1007/978-1-60761-839-3_21,2010-08-28,2010,Tlate,2010,2004.0,2010.0,0.0,363.0,659.0,0.9997,0.0002999999999999
-W2078240823,Assessing Different Classification Methods for Virtual Screening,10.1021/ci050519k,2006-04-27,2006,TODlate,2006,2004.0,2011.0,5.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2045337285,Data mining PubChem using a support vector machine with the Signature molecular descriptor: Classification of factor XIa inhibitors,10.1016/j.jmgm.2008.08.004,2008-11-01,2008,TODlate,2008,2004.0,2011.0,3.0,363.0,659.0,0.9998,0.0001999999999999
-W1984635143,Large-Scale Learning of Structure−Activity Relationships Using a Linear Support Vector Machine and Problem-Specific Metrics,10.1021/ci100073w,2011-01-05,2011,Tlate,2011,2004.0,2011.0,0.0,363.0,659.0,1.0,0.0
-W2007026358,Evaluation of different machine learning methods for ligand-based virtual screening,10.1186/1758-2946-3-s1-p41,2011-04-19,2011,Tlate,2011,2004.0,2011.0,0.0,363.0,659.0,0.9997,0.0002999999999999
-W2019931042,LigSeeSVM: Ligand-based virtual Screening using Support Vector Machines and data fusion,10.1504/ijcbdd.2011.041415,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,363.0,659.0,1.0,0.0
-W2505297357,3D Ligand-Based Virtual Screening with Support Vector Machines,10.4018/978-1-61520-911-8.ch003,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,363.0,659.0,0.9997,0.0002999999999999
-W1996546016,Potency-directed similarity searching using support vector machines,10.1186/1758-2946-4-s1-p12,2012-05-01,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,1.0,0.0
-W2011238288,Note on Naive Bayes Based on Binary Descriptors in Cheminformatics,10.1021/ci200303m,2012-09-17,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,0.9996,0.0003999999999999
-W2068766552,Probabilistic classifier: generated using randomised sub-sampling of the feature space,10.1186/1758-2946-4-s1-p40,2012-05-01,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,0.9993,0.0007
-W2083364396,A classification updating procedure motivated by high-content screening data,10.1080/02664763.2011.580335,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,0.9955,0.0044999999999999
-W2139797826,APPLICATIONS OF SUPPORT VECTOR MACHINES AS A ROBUST TOOL IN HIGH THROUGHPUT VIRTUAL SCREENING,10.34040/ijcb.1.1.2012.12,2012-06-20,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,0.9996,0.0003999999999999
-W2143582647,Ranking of multidimensional drug profiling data by fractional-adjusted bi-partitional scores,10.1093/bioinformatics/bts232,2012-06-09,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2196893841,APPLICATION OF SUPPORT VECTOR MACHINES IN VIRTUAL SCREENING,10.34040/ijcb.1.1.2012.20,2012-06-20,2012,Tlate,2012,2004.0,2012.0,0.0,363.0,659.0,0.9996,0.0003999999999999
-W2030763112,Implementation of multiple-instance learning in drug activity prediction,10.1186/1471-2105-13-s15-s3,2012-09-01,2012,TODlate,2012,2004.0,2013.0,1.0,363.0,659.0,0.9997,0.0002999999999999
-W2092080827,Multiple Kernel Learning for Drug Discovery,10.1002/minf.201100146,2012-04-01,2012,TODlate,2012,2004.0,2013.0,1.0,363.0,659.0,0.9992,0.0008
-W127815413,Drug Activity Characterization Using One-Class Support Vector Machines with Counterexamples,10.1007/978-3-642-41827-3_5,2013-01-01,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W1996975182,Benchmarking Ligand-Based Virtual High-Throughput Screening with the PubChem Database,10.3390/molecules18010735,2013-01-08,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,1.0,0.0
-W1999751734,An Empirical Investigation of Virtual Screening,10.1109/smc.2013.451,2013-10-01,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,0.9945,0.0054999999999999
-W2025580327,Support vector machines for drug discovery,10.1517/17460441.2014.866943,2013-12-05,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,1.0,0.0
-W2039749139,"Heterogeneous Classifier Fusion for Ligand-Based Virtual Screening: Or, How Decision Making by Committee Can Be a Good Thing",10.1021/ci400466r,2013-11-14,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,0.9998,0.0001999999999999
-W2045017572,Prediction of Compounds with Closely Related Activity Profiles Using Weighted Support Vector Machine Linear Combinations,10.1021/ci400090t,2013-04-08,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,1.0,0.0
-W2046842230,Comparison of Confirmed Inactive and Randomly Selected Compounds as Negative Training Examples in Support Vector Machine-Based Virtual Screening,10.1021/ci4002712,2013-07-03,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,1.0,0.0
-W2115207619,Full “Laplacianised” posterior naive Bayesian algorithm,10.1186/1758-2946-5-37,2013-08-23,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,0.9993,0.0007
-W2122629583,The influence of the inactives subset generation on the performance of machine learning methods,10.1186/1758-2946-5-17,2013-04-05,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2169116654,The influence of training actives/inactives ratio on machine learning performance,10.1186/1758-2946-5-s1-p30,2013-03-01,2013,Tlate,2013,2004.0,2013.0,0.0,363.0,659.0,0.9998,0.0001999999999999
-W2009550290,Prediction of Compound Potency Changes in Matched Molecular Pairs Using Support Vector Regression,10.1021/ci5003944,2014-09-17,2014,Tlate,2014,2004.0,2014.0,0.0,363.0,659.0,1.0,0.0
-W2018632273,Drug/nondrug classification using Support Vector Machines with various feature selection strategies,10.1016/j.cmpb.2014.08.009,2014-11-01,2014,Tlate,2014,2004.0,2014.0,0.0,363.0,659.0,0.9999,9.9999999999989e-05
-W2113846323,The influence of negative training set size on machine learning-based virtual screening,10.1186/1758-2946-6-32,2014-06-11,2014,Tlate,2014,2004.0,2014.0,0.0,363.0,659.0,0.9953,0.0047
-W2162121701,Compound Structure‐Independent Activity Prediction in High‐Dimensional Target Space,10.1002/minf.201400051,2014-07-25,2014,Tlate,2014,2004.0,2014.0,0.0,363.0,659.0,1.0,0.0
-W2076657942,Comparative Study of Machine-Learning and Chemometric Tools for Analysis of In-Vivo High-Throughput Screening Data,10.1021/ci800142d,2008-08-01,2008,TOAlate,2008,2011.0,2015.0,7.0,659.0,659.0,0.9988,0.0011999999999999
-W1560585634,Verifying the fully “Laplacianised” posterior Naïve Bayesian approach and more,10.1186/s13321-015-0075-5,2015-06-12,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,0.9998,0.0001999999999999
-W1809990924,Robust optimization of SVM hyperparameters in the classification of bioactive compounds,10.1186/s13321-015-0088-0,2015-08-14,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W1993617475,MLViS: A Web Tool for Machine Learning-Based Virtual Screening in Early-Phase of Drug Discovery and Development,10.1371/journal.pone.0124600,2015-04-30,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,1.0,0.0
-W2006203663,Systematic Artifacts in Support Vector Regression-Based Compound Potency Prediction Revealed by Statistical and Activity Landscape Analysis,10.1371/journal.pone.0119301,2015-03-05,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,1.0,0.0
-W2090259762,Exploiting uncertainty measures in compounds activity prediction using support vector machines,10.1016/j.bmcl.2014.11.005,2015-01-01,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,1.0,0.0
-W2116528443,When drug discovery meets web search: Learning to Rank for ligand-based virtual screening,10.1186/s13321-015-0052-z,2015-02-13,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W2165644686,A ranking method for the concurrent learning of compounds with various activity profiles,10.1186/s13321-014-0050-6,2015-01-16,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,1.0,0.0
-W2183877761,A note on utilising binary features as ligand descriptors,10.1186/s13321-015-0105-3,2015-12-01,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,1.0,0.0
-W858625544,Multi-kernel multi-criteria optimization classifier with fuzzification and penalty factors for predicting biological activity,10.1016/j.knosys.2015.07.011,2015-11-01,2015,Tlate,2015,2011.0,2015.0,0.0,659.0,659.0,0.9684,0.0315999999999999
-W2493157521,Large-scale ligand-based predictive modelling using support vector machines,10.1186/s13321-016-0151-5,2016-08-10,2016,Tlate,2016,2011.0,2016.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W2537311432,Raw datasets for Large Scale SVM Experiment(s),10.6084/m9.figshare.4036857.v1,2016-01-01,2016,Tlate,2016,2011.0,2016.0,0.0,659.0,659.0,0.9815,0.0184999999999999
-W2289034962,Developing an in silico pipeline for faster drug candidate discovery: Virtual high throughput screening with the Signature molecular descriptor using support vector machine models,10.1016/j.ces.2016.02.037,2017-02-01,2017,Tlate,2017,2011.0,2017.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W2604205578,The influence of the negative-positive ratio and screening database size on the performance of machine learning-based virtual screening,10.1371/journal.pone.0175410,2017-04-06,2017,Tlate,2017,2011.0,2017.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W2605274794,Influence of Varying Training Set Composition and Size on Support Vector Machine-Based Prediction of Active Compounds,10.1021/acs.jcim.7b00088,2017-04-10,2017,Tlate,2017,2011.0,2017.0,0.0,659.0,659.0,1.0,0.0
-W2761058956,Support Vector Machine Classification and Regression Prioritize Different Structural Features for Binary Compound Activity and Potency Value Prediction,10.1021/acsomega.7b01079,2017-10-04,2017,Tlate,2017,2011.0,2017.0,0.0,659.0,659.0,1.0,0.0
-W2776147583,PKRank: a novel learning-to-rank method for ligand-based virtual screening using pairwise kernel and RankSVM,10.1007/s10015-017-0416-8,2017-12-18,2017,Tlate,2017,2011.0,2017.0,0.0,659.0,659.0,1.0,0.0
-W2902189168,Advances with support vector machines for novel drug discovery,10.1080/17460441.2019.1549033,2018-11-29,2018,Tlate,2018,2017.0,2018.0,0.0,1010.0,659.0,1.0,0.0
-W2905487000,Exploring Alternative Strategies for the Identification of Potent Compounds Using Support Vector Machine and Regression Modeling,10.1021/acs.jcim.8b00584,2018-12-14,2018,Tlate,2018,2017.0,2018.0,0.0,1010.0,659.0,0.9993,0.0007
-W2963392959,Learning-to-rank technique based on ignoring meaningless ranking orders between compounds,10.1016/j.jmgm.2019.07.009,2019-11-01,2019,Tlate,2019,2017.0,2019.0,0.0,1010.0,659.0,1.0,0.0
-W2967889176,A Multiobjective Approach to Classification in Drug Discovery,10.1109/cibcb.2019.8791463,2019-07-01,2019,Tlate,2019,2017.0,2019.0,0.0,1010.0,659.0,1.0,0.0
-W3011066670,Deep Ranking Analysis by Power Eigenvectors (DRAPE): A polypharmacology case study,10.1016/j.chemolab.2020.104001,2020-08-01,2020,Tlate,2020,2011.0,2020.0,0.0,659.0,659.0,0.9987,0.0012999999999999
-W3048529838,A semi-supervised learning framework for quantitative structure–activity regression modelling,10.1093/bioinformatics/btaa711,2020-08-10,2020,Tlate,2020,2011.0,2020.0,0.0,659.0,659.0,0.9997,0.0002999999999999
-W3134386172,Comparison of Chemical Structure and Cell Morphology Information for Multitask Bioactivity Predictions,10.1021/acs.jcim.0c00864,2021-03-04,2021,Tlate,2021,2011.0,2021.0,0.0,659.0,659.0,0.9997,0.0002999999999999
-W3213530827,Ensemble Machine Learning Approaches in Molecular Fingerprint based Virtual screening,10.1109/gcat52182.2021.9587658,2021-10-01,2021,Tlate,2021,2011.0,2021.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W4210326727,Automatic Kernel Selection of Support Vector Machine for Drug/Non-Drug Compounds Classification,10.1109/indicon52576.2021.9691528,2021-12-19,2021,Tlate,2021,2011.0,2021.0,0.0,659.0,659.0,0.9986,0.0013999999999999
-W4220753559,Evolution of Support Vector Machine and Regression Modeling in Chemoinformatics and Drug Discovery,10.1007/s10822-022-00442-9,2022-03-19,2022,Tlate,2022,2011.0,2022.0,0.0,659.0,659.0,1.0,0.0
-W4288447964,Small Molecular Drug Screening Based on Clinical Therapeutic Effect,10.3390/molecules27154807,2022-07-27,2022,Tlate,2022,2011.0,2022.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W4306800010,Multiple Instance Learning Based on Mol2vec Molecular Substructure Embeddings for Discovery of NDM-1 Inhibitors,10.1007/978-3-031-17024-9_6,2022-10-20,2022,Tlate,2022,2011.0,2022.0,0.0,659.0,659.0,0.9999,9.9999999999989e-05
-W4379404037,Support vector machine in drug design,10.1016/b978-0-443-18638-7.00021-9,2023-01-01,2023,Tlate,2023,2011.0,2023.0,0.0,659.0,659.0,1.0,0.0
-W4385331499,Discovering NDM-1 inhibitors using molecular substructure embeddings representations,10.1515/jib-2022-0050,2023-06-01,2023,Tlate,2023,2011.0,2023.0,0.0,659.0,659.0,0.9996,0.0003999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1481666845,Support Vector Machine in Chemistry,10.1142/5589,2004-08-01,2004,Tlate,2004,2003.0,2004.0,0.0,304.0,668.0
+W1607350267,Discovering compact and highly discriminative features or combinations of drug activities using support vector machines,10.1109/csb.2003.1227321,2004-03-30,2004,Tlate,2004,2003.0,2004.0,0.0,304.0,668.0
+W2042022290,SVM-Based Feature Selection for Characterization of Focused Compound Collections,10.1021/ci0342876,2004-03-03,2004,Tlate,2004,2003.0,2004.0,0.0,304.0,668.0
+W2951586375,"Drug Discovery Using Support Vector Machines. The Case Studies of Drug‐Likeness, Agrochemical‐Likeness, and Enzyme Inhibition Predictions.",10.1002/chin.200405244,2004-01-09,2004,Tlate,2004,2003.0,2004.0,0.0,304.0,668.0
+W2951669798,Comparison of Support Vector Machine and Artificial Neural Network Systems for Drug/Nondrug Classification.,10.1002/chin.200405237,2004-01-09,2004,Tlate,2004,2003.0,2004.0,0.0,304.0,668.0
+W1972043917,Classifying ‘Drug-likeness' with Kernel-Based Learning Methods,10.1021/ci049737o,2005-02-08,2005,Tlate,2005,2003.0,2005.0,0.0,304.0,668.0
+W2049353177,Prediction of antifungal activity by support vector machine approach,10.1016/j.theochem.2005.06.032,2005-10-01,2005,Tlate,2005,2003.0,2005.0,0.0,304.0,668.0
+W2101153473,Classification of Pharmacological Activity of Drugs Using Support Vector Machine,10.1007/11423270_17,2005-01-01,2005,Tlate,2005,2003.0,2005.0,0.0,304.0,668.0
+W2177508090,Virtual Screening of Molecular Databases Using a Support Vector Machine,10.1021/ci049641u,2005-04-16,2005,Tlate,2005,2003.0,2005.0,0.0,304.0,668.0
+W2430443675,Identifying Genes Related to Chemosensitivity Using Support Vector Machine,10.1385/1-59259-889-7:233,2005-05-23,2005,Tlate,2005,2003.0,2005.0,0.0,304.0,668.0
+W2952136673,Virtual Screening of Molecular Databases Using a Support Vector Machine.,10.1002/chin.200532197,2005-07-19,2005,Tlate,2005,2003.0,2005.0,0.0,304.0,668.0
+W1967979568,Predicted Model of Aggregation of Molecules in Chinese Herbal Drugs by Support Vector Machines,10.1016/s1872-1508(07)60058-8,2007-08-01,2007,Tlate,2007,2003.0,2007.0,0.0,304.0,668.0
+W2151394536,Optimization of the SVM Screening Kernel-Application to Hit Definition in Compound Screening,10.1007/978-3-540-75175-5_28,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,304.0,668.0
+W1585398011,Classes of Kernels for Hit Definition in Compound Screening,10.1007/978-3-540-69731-2_59,2008-08-12,2008,Tlate,2008,2003.0,2008.0,0.0,304.0,668.0
+W2067866176,Predictive Activity Profiling of Drugs by Topological-Fragment-Spectra-Based Support Vector Machines,10.1021/ci7004753,2008-06-01,2008,Tlate,2008,2003.0,2008.0,0.0,304.0,668.0
+W2166124280,Support vector machine application in drug discovery of aldose reductase inhibitors,10.1109/icsmc.2008.4811538,2008-10-01,2008,Tlate,2008,2003.0,2008.0,0.0,304.0,668.0
+W1972309993,Prediction of Parathyroid Hormone Signalling Potency Using SVMs,10.1007/s10059-009-0082-3,2009-05-01,2009,Tlate,2009,2003.0,2009.0,0.0,304.0,668.0
+W2021211279,Support vector machines and its applications in chemistry,10.1016/j.chemolab.2008.10.007,2009-02-01,2009,Tlate,2009,2003.0,2009.0,0.0,304.0,668.0
+W4242226219,Identification of the Dual Action Antihypertensive Drugs Using TFS-Based Support Vector Machines,10.1273/cbij.9.41,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,304.0,668.0
+W1506509537,Learning Improved Feature Rankings through Decremental Input Pruning for Support Vector Based Drug Activity Prediction,10.1007/978-3-642-13025-0_67,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,304.0,668.0
+W1968843849,Applications of Support Vector Machines In Chemo And Bioinformatics,10.1063/1.3516299,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,304.0,668.0
+W1990763503,Visualization and Recovery of the (Bio)chemical Interesting Variables in Data Analysis with Support Vector Machine Classification,10.1021/ac101338y,2010-07-20,2010,Tlate,2010,2003.0,2010.0,0.0,304.0,668.0
+W2006027121,Virtual screening prediction of new potential organocatalysts for direct aldol reactions,10.1016/j.molcata.2009.12.008,2010-03-17,2010,Tlate,2010,2003.0,2010.0,0.0,304.0,668.0
+W2165557159,Potency‐Directed Similarity Searching Using Support Vector Machines,10.1111/j.1747-0285.2010.01059.x,2010-11-29,2010,Tlate,2010,2003.0,2010.0,0.0,304.0,668.0
+W1984635143,Large-Scale Learning of Structure−Activity Relationships Using a Linear Support Vector Machine and Problem-Specific Metrics,10.1021/ci100073w,2011-01-05,2011,Tlate,2011,2003.0,2011.0,0.0,304.0,668.0
+W2065160746,Classifying Molecules Using a Sparse Probabilistic Kernel Binary Classifier,10.1021/ci200128w,2011-07-08,2011,Tlate,2011,2003.0,2011.0,0.0,304.0,668.0
+W4252288434,Prediction of Drug Activity Using Molecular Fragments-Based Representation and RFE Support Vector Machine Algorithm,10.1007/978-3-642-21827-9_41,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,304.0,668.0
+W1996546016,Potency-directed similarity searching using support vector machines,10.1186/1758-2946-4-s1-p12,2012-05-01,2012,Tlate,2012,2003.0,2012.0,0.0,304.0,668.0
+W2139797826,APPLICATIONS OF SUPPORT VECTOR MACHINES AS A ROBUST TOOL IN HIGH THROUGHPUT VIRTUAL SCREENING,10.34040/ijcb.1.1.2012.12,2012-06-20,2012,Tlate,2012,2003.0,2012.0,0.0,304.0,668.0
+W127815413,Drug Activity Characterization Using One-Class Support Vector Machines with Counterexamples,10.1007/978-3-642-41827-3_5,2013-01-01,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W1984149918,SVM Based Descriptor Selection and Classification of Neurodegenerative Disease Drugs for Pharmacological Modeling,10.1002/minf.201200116,2013-02-27,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W2025580327,Support vector machines for drug discovery,10.1517/17460441.2014.866943,2013-12-05,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W2045017572,Prediction of Compounds with Closely Related Activity Profiles Using Weighted Support Vector Machine Linear Combinations,10.1021/ci400090t,2013-04-08,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W2046842230,Comparison of Confirmed Inactive and Randomly Selected Compounds as Negative Training Examples in Support Vector Machine-Based Virtual Screening,10.1021/ci4002712,2013-07-03,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W2071983711,Transductive Support Vector Machines: Promising Approach to Model Small and Unbalanced Datasets,10.1002/minf.201200135,2013-02-18,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W3099238086,Study of E-Smooth Support Vector Regression and Comparison with E- Support Vector Regression and Potential Support Vector Machines for Prediction for the Antitubercular Activity of Oxazolines and Oxazoles Derivatives,10.5121/ijscai.2013.2204,2013-04-30,2013,Tlate,2013,2012.0,2013.0,0.0,668.0,668.0
+W2018632273,Drug/nondrug classification using Support Vector Machines with various feature selection strategies,10.1016/j.cmpb.2014.08.009,2014-11-01,2014,Tlate,2014,2012.0,2014.0,0.0,668.0,668.0
+W2078192033,Two ellipsoid Support Vector Machines,10.1016/j.eswa.2014.07.015,2014-12-01,2014,Tlate,2014,2012.0,2014.0,0.0,668.0,668.0
+W2083406301,Modeling of Compound Profiling Experiments Using Support Vector Machines,10.1111/cbdd.12294,2014-03-13,2014,Tlate,2014,2012.0,2014.0,0.0,668.0,668.0
+W1809990924,Robust optimization of SVM hyperparameters in the classification of bioactive compounds,10.1186/s13321-015-0088-0,2015-08-14,2015,Tlate,2015,2014.0,2015.0,0.0,760.0,668.0
+W2090259762,Exploiting uncertainty measures in compounds activity prediction using support vector machines,10.1016/j.bmcl.2014.11.005,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,760.0,668.0
+W2110008555,An efficient and effective ensemble of support vector machines for anti-diabetic drug failure prediction,10.1016/j.eswa.2015.01.042,2015-06-01,2015,Tlate,2015,2014.0,2015.0,0.0,760.0,668.0
+W2159009209,Extremely Randomized Machine Learning Methods for Compound Activity Prediction,10.3390/molecules201119679,2015-11-09,2015,Tlate,2015,2014.0,2015.0,0.0,760.0,668.0
+W2278722429,Visualization and Interpretation of Support Vector Machine Activity Predictions,10.1021/acs.jcim.5b00175,2015-06-02,2015,Tlate,2015,2014.0,2015.0,0.0,760.0,668.0
+W1171471126,Support Vector Machines and Their Application in Chemistry and Biotechnology,10.1201/b10911,2016-04-19,2016,Tlate,2016,2014.0,2016.0,0.0,760.0,668.0
+W2228999631,Feasibility of Active Machine Learning for Multiclass Compound Classification,10.1021/acs.jcim.5b00332,2016-01-07,2016,Tlate,2016,2014.0,2016.0,0.0,760.0,668.0
+W2337579573,Analysis of Compounds Activity Concept Learned by SVM Using Robust Jaccard Based Low-dimensional Embedding,10.4467/20838476si.15.001.3023,2016-07-06,2016,Tlate,2016,2014.0,2016.0,0.0,760.0,668.0
+W2537311432,Raw datasets for Large Scale SVM Experiment(s),10.6084/m9.figshare.4036857.v1,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,760.0,668.0
+W2604437134,Two-class support vector machine with new kernel function based on paths of features for predicting chemical activity,10.1016/j.ins.2017.04.003,2017-09-01,2017,Tlate,2017,2014.0,2017.0,0.0,760.0,668.0
+W2605274794,Influence of Varying Training Set Composition and Size on Support Vector Machine-Based Prediction of Active Compounds,10.1021/acs.jcim.7b00088,2017-04-10,2017,Tlate,2017,2014.0,2017.0,0.0,760.0,668.0
+W2761058956,Support Vector Machine Classification and Regression Prioritize Different Structural Features for Binary Compound Activity and Potency Value Prediction,10.1021/acsomega.7b01079,2017-10-04,2017,Tlate,2017,2014.0,2017.0,0.0,760.0,668.0
+W2768880727,Prediction of New Bioactive Molecules of Chemical Compound Using Boosting Ensemble Methods,10.1007/978-981-10-7242-0_22,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,760.0,668.0
+W2902189168,Advances with support vector machines for novel drug discovery,10.1080/17460441.2019.1549033,2018-11-29,2018,Tlate,2018,2014.0,2018.0,0.0,760.0,668.0
+W2904736407,Machine Learning Approach for Predicting New Uses of Existing Drugs and Evaluation of Their Reliabilities,10.1007/978-1-4939-8955-3_16,2018-12-14,2018,Tlate,2018,2014.0,2018.0,0.0,760.0,668.0
+W2905487000,Exploring Alternative Strategies for the Identification of Potent Compounds Using Support Vector Machine and Regression Modeling,10.1021/acs.jcim.8b00584,2018-12-14,2018,Tlate,2018,2014.0,2018.0,0.0,760.0,668.0
+W2943245801,Exploring the Potential of Spherical Harmonics and PCVM for Compounds Activity Prediction,10.3390/ijms20092175,2019-05-02,2019,Tlate,2019,2012.0,2019.0,0.0,668.0,668.0
+W2983579007,Drug Likeness Prediction Using Structure Based Molecular Descriptors and Support Vector Machines,10.1016/j.matpr.2019.05.262,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,668.0,668.0
+W2792587241,Privacy-Preserving Outsourced Support Vector Machine Design for Secure Drug Discovery,10.1109/tcc.2018.2799219,2020-04-01,2020,Tlate,2020,2012.0,2020.0,0.0,668.0,668.0
+W2996196857,Identification of Key Features of CNS Drugs Based on SVM and Greedy Algorithm,10.2174/1573409915666191212095340,2021-01-18,2021,Tlate,2021,2012.0,2021.0,0.0,668.0,668.0
+W3117847946,Evaluation of the performance of various machine learning methods on the discrimination of the active compounds,10.1111/cbdd.13819,2021-01-10,2021,Tlate,2021,2012.0,2021.0,0.0,668.0,668.0
+W3152634693,Research on Drug Molecular Computing Based on Support Vector Machine and Neural Network,10.1088/1755-1315/714/2/022031,2021-03-01,2021,Tlate,2021,2012.0,2021.0,0.0,668.0,668.0
+W4210326727,Automatic Kernel Selection of Support Vector Machine for Drug/Non-Drug Compounds Classification,10.1109/indicon52576.2021.9691528,2021-12-19,2021,Tlate,2021,2012.0,2021.0,0.0,668.0,668.0
+W4220753559,Evolution of Support Vector Machine and Regression Modeling in Chemoinformatics and Drug Discovery,10.1007/s10822-022-00442-9,2022-03-19,2022,Tlate,2022,2012.0,2022.0,0.0,668.0,668.0
+W4287147560,Alzheimer-Compound Identification Based on Data Fusion and forgeNet_SVM,10.3389/fnagi.2022.931729,2022-07-25,2022,Tlate,2022,2012.0,2022.0,0.0,668.0,668.0
+W4379404037,Support vector machine in drug design,10.1016/b978-0-443-18638-7.00021-9,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,668.0,668.0

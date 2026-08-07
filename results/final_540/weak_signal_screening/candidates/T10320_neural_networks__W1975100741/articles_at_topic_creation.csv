@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1975100741,Practical identification of NARMAX models using radial basis functions,10.1080/00207179008953599,1990-12-01,1990,TOAfirst,1990,1999.0,1999.0,9.0,456.0,417.0,0.9855,0.0144999999999999
-W2088592325,Model Quality in Recursive Identification of Time Varying Systems with ARX Structure,10.23919/acc.1990.4791061,1990-05-01,1990,TOAfirst,1990,1999.0,1999.0,9.0,456.0,417.0,0.9969,0.0030999999999999
-W2514153088,Identification for Nonlinear Systems by the Automatic Choosing Function and the Genetic Algorithm,10.1541/ieejeiss1987.117.10_1506,1997-01-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,456.0,417.0,0.9963,0.0037
-W2618568909,Identification for Nonlinear Systems by the Automatic Choosing Function and the Genetic Algorithm,10.1016/s1474-6670(17)42827-8,1997-07-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,456.0,417.0,0.9975,0.0024999999999999
-W1993842280,Identification in nonlinear systems by using an automatic choosing function and a genetic algorithm,10.1002/(sici)1520-6416(199812)125:43.0.co;2-q,1999-01-06,1999,Tfirst,1999,1999.0,1999.0,0.0,456.0,417.0,0.9975,0.0024999999999999
-W2724655988,Identification of continuous-time nonlinear systems via local linear equations united by automatic choosing function and genetic algorithm,10.1016/s1474-6670(17)56687-2,1999-07-01,1999,Tfirst,1999,1999.0,1999.0,0.0,456.0,417.0,0.9964,0.0036
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1975100741,Practical identification of NARMAX models using radial basis functions,10.1080/00207179008953599,1990-12-01,1990,TOAfirst,1990,2003.0,2003.0,13.0,1340.0,1340.0
+W2615778042,Nonlinear System Identification Using Radial Basis Function-Based Signal-Dependent ARX Model,10.1016/s1474-6670(17)35256-4,2001-07-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,1340.0,1340.0
+W2616485892,A New Estimation Method for Radial Basis Function-based Models,10.1016/s1474-6670(17)33006-9,2001-11-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,1340.0,1340.0
+W1747911365,An algorithm for on-line parametric nonlinear least square optimization,10.1109/cdc.1994.411491,2002-12-17,2002,TOAfirst,2002,2003.0,2003.0,1.0,1340.0,1340.0
+W2100255539,Structured parameter optimization method for the radial basis function-based state-dependent autoregressive model,10.1080/0020772021000059753,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,1340.0,1340.0
+W2101791369,A parameter optimization method for radial basis function type models,10.1109/tnn.2003.809395,2003-03-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0

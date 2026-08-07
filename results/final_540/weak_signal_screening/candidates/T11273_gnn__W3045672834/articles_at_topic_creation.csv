@@ -1,14 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2955192706,Knowledge Distillation via Instance Relationship Graph,10.1109/cvpr.2019.00726,2019-06-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,218.0,218.0,0.9896,0.0103999999999999
-W3030204405,Reliable Data Distillation on Graph Convolutional Network,10.1145/3318464.3389706,2020-05-31,2020,TOAfirst,2020,2021.0,2021.0,1.0,218.0,218.0,0.9999,9.9999999999989e-05
-W3045672834,Adaptive multi-teacher multi-level knowledge distillation,10.1016/j.neucom.2020.07.048,2020-11-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,218.0,218.0,0.9871,0.0129
-W3137569190,EGAD: Evolving Graph Representation Learning with Self-Attention and Knowledge Distillation for Live Video Streaming Events,10.1109/bigdata50022.2020.9378219,2020-12-10,2020,TOAfirst,2020,2021.0,2021.0,1.0,218.0,218.0,0.9996,0.0003999999999999
-W3152318512,Distill2Vec: Dynamic Graph Representation Learning with Knowledge Distillation,10.1109/asonam49781.2020.9381315,2020-12-07,2020,TOAfirst,2020,2021.0,2021.0,1.0,218.0,218.0,0.9999,9.9999999999989e-05
-W3152626252,Extract the Knowledge of Graph Neural Networks and Go Beyond it: An Effective Knowledge Distillation Framework,10.1145/3442381.3450068,2021-04-19,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9999,9.9999999999989e-05
-W3174048174,Amalgamating Knowledge from Heterogeneous Graph Neural Networks,10.1109/cvpr46437.2021.01545,2021-06-01,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9999,9.9999999999989e-05
-W3176657789,Interpretable Embedding Procedure Knowledge Transfer via Stacked Principal Component Analysis and Graph Neural Network,10.1609/aaai.v35i9.17009,2021-05-18,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9959,0.0040999999999999
-W3189898989,Graph-Free Knowledge Distillation for Graph Neural Networks,10.24963/ijcai.2021/320,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9981,0.0019
-W3191084366,Compressing deep graph convolution network with multi-staged knowledge distillation,10.1371/journal.pone.0256187,2021-08-13,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9995,0.0004999999999999
-W3192084854,On Self-Distilling Graph Neural Network,10.24963/ijcai.2021/314,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9968,0.0031999999999999
-W3210877342,Knowledge distillation on neural networks for evolving graphs,10.1007/s13278-021-00816-1,2021-10-20,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,1.0,0.0
-W4214535608,Distilling Holistic Knowledge with Graph Neural Networks,10.1109/iccv48922.2021.01022,2021-10-01,2021,Tfirst,2021,2021.0,2021.0,0.0,218.0,218.0,0.9996,0.0003999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2955192706,Knowledge Distillation via Instance Relationship Graph,10.1109/cvpr.2019.00726,2019-06-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,214.0,214.0
+W3030204405,Reliable Data Distillation on Graph Convolutional Network,10.1145/3318464.3389706,2020-05-31,2020,TOAfirst,2020,2021.0,2021.0,1.0,214.0,214.0
+W3045672834,Adaptive multi-teacher multi-level knowledge distillation,10.1016/j.neucom.2020.07.048,2020-11-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,214.0,214.0
+W3137569190,EGAD: Evolving Graph Representation Learning with Self-Attention and Knowledge Distillation for Live Video Streaming Events,10.1109/bigdata50022.2020.9378219,2020-12-10,2020,TOAfirst,2020,2021.0,2021.0,1.0,214.0,214.0
+W3152318512,Distill2Vec: Dynamic Graph Representation Learning with Knowledge Distillation,10.1109/asonam49781.2020.9381315,2020-12-07,2020,TOAfirst,2020,2021.0,2021.0,1.0,214.0,214.0
+W3152626252,Extract the Knowledge of Graph Neural Networks and Go Beyond it: An Effective Knowledge Distillation Framework,10.1145/3442381.3450068,2021-04-19,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W3174048174,Amalgamating Knowledge from Heterogeneous Graph Neural Networks,10.1109/cvpr46437.2021.01545,2021-06-01,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W3176657789,Interpretable Embedding Procedure Knowledge Transfer via Stacked Principal Component Analysis and Graph Neural Network,10.1609/aaai.v35i9.17009,2021-05-18,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W3189898989,Graph-Free Knowledge Distillation for Graph Neural Networks,10.24963/ijcai.2021/320,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W3191084366,Compressing deep graph convolution network with multi-staged knowledge distillation,10.1371/journal.pone.0256187,2021-08-13,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W3192084854,On Self-Distilling Graph Neural Network,10.24963/ijcai.2021/314,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W3210877342,Knowledge distillation on neural networks for evolving graphs,10.1007/s13278-021-00816-1,2021-10-20,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0
+W4214535608,Distilling Holistic Knowledge with Graph Neural Networks,10.1109/iccv48922.2021.01022,2021-10-01,2021,Tfirst,2021,2021.0,2021.0,0.0,214.0,214.0

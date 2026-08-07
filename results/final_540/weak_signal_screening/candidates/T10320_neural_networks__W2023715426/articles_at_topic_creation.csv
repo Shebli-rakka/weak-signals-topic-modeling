@@ -1,14 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4253991159,New method for predetermination of true saturation characteristics of transformers and nonlinear reactors,10.1049/ip-c.1980.0017,1980-01-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,37.0,336.0,0.9388,0.0612
-W1986721032,An Accurate Model for Short-Term Load Forecasting,10.1109/tpas.1981.316967,1981-09-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,37.0,,0.9951,0.0049
-W2043068675,"Reduction of the Voltage and Current Harmonics Introduced by a Single-Phase Triac AC Controller, by Means of Shunt Resistance",10.1109/tieci.1981.351051,1981-11-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,37.0,1243.0,0.9182,0.0817999999999999
-W2726926994,One-Day-Ahead Load Forecasting by Kalman Filter Using Atmospheric Temperature Information,10.1016/s1474-6670(17)63927-2,1981-08-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,37.0,,0.9791,0.0209
-W2727670544,Aggregation Method for Dynamic Models in Power System,10.1016/s1474-6670(17)63935-1,1981-08-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,37.0,753.0,0.9672,0.0328
-W2733549708,Application of a Multivariable System Identification Technique in Power System Load Forecasting Problem,10.1016/s1474-6670(17)63929-6,1981-08-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,37.0,196.0,0.9906,0.0093999999999999
-W1969402967,Short-Term Load Demand Modeling and Forecasting: A Review,10.1109/tsmc.1982.4308827,1982-01-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,37.0,196.0,0.9865,0.0134999999999999
-W1983171691,Forecasting of Hourly Load By Pattern Recognition A Deterministic Approach,10.1109/tpas.1982.317537,1982-09-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,37.0,196.0,0.9697,0.0302999999999999
-W2023715426,Design and Implementation of An on-Line Load Forecasting Algorithm,10.1109/tpas.1982.317536,1982-09-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,37.0,196.0,0.9655,0.0344999999999999
-W2319802628,Application of an MRAS Identifier to One-Day-Ahead Load Forecasting,10.9746/sicetr1965.19.787,1983-01-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,37.0,,0.9948,0.0051999999999999
-W2662611442,Acquiring a Qualitative Understanding of System Behavior Through AI Inductive Inference,10.1016/s1474-6670(17)60412-9,1985-07-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,37.0,753.0,0.9827,0.0172999999999999
-W2027436256,Modified algorithm of the revised simplex method applied to power system state estimation,10.1016/0142-0615(86)90015-3,1986-10-01,1986,Tfirst,1986,1986.0,1986.0,0.0,37.0,,0.9724,0.0275999999999999
-W2697547754,Updating of Daily Load Prediction in Power Systems Using AR-Models,10.1016/s1474-6670(17)59802-x,1986-05-01,1986,Tfirst,1986,1986.0,1986.0,0.0,37.0,196.0,0.989,0.011
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2048665195,New method for predetermination of true saturation characteristics of transformers and nonlinear reactors,10.1049/ip-c:19800017,1980-03-01,1980,TOAfirst,1980,1983.0,1983.0,3.0,28.0,431.0
+W4253991159,New method for predetermination of true saturation characteristics of transformers and nonlinear reactors,10.1049/ip-c.1980.0017,1980-01-01,1980,TOAfirst,1980,1983.0,1983.0,3.0,28.0,431.0
+W1986721032,An Accurate Model for Short-Term Load Forecasting,10.1109/tpas.1981.316967,1981-09-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,28.0,1307.0
+W2726926994,One-Day-Ahead Load Forecasting by Kalman Filter Using Atmospheric Temperature Information,10.1016/s1474-6670(17)63927-2,1981-08-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,28.0,
+W2727670544,Aggregation Method for Dynamic Models in Power System,10.1016/s1474-6670(17)63935-1,1981-08-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,28.0,
+W2733549708,Application of a Multivariable System Identification Technique in Power System Load Forecasting Problem,10.1016/s1474-6670(17)63929-6,1981-08-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,28.0,1307.0
+W1969402967,Short-Term Load Demand Modeling and Forecasting: A Review,10.1109/tsmc.1982.4308827,1982-01-01,1982,TOAfirst,1982,1983.0,1983.0,1.0,28.0,1307.0
+W1983171691,Forecasting of Hourly Load By Pattern Recognition A Deterministic Approach,10.1109/tpas.1982.317537,1982-09-01,1982,TOAfirst,1982,1983.0,1983.0,1.0,28.0,1307.0
+W2023715426,Design and Implementation of An on-Line Load Forecasting Algorithm,10.1109/tpas.1982.317536,1982-09-01,1982,TOAfirst,1982,1983.0,1983.0,1.0,28.0,1307.0
+W2729857993,A Microcomputer System for Determining the Dynamic Equivalent of a Synchronous Generator *,10.1016/s1474-6670(17)63232-4,1982-06-01,1982,TOAfirst,1982,1983.0,1983.0,1.0,28.0,1289.0
+W2079625161,Microprocessor-Based Automatic Instrument Transformer Comparator,10.1109/tim.1983.4315033,1983-03-01,1983,Tfirst,1983,1983.0,1983.0,0.0,28.0,431.0
+W2319802628,Application of an MRAS Identifier to One-Day-Ahead Load Forecasting,10.9746/sicetr1965.19.787,1983-01-01,1983,Tfirst,1983,1983.0,1983.0,0.0,28.0,1307.0

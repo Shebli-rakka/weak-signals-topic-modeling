@@ -1,13 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W3022422659,Design and Implementation of Block Cipher Using Neural Network,10.33899/edusj.1999.58809,1999-11-30,1999,TOAfirst,1999,2003.0,2003.0,4.0,575.0,575.0,0.9624,0.0375999999999999
-W2120473896,Neural network model with delay toward encryption,10.1109/ijcnn.2000.861505,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,575.0,575.0,0.9958,0.0041999999999999
-W2101806517,The convergence properties of a clipped Hopfield network and its application in the design of keystream generator,10.1109/72.914528,2001-03-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,575.0,821.0,0.9807,0.0192999999999999
-W2104505614,Encryption System Based On Neural Network,10.1007/978-0-387-35413-2_10,2001-01-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,575.0,,0.9926,0.0073999999999999
-W1934101970,Cryptanalysis of speech signals ciphered by TSP using annealed Hopfield neural network and genetic algorithms,10.1109/mwscas.1996.588041,2002-12-24,2002,TOAfirst,2002,2003.0,2003.0,1.0,575.0,575.0,0.9872,0.0128
-W1954300675,Chains of discrete-time chaotic neural networks for generation of broadband signals with applications in improved ciphering systems,10.1109/melcon.1996.551300,2002-12-23,2002,TOAfirst,2002,2003.0,2003.0,1.0,575.0,821.0,0.9983,0.0017
-W2114181189,Connectionist password quality tester,10.1109/tkde.2002.1019222,2002-07-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,575.0,,0.9942,0.0058
-W2152063808,The CHNN nonlinear combination generator,10.1109/icecs.1998.814875,2002-11-28,2002,TOAfirst,2002,2003.0,2003.0,1.0,575.0,,0.9712,0.0288
-W2162671778,High speed calculation of cryptographic hash functions by CNN chips,10.1109/cnna.1998.685361,2002-11-27,2002,TOAfirst,2002,2003.0,2003.0,1.0,575.0,821.0,0.9855,0.0144999999999999
-W1892108392,Data encryption performance and evaluation schemes,10.1109/secon.2002.995593,2003-07-10,2003,Tfirst,2003,2003.0,2003.0,0.0,575.0,575.0,0.9145,0.0855
-W2096029821,Application of MultiLayer Perceptron Networks in public key cryptography,10.1109/ijcnn.2002.1007728,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,575.0,575.0,0.994,0.006
-W4252619012,Data encryption performance and evaluation schemes,10.1109/.2002.995593,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,575.0,575.0,0.9135,0.0865
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2062501917,Logical neurons: the enigmatic legacy of Warren McCulloch,10.1016/0166-2236(88)90041-0,1988-01-01,1988,TOAfirst,1988,2001.0,2001.0,13.0,983.0,
+W2049249892,Application of neural networks to unmasking chaotic secure communication,10.1016/s0167-2789(98)00199-7,1998-12-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,983.0,
+W3022422659,Design and Implementation of Block Cipher Using Neural Network,10.33899/edusj.1999.58809,1999-11-30,1999,TOAfirst,1999,2001.0,2001.0,2.0,983.0,983.0
+W2120473896,Neural network model with delay toward encryption,10.1109/ijcnn.2000.861505,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,983.0,983.0
+W2237289363,Using Neural Network in Cryptography,10.1007/978-3-7908-1844-4_42,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,983.0,983.0
+W2101806517,The convergence properties of a clipped Hopfield network and its application in the design of keystream generator,10.1109/72.914528,2001-03-01,2001,Tfirst,2001,2001.0,2001.0,0.0,983.0,2953.0
+W2104505614,Encryption System Based On Neural Network,10.1007/978-0-387-35413-2_10,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,983.0,2953.0

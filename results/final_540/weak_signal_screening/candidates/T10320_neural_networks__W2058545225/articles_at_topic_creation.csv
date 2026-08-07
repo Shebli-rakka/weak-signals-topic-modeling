@@ -1,8 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1969202172,A Nonlinear Learning Controller for Robotic Manipulators,10.1117/12.937756,1987-03-27,1987,TOAfirst,1987,1990.0,1990.0,3.0,199.0,,0.99,0.01
-W2028016548,Pattern Recognition Using A CMAC Based Learning System,10.1117/12.948976,1989-03-21,1989,TOAfirst,1989,1990.0,1990.0,1.0,199.0,,0.9948,0.0051999999999999
-W2058545225,Development of adaptive B-splines using CMAC neural networks,10.1109/ijcnn.1989.118387,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,199.0,,0.9676,0.0323999999999999
-W1555468529,Neural Networks for Function Approximation in Nonlinear Control,10.23919/acc.1990.4790819,1990-05-01,1990,Tfirst,1990,1990.0,1990.0,0.0,199.0,,0.9994,0.0006
-W2046018987,A comparison between CMAC neural network control and two traditional adaptive control systems,10.1109/37.55122,1990-04-01,1990,Tfirst,1990,1990.0,1990.0,0.0,199.0,199.0,0.9968,0.0031999999999999
-W2112032710,CMAC: an associative neural network alternative to backpropagation,10.1109/5.58338,1990-10-01,1990,Tfirst,1990,1990.0,1990.0,0.0,199.0,659.0,0.9997,0.0002999999999999
-W2144958673,Comparison of CMAC architectures for neural network based control,10.1109/cdc.1990.203399,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,199.0,199.0,0.9935,0.0064999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1969202172,A Nonlinear Learning Controller for Robotic Manipulators,10.1117/12.937756,1987-03-27,1987,TOAfirst,1987,1990.0,1990.0,3.0,200.0,
+W2028016548,Pattern Recognition Using A CMAC Based Learning System,10.1117/12.948976,1989-03-21,1989,TOAfirst,1989,1990.0,1990.0,1.0,200.0,768.0
+W2058545225,Development of adaptive B-splines using CMAC neural networks,10.1109/ijcnn.1989.118387,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,200.0,
+W1555468529,Neural Networks for Function Approximation in Nonlinear Control,10.23919/acc.1990.4790819,1990-05-01,1990,Tfirst,1990,1990.0,1990.0,0.0,200.0,
+W2046018987,A comparison between CMAC neural network control and two traditional adaptive control systems,10.1109/37.55122,1990-04-01,1990,Tfirst,1990,1990.0,1990.0,0.0,200.0,200.0
+W2112032710,CMAC: an associative neural network alternative to backpropagation,10.1109/5.58338,1990-10-01,1990,Tfirst,1990,1990.0,1990.0,0.0,200.0,768.0
+W2144958673,Comparison of CMAC architectures for neural network based control,10.1109/cdc.1990.203399,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,200.0,200.0
+W2582219133,Convergence Properties of Associative Memory Storage for Learning Control Systems,10.1016/s1474-6670(17)52750-0,1990-04-01,1990,Tfirst,1990,1990.0,1990.0,0.0,200.0,768.0

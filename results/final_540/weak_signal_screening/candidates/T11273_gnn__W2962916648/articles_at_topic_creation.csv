@@ -1,13 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2079816056,A Framework to Combine Multiple Matchers for Pair-Wise Schema Matching,10.1109/rivf.2012.6169817,2012-02-01,2012,TOAfirst,2012,2018.0,2018.0,6.0,115.0,271.0,0.9981,0.0019
-W2224346721,Effective Online Knowledge Graph Fusion,10.1007/978-3-319-25007-6_17,2015-01-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,115.0,115.0,0.9948,0.0051999999999999
-W2250807343,Aligning Knowledge and Text Embeddings by Entity Descriptions,10.18653/v1/d15-1031,2015-01-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,115.0,115.0,0.9973,0.0027
-W2741750617,Iterative Entity Alignment via Joint Knowledge Embeddings,10.24963/ijcai.2017/595,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0,0.9998,0.0001999999999999
-W2767206824,Cross-Lingual Taxonomy Alignment with Bilingual Knowledge Graph Embeddings,10.1007/978-3-319-70682-5_16,2017-01-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0,0.9992,0.0008
-W2962916648,Cross-Lingual Entity Alignment via Joint Attribute-Preserving Embedding,10.1007/978-3-319-68288-4_37,2017-01-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0,0.9992,0.0008
-W3138302250,Self-Learning and Embedding Based Entity Alignment,10.1109/icbk.2017.15,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0,0.9942,0.0058
-W2808284704,Bootstrapping Entity Alignment with Knowledge Graph Embedding,10.24963/ijcai.2018/611,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0,0.9998,0.0001999999999999
-W2808662120,Non-translational Alignment for Multi-relational Networks,10.24963/ijcai.2018/581,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0,0.9997,0.0002999999999999
-W2890187992,Cross-lingual Knowledge Graph Alignment via Graph Convolutional Networks,10.18653/v1/d18-1032,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0,0.9999,9.9999999999989e-05
-W2907366678,Entity Alignment Across Knowledge Graphs Based on Representative Relations Selection,10.1109/icsai.2018.8599288,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0,0.9999,9.9999999999989e-05
-W2964263523,Co-training Embeddings of Knowledge Graphs and Entity Descriptions for Cross-lingual Entity Alignment,10.24963/ijcai.2018/556,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0,0.9946,0.0053999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2224346721,Effective Online Knowledge Graph Fusion,10.1007/978-3-319-25007-6_17,2015-01-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,115.0,115.0
+W2250807343,Aligning Knowledge and Text Embeddings by Entity Descriptions,10.18653/v1/d15-1031,2015-01-01,2015,TOAfirst,2015,2018.0,2018.0,3.0,115.0,115.0
+W2741750617,Iterative Entity Alignment via Joint Knowledge Embeddings,10.24963/ijcai.2017/595,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0
+W2767206824,Cross-Lingual Taxonomy Alignment with Bilingual Knowledge Graph Embeddings,10.1007/978-3-319-70682-5_16,2017-01-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0
+W2962916648,Cross-Lingual Entity Alignment via Joint Attribute-Preserving Embedding,10.1007/978-3-319-68288-4_37,2017-01-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0
+W3138302250,Self-Learning and Embedding Based Entity Alignment,10.1109/icbk.2017.15,2017-08-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0
+W2808284704,Bootstrapping Entity Alignment with Knowledge Graph Embedding,10.24963/ijcai.2018/611,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2808662120,Non-translational Alignment for Multi-relational Networks,10.24963/ijcai.2018/581,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2890187992,Cross-lingual Knowledge Graph Alignment via Graph Convolutional Networks,10.18653/v1/d18-1032,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2907366678,Entity Alignment Across Knowledge Graphs Based on Representative Relations Selection,10.1109/icsai.2018.8599288,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2964263523,Co-training Embeddings of Knowledge Graphs and Entity Descriptions for Cross-lingual Entity Alignment,10.24963/ijcai.2018/556,2018-07-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0

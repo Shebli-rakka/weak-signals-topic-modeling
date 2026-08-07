@@ -1,12 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2136593597,Learning and classification of monotonic ordinal concepts,10.1111/j.1467-8640.1989.tb00314.x,1989-01-01,1989,TOAfirst,1989,2007.0,2007.0,18.0,765.0,765.0,0.983,0.017
-W201238850,A Metric Approach for Ordinal Regression,10.1007/978-3-642-59051-1_4,1997-01-01,1997,TOAfirst,1997,2007.0,2007.0,10.0,765.0,765.0,0.9612,0.0387999999999999
-W2058475745,Support vector learning for ordinal regression,10.1049/cp:19991091,1999-01-01,1999,TOAfirst,1999,2007.0,2007.0,8.0,765.0,765.0,0.993,0.007
-W1493744394,Ordinal Regression with K-SVCR Machines,10.1007/3-540-45720-8_79,2001-01-01,2001,TOAfirst,2001,2007.0,2007.0,6.0,765.0,765.0,0.999,0.001
-W2097331568,Effectiveness of ordinal information for data mining,10.1109/icsmc.2000.886387,2002-11-07,2002,TOAfirst,2002,2007.0,2007.0,5.0,765.0,765.0,0.9927,0.0072999999999999
-W1482587338,Classification of Ordinal Data Using Neural Networks,10.1007/11564096_70,2005-01-01,2005,TOAfirst,2005,2007.0,2007.0,2.0,765.0,765.0,0.9986,0.0013999999999999
-W1571861579,Flexible Margin Selection for Reranking with Full Pairwise Samples,10.1007/978-3-540-30211-7_47,2005-01-01,2005,TOAfirst,2005,2007.0,2007.0,2.0,765.0,765.0,0.9968,0.0031999999999999
-W2115843962,Ranking and Reranking with Perceptron,10.1007/s10994-005-0918-9,2005-06-02,2005,TOAfirst,2005,2007.0,2007.0,2.0,765.0,765.0,0.9941,0.0059
-W2536181237,Ordinal Least Squares Support Vector Machines - A Discriminant Analysis Approach,10.1109/mlsp.2006.275556,2006-09-01,2006,TOAfirst,2006,2007.0,2007.0,1.0,765.0,765.0,0.9949,0.0050999999999999
-W2129166430,Support Vector Machines for Ranking Learning: The Full and the Truncated Fixed Margin Strategies,10.1109/icmlc.2007.4370606,2007-01-01,2007,Tfirst,2007,2007.0,2007.0,0.0,765.0,765.0,0.9818,0.0181999999999999
-W2164939051,Learning to Classify Ordinal Data: The Data Replication Method,10.5555/1314498.1314546,2007-12-01,2007,Tfirst,2007,2007.0,2007.0,0.0,765.0,765.0,0.9944,0.0056
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2136593597,Learning and classification of monotonic ordinal concepts,10.1111/j.1467-8640.1989.tb00314.x,1989-01-01,1989,TOAfirst,1989,1999.0,1999.0,10.0,791.0,791.0
+W1797683501,Estimating effects in ordinal dummy variable regression,10.6092/issn.1973-2201/939,1993-01-01,1993,TOAfirst,1993,1999.0,1999.0,6.0,791.0,791.0
+W3021390856,Desirable Additions,10.1016/b978-0-08-050058-4.50016-4,1993-01-01,1993,TOAfirst,1993,1999.0,1999.0,6.0,791.0,791.0
+W201238850,A Metric Approach for Ordinal Regression,10.1007/978-3-642-59051-1_4,1997-01-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,791.0,791.0
+W4234336848,Ordinal Regression,10.1007/978-3-642-59051-1_8,1997-01-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,791.0,791.0
+W2058475745,Support vector learning for ordinal regression,10.1049/cp:19991091,1999-01-01,1999,Tfirst,1999,1999.0,1999.0,0.0,791.0,791.0

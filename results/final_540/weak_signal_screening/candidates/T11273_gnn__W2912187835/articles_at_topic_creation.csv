@@ -1,13 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2912187835,Isotonic Separation,10.1287/ijoc.1030.0061,2005-11-01,2005,TOAfirst,2005,2008.0,2008.0,3.0,14.0,14.0,0.9945,0.0054999999999999
-W2097470060,Learning Contextual Dependency Network Models for Link-Based Classification,10.1109/tkde.2006.178,2006-11-01,2006,TOAfirst,2006,2008.0,2008.0,2.0,14.0,14.0,0.9994,0.0006
-W2152814537,Linear prediction models with graph regularization for web-page categorization,10.1145/1150402.1150510,2006-08-20,2006,TOAfirst,2006,2008.0,2008.0,2.0,14.0,14.0,0.9952,0.0048
-W197205655,Leveraging Structure to Improve Classification Performance in Sparsely Labeled Networks,10.2172/926032,2007-10-22,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,14.0,0.9995,0.0004999999999999
-W2127058089,An Examination of Experimental Methodology for Classifiers of Relational Data,10.1109/icdmw.2007.27,2007-10-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,14.0,0.9769,0.0231
-W2136997350,Combining Collective Classification and Link Prediction,10.1109/icdmw.2007.35,2007-10-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,14.0,0.998,0.002
-W2167410722,More Efficient Classification of Web Content Using Graph Sampling,10.1109/cidm.2007.368914,2007-01-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,14.0,0.9986,0.0013999999999999
-W2523494790,Leveraging Network Structure to Infer Missing Values in Relational Data,10.2172/1082426,2007-06-19,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,14.0,0.9346,0.0654
-W1934992405,Empirical Comparison of “Hard” and “Soft” Label Propagation for Relational Classification,10.1007/978-3-540-78469-2_13,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,14.0,0.9916,0.0083999999999999
-W2048933573,Classifying networked entities with modularity kernels,10.1145/1458082.1458100,2008-10-26,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,14.0,0.995,0.005
-W2118932399,Pseudolikelihood EM for Within-network Relational Learning,10.1109/icdm.2008.148,2008-12-01,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,14.0,0.9845,0.0154999999999999
-W2153959628,Collective Classification in Network Data,10.1609/aimag.v29i3.2157,2008-09-01,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,14.0,0.9982,0.0018
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2912187835,Isotonic Separation,10.1287/ijoc.1030.0061,2005-11-01,2005,TOAfirst,2005,2008.0,2008.0,3.0,14.0,17.0
+W2097470060,Learning Contextual Dependency Network Models for Link-Based Classification,10.1109/tkde.2006.178,2006-11-01,2006,TOAfirst,2006,2008.0,2008.0,2.0,14.0,17.0
+W2152814537,Linear prediction models with graph regularization for web-page categorization,10.1145/1150402.1150510,2006-08-20,2006,TOAfirst,2006,2008.0,2008.0,2.0,14.0,17.0
+W197205655,Leveraging Structure to Improve Classification Performance in Sparsely Labeled Networks,10.2172/926032,2007-10-22,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,17.0
+W2127058089,An Examination of Experimental Methodology for Classifiers of Relational Data,10.1109/icdmw.2007.27,2007-10-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,17.0
+W2136997350,Combining Collective Classification and Link Prediction,10.1109/icdmw.2007.35,2007-10-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,17.0
+W2523494790,Leveraging Network Structure to Infer Missing Values in Relational Data,10.2172/1082426,2007-06-19,2007,TOAfirst,2007,2008.0,2008.0,1.0,14.0,17.0
+W1934992405,Empirical Comparison of “Hard” and “Soft” Label Propagation for Relational Classification,10.1007/978-3-540-78469-2_13,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,17.0
+W2048933573,Classifying networked entities with modularity kernels,10.1145/1458082.1458100,2008-10-26,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,17.0
+W2118932399,Pseudolikelihood EM for Within-network Relational Learning,10.1109/icdm.2008.148,2008-12-01,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,17.0
+W2153959628,Collective Classification in Network Data,10.1609/aimag.v29i3.2157,2008-09-01,2008,Tfirst,2008,2008.0,2008.0,0.0,14.0,17.0

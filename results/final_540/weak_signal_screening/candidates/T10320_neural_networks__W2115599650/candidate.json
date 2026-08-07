@@ -4,42 +4,43 @@
   "context_counts": {
     "after_creation_taxonomy_counts": {
       "TOAlate": 1,
-      "Tlate": 11
+      "TODlate": 3,
+      "Tlate": 30
     },
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 23,
-    "articles_integrated_after_creation": 12,
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 39,
+    "articles_integrated_after_creation": 34,
     "creation_taxonomy_counts": {
-      "TOAfirst": 8,
-      "Tfirst": 4
+      "TOAfirst": 5,
+      "Tfirst": 1
     }
   },
   "date": "1992-01-01",
   "doi": "10.1080/09540099208946624",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 6,
-  "max_toalate_votes": 2,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
   "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 165,
-    "hdbscan_min_cluster_size": 10,
-    "hdbscan_min_samples": 10,
+    "config_id": 176,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs10",
+    "setting_id": "d30_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1992,
-    "TI": 2002.0,
-    "TT": 2002.0,
-    "final_global_topic_id": 539.0,
-    "global_topic_id_at_TI": 531.0,
-    "integration_delay_years": 10.0,
+    "TI": 1995.0,
+    "TT": 1995.0,
+    "final_global_topic_id": 351.0,
+    "global_topic_id_at_TI": 563.0,
+    "integration_delay_years": 3.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Semi-distributed Representations and Catastrophic Forgetting in Connectionist Networks",

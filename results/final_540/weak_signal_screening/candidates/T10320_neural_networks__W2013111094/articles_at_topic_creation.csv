@@ -1,25 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W171723143,Sequential Iteration of Threshold Functions,10.1007/978-3-642-81703-8_8,1981-01-01,1981,TOAfirst,1981,1987.0,1987.0,6.0,38.0,,0.9975,0.0024999999999999
-W1970204931,Parameter spectrum in spectral multiple-valued logic design,10.1049/el:19830138,1983-01-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,38.0,,0.9522,0.0477999999999999
-W2013111094,Separating capacity of a cascaded network of threshold elements,10.1002/ecja.4400661205,1983-01-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,38.0,,0.9859,0.0141
-W2026006860,A Boolean complete neural model of adaptive behavior,10.1007/bf00336924,1983-11-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,38.0,681.0,0.9991,0.0009
-W2073078101,Testing threshold functions using implied minterm structure,10.1080/00207728308926474,1983-05-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,38.0,681.0,0.9984,0.0016
-W1516051912,Quantitative lineage analysis of the frog's nervous system. I. Lineages of Rohon-Beard neurons and primary motoneurons,10.1523/jneurosci.04-05-01361.1984,1984-05-01,1984,TOAfirst,1984,1987.0,1987.0,3.0,38.0,,0.9635,0.0364999999999999
-W1966988479,Computer networking capacity in robotic neural systems,10.1016/0140-3664(84)90133-6,1984-04-01,1984,TOAfirst,1984,1987.0,1987.0,3.0,38.0,,0.9927,0.0072999999999999
-W2937321820,Studies of mind and brain,10.1016/0025-5564(84)90052-x,1984-07-01,1984,TOAfirst,1984,1987.0,1987.0,3.0,38.0,,0.9221,0.0778999999999999
-W4250880486,A METHOD FOR OVERCOMING SOME PROBLEMS OF ILL-CONDITIONED MATRICES IN RIGOROUS RE-ADJUSTMENT OF TRAVERSE NETWORKS,10.1179/003962685791475297,1985-01-01,1985,TOAfirst,1985,1987.0,1987.0,2.0,38.0,,0.9875,0.0124999999999999
-W1581292930,Nonlinear dynamics of artificial neural systems,10.1063/1.36227,1986-01-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,,0.9914,0.0086
-W1625622966,Generalizing back propagation to computation,10.1063/1.36218,1986-01-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,,0.9992,0.0008
-W1941466638,A class of fast staircase algorithms for generalized state-space systems,10.23919/acc.1986.4788978,1986-06-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,,0.9081,0.0918999999999999
-W2029961404,A UNIVERSAL PRINCIPLE OF SELF-CORRECTION,10.1070/sm1986v055n01abeh002997,1986-02-28,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,681.0,0.9198,0.0802
-W2095500527,Automation of the manipulation of multivariate power series,10.1016/0377-0427(86)90237-2,1986-05-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,,0.942,0.058
-W2527341797,A Minimization Solver for Many Parameters,10.1080/00224065.1986.11979019,1986-10-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,,0.9677,0.0322999999999999
-W3105719773,Multilayer neural net and its optical implementation,10.1364/oam.1986.mdd3,1986-01-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,38.0,,0.9989,0.0010999999999999
-W1967337726,Learning algorithms and probability distributions in feed-forward and feed-back networks,10.1073/pnas.84.23.8429,1987-12-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,,0.999,0.001
-W1979286668,Realization of threshold functions by generation of canonical weight vectors with a given sum,10.1080/00207728708967134,1987-01-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,681.0,0.9843,0.0157
-W2015191523,The theory of function arrays,10.1145/377719.55656,1987-12-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,485.0,0.9032,0.0968
-W2021774695,Learning sets of filters using back-propagation,10.1016/0885-2308(87)90026-x,1987-03-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,,0.9999,9.9999999999989e-05
-W2061538978,Gray code weighting system (Corresp.),10.1109/tit.1987.1057367,1987-11-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,,0.9359,0.0641
-W2126315965,Automation of nested matrix and derivative operations,10.1016/0096-3003(87)90081-6,1987-09-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,,0.9144,0.0856
-W2153988646,Learning Networks of Neurons with Boolean Logic,10.1209/0295-5075/4/4/020,1987-08-15,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,681.0,0.9999,9.9999999999989e-05
-W3208135504,Extracting 3-D curvatures from images of surfaces using a neural network,10.1364/oam.1987.mh3,1987-01-01,1987,Tfirst,1987,1987.0,1987.0,0.0,38.0,,0.9942,0.0058
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1989595038,A Method for Modulo-2 Minimization,10.1109/tc.1982.1676087,1982-08-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,39.0,
+W1970204931,Parameter spectrum in spectral multiple-valued logic design,10.1049/el:19830138,1983-01-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,39.0,1023.0
+W2013111094,Separating capacity of a cascaded network of threshold elements,10.1002/ecja.4400661205,1983-01-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,39.0,
+W2026006860,A Boolean complete neural model of adaptive behavior,10.1007/bf00336924,1983-11-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,39.0,271.0
+W2073078101,Testing threshold functions using implied minterm structure,10.1080/00207728308926474,1983-05-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,39.0,
+W1966988479,Computer networking capacity in robotic neural systems,10.1016/0140-3664(84)90133-6,1984-04-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,39.0,
+W2061648715,Generation of Bernoulli processes,10.1016/0167-6377(84)90023-3,1984-10-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,39.0,
+W1625622966,Generalizing back propagation to computation,10.1063/1.36218,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,39.0,
+W2029961404,A UNIVERSAL PRINCIPLE OF SELF-CORRECTION,10.1070/sm1986v055n01abeh002997,1986-02-28,1986,Tfirst,1986,1986.0,1986.0,0.0,39.0,271.0
+W2095500527,Automation of the manipulation of multivariate power series,10.1016/0377-0427(86)90237-2,1986-05-01,1986,Tfirst,1986,1986.0,1986.0,0.0,39.0,
+W3105719773,Multilayer neural net and its optical implementation,10.1364/oam.1986.mdd3,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,39.0,

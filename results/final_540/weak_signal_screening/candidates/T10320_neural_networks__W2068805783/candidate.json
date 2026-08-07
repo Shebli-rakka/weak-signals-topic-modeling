@@ -3,24 +3,25 @@
   "candidate_id": "T10320_neural_networks__W2068805783",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 3,
-      "Tlate": 213
+      "TODlate": 1,
+      "Tfirst": 7,
+      "Tlate": 191
     },
-    "articles_at_topic_creation": 22,
-    "articles_in_same_final_topic": 218,
-    "articles_integrated_after_creation": 216,
+    "articles_at_topic_creation": 16,
+    "articles_in_same_final_topic": 202,
+    "articles_integrated_after_creation": 199,
     "creation_taxonomy_counts": {
-      "TOAfirst": 11,
+      "TOAfirst": 5,
       "Tfirst": 11
     }
   },
   "date": "1990-06-01",
   "doi": "10.1016/0925-2312(90)90013-h",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
-  "max_toafirst_votes": 9,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
   "max_toalate_votes": 1,
-  "n_supporting_settings": 8,
+  "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
     "config_id": 165,
@@ -30,15 +31,15 @@
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d5_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 5
   },
   "reference_temporal_information": {
     "TA": 1990,
     "TI": 1991.0,
     "TT": 1991.0,
-    "final_global_topic_id": 1087.0,
-    "global_topic_id_at_TI": 105.0,
+    "final_global_topic_id": 1332.0,
+    "global_topic_id_at_TI": 120.0,
     "integration_delay_years": 1.0,
     "taxonomy_case": "TOAfirst"
   },

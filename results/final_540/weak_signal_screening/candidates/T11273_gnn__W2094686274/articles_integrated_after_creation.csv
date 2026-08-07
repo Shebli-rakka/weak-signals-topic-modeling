@@ -1,21 +1,20 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2166141468,Citation segmentation from sparse &amp; noisy data: A joint inference approach with Markov logic networks,10.1093/llc/fqu061,2014-12-08,2014,Tlate,2014,2013.0,2014.0,0.0,32.0,32.0,0.9977,0.0022999999999999
-W2259471397,Patterns of quick retrieval and adaptive storage in semantic memory: evidences from complex word association networks,10.1093/comnet/cnv026,2015-10-22,2015,Tlate,2015,2013.0,2015.0,0.0,32.0,32.0,0.9888,0.0111999999999999
-W2319728673,Introduction to the Special Issue on Recommender System Benchmarking,10.1145/2870627,2016-03-08,2016,Tlate,2016,2013.0,2016.0,0.0,32.0,32.0,0.9878,0.0121999999999999
-W2521548176,"Publisher’s Note: Google matrix analysis of directed networks [Rev. Mod. Phys.87, 1261 (2015)]",10.1103/revmodphys.88.039905,2016-09-20,2016,Tlate,2016,2013.0,2016.0,0.0,32.0,32.0,0.9118,0.0881999999999999
-W2963172762,Network Filtering for Big Data: Triangulated Maximally Filtered Graph,10.1093/comnet/cnw015,2016-06-21,2016,Tlate,2016,2013.0,2016.0,0.0,32.0,32.0,0.9966,0.0033999999999999
-W2972855501,"News, numbers, and public opinion in a data-driven world",10.1080/21670811.2019.1662322,2019-09-11,2019,Tlate,2019,2013.0,2019.0,0.0,32.0,32.0,0.9068,0.0931999999999999
-W3169614770,Link Perspective Based Network Embedding for Link Prediction,10.1145/3449301.3449781,2020-11-20,2020,Tlate,2020,2013.0,2020.0,0.0,32.0,32.0,0.9973,0.0027
-W3188418791,Scalable Algorithms for Multiple Network Alignment,10.1137/20m1345876,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.9889,0.0110999999999999
-W3195489779,Privacy-preserving Multimedia Data Analysis,10.1093/comjnl/bxab095,2021-07-01,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.986,0.014
-W3204674592,Graph Technologies for User Modeling and Recommendation: Introduction to the Special Issue - Part 1,10.1145/3477596,2021-09-27,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.9991,0.0009
-W3208888820,Processing extreme-scale graphs on China's supercomputers,10.1145/3481614,2021-10-25,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.9885,0.0114999999999999
-W3210619801,Understanding Graph Embedding Methods and Their Applications,10.1137/20m1386062,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.9992,0.0008
-W4200381234,"Introduction to the Special Section on Graph Technologies for User Modeling and Recommendation, Part 2",10.1145/3490180,2021-12-14,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.9989,0.0010999999999999
-W4226242964,An Intelligent Robustness Optimization Method for Internet of Things Using Graph Neural Networks,10.1145/3507971.3508000,2021-12-16,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.994,0.006
-W4234308068,Analysis and Introduction of Graph Database,10.1145/3495018.3495086,2021-10-23,2021,Tlate,2021,2013.0,2021.0,0.0,32.0,32.0,0.9976,0.0023999999999999
-W4211049088,"Introduction to the Special Issue on Pattern-Driven Mining, Analytics, and Prediction for Decision Making, Part II",10.1145/3512468,2022-02-11,2022,Tlate,2022,2013.0,2022.0,0.0,32.0,32.0,0.9831,0.0169
-W4280602281,Adaptive and automated deep recommender systems,10.1145/3533274.3533277,2022-05-12,2022,Tlate,2022,2013.0,2022.0,0.0,32.0,32.0,0.983,0.017
-W4281764184,SparRL: Graph Sparsification via Deep Reinforcement Learning,10.1145/3514221.3520254,2022-06-10,2022,Tlate,2022,2013.0,2022.0,0.0,32.0,32.0,0.9849,0.0151
-W4281966259,DGIC: A Distributed Graph Inference Computing Framework Suitable For Encoder-Decoder GNN,10.1145/3529466.3529493,2022-03-04,2022,Tlate,2022,2013.0,2022.0,0.0,32.0,32.0,0.998,0.002
-W4288081725,"Foreword — Special Issue on Deep Neural Networks for Graphs: Theory, Models, Algorithms and Applications",10.1142/s0218488522020020,2022-06-01,2022,Tlate,2022,2013.0,2022.0,0.0,32.0,32.0,0.9728,0.0272
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2121572945,Topological Similarity-Based Feature Selection for Graph Classiﬁcation,10.1093/comjnl/bxt123,2013-10-21,2013,Tlate,2013,2012.0,2013.0,0.0,27.0,27.0
+W2259471397,Patterns of quick retrieval and adaptive storage in semantic memory: evidences from complex word association networks,10.1093/comnet/cnv026,2015-10-22,2015,Tlate,2015,2012.0,2015.0,0.0,27.0,27.0
+W2319728673,Introduction to the Special Issue on Recommender System Benchmarking,10.1145/2870627,2016-03-08,2016,Tlate,2016,2012.0,2016.0,0.0,27.0,27.0
+W2963172762,Network Filtering for Big Data: Triangulated Maximally Filtered Graph,10.1093/comnet/cnw015,2016-06-21,2016,Tlate,2016,2012.0,2016.0,0.0,27.0,27.0
+W2972855501,"News, numbers, and public opinion in a data-driven world",10.1080/21670811.2019.1662322,2019-09-11,2019,Tlate,2019,2012.0,2019.0,0.0,27.0,27.0
+W4394349055,Knowledge Graph Consolidation by Unifying Synonymous Relationships,10.6084/m9.figshare.8490134,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,27.0,27.0
+W4394541040,Knowledge Graph Consolidation by Unifying Synonymous Relationships,10.6084/m9.figshare.8490134.v1,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,27.0,27.0
+W3169614770,Link Perspective Based Network Embedding for Link Prediction,10.1145/3449301.3449781,2020-11-20,2020,Tlate,2020,2012.0,2020.0,0.0,27.0,27.0
+W3195489779,Privacy-preserving Multimedia Data Analysis,10.1093/comjnl/bxab095,2021-07-01,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W3204674592,Graph Technologies for User Modeling and Recommendation: Introduction to the Special Issue - Part 1,10.1145/3477596,2021-09-27,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W3208888820,Processing extreme-scale graphs on China's supercomputers,10.1145/3481614,2021-10-25,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4200381234,"Introduction to the Special Section on Graph Technologies for User Modeling and Recommendation, Part 2",10.1145/3490180,2021-12-14,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4205680831,Knowledge Network and Visual Analysis of Knowledge Graph Research,10.1145/3463914.3463924,2021-03-20,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4210628244,A Joint Model of Adaptive Clustering and Multi-kernel Learning for Entity Alignment,10.1145/3502300.3502313,2021-11-19,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4226242964,An Intelligent Robustness Optimization Method for Internet of Things Using Graph Neural Networks,10.1145/3507971.3508000,2021-12-16,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4226321451,Learning Knowledge Uncertainty from the Pretrained Language Model,10.1145/3503928.3503936,2021-11-12,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4234308068,Analysis and Introduction of Graph Database,10.1145/3495018.3495086,2021-10-23,2021,Tlate,2021,2012.0,2021.0,0.0,27.0,27.0
+W4211049088,"Introduction to the Special Issue on Pattern-Driven Mining, Analytics, and Prediction for Decision Making, Part II",10.1145/3512468,2022-02-11,2022,Tlate,2022,2012.0,2022.0,0.0,27.0,27.0
+W4288081725,"Foreword — Special Issue on Deep Neural Networks for Graphs: Theory, Models, Algorithms and Applications",10.1142/s0218488522020020,2022-06-01,2022,Tlate,2022,2012.0,2022.0,0.0,27.0,27.0

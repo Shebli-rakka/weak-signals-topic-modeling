@@ -1,11 +1,24 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1992552645,Computations in massively parallel networks based on the Boltzmann machine: A review,10.1016/0167-8191(89)90124-5,1989-01-01,1989,TOAfirst,1989,2002.0,2002.0,13.0,4.0,,0.9955,0.0044999999999999
-W2026716993,Distributed cooperative multiagent model for intelligent telecommunication networks,10.1002/ecja.4410751203,1992-01-01,1992,TOAfirst,1992,2002.0,2002.0,10.0,4.0,,0.9897,0.0102999999999999
-W54659213,A Study of Maximum Matching on Boltzmann Machines,10.1016/b978-0-444-89488-5.50030-0,1992-01-01,1992,TOAfirst,1992,2002.0,2002.0,10.0,4.0,,0.9987,0.0012999999999999
-W1989869428,&lt;title&gt;ReverbaProp: simultaneous learning of credit and weight&lt;/title&gt;,10.1117/12.205159,1995-04-17,1995,TOAfirst,1995,2002.0,2002.0,7.0,4.0,,0.9373,0.0626999999999999
-W2029037436,Coding‐based schemes for fault identification in communication networks,10.1002/(sici)1099-1190(200005/06)10:33.3.co;2-7,2000-05-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,4.0,,0.9886,0.0113999999999999
-W2086190508,Determining the number of centroids for CMLP network,10.1016/s0893-6080(00)00021-6,2000-06-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,4.0,325.0,0.9665,0.0334999999999999
-W2496523396,13. Boltzmann Machines and Combinatorial Optimization,10.1137/1.9780898718539.ch13,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,4.0,,0.9601,0.0399
-W1558049259,Feature Interaction Detection in Active Networks,10.1007/3-540-36199-5_19,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,4.0,,0.93,0.0699999999999999
-W1576236377,Hopfield energy of the random neural network,10.1109/icnn.1994.375032,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,4.0,325.0,0.996,0.004
-W2138942022,Robust event correlation scheme for fault identification in communications network,10.1109/glocom.1998.776009,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,4.0,,0.9331,0.0668999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2093152516,A subgraph isomorphism algorithm using resolution,10.1016/0031-3203(81)90093-5,1981-01-01,1981,TOAfirst,1981,1995.0,1995.0,14.0,1.0,40.0
+W2045527716,Subgraph error-correcting isomorphisms for syntactic pattern recognition,10.1109/tsmc.1983.6313029,1983-01-01,1983,TOAfirst,1983,1995.0,1995.0,12.0,1.0,
+W1971105294,Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition,10.1109/tpami.1985.4767707,1985-09-01,1985,TOAfirst,1985,1995.0,1995.0,10.0,1.0,
+W2087284486,Distributed revision of composite beliefs,10.1016/0004-3702(87)90034-8,1987-10-01,1987,TOAfirst,1987,1995.0,1995.0,8.0,1.0,2.0
+W1596369312,Fast algorithm for ring perception,10.1002/jcc.540090503,1988-07-01,1988,TOAfirst,1988,1995.0,1995.0,7.0,1.0,
+W1992552645,Computations in massively parallel networks based on the Boltzmann machine: A review,10.1016/0167-8191(89)90124-5,1989-01-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,1.0,
+W2055188574,Distributed Graph Recognition with Malicious Faultsa,10.1111/j.1749-6632.1989.tb16426.x,1989-12-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,1.0,407.0
+W2999831041,Successive approximation in parallel graph algorithms,10.1007/bfb0028985,1989-01-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,1.0,103.0
+W1975062332,An Algorithm for Fast Recovery of Sparse Causal Graphs,10.1177/089443939100900106,1991-04-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,1.0,15.0
+W2138684507,Exploiting locality in maintaining potential causality,10.1145/112600.112620,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,1.0,15.0
+W2003513300,Restricted relativizations of probabilistic polynomial time,10.1016/0304-3975(92)90333-b,1992-02-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,1.0,2.0
+W2026716993,Distributed cooperative multiagent model for intelligent telecommunication networks,10.1002/ecja.4410751203,1992-01-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,1.0,
+W1544151521,Deriving a Minimal I-map of a Belief Network Relative to a Target Ordering of its Nodes**Supported in part by the National Science Foundation under grant SES-9106440.,10.1016/b978-1-4832-1451-1.50024-x,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,1.0,2.0
+W1699892442,The Classification of Structured Knowledge Objects,10.7152/acro.v4i1.12618,1993-10-25,1993,TOAfirst,1993,1995.0,1995.0,2.0,1.0,
+W1750871836,Deciding Morality of Graphs is NP-complete,10.1016/b978-1-4832-1451-1.50052-4,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,1.0,15.0
+W2134152592,SubGemini,10.1145/157485.164556,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,1.0,40.0
+W1587990862,Optimal Junction Trees,10.1016/b978-1-55860-332-5.50050-x,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,1.0,
+W1805220623,When can association graphs admit a causal interpretation?,10.1007/978-1-4612-2660-4_21,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,1.0,15.0
+W73166197,Causal inference in artificial intelligence,10.1007/978-1-4612-2660-4_19,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,1.0,15.0
+W1484259954,Chain graphs: Semantics and expressiveness,10.1007/3-540-60112-0_9,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,1.0,2.0
+W1488211288,Efficient attributed graph matching and its application to image analysis,10.1007/3-540-60298-4_235,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,1.0,9.0
+W1512538053,A MRF Based Random Graph Modelling the Human Cortical Topography,10.1007/978-3-540-49197-2_20,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,1.0,
+W2124864978,A framework for ordering composite beliefs in belief networks,10.1109/21.364839,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,1.0,

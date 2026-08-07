@@ -1,7 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2000151180,Biomedical structure recognition by successive approximations,10.1117/12.50383,1991-11-01,1991,TOAfirst,1991,2003.0,2003.0,12.0,656.0,,0.9553,0.0446999999999999
-W2115212595,Statistically controlled activation weight initialization (SCAWI),10.1109/72.143378,1992-07-01,1992,TOAfirst,1992,2003.0,2003.0,11.0,656.0,396.0,0.9745,0.0254999999999999
-W2155710918,The piecewise linear classifier DIPOL92,10.1007/3-540-57868-4_86,1994-01-01,1994,TOAfirst,1994,2003.0,2003.0,9.0,656.0,,0.941,0.059
-W1561786537,Revised GMDH-type neural networks with a feedback loop and their application to the medical image recognition,10.1109/iconip.2002.1201898,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,656.0,396.0,0.9066,0.0934
-W2117014822,Medical image recognition by using logistic GMDH-type neural networks,10.1109/sice.2001.977843,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,656.0,396.0,0.9617,0.0383
-W1982877907,Improved self-organization with an alternative inhibition gradient in CALMMap networks,10.1080/0954009031000105605,2003-03-01,2003,Tfirst,2003,2003.0,2003.0,0.0,656.0,396.0,0.9182,0.0817999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2115212595,Statistically controlled activation weight initialization (SCAWI),10.1109/72.143378,1992-07-01,1992,TOAfirst,1992,2010.0,2010.0,18.0,573.0,573.0
+W1561786537,Revised GMDH-type neural networks with a feedback loop and their application to the medical image recognition,10.1109/iconip.2002.1201898,2002-01-01,2002,TOAfirst,2002,2010.0,2010.0,8.0,573.0,573.0
+W2117014822,Medical image recognition by using logistic GMDH-type neural networks,10.1109/sice.2001.977843,2002-11-13,2002,TOAfirst,2002,2010.0,2010.0,8.0,573.0,573.0
+W1982877907,Improved self-organization with an alternative inhibition gradient in CALMMap networks,10.1080/0954009031000105605,2003-03-01,2003,TOAfirst,2003,2010.0,2010.0,7.0,573.0,573.0
+W1737407077,Revised GMDH-type neural networks using PSS criterion,10.1109/mwscas.2004.1354296,2004-12-23,2004,TOAfirst,2004,2010.0,2010.0,6.0,573.0,573.0
+W2074979092,Conducting banding analysis with trained networks of sigmoid units,10.1080/09540090412331282278,2004-06-01,2004,TOAfirst,2004,2010.0,2010.0,6.0,573.0,573.0
+W2115390524,Feedback GMDH-type neural network algorithm using prediction error criterion for self-organization,10.1109/sice.2008.4654810,2008-08-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,573.0,573.0
+W2150576405,Feedback GMDH-type neural network using prediction error criterion and its application to 3-dimensional medical image recognition,10.1109/sice.2008.4654811,2008-08-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,573.0,573.0
+W1733371965,Cloning for Heteroscedasticity Elimination in GMDH Learning Procedure,10.1007/978-3-642-03745-0_31,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,573.0,573.0
+W2152709263,A hierarchical GMDH-based polynomial neural network for handwritten numeral recognition using topological features,10.1109/ijcnn.2010.5596758,2010-07-01,2010,Tfirst,2010,2010.0,2010.0,0.0,573.0,573.0
+W2804884713,Medical image recognition of cancer of the liver by GMDH-type neural network,10.5687/sss.2010.81,2010-05-05,2010,Tfirst,2010,2010.0,2010.0,0.0,573.0,573.0

@@ -1,51 +1,41 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2072990431,Extended hierarchical temporal memory for visual object tracking,10.1117/12.907004,2011-06-12,2011,Tlate,2011,2010.0,2011.0,0.0,1757.0,1757.0,0.9825,0.0174999999999999
-W1853476164,Fixed Frame Temporal Pooling,10.1007/978-3-642-35101-3_60,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,1757.0,1757.0,0.9956,0.0043999999999999
-W1986051670,Continuous Multiple Prediction of Stream Data Based on Hierarchical Temporal Memory Network,10.3745/ktccs.2012.1.1.011,2012-10-30,2012,Tlate,2012,2010.0,2012.0,0.0,1757.0,1757.0,0.961,0.039
-W2035295704,Raw Material Classification by Means of Hyperspectral Imaging and Hierarchical Temporal Memories,10.1109/jsen.2012.2202898,2012-09-01,2012,Tlate,2012,2010.0,2012.0,0.0,1757.0,1757.0,0.9625,0.0374999999999999
-W2140413864,Incremental Learning by Message Passing in Hierarchical Temporal Memory,10.1007/978-3-642-33212-8_3,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,1757.0,1757.0,0.9978,0.0021999999999999
-W2094254709,Feasibility study of Hierarchical Temporal Memories applied to welding diagnostics,10.1016/j.sna.2013.09.021,2013-12-01,2013,Tlate,2013,2010.0,2013.0,0.0,1757.0,1757.0,0.9608,0.0392
-W2141851943,Performance of a hierarchical temporal memory network in noisy sequence learning,10.1109/cyberneticscom.2013.6865779,2013-12-01,2013,Tlate,2013,2010.0,2013.0,0.0,1757.0,1757.0,0.999,0.001
-W2174569475,A robust implementation of the spatial pooler within the theory of Hierarchical Temporal Memory (HTM),10.1109/robomech.2013.6685494,2013-10-01,2013,Tlate,2013,2010.0,2013.0,0.0,1757.0,1757.0,0.9983,0.0017
-W2074479856,Multi-layer Cortical Learning Algorithms,10.1109/ccmb.2014.7020707,2014-12-01,2014,Tlate,2014,2010.0,2014.0,0.0,1757.0,1757.0,0.9887,0.0112999999999999
-W2085159123,An Integrated Hierarchical Temporal Memory Network for Real-Time Continuous Multi-interval Prediction of Data Streams,10.1109/paap.2014.38,2014-07-01,2014,Tlate,2014,2010.0,2014.0,0.0,1757.0,1757.0,0.9823,0.0177
-W2146303822,Cortically-Inspired Overcomplete Feature Learning for Colour Images,10.1007/978-3-319-13560-1_57,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,1757.0,1757.0,0.9886,0.0113999999999999
-W2185068461,A Real-Time Integrated Hierarchical Temporal Memory Network for the Real-Time Continuous Multi-Interval Prediction of Data Streams,10.3745/jips.02.0011,2014-12-31,2014,Tlate,2014,2010.0,2014.0,0.0,1757.0,1757.0,0.9938,0.0061999999999999
-W2383992072,Incremental Learning by Message Passing in Hierarchical Temporal Memory,10.1162/neco_a_00617,2014-08-01,2014,Tlate,2014,2010.0,2014.0,0.0,1757.0,1757.0,0.9983,0.0017
-W3198006888,Biologically Inspired Hierarchical Model for Traffic Sign Recognition,10.1109/iccta35431.2014.9521641,2014-10-25,2014,Tlate,2014,2010.0,2014.0,0.0,1757.0,1757.0,0.9959,0.0040999999999999
-W1500666900,Feature extraction using neocognitron learning in Hierarchical Temporary Memory,10.1109/i4ct.2015.7219589,2015-04-01,2015,Tlate,2015,2010.0,2015.0,0.0,1757.0,1757.0,0.9985,0.0014999999999999
-W1633227004,Distal dendrite feedback in hierarchical temporal memory,10.1109/ijcnn.2015.7280348,2015-07-01,2015,Tlate,2015,2010.0,2015.0,0.0,1757.0,1757.0,0.9916,0.0083999999999999
-W2260429686,Effect of Spatial Pooler Initialization on Column Activity in Hierarchical Temporal Memory,10.1609/aaai.v29i1.9734,2015-03-04,2015,Tlate,2015,2010.0,2015.0,0.0,1757.0,1757.0,0.9987,0.0012999999999999
-W2288309720,Reconfigurable hardware architecture of the spatial pooler for hierarchical temporal memory,10.1109/socc.2015.7406930,2015-09-01,2015,Tlate,2015,2010.0,2015.0,0.0,1757.0,1757.0,0.9963,0.0037
-W2726815260,Enhancement of Classifiers in HTM-CLA Using Similarity Evaluation Methods,10.1016/j.procs.2015.08.261,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,1757.0,1757.0,0.9994,0.0006
-W2440991129,Hierarchical Temporal Memory Implementation with Explicit States Extraction,10.1007/978-3-319-32554-5_28,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,1757.0,1757.0,0.996,0.004
-W2550574616,A comparative study of HTM and other neural network models for online sequence learning with streaming data,10.1109/ijcnn.2016.7727380,2016-07-01,2016,Tlate,2016,2010.0,2016.0,0.0,1757.0,1757.0,0.994,0.006
-W2552932458,Integrating convolutional neural networks into a sparse distributed representation model based on mammalian cortical learning,10.1109/ijcnn.2016.7727332,2016-07-01,2016,Tlate,2016,2010.0,2016.0,0.0,1757.0,1757.0,0.9988,0.0011999999999999
-W2609373719,Hardware implementation of Hierarchical Temporal Memory algorithm,10.1109/socc.2016.7905453,2016-09-01,2016,Tlate,2016,2010.0,2016.0,0.0,1757.0,1757.0,0.9989,0.0010999999999999
-W2964284952,Continuous Online Sequence Learning with an Unsupervised Neural Network Model,10.1162/neco_a_00893,2016-11-01,2016,Tlate,2016,2010.0,2016.0,0.0,1757.0,1757.0,0.9993,0.0007
-W2478288626,OpenCL-Accelerated Object Classification in Video Streams using Spatial Pooler of Hierarchical Temporal Memory,10.14569/ijacsa.2017.080245,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,1757.0,1757.0,0.9887,0.0112999999999999
-W2735418562,A penalized maximum likelihood approach to the adaptive learning of the spatial pooler permanence,10.1109/ijcnn.2017.7965956,2017-05-01,2017,Tlate,2017,2010.0,2017.0,0.0,1757.0,1757.0,0.9975,0.0024999999999999
-W2785560146,Stable sparse encoding for predictive processing,10.1109/ssci.2017.8285217,2017-11-01,2017,Tlate,2017,2010.0,2017.0,0.0,1757.0,1757.0,0.9954,0.0046
-W2787057335,Design and implication of a rule based weight sparsity module in HTM spatial pooler,10.1109/icecs.2017.8292021,2017-12-01,2017,Tlate,2017,2010.0,2017.0,0.0,1757.0,1757.0,0.9993,0.0007
-W2883473982,Precision without Precisions: Handling uncertainty with a single predictive model,10.1162/isal_a_00032,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,1757.0,1757.0,0.9848,0.0151999999999999
-W2903103948,Image Based HTM Word Recognizer for Language Processing,10.1109/icce-asia.2018.8552117,2018-06-01,2018,Tlate,2018,2010.0,2018.0,0.0,1757.0,1757.0,0.9908,0.0091999999999999
-W2945338712,Hierarchical Temporal Memory Introducing Time Axis in Connection Segments,10.1109/scis-isis.2018.00213,2018-12-01,2018,Tlate,2018,2010.0,2018.0,0.0,1757.0,1757.0,0.9897,0.0102999999999999
-W2962712115,Feature extraction without learning in an analog spatial pooler memristive-CMOS circuit design of hierarchical temporal memory,10.1007/s10470-018-1161-1,2018-03-15,2018,Tlate,2018,2010.0,2018.0,0.0,1757.0,1757.0,0.9911,0.0089
-W2921433003,Application of Cortical Learning Algorithms to Movement Classification,10.7753/ijcatr0803.1002,2019-03-06,2019,Tlate,2019,2010.0,2019.0,0.0,1757.0,1757.0,0.9968,0.0031999999999999
-W2955206289,Memristive Hierarchical Temporal Memory,10.1007/978-3-030-14524-8_14,2019-04-09,2019,Tlate,2019,2010.0,2019.0,0.0,1757.0,1757.0,0.9919,0.0080999999999999
-W3002611437,Hierarchical Temporal Memories Prediction Performance and Robustness to Faults on Multivariate Time Series,10.1109/icmla.2019.00294,2019-12-01,2019,Tlate,2019,2010.0,2019.0,0.0,1757.0,1757.0,0.9963,0.0037
-W3011098327,Self-Structured Cortical Learning Algorithm by Dynamically Adjusting Columns and Cells,10.20965/jaciii.2020.p0185,2020-03-20,2020,Tlate,2020,2010.0,2020.0,0.0,1757.0,1757.0,0.9986,0.0013999999999999
-W3048614645,Scaling the HTM Spatial Pooler,10.5121/ijaia.2020.11407,2020-07-31,2020,Tlate,2020,2010.0,2020.0,0.0,1757.0,1757.0,0.9851,0.0149
-W3125875312,Column-based Decoder of Internal Prediction Representation in Cortical Learning Algorithms,10.1109/scisisis50064.2020.9322789,2020-12-05,2020,Tlate,2020,2010.0,2020.0,0.0,1757.0,1757.0,0.9998,0.0001999999999999
-W3138055704,A Fast Spatial Pool Learning Algorithm of Hierarchical Temporal Memory Based on Minicolumn’s Self-Nomination,10.1155/2021/6680833,2021-03-17,2021,Tlate,2021,2010.0,2021.0,0.0,1757.0,1757.0,0.9891,0.0109
-W3167927055,A Temporal Pool Learning Algorithm Based on Location Awareness,10.1155/2021/9956244,2021-06-10,2021,Tlate,2021,2010.0,2021.0,0.0,1757.0,1757.0,0.9917,0.0082999999999999
-W3186505255,Adaptive Synapse Arrangement in Cortical Learning Algorithm,10.20965/jaciii.2021.p0450,2021-07-20,2021,Tlate,2021,2010.0,2021.0,0.0,1757.0,1757.0,0.9996,0.0003999999999999
-W3194468407,A new hierarchical temporal memory based on recurrent learning unit,10.1080/0952813x.2021.1964614,2021-08-11,2021,Tlate,2021,2010.0,2021.0,0.0,1757.0,1757.0,0.9982,0.0018
-W4212960259,A Cortical Learning Machine for Learning Real-Valued and Ranked Data,10.35745/ijcmb2021v01.01.0003,2021-12-30,2021,Tlate,2021,2010.0,2021.0,0.0,1757.0,1757.0,0.9983,0.0017
-W4207018378,A New Hierarchical Temporal Memory Algorithm Based on Activation Intensity,10.1155/2022/6072316,2022-01-24,2022,Tlate,2022,2010.0,2022.0,0.0,1757.0,1757.0,0.9995,0.0004999999999999
-W4312640953,Stability and Similarity Detection for the Biologically Inspired Temporal Pooler Algorithms,10.1016/j.procs.2022.11.106,2022-01-01,2022,Tlate,2022,2010.0,2022.0,0.0,1757.0,1757.0,0.998,0.002
-W4313495763,Synergistic Effect of Adaptive Synapse Arrangement and Column-based Decoder in Cortical Learning Algorithm,10.1109/scisisis55246.2022.10001918,2022-11-29,2022,Tlate,2022,2010.0,2022.0,0.0,1757.0,1757.0,0.9998,0.0001999999999999
-W4313495857,Adaptive Synapse Adjustment for Multivariate Cortical Learning Algorithm,10.1109/scisisis55246.2022.10002035,2022-11-29,2022,Tlate,2022,2010.0,2022.0,0.0,1757.0,1757.0,0.9993,0.0007
-W4366308426,A Stable Spatial Pooling Algorithm for Hierarchical Temporal Memory Network,10.1109/ictai56018.2022.00087,2022-10-01,2022,Tlate,2022,2010.0,2022.0,0.0,1757.0,1757.0,0.9937,0.0062999999999999
-W4360995476,Adaptive Synapse Adjustment and Decoding in Action-Prediction Cortical Learning Algorithm,10.1007/978-3-031-27524-1_79,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,1757.0,1757.0,0.9986,0.0013999999999999
-W4379794492,Information-theoretic analysis of Hierarchical Temporal Memory-Spatial Pooler algorithm with a new upper bound for the standard information bottleneck method,10.3389/fncom.2023.1140782,2023-06-07,2023,Tlate,2023,2010.0,2023.0,0.0,1757.0,1757.0,0.9929,0.0070999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1566962711,Character Recognition Using Hierarchical Vector Quantization and Temporal Pooling,10.1007/978-3-540-89378-3_57,2008-01-01,2008,TODlate,2008,2008.0,2009.0,1.0,1950.0,1950.0
+W1481933214,A Neural Network Model for a Hierarchical Spatio-temporal Memory,10.1007/978-3-642-02490-0_53,2009-01-01,2009,Tlate,2009,2008.0,2009.0,0.0,1950.0,1950.0
+W1688570147,Application of Numenta&lt;sup&gt;®&lt;/sup&gt; Hierarchical Temporal Memory for land-use classification,10.4102/sajs.v105i9/10.114,2010-01-19,2010,Tlate,2010,2008.0,2010.0,0.0,1950.0,1950.0
+W60928887,Optimizing Hierarchical Temporal Memory for Multivariable Time Series,10.1007/978-3-642-15822-3_62,2010-01-01,2010,Tlate,2010,2008.0,2010.0,0.0,1950.0,1950.0
+W1853476164,Fixed Frame Temporal Pooling,10.1007/978-3-642-35101-3_60,2012-01-01,2012,Tlate,2012,2008.0,2012.0,0.0,1950.0,1950.0
+W1986051670,Continuous Multiple Prediction of Stream Data Based on Hierarchical Temporal Memory Network,10.3745/ktccs.2012.1.1.011,2012-10-30,2012,Tlate,2012,2008.0,2012.0,0.0,1950.0,1950.0
+W2140413864,Incremental Learning by Message Passing in Hierarchical Temporal Memory,10.1007/978-3-642-33212-8_3,2012-01-01,2012,Tlate,2012,2008.0,2012.0,0.0,1950.0,1950.0
+W2141851943,Performance of a hierarchical temporal memory network in noisy sequence learning,10.1109/cyberneticscom.2013.6865779,2013-12-01,2013,Tlate,2013,2008.0,2013.0,0.0,1950.0,1950.0
+W2174569475,A robust implementation of the spatial pooler within the theory of Hierarchical Temporal Memory (HTM),10.1109/robomech.2013.6685494,2013-10-01,2013,Tlate,2013,2008.0,2013.0,0.0,1950.0,1950.0
+W2074479856,Multi-layer Cortical Learning Algorithms,10.1109/ccmb.2014.7020707,2014-12-01,2014,Tlate,2014,2008.0,2014.0,0.0,1950.0,1950.0
+W2085159123,An Integrated Hierarchical Temporal Memory Network for Real-Time Continuous Multi-interval Prediction of Data Streams,10.1109/paap.2014.38,2014-07-01,2014,Tlate,2014,2008.0,2014.0,0.0,1950.0,1950.0
+W2146303822,Cortically-Inspired Overcomplete Feature Learning for Colour Images,10.1007/978-3-319-13560-1_57,2014-01-01,2014,Tlate,2014,2008.0,2014.0,0.0,1950.0,1950.0
+W2185068461,A Real-Time Integrated Hierarchical Temporal Memory Network for the Real-Time Continuous Multi-Interval Prediction of Data Streams,10.3745/jips.02.0011,2014-12-31,2014,Tlate,2014,2008.0,2014.0,0.0,1950.0,1950.0
+W2383992072,Incremental Learning by Message Passing in Hierarchical Temporal Memory,10.1162/neco_a_00617,2014-08-01,2014,Tlate,2014,2008.0,2014.0,0.0,1950.0,1950.0
+W3198006888,Biologically Inspired Hierarchical Model for Traffic Sign Recognition,10.1109/iccta35431.2014.9521641,2014-10-25,2014,Tlate,2014,2008.0,2014.0,0.0,1950.0,1950.0
+W2260429686,Effect of Spatial Pooler Initialization on Column Activity in Hierarchical Temporal Memory,10.1609/aaai.v29i1.9734,2015-03-04,2015,Tlate,2015,2008.0,2015.0,0.0,1950.0,1950.0
+W2288309720,Reconfigurable hardware architecture of the spatial pooler for hierarchical temporal memory,10.1109/socc.2015.7406930,2015-09-01,2015,Tlate,2015,2008.0,2015.0,0.0,1950.0,1950.0
+W2726815260,Enhancement of Classifiers in HTM-CLA Using Similarity Evaluation Methods,10.1016/j.procs.2015.08.261,2015-01-01,2015,Tlate,2015,2008.0,2015.0,0.0,1950.0,1950.0
+W2440991129,Hierarchical Temporal Memory Implementation with Explicit States Extraction,10.1007/978-3-319-32554-5_28,2016-01-01,2016,Tlate,2016,2008.0,2016.0,0.0,1950.0,1950.0
+W2550574616,A comparative study of HTM and other neural network models for online sequence learning with streaming data,10.1109/ijcnn.2016.7727380,2016-07-01,2016,Tlate,2016,2008.0,2016.0,0.0,1950.0,1950.0
+W2552932458,Integrating convolutional neural networks into a sparse distributed representation model based on mammalian cortical learning,10.1109/ijcnn.2016.7727332,2016-07-01,2016,Tlate,2016,2008.0,2016.0,0.0,1950.0,1950.0
+W2609373719,Hardware implementation of Hierarchical Temporal Memory algorithm,10.1109/socc.2016.7905453,2016-09-01,2016,Tlate,2016,2008.0,2016.0,0.0,1950.0,1950.0
+W2964284952,Continuous Online Sequence Learning with an Unsupervised Neural Network Model,10.1162/neco_a_00893,2016-11-01,2016,Tlate,2016,2008.0,2016.0,0.0,1950.0,1950.0
+W2478288626,OpenCL-Accelerated Object Classification in Video Streams using Spatial Pooler of Hierarchical Temporal Memory,10.14569/ijacsa.2017.080245,2017-01-01,2017,Tlate,2017,2008.0,2017.0,0.0,1950.0,1950.0
+W2735418562,A penalized maximum likelihood approach to the adaptive learning of the spatial pooler permanence,10.1109/ijcnn.2017.7965956,2017-05-01,2017,Tlate,2017,2008.0,2017.0,0.0,1950.0,1950.0
+W2787057335,Design and implication of a rule based weight sparsity module in HTM spatial pooler,10.1109/icecs.2017.8292021,2017-12-01,2017,Tlate,2017,2008.0,2017.0,0.0,1950.0,1950.0
+W2903103948,Image Based HTM Word Recognizer for Language Processing,10.1109/icce-asia.2018.8552117,2018-06-01,2018,Tlate,2018,2008.0,2018.0,0.0,1950.0,1950.0
+W2945338712,Hierarchical Temporal Memory Introducing Time Axis in Connection Segments,10.1109/scis-isis.2018.00213,2018-12-01,2018,Tlate,2018,2008.0,2018.0,0.0,1950.0,1950.0
+W2962712115,Feature extraction without learning in an analog spatial pooler memristive-CMOS circuit design of hierarchical temporal memory,10.1007/s10470-018-1161-1,2018-03-15,2018,Tlate,2018,2008.0,2018.0,0.0,1950.0,1950.0
+W2921433003,Application of Cortical Learning Algorithms to Movement Classification,10.7753/ijcatr0803.1002,2019-03-06,2019,Tlate,2019,2008.0,2019.0,0.0,1950.0,1950.0
+W2955206289,Memristive Hierarchical Temporal Memory,10.1007/978-3-030-14524-8_14,2019-04-09,2019,Tlate,2019,2008.0,2019.0,0.0,1950.0,1950.0
+W3002611437,Hierarchical Temporal Memories Prediction Performance and Robustness to Faults on Multivariate Time Series,10.1109/icmla.2019.00294,2019-12-01,2019,Tlate,2019,2008.0,2019.0,0.0,1950.0,1950.0
+W3048614645,Scaling the HTM Spatial Pooler,10.5121/ijaia.2020.11407,2020-07-31,2020,Tlate,2020,2008.0,2020.0,0.0,1950.0,1950.0
+W3138055704,A Fast Spatial Pool Learning Algorithm of Hierarchical Temporal Memory Based on Minicolumn’s Self-Nomination,10.1155/2021/6680833,2021-03-17,2021,Tlate,2021,2008.0,2021.0,0.0,1950.0,1950.0
+W3167927055,A Temporal Pool Learning Algorithm Based on Location Awareness,10.1155/2021/9956244,2021-06-10,2021,Tlate,2021,2008.0,2021.0,0.0,1950.0,1950.0
+W3194468407,A new hierarchical temporal memory based on recurrent learning unit,10.1080/0952813x.2021.1964614,2021-08-11,2021,Tlate,2021,2008.0,2021.0,0.0,1950.0,1950.0
+W4207018378,A New Hierarchical Temporal Memory Algorithm Based on Activation Intensity,10.1155/2022/6072316,2022-01-24,2022,Tlate,2022,2008.0,2022.0,0.0,1950.0,1950.0
+W4312640953,Stability and Similarity Detection for the Biologically Inspired Temporal Pooler Algorithms,10.1016/j.procs.2022.11.106,2022-01-01,2022,Tlate,2022,2008.0,2022.0,0.0,1950.0,1950.0
+W4366308426,A Stable Spatial Pooling Algorithm for Hierarchical Temporal Memory Network,10.1109/ictai56018.2022.00087,2022-10-01,2022,Tlate,2022,2008.0,2022.0,0.0,1950.0,1950.0
+W4379794492,Information-theoretic analysis of Hierarchical Temporal Memory-Spatial Pooler algorithm with a new upper bound for the standard information bottleneck method,10.3389/fncom.2023.1140782,2023-06-07,2023,Tlate,2023,2008.0,2023.0,0.0,1950.0,1950.0

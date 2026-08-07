@@ -1,13 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2118178713,A hardware design for a new learning system based on fuzzy concepts,10.1109/fuzz.2003.1206568,2004-03-22,2004,TOAfirst,2004,2009.0,2009.0,5.0,863.0,863.0,0.9822,0.0178
-W1923589749,An experimental study on the modeling ability of the IDS method,10.1109/nafips.2005.1548555,2005-12-10,2005,TOAfirst,2005,2009.0,2009.0,4.0,863.0,863.0,0.9992,0.0008
-W2123922334,A Study on the Real-Time Modeling Capabilities of the IDS Method,10.1109/fuzzy.2005.1452497,2005-07-28,2005,TOAfirst,2005,2009.0,2009.0,4.0,863.0,863.0,0.9905,0.0094999999999999
-W2137672975,A high performance IDS processing unit for a new fuzzy-based modeling,10.1109/fuzzy.2004.1375533,2005-02-28,2005,TOAfirst,2005,2009.0,2009.0,4.0,863.0,863.0,0.9968,0.0031999999999999
-W1516077548,Classification Performance of the IDS Method Based on the Two-Spiral Benchmark,10.1109/icsmc.2005.1571738,2006-01-18,2006,TOAfirst,2006,2009.0,2009.0,3.0,863.0,863.0,0.9948,0.0051999999999999
-W1538382890,A comparative study of the ids method and feedforward neural networks,10.1109/ijcnn.2005.1556149,2006-01-05,2006,TOAfirst,2006,2009.0,2009.0,3.0,863.0,863.0,0.9998,0.0001999999999999
-W2101962092,Model Accuracy of the IDS Method for Three-input Systems and a Basic Constructive Algorithm for Structural Optimization,10.1109/ijcnn.2006.247221,2006-01-01,2006,TOAfirst,2006,2009.0,2009.0,3.0,863.0,863.0,0.9959,0.0040999999999999
-W1986915529,A study on the modeling ability of the IDS method: A soft computing technique using pattern-based information processing,10.1016/j.ijar.2006.06.022,2007-08-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,863.0,863.0,0.9996,0.0003999999999999
-W2114036072,A Fast Structural Optimization Technique for IDS Modeling,10.1109/nafips.2007.383838,2007-06-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,863.0,863.0,0.9893,0.0107
-W2141195489,Performance of the IDS Method as a Soft Computing Tool,10.1109/tfuzz.2008.2005693,2008-12-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,863.0,863.0,0.995,0.005
-W2012563831,A novel hardware implementation of IDS method,10.1587/elex.6.1626,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,863.0,863.0,0.9983,0.0017
-W2099267759,Development of an IDS hardware unit for real-time learning applications,10.1109/fuzzy.2009.5277072,2009-08-01,2009,Tfirst,2009,2009.0,2009.0,0.0,863.0,863.0,0.9956,0.0043999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1923589749,An experimental study on the modeling ability of the IDS method,10.1109/nafips.2005.1548555,2005-12-10,2005,TOAfirst,2005,2013.0,2013.0,8.0,1123.0,1123.0
+W2123922334,A Study on the Real-Time Modeling Capabilities of the IDS Method,10.1109/fuzzy.2005.1452497,2005-07-28,2005,TOAfirst,2005,2013.0,2013.0,8.0,1123.0,1123.0
+W1516077548,Classification Performance of the IDS Method Based on the Two-Spiral Benchmark,10.1109/icsmc.2005.1571738,2006-01-18,2006,TOAfirst,2006,2013.0,2013.0,7.0,1123.0,1123.0
+W1538382890,A comparative study of the ids method and feedforward neural networks,10.1109/ijcnn.2005.1556149,2006-01-05,2006,TOAfirst,2006,2013.0,2013.0,7.0,1123.0,1123.0
+W1986915529,A study on the modeling ability of the IDS method: A soft computing technique using pattern-based information processing,10.1016/j.ijar.2006.06.022,2007-08-01,2007,TOAfirst,2007,2013.0,2013.0,6.0,1123.0,1123.0
+W2114036072,A Fast Structural Optimization Technique for IDS Modeling,10.1109/nafips.2007.383838,2007-06-01,2007,TOAfirst,2007,2013.0,2013.0,6.0,1123.0,1123.0
+W2137170240,Comparison between real-time learning capabilities of the IDS method and Radial Basis Function Networks,10.1109/icsmc.2007.4413837,2007-10-01,2007,TOAfirst,2007,2013.0,2013.0,6.0,1123.0,1123.0
+W2141195489,Performance of the IDS Method as a Soft Computing Tool,10.1109/tfuzz.2008.2005693,2008-12-01,2008,TOAfirst,2008,2013.0,2013.0,5.0,1123.0,1123.0
+W2012563831,A novel hardware implementation of IDS method,10.1587/elex.6.1626,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1123.0,1123.0
+W2099267759,Development of an IDS hardware unit for real-time learning applications,10.1109/fuzzy.2009.5277072,2009-08-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1123.0,1123.0
+W2115675927,A novel pipeline architecture of replacing Ink Drop Spread,10.1109/nabic.2010.5716347,2010-12-01,2010,TOAfirst,2010,2013.0,2013.0,3.0,1123.0,1123.0
+W2069483971,A novel inference algorithm for Active Learning Method,10.1109/pria.2013.6528436,2013-03-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1123.0,1123.0
+W2085518997,A New Partitioning Method for the IDS Method,10.1109/smc.2013.670,2013-10-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1123.0,1123.0

@@ -1,35 +1,38 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2011664814,The dynamic competitive learning method,10.1016/0166-3615(91)90028-8,1991-11-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9993,0.0007
-W2015648993,Less interclass disturbance learning for unsupervised neural computing,10.1117/12.50316,1991-11-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9858,0.0141999999999999
-W2027409595,&lt;title&gt;Knowledge representation by dynamic competitive learning techniques&lt;/title&gt;,10.1117/12.45015,1991-08-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9985,0.0014999999999999
-W2049841622,Stochastic competitive learning,10.1109/72.134289,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9988,0.0011999999999999
-W205256325,A LEARNING ALGORITHM WITH MULTIPLE CRITERIA FOR SELF-ORGANIZING FEATURE MAPS,10.1016/b978-0-444-89178-5.50087-7,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9961,0.0039
-W2054982197,&lt;title&gt;Optimum structure learning algorithms for competitive learning neural network&lt;/title&gt;,10.1117/12.44325,1991-04-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9942,0.0058
-W2100644409,Dynamic competitive learning in the differentiator,10.1109/iscas.1991.176657,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9968,0.0031999999999999
-W2137259109,Differential competitive learning for centroid estimation and phoneme recognition,10.1109/72.80297,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9999,9.9999999999989e-05
-W2165255568,Dynamic competitive learning for centroid estimation,10.1109/ijcnn.1991.170507,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,73.0,438.0,0.9999,9.9999999999989e-05
-W2040598462,High performance clustering using dynamic competitive learning,10.1049/el:19921116,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,73.0,438.0,0.9998,0.0001999999999999
-W2106633716,Theoretical and practical studies of a competitive learning process,10.1088/0954-898x_3_3_003,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,73.0,438.0,0.9592,0.0407999999999999
-W1973207569,Material characterization by ultrasonics using unsupervised competitive learning,10.1016/0167-8655(95)00018-c,1995-07-01,1995,Tlate,1995,1990.0,1995.0,0.0,73.0,438.0,0.9942,0.0058
-W2112235833,Centroid neural network for unsupervised competitive learning,10.1109/72.839021,2000-03-01,2000,Tlate,2000,1990.0,2000.0,0.0,70.0,438.0,0.9997,0.0002999999999999
-W2152821823,Dynamics of the generalised lotto-type competitive learning,10.1109/ijcnn.2000.860836,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,70.0,438.0,0.9951,0.0049
-W1498959976,A new competitive learning algorithm with dynamic output neuron generation,10.1109/icnn.1994.374260,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.999,0.001
-W1548813010,Robust Unsupervised Competitive Neural Network by Local Competitive Signals,10.1007/3-540-46084-5_156,2002-01-01,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.9998,0.0001999999999999
-W1632667797,An unsupervised competitive neural network based on local inhibitory links,10.1109/ijcnn.2001.939488,2002-11-13,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.9999,9.9999999999989e-05
-W1888622716,Centroid estimation by means of uncompetitive unsupervised neural element,10.1109/mwscas.1993.342997,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.9997,0.0002999999999999
-W2112751893,Local competitive signals for an unsupervised competitive neural network,10.1109/iscas.2000.856129,2002-11-07,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.9997,0.0002999999999999
-W2156212416,A biologically based competition model for self-organizing neural networks,10.1109/icsmc.1998.728157,2002-11-27,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.9998,0.0001999999999999
-W2157995320,Competitive learning neural networks applied to multivariate data set reduction,10.1109/icsmc.1993.390762,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,70.0,438.0,0.9999,9.9999999999989e-05
-W1581381156,A Competitive Neural Network based on dipoles,10.1007/3-540-44868-3_51,2003-01-01,2003,Tlate,2003,1990.0,2003.0,0.0,70.0,438.0,0.9999,9.9999999999989e-05
-W1755981844,Learning in competitive networks with penalties,10.1109/ijcnn.1992.227224,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,70.0,438.0,0.9982,0.0018
-W1922817940,Rival rewarded and randomly rewarded rival competitive learning,10.1109/ijcnn.1999.831154,2003-01-22,2003,Tlate,2003,1990.0,2003.0,0.0,70.0,438.0,0.9759,0.0241
-W2156181664,A study of dynamic knowledge representation based on neural networks,10.1109/icmlc.2002.1176723,2003-06-26,2003,Tlate,2003,1990.0,2003.0,0.0,70.0,438.0,0.9941,0.0059
-W1769618578,Competitive learning for extraction of visual representations of motion,10.1109/ijcnn.1999.836159,2003-01-22,2003,TODlate,2003,1990.0,2004.0,1.0,70.0,438.0,0.997,0.003
-W1532848156,Dynamic Competitive Learning,10.1007/11759966_67,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,439.0,438.0,0.9997,0.0002999999999999
-W2023369213,Dynamical aspects of multi-time scale unsupervised neural networks,10.1117/12.668681,2006-05-05,2006,Tlate,2006,2003.0,2006.0,0.0,439.0,438.0,0.9977,0.0022999999999999
-W2052319942,Enhancing decision-based neural networks through local competition,10.1016/j.neucom.2005.09.006,2006-03-01,2006,Tlate,2006,2003.0,2006.0,0.0,439.0,438.0,0.9996,0.0003999999999999
-W2165485986,Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/ijcnn.2006.246799,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,439.0,438.0,0.9997,0.0002999999999999
-W4229751414,Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/ijcnn.2006.1716210,2006-10-30,2006,Tlate,2006,2003.0,2006.0,0.0,439.0,438.0,0.9961,0.0039
-W2134114905,Local and Global Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/tnn.2007.908626,2008-02-01,2008,Tlate,2008,1988.0,2008.0,0.0,48.0,438.0,0.9988,0.0011999999999999
-W2046209234,Magnitude Sensitive Competitive Learning,10.1016/j.neucom.2012.11.039,2013-07-01,2013,Tlate,2013,1988.0,2013.0,0.0,48.0,438.0,0.999,0.001
-W3083768718,Gradient-Based Competitive Learning: Theory,10.1007/s12559-023-10225-5,2023-11-23,2023,Tlate,2023,2003.0,2023.0,0.0,438.0,438.0,0.993,0.007
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2011664814,The dynamic competitive learning method,10.1016/0166-3615(91)90028-8,1991-11-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2027409595,&lt;title&gt;Knowledge representation by dynamic competitive learning techniques&lt;/title&gt;,10.1117/12.45015,1991-08-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2049841622,Stochastic competitive learning,10.1109/72.134289,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2054982197,&lt;title&gt;Optimum structure learning algorithms for competitive learning neural network&lt;/title&gt;,10.1117/12.44325,1991-04-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2100644409,Dynamic competitive learning in the differentiator,10.1109/iscas.1991.176657,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2137259109,Differential competitive learning for centroid estimation and phoneme recognition,10.1109/72.80297,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2165255568,Dynamic competitive learning for centroid estimation,10.1109/ijcnn.1991.170507,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,179.0,1752.0
+W2040598462,High performance clustering using dynamic competitive learning,10.1049/el:19921116,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,179.0,1752.0
+W2106633716,Theoretical and practical studies of a competitive learning process,10.1088/0954-898x_3_3_003,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,179.0,1752.0
+W1973207569,Material characterization by ultrasonics using unsupervised competitive learning,10.1016/0167-8655(95)00018-c,1995-07-01,1995,Tlate,1995,1990.0,1995.0,0.0,179.0,1752.0
+W1977809130,Competitive Learning and its Application in Adaptive Vision for Autonomous Mobile Robots,10.1080/095400999116296,1999-12-01,1999,Tlate,1999,1990.0,1999.0,0.0,179.0,1752.0
+W2112235833,Centroid neural network for unsupervised competitive learning,10.1109/72.839021,2000-03-01,2000,Tlate,2000,1990.0,2000.0,0.0,179.0,1752.0
+W2152821823,Dynamics of the generalised lotto-type competitive learning,10.1109/ijcnn.2000.860836,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,179.0,1752.0
+W2156780311,AN INVESTIGATION OF COMPETITIVE LEARNING FOR AUTONOMOUS CLUSTER IDENTIFICATION IN EMBEDDED SYSTEMS,10.1142/s0129065701000850,2001-08-01,2001,Tlate,2001,1990.0,2001.0,0.0,179.0,1752.0
+W1498959976,A new competitive learning algorithm with dynamic output neuron generation,10.1109/icnn.1994.374260,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W1528860713,Multiply descent cost competitive neural networks with cooperation and categorization,10.1109/nnsp.1991.239527,2002-12-09,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W1548813010,Robust Unsupervised Competitive Neural Network by Local Competitive Signals,10.1007/3-540-46084-5_156,2002-01-01,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W1552230676,A competitive system with adaptive gain tuning,10.1109/icnn.1994.374677,2002-12-17,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W1632667797,An unsupervised competitive neural network based on local inhibitory links,10.1109/ijcnn.2001.939488,2002-11-13,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W1888622716,Centroid estimation by means of uncompetitive unsupervised neural element,10.1109/mwscas.1993.342997,2002-12-30,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W2112751893,Local competitive signals for an unsupervised competitive neural network,10.1109/iscas.2000.856129,2002-11-07,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W2156212416,A biologically based competition model for self-organizing neural networks,10.1109/icsmc.1998.728157,2002-11-27,2002,Tlate,2002,1990.0,2002.0,0.0,179.0,1752.0
+W1581381156,A Competitive Neural Network based on dipoles,10.1007/3-540-44868-3_51,2003-01-01,2003,Tlate,2003,1990.0,2003.0,0.0,179.0,1752.0
+W1755981844,Learning in competitive networks with penalties,10.1109/ijcnn.1992.227224,2003-01-02,2003,Tlate,2003,1990.0,2003.0,0.0,179.0,1752.0
+W1769618578,Competitive learning for extraction of visual representations of motion,10.1109/ijcnn.1999.836159,2003-01-22,2003,Tlate,2003,1990.0,2003.0,0.0,179.0,1752.0
+W1922817940,Rival rewarded and randomly rewarded rival competitive learning,10.1109/ijcnn.1999.831154,2003-01-22,2003,Tlate,2003,1990.0,2003.0,0.0,179.0,1752.0
+W2156181664,A study of dynamic knowledge representation based on neural networks,10.1109/icmlc.2002.1176723,2003-06-26,2003,Tlate,2003,1990.0,2003.0,0.0,179.0,1752.0
+W2169827401,A novel competitive neural network for Web mining,10.1109/icmlc.2004.1380377,2005-02-22,2005,Tlate,2005,1989.0,2005.0,0.0,141.0,1752.0
+W1532848156,Dynamic Competitive Learning,10.1007/11759966_67,2006-01-01,2006,Tlate,2006,1989.0,2006.0,0.0,141.0,1752.0
+W2023369213,Dynamical aspects of multi-time scale unsupervised neural networks,10.1117/12.668681,2006-05-05,2006,Tlate,2006,1989.0,2006.0,0.0,141.0,1752.0
+W2052319942,Enhancing decision-based neural networks through local competition,10.1016/j.neucom.2005.09.006,2006-03-01,2006,Tlate,2006,1989.0,2006.0,0.0,141.0,1752.0
+W2165485986,Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/ijcnn.2006.246799,2006-01-01,2006,Tlate,2006,1989.0,2006.0,0.0,141.0,1752.0
+W4229751414,Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/ijcnn.2006.1716210,2006-10-30,2006,Tlate,2006,1989.0,2006.0,0.0,141.0,1752.0
+W2134114905,Local and Global Stability Analysis of an Unsupervised Competitive Neural Network,10.1109/tnn.2007.908626,2008-02-01,2008,Tfirst,2008,2008.0,2008.0,0.0,1634.0,1752.0
+W2047404485,An Optimizing Method of Competitive Neural Network,10.4028/www.scientific.net/kem.467-469.894,2011-02-01,2011,TODlate,2011,2009.0,2023.0,12.0,1752.0,1752.0
+W2046209234,Magnitude Sensitive Competitive Learning,10.1016/j.neucom.2012.11.039,2013-07-01,2013,TODlate,2013,2009.0,2023.0,10.0,1752.0,1752.0
+W3083768718,Gradient-Based Competitive Learning: Theory,10.1007/s12559-023-10225-5,2023-11-23,2023,Tlate,2023,2009.0,2023.0,0.0,1752.0,1752.0

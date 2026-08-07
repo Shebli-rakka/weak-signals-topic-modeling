@@ -1,17 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1964311393,Improving the fuzzy system performance by fuzzy system ensemble,10.1016/s0165-0114(96)00356-9,1998-08-01,1998,TOAfirst,1998,2013.0,2013.0,15.0,1090.0,443.0,0.9976,0.0023999999999999
-W2114654021,Time series prediction based on ensemble ANFIS,10.1109/icmlc.2005.1527557,2005-01-01,2005,TOAfirst,2005,2013.0,2013.0,8.0,1090.0,443.0,0.9986,0.0013999999999999
-W2408295598,Ensemble Neural Networks with Fuzzy Integration for Complex Time Series Prediction,10.1007/978-3-642-04516-5_9,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1090.0,443.0,0.9891,0.0109
-W4302797047,Ensemble Neural Networks with Fuzzy Integration for Complex Time Series Prediction,10.1115/1.802953.paper66,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1090.0,443.0,0.9885,0.0114999999999999
-W2097087715,Ensemble neural networks with fuzzy logic integration for complex time series prediction,10.1504/ijiei.2010.033531,2010-01-01,2010,TOAfirst,2010,2013.0,2013.0,3.0,1090.0,443.0,0.9989,0.0010999999999999
-W71970233,Chaotic Time Series Prediction Using Ensembles of ANFIS,10.1007/978-3-642-15534-5_18,2010-01-01,2010,TOAfirst,2010,2013.0,2013.0,3.0,1090.0,443.0,0.9995,0.0004999999999999
-W2144931087,Genetic optimization of ensemble neural networks for complex time series prediction,10.1109/ijcnn.2011.6033222,2011-07-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,1090.0,443.0,0.9986,0.0013999999999999
-W1997571445,Optimization of type-2 fuzzy integration in ensemble neural networks for predicting the Dow Jones time series,10.1109/nafips.2012.6291046,2012-08-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,1090.0,443.0,0.9974,0.0026
-W2091630872,A new approach for time series prediction using ensembles of ANFIS models,10.1016/j.eswa.2011.09.040,2012-02-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,1090.0,443.0,0.9988,0.0011999999999999
-W198087410,A New Method for Type-2 Fuzzy Integration in Ensemble Neural Networks Based on Genetic Algorithms,10.1007/978-3-642-33021-6_14,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.9675,0.0324999999999999
-W1982971670,Optimization of type-2 fuzzy integration in ensemble neural networks for predicting the US Dolar/MX pesos time series,10.1109/ifsa-nafips.2013.6608626,2013-06-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.998,0.002
-W2021437906,Optimization of interval type-2 and type-1 fuzzy integrators in ensembles of ANFIS models with Genetic Algorithms,10.1109/nabic.2013.6617876,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.9974,0.0026
-W2044166392,Optimization of Interval Type-2 and Type-1 Fuzzy Integrators in Ensembles of ANFIS Models with Genetic Algorithms,10.1109/enc.2013.20,2013-10-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.9978,0.0021999999999999
-W2044397364,Optimization of ensemble neural networks with type-2 fuzzy response integration for predicting the Mackey-Glass time series,10.1109/nabic.2013.6617857,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.9975,0.0024999999999999
-W2052807968,Time series prediction using ensembles of neuro-fuzzy models with interval type-2 and type-1 fuzzy integrators,10.1109/ijcnn.2013.6706736,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.9988,0.0011999999999999
-W2171964147,A new approach for time series prediction using ensembles of ANFIS models with interval type-2 and type-1 fuzzy integrators,10.1109/cifer.2013.6611699,2013-04-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1090.0,443.0,0.9994,0.0006
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1534313670,An Ensemble Neural Network Architecture with Fuzzy Response Integration for Complex Time Series Prediction,10.1007/978-3-642-04514-1_6,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1143.0,1562.0
+W2408295598,Ensemble Neural Networks with Fuzzy Integration for Complex Time Series Prediction,10.1007/978-3-642-04516-5_9,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1143.0,1562.0
+W4302797047,Ensemble Neural Networks with Fuzzy Integration for Complex Time Series Prediction,10.1115/1.802953.paper66,2009-01-01,2009,TOAfirst,2009,2013.0,2013.0,4.0,1143.0,1562.0
+W2097087715,Ensemble neural networks with fuzzy logic integration for complex time series prediction,10.1504/ijiei.2010.033531,2010-01-01,2010,TOAfirst,2010,2013.0,2013.0,3.0,1143.0,
+W71970233,Chaotic Time Series Prediction Using Ensembles of ANFIS,10.1007/978-3-642-15534-5_18,2010-01-01,2010,TOAfirst,2010,2013.0,2013.0,3.0,1143.0,
+W2144931087,Genetic optimization of ensemble neural networks for complex time series prediction,10.1109/ijcnn.2011.6033222,2011-07-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,1143.0,1562.0
+W1997571445,Optimization of type-2 fuzzy integration in ensemble neural networks for predicting the Dow Jones time series,10.1109/nafips.2012.6291046,2012-08-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,1143.0,
+W2091630872,A new approach for time series prediction using ensembles of ANFIS models,10.1016/j.eswa.2011.09.040,2012-02-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,1143.0,
+W198087410,A New Method for Type-2 Fuzzy Integration in Ensemble Neural Networks Based on Genetic Algorithms,10.1007/978-3-642-33021-6_14,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,1143.0
+W1982971670,Optimization of type-2 fuzzy integration in ensemble neural networks for predicting the US Dolar/MX pesos time series,10.1109/ifsa-nafips.2013.6608626,2013-06-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,1562.0
+W2021437906,Optimization of interval type-2 and type-1 fuzzy integrators in ensembles of ANFIS models with Genetic Algorithms,10.1109/nabic.2013.6617876,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,1143.0
+W2044166392,Optimization of Interval Type-2 and Type-1 Fuzzy Integrators in Ensembles of ANFIS Models with Genetic Algorithms,10.1109/enc.2013.20,2013-10-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,1143.0
+W2044397364,Optimization of ensemble neural networks with type-2 fuzzy response integration for predicting the Mackey-Glass time series,10.1109/nabic.2013.6617857,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,
+W2052807968,Time series prediction using ensembles of neuro-fuzzy models with interval type-2 and type-1 fuzzy integrators,10.1109/ijcnn.2013.6706736,2013-08-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,1143.0
+W2171964147,A new approach for time series prediction using ensembles of ANFIS models with interval type-2 and type-1 fuzzy integrators,10.1109/cifer.2013.6611699,2013-04-01,2013,Tfirst,2013,2013.0,2013.0,0.0,1143.0,1143.0

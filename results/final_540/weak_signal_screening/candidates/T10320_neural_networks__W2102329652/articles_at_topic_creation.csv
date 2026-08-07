@@ -1,11 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2081867842,Acoustic signal interpretation: Reasoning with non-specific and uncertain information,10.1016/0031-3203(85)90018-4,1985-01-01,1985,TOAfirst,1985,1994.0,1994.0,9.0,172.0,,0.9499,0.0501
-W1598886335,Combining the Classification Results of Independent Classifiers Based on the Dempster/Shafer Theory of Evidence,10.1016/b978-0-444-87137-4.50032-1,1988-01-01,1988,TOAfirst,1988,1994.0,1994.0,6.0,172.0,523.0,0.9932,0.0068
-W1977014254,SOME PROPERTIES OF MODIFIED DEMPSTER-SHAFER OPERATORS IN RULE BASED INFERENCE SYSTEMS,10.1080/03081078808935024,1988-11-01,1988,TOAfirst,1988,1994.0,1994.0,6.0,172.0,,0.9817,0.0182999999999999
-W2102329652,A statistical viewpoint on the theory of evidence,10.1109/34.3885,1988-03-01,1988,TOAfirst,1988,1994.0,1994.0,6.0,172.0,,0.9873,0.0127
-W1989720226,Study of combination of belief intervals in lattice-structured networks,10.1016/s0020-7373(89)80010-0,1989-02-01,1989,TOAfirst,1989,1994.0,1994.0,5.0,172.0,,0.9248,0.0752
-W2065218386,Filtering information from human experts,10.1109/21.24527,1989-01-01,1989,TOAfirst,1989,1994.0,1994.0,5.0,172.0,,0.9301,0.0698999999999999
-W2085136410,Belief combination and propagation in a lattice-structured interference network,10.1109/21.47808,1990-01-01,1990,TOAfirst,1990,1994.0,1994.0,4.0,172.0,,0.9655,0.0344999999999999
-W2079221725,&lt;title&gt;Exponential growth rate of Dempster-Shafer belief functions&lt;/title&gt;,10.1117/12.56868,1992-03-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,172.0,,0.9718,0.0282
-W1002096348,Application of evidence theory to k-NN pattern classification,10.1016/b978-0-444-81892-8.50007-9,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,172.0,523.0,0.9751,0.0249
-W2048890562,Combining the results of several neural network classifiers,10.1016/0893-6080(94)90099-x,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,172.0,523.0,0.9894,0.0106
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1987629268,On the logical and physical combination of evidence in intelligent machines,10.1002/int.4550010205,1986-01-01,1986,TOAfirst,1986,1991.0,1991.0,5.0,210.0,
+W1598886335,Combining the Classification Results of Independent Classifiers Based on the Dempster/Shafer Theory of Evidence,10.1016/b978-0-444-87137-4.50032-1,1988-01-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,210.0,210.0
+W1977014254,SOME PROPERTIES OF MODIFIED DEMPSTER-SHAFER OPERATORS IN RULE BASED INFERENCE SYSTEMS,10.1080/03081078808935024,1988-11-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,210.0,210.0
+W2102329652,A statistical viewpoint on the theory of evidence,10.1109/34.3885,1988-03-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,210.0,210.0
+W2085136410,Belief combination and propagation in a lattice-structured interference network,10.1109/21.47808,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,210.0,210.0
+W2131068968,&lt;title&gt;Comparison of techniques for disparate sensor fusion&lt;/title&gt;,10.1117/12.25299,1991-04-01,1991,Tfirst,1991,1991.0,1991.0,0.0,210.0,1538.0

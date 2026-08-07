@@ -1,7 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1982646715,Boundary Effects in Neural Networks,10.1137/0139012,1980-08-01,1980,TOAfirst,1980,1994.0,1994.0,14.0,479.0,1490.0,0.9844,0.0155999999999999
-W1989165517,Accelerating neural net dynamics by boundary layer methods,10.1016/0893-9659(93)90041-k,1993-05-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,479.0,1490.0,0.9998,0.0001999999999999
-W2024271979,Hamiltonian dynamics of neural networks,10.1016/s0893-6080(05)80058-9,1993-01-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,479.0,1490.0,0.9997,0.0002999999999999
-W2089815508,Class of Hamiltonian neural networks,10.1103/physreve.47.1392,1993-02-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,479.0,1490.0,0.9998,0.0001999999999999
-W2788385567,HAMILTONIAN DYNAMICS OF NEURAL NETWORKS,10.1016/b978-0-444-89958-3.50009-7,1993-01-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,479.0,1490.0,0.9998,0.0001999999999999
-W2126144703,An application of gradient-like dynamics to neural networks,10.1109/southc.1994.498081,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,479.0,1490.0,0.9998,0.0001999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1982646715,Boundary Effects in Neural Networks,10.1137/0139012,1980-08-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,94.0,
+W2068106988,Roles for models in understanding neural networks,10.1017/s0140525x00006737,1980-12-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,94.0,1581.0
+W2125513321,Epistemology and heuristics in neural network research,10.1017/s0140525x00006798,1980-12-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,94.0,
+W4252258549,Analysis of Neural Networks,10.1007/978-3-642-45517-9,1980-01-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,94.0,313.0
+W2126938252,"AN DER HEIDEN, U.: Analysis of Neural Networks. Lecture Notes in Biomathematics, Vol. 35. Springer‐Verlag, Berlin‐Heidelberg‐New York 1980. X, 159 S., 23 Abb., DM 23.50.",10.1002/bimj.4710230513,1981-01-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,94.0,
+W2211679741,Characteristics of Neural Network with Uniform Structure,10.1007/978-3-642-46466-9_13,1982-01-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,94.0,
+W3117256664,Efficiency of computation in neural networks,10.1364/oam.1985.wk3,1985-01-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,94.0,360.0
+W1590612169,Neutral networks for computing?,10.1063/1.36256,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,
+W1982325157,Neural network models of learning and adaptation,10.1016/0167-2789(86)90242-3,1986-10-01,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,
+W2088213933,The neural network as a prototype in the design of nonconventional computer architecture for artificial intelligence applications (abstract),10.1145/324634.325342,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,
+W2106203333,Neural Processing Systems,10.1117/12.964023,1986-02-13,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,1581.0
+W2167257108,Neural networks for computation: number representations and programming complexity,10.1364/ao.25.003033,1986-09-15,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,
+W2491459057,Neural network refinements and extensions,10.1063/1.36267,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,1273.0
+W2594094503,Parallel analog neural networks for tree searching,10.1063/1.36245,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,94.0,

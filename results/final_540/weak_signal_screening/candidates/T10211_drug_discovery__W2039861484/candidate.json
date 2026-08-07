@@ -3,14 +3,14 @@
   "candidate_id": "T10211_drug_discovery__W2039861484",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 26
+      "Tlate": 24
     },
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 37,
-    "articles_integrated_after_creation": 26,
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 33,
+    "articles_integrated_after_creation": 24,
     "creation_taxonomy_counts": {
-      "TOAfirst": 11,
-      "Tfirst": 1
+      "TOAfirst": 8,
+      "Tfirst": 3
     }
   },
   "date": "1998-03-01",
@@ -18,27 +18,27 @@
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
   "max_toafirst_votes": 8,
-  "max_toalate_votes": 1,
-  "n_supporting_settings": 2,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 6,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 525,
+    "config_id": 529,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs10",
+    "setting_id": "d10_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
   },
   "reference_temporal_information": {
     "TA": 1998,
-    "TI": 2007.0,
-    "TT": 2007.0,
-    "final_global_topic_id": 434.0,
-    "global_topic_id_at_TI": 434.0,
-    "integration_delay_years": 9.0,
+    "TI": 2006.0,
+    "TT": 2006.0,
+    "final_global_topic_id": 778.0,
+    "global_topic_id_at_TI": 413.0,
+    "integration_delay_years": 8.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Factors determining the therapeutic window for stroke",

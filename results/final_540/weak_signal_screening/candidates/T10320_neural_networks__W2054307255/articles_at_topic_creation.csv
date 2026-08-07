@@ -1,6 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2054307255,CORDIC Algorithms: Theory And Extensions,10.1117/12.962272,1989-11-14,1989,TOAfirst,1989,2002.0,2002.0,13.0,1032.0,2277.0,0.9558,0.0442
-W2010791828,&lt;title&gt;CORDIC algorithms in four dimensions&lt;/title&gt;,10.1117/12.23491,1990-11-01,1990,TOAfirst,1990,2002.0,2002.0,12.0,1032.0,2277.0,0.9282,0.0717999999999999
-W2039772678,&lt;title&gt;CORDIC processor architectures&lt;/title&gt;,10.1117/12.49829,1991-12-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,1032.0,2277.0,0.9444,0.0555999999999999
-W4240837482,An asynchronous matrix-vector multiplier for discrete cosine transform,10.1109/lpe.2000.155295,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,1032.0,,0.9044,0.0956
-W4249674301,An asynchronous matrix-vector multiplier for discrete cosine transform,10.1109/lpe.2000.876799,2002-11-08,2002,Tfirst,2002,2002.0,2002.0,0.0,1032.0,2277.0,0.9044,0.0956
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2054307255,CORDIC Algorithms: Theory And Extensions,10.1117/12.962272,1989-11-14,1989,TOAfirst,1989,2013.0,2013.0,24.0,2628.0,2628.0
+W2010791828,&lt;title&gt;CORDIC algorithms in four dimensions&lt;/title&gt;,10.1117/12.23491,1990-11-01,1990,TOAfirst,1990,2013.0,2013.0,23.0,2628.0,2628.0
+W2039772678,&lt;title&gt;CORDIC processor architectures&lt;/title&gt;,10.1117/12.49829,1991-12-01,1991,TOAfirst,1991,2013.0,2013.0,22.0,2628.0,2628.0
+W2126329582,A hardware architecture proposal for the Enhanced Karnik-Mendel algorithm based on sequential arithmetic operators,10.1109/fuzzy.2010.5584370,2010-07-01,2010,TOAfirst,2010,2013.0,2013.0,3.0,2628.0,2628.0
+W1970930666,Improved Scaling-Free CORDIC algorithm,10.1109/ewdts.2013.6673174,2013-09-01,2013,Tfirst,2013,2013.0,2013.0,0.0,2628.0,2628.0
+W2005759487,A Novel Data-Oriented Methodology for Designing Complex SOC System with Bluespec SystemVerilog,10.4028/www.scientific.net/amm.284-287.2428,2013-01-25,2013,Tfirst,2013,2013.0,2013.0,0.0,2628.0,

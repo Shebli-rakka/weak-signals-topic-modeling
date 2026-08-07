@@ -3,42 +3,42 @@
   "candidate_id": "T11273_gnn__W2133299088",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 9
+      "Tlate": 8
     },
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 19,
-    "articles_integrated_after_creation": 9,
+    "articles_at_topic_creation": 4,
+    "articles_in_same_final_topic": 12,
+    "articles_integrated_after_creation": 8,
     "creation_taxonomy_counts": {
-      "TOAfirst": 9,
-      "Tfirst": 3
+      "TOAfirst": 2,
+      "Tfirst": 2
     }
   },
   "date": "2006-12-01",
   "doi": "10.1109/icdm.2006.70",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 5,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 4,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 285,
-    "hdbscan_min_cluster_size": 10,
-    "hdbscan_min_samples": 10,
-    "model_slug": "bge_m3",
+    "config_id": 352,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs10",
+    "setting_id": "d20_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T11273_gnn/bge_m3/d5_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 2006,
-    "TI": 2015.0,
-    "TT": 2015.0,
-    "final_global_topic_id": 54.0,
-    "global_topic_id_at_TI": 54.0,
-    "integration_delay_years": 9.0,
+    "TI": 2014.0,
+    "TT": 2014.0,
+    "final_global_topic_id": 106.0,
+    "global_topic_id_at_TI": 101.0,
+    "integration_delay_years": 8.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Fast Random Walk with Restart and Its Applications",

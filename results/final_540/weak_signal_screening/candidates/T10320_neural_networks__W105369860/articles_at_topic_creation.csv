@@ -1,13 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W105369860,An Intrusion Detection Architecture for System Security,10.1007/978-3-642-78565-8_27,1993-01-01,1993,TOAfirst,1993,2003.0,2003.0,10.0,1246.0,2246.0,0.997,0.003
-W2059629543,Design of a neural network for recognition and classification of computer viruses,10.1016/0167-4048(95)00008-v,1995-01-01,1995,TOAfirst,1995,2003.0,2003.0,8.0,1246.0,2246.0,0.9568,0.0432
-W1547440511,The Application of Fuzzy ARTMAP in the Detection of Computer Network Attacks,10.1007/3-540-44668-0_32,2001-01-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,1246.0,2246.0,0.9956,0.0043999999999999
-W1549217920,Alarm correlation and network fault resolution using the Kohonen self-organising map,10.1109/glocom.1997.644365,2002-11-22,2002,TOAfirst,2002,2003.0,2003.0,1.0,1246.0,2297.0,0.994,0.006
-W2122015597,An integrated approach to cellular mobile communication planning using traffic data prestructured by a self-organizing feature map,10.1109/icnn.1993.298662,2002-12-30,2002,TOAfirst,2002,2003.0,2003.0,1.0,1246.0,2297.0,0.9726,0.0273999999999999
-W1908122868,Detecting Anomalous Network Traffic with Self-organizing Maps,10.1007/978-3-540-45248-5_3,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.989,0.011
-W1959547409,An application of a recurrent network to an intrusion detection system,10.1109/ijcnn.1992.226942,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.999,0.001
-W2087865662,Independent component analysis (ICA) and self-organizing map (SOM) approach to multidetection system for network intruders,10.1117/12.502262,2003-04-04,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.9626,0.0373999999999999
-W2120617515,Intrusion detection using neural networks and support vector machines,10.1109/ijcnn.2002.1007774,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.9832,0.0168
-W2131970275,A neural network component for an intrusion detection system,10.1109/risp.1992.213257,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.9908,0.0091999999999999
-W2162466345,Feature Selection for Intrusion Detection with Neural Networks and Support Vector Machines,10.3141/1822-05,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.9838,0.0161999999999999
-W2535507836,Investigation of neural network classification of computer network attacks,10.1109/itre.2003.1270688,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1246.0,2246.0,0.9903,0.0097
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W105369860,An Intrusion Detection Architecture for System Security,10.1007/978-3-642-78565-8_27,1993-01-01,1993,TOAfirst,1993,2003.0,2003.0,10.0,1340.0,1340.0
+W2059629543,Design of a neural network for recognition and classification of computer viruses,10.1016/0167-4048(95)00008-v,1995-01-01,1995,TOAfirst,1995,2003.0,2003.0,8.0,1340.0,1340.0
+W1547440511,The Application of Fuzzy ARTMAP in the Detection of Computer Network Attacks,10.1007/3-540-44668-0_32,2001-01-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,1340.0,1340.0
+W1908122868,Detecting Anomalous Network Traffic with Self-organizing Maps,10.1007/978-3-540-45248-5_3,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0
+W1959547409,An application of a recurrent network to an intrusion detection system,10.1109/ijcnn.1992.226942,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0
+W2087865662,Independent component analysis (ICA) and self-organizing map (SOM) approach to multidetection system for network intruders,10.1117/12.502262,2003-04-04,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0
+W2120617515,Intrusion detection using neural networks and support vector machines,10.1109/ijcnn.2002.1007774,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0
+W2131970275,A neural network component for an intrusion detection system,10.1109/risp.1992.213257,2003-01-02,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0
+W2162466345,Feature Selection for Intrusion Detection with Neural Networks and Support Vector Machines,10.3141/1822-05,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0
+W2535507836,Investigation of neural network classification of computer network attacks,10.1109/itre.2003.1270688,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1340.0,1340.0

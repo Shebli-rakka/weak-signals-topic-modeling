@@ -1,89 +1,18 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2140293287,"Chemical compound navigator: A web‐based chem‐BLAST, chemical taxonomy‐based search engine for browsing compounds",10.1002/prot.20914,2006-02-28,2006,TODlate,2006,1987.0,2010.0,4.0,53.0,587.0,0.9996,0.0003999999999999
-W71211195,An Upper-Level Ontology for Chemistry,10.3233/978-1-58603-923-3-195,2008-07-02,2008,TODlate,2008,2008.0,2012.0,4.0,338.0,587.0,0.941,0.059
-W67026321,Chapter 2 Chemoinformatics—Applications in Food Chemistry,10.1016/s1043-4526(09)58002-3,2009-01-01,2009,TODlate,2009,2008.0,2012.0,3.0,338.0,587.0,0.9999,9.9999999999989e-05
-W110386102,What are chemical structures and their relations,10.3233/978-1-60750-535-8-257,2010-07-29,2010,TODlate,2010,2008.0,2012.0,2.0,338.0,587.0,0.9945,0.0054999999999999
-W2080709008,Building Chemical Ontology for Semantic Web Using Substructures Created by Chem-BLAST,10.4018/jswis.2010070102,2010-07-01,2010,TODlate,2010,2008.0,2012.0,2.0,338.0,587.0,0.9934,0.0066
-W72872960,"Ontological dependence, dispositions and institutional reality in chemistry",10.3233/978-1-60750-535-8-271,2010-07-29,2010,TODlate,2010,2008.0,2012.0,2.0,338.0,587.0,0.994,0.006
-W2001869885,Self-organizing ontology of biochemically relevant small molecules,10.1186/1471-2105-13-3,2012-01-06,2012,Tlate,2012,2008.0,2012.0,0.0,338.0,587.0,0.9998,0.0001999999999999
-W2098328980,Structured chemical class definitions and automated matching for chemical ontology evolution,10.1186/1758-2946-4-s1-p5,2012-05-01,2012,Tlate,2012,2008.0,2012.0,0.0,338.0,587.0,0.9989,0.0010999999999999
-W2140611297,The ChEBI reference database and ontology for biologically relevant chemistry: enhancements for 2013,10.1093/nar/gks1146,2012-11-23,2012,Tlate,2012,2008.0,2012.0,0.0,338.0,587.0,0.9891,0.0109
-W2157058953,Automated compound classification using a chemical ontology,10.1186/1758-2946-4-40,2012-12-01,2012,Tlate,2012,2008.0,2012.0,0.0,338.0,587.0,0.9979,0.0020999999999999
-W2396528262,Chapter 7. Cheminformatics in Diverse Dimensions,10.1039/9781849733403-00164,2012-01-01,2012,Tlate,2012,2008.0,2012.0,0.0,338.0,587.0,0.998,0.002
-W2143916531,A rule-based ontological framework for the classification of molecules,10.1186/2041-1480-5-17,2014-01-01,2014,Tlate,2014,2013.0,2014.0,0.0,587.0,587.0,0.9593,0.0406999999999999
-W2127358324,"SCRIPDB: a portal for easy access to syntheses, chemicals and reactions in patents",10.1093/nar/gkr919,2011-11-08,2011,TOAlate,2011,2013.0,2015.0,4.0,587.0,587.0,0.9995,0.0004999999999999
-W1990442426,BiNChE: A web tool and library for chemical enrichment analysis based on the ChEBI ontology,10.1186/s12859-015-0486-3,2015-02-21,2015,Tlate,2015,2013.0,2015.0,0.0,587.0,587.0,0.9989,0.0010999999999999
-W2002649373,Scaling Predictive Modeling in Drug Development with Cloud Computing,10.1021/ci500580y,2015-01-08,2015,Tlate,2015,2013.0,2015.0,0.0,587.0,587.0,0.9941,0.0059
-W2146680390,Computational Chemistry in the Pharmaceutical Industry: From Childhood to Adolescence,10.1002/cmdc.201500346,2015-09-11,2015,Tlate,2015,2013.0,2015.0,0.0,587.0,587.0,0.9995,0.0004999999999999
-W2114940395,Structure-based classification and ontology in chemistry,10.1186/1758-2946-4-8,2012-04-05,2012,TODlate,2012,2010.0,2016.0,4.0,449.0,587.0,0.9984,0.0016
-W2175596968,Storing the Wisdom: Chemical Concepts and Chemoinformatics,10.3390/informatics2040050,2015-11-20,2015,TODlate,2015,2010.0,2016.0,1.0,449.0,587.0,0.9937,0.0062999999999999
-W2344622021,Computational Methods Applied to Rational Drug Design,10.2174/1874104501610010007,2016-04-26,2016,Tlate,2016,2010.0,2016.0,0.0,449.0,587.0,1.0,0.0
-W2510965617,3D-Lab: a collaborative web-based platform for molecular modeling,10.4155/fmc-2016-0081,2016-08-31,2016,Tlate,2016,2010.0,2016.0,0.0,449.0,587.0,0.9997,0.0002999999999999
-W2977872134,Application of Information Science and Technology in Chemical Research,10.5958/2454-9533.2016.00011.9,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,449.0,587.0,0.9865,0.0134999999999999
-W4244776212,Chemistry Ontologies,10.1021/bk-2014-1164.ch013,2014-01-01,2014,TODlate,2014,2009.0,2017.0,3.0,406.0,587.0,0.9708,0.0292
-W2900871501,"Inference of Functions, Roles, and Applications of Chemicals Using Linked Open Data and Ontologies",10.1007/978-3-030-04284-4_26,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,785.0,587.0,0.9716,0.0283999999999999
-W2004440598,Molecules from scratch without the fiendish physics,10.1016/s0262-4079(12)60339-x,2012-02-01,2012,TOAlate,2012,2013.0,2019.0,7.0,582.0,587.0,0.9569,0.0431
-W2766332144,A novel method for multifactorial bio-chemical experiments design based on combinational design theory,10.1371/journal.pone.0186853,2017-11-02,2017,TODlate,2017,2013.0,2019.0,2.0,582.0,587.0,0.9847,0.0152999999999999
-W2948937702,Is it time for artificial intelligence to predict the function of natural products based on 2D-structure,10.1039/c9md00128j,2019-01-01,2019,Tlate,2019,2013.0,2019.0,0.0,582.0,587.0,0.9998,0.0001999999999999
-W2969040235,Introduction to Synthesis 4.0: towards an internet of chemistry,10.1039/c9re90048a,2019-01-01,2019,Tlate,2019,2013.0,2019.0,0.0,582.0,587.0,0.921,0.0789999999999999
-W2982490577,Review of Artificial Intelligence Driven Chemistry,10.22214/ijraset.2019.10011,2019-10-31,2019,Tlate,2019,1996.0,2019.0,0.0,131.0,587.0,0.9489,0.0511
-W2992452905,Chemoinformatics Representation of Chemical Structures – A Milestone for Successful Big Data Modelling in Predictive Toxicology,10.1039/9781782623656-00069,2019-12-10,2019,Tlate,2019,2013.0,2019.0,0.0,582.0,587.0,0.9999,9.9999999999989e-05
-W2965762419,"IA-Lab: A MATLAB framework for efficient microscopy image analysis development, applied to quantifying intracellular transport of internalized peptide-drug conjugate",10.1371/journal.pone.0220627,2019-08-01,2019,TODlate,2019,2013.0,2020.0,1.0,574.0,587.0,0.9927,0.0072999999999999
-W2969507301,Synthetic organic chemistry driven by artificial intelligence,10.1038/s41570-019-0124-0,2019-08-21,2019,TODlate,2019,1998.0,2020.0,1.0,173.0,587.0,0.9988,0.0011999999999999
-W3023665560,Towards the quantum-enabled technologies for development of drugs or delivery systems,10.1016/j.jconrel.2020.04.050,2020-08-01,2020,Tlate,2020,2013.0,2020.0,0.0,574.0,587.0,0.9921,0.0079
-W3109263219,Engines of discovery: Computers in advanced synthesis planning and identification of drug candidates,10.51167/acm00010,2020-11-25,2020,Tlate,2020,1998.0,2020.0,0.0,173.0,587.0,0.9955,0.0044999999999999
-W3167544990,Quantum computing's potential for drug discovery: Early stage industry dynamics,10.1016/j.drudis.2021.06.003,2021-07-01,2021,Tlate,2021,2013.0,2021.0,0.0,578.0,587.0,0.9826,0.0173999999999999
-W4206697413,Chemicals Informatics: Explore Structural Factors and Potential Chemicals based on Public Literatures,10.1109/bigdata52589.2021.9671449,2021-12-15,2021,Tlate,2021,2013.0,2021.0,0.0,578.0,587.0,0.9998,0.0001999999999999
-W2001351700,An introduction to quantum chemical methods applied to drug design,10.2741/e311,2011-01-01,2011,TOAlate,2011,2013.0,2022.0,11.0,587.0,587.0,0.9975,0.0024999999999999
-W4236372507,Building Chemical Ontology for Semantic Web Using Substructures Created by Chem-BLAST,10.4018/978-1-4666-0185-7.ch001,2012-02-22,2012,TOAlate,2012,2013.0,2022.0,10.0,587.0,587.0,0.9933,0.0067
-W3182207208,Artificial Intelligence in Chemistry: Current Trends and Future Directions,10.1021/acs.jcim.1c00619,2021-07-15,2021,TODlate,2021,2013.0,2022.0,1.0,587.0,587.0,0.9992,0.0008
-W3216008944,"Impact of Artificial Intelligence on Compound Discovery, Design, and Synthesis",10.1021/acsomega.1c05512,2021-11-29,2021,TODlate,2021,2013.0,2022.0,1.0,587.0,587.0,0.9995,0.0004999999999999
-W4206506874,Application of Artificial Intelligence in Chemistry,10.18510/gctl.2021.722,2021-12-23,2021,TODlate,2021,2013.0,2022.0,1.0,587.0,587.0,0.9975,0.0024999999999999
-W3207013461,Role of artificial intelligence in chemistry,10.1016/j.matpr.2021.09.428,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9994,0.0006
-W3217186197,Biology and medicine in the landscape of quantum advantages,10.1098/rsif.2022.0541,2022-11-01,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9688,0.0312
-W4221137974,How to embrace the age of intelligence&amp;mdash;&amp;mdash;taking chemistry as an example,10.1360/ssc-2022-0028,2022-06-22,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9885,0.0114999999999999
-W4285066203,Fundamentals of molecular modeling in drug design,10.1016/b978-0-323-90608-1.00001-0,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9999,9.9999999999989e-05
-W4295012120,Artificial intelligence and E-learning,10.1016/bs.aiq.2022.03.002,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9261,0.0738999999999999
-W4308683072,Perspective on the Current State-of-the-Art of Quantum Computing for Drug Discovery Applications,10.1021/acs.jctc.2c00574,2022-11-10,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9169,0.0830999999999999
-W4310959993,Insights from incorporating quantum computing into drug design workflows,10.1093/bioinformatics/btac789,2022-12-07,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9939,0.0060999999999999
-W4361750449,Quantum Machine Learning in Drug Discovery: Current State and Challenges,10.1145/3575879.3576024,2022-11-25,2022,Tlate,2022,2013.0,2022.0,0.0,587.0,587.0,0.9997,0.0002999999999999
-W2151449987,"Chemical ontologies: what are they, what are they for and what are the challenges",10.1186/1758-2946-3-s1-o4,2011-04-19,2011,TOAlate,2011,2013.0,2023.0,12.0,587.0,587.0,0.9963,0.0037
-W2020303213,Visualization of Activity Landscapes and Chemogenomics Data,10.1002/minf.201300044,2013-08-16,2013,TODlate,2013,2013.0,2023.0,10.0,587.0,587.0,0.9992,0.0008
-W2295556250,Encoding of Fundamental Chemical Entities of Organic Reactivity Interest using chemical ontology and XML,10.1016/j.jmgm.2015.06.001,2015-09-01,2015,TODlate,2015,2013.0,2023.0,8.0,587.0,587.0,0.9843,0.0157
-W2548357532,"ClassyFire: automated chemical classification with a comprehensive, computable taxonomy",10.1186/s13321-016-0174-y,2016-11-04,2016,TODlate,2016,2013.0,2023.0,7.0,587.0,587.0,0.9982,0.0018
-W2802368809,Data Mining and Machine Learning Models for Predicting Drug Likeness and Their Disease or Organ Category,10.3389/fchem.2018.00162,2018-05-09,2018,TODlate,2018,2013.0,2023.0,5.0,587.0,587.0,0.9999,9.9999999999989e-05
-W2917626761,DataWarrior: an evaluation of the open-source drug discovery tool,10.1080/17460441.2019.1581170,2019-02-26,2019,TODlate,2019,2013.0,2023.0,4.0,587.0,587.0,0.9997,0.0002999999999999
-W3043155232,A Prediction of Future States: AI-powered Chemical Innovation for Defense Applications,10.1039/9781839160233-00136,2020-07-21,2020,TODlate,2020,2013.0,2023.0,3.0,587.0,587.0,0.9969,0.0030999999999999
-W3044571665,Ontology based conceptual models for predicting fundamental organic reactivity,10.1016/j.jmgm.2020.107691,2020-11-01,2020,TODlate,2020,2013.0,2023.0,3.0,587.0,587.0,0.965,0.035
-W3090240032,"Can easy chemistry produce complex, diverse, and novel molecules?",10.1016/j.drudis.2020.09.027,2020-12-01,2020,TODlate,2020,2013.0,2023.0,3.0,587.0,587.0,0.9917,0.0082999999999999
-W3112377668,Applications of Computational Intelligence Techniques in Chemical and Biochemical Analysis,10.1039/9781788015882-00155,2020-12-10,2020,TODlate,2020,2013.0,2023.0,3.0,587.0,587.0,0.9971,0.0029
-W3097758405,Artificial intelligence and automation in computer aided synthesis planning,10.1039/d0re00340a,2021-01-01,2021,TODlate,2021,2013.0,2023.0,2.0,587.0,587.0,0.941,0.059
-W3171254339,Shattering cancer with quantum machine learning: A preview,10.1016/j.patter.2021.100281,2021-06-01,2021,TODlate,2021,2013.0,2023.0,2.0,587.0,587.0,0.9543,0.0456999999999999
-W4206778446,Chemicals Informatics: Discover Structural Factors and Optimize Combinations of Compounds for Water Repellent Composite based on Public Literatures,10.1109/icoco53166.2021.9673504,2021-11-17,2021,TODlate,2021,2013.0,2023.0,2.0,587.0,587.0,0.9997,0.0002999999999999
-W4284879541,The Prospects of Monte Carlo Antibody Loop Modelling on a Fault-Tolerant Quantum Computer,10.3389/fddsv.2022.908870,2022-07-08,2022,TODlate,2022,2013.0,2023.0,1.0,587.0,587.0,0.9885,0.0114999999999999
-W4285130831,Chemicals Informatics: Search Structural Factors and Optimal Composites,10.1007/978-981-19-0898-9_47,2022-01-01,2022,TODlate,2022,2013.0,2023.0,1.0,587.0,587.0,0.9998,0.0001999999999999
-W4309550149,Automated and intelligent chemical synthesis,10.1360/ssc-2022-0192,2022-12-21,2022,TODlate,2022,2013.0,2023.0,1.0,587.0,587.0,0.9827,0.0172999999999999
-W4317435331,"A Review on Artificial Intelligence Enabled Design, Synthesis, and Process Optimization of Chemical Products for Industry 4.0",10.3390/pr11020330,2023-01-19,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9941,0.0059
-W4321787867,The Artificial Intelligence Explanatory Trade-Off on the Logic of Discovery in Chemistry,10.3390/philosophies8020017,2023-02-23,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9997,0.0002999999999999
-W4360995315,Recent Advances in Quantum Computing for Drug Discovery and Development,10.1109/mnano.2023.3249499,2023-04-01,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9964,0.0036
-W4367180753,Insight into Quantum Computing and Deep Learning Approach for Drug Design,10.2174/1570180820666230427151812,2023-04-27,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9918,0.0081999999999999
-W4377091041,Interpretable ontology extension in chemistry,10.3233/sw-233183,2023-05-18,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9899,0.0100999999999999
-W4386703696,The Future of Drug Development with Quantum Computing,10.1007/978-1-0716-3449-3_7,2023-09-14,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9961,0.0039
-W4387494441,Artificial Intelligence and its Applications in Nanochemistry,10.46647/ijetms.2023.v07i05.046,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9173,0.0827
-W4387965319,Integrated Molecular Modeling and Machine Learning for Drug Design,10.1021/acs.jctc.3c00814,2023-10-26,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9999,9.9999999999989e-05
-W4389568605,Quantum computing in drug discovery,10.59400/issc.v1i1.294,2023-12-11,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9851,0.0149
-W4390057267,Quantum computing in drug discovery,10.59400/issc.v3i1.294,2023-12-11,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9851,0.0149
-W4390430004,Quantum Machine Learning for Biomedical Data Analysis,10.4018/979-8-3693-1479-1.ch011,2023-12-29,2023,Tlate,2023,2013.0,2023.0,0.0,587.0,587.0,0.9375,0.0625
-W2001816314,Recommendations for evaluation of computational methods,10.1007/s10822-008-9196-5,2008-03-01,2008,TOAlate,2008,2013.0,2024.0,16.0,587.0,587.0,0.9999,9.9999999999989e-05
-W2062318287,Accurate calculations in drug discovery research: the biological roles of magnesium and calcium ions,10.1080/00268970802649617,2009-04-20,2009,TOAlate,2009,2013.0,2024.0,15.0,587.0,587.0,0.997,0.003
-W2613296058,IUPAC Facilitating Chemistry Data Exchange in the Digital Era,10.1515/ci-2017-0205,2017-04-25,2017,TODlate,2017,2013.0,2024.0,7.0,587.0,587.0,0.9867,0.0132999999999999
-W2806530778,AI Meets Chemistry,10.31226/osf.io/va5zr,2020-07-16,2020,TODlate,2020,2013.0,2024.0,4.0,587.0,587.0,0.9829,0.0171
-W3045352698,Applications of Quantum Chemistry in Pharmaceutical Process Development: Current State and Opportunities,10.1021/acs.oprd.0c00222,2020-07-23,2020,TODlate,2020,2013.0,2024.0,4.0,587.0,587.0,0.9989,0.0010999999999999
-W4386747774,Advances in Drug Discovery and Design Using Computer-Aided Molecular Modeling,10.2174/1573409920666230914123005,2024-10-01,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9986,0.0013999999999999
-W4391033617,Machine Learning Advancements in Organic Synthesis: A Focused Exploration of Artificial Intelligence Applications in Chemistry,10.1016/j.aichem.2024.100049,2024-06-01,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9914,0.0086
-W4391377848,Artificial Intelligence (AI) Applications in Chemistry,10.1007/978-3-031-47508-5_42,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9981,0.0019
-W4392205599,AI in computational chemistry through the lens of a decade-long journey,10.1039/d4cc00010b,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9975,0.0024999999999999
-W4393953975,The Role of Computational Chemistry in Exploring the Structure and Properties of Chloroquine Derivatives,10.53555/ejac.v19i1.1030,2024-01-02,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9988,0.0011999999999999
-W4394948776,Promises and Perils of Big Data: Philosophical Constraints on Chemical Ontologies,10.1021/jacs.3c11399,2024-04-19,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9984,0.0016
-W4400965811,A hybrid quantum computing pipeline for real world drug discovery,10.1038/s41598-024-67897-8,2024-07-23,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9869,0.0131
-W4401043975,Top 20 influential AI-based technologies in chemistry,10.1016/j.aichem.2024.100075,2024-12-01,2024,Tlate,2024,2013.0,2024.0,0.0,587.0,587.0,0.9482,0.0517999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W4386784163,Applications of Artificial Intelligence in Chemistry,10.1093/hesc/9780198557364.001.0001,1993-12-09,1993,TOAfirst,1993,2001.0,2001.0,8.0,526.0,526.0
+W2145600675,Artificial Chemistries—A Review,10.1162/106454601753238636,2001-07-01,2001,Tfirst,2001,2001.0,2001.0,0.0,526.0,526.0
+W2081094953,ARTIFICIAL INTELLIGENCE METHODS USED IN THE INVESTIGATION OF POLYMERS PROPERTIES,10.1142/9789812704658_0122,2003-08-01,2003,Tlate,2003,2001.0,2003.0,0.0,526.0,526.0
+W4254004795,Using Artificial Intelligence in Chemistry and Biology,10.1201/9780849384141,2008-05-05,2008,Tlate,2008,2001.0,2008.0,0.0,526.0,526.0
+W1677967799,Artificial Intelligence Methods: Challenge in Computer Based Polymer Design,10.1063/1.3225277,2009-01-01,2009,Tlate,2009,2001.0,2009.0,0.0,526.0,526.0
+W155304342,Emerging Chemistry-based CI Algorithms,10.1007/978-3-319-03404-1_26,2013-12-14,2013,Tlate,2013,2001.0,2013.0,0.0,526.0,526.0
+W2982490577,Review of Artificial Intelligence Driven Chemistry,10.22214/ijraset.2019.10011,2019-10-31,2019,Tlate,2019,2001.0,2019.0,0.0,526.0,526.0
+W3095464483,Chapter 2. The History of Artificial Intelligence and Chemistry,10.1039/9781788016841-00007,2020-01-01,2020,Tlate,2020,2001.0,2020.0,0.0,526.0,526.0
+W3112377668,Applications of Computational Intelligence Techniques in Chemical and Biochemical Analysis,10.1039/9781788015882-00155,2020-12-10,2020,Tlate,2020,2001.0,2020.0,0.0,526.0,526.0
+W3116014881,Artificial Intelligence for Contemporary Chemistry Research,10.6023/a20070306,2020-01-01,2020,Tlate,2020,2001.0,2020.0,0.0,526.0,526.0
+W3182207208,Artificial Intelligence in Chemistry: Current Trends and Future Directions,10.1021/acs.jcim.1c00619,2021-07-15,2021,Tlate,2021,2001.0,2021.0,0.0,526.0,526.0
+W4206506874,Application of Artificial Intelligence in Chemistry,10.18510/gctl.2021.722,2021-12-23,2021,Tlate,2021,2001.0,2021.0,0.0,526.0,526.0
+W4211183961,Applications of Artificial Intelligence Based Techniques on the Analysis of Chemical Data: a Review,10.1109/icmeas52683.2021.9692304,2021-07-15,2021,Tlate,2021,2001.0,2021.0,0.0,526.0,526.0
+W4221137974,How to embrace the age of intelligence&amp;mdash;&amp;mdash;taking chemistry as an example,10.1360/ssc-2022-0028,2022-06-22,2022,Tlate,2022,2001.0,2022.0,0.0,526.0,526.0
+W4376573478,Current trends in chromatographic prediction using artificial intelligence and machine learning,10.1039/d3ay00362k,2023-01-01,2023,Tlate,2023,2001.0,2023.0,0.0,526.0,526.0
+W4391377848,Artificial Intelligence (AI) Applications in Chemistry,10.1007/978-3-031-47508-5_42,2024-01-01,2024,Tlate,2024,2001.0,2024.0,0.0,526.0,526.0
+W4399011589,Emerging Trends in the Application of Artificial Intelligence and Machine Learning for Analytical Chemistry: Enhancing Precision and Automation,10.55041/isjem01725,2024-05-25,2024,Tlate,2024,2001.0,2024.0,0.0,526.0,526.0

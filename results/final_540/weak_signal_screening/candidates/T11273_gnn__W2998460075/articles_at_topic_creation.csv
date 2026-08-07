@@ -1,10 +1,10 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2998460075,Record and Reward Federated Learning Contributions with Blockchain,10.1109/cyberc.2019.00018,2019-10-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,168.0,168.0,0.9817,0.0182999999999999
-W2999351157,Secure multiparty computation for privacy-preserving drug discovery,10.1093/bioinformatics/btaa038,2020-01-17,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,,0.9214,0.0786
-W3033515580,Robust Coreset Construction for Distributed Machine Learning,10.1109/jsac.2020.3000373,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0,0.9962,0.0038
-W3099702862,Robust P2P Personalized Learning,10.1109/srds51746.2020.00037,2020-09-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0,0.9928,0.0071999999999999
-W3101796838,Robust communication strategy for federated learning by incorporating self-attention,10.1117/12.2581491,2020-11-10,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0,0.9042,0.0958
-W3102364343,Federated Learning in Big Data Application and Sharing,10.3233/faia200721,2020-11-09,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0,0.9799,0.0201
-W3108959943,Large-Scale Kernel Method for Vertical Federated Learning,10.1007/978-3-030-63076-8_5,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0,0.9914,0.0086
-W3113037061,FL-QSAR: a federated learning-based QSAR prototype for collaborative drug discovery,10.1093/bioinformatics/btaa1006,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,,0.919,0.0809999999999999
-W3124360785,ClusterGrad: Adaptive Gradient Compression by Clustering in Federated Learning,10.1109/globecom42002.2020.9322527,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0,0.9621,0.0379
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2998460075,Record and Reward Federated Learning Contributions with Blockchain,10.1109/cyberc.2019.00018,2019-10-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,168.0,168.0
+W2999351157,Secure multiparty computation for privacy-preserving drug discovery,10.1093/bioinformatics/btaa038,2020-01-17,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,
+W3033515580,Robust Coreset Construction for Distributed Machine Learning,10.1109/jsac.2020.3000373,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,
+W3099702862,Robust P2P Personalized Learning,10.1109/srds51746.2020.00037,2020-09-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0
+W3101796838,Robust communication strategy for federated learning by incorporating self-attention,10.1117/12.2581491,2020-11-10,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0
+W3102364343,Federated Learning in Big Data Application and Sharing,10.3233/faia200721,2020-11-09,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0
+W3108959943,Large-Scale Kernel Method for Vertical Federated Learning,10.1007/978-3-030-63076-8_5,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0
+W3113037061,FL-QSAR: a federated learning-based QSAR prototype for collaborative drug discovery,10.1093/bioinformatics/btaa1006,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,
+W3124360785,ClusterGrad: Adaptive Gradient Compression by Clustering in Federated Learning,10.1109/globecom42002.2020.9322527,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,168.0,168.0

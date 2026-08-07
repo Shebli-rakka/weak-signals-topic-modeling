@@ -1,19 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2087744511,The application of thermoanalytical methods in studies on the pathomechanism of human diseases,10.1007/bf02109115,1992-01-01,1992,TOAfirst,1992,2011.0,2011.0,19.0,624.0,,0.9687,0.0312999999999999
-W2420107909,Involvement of PAF in Atherogenesis,10.1007/978-3-0348-7262-1_45,1992-01-01,1992,TOAfirst,1992,2011.0,2011.0,19.0,624.0,624.0,0.917,0.0829999999999999
-W2045293990,Human leukemia inhibitory factor inhibits development of experimental atherosclerosis.,10.1161/01.atv.14.8.1356,1994-08-01,1994,TOAfirst,1994,2011.0,2011.0,17.0,624.0,624.0,0.97,0.03
-W3097262225,Animal Models of Restenosis: Myth or Reality,10.2174/1381612802666221004182230,1996-10-01,1996,TOAfirst,1996,2011.0,2011.0,15.0,624.0,624.0,0.9296,0.0704
-W2113335114,ChemInform Abstract: Animal Models of Atherosclerosis and Interpretation of Drug Intervention Studies,10.1002/chin.199826316,1998-06-30,1998,TOAfirst,1998,2011.0,2011.0,13.0,624.0,624.0,0.956,0.044
-W2125653095,Upregulation of Endothelial Receptor for Oxidized Low-Density Lipoprotein (LOX-1) in Cultured Human Coronary Artery Endothelial Cells by Angiotensin II Type 1 Receptor Activation,10.1161/01.res.84.9.1043,1999-05-14,1999,TOAfirst,1999,2011.0,2011.0,12.0,624.0,624.0,0.9481,0.0518999999999999
-W2165674845,LDL-Activated p38 in Endothelial Cells Is Mediated by Ras,10.1161/hq0701.092473,2001-07-01,2001,TOAfirst,2001,2011.0,2011.0,10.0,624.0,,0.9868,0.0131999999999999
-W1986704229,Comparison of animal models of hyperlipidemia,10.3736/jcim20040217,2004-03-15,2004,TOAfirst,2004,2011.0,2011.0,7.0,624.0,624.0,0.9321,0.0678999999999999
-W1992404999,Cross-talk between dyslipidemia and renin–angiotensin system and the role of LOX-1 and MAPK in atherogenesis,10.1016/j.atherosclerosis.2005.04.016,2006-02-01,2006,TOAfirst,2006,2011.0,2011.0,5.0,624.0,,0.9717,0.0282999999999999
-W140238386,Animal Restenosis Models,10.1007/978-1-59745-001-0_7,2007-11-10,2007,TOAfirst,2007,2011.0,2011.0,4.0,624.0,624.0,0.932,0.0679999999999999
-W2069015343,Relation between local temperature and C-reactive protein levels in patients with coronary artery disease: Effects of atorvastatin treatment,10.1016/j.atherosclerosis.2006.05.038,2007-06-01,2007,TOAfirst,2007,2011.0,2011.0,4.0,624.0,,0.9864,0.0135999999999999
-W2096090301,Genetic and molecular mechanisms of chemical atherogenesis,10.1016/j.mrfmmm.2006.12.009,2007-08-01,2007,TOAfirst,2007,2011.0,2011.0,4.0,624.0,624.0,0.9733,0.0266999999999999
-W3021713441,SOLUBLE FAS LIGAND PLASMA LEVELS ARE ASSOCIATED WITH FOREARM REACTIVE HYPEREMIA IN SUBJECTS WITH CORONARY ARTERY DISEASE,10.1016/s1567-5688(08)70740-2,2008-05-01,2008,TOAfirst,2008,2011.0,2011.0,3.0,624.0,,0.9959,0.0040999999999999
-W1999017558,Differential expression of genes in the calcium-signaling pathway underlies lesion development in the LDb mouse model of atherosclerosis,10.1016/j.atherosclerosis.2010.06.038,2010-11-01,2010,TOAfirst,2010,2011.0,2011.0,1.0,624.0,624.0,0.9807,0.0192999999999999
-W1549276256,Preclinical Evaluation Methods for Screening of Anti-Atherosclerotic Drugs: An Overview,10.15272/ajbps.v1i2.7,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,624.0,624.0,0.993,0.007
-W1992078394,Roles of the WHHL Rabbit in Translational Research on Hypercholesterolemia and Cardiovascular Diseases,10.1155/2011/406473,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,624.0,624.0,0.9907,0.0092999999999999
-W2016106077,Animal models for the atherosclerosis research: a review,10.1007/s13238-011-1016-3,2011-03-01,2011,Tfirst,2011,2011.0,2011.0,0.0,624.0,624.0,0.971,0.029
-W2043405394,"LOX-1 and Angiotensin Receptors, and Their Interplay",10.1007/s10557-011-6331-7,2011-08-23,2011,Tfirst,2011,2011.0,2011.0,0.0,624.0,,0.9806,0.0193999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1967057004,"A comparative study of the rate-limiting enzymes of cholesterol synthesis, esterification and catabolism in the rat and rabbit",10.1016/0305-0491(87)90376-2,1987-01-01,1987,TOAfirst,1987,2000.0,2000.0,13.0,181.0,
+W2160659327,"Mass transport, atherogenesis, and risk.",10.1161/01.atv.7.1.88,1987-01-01,1987,TOAfirst,1987,2000.0,2000.0,13.0,181.0,
+W2401533230,Establishment and Characteristics of Five Analbuminemic Inbred Strains of Rats,10.1538/expanim1978.36.4_415,1987-01-01,1987,TOAfirst,1987,2000.0,2000.0,13.0,181.0,826.0
+W2077726278,Cellular calcium and atherosclerosis: A brief review,10.1016/0143-4160(88)90008-5,1988-10-01,1988,TOAfirst,1988,2000.0,2000.0,12.0,181.0,
+W2084142405,Koch's postulates for cholesterol,10.1016/0092-8674(92)90346-e,1992-10-01,1992,TOAfirst,1992,2000.0,2000.0,8.0,181.0,826.0
+W2420107909,Involvement of PAF in Atherogenesis,10.1007/978-3-0348-7262-1_45,1992-01-01,1992,TOAfirst,1992,2000.0,2000.0,8.0,181.0,
+W2015336992,Growth-related signaling as a target of toxic insult in vascular smooth muscle cells: Implications in atherogenesis,10.1016/0024-3205(95)00314-v,1995-07-01,1995,TOAfirst,1995,2000.0,2000.0,5.0,181.0,
+W2089030693,"Multiple linear regression analysis of hypertrophy, calcium and cadmium in hypertensive and non-hypertensive states",10.1016/0278-6915(95)00014-s,1995-06-01,1995,TOAfirst,1995,2000.0,2000.0,5.0,181.0,826.0
+W3097262225,Animal Models of Restenosis: Myth or Reality,10.2174/1381612802666221004182230,1996-10-01,1996,TOAfirst,1996,2000.0,2000.0,4.0,181.0,826.0
+W2313926632,Abnormal Blood Lipids: Is It Environment or Is It Genes?,10.1097/00005082-200001000-00006,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,181.0,826.0

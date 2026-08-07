@@ -1,258 +1,304 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1592690888,A Fast Algorithm to Find Overlapping Communities in Networks,10.1007/978-3-540-87479-9_45,2008-08-13,2008,Tlate,2008,2007.0,2008.0,0.0,13.0,13.0,0.9911,0.0089
-W2005844509,Discovering global network communities based on local centralities,10.1145/1326561.1326570,2008-02-01,2008,Tlate,2008,2007.0,2008.0,0.0,13.0,13.0,0.995,0.005
-W2020319151,Extracting Communities from Complex Networks by the k-Dense Method,10.1093/ietfec/e91-a.11.3304,2008-11-01,2008,Tlate,2008,2007.0,2008.0,0.0,13.0,13.0,0.9738,0.0262
-W2088465434,A class of improved algorithms for detecting communities in complex networks,10.1016/j.physa.2008.01.105,2008-05-01,2008,Tlate,2008,2007.0,2008.0,0.0,13.0,13.0,0.9632,0.0368
-W103591083,JCCM: Joint Cluster Communities on Attribute and Relationship Data in Social Networks,10.1007/978-3-642-03348-3_70,2009-01-01,2009,Tlate,2009,2007.0,2009.0,0.0,13.0,13.0,0.9752,0.0248
-W199296758,Detecting Communities in Social Networks using Max-Min Modularity,10.1137/1.9781611972795.84,2009-04-30,2009,Tlate,2009,2007.0,2009.0,0.0,13.0,13.0,0.9893,0.0107
-W2077715475,Modularity density of network community divisions,10.1016/j.physd.2009.03.015,2009-07-01,2009,Tlate,2009,2007.0,2009.0,0.0,13.0,13.0,0.9779,0.0221
-W2098993874,Mining communities in networks,10.1145/1644893.1644930,2009-11-04,2009,Tlate,2009,2007.0,2009.0,0.0,13.0,13.0,0.9866,0.0133999999999999
-W2156345462,Detecting Community Structure of Complex Networks by Simulated Annealing with Optimal Prediction,10.1109/cise.2009.5364426,2009-12-01,2009,Tlate,2009,2007.0,2009.0,0.0,13.0,13.0,0.9748,0.0252
-W1517111347,Community Structure in Large Complex Networks,10.1007/978-3-642-13562-0_41,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,13.0,13.0,0.9868,0.0131999999999999
-W2008015797,Detecting overlapping communities of weighted networks via a local algorithm,10.1016/j.physa.2010.05.046,2010-10-01,2010,Tlate,2010,2007.0,2010.0,0.0,13.0,13.0,0.9853,0.0147
-W2039027755,Overlapping Community Search for social networks,10.1109/icde.2010.5447860,2010-03-01,2010,Tlate,2010,2007.0,2010.0,0.0,13.0,13.0,0.9926,0.0073999999999999
-W2067661921,A effective algorithm for detecting fuzzy community structure based on vertex similarity analysis,10.1109/iccasm.2010.5622326,2010-10-01,2010,Tlate,2010,2007.0,2010.0,0.0,13.0,13.0,0.9504,0.0495999999999999
-W2158212248,Detecting Overlapping Communities Based on Community Cores in Complex Networks,10.1088/0256-307x/27/5/058901,2010-05-01,2010,Tlate,2010,2007.0,2010.0,0.0,13.0,13.0,0.9905,0.0094999999999999
-W23704684,Framework for Fast Identification of Community Structures in Large-Scale Social Networks,10.1007/978-1-4419-6287-4_9,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,13.0,13.0,0.9796,0.0203999999999999
-W108727270,Defining and Discovering Communities in Social Networks,10.1007/978-1-4614-0754-6_6,2011-09-29,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9869,0.0131
-W19312311,Mining Hierarchical Communities from Complex Networks Using Distance-Based Similarity,10.1007/978-3-642-22732-5_16,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9851,0.0149
-W1976286767,Network community-detection enhancement by proper weighting,10.1103/physreve.83.046104,2011-04-11,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9782,0.0218
-W1990844388,Network soft partition based on topological potential,10.1109/chinacom.2011.6158249,2011-08-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9563,0.0436999999999999
-W2003210385,Communities Detection with Applications to Real-World Networks Analysis,10.1109/cis.2011.62,2011-12-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9948,0.0051999999999999
-W2033947830,Narrow scope for resolution-limit-free community detection,10.1103/physreve.84.016114,2011-07-29,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9562,0.0437999999999999
-W2094983534,Post-processing hierarchical community structures: Quality improvements and multi-scale view,10.1016/j.tcs.2010.11.041,2011-03-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9819,0.0181
-W2103887734,Towards Online Multiresolution Community Detection in Large-Scale Networks,10.1371/journal.pone.0023829,2011-08-24,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9797,0.0202999999999999
-W2134695286,Evaluating Cooperation in Communities with the k-Core Structure,10.1109/asonam.2011.65,2011-07-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9715,0.0284999999999999
-W2153702618,A Random Network Ensemble Model Based Generalized Network Community Mining Algorithm,10.1109/asonam.2011.48,2011-07-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9937,0.0062999999999999
-W2171325676,Detection of Communities and Bridges in Weighted Networks,10.1007/978-3-642-23199-5_43,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9937,0.0062999999999999
-W2322757120,An Algorithm for Detecting Community Structure of Complex Networks based on Clustering,10.4156/jdcta.vol5.issue7.41,2011-07-31,2011,Tlate,2011,2007.0,2011.0,0.0,13.0,13.0,0.9608,0.0392
-W12580684,Line Graph for Weighted Networks toward Overlapping Community Discovery,10.1007/978-3-642-29920-9_41,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9788,0.0211999999999999
-W132280775,A Vertex Similarity Probability Model for Finding Network Community Structure,10.1007/978-3-642-30217-6_38,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9782,0.0218
-W146927530,Graph Mining and Communities Detection,10.1007/978-3-642-27358-2_6,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9918,0.0081999999999999
-W1654134440,Overlapping Community Discovery via Weighted Line Graphs of Networks,10.1007/978-3-642-32695-0_94,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9835,0.0164999999999999
-W2040379910,Detecting community structure in networks using edge prediction methods,10.1088/1742-5468/2012/09/p09008,2012-09-14,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9869,0.0131
-W2043827813,Hierarchical Clustering Based on Hyper-edge Similarity for Community Detection,10.5555/2457524.2457688,2012-12-04,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9824,0.0175999999999999
-W2047923585,Dense Subgraph Extraction with Application to Community Detection,10.1109/tkde.2010.271,2012-07-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9899,0.0100999999999999
-W2050187343,A dynamic algorithm for community detection in social networks,10.1109/wcica.2012.6357897,2012-07-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9808,0.0191999999999999
-W2058803838,D-cores: measuring collaboration of directed graphs based on degeneracy,10.1007/s10115-012-0539-0,2012-09-27,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9681,0.0319
-W2068015060,Defining and evaluating network communities based on ground-truth,10.1145/2350190.2350193,2012-08-12,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9925,0.0074999999999999
-W2087502666,Split-node on overlapping community in dense social networks,10.1109/iccse.2012.6295192,2012-07-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9649,0.0351
-W2092102472,Detection of community structure in networks based on community coefficients,10.1016/j.physa.2012.06.062,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9614,0.0385999999999999
-W2102760139,Inferring Community Members in Social Networks by Closeness Centrality Examination,10.1109/wisa.2012.52,2012-11-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.979,0.021
-W2171552940,A Multiobjective Genetic Algorithm to Find Communities in Complex Networks,10.1109/tevc.2011.2161090,2012-06-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9681,0.0319
-W4242419405,A Modularity Maximization Algorithm for Community Detection in Social Networks with Low Time Complexity,10.1109/wi-iat.2012.97,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9786,0.0213999999999999
-W4253728774,Hierarchical Clustering Based on Hyper-edge Similarity for Community Detection,10.1109/wi-iat.2012.9,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,13.0,13.0,0.9832,0.0168
-W1639071727,RoClust: Role discovery for graph clustering,10.3233/wia-130259,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9862,0.0138
-W183430139,Stable Community Cores in Complex Networks,10.1007/978-3-642-30287-9_10,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9868,0.0131999999999999
-W1999593525,Detecting local community structures in complex networks based on local degree central nodes,10.1016/j.physa.2012.09.012,2013-02-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9745,0.0254999999999999
-W2005073207,Detecting overlapping communities by seed community in weighted complex networks,10.1016/j.physa.2013.07.066,2013-12-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9784,0.0215999999999999
-W2006786462,Detection of community overlap according to belief propagation and conflict,10.1016/j.physa.2012.09.023,2013-02-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9527,0.0473
-W2022704179,Defining and evaluating network communities based on ground-truth,10.1007/s10115-013-0693-z,2013-10-04,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9889,0.0110999999999999
-W2036989370,An O(n2) algorithm for detecting communities of unbalanced sizes in large scale social networks,10.1016/j.knosys.2012.05.021,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9743,0.0256999999999999
-W2039683787,Community Detection in Directed Graphs via Node Similarity Computation,10.1049/cp.2013.2420,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9815,0.0184999999999999
-W2098462924,Overlapping Communities Detection Based on Link Partition in Directed Networks,10.11591/telkomnika.v11i9.3304,2013-09-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9771,0.0229
-W2098987837,Topic model-based link community detection with adjustable range of overlapping,10.1145/2492517.2492581,2013-08-25,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9931,0.0069
-W2105391774,Complex Networks Community Structure Division Algorithm Based on Multi-gene Families Encoding,10.4304/jcp.8.12.3021-3026,2013-12-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9111,0.0888999999999999
-W2114212875,On community detection in real-world networks and the importance of degree assortativity,10.1145/2487575.2487666,2013-08-11,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9859,0.0141
-W2159456266,Evaluating the Performance of Clustering Algorithms in Networks,10.1007/978-1-4614-6729-8_8,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.979,0.021
-W2315571987,Community detection: effective evaluation on large social networks,10.1093/comnet/cnt012,2013-10-07,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9877,0.0122999999999999
-W2333493977,Algorithm for Detecting Overlapping Community in Complex Networks,10.12733/jics20101804,2013-06-10,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9867,0.0132999999999999
-W235267596,Fuzzy Method for Sub-Communities Identification in Complex Networks,10.1007/978-3-642-38524-7_67,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9793,0.0207
-W2483159674,Global Community Extraction in Social Network Analysis,10.4018/978-1-4666-2806-9.ch010,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.9568,0.0432
-W4243295559,Local Community Extraction in Social Network Analysis,10.4018/978-1-4666-2806-9.ch011,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.972,0.028
-W53083521,Detecting Communities and Corresponding Central Nodes in Large Social Networks,10.1007/978-3-642-41591-3_5,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,13.0,13.0,0.972,0.028
-W1565608089,Community detection in large‐scale networks: a survey and empirical evaluation,10.1002/wics.1319,2014-07-22,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.987,0.013
-W1980279998,Detecting network communities beyond assortativity-related attributes,10.1103/physreve.90.012806,2014-07-10,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9753,0.0247
-W1983981594,A Community Divisive Algorithm Using Local Weak Links,10.1109/icitcs.2014.7021707,2014-10-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9782,0.0218
-W2007954020,LinkSCAN*: Overlapping community detection using the link-space transformation,10.1109/icde.2014.6816659,2014-03-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9812,0.0188
-W2014122312,Overlapping Local Community Detection in Directed Weighted Networks,10.1109/cse.2014.232,2014-12-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9787,0.0212999999999999
-W2044601481,An efficient algorithm for community mining with overlap in social networks,10.1016/j.eswa.2014.01.002,2014-07-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9841,0.0159
-W2047066316,A Novel Approach for Detecting Community Structure in Networks,10.1109/ictai.2014.77,2014-11-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9811,0.0189
-W2063909949,Detecting cohesive and 2-mode communities indirected and undirected networks,10.1145/2556195.2556243,2014-02-24,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9905,0.0094999999999999
-W2068165399,Detecting Communities Based on Network Topology,10.1038/srep05739,2014-07-18,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9559,0.0441
-W2133270313,Component Detection in Directed Networks,10.1145/2661829.2662074,2014-11-03,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9863,0.0137
-W2149060990,How modular structure can simplify tasks on networks: parameterizing graph optimization by fast local community detection,10.1098/rspa.2014.0224,2014-10-08,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9772,0.0228
-W2150860159,Improving heuristics for network modularity maximization using an exact algorithm,10.1016/j.dam.2012.03.030,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9571,0.0429
-W2329260510,A Community Discovery Algorithm Based on Utility,10.12677/orf.2014.41003,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9605,0.0394999999999999
-W2490751713,Community Detection and Profiling in Location-Based Social Networks,10.4018/978-1-4666-4695-7.ch007,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9795,0.0204999999999999
-W3175066651,Detecting Local Community Structure Based on the Identification of Boundary Nodes in Complex Networks,10.3724/sp.j.1146.2013.01955,2014-12-19,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9063,0.0937
-W50155139,Local Community Extraction for Non-overlapping and Overlapping Community Detection,10.1007/978-3-319-14717-8_8,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9746,0.0253999999999999
-W70341986,Core Decomposition in Directed Networks: Kernelization and Strong Connectivity,10.1007/978-3-319-05401-8_13,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,13.0,13.0,0.9832,0.0168
-W1935178541,How to Detect Communities in Large Networks,10.1007/978-3-319-22180-9_8,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9774,0.0225999999999999
-W2000565115,Similarity between community structures of different online social networks and its impact on underlying community detection,10.1016/j.cnsns.2014.07.002,2015-03-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9844,0.0155999999999999
-W2015089907,Large-scale community detection based on node membership grade and sub-communities integration,10.1016/j.physa.2015.02.004,2015-06-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9702,0.0298
-W2077477423,Fast and accurate determination of modularity and its effect size,10.1088/1742-5468/2015/02/p02003,2015-02-03,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9816,0.0183999999999999
-W2079600072,Active semisupervised community detection based on asymmetric similarity measure,10.1142/s0217979215500782,2015-05-18,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9841,0.0159
-W2179545910,A graph clustering algorithm based on weighted shared neighbors and links,10.1109/icsess.2015.7339183,2015-09-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.986,0.014
-W2187780774,A Fast and Accurate Algorithm for Detecting Community Structure in Social Networks,10.14257/ijunesst.2015.8.1.05,2015-01-31,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.97,0.03
-W2266716987,The comparison of significance of fuzzy community partition across optimization methods,10.3233/ifs-151974,2015-11-21,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9859,0.0141
-W2274717362,Approximation of the Maximal Alpha -- Consensus Local Community Detection Problem in Complex Networks,10.1109/sitis.2015.108,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9967,0.0032999999999999
-W2275533142,Local community detection based on modularity metric G,10.1142/s0217984915502152,2015-12-10,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9738,0.0262
-W2292532268,Scalable Community Detection through Content and Link Analysis in Social Networks,10.7508/jist.2015.04.003,2015-12-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9838,0.0161999999999999
-W2292938066,Residuals-based subgraph detection with cue vertices,10.1109/acssc.2015.7421401,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9757,0.0242999999999999
-W2294122964,Assessing Vertex Relevance based on Community Detection,10.5220/0005596300460056,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9928,0.0071999999999999
-W2294227318,Improve Network Clustering via Diversified Ranking,10.1007/978-3-319-21786-4_9,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9808,0.0191999999999999
-W2296746822,Community detection in social networks,10.14778/2794367.2794370,2015-06-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9832,0.0168
-W2322964461,Discovering Mesoscopic-level Structural Patterns on Social Networks: A Node-similarity Perspective,10.12785/amis/090138,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.972,0.028
-W2324908484,Accelerating Link Community Detection in Social Networks,10.1109/ccbd.2015.60,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9936,0.0063999999999999
-W2341685744,Enhancing Community Detection By Affinity-based Edge Weighting Scheme,10.2172/1226950,2015-10-05,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9551,0.0449
-W2417772835,Community Detection in Complex Networks: Algorithms and Analysis,10.1007/978-3-662-47401-3_31,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9551,0.0449
-W347783327,CenLP: A centrality-based label propagation algorithm for community detection in networks,10.1016/j.physa.2015.05.080,2015-10-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9765,0.0234999999999999
-W580955258,Detecting hierarchical structure of community members in social networks,10.1016/j.knosys.2015.05.026,2015-10-01,2015,Tlate,2015,2007.0,2015.0,0.0,13.0,13.0,0.9821,0.0179
-W2178639984,Efficiently mining community structures in weighted social networks,10.1504/ijdmmm.2016.075969,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9523,0.0476999999999999
-W2234974766,Incremental Density-Based Link Clustering Algorithm for Community Detection in Dynamic Networks,10.1155/2016/1873504,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9909,0.0090999999999999
-W2294162017,Link community detection based on line graphs with a novel link similarity measure,10.1142/s0217979216500235,2016-03-10,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9887,0.0112999999999999
-W2298089676,LinkLPA: A Link‐Based Label Propagation Algorithm for Overlapping Community Detection in Networks,10.1111/coin.12087,2016-03-17,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9684,0.0315999999999999
-W2308971029,Conflict graph based Community Detection,10.1109/comsnets.2016.7439934,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9937,0.0062999999999999
-W2312464733,Fuzzy Clustering in a Complex Network Based on Content Relevance and Link Structures,10.1109/tfuzz.2015.2460732,2016-04-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9901,0.0099
-W2338082078,Put Three and Three Together,10.1145/2775108,2016-01-29,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9869,0.0131
-W2341432800,Overlapping Community Detection based on Network Decomposition,10.1038/srep24115,2016-04-12,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9895,0.0104999999999999
-W2368841069,Joint Community and Structural Hole Spanner Detection via Harmonic Modularity,10.1145/2939672.2939807,2016-08-13,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9709,0.0291
-W2375802956,Statistical significance across multiple optimization models for community partition,10.1142/s0217984916501876,2016-05-18,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9523,0.0476999999999999
-W2409053127,Uncovering fuzzy communities in networks with structural similarity,10.1016/j.neucom.2016.01.109,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9691,0.0309
-W2412206118,Searching For A Single Community in a Graph,10.1145/2896377.2901494,2016-06-14,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9791,0.0209
-W2467028315,A link density clustering algorithm based on automatically selecting density peaks for overlapping community detection,10.1142/s0217979216501678,2016-09-26,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9645,0.0354999999999999
-W2481861749,Improving Node Similarity for Discovering Community Structure in Complex Networks,10.1007/978-3-319-42345-6_7,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9841,0.0159
-W2487612863,Local Community Detection Based on Bridges Ideas,10.1007/978-3-319-40973-3_41,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9901,0.0099
-W2498694142,Graph Mining and Its Applications in Studying Community-Based Graph under the Preview of Social Network,10.4018/978-1-4666-9607-5.ch005,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9978,0.0021999999999999
-W2531220283,A local fuzzy method based on “p-strong” community for detecting communities in networks,10.1088/1674-1056/25/6/068901,2016-06-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9153,0.0847
-W2546508674,A Community Detection Algorithm Considering Edge Betweenness and Vertex Similarity,10.1007/978-3-319-48740-3_17,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9534,0.0465999999999999
-W2555729189,Discovering generalized communities in weighted networks,10.1209/0295-5075/116/28003,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9146,0.0854
-W2556936981,Community structure analysis using label propagation and flow-based ensemble learning,10.1109/ijcnn.2016.7727271,2016-07-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.976,0.024
-W2560660408,Detecting fuzzy network communities based on semi-supervised label propagation,10.3233/jifs-169171,2016-12-05,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9645,0.0354999999999999
-W2593283374,LinkSHRINK: Overlapping Community Detection with Link-Graph,10.1109/dsc.2016.74,2016-06-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9957,0.0042999999999999
-W2614072797,A Social Network Graphics Segmentation Algorithm based on community-detection,10.1109/compcomm.2016.7924775,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9722,0.0278
-W4251705581,Graph Mining and Its Applications in Studying Community-Based Graph under the Preview of Social Network,10.4018/978-1-4666-9840-6.ch045,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,13.0,13.0,0.9976,0.0023999999999999
-W2531904258,A New Approach to Community Graph Partition Using Graph Mining Techniques,10.4018/ijrsda.2017010105,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9933,0.0067
-W2552367669,An Empirical Comparison of Algorithms to Find Communities in Directed Graphs and Their Application in Web Data Analytics,10.1109/tbdata.2016.2631512,2017-09-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.986,0.014
-W2552991372,A community integration strategy based on an improved modularity density increment for large-scale networks,10.1016/j.physa.2016.11.066,2017-03-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9657,0.0343
-W2592063250,An improved algorithm for generalized community structure inference in complex networks,10.1016/j.physa.2017.02.039,2017-07-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9914,0.0086
-W2605248648,Overlapping Community Identification Algorithm in Directed Network,10.1016/j.procs.2017.03.105,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9006,0.0994
-W2606163794,A SAT-Based Framework for Overlapping Community Detection in Networks,10.1007/978-3-319-57529-2_61,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9822,0.0178
-W2606767623,A Structural Based Community Similarity Algorithm and Its Application in Scientific Event Detection,10.1007/978-3-319-57463-9_5,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9964,0.0036
-W2737388338,Ego-Splitting Framework,10.1145/3097983.3098054,2017-08-04,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9871,0.0129
-W2745719948,Efficient Vector Influence Clustering Coefficient Based Directed Community Detection Method,10.1109/access.2017.2740962,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9845,0.0154999999999999
-W2754492900,Analysis of Communities Detection Algorithms in Complex Networks,10.5120/ijca2017915356,2017-09-15,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9721,0.0279
-W2755775739,Community mining using three closely joint techniques based on community mutual membership and refinement strategy,10.1016/j.asoc.2017.08.050,2017-12-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9868,0.0131999999999999
-W2759129006,On the Detection of Overlapped Network Communities via Weight Redistributions,10.1007/978-3-319-56246-9_16,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9624,0.0375999999999999
-W2765574573,Reinforcement Label Propagation Algorithm Based on History Record,10.1007/978-3-319-70139-4_35,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9781,0.0219
-W2765677456,A new community detection algorithm based on adding and deleting links,10.1109/icbda.2017.8078744,2017-03-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.985,0.015
-W2765712738,A Unified Framework of Lightweight Local Community Detection for Different Node Similarity Measurement,10.1007/978-981-10-6805-8_23,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9842,0.0158
-W2783305254,Community mining algorithm of complex network based on memetic algorithm,10.1109/ispacs.2017.8266521,2017-11-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9789,0.0211
-W2963715484,Local Edge Betweenness Based Label Propagation for Community Detection in Complex Networks,10.1109/csci.2017.150,2017-12-01,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9646,0.0353999999999999
-W3103588369,The many facets of community detection in complex networks,10.1007/s41109-017-0023-6,2017-02-15,2017,Tlate,2017,2007.0,2017.0,0.0,13.0,13.0,0.9714,0.0285999999999999
-W2770533236,Node similarity and modularity for finding communities in networks,10.1016/j.physa.2017.11.110,2018-02-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9755,0.0244999999999999
-W2790040792,Overlapping communities detection based on spectral analysis of line graphs,10.1016/j.physa.2018.01.025,2018-05-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9802,0.0198
-W2798656240,Which Algorithm Performs Best,10.1145/3184558.3186912,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9977,0.0022999999999999
-W2806374619,Detecting Overlapping Communities in Social Networks with Voronoi and Tolerance Rough Sets,10.1007/978-3-319-92058-0_64,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9668,0.0332
-W2806754339,Optimized Label Propagation Community Detection on Big Data Networks,10.1145/3206157.3206167,2018-03-09,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9806,0.0193999999999999
-W2808871282,Coarsening Networks Based on Local Link Similarity for Community Detection,10.1109/compsac.2018.00051,2018-07-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9853,0.0147
-W2810592835,Community Mining Algorithm Based on Structural Similarity,10.1051/matecconf/201817603008,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9342,0.0657999999999999
-W2885694481,Tolerance Methods in Graph Clustering: Application to Community Detection in Social Networks,10.1007/978-3-319-99368-3_6,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9457,0.0543
-W2886954370,Weak Ties and How to Find Them,10.1007/978-3-319-97888-8_2,2018-08-05,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.96,0.04
-W2895888863,Community Detection in Social Networks,10.1007/978-3-030-00084-4_15,2018-10-13,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9703,0.0296999999999999
-W2896742542,Behavior-based Community Detection,10.1145/3269206.3272022,2018-10-17,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9884,0.0116
-W2898114280,The Inclusion Measure for Community Evaluation and Detection in Unweighted Networks,10.1109/asonam.2018.8508688,2018-08-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9529,0.0471
-W2898537620,Detecting Local Communities in Networks with Edge Uncertainty,10.1109/asonam.2018.8508543,2018-08-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9383,0.0616999999999999
-W2901024703,Uncovering the Relationship Among Overlapping Communities,10.1109/iccsp.2018.8524328,2018-04-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9933,0.0067
-W2902746612,Community detection via closure extension,10.1142/s012918311850119x,2018-12-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9848,0.0151999999999999
-W2904297078,Overlapping Community Detection Algorithm Based on Spectral and Fuzzy C-Means Clustering,10.1007/978-981-13-3044-5_36,2018-12-11,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9692,0.0308
-W2904894956,An Overlapping Community Detection Algorithm Based on Triangle Coarsening and Dynamic Distance,10.1007/978-981-13-3044-5_21,2018-12-11,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9891,0.0109
-W2905112988,Community Detection in Online Social Network Using Graph Embedding and Hierarchical Clustering,10.1007/978-3-030-01818-4_26,2018-12-07,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.999,0.001
-W2907554911,Detecting Overlapping Communities in Knowledge Graphs: A Density Optimization Based Approach,10.1109/icbk.2018.00010,2018-11-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9927,0.0072999999999999
-W2907565172,Local Community Detection Using Greedy Algorithm with Probability,10.1007/978-3-030-05090-0_40,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9896,0.0103999999999999
-W2907950206,A Shapley Value Approach for Community Detection in Social Network,10.1007/978-981-13-2254-9_22,2018-12-30,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9761,0.0239
-W2911870606,A Community Detection Algorithm on Graph Data,10.1109/idap.2018.8620850,2018-09-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9923,0.0077
-W2912454517,Identifying Bipartite Subgraphs for Community Detection in Very Large Scale Cyber Networks,10.1109/bigdata.2018.8622614,2018-12-01,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9656,0.0343999999999999
-W2963445494,Community detection in complex networks using link prediction,10.1142/s0217984918500045,2018-01-10,2018,Tlate,2018,2007.0,2018.0,0.0,13.0,13.0,0.9817,0.0182999999999999
-W2885550325,Ensemble-based overlapping community detection using disjoint community structures,10.1016/j.knosys.2018.08.033,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9872,0.0128
-W2913862878,Overlapping communities detection of social network based on hybrid C-means clustering algorithm,10.1016/j.scs.2019.101436,2019-05-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9739,0.0261
-W2930293908,Learning Pretopological Spaces to Extract Ego-Centered Communities,10.1007/978-3-030-16145-3_38,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9972,0.0028
-W2932353069,Detecting communities by suspecting the maximum degree nodes,10.1142/s0217979219501339,2019-05-20,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9861,0.0139
-W2936510992,Relational flexibility of network elements based on inconsistent community detection,10.1103/physreve.100.022311,2019-08-19,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9596,0.0403999999999999
-W2942450568,Community Detection via Neighborhood Overlap and Spanning Tree Computations,10.1007/978-3-030-19759-9_2,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9906,0.0093999999999999
-W2943248948,Neighbor Similarity Based Agglomerative Method for Community Detection in Networks,10.1155/2019/8292485,2019-05-02,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9782,0.0218
-W2945472042,Communities detection in social network based on local edge centrality,10.1016/j.physa.2019.121552,2019-10-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9666,0.0333999999999999
-W2947102937,Detecting communities from networks using an improved self-organizing map,10.1142/s0129183119500542,2019-06-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9798,0.0201999999999999
-W2950283584,Counting the number of metastable states in the modularity landscape: Algorithmic detectability limit of greedy algorithms in community detection,10.1103/physreve.99.010301,2019-01-17,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.982,0.018
-W2971077813,A Novel Community Detection Algorithm Based on Local Similarity of Clustering Coefficient in Social Networks,10.1109/access.2019.2937580,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9754,0.0245999999999999
-W2977038247,An overlapping community detection algorithm based on node distance of line graph,10.1142/s0217984919503226,2019-09-20,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9772,0.0228
-W2979061111,Community Detection with Indirect Neighbors based on Granular Computing in Social Networks,10.1109/ijcnn.2019.8852345,2019-07-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9764,0.0235999999999999
-W2995161300,Multi-Type Node Detection in Network Communities,10.3390/e21121237,2019-12-17,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.985,0.015
-W2995460050,Parallel Heuristic Community Detection Method Based on Node Similarity,10.1109/access.2019.2960574,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9881,0.0119
-W2996207858,Community Detection Based on Joint Representation of Multi-Granular Networks,10.1109/access.2019.2958032,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9894,0.0106
-W3000614433,Discovering communities of community discovery,10.1145/3341161.3342860,2019-08-27,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9871,0.0129
-W3011946834,Overlapping Community Detection of Complex Network: A Survey,10.1109/pdcat46702.2019.00102,2019-12-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9956,0.0043999999999999
-W3013789717,Hierarchical Semantic Community Detection in Information Networks: A Complete Information Graph Approach,10.17559/tv-20190712024843,2019-11-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9511,0.0489
-W3015085655,Detection of Hierarchical Overlapping Communities in Complex Networks,10.1109/icicas48597.2019.00192,2019-12-01,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9714,0.0285999999999999
-W3098800238,Reduced network extremal ensemble learning (RenEEL) scheme for community detection in complex networks,10.1038/s41598-019-50739-3,2019-10-02,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9644,0.0355999999999999
-W4206520574,Sub-Community Graph Retrieval from a Compressed Community Graph using Graph Mining,10.35940/ijeat.a1660.109119,2019-10-10,2019,Tlate,2019,2007.0,2019.0,0.0,13.0,13.0,0.9459,0.0541
-W2754484231,Community Detection by Fuzzy Relations,10.1109/tetc.2017.2751101,2020-04-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9885,0.0114999999999999
-W2995900950,A Proposal for a Benchmark Generator of Weakly Connected Directed Graphs,10.4236/ojmsi.2020.81002,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9818,0.0181999999999999
-W3005802831,Community detection in complex networks with an ambiguous structure using central node based link prediction,10.1016/j.knosys.2020.105626,2020-05-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9877,0.0122999999999999
-W3016479729,A community partitioning algorithm based on network enhancement,10.1080/09540091.2020.1753172,2020-04-16,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9563,0.0436999999999999
-W3017505824,Node-community membership diversifies community structures: An overlapping community detection algorithm based on local expansion and boundary re-checking,10.1016/j.knosys.2020.105935,2020-06-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9781,0.0219
-W3032910583,Robust Hierarchical Overlapping Community Detection With Personalized PageRank,10.1109/access.2020.2998860,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9697,0.0302999999999999
-W3034120174,Link community detection based on ensemble learning,10.1142/s0217984920502930,2020-06-02,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9584,0.0415999999999999
-W3040097323,"A Novel Community Detection Algorithm Based on Paring, Splitting and Aggregating in Internet of Things",10.1109/access.2020.3006029,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9812,0.0188
-W3041522155,Three-Way Decisions Community Detection Model Based on Weighted Graph Representation,10.1007/978-3-030-52705-1_11,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9738,0.0262
-W3046680677,Divisive Algorithm Based on Node Clustering Coefficient for Community Detection,10.1109/access.2020.3013241,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9708,0.0292
-W3069502475,Clustering Algorithm for Community Detection in Complex Network: A Comprehensive Review,10.2174/2213275912666190710183635,2020-10-18,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.988,0.012
-W3107159993,Community detection based on similarities of communication behavior in IP networks,10.1007/s12652-020-02681-w,2020-11-27,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9693,0.0306999999999999
-W3112963764,Detecting Overlapping Communities via Expanding Core Regions,10.1109/cds49703.2020.00054,2020-08-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9758,0.0242
-W3114604258,Efficient Community Detection by Exploiting Structural Properties of Real-World User-Item Graphs,10.1007/978-3-030-65347-7_2,2020-12-20,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9939,0.0060999999999999
-W3116440301,Overlapping Community Detection Method Based on Network Representation Learning and Density Peaks,10.1109/access.2020.3041472,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9688,0.0312
-W3133082650,A Streaming-based Algorithm for Overlapping Community Detection,10.1109/iccc51575.2020.9345305,2020-12-11,2020,Tlate,2020,2007.0,2020.0,0.0,13.0,13.0,0.9786,0.0213999999999999
-W3095862525,A three-stage algorithm for local community detection based on the high node importance ranking in social networks,10.1016/j.physa.2020.125420,2021-02-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9798,0.0201999999999999
-W3111978146,A Local-Neighborhood Information Based Overlapping Community Detection Algorithm for Large-Scale Complex Networks,10.1109/tnet.2020.3038756,2021-04-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9756,0.0243999999999999
-W3112362635,Discovering latent structures with integrated propagation algorithms in geographical information networks,10.1016/j.physa.2020.125661,2021-03-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9867,0.0132999999999999
-W3133447782,A Novel Approach of Community Detection Using Association Rules Learning: Application to User’s Friendships of Online Social Networks,10.1007/978-3-030-66840-2_3,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9832,0.0168
-W3176124483,Hierarchical community discovery for multi-stage IP bearer network upgradation,10.1016/j.jnca.2021.103151,2021-09-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9868,0.0131999999999999
-W3177491507,Community Detection Algorithms for Cultural and Natural Heritage Data in Social Networks,10.1007/978-3-030-79157-5_32,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9916,0.0083999999999999
-W3180149243,Finding Important Edges in Networks through Local Information,10.1109/iccc54389.2021.9674277,2021-12-10,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9478,0.0522
-W3184392424,A novel fuzzy community detection method based on improved community adjacency list,10.1142/s0217979221501861,2021-07-14,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9566,0.0433999999999999
-W3185137435,Community Detection by Node Betweenness and Similarity in Complex Network,10.1155/2021/9986895,2021-07-23,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9241,0.0758999999999999
-W3202471491,Discovering Communities in Networks: A Linear Programming Approach Using Max-Min Modularity,10.15439/2021f65,2021-09-26,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9572,0.0427999999999999
-W3207390761,On the statistical significance of communities from weighted graphs,10.1038/s41598-021-99175-2,2021-10-13,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9345,0.0655
-W3212882767,On the Statistical Significance of a Community Structure,10.1109/tkde.2021.3125330,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.977,0.023
-W3215188273,Hierarchical community‐discovery algorithm combining core nodes and three‐order structure model,10.1002/cpe.6669,2021-11-23,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9963,0.0037
-W3215884103,Motif‐based embedding label propagation algorithm for community detection,10.1002/int.22759,2021-11-22,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9841,0.0159
-W4212955554,Constant community identification in million scale networks using image thresholding algorithms,10.1145/3487351.3488350,2021-11-08,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9712,0.0288
-W4394173289,Companion Data for Modularity Network Boundaries - COVID-19,10.6084/m9.figshare.14071439.v1,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,13.0,13.0,0.9579,0.0421
-W3011638264,Modularity of Erdős‐Rényi random graphs,10.1002/rsa.20910,2020-03-20,2020,TODlate,2020,2007.0,2022.0,2.0,13.0,13.0,0.9963,0.0037
-W2972531175,Uncovering Local Hierarchical Overlapping Communities at Scale,10.1109/tbdata.2019.2940450,2022-04-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9839,0.0161
-W3188298678,Disjoint and Overlapping Community Detection in Small-World Networks Leveraging Mean Path Length,10.1109/tcss.2021.3093038,2022-04-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9536,0.0464
-W3208234528,Density-Peak-Based Overlapping Community Detection Algorithm,10.1109/tcss.2021.3122018,2022-08-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9579,0.0421
-W4210784936,Community Detection Using Girvan–Newman and Kernighan–Lin Bipartition Algorithms,10.1007/978-981-16-6460-1_16,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9793,0.0207
-W4210868080,Social Network Community-Discovery Algorithm Based on a Balance Factor,10.1155/2022/7518422,2022-02-08,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9725,0.0274999999999999
-W4212880325,A novel relevance-based information interaction model for community detection in complex networks,10.1016/j.eswa.2022.116607,2022-06-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9809,0.0191
-W4220678958,Detecting Network Communities Via Greedy Expanding Based on Local Superiority Index,10.2139/ssrn.4051538,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9969,0.0030999999999999
-W4220890540,Evaluating community quality based on ground-truth,10.1016/j.ins.2022.03.066,2022-06-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9519,0.0481
-W4226249601,A Novel Cutting Double k-Clique Spanning Tree Method for Coalition Detection from Brain Functional Networks,10.1007/978-981-19-2266-4_7,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.994,0.006
-W4284680535,Link Pruning for Community Detection in Social Networks,10.3390/app12136811,2022-07-05,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9948,0.0051999999999999
-W4285176427,Polarization Measures in Bi-partition Networks Based on Fuzzy Graphs,10.1007/978-3-031-08971-8_33,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9273,0.0726999999999999
-W4285189390,OvSbChain: An Enhanced Snowball Chain Approach for Detecting Overlapping Communities in Social Graphs,10.14569/ijacsa.2022.01305113,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9814,0.0185999999999999
-W4285227888,An Improved Label Initialization based Label Propagation Method for Detecting Graph Clusters in Complex Networks,10.14569/ijacsa.2022.0130588,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9891,0.0109
-W4285295744,A Supervised Learning Community Detection Method Based on Attachment Graph Model,10.1007/978-3-031-07472-1_22,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9909,0.0090999999999999
-W4285411613,Network Size Reduction Preserving Optimal Modularity and Clique Partition,10.1007/978-3-031-10522-7_2,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9812,0.0188
-W4293199990,Community detection in complex network based on an improved random algorithm using local and global network information,10.1016/j.jnca.2022.103492,2022-10-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9691,0.0309
-W4307348920,CLCLP: Overlapping Community Detection in Networks Using a Combination of Link Community and Label Propagation Algorithm,10.1088/1757-899x/1258/1/012048,2022-10-01,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9897,0.0102999999999999
-W4308314672,Random graph generator for leader and community detection in networks,10.1111/itor.13228,2022-11-06,2022,Tlate,2022,2007.0,2022.0,0.0,13.0,13.0,0.9828,0.0171999999999999
-W4223960062,Set pair three-way overlapping community discovery algorithm for weighted social internet of things,10.1016/j.dcan.2022.04.004,2023-02-01,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9791,0.0209
-W4287547768,Resolution limit revisited: community detection using generalized modularity density,10.1088/2632-072x/acc4a4,2023-03-27,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9357,0.0643
-W4313432158,Community detection in large-scale real-world networks,10.1016/bs.adcom.2021.10.007,2023-01-01,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9871,0.0129
-W4318817049,A study on modularity density maximization: Column generation acceleration and computational complexity analysis,10.1016/j.ejor.2023.01.061,2023-09-01,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9723,0.0276999999999999
-W4322761889,Large-scale community detection based on core node and layer-by-layer label propagation,10.1016/j.ins.2023.02.090,2023-06-01,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9723,0.0276999999999999
-W4352976641,Graph Partitioning: IV. Overlapping Communities,10.1017/9781108886666.015,2023-01-05,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9601,0.0399
-W4361186905,Directed RIIM: finding communities in directed networks,10.1117/12.2672209,2023-03-28,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9494,0.0505999999999999
-W4385307684,GLOD: The Local Greedy Expansion Method for Overlapping Community Detection in Dynamic Provenance Networks,10.3390/math11153284,2023-07-26,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9906,0.0093999999999999
-W4385701536,A Non-overlapping Community Detection Approach Based on $$\alpha $$-Structural Similarity,10.1007/978-3-031-39831-5_19,2023-01-01,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9942,0.0058
-W4386884991,Unsupervised Community Detection Algorithm with Stochastic Competitive Learning Incorporating Local Node Similarity,10.3390/app131810496,2023-09-20,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9874,0.0125999999999999
-W4387105162,CDBRA: Community Detection Based on Random Algorithm in Social Networks,10.55529/jecnam.36.29.43,2023-09-27,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9727,0.0272999999999999
-W4389243586,DCC: A Cascade-Based Approach to Detect Communities in Social Networks,10.1007/978-981-99-6690-5_28,2023-12-02,2023,Tlate,2023,2007.0,2023.0,0.0,13.0,13.0,0.9829,0.0171
-W4312500569,Centroid-Based Multiple Local Community Detection,10.1109/tcss.2022.3226178,2024-02-01,2024,Tlate,2024,2007.0,2024.0,0.0,13.0,13.0,0.9799,0.0201
-W4387046310,Community Detection On Multi-layer Graph using Intra-layer and Inter-layer Linkage Graphs (CDMIILG),10.1016/j.eswa.2023.121713,2024-03-01,2024,Tlate,2024,2007.0,2024.0,0.0,13.0,13.0,0.9881,0.0119
-W4390474654,Network Community Detection Algorithm for Graph Networks,10.1007/978-3-031-47444-6_8,2024-01-01,2024,Tlate,2024,2007.0,2024.0,0.0,13.0,13.0,0.9915,0.0084999999999999
-W4392252310,Hierarchical Overlapping Community Detection for Weighted Networks,10.1007/978-3-031-53499-7_13,2024-01-01,2024,Tlate,2024,2007.0,2024.0,0.0,13.0,13.0,0.9908,0.0091999999999999
-W4394832243,Motif-based community detection in heterogeneous multilayer networks,10.1038/s41598-024-59120-5,2024-04-16,2024,Tlate,2024,2007.0,2024.0,0.0,13.0,13.0,0.967,0.033
-W4401353849,Community Discovery in Complex Network Big Data,10.4018/979-8-3693-4292-3.ch003,2024-04-05,2024,Tlate,2024,2007.0,2024.0,0.0,13.0,13.0,0.9851,0.0149
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2005844509,Discovering global network communities based on local centralities,10.1145/1326561.1326570,2008-02-01,2008,Tlate,2008,2007.0,2008.0,0.0,14.0,14.0
+W2020319151,Extracting Communities from Complex Networks by the k-Dense Method,10.1093/ietfec/e91-a.11.3304,2008-11-01,2008,Tlate,2008,2007.0,2008.0,0.0,14.0,14.0
+W2088465434,A class of improved algorithms for detecting communities in complex networks,10.1016/j.physa.2008.01.105,2008-05-01,2008,Tlate,2008,2007.0,2008.0,0.0,14.0,14.0
+W103591083,JCCM: Joint Cluster Communities on Attribute and Relationship Data in Social Networks,10.1007/978-3-642-03348-3_70,2009-01-01,2009,Tlate,2009,2007.0,2009.0,0.0,14.0,14.0
+W199296758,Detecting Communities in Social Networks using Max-Min Modularity,10.1137/1.9781611972795.84,2009-04-30,2009,Tlate,2009,2007.0,2009.0,0.0,14.0,14.0
+W2077715475,Modularity density of network community divisions,10.1016/j.physd.2009.03.015,2009-07-01,2009,Tlate,2009,2007.0,2009.0,0.0,14.0,14.0
+W2098993874,Mining communities in networks,10.1145/1644893.1644930,2009-11-04,2009,Tlate,2009,2007.0,2009.0,0.0,14.0,14.0
+W2156345462,Detecting Community Structure of Complex Networks by Simulated Annealing with Optimal Prediction,10.1109/cise.2009.5364426,2009-12-01,2009,Tlate,2009,2007.0,2009.0,0.0,14.0,14.0
+W1517111347,Community Structure in Large Complex Networks,10.1007/978-3-642-13562-0_41,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W1568436970,HCDF: A Hybrid Community Discovery Framework,10.1137/1.9781611972801.66,2010-04-29,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W1981743334,Community structure of the Chinese document network based on content similarity,10.1109/fskd.2010.5569332,2010-08-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W2008015797,Detecting overlapping communities of weighted networks via a local algorithm,10.1016/j.physa.2010.05.046,2010-10-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W2039027755,Overlapping Community Search for social networks,10.1109/icde.2010.5447860,2010-03-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W2067661921,A effective algorithm for detecting fuzzy community structure based on vertex similarity analysis,10.1109/iccasm.2010.5622326,2010-10-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W2146032289,Statistically optimal graph partition method based on modularity,10.1109/isbi.2010.5490208,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W23704684,Framework for Fast Identification of Community Structures in Large-Scale Social Networks,10.1007/978-1-4419-6287-4_9,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,14.0,14.0
+W108727270,Defining and Discovering Communities in Social Networks,10.1007/978-1-4614-0754-6_6,2011-09-29,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W1573208610,Role Discovery for Graph Clustering,10.1007/978-3-642-20291-9_5,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W183780217,FRINGE: A New Approach to the Detection of Overlapping Communities in Graphs,10.1007/978-3-642-21931-3_49,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W19312311,Mining Hierarchical Communities from Complex Networks Using Distance-Based Similarity,10.1007/978-3-642-22732-5_16,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W1976286767,Network community-detection enhancement by proper weighting,10.1103/physreve.83.046104,2011-04-11,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W1990844388,Network soft partition based on topological potential,10.1109/chinacom.2011.6158249,2011-08-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2003210385,Communities Detection with Applications to Real-World Networks Analysis,10.1109/cis.2011.62,2011-12-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2033947830,Narrow scope for resolution-limit-free community detection,10.1103/physreve.84.016114,2011-07-29,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2049351579,D-cores: Measuring Collaboration of Directed Graphs Based on Degeneracy,10.1109/icdm.2011.46,2011-12-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2094983534,Post-processing hierarchical community structures: Quality improvements and multi-scale view,10.1016/j.tcs.2010.11.041,2011-03-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2103887734,Towards Online Multiresolution Community Detection in Large-Scale Networks,10.1371/journal.pone.0023829,2011-08-24,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2134695286,Evaluating Cooperation in Communities with the k-Core Structure,10.1109/asonam.2011.65,2011-07-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2137708214,Detecting Link Communities in Massive Networks,10.1109/asonam.2011.53,2011-07-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2147475342,Finding and Characterizing Communities in Multidimensional Networks,10.1109/asonam.2011.104,2011-07-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2153702618,A Random Network Ensemble Model Based Generalized Network Community Mining Algorithm,10.1109/asonam.2011.48,2011-07-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2171325676,Detection of Communities and Bridges in Weighted Networks,10.1007/978-3-642-23199-5_43,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W2322757120,An Algorithm for Detecting Community Structure of Complex Networks based on Clustering,10.4156/jdcta.vol5.issue7.41,2011-07-31,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W3102663519,Finding missing edges and communities in incomplete networks,10.1088/1751-8113/44/49/495102,2011-11-17,2011,Tlate,2011,2007.0,2011.0,0.0,14.0,14.0
+W12580684,Line Graph for Weighted Networks toward Overlapping Community Discovery,10.1007/978-3-642-29920-9_41,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W132280775,A Vertex Similarity Probability Model for Finding Network Community Structure,10.1007/978-3-642-30217-6_38,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W146927530,Graph Mining and Communities Detection,10.1007/978-3-642-27358-2_6,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W1654134440,Overlapping Community Discovery via Weighted Line Graphs of Networks,10.1007/978-3-642-32695-0_94,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2040234616,Real Time Distributed Community Structure Detection in Dynamic Networks,10.1109/asonam.2012.213,2012-08-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2040379910,Detecting community structure in networks using edge prediction methods,10.1088/1742-5468/2012/09/p09008,2012-09-14,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2043827813,Hierarchical Clustering Based on Hyper-edge Similarity for Community Detection,10.5555/2457524.2457688,2012-12-04,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2047923585,Dense Subgraph Extraction with Application to Community Detection,10.1109/tkde.2010.271,2012-07-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2050187343,A dynamic algorithm for community detection in social networks,10.1109/wcica.2012.6357897,2012-07-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2054171438,Improved Modularity Based on Girvan-Newman Modularity,10.1109/isdea.2012.432,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2058803838,D-cores: measuring collaboration of directed graphs based on degeneracy,10.1007/s10115-012-0539-0,2012-09-27,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2067024980,A Modularity Maximization Algorithm for Community Detection in Social Networks with Low Time Complexity,10.5555/2457524.2457634,2012-12-04,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2067416915,Weight-discounted Symmetrization in Clustering Directed Graphs,10.2991/iccia.2012.149,2012-01-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2068015060,Defining and evaluating network communities based on ground-truth,10.1145/2350190.2350193,2012-08-12,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2087502666,Split-node on overlapping community in dense social networks,10.1109/iccse.2012.6295192,2012-07-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2092102472,Detection of community structure in networks based on community coefficients,10.1016/j.physa.2012.06.062,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2102760139,Inferring Community Members in Social Networks by Closeness Centrality Examination,10.1109/wisa.2012.52,2012-11-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W2171552940,A Multiobjective Genetic Algorithm to Find Communities in Complex Networks,10.1109/tevc.2011.2161090,2012-06-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W4242419405,A Modularity Maximization Algorithm for Community Detection in Social Networks with Low Time Complexity,10.1109/wi-iat.2012.97,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W4253728774,Hierarchical Clustering Based on Hyper-edge Similarity for Community Detection,10.1109/wi-iat.2012.9,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,14.0,14.0
+W1639071727,RoClust: Role discovery for graph clustering,10.3233/wia-130259,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W183430139,Stable Community Cores in Complex Networks,10.1007/978-3-642-30287-9_10,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W1976087046,Community detection with punished similarity,10.1109/icmlc.2013.6890751,2013-07-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W1994494796,Overlapping community detection in social networks,10.1109/bibm.2013.6732729,2013-12-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W1999593525,Detecting local community structures in complex networks based on local degree central nodes,10.1016/j.physa.2012.09.012,2013-02-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2005073207,Detecting overlapping communities by seed community in weighted complex networks,10.1016/j.physa.2013.07.066,2013-12-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2006786462,Detection of community overlap according to belief propagation and conflict,10.1016/j.physa.2012.09.023,2013-02-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2022704179,Defining and evaluating network communities based on ground-truth,10.1007/s10115-013-0693-z,2013-10-04,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2036989370,An O(n2) algorithm for detecting communities of unbalanced sizes in large scale social networks,10.1016/j.knosys.2012.05.021,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2039683787,Community Detection in Directed Graphs via Node Similarity Computation,10.1049/cp.2013.2420,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2098462924,Overlapping Communities Detection Based on Link Partition in Directed Networks,10.11591/telkomnika.v11i9.3304,2013-09-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2098987837,Topic model-based link community detection with adjustable range of overlapping,10.1145/2492517.2492581,2013-08-25,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2105391774,Complex Networks Community Structure Division Algorithm Based on Multi-gene Families Encoding,10.4304/jcp.8.12.3021-3026,2013-12-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2114212875,On community detection in real-world networks and the importance of degree assortativity,10.1145/2487575.2487666,2013-08-11,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2159456266,Evaluating the Performance of Clustering Algorithms in Networks,10.1007/978-1-4614-6729-8_8,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2177362756,Weight-Discounted Symmetrization in Clustering Directed Graphs,10.4028/www.scientific.net/amr.756-759.2979,2013-09-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2315729141,Detecting hierarchical community structures in social networks using integer linear programming,10.1109/ieem.2013.6962588,2013-12-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2333493977,Algorithm for Detecting Overlapping Community in Complex Networks,10.12733/jics20101804,2013-06-10,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W235267596,Fuzzy Method for Sub-Communities Identification in Complex Networks,10.1007/978-3-642-38524-7_67,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W2483159674,Global Community Extraction in Social Network Analysis,10.4018/978-1-4666-2806-9.ch010,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W4243295559,Local Community Extraction in Social Network Analysis,10.4018/978-1-4666-2806-9.ch011,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W53083521,Detecting Communities and Corresponding Central Nodes in Large Social Networks,10.1007/978-3-642-41591-3_5,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,14.0,14.0
+W1565608089,Community detection in large‐scale networks: a survey and empirical evaluation,10.1002/wics.1319,2014-07-22,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W1980279998,Detecting network communities beyond assortativity-related attributes,10.1103/physreve.90.012806,2014-07-10,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W1983981594,A Community Divisive Algorithm Using Local Weak Links,10.1109/icitcs.2014.7021707,2014-10-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W1984431017,EgoLP: Fast and Distributed Community Detection in Billion-Node Social Networks,10.1109/icdmw.2014.158,2014-12-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2007954020,LinkSCAN*: Overlapping community detection using the link-space transformation,10.1109/icde.2014.6816659,2014-03-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2014122312,Overlapping Local Community Detection in Directed Weighted Networks,10.1109/cse.2014.232,2014-12-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2044601481,An efficient algorithm for community mining with overlap in social networks,10.1016/j.eswa.2014.01.002,2014-07-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2047066316,A Novel Approach for Detecting Community Structure in Networks,10.1109/ictai.2014.77,2014-11-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2063909949,Detecting cohesive and 2-mode communities indirected and undirected networks,10.1145/2556195.2556243,2014-02-24,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2068165399,Detecting Communities Based on Network Topology,10.1038/srep05739,2014-07-18,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2133270313,Component Detection in Directed Networks,10.1145/2661829.2662074,2014-11-03,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2150860159,Improving heuristics for network modularity maximization using an exact algorithm,10.1016/j.dam.2012.03.030,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2182874841,MDSR: An Eigenvector Approach to Core Analysis of Multiple Directed Graphs,10.1007/978-3-319-13560-1_36,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2317965808,Overlapping community detection via link partition of asymmetric weighted graph,10.1109/spac.2014.6982726,2014-10-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W2329260510,A Community Discovery Algorithm Based on Utility,10.12677/orf.2014.41003,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W3175066651,Detecting Local Community Structure Based on the Identification of Boundary Nodes in Complex Networks,10.3724/sp.j.1146.2013.01955,2014-12-19,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W50155139,Local Community Extraction for Non-overlapping and Overlapping Community Detection,10.1007/978-3-319-14717-8_8,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W70341986,Core Decomposition in Directed Networks: Kernelization and Strong Connectivity,10.1007/978-3-319-05401-8_13,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,14.0,14.0
+W1034518226,A Novel Algorithm for Finding Overlapping Communities in Networks Based on Label Propagation,10.1007/978-3-319-20472-7_35,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W1172612319,Community Detection Based on Minimum-Cut Graph Partitioning,10.1007/978-3-319-21042-1_5,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W1481925717,Generalized Modularity for Community Detection,10.1007/978-3-319-23525-7_40,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W1557264270,MCD: Mutual Clustering across Multiple Social Networks,10.1109/bigdatacongress.2015.127,2015-06-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W1756737390,Faster unfolding of communities: Speeding up the Louvain algorithm,10.1103/physreve.92.032801,2015-09-03,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W1935178541,How to Detect Communities in Large Networks,10.1007/978-3-319-22180-9_8,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2000565115,Similarity between community structures of different online social networks and its impact on underlying community detection,10.1016/j.cnsns.2014.07.002,2015-03-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2015089907,Large-scale community detection based on node membership grade and sub-communities integration,10.1016/j.physa.2015.02.004,2015-06-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2077477423,Fast and accurate determination of modularity and its effect size,10.1088/1742-5468/2015/02/p02003,2015-02-03,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2079600072,Active semisupervised community detection based on asymmetric similarity measure,10.1142/s0217979215500782,2015-05-18,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2179545910,A graph clustering algorithm based on weighted shared neighbors and links,10.1109/icsess.2015.7339183,2015-09-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2187780774,A Fast and Accurate Algorithm for Detecting Community Structure in Social Networks,10.14257/ijunesst.2015.8.1.05,2015-01-31,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2266716987,The comparison of significance of fuzzy community partition across optimization methods,10.3233/ifs-151974,2015-11-21,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2274717362,Approximation of the Maximal Alpha -- Consensus Local Community Detection Problem in Complex Networks,10.1109/sitis.2015.108,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2275533142,Local community detection based on modularity metric G,10.1142/s0217984915502152,2015-12-10,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2292532268,Scalable Community Detection through Content and Link Analysis in Social Networks,10.7508/jist.2015.04.003,2015-12-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2292938066,Residuals-based subgraph detection with cue vertices,10.1109/acssc.2015.7421401,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2294122964,Assessing Vertex Relevance based on Community Detection,10.5220/0005596300460056,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2294227318,Improve Network Clustering via Diversified Ranking,10.1007/978-3-319-21786-4_9,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2296746822,Community detection in social networks,10.14778/2794367.2794370,2015-06-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2322964461,Discovering Mesoscopic-level Structural Patterns on Social Networks: A Node-similarity Perspective,10.12785/amis/090138,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2324908484,Accelerating Link Community Detection in Social Networks,10.1109/ccbd.2015.60,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2333970820,The community structure of word association graphs,10.14794/icai.9.2014.1.113,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2341685744,Enhancing Community Detection By Affinity-based Edge Weighting Scheme,10.2172/1226950,2015-10-05,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2414915602,Identification of Neutral Members in Social Networks using a Distance and Fuzzy based Model,10.5120/21365-4389,2015-06-20,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2417772835,Community Detection in Complex Networks: Algorithms and Analysis,10.1007/978-3-662-47401-3_31,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W347783327,CenLP: A centrality-based label propagation algorithm for community detection in networks,10.1016/j.physa.2015.05.080,2015-10-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W580955258,Detecting hierarchical structure of community members in social networks,10.1016/j.knosys.2015.05.026,2015-10-01,2015,Tlate,2015,2007.0,2015.0,0.0,14.0,14.0
+W2178639984,Efficiently mining community structures in weighted social networks,10.1504/ijdmmm.2016.075969,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2234974766,Incremental Density-Based Link Clustering Algorithm for Community Detection in Dynamic Networks,10.1155/2016/1873504,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2294162017,Link community detection based on line graphs with a novel link similarity measure,10.1142/s0217979216500235,2016-03-10,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2298089676,LinkLPA: A Link‐Based Label Propagation Algorithm for Overlapping Community Detection in Networks,10.1111/coin.12087,2016-03-17,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2308971029,Conflict graph based Community Detection,10.1109/comsnets.2016.7439934,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2338082078,Put Three and Three Together,10.1145/2775108,2016-01-29,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2341432800,Overlapping Community Detection based on Network Decomposition,10.1038/srep24115,2016-04-12,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2368841069,Joint Community and Structural Hole Spanner Detection via Harmonic Modularity,10.1145/2939672.2939807,2016-08-13,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2375802956,Statistical significance across multiple optimization models for community partition,10.1142/s0217984916501876,2016-05-18,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2409053127,Uncovering fuzzy communities in networks with structural similarity,10.1016/j.neucom.2016.01.109,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2412206118,Searching For A Single Community in a Graph,10.1145/2896377.2901494,2016-06-14,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2467028315,A link density clustering algorithm based on automatically selecting density peaks for overlapping community detection,10.1142/s0217979216501678,2016-09-26,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2481861749,Improving Node Similarity for Discovering Community Structure in Complex Networks,10.1007/978-3-319-42345-6_7,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2487612863,Local Community Detection Based on Bridges Ideas,10.1007/978-3-319-40973-3_41,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2498694142,Graph Mining and Its Applications in Studying Community-Based Graph under the Preview of Social Network,10.4018/978-1-4666-9607-5.ch005,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2511889222,Genetic algorithm optimizing modularity for community detection in complex networks,10.1109/chicc.2016.7553259,2016-07-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2531220283,A local fuzzy method based on “p-strong” community for detecting communities in networks,10.1088/1674-1056/25/6/068901,2016-06-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2546508674,A Community Detection Algorithm Considering Edge Betweenness and Vertex Similarity,10.1007/978-3-319-48740-3_17,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2555729189,Discovering generalized communities in weighted networks,10.1209/0295-5075/116/28003,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2556936981,Community structure analysis using label propagation and flow-based ensemble learning,10.1109/ijcnn.2016.7727271,2016-07-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2592689039,A Fast and High Quality Approach for Overlapping Community Detection through Minimizing Conductance,10.1109/dsc.2016.75,2016-06-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2612251495,An approach to detect sub-community graph in n-community graphs using graph mining techniques,10.1109/iccic.2016.7919676,2016-12-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2614072797,A Social Network Graphics Segmentation Algorithm based on community-detection,10.1109/compcomm.2016.7924775,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2626232070,Hybrid community detection approach in multilayer social network: Scientific collaboration recommendation case study,10.1109/aiccsa.2016.7945701,2016-11-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W3191623367,Detecting overlapping community hierarchies in dynamic graphs,10.1109/asonam.2016.7752373,2016-08-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W4251705581,Graph Mining and Its Applications in Studying Community-Based Graph under the Preview of Social Network,10.4018/978-1-4666-9840-6.ch045,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W599484887,Link-Prediction Enhanced Consensus Clustering for Complex Networks,10.1371/journal.pone.0153384,2016-05-20,2016,Tlate,2016,2007.0,2016.0,0.0,14.0,14.0
+W2531904258,A New Approach to Community Graph Partition Using Graph Mining Techniques,10.4018/ijrsda.2017010105,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2552367669,An Empirical Comparison of Algorithms to Find Communities in Directed Graphs and Their Application in Web Data Analytics,10.1109/tbdata.2016.2631512,2017-09-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2552991372,A community integration strategy based on an improved modularity density increment for large-scale networks,10.1016/j.physa.2016.11.066,2017-03-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2556000452,A layer reduction based community detection algorithm on multiplex networks,10.1016/j.physa.2016.11.036,2017-04-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2584309538,IEDC: An integrated approach for overlapping and non-overlapping community detection,10.1016/j.knosys.2017.02.018,2017-05-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2590451572,Node-Centric Community Detection in Multilayer Networks with Layer-Coverage Diversification Bias,10.1007/978-3-319-54241-6_5,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2592063250,An improved algorithm for generalized community structure inference in complex networks,10.1016/j.physa.2017.02.039,2017-07-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2605248648,Overlapping Community Identification Algorithm in Directed Network,10.1016/j.procs.2017.03.105,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2606163794,A SAT-Based Framework for Overlapping Community Detection in Networks,10.1007/978-3-319-57529-2_61,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2606767623,A Structural Based Community Similarity Algorithm and Its Application in Scientific Event Detection,10.1007/978-3-319-57463-9_5,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2615266663,APPLICATION OF CUT ALGORITHM BASED ON ALGEBRAIC CONNECTIVITY TO COMMUNITY DETECTION,10.1142/s0219525917500023,2017-02-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2622262460,Mining Persistent and Discriminative Communities in Graph Ensembles,10.1145/3085504.3085532,2017-06-27,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2734553555,Overlapping Community Discovery Algorithm Based on Hierarchical Agglomerative Clustering,10.1142/s0218001418500088,2017-11-22,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2735151506,Weighting Links Based on Co-Occurrence Relationship for Community Detection Enhancement,10.1145/3089871.3089895,2017-05-25,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2737388338,Ego-Splitting Framework,10.1145/3097983.3098054,2017-08-04,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2745719948,Efficient Vector Influence Clustering Coefficient Based Directed Community Detection Method,10.1109/access.2017.2740962,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2754492900,Analysis of Communities Detection Algorithms in Complex Networks,10.5120/ijca2017915356,2017-09-15,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2755775739,Community mining using three closely joint techniques based on community mutual membership and refinement strategy,10.1016/j.asoc.2017.08.050,2017-12-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2759129006,On the Detection of Overlapped Network Communities via Weight Redistributions,10.1007/978-3-319-56246-9_16,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2765574573,Reinforcement Label Propagation Algorithm Based on History Record,10.1007/978-3-319-70139-4_35,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2765677456,A new community detection algorithm based on adding and deleting links,10.1109/icbda.2017.8078744,2017-03-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2765712738,A Unified Framework of Lightweight Local Community Detection for Different Node Similarity Measurement,10.1007/978-981-10-6805-8_23,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2783305254,Community mining algorithm of complex network based on memetic algorithm,10.1109/ispacs.2017.8266521,2017-11-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2787361373,An efficient influence based label propagation algorithm for clustering large graphs,10.1109/ictus.2017.8286044,2017-12-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2963715484,Local Edge Betweenness Based Label Propagation for Community Detection in Complex Networks,10.1109/csci.2017.150,2017-12-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W3103588369,The many facets of community detection in complex networks,10.1007/s41109-017-0023-6,2017-02-15,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W3138993756,Node-Centric Detection of Overlapping Communities in Social Networks,10.1007/978-3-319-55471-6_1,2017-01-01,2017,Tlate,2017,2007.0,2017.0,0.0,14.0,14.0
+W2592380430,Hidden community detection in social networks,10.1016/j.ins.2017.10.019,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2770533236,Node similarity and modularity for finding communities in networks,10.1016/j.physa.2017.11.110,2018-02-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2782697767,Community Discovery Research Based on Louvain Algorithm,10.2991/macmc-17.2018.82,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2790040792,Overlapping communities detection based on spectral analysis of line graphs,10.1016/j.physa.2018.01.025,2018-05-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2792551834,Entropy-based Social Network Link Partition Algorithm,10.2991/aeecs-18.2018.41,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2798226452,"Overlapping community detection in rating-based social networks through analyzing topics, ratings and links",10.1016/j.patcog.2018.04.013,2018-09-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2798656240,Which Algorithm Performs Best,10.1145/3184558.3186912,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2803468441,Uncovering the Nucleus of Social Networks,10.1145/3201064.3201075,2018-05-15,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2806754339,Optimized Label Propagation Community Detection on Big Data Networks,10.1145/3206157.3206167,2018-03-09,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2808871282,Coarsening Networks Based on Local Link Similarity for Community Detection,10.1109/compsac.2018.00051,2018-07-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2810592835,Community Mining Algorithm Based on Structural Similarity,10.1051/matecconf/201817603008,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2885231091,An Extreme Learning Machine-Based Community Detection Algorithm in Complex Networks,10.1155/2018/8098325,2018-08-06,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2885694481,Tolerance Methods in Graph Clustering: Application to Community Detection in Social Networks,10.1007/978-3-319-99368-3_6,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2895888863,Community Detection in Social Networks,10.1007/978-3-030-00084-4_15,2018-10-13,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2896742542,Behavior-based Community Detection,10.1145/3269206.3272022,2018-10-17,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2897360722,Community detection for multi-layer social network based on local random walk,10.1016/j.jvcir.2018.10.003,2018-11-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2898114280,The Inclusion Measure for Community Evaluation and Detection in Unweighted Networks,10.1109/asonam.2018.8508688,2018-08-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2898537620,Detecting Local Communities in Networks with Edge Uncertainty,10.1109/asonam.2018.8508543,2018-08-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2901024703,Uncovering the Relationship Among Overlapping Communities,10.1109/iccsp.2018.8524328,2018-04-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2902746612,Community detection via closure extension,10.1142/s012918311850119x,2018-12-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2904297078,Overlapping Community Detection Algorithm Based on Spectral and Fuzzy C-Means Clustering,10.1007/978-981-13-3044-5_36,2018-12-11,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2904894956,An Overlapping Community Detection Algorithm Based on Triangle Coarsening and Dynamic Distance,10.1007/978-981-13-3044-5_21,2018-12-11,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2905112988,Community Detection in Online Social Network Using Graph Embedding and Hierarchical Clustering,10.1007/978-3-030-01818-4_26,2018-12-07,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2907554911,Detecting Overlapping Communities in Knowledge Graphs: A Density Optimization Based Approach,10.1109/icbk.2018.00010,2018-11-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2907565172,Local Community Detection Using Greedy Algorithm with Probability,10.1007/978-3-030-05090-0_40,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2907950206,A Shapley Value Approach for Community Detection in Social Network,10.1007/978-981-13-2254-9_22,2018-12-30,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2911870606,A Community Detection Algorithm on Graph Data,10.1109/idap.2018.8620850,2018-09-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2912454517,Identifying Bipartite Subgraphs for Community Detection in Very Large Scale Cyber Networks,10.1109/bigdata.2018.8622614,2018-12-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W4289543096,Evidential Community Detection Based on Density Peaks,10.1007/978-3-319-99383-6_33,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,14.0,14.0
+W2885550325,Ensemble-based overlapping community detection using disjoint community structures,10.1016/j.knosys.2018.08.033,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2913862878,Overlapping communities detection of social network based on hybrid C-means clustering algorithm,10.1016/j.scs.2019.101436,2019-05-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2932353069,Detecting communities by suspecting the maximum degree nodes,10.1142/s0217979219501339,2019-05-20,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2936510992,Relational flexibility of network elements based on inconsistent community detection,10.1103/physreve.100.022311,2019-08-19,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2942450568,Community Detection via Neighborhood Overlap and Spanning Tree Computations,10.1007/978-3-030-19759-9_2,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2942492383,Overlapping community detection via preferential learning model,10.1016/j.physa.2019.121265,2019-08-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2943248948,Neighbor Similarity Based Agglomerative Method for Community Detection in Networks,10.1155/2019/8292485,2019-05-02,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2945472042,Communities detection in social network based on local edge centrality,10.1016/j.physa.2019.121552,2019-10-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2950283584,Counting the number of metastable states in the modularity landscape: Algorithmic detectability limit of greedy algorithms in community detection,10.1103/physreve.99.010301,2019-01-17,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2953187007,A UNIFIED COMMUNITY DETECTION ALGORITHM IN LARGE-SCALE COMPLEX NETWORKS,10.1142/s0219525919500048,2019-05-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2956205697,Link communities detection: an embedding method on the line hypergraph,10.1016/j.neucom.2019.07.003,2019-11-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2964144060,Multicores-periphery structure in networks,10.1017/nws.2018.27,2019-03-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2971077813,A Novel Community Detection Algorithm Based on Local Similarity of Clustering Coefficient in Social Networks,10.1109/access.2019.2937580,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2972954870,Organization Network Analysis Community Detection of Graphs,10.17577/ijertv8is080213,2019-09-09,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2977038247,An overlapping community detection algorithm based on node distance of line graph,10.1142/s0217984919503226,2019-09-20,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2979061111,Community Detection with Indirect Neighbors based on Granular Computing in Social Networks,10.1109/ijcnn.2019.8852345,2019-07-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2995460050,Parallel Heuristic Community Detection Method Based on Node Similarity,10.1109/access.2019.2960574,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2996207858,Community Detection Based on Joint Representation of Multi-Granular Networks,10.1109/access.2019.2958032,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W3000614433,Discovering communities of community discovery,10.1145/3341161.3342860,2019-08-27,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W3011946834,Overlapping Community Detection of Complex Network: A Survey,10.1109/pdcat46702.2019.00102,2019-12-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W3013789717,Hierarchical Semantic Community Detection in Information Networks: A Complete Information Graph Approach,10.17559/tv-20190712024843,2019-11-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W3015085655,Detection of Hierarchical Overlapping Communities in Complex Networks,10.1109/icicas48597.2019.00192,2019-12-01,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W3098800238,Reduced network extremal ensemble learning (RenEEL) scheme for community detection in complex networks,10.1038/s41598-019-50739-3,2019-10-02,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W3101125446,An Exact No Free Lunch Theorem for Community Detection,10.1007/978-3-030-36687-2_15,2019-11-26,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W4206520574,Sub-Community Graph Retrieval from a Compressed Community Graph using Graph Mining,10.35940/ijeat.a1660.109119,2019-10-10,2019,Tlate,2019,2007.0,2019.0,0.0,14.0,14.0
+W2995900950,A Proposal for a Benchmark Generator of Weakly Connected Directed Graphs,10.4236/ojmsi.2020.81002,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3005802831,Community detection in complex networks with an ambiguous structure using central node based link prediction,10.1016/j.knosys.2020.105626,2020-05-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3011638264,Modularity of Erdős‐Rényi random graphs,10.1002/rsa.20910,2020-03-20,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3017505824,Node-community membership diversifies community structures: An overlapping community detection algorithm based on local expansion and boundary re-checking,10.1016/j.knosys.2020.105935,2020-06-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3040097323,"A Novel Community Detection Algorithm Based on Paring, Splitting and Aggregating in Internet of Things",10.1109/access.2020.3006029,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3041522155,Three-Way Decisions Community Detection Model Based on Weighted Graph Representation,10.1007/978-3-030-52705-1_11,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3046680677,Divisive Algorithm Based on Node Clustering Coefficient for Community Detection,10.1109/access.2020.3013241,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3069502475,Clustering Algorithm for Community Detection in Complex Network: A Comprehensive Review,10.2174/2213275912666190710183635,2020-10-18,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3088819423,A Method for Community Partition Based on Information Granularity,10.1007/978-981-15-9031-3_36,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3102578849,Modularity in Multilayer Networks Using Redundancy-Based Resolution and Projection-Based Inter-Layer Coupling,10.1109/tnse.2019.2913325,2020-07-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3107159993,Community detection based on similarities of communication behavior in IP networks,10.1007/s12652-020-02681-w,2020-11-27,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3112963764,Detecting Overlapping Communities via Expanding Core Regions,10.1109/cds49703.2020.00054,2020-08-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3114604258,Efficient Community Detection by Exploiting Structural Properties of Real-World User-Item Graphs,10.1007/978-3-030-65347-7_2,2020-12-20,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3116440301,Overlapping Community Detection Method Based on Network Representation Learning and Density Peaks,10.1109/access.2020.3041472,2020-01-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3116737969,Towards Causal Explanations of Community Detection in Networks,10.1007/978-3-030-65347-7_14,2020-12-20,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3133106924,Research and Improvement of Community Discovery Algorithm Based on Spark for Large Scale Complicated Networks,10.1109/trustcom50675.2020.00204,2020-12-01,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3209497954,Detection of Sub Community Graph in N Community Graphs using Graph Mining,10.35940/ijeat.b4530.029320,2020-02-28,2020,Tlate,2020,2007.0,2020.0,0.0,14.0,14.0
+W3095862525,A three-stage algorithm for local community detection based on the high node importance ranking in social networks,10.1016/j.physa.2020.125420,2021-02-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3111978146,A Local-Neighborhood Information Based Overlapping Community Detection Algorithm for Large-Scale Complex Networks,10.1109/tnet.2020.3038756,2021-04-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3112362635,Discovering latent structures with integrated propagation algorithms in geographical information networks,10.1016/j.physa.2020.125661,2021-03-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3119788076,Defining and Evaluating Network Communities Based on Ground-Truth in Online Social Networks,10.1007/978-981-15-8297-4_13,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3133447782,A Novel Approach of Community Detection Using Association Rules Learning: Application to User’s Friendships of Online Social Networks,10.1007/978-3-030-66840-2_3,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3176124483,Hierarchical community discovery for multi-stage IP bearer network upgradation,10.1016/j.jnca.2021.103151,2021-09-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3177491507,Community Detection Algorithms for Cultural and Natural Heritage Data in Social Networks,10.1007/978-3-030-79157-5_32,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3180149243,Finding Important Edges in Networks through Local Information,10.1109/iccc54389.2021.9674277,2021-12-10,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3184392424,A novel fuzzy community detection method based on improved community adjacency list,10.1142/s0217979221501861,2021-07-14,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3185137435,Community Detection by Node Betweenness and Similarity in Complex Network,10.1155/2021/9986895,2021-07-23,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3202471491,Discovering Communities in Networks: A Linear Programming Approach Using Max-Min Modularity,10.15439/2021f65,2021-09-26,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3207390761,On the statistical significance of communities from weighted graphs,10.1038/s41598-021-99175-2,2021-10-13,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3212882767,On the Statistical Significance of a Community Structure,10.1109/tkde.2021.3125330,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3215188273,Hierarchical community‐discovery algorithm combining core nodes and three‐order structure model,10.1002/cpe.6669,2021-11-23,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W3215884103,Motif‐based embedding label propagation algorithm for community detection,10.1002/int.22759,2021-11-22,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W4212955554,Constant community identification in million scale networks using image thresholding algorithms,10.1145/3487351.3488350,2021-11-08,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W4394173289,Companion Data for Modularity Network Boundaries - COVID-19,10.6084/m9.figshare.14071439.v1,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W4394327982,regional community dataset.xlsx,10.6084/m9.figshare.16573856,2021-01-01,2021,Tlate,2021,2007.0,2021.0,0.0,14.0,14.0
+W2972531175,Uncovering Local Hierarchical Overlapping Communities at Scale,10.1109/tbdata.2019.2940450,2022-04-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W3188298678,Disjoint and Overlapping Community Detection in Small-World Networks Leveraging Mean Path Length,10.1109/tcss.2021.3093038,2022-04-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W3200589410,CGraM: Enhanced Algorithm for Community Detection in Social Networks,10.32604/iasc.2022.020189,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W3208234528,Density-Peak-Based Overlapping Community Detection Algorithm,10.1109/tcss.2021.3122018,2022-08-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4210395241,Community Division Algorithm Based on Node Similarity and Multi-attribute Fusion,10.1007/978-3-030-95903-6_10,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4210784936,Community Detection Using Girvan–Newman and Kernighan–Lin Bipartition Algorithms,10.1007/978-981-16-6460-1_16,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4210868080,Social Network Community-Discovery Algorithm Based on a Balance Factor,10.1155/2022/7518422,2022-02-08,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4212880325,A novel relevance-based information interaction model for community detection in complex networks,10.1016/j.eswa.2022.116607,2022-06-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4220678958,Detecting Network Communities Via Greedy Expanding Based on Local Superiority Index,10.2139/ssrn.4051538,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4220890540,Evaluating community quality based on ground-truth,10.1016/j.ins.2022.03.066,2022-06-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4281557053,A node label overlapping community division algorithm based on entropy conversion,10.1109/icsp54964.2022.9778359,2022-04-15,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4285189390,OvSbChain: An Enhanced Snowball Chain Approach for Detecting Overlapping Communities in Social Graphs,10.14569/ijacsa.2022.01305113,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4285227888,An Improved Label Initialization based Label Propagation Method for Detecting Graph Clusters in Complex Networks,10.14569/ijacsa.2022.0130588,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4285295744,A Supervised Learning Community Detection Method Based on Attachment Graph Model,10.1007/978-3-031-07472-1_22,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4293199990,Community detection in complex network based on an improved random algorithm using local and global network information,10.1016/j.jnca.2022.103492,2022-10-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4293519051,An Overlapping Community Discovery Algorithm Based on Label Propagation Constructing a K-Clique Network,10.1109/bdai56143.2022.9862735,2022-07-08,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4301523696,GraphReformCD: Graph Reformulation for Effective Community Detection in Real-World Graphs,10.1145/3487553.3524240,2022-04-25,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4307348920,CLCLP: Overlapping Community Detection in Networks Using a Combination of Link Community and Label Propagation Algorithm,10.1088/1757-899x/1258/1/012048,2022-10-01,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W4308314672,Random graph generator for leader and community detection in networks,10.1111/itor.13228,2022-11-06,2022,Tlate,2022,2007.0,2022.0,0.0,14.0,14.0
+W3181530107,ACSIMCD: A 2-phase framework for detecting meaningful communities in dynamic social networks,10.1016/j.future.2021.06.056,2021-12-01,2021,TODlate,2021,2007.0,2023.0,2.0,14.0,14.0
+W4210432992,Fast Markov Clustering Algorithm Based on Belief Dynamics,10.1109/tcyb.2022.3141598,2023-06-01,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4223960062,Set pair three-way overlapping community discovery algorithm for weighted social internet of things,10.1016/j.dcan.2022.04.004,2023-02-01,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4287547768,Resolution limit revisited: community detection using generalized modularity density,10.1088/2632-072x/acc4a4,2023-03-27,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4313432158,Community detection in large-scale real-world networks,10.1016/bs.adcom.2021.10.007,2023-01-01,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4318817049,A study on modularity density maximization: Column generation acceleration and computational complexity analysis,10.1016/j.ejor.2023.01.061,2023-09-01,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4322761889,Large-scale community detection based on core node and layer-by-layer label propagation,10.1016/j.ins.2023.02.090,2023-06-01,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4352976641,Graph Partitioning: IV. Overlapping Communities,10.1017/9781108886666.015,2023-01-05,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4361186905,Directed RIIM: finding communities in directed networks,10.1117/12.2672209,2023-03-28,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4385307684,GLOD: The Local Greedy Expansion Method for Overlapping Community Detection in Dynamic Provenance Networks,10.3390/math11153284,2023-07-26,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4385701536,A Non-overlapping Community Detection Approach Based on $$\alpha $$-Structural Similarity,10.1007/978-3-031-39831-5_19,2023-01-01,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4386884991,Unsupervised Community Detection Algorithm with Stochastic Competitive Learning Incorporating Local Node Similarity,10.3390/app131810496,2023-09-20,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4387105162,CDBRA: Community Detection Based on Random Algorithm in Social Networks,10.55529/jecnam.36.29.43,2023-09-27,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4389243586,DCC: A Cascade-Based Approach to Detect Communities in Social Networks,10.1007/978-981-99-6690-5_28,2023-12-02,2023,Tlate,2023,2007.0,2023.0,0.0,14.0,14.0
+W4312500569,Centroid-Based Multiple Local Community Detection,10.1109/tcss.2022.3226178,2024-02-01,2024,Tlate,2024,2007.0,2024.0,0.0,14.0,14.0
+W4387046310,Community Detection On Multi-layer Graph using Intra-layer and Inter-layer Linkage Graphs (CDMIILG),10.1016/j.eswa.2023.121713,2024-03-01,2024,Tlate,2024,2007.0,2024.0,0.0,14.0,14.0
+W4390474654,Network Community Detection Algorithm for Graph Networks,10.1007/978-3-031-47444-6_8,2024-01-01,2024,Tlate,2024,2007.0,2024.0,0.0,14.0,14.0
+W4394832243,Motif-based community detection in heterogeneous multilayer networks,10.1038/s41598-024-59120-5,2024-04-16,2024,Tlate,2024,2007.0,2024.0,0.0,14.0,14.0
+W4401353849,Community Discovery in Complex Network Big Data,10.4018/979-8-3693-4292-3.ch003,2024-04-05,2024,Tlate,2024,2007.0,2024.0,0.0,14.0,14.0

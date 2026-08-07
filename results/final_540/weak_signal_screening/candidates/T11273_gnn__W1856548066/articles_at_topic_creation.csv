@@ -1,11 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1856548066,Prediction of Information Diffusion Probabilities for Independent Cascade Model,10.1007/978-3-540-85567-5_9,2008-09-01,2008,TOAfirst,2008,2011.0,2011.0,3.0,57.0,,0.951,0.049
-W1985262903,Learning Information Diffusion Model for Extracting Influential Nodes in a Social Network,10.1527/tjsai.25.215,2010-01-01,2010,TOAfirst,2010,2011.0,2011.0,1.0,57.0,57.0,0.9681,0.0319
-W2061357511,OASNET,10.1145/1774088.1774314,2010-03-22,2010,TOAfirst,2010,2011.0,2011.0,1.0,57.0,57.0,0.9723,0.0276999999999999
-W2108278206,Scalable Influence Maximization in Social Networks under the Linear Threshold Model,10.1109/icdm.2010.118,2010-12-01,2010,TOAfirst,2010,2011.0,2011.0,1.0,57.0,57.0,0.9907,0.0092999999999999
-W137627111,Simulated Annealing Based Influence Maximization in Social Networks,10.1609/aaai.v25i1.7838,2011-08-04,2011,Tfirst,2011,2011.0,2011.0,0.0,57.0,57.0,0.9952,0.0048
-W2103487830,Dynamic Social Influence Analysis through Time-Dependent Factor Graphs,10.1109/asonam.2011.116,2011-07-01,2011,Tfirst,2011,2011.0,2011.0,0.0,57.0,,0.9637,0.0363
-W2128283977,Active Learning of Model Parameters for Influence Maximization,10.1007/978-3-642-23780-5_28,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,57.0,57.0,0.976,0.024
-W2144309280,Learning Diffusion Probability Based on Node Attributes in Social Networks,10.1007/978-3-642-21916-0_18,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,57.0,,0.9726,0.0273999999999999
-W2401884355,On Flow Authority Discovery in Social Networks,10.1137/1.9781611972818.45,2011-04-28,2011,Tfirst,2011,2011.0,2011.0,0.0,57.0,381.0,0.9967,0.0032999999999999
-W4251696424,Foreword,10.1016/j.disamonth.2010.11.002,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,57.0,57.0,0.9855,0.0144999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1856548066,Prediction of Information Diffusion Probabilities for Independent Cascade Model,10.1007/978-3-540-85567-5_9,2008-09-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,41.0,
+W1595257688,Selecting Information Diffusion Models over Social Networks for Behavioral Analysis,10.1007/978-3-642-15939-8_12,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,41.0,30.0
+W1985262903,Learning Information Diffusion Model for Extracting Influential Nodes in a Social Network,10.1527/tjsai.25.215,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,41.0,30.0
+W2061357511,OASNET,10.1145/1774088.1774314,2010-03-22,2010,Tfirst,2010,2010.0,2010.0,0.0,41.0,16.0
+W2103126699,Finding effectors in social networks,10.1145/1835804.1835937,2010-07-25,2010,Tfirst,2010,2010.0,2010.0,0.0,41.0,
+W2108278206,Scalable Influence Maximization in Social Networks under the Linear Threshold Model,10.1109/icdm.2010.118,2010-12-01,2010,Tfirst,2010,2010.0,2010.0,0.0,41.0,16.0

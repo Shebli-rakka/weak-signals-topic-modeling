@@ -1,12 +1,3 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1975426150,Therapeutic target database update 2014: a resource for targeted therapeutics,10.1093/nar/gkt1129,2013-11-21,2013,TODlate,2013,2013.0,2014.0,1.0,1425.0,1828.0,0.9988,0.0011999999999999
-W1974423934,Finding chemical drugs for genetic diseases,10.1016/j.drudis.2014.09.013,2014-12-01,2014,Tlate,2014,2013.0,2014.0,0.0,1425.0,1828.0,0.9905,0.0094999999999999
-W2227583040,Therapeutic target database update 2016: enriched resource for bench to clinical drug target and targeted pathway information,10.1093/nar/gkv1230,2015-11-17,2015,Tlate,2015,2013.0,2015.0,0.0,1425.0,1828.0,0.9998,0.0001999999999999
-W2787229753,Therapeutic target database update 2018: enriched resource for facilitating bench-to-clinic research of targeted therapeutics,10.1093/nar/gkx1076,2017-11-13,2017,Tlate,2017,2013.0,2017.0,0.0,1425.0,1828.0,0.9971,0.0029
-W2987928072,Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics,10.1093/nar/gkz981,2019-11-06,2019,Tlate,2019,2013.0,2019.0,0.0,1425.0,1828.0,0.9985,0.0014999999999999
-W2989754478,CMTTdb: the cancer molecular targeted therapy database,10.21037/atm.2019.10.23,2019-11-01,2019,Tlate,2019,2013.0,2019.0,0.0,1425.0,1828.0,0.9993,0.0007
-W2998462049,An omics perspective on drug target discovery platforms,10.1093/bib/bbz122,2019-11-27,2019,Tlate,2019,2013.0,2019.0,0.0,1425.0,1828.0,0.999,0.001
-W3101498208,Moving targets in drug discovery,10.1038/s41598-020-77033-x,2020-11-19,2020,Tlate,2020,2013.0,2020.0,0.0,1425.0,1828.0,0.9995,0.0004999999999999
-W3210331473,Therapeutic target database update 2022: facilitating drug discovery with enriched comparative data of targeted agents,10.1093/nar/gkab953,2021-10-28,2021,Tlate,2021,2013.0,2021.0,0.0,1425.0,1828.0,0.9999,9.9999999999989e-05
-W2889722506,Large-scale investigation of the reasons why potentially important genes are ignored,10.1371/journal.pbio.2006643,2018-09-18,2018,TODlate,2018,2013.0,2022.0,4.0,1425.0,1828.0,0.9974,0.0026
-W4386758612,TTD: Therapeutic Target Database describing target druggability information,10.1093/nar/gkad751,2023-09-15,2023,Tlate,2023,2008.0,2023.0,0.0,926.0,1828.0,1.0,0.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2227583040,Therapeutic target database update 2016: enriched resource for bench to clinical drug target and targeted pathway information,10.1093/nar/gkv1230,2015-11-17,2015,TOAlate,2015,2019.0,2022.0,7.0,1147.0,1147.0
+W4386758612,TTD: Therapeutic Target Database describing target druggability information,10.1093/nar/gkad751,2023-09-15,2023,Tlate,2023,2019.0,2023.0,0.0,1147.0,1147.0

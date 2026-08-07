@@ -3,24 +3,23 @@
   "candidate_id": "T10320_neural_networks__W58609180",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 37,
-      "Tfirst": 4,
-      "Tlate": 154
+      "TODlate": 2,
+      "Tlate": 188
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 205,
-    "articles_integrated_after_creation": 195,
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 201,
+    "articles_integrated_after_creation": 190,
     "creation_taxonomy_counts": {
       "TOAfirst": 10,
-      "Tfirst": 1
+      "Tfirst": 2
     }
   },
   "date": "1999-01-01",
   "doi": "10.1007/978-1-4471-0877-1_10",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 6,
-  "max_toalate_votes": 2,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 3,
   "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
@@ -31,16 +30,16 @@
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d20_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T10320_neural_networks/bge_m3/d20_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/bge_m3/d20_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 1999,
-    "TI": 2002.0,
-    "TT": 2002.0,
-    "final_global_topic_id": 1148.0,
-    "global_topic_id_at_TI": 324.0,
-    "integration_delay_years": 3.0,
+    "TI": 2009.0,
+    "TT": 2009.0,
+    "final_global_topic_id": 670.0,
+    "global_topic_id_at_TI": 670.0,
+    "integration_delay_years": 10.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Continual Prediction using LSTM with Forget Gates",

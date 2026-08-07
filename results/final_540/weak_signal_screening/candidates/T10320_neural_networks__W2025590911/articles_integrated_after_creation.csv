@@ -1,34 +1,471 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2028232401,Adaptive classification of urinary sediment images using feedback training,10.1002/1520-684x(200102)32:23.0.co;2-6,2001-01-01,2001,TODlate,2001,1981.0,2010.0,9.0,9.0,1023.0,0.983,0.017
-W2049427766,Prediction of Density Flow Plunging Depth in Dam Reservoirs: An Artificial Neural Network Approach,10.1002/clen.200900238,2010-03-01,2010,Tlate,2010,1981.0,2010.0,0.0,9.0,1023.0,0.9833,0.0167
-W1971486607,River suspended sediment estimation by climatic variables implication: Comparative study among soft computing techniques,10.1016/j.cageo.2012.02.007,2012-06-01,2012,Tfirst,2012,2012.0,2012.0,0.0,1023.0,1023.0,0.9898,0.0101999999999999
-W2056857902,Appraisal of soft computing techniques in prediction of total bed material load in tropical rivers,10.1007/s12040-012-0138-1,2012-02-01,2012,Tfirst,2012,2012.0,2012.0,0.0,1023.0,1023.0,0.9903,0.0097
-W4238491535,Suspended sediment concentration estimation using artificial neural networks and neural-fuzzy inference system case study: Karaj Dam,10.17485/ijst/2012/v5i8.6,2012-08-20,2012,Tfirst,2012,2012.0,2012.0,0.0,1023.0,1023.0,0.963,0.037
-W2184519285,"Comparative Study of MLP and RBF Neural Networks for Estimation of Suspended Sediments in Pari River, Perak",10.19026/rjaset.7.740,2014-05-10,2014,Tlate,2014,2012.0,2014.0,0.0,1023.0,1023.0,0.9911,0.0089
-W1890988997,Discussion of “Inductive Group Method of Data Handling Neural Network Approach to Model Basin Sediment Yield” by Vaibhav Garg,10.1061/(asce)he.1943-5584.0001295,2015-11-01,2015,Tlate,2015,2012.0,2015.0,0.0,1023.0,1023.0,0.9071,0.0928999999999999
-W2336021816,Suspended sediment concentration estimation by stacking the genetic programming and neuro-fuzzy predictions,10.1016/j.asoc.2016.03.009,2016-08-01,2016,Tlate,2016,2012.0,2016.0,0.0,1023.0,1023.0,0.9495,0.0504999999999999
-W2416755343,A new approach for modeling suspended sediment: Evolutionary fuzzy approach,10.5194/hess-2016-213,2016-05-31,2016,Tlate,2016,2012.0,2016.0,0.0,1023.0,1023.0,0.9811,0.0189
-W2542955687,Assessment of several nonlinear methods in forecasting suspended sediment concentration in streams,10.2166/nh.2016.219,2016-10-27,2016,Tlate,2016,2012.0,2016.0,0.0,1023.0,1023.0,0.9978,0.0021999999999999
-W2605054654,A comparative study of three different learning algorithms applied to ANFIS for predicting daily suspended sediment concentration,10.1016/j.ijsrc.2017.03.007,2017-09-01,2017,Tlate,2017,2012.0,2017.0,0.0,1023.0,1023.0,0.9951,0.0049
-W2727527425,Investigating the extrapolation performance of neural network models in suspended sediment data,10.1080/02626667.2017.1349316,2017-07-19,2017,Tlate,2017,2012.0,2017.0,0.0,1023.0,1023.0,0.9754,0.0245999999999999
-W2779065732,Forecasting of Suspended Sediment in Rivers Using Artificial Neural Networks Approach,10.22161/ijaers.4.12.14,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,1023.0,1023.0,0.9855,0.0144999999999999
-W2783448417,Modelling sediment concentration using back propagation neural network and regression coupled with genetic algorithm,10.1016/j.procs.2017.12.013,2018-01-01,2018,Tlate,2018,2012.0,2018.0,0.0,1023.0,1023.0,0.9222,0.0777999999999999
-W2790802551,Valid approximation of spatially distributed grain size distributions – A priori information encoded to a feedforward network,10.1016/j.cageo.2018.01.007,2018-04-01,2018,Tlate,2018,2012.0,2018.0,0.0,1023.0,1023.0,0.9721,0.0279
-W2804629289,Visual Analysis to Investigate the Capability of ANFIS in Modelling Hydrological Relationship Using Synthetic Dataset,10.1166/asl.2018.12989,2018-10-01,2018,Tlate,2018,2012.0,2018.0,0.0,1023.0,1023.0,0.927,0.0729999999999999
-W2978560988,Prediction of Suspended Sediment Load Using Data-Driven Models,10.3390/w11102060,2019-10-02,2019,Tlate,2019,2012.0,2019.0,0.0,1023.0,1023.0,0.9876,0.0123999999999999
-W3016773840,Suspended sediment prediction using integrative soft computing models: on the analogy between the butterfly optimization and genetic algorithms,10.1080/10106049.2020.1753821,2020-07-29,2020,Tlate,2020,2012.0,2020.0,0.0,1023.0,1023.0,0.949,0.051
-W3047481506,Improvement of the efficiency of artificial neural network model in suspended sediment simulation using particle swarm optimization algorithm,10.22092/ijwmse.2019.125871.1638,2020-09-22,2020,Tlate,2020,2012.0,2020.0,0.0,1023.0,1023.0,0.9242,0.0757999999999999
-W3081693694,"Estimation of Sediment Load Using Adaptive Neuro-Fuzzy Inference System at Indus River Basin, India",10.1007/978-981-15-5679-1_40,2020-08-30,2020,Tlate,2020,2012.0,2020.0,0.0,1023.0,1023.0,0.9869,0.0131
-W3105351184,Implementation of hybrid particle swarm optimization-differential evolution algorithms coupled with multi-layer perceptron for suspended sediment load estimation,10.1016/j.catena.2020.105024,2021-03-01,2021,Tlate,2021,2012.0,2021.0,0.0,1023.0,1023.0,0.9764,0.0235999999999999
-W3133683875,Hybrid FLC-LMS Algorithm for Predicting Sediment Volume in the River,10.22266/ijies2021.0430.36,2021-04-30,2021,Tlate,2021,2012.0,2021.0,0.0,1023.0,1023.0,0.9544,0.0455999999999999
-W3144841829,Suspended sediment load prediction using long short-term memory neural network,10.1038/s41598-021-87415-4,2021-04-09,2021,Tlate,2021,2012.0,2021.0,0.0,1023.0,1023.0,0.9839,0.0161
-W3163758790,Effectiveness of heuristic approach for daily sediment flow prediction of Koyna river basin,10.5958/2455-7145.2021.00004.7,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,1023.0,1023.0,0.9413,0.0586999999999999
-W3216804127,"MLP-WOA Is a Successful Algorithm for Estimating Sediment Load in Kalahandi Gauge Station, India",10.1007/978-981-16-5120-5_25,2021-11-23,2021,Tlate,2021,2012.0,2021.0,0.0,1023.0,1023.0,0.9795,0.0204999999999999
-W4220755073,A Novel Approach for Estimation of Sediment Load in Dam Reservoir With Hybrid Intelligent Algorithms,10.3389/fenvs.2022.821079,2022-03-22,2022,Tlate,2022,2012.0,2022.0,0.0,1023.0,1023.0,0.9508,0.0492
-W4293774972,Application of Hybrid ANFIS-CSA Model in Suspended Sediment Load Prediction,10.1007/978-981-19-2980-9_24,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,1023.0,1023.0,0.9637,0.0363
-W4295941506,"Design of Hybrid Soft Computing Techniques for Estimation of Suspended Sediment Yield in Krishna River, India",10.1007/978-981-19-1484-3_13,2022-09-16,2022,Tlate,2022,2012.0,2022.0,0.0,1023.0,1023.0,0.9774,0.0225999999999999
-W4323545149,Predicting longitudinal dispersion coefficient using ensemble models and optimized multi-layer perceptron models,10.1016/j.asej.2023.102223,2023-12-01,2023,Tlate,2023,2012.0,2023.0,0.0,1023.0,1023.0,0.9418,0.0582
-W4375927577,River Water Suspended Sediment Predictive Analytics Using Artificial Neural Network and Convolutional Neural Network Approach: A Review,10.1007/978-3-031-26580-8_10,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,1023.0,1023.0,0.9207,0.0793
-W4393165624,Geneticizing input selection based advanced neural network model for sediment prediction in different climate zone,10.1016/j.asej.2024.102760,2024-07-01,2024,Tlate,2024,2012.0,2024.0,0.0,1023.0,1023.0,0.941,0.059
-W4396666724,"Predicting reservoir sedimentation using multilayer perceptron – Artificial neural network model with measured and forecasted hydrometeorological data in Gibe-III reservoir, Omo-Gibe River basin, Ethiopia",10.1016/j.jenvman.2024.121018,2024-05-01,2024,Tlate,2024,2012.0,2024.0,0.0,1023.0,1023.0,0.9709,0.0291
-W4396778459,A comparative survey between cascade correlation neural network (CCNN) and feedforward neural network (FFNN) machine learning models for forecasting suspended sediment concentration,10.1038/s41598-024-61339-1,2024-05-09,2024,Tlate,2024,2012.0,2024.0,0.0,1023.0,1023.0,0.9798,0.0201999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2039960108,Comparative analysis of fuzzy inference systems for water consumption time series prediction,10.1016/j.jhydrol.2009.06.013,2009-08-01,2009,TODlate,2009,2002.0,2010.0,1.0,414.0,891.0
+W2541999674,GA -RBF model and its application in evaluation of water quality,10.1109/peits.2009.5406848,2009-12-01,2009,TODlate,2009,2002.0,2010.0,1.0,414.0,891.0
+W1483725650,RBF Neural Network Using Improved Differential Evolution for Groundwater Table Prediction,10.1109/cise.2010.5676973,2010-12-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1820211234,"Neural Network Model for Prediction of Discharged from the Catchments of Langat River, Malaysia",10.31436/iiumej.v7i1.74,2010-09-29,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1969158651,Improved differential evolution based BP neural network for prediction of groundwater table,10.1109/kam.2010.5646232,2010-10-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1972082561,Comparison of ANN and principal component analysis-multivariate linear regression models for predicting the river flow based on developed discrepancy ratio statistic,10.1016/j.eswa.2010.02.020,2010-08-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1975289874,Novel method for mid-long term runoff forecasting,10.1109/iccasm.2010.5623232,2010-10-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1979344016,"Neural network modeling of dissolved oxygen in the Gruža reservoir, Serbia",10.1016/j.ecolmodel.2009.12.023,2010-04-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1982969742,Comparative analysis of neural network techniques for predicting water consumption time series,10.1016/j.jhydrol.2010.01.005,2010-04-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1990839698,Generalized regression neural networks for municipal water consumption prediction,10.1080/00949650903520118,2010-04-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W1998969795,GROUNDWATER LEVEL FORECASTING USING FEED FORWARD NEURAL NETWORK TRAINED WITH DIFFERENT ALGORITHMS,10.1080/09715010.2010.10514986,2010-01-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W2038859079,Analysis on Channel Cubage of the North Branch of the Yangtze River Estuary with BP Artificial Neural Network,10.1109/icbbe.2010.5518279,2010-06-01,2010,Tlate,2010,2009.0,2010.0,0.0,891.0,891.0
+W2064917010,Evolutionary product unit based neural networks for hydrological time series analysis,10.2166/hydro.2010.099,2010-12-22,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W2116654554,Hybrid Neural Networks as Prediction Models,10.1007/978-3-642-13232-2_12,2010-01-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W2152863379,Groundwater Level Prediction Using SOM-RBFN Multisite Model,10.1061/(asce)he.1943-5584.0000218,2010-08-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W2540954095,Differential evolution-optimized general regression neural network and application to forecasting water demand in Yellow River Basin,10.1109/icise.2010.5690108,2010-12-01,2010,Tlate,2010,2002.0,2010.0,0.0,414.0,891.0
+W2107244109,Prediction of water table depth in a hard rock basin by using artificial neural network,10.5897/ijwree.9000045,2010-06-30,2010,TODlate,2010,2002.0,2011.0,1.0,414.0,891.0
+W1487334016,An Empirical Analysis of MLP Neural Networks Applied to Streamflow Forecasting,10.1109/tla.2011.5893775,2011-06-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W1854292329,Genetic Programming for Prediction of Water Flow and Transport of Solids in a Basin,10.1007/978-3-642-21326-7_25,2011-01-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W1966978266,Using artificial neural network for reservoir water quality analysis in Taiwan,10.1109/cecnet.2011.5769286,2011-04-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1008.0,891.0
+W2012115734,Autonomous neural models applied to medium-term water inflow forecasting,10.1109/isap.2011.6082236,2011-09-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2024022426,Water-Inflow Forecast of Submarine Tunnel Based on BP Neural Networks,10.4028/www.scientific.net/amm.90-93.2173,2011-09-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2024373922,Artificial Intelligence in River Quality Assessment,10.1109/iciii.2011.125,2011-11-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1008.0,891.0
+W2055228777,Artificial neural network model as a potential alternative for groundwater salinity forecasting,10.1016/j.jhydrol.2010.12.016,2011-02-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2064570777,Estimation of water quality characteristics at ungauged sites using artificial neural networks and canonical correlation analysis,10.1016/j.jhydrol.2011.05.024,2011-08-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1008.0,891.0
+W2090612963,Depth-Integrated Estimation of Dissolved Oxygen in a Lake,10.1061/(asce)ee.1943-7870.0000376,2011-10-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1008.0,891.0
+W2107695370,Research on prediction of water quality of water reservoir with combined Multiple Neural Networks model,10.1109/icetce.2011.5774260,2011-04-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1008.0,891.0
+W2142133482,Applying data mining and HPC for water quality assessment and prediction,10.1109/icacc.2011.6016460,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1008.0,891.0
+W2162119469,Comparison of two data-driven approaches for daily river flow forecasting,10.36334/modsim.2011.c1.fernando,2011-12-12,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2169707451,Hybrid Neural Network Models for Hydrologic Time Series Forecasting Based on Genetic Algorithm,10.1109/cso.2011.147,2011-04-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2285856228,"Exploiting Two Intelligent Models to Predict Water Level: A field study of Urmia lake, Iran",10.5281/zenodo.1084753,2011-03-27,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2314132665,Infilling Maxima Annual Monthly Flows using Feedforward Backpropagation (BP) Artificial Neural Networks (ANNs),10.2316/p.2011.717-050,2011-01-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2331968669,Groundwater modeling using hybrid of artificial neural network with genetic algorithm,10.5897/ajar11.1892,2011-11-12,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2601880252,River Bedup Catchment Water Level Prediction Using Pre-developed ANN Model of Siniawan Catchment,10.33736/jcest.86.2011,2011-03-01,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W3217340302,"Exploiting Two Intelligent Models to Predict Water Level: A Field Study of Urmia Lake, Iran",10.5281/zenodo.1084754,2011-03-27,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W4251496368,Application of Levenberg-Marquardt Optimization Algorithm Based Multilayer Neural Networks for Hydrological Time Series Modeling,10.11121/ijocta.01.2011.00038,2011-06-30,2011,Tlate,2011,2002.0,2011.0,0.0,414.0,891.0
+W2049427766,Prediction of Density Flow Plunging Depth in Dam Reservoirs: An Artificial Neural Network Approach,10.1002/clen.200900238,2010-03-01,2010,TODlate,2010,2009.0,2012.0,2.0,891.0,891.0
+W1513483982,Genetic Programming: A Novel Computing Approach in Modeling Water Flows,10.5772/48179,2012-10-18,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W1901296383,Hydrological Process Modelling using RBNN - A Neural Network Computing Technique,10.52151/jae2012492.1474,2012-06-30,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W1971486607,River suspended sediment estimation by climatic variables implication: Comparative study among soft computing techniques,10.1016/j.cageo.2012.02.007,2012-06-01,2012,Tlate,2012,2009.0,2012.0,0.0,891.0,891.0
+W1982660251,Forecasting water level of river using Neuro-Genetic algorithm,10.11001/jksww.2012.26.4.547,2012-08-15,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W1998080234,Application of Artificial Neural Networks for the Prediction of Water Quality Variables in the Nile Delta,10.4236/jwarp.2012.46044,2012-01-01,2012,Tlate,2012,2011.0,2012.0,0.0,1008.0,891.0
+W2000202197,Forecasting daily stream flows using artificial intelligence approaches,10.1080/09715010.2012.721189,2012-09-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2018219591,Application of Artificial Neural Network to Predict TDS in Talkheh Rud River,10.1061/(asce)ir.1943-4774.0000402,2012-04-01,2012,Tlate,2012,2011.0,2012.0,0.0,1008.0,891.0
+W2027333203,"Modeling of Dissolved Oxygen Concentration Using Different Neural Network Techniques in Foundation Creek, El Paso County, Colorado",10.1061/(asce)ee.1943-7870.0000511,2012-06-01,2012,Tlate,2012,2011.0,2012.0,0.0,1008.0,891.0
+W2034533695,A Prediction Model Base on Evolving Neural Network Using Genetic Algorithm Coupled with Simulated Annealing for Water-level,10.1109/cso.2012.203,2012-06-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2044902638,Utilizing artificial neural network for forecasting groundwater table depths fluctuations,10.1260/1708-5284.9.6.509,2012-12-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2052810975,Water Demand Forecasting in Hubei Province with BP Neural Network Model,10.4028/www.scientific.net/amr.599.701,2012-11-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2055901254,Product-Units neural networks for catchment runoff forecasting,10.1016/j.advwatres.2012.05.016,2012-12-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2055964485,Water quality modeling using artificial intelligence-based tools,10.2495/dne-v7-n3-300-309,2012-09-05,2012,Tlate,2012,2011.0,2012.0,0.0,1008.0,891.0
+W2056857902,Appraisal of soft computing techniques in prediction of total bed material load in tropical rivers,10.1007/s12040-012-0138-1,2012-02-01,2012,Tlate,2012,2009.0,2012.0,0.0,891.0,891.0
+W2060861852,Dynamic nonlinear state-space model with a neural network via improved sequential learning algorithm for an online real-time hydrological modeling,10.1016/j.jhydrol.2012.08.001,2012-10-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2069626650,Prediction of water quality parameters in a reservoir using artificial neural networks,10.2495/dne-v7-n3-310-319,2012-09-05,2012,Tlate,2012,2011.0,2012.0,0.0,1008.0,891.0
+W2106489581,River-Flow Forecasting Using Higher-Order Neural Networks,10.1061/(asce)he.1943-5584.0000486,2012-05-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2120304879,Forecasting Water Level Fluctuations of Urmieh Lake Using Gene Expression Programming and Adaptive Neuro-Fuzzy Inference System,10.1260/1759-3131.3.2.109,2012-06-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2138803783,Comparative analysis of performance of neural network and neuro-fuzzy model in prediction of groundwater table fluctuation,10.1504/ijhst.2012.049186,2012-01-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2165448335,ANN‐BASED MODEL FOR PLANNING OF GROUNDWATER DEVELOPMENT FOR AGRICULTURAL USAGE,10.1002/ird.686,2012-01-05,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2199377475,Neural-Based Decision Trees Classification Techniques: A Case Study in Water Resources Management,10.1007/978-3-642-25781-0_57,2012-01-01,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W4238491535,Suspended sediment concentration estimation using artificial neural networks and neural-fuzzy inference system case study: Karaj Dam,10.17485/ijst/2012/v5i8.6,2012-08-20,2012,Tlate,2012,2009.0,2012.0,0.0,891.0,891.0
+W44311265,"APLIKASI ALGORITMA BACKPROPAGATION FEEDFORWARD NEURAL NETWORKS UNTUK PREDIKSI ALIRAN SUNGAI (STUDI KASUS DAS GUMBASA, PALU SULTENG)",10.22487/2450766x.2009.v6.i2.19,2012-02-20,2012,Tlate,2012,2002.0,2012.0,0.0,414.0,891.0
+W2083536291,IRFAM: Integrated Rule-Based Fuzzy Adaptive Resonance Theory Mapping System for Watershed Modeling,10.1061/(asce)he.1943-5584.0000285,2011-01-01,2011,TODlate,2011,2009.0,2013.0,2.0,891.0,891.0
+W2003623399,Daily suspended sediment load prediction using artificial neural networks and support vector machines,10.1016/j.jhydrol.2012.11.048,2013-01-01,2013,Tlate,2013,2009.0,2013.0,0.0,891.0,891.0
+W2011722613,A genetic programming technique for lake level modeling,10.2166/nh.2013.069,2013-09-20,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2012572451,Klang River–Level Forecasting Using ARIMA and ANFIS Models,10.5942/jawwa.2013.105.0106,2013-09-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2028573940,Predicting groundwater level fluctuations with meteorological effect implications—A comparative study among soft computing techniques,10.1016/j.cageo.2013.01.007,2013-07-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2034872353,Regression-based Daugava River Flood Forecasting and Monitoring,10.2478/itms-2013-0021,2013-01-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2046365879,Application of Fuzzy Logic Techniques in Estimating the Regional Index Flow for Michigan,10.13031/2013.42594,2013-01-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2082078679,Analysis of Impact of Hydrologic Data on Neuro-Fuzzy Technique Result,10.12652/ksce.2013.33.4.1413,2013-07-30,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2084890651,Salinity Time Series Prediction and Forecasting Using Dynamic Neural Networks in the Qiantang River Estuary,10.1007/978-1-4614-7010-6_79,2013-01-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2087001535,PARTIAL LEAST SQUARES REGRESSION BASED VARIABLES SELECTION FOR WATER LEVEL PREDICTIONS,10.3844/ajassp.2013.322.330,2013-04-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2090968154,Urmia Lake level forecasting using Brain Emotional Learning (BEL),10.1109/iccke.2013.6682804,2013-10-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2102561964,Improving applicability of neuro-genetic algorithm to predict short-term water level: a case study,10.2166/hydro.2013.011,2013-07-10,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2154106874,Freeze Up Water Temperature Forecast for the Yellow River Using Adaptive-Networks-Based Fuzzy Inference System,10.1061/9780784412947.221,2013-05-28,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2341663230,Application of artificial neural networks for flood forecasting.,10.30955/gnj.000305,2013-04-29,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2465517787,Artificial Neural Network Methods Applied to Forecasting River Levels,10.21168/rbrh.v18n4.p45-54,2013-01-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W2494549825,ANN Modeling of Monthly and Weekly Behaviour of the Runoff of Kali River Catchment,10.9790/1684-0953235,2013-01-01,2013,Tlate,2013,2002.0,2013.0,0.0,414.0,891.0
+W1555634489,Neural Network Approach In Water Quality Data Analysis For The River Narmada,10.5138/bjdmn.v4i2.1600,2014-01-01,2014,Tlate,2014,2011.0,2014.0,0.0,1008.0,891.0
+W1977084720,Rainfall-Runoff relationship for streamflow discharge forecasting by ANN modelling,10.1109/wcst.2014.7030090,2014-12-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W1978011392,Selection of smoothing parameter estimators for general regression neural networks – Applications to hydrological and water resources modelling,10.1016/j.envsoft.2014.05.010,2014-09-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W1983373379,"Generalized regression neural network-based approach for modelling hourly dissolved oxygen concentration in the Upper Klamath River, Oregon, USA",10.1080/09593330.2013.878396,2014-01-22,2014,Tlate,2014,2011.0,2014.0,0.0,1008.0,891.0
+W1990352335,Artificial neural network based equation to estimate head loss along drip irrigation laterals,10.7127/rbai.v8n200224,2014-04-25,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2026337966,Comparing large number of metaheuristics for artificial neural networks training to predict water temperature in a natural river,10.1016/j.cageo.2013.12.013,2014-03-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2053557102,Application of BP Neutral Networks to Water Demand Prediction of Shenyang City Based on Principle Component Analysis,10.1109/icicta.2014.219,2014-10-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2068764413,A Bio-Inspired Prediction Method for Water Quality in a Cyber-Infrastructure Architecture,10.1109/cisis.2014.51,2014-07-01,2014,Tlate,2014,2011.0,2014.0,0.0,1008.0,891.0
+W2080921746,"Modeling of stage–discharge relationship for Gharraf River, southern Iraq using backpropagation artificial neural networks, M5 decision trees, and Takagi–Sugeno inference system technique: a comparative study",10.1007/s13201-014-0258-7,2014-12-18,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2184519285,"Comparative Study of MLP and RBF Neural Networks for Estimation of Suspended Sediments in Pari River, Perak",10.19026/rjaset.7.740,2014-05-10,2014,Tlate,2014,2009.0,2014.0,0.0,891.0,891.0
+W2241406550,A Neural Network Framework to Estimate Groundwater Levels in the Mississippi River Valley Shallow Alluvial Aquifer,10.13031/aim.20141897470,2014-07-16,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2247647918,PREDICTION OF TIGRIS RIVER DISCHARGE IN BAGHDAD CITY USING ARTIFICAL NEURAL NETWORKS,10.30572/2018/kje/521325,2014-09-15,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2319739641,Flood Prediction Model using Artificial Neural Network,10.7753/ijcatr0307.1016,2014-07-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2321192266,High Order Pseudo Mac Laurin Feedforward Backpropagation Artificial Neural Networks: Infilling Mean Annual Flows,10.2316/p.2014.816-019,2014-01-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2323878084,Uncertainty Analysis of Monthly Streamflow Forecasting,10.12944/cwe.9.3.40,2014-12-31,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2344516029,پیش بینی جریان رودخانه با محاسبات نرم,10.22067/jsw.v0i0.25389,2014-06-14,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W2566867298,Artificial Neural Network Model for Managing and Forecasting Water Reservoir Discharge (Hemren Reservoir as A Case Study),10.24237/djes.2014.07409,2014-12-01,2014,Tlate,2014,2002.0,2014.0,0.0,414.0,891.0
+W1940536688,Use of Back-propagation Artificial Neural Networks for Groundwater Level Simulation,10.3233/ajw-2008-5_1_10,2008-01-01,2008,TOAlate,2008,2009.0,2015.0,7.0,891.0,891.0
+W2149654898,Combination of Genetic Algorithm and Support Vector Machine for Daily Flow Forecasting,10.1109/icnc.2008.171,2008-01-01,2008,TOAlate,2008,2009.0,2015.0,7.0,891.0,891.0
+W2028075025,ARTIFICIAL NEURAL NETWORKS AND FUZZY APPROACHES IN REMOTELY SENSED DATA ANALYSIS,10.1080/09715010.2009.10514976,2009-01-01,2009,TODlate,2009,2009.0,2015.0,6.0,891.0,891.0
+W2091004080,Determination of relationship between hardness and groundwater quality parameters by neural networks,10.5004/dwt.2009.855,2009-11-01,2009,TODlate,2009,2009.0,2015.0,6.0,891.0,891.0
+W2147263376,Runoff forecasting using fuzzy support vector regression,10.1109/ispacs.2009.4806713,2009-02-01,2009,TODlate,2009,2009.0,2015.0,6.0,891.0,891.0
+W2326131123,The Development of a Neural-Based Biomarker Forecasting Tool for Classifying Recreational Water Quality,10.1061/41036(342)299,2009-05-12,2009,TODlate,2009,2009.0,2015.0,6.0,891.0,891.0
+W1998381402,Research on the growth model of aquaculture organisms based on neural network expert system,10.1109/icnc.2010.5584492,2010-08-01,2010,TODlate,2010,2009.0,2015.0,5.0,891.0,891.0
+W2004445488,"Prediction of water table depth in western region, Orissa using BPNN and RBFN neural networks",10.1016/j.jhydrol.2010.09.003,2010-11-01,2010,TODlate,2010,2009.0,2015.0,5.0,891.0,891.0
+W2010690580,ACO Optimizing Neural Network for Macroscopic Water Distribution System Modeling,10.1109/icicci.2010.109,2010-06-01,2010,TODlate,2010,2009.0,2015.0,5.0,891.0,891.0
+W2062020409,General regression neural network forecasting model based on PSO algorithm in water demand,10.1109/kam.2010.5646238,2010-10-01,2010,TODlate,2010,2009.0,2015.0,5.0,891.0,891.0
+W2136666678,A Study on Roughness Coefficient Using BP Neural Network,10.4304/jcp.5.9.1356-1363,2010-09-02,2010,TODlate,2010,2009.0,2015.0,5.0,891.0,891.0
+W2178585703,Methods and tools for data mining of intensity variability inlet to municipal wastewater treatment plant,10.21936/si2010_v31.n2b.417,2010-06-01,2010,TODlate,2010,2009.0,2015.0,5.0,891.0,891.0
+W1998863178,Comparison of genetic programming with neuro-fuzzy systems for predicting short-term water table depth fluctuations,10.1016/j.cageo.2010.11.010,2011-10-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W2015225054,Research on prediction of water resource based on LVQ network,10.1109/iceceng.2011.6057557,2011-09-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W2015443405,Application of Integrated Back-Propagation Network and Self-Organizing Map for Groundwater Level Forecasting,10.1061/(asce)wr.1943-5452.0000121,2011-07-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W2025501442,Prediction of toxic metals concentration using artificial intelligence techniques,10.1007/s13201-011-0016-z,2011-11-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W2093486330,Hydrologic data exploration and river flow forecasting using self-organizing map and support vector regression,10.1109/iwaci.2011.6160029,2011-10-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W2121676496,An recurrent neural network application to forecasting the quality of water diversion in the water source of Lake Taihu,10.1109/rsete.2011.5964444,2011-06-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W2545762639,Prediction of the Dead Sea water level using neural networks,10.1109/isiict.2011.6149610,2011-11-01,2011,TODlate,2011,2009.0,2015.0,4.0,891.0,891.0
+W1418204277,Prediction of Dissolved Oxygen Content in Aquaculture of Hyriopsis Cumingii Using Elman Neural Network,10.1007/978-3-642-27275-2_57,2012-01-01,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W1976786502,Comment on “Artificial neural network model as a potential alternative for groundwater salinity forecasting” by Pallavi Banerjee et al. [J. Hydrol. 398 (2011) 212–220],10.1016/j.jhydrol.2011.12.012,2012-02-01,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W1988764475,A New PSO-RBF Model for Groundwater Quality Assessment,10.4028/www.scientific.net/amr.463-464.922,2012-02-10,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W2004576754,Decision Support System for Water Distribution Systems Based on Neural Networks and Graphs,10.1109/uksim.2012.52,2012-03-01,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W2085422144,Freshwater Algal Bloom Prediction by Support Vector Machine in Macau Storage Reservoirs,10.1155/2012/397473,2012-01-01,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W2109728912,Prediction of water quality parameter in Jajrood River basin: Application of multi layer perceptron (MLP) perceptron and radial basis function networks of artificial neural networks (ANNs),10.5897/ajar11.1645,2012-07-31,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W2118734179,Implementation of Cuckoo Search in RBF Neural Network for Flood Forecasting,10.1109/cicsyn.2012.15,2012-07-01,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W2319944402,Neuro-fuzzy modelling and forecasting in water resources,10.5897/sre11.2164,2012-06-28,2012,TODlate,2012,2009.0,2015.0,3.0,891.0,891.0
+W1550665166,Recurrent Neural Network Based Approach for Solving Groundwater Hydrology Problems,10.5772/51598,2013-01-16,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2032382520,The BP Neural Network Model of Soil Water-Salt Dynamic State Analysis,10.4028/www.scientific.net/amr.668.928,2013-03-01,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2081602615,Dealing with missing sensor values in predicting shellfish farm closure,10.1109/issnip.2013.6529815,2013-04-01,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2093183466,Applications of Reservoir Sensitivity Prediction Based on Quantum Neural Networks,10.4028/www.scientific.net/amr.712-715.2428,2013-06-27,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2114696486,An Accurate Heave Signal Prediction Using Artificial Neural Network,10.14741/ijmcr/2/5/2014/19,2013-01-01,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2144464370,Groundwater Analysis and Numerical Simulation Based on Grey Theory,10.19026/rjaset.6.3855,2013-07-30,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2166092530,Sodium Adsorption Ratio (SAR) Prediction of the halghazi River Using Artificial Neural Network (ANN) Iran,10.12944/cwe.8.2.02,2013-08-29,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2168978392,Hydroclimatic streamflow prediction using Least Square-Support Vector Regression,10.1080/09715010.2013.819705,2013-09-01,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2322108555,Application of a Hybrid ARIMA and Neural Network Model to Water Quality Time Series Forecasting,10.4156/jcit.vol8.issue4.8,2013-02-28,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2332474383,Modeling of Dissolved Oxygen in River Water Using Artificial Intelligence Techniques,10.3808/jei.201300248,2013-12-20,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W2955464848,"An accelerated particle swarm optimization training algorithm for RBF neural network in river stage forecasting in typical Karst area, South China",10.1201/b16038-49,2013-07-25,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W3093013642,Long-term stream-flow prediction and water risk identification by the data-driven support vector regression with a dynamic stream deficit index,10.1201/b16038-124,2013-07-25,2013,TODlate,2013,2009.0,2015.0,2.0,891.0,891.0
+W1494471002,Evaluation and Monitoring of Physico-Chemical Properties of Water Streams through Unconventional Techniques,10.1109/ems.2014.23,2014-10-01,2014,TODlate,2014,2009.0,2015.0,1.0,891.0,891.0
+W1964688226,Inter-comparison of time series models of lake levels predicted by several modeling strategies,10.1016/j.jhydrol.2014.01.009,2014-04-01,2014,TODlate,2014,2009.0,2015.0,1.0,891.0,891.0
+W2046867735,Using of pH as a tool to predict salinity of groundwater for irrigation purpose using artificial neural network,10.1016/j.ejar.2014.06.005,2014-01-01,2014,TODlate,2014,2009.0,2015.0,1.0,891.0,891.0
+W2087570443,Application of artificial neural networks in a history matching process,10.1016/j.petrol.2014.06.004,2014-11-01,2014,TODlate,2014,2009.0,2015.0,1.0,891.0,891.0
+W2112795407,"PSO-ANNs based suspended sediment concentration in Ksob basin, Algeria",10.5897/jetr2014.0524,2014-12-28,2014,TODlate,2014,2009.0,2015.0,1.0,891.0,891.0
+W4239406130,Artificial Neural Network,10.1007/978-3-662-44725-3_5,2014-09-27,2014,TODlate,2014,2009.0,2015.0,1.0,891.0,891.0
+W1463234159,Physical Interpretation of River Stage Forecasting Using Soft Computing and Optimization Algorithms,10.1007/978-3-662-47926-1_25,2015-08-09,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1568560596,Water Quality Modeling in Reservoirs Using Multivariate Linear Regression and Two Neural Network Models,10.1155/2015/521721,2015-06-09,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1646619768,A New ANN-Markov chain methodology for water quality prediction,10.1109/ijcnn.2015.7280320,2015-07-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1890988997,Discussion of “Inductive Group Method of Data Handling Neural Network Approach to Model Basin Sediment Yield” by Vaibhav Garg,10.1061/(asce)he.1943-5584.0001295,2015-11-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1952213039,"Comparison of the Gen Expression Programming, Nonlinear Time Series and Artificial Neural Network in Estimating the River Daily Flow (Case Study: The Karun River)",10.22067/jsw.v0i0.32553,2015-06-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1961281879,Streamflow Prediction using a Forecast Combining System,10.1109/tla.2015.7106354,2015-04-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1975680420,Forecasting Concurrent Flows in a River System Using ANNs,10.1061/(asce)he.1943-5584.0001107,2015-08-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1986260005,Artificial neural network approach for predicting reverse osmosis desalination plants performance in the Gaza Strip,10.1016/j.desal.2015.04.008,2015-07-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1989767924,River Water Quality Modelling Using Artificial Neural Network Technique,10.1016/j.aqpro.2015.02.135,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W1997823550,Modelling river temperature from air temperature: case of the River Drava (Croatia),10.1080/02626667.2014.914215,2015-09-02,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2021253692,Interactive approach for determination of salinity concentration in tidal rivers (Case study: The Karun River in Iran),10.1016/j.asej.2015.02.005,2015-09-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2173356221,The Comparison of Four Different Groundwater Level Prediction Models in Baoding City,10.2991/aeece-15.2015.101,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2173983061,Real-time water demand forecasting system through an agent-based architecture,10.1504/ijbic.2015.069559,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2174148752,Comparison of Groundwater Level Models Based on Artificial Neural Networks and ANFIS,10.1155/2015/742138,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2240868895,Simulation of the concentration of dissolved oxygen in river waters using Artificial Neural Networks,10.1109/icnc.2015.7378171,2015-08-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2245959749,Predicting Rainfall in the Context of Rainfall Derivatives Using Genetic Programming,10.1109/ssci.2015.108,2015-12-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2246611901,Cognitive analysis of the heavy metals influence on the aquatic ecosystem,10.1109/iisa.2015.7388039,2015-07-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2255105573,A comparative evaluation of shear stress modeling based on machine learning methods in small streams,10.2166/hydro.2015.142,2015-04-28,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2256768396,Water Quality Prediction of Gangapur Reservoir (India) Using LS‐SVM and Genetic Programming,10.1111/lre.12113,2015-12-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2266636151,River Flow Model Using Artificial Neural Networks,10.1016/j.egypro.2015.07.832,2015-08-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2278614546,Forecasting of dissolved oxygen in the river danube using neural networks,10.17676/hae.2015.27.38,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2278646290,Qualitative and quantitative Multi-Model forecasting with nonlinear noise filter applied to water demand,10.1109/ropec.2015.7395122,2015-11-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2289293870,"Using backpropagation neural networks for flood forecasting in PhraNakhon Si Ayutthaya, Thailand",10.1109/icsec.2015.7401424,2015-11-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2343464310,Forecasting groundwater level by artificial neural networks as an alternative approach to groundwater modeling,10.1007/s12594-015-0197-4,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2395272858,A New Approach of Fuzzy Neural Networks in Monthly Forecast of Water Flow,10.1007/978-3-319-19258-1_47,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2408413540,Comparison of two data-driven modelling techniques for long-term streamflow prediction using limited datasets,10.17159/2309-8775/2015/v57n3a2,2015-09-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2414098054,Modeling of flood water level prediction using improved RBFNN structure,10.1109/iccsce.2015.7482246,2015-11-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2492616734,"Groundwater Level Simulation Using Artificial Neural Network in Southeast, Punjab, India",10.4172/2381-8719.1000206,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2549168577,"The Efficiency of Input Determination Techniques in ANN for Flood Forecasting, Mun Basin, Thailand",10.5963/jwrhe0402002,2015-04-06,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2600064035,"Application of Artificial Neural Network for Groundwater Level Simulation in Amritsar and Gurdaspur Districts of Punjab, India",10.4172/2157-7617.1000274,2015-01-01,2015,Tlate,2015,2009.0,2015.0,0.0,891.0,891.0
+W2171997072,Technical note: Application of artificial neural networks in groundwater table forecasting – a case study in a Singapore swamp forest,10.5194/hess-20-1405-2016,2016-04-14,2016,Tlate,2016,1981.0,2016.0,0.0,10.0,891.0
+W2336021816,Suspended sediment concentration estimation by stacking the genetic programming and neuro-fuzzy predictions,10.1016/j.asoc.2016.03.009,2016-08-01,2016,Tlate,2016,2009.0,2016.0,0.0,891.0,891.0
+W2416714543,Application of Artificial Neural Networks in Order to Predict Mahabad River Discharge,10.4236/oje.2016.67040,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2416755343,A new approach for modeling suspended sediment: Evolutionary fuzzy approach,10.5194/hess-2016-213,2016-05-31,2016,Tlate,2016,2009.0,2016.0,0.0,891.0,891.0
+W2419374769,"Hydrological Modelling of Water Level near ""Hahoe Village"" Based on Multi-Layer Perceptron",10.5392/ijoc.2016.12.1.049,2016-03-28,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2439550563,"Application of artificial neural networks to predict total dissolved solids in the river Zayanderud, Iran",10.4491/eer.2015.096,2016-06-16,2016,Tlate,2016,2011.0,2016.0,0.0,1008.0,891.0
+W2489811914,Comparisons of decision tree methods using water data,10.1080/03610918.2015.1066807,2016-12-20,2016,Tlate,2016,2011.0,2016.0,0.0,1008.0,891.0
+W2490380053,Hidden neuron variation in multi-layer perceptron for flood water level prediction at Kusial station,10.1109/cspa.2016.7515858,2016-03-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2505643239,A Local Field Correlated and Monte Carlo Based Shallow Neural Network Model for Nonlinear Time Series Prediction,10.4108/eai.9-8-2016.151634,2016-08-09,2016,Tlate,2016,1981.0,2016.0,0.0,10.0,891.0
+W2510819399,Time Lagged Back Propagation Neural Network with rainfall for flood forecasting,10.1109/ines.2016.7555094,2016-06-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2523901739,Single neural network and neuro-updating conceptual model for forecasting runoff,10.1504/ijhst.2016.079344,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2524230376,Ground water level prediction using artificial neural network,10.1504/ijhst.2016.079356,2016-01-01,2016,Tlate,2016,1981.0,2016.0,0.0,10.0,891.0
+W2526880528,Groundwater Level Prediction of Shahrood Plain using RBF Neural Networks,10.18869/acadpub.jwmr.7.13.118,2016-07-01,2016,Tlate,2016,1981.0,2016.0,0.0,10.0,891.0
+W2542955687,Assessment of several nonlinear methods in forecasting suspended sediment concentration in streams,10.2166/nh.2016.219,2016-10-27,2016,Tlate,2016,2009.0,2016.0,0.0,891.0,891.0
+W2560505002,A sequential approach for short-term water level prediction using nonlinear autoregressive neural networks,10.1109/bihtel.2016.7775713,2016-10-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2575054168,Water level modeling for Kelantan River at Jeti Kastam Station using nonlinear autoregressive with exogenous input structure,10.1109/icsgrc.2016.7813317,2016-08-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2587274042,A Comparison Study of Seawater Dissolved Oxygen Using Dynamic Changes Prediction Models,10.11648/j.wros.20160506.12,2016-01-01,2016,Tlate,2016,2011.0,2016.0,0.0,1008.0,891.0
+W2597507528,"Modelling of dissolved oxygen (DO) in a reservoir using artificial neural networks: Amir Kabir Reservoir, Iran",10.12989/aer.2016.5.3.153,2016-09-25,2016,Tlate,2016,2011.0,2016.0,0.0,1008.0,891.0
+W2602261513,Identification of significant rainfall stations in Kelantan River using Z-score for Multi-Layer Perceptron (MLP) model development,10.1109/i2cacis.2016.7885306,2016-10-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2895506026,Using artificial neural network in simulating of the streamflow in the Srepok watershed,10.32508/stdj.v19i2.796,2016-06-30,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W4327645833,MODELING RESERVOIR WATER RELEASE DECISION USING ADAPTIVE NEURO FUZZY INFERENCE SYSTEM,10.32890/jict.15.2.2016.6700,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,283.0,891.0
+W2557997894,A fully-online Neuro-Fuzzy model for flow forecasting in basins with limited data,10.1016/j.jhydrol.2016.11.057,2017-02-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2565982626,Application of artificial neural networks to the forecasting of dissolved oxygen content in the Hungarian section of the river Danube,10.1016/j.ecoleng.2016.12.027,2017-03-01,2017,Tlate,2017,2011.0,2017.0,0.0,1008.0,891.0
+W2605054654,A comparative study of three different learning algorithms applied to ANFIS for predicting daily suspended sediment concentration,10.1016/j.ijsrc.2017.03.007,2017-09-01,2017,Tlate,2017,2009.0,2017.0,0.0,891.0,891.0
+W2727527425,Investigating the extrapolation performance of neural network models in suspended sediment data,10.1080/02626667.2017.1349316,2017-07-19,2017,Tlate,2017,2009.0,2017.0,0.0,891.0,891.0
+W2739644141,Operational Turbidity Forecast Using Both Recurrent and Feed-Forward Based Multilayer Perceptrons,10.1007/978-3-319-55789-2_17,2017-01-01,2017,Tlate,2017,1981.0,2017.0,0.0,10.0,891.0
+W2749573641,Water level forecasting using a hybrid algorithm of artificial neural networks and local Kalman filtering,10.1177/1475090217727135,2017-08-23,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2753151174,Groundwater Level Prediction Using Support Vektor Machines and Autoregressive (AR) Modelss,10.3846/enviro.2017.093,2017-08-10,2017,Tlate,2017,1981.0,2017.0,0.0,10.0,891.0
+W2753179649,Novel approach for streamflow forecasting using a hybrid ANFIS-FFA model,10.1016/j.jhydrol.2017.09.007,2017-11-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2763980584,Application of trend analysis and artificial neural networks methods: The case of Sakarya River,10.24200/sci.2017.4082,2017-06-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2767508653,Application of artificial neural networks to predict peak flow of Surma River in Sylhet Zone of Bangladesh,10.1504/ijw.2017.10008850,2017-01-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2770889684,"River flow modeling using artificial neural networks in Kapuas river, West Kalimantan, Indonesia",10.1063/1.5011620,2017-01-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2772354950,"River water modelling prediction using multi-linear regression, artificial neural network, and adaptive neuro-fuzzy inference system techniques",10.1016/j.procs.2017.11.212,2017-01-01,2017,Tlate,2017,2011.0,2017.0,0.0,1008.0,891.0
+W2773083351,Hourly stream flow prediction in tropical rivers by multi-layer perceptron network,10.5004/dwt.2017.21510,2017-01-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2776544643,"Forecasting water demand using back propagation networks in the operation of reservoirs in the citarum cascade, west java, indonesia",10.29037/ajstd.309,2017-11-26,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2779065732,Forecasting of Suspended Sediment in Rivers Using Artificial Neural Networks Approach,10.22161/ijaers.4.12.14,2017-01-01,2017,Tlate,2017,2009.0,2017.0,0.0,891.0,891.0
+W2792575287,"Early prediction system using neural network in Kelantan River, Malaysia",10.1109/scored.2017.8305412,2017-12-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2974360119,Water Level Prediction Based on Polyelement Correlation Analysis and Improved BP Neural Network,10.1109/icnisc.2017.00061,2017-04-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W3006633026,Water quality modelling of the River Ganga using artificial neural network with reference to the various training functions,10.36953/ecj.2017.181206,2017-06-15,2017,Tlate,2017,2011.0,2017.0,0.0,1008.0,891.0
+W4251939547,Application of artificial neural networks to predict peak flow of Surma River in Sylhet Zone of Bangladesh,10.1504/ijw.2017.088046,2017-01-01,2017,Tlate,2017,1997.0,2017.0,0.0,283.0,891.0
+W2783448417,Modelling sediment concentration using back propagation neural network and regression coupled with genetic algorithm,10.1016/j.procs.2017.12.013,2018-01-01,2018,Tlate,2018,2009.0,2018.0,0.0,891.0,891.0
+W2786528669,Evaluation of Artificial Neural Network and Multiple Linear Regression Models to Estimate the Daily Missing data Flow (Runoff) in (Case Study: Santeh Gauging Station- Kordestan Province),10.29252/jstnar.21.4.143,2018-02-01,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2792277382,"Modelling daily dissolved oxygen concentration using least square support vector machine, multivariate adaptive regression splines and M5 model tree",10.1016/j.jhydrol.2018.02.061,2018-04-01,2018,Tlate,2018,2011.0,2018.0,0.0,1008.0,891.0
+W2793963384,Groundwater Level Prediction Using Artificial Neural Network Model,10.20546/ijcmas.2018.702.358,2018-02-10,2018,Tlate,2018,1981.0,2018.0,0.0,10.0,891.0
+W2800706103,Water Level Prediction of Lake Cascade Mahakam Using Adaptive Neural Network Backpropagation (ANNBP),10.1088/1755-1315/144/1/012009,2018-04-01,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2804674908,River flow simulation using a multilayer perceptron-firefly algorithm model,10.1007/s13201-018-0713-y,2018-05-22,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2808632232,Forecasting Reservoir Water Level-A Case Study of Bhadar-1 using Artificial Neural Network,10.22214/ijraset.2018.4690,2018-04-30,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2809824933,A rain-streamflow model for prediction of limnimetric behavior of reservoirs using artificial neural networks,10.1109/sbse.2018.8395879,2018-05-01,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2883542355,A Soft Computing Fusion for River Flow Time Series Forecasting,10.1109/fuzz-ieee.2018.8491453,2018-07-01,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2885954950,Artificial Neural Networks for the Management of Dokan Reservoir Operation Under Stochastic Conditions,10.12783/dteees/epee2017/18151,2018-02-08,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2886688446,Groundwater Modeling with Machine Learning Techniques: Ljubljana polje Aquifer,10.3390/proceedings2110697,2018-08-03,2018,Tlate,2018,1981.0,2018.0,0.0,10.0,891.0
+W2895556389,"Comparison of Box-Jenkins time series and ANN in predicting total dissolved solid at the Zāyandé-Rūd River, Iran",10.2166/aqua.2018.108,2018-09-21,2018,Tlate,2018,2011.0,2018.0,0.0,1008.0,891.0
+W2895612870,Application of RBFNNs Incorporating MIMO Processes for Simultaneous River Flow Forecasting,10.5614/j.eng.technol.sci.2018.50.3.9,2018-08-31,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2900435407,Groundwater Level Prediction Using Artificial Neural Network and M5 Tree Models,10.24193/awc2018_23,2018-03-15,2018,Tlate,2018,1981.0,2018.0,0.0,10.0,891.0
+W2924069847,Estimation of Streamflow Using Takagi-Sugeno Fuzzy Rule-Based Model,10.29007/vzsj,2018-09-20,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2955453538,Prediction of Dissolved Oxygen from pH and Water Temperature in Aquaculture Prawn Ponds,10.1145/3314487.3314488,2018-12-11,2018,Tlate,2018,2011.0,2018.0,0.0,1008.0,891.0
+W2958570377,Study and prediction of the Paraguay River Level by Harmonic Analysis and Neural Networks,10.22564/rbgf.v14i2.1218,2018-07-26,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W4250811300,Flow Routing in the Natural Channel of the Ichu River Experimental Basin through Artificial Neural Networks,10.17265/2162-5298/2018.10.001,2018-10-28,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W4401185272,"Daily Discharge Prediction Using Artificial Neural Networks (ANNs) For Al Gharraf River in Thi Qar Province, Iraq",10.31663/tqujes.9.2.331(2018),2018-12-01,2018,Tlate,2018,1997.0,2018.0,0.0,283.0,891.0
+W2921180595,Efficiency of a Neuro-Fuzzy Model Based on the Hilbert-Huang Transform for Flood Prediction,10.1007/978-3-030-01572-5_94,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2928071698,The applicability of Generic Self-Evolving Takagi-Sugeno-Kang neuro-fuzzy model in modeling rainfall–runoff and river routing,10.2166/nh.2019.146,2019-03-28,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2948700797,Implementation of Univariate Paradigm for Streamflow Simulation Using Hybrid Data-Driven Model: Case Study in Tropical Region,10.1109/access.2019.2920916,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2949288550,Nonlinear Structure based Artificial Neural Computing for Upstream Flow Functional Models,10.19044/esj.2019.v15n15p1,2019-05-31,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2964436870,"MODELING OF DAM RESERVOIR VOLUME USING GENERALIZED REGRESSION NEURAL NETWORK, SUPPORT VECTOR MACHINES AND M5 DECISION TREE MODELS",10.15666/aeer/1703_70437055,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2978145925,Stream Flow Forecasting in Mahanadi River Basin using Artificial Neural Networks,10.1016/j.procs.2019.08.154,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2978560988,Prediction of Suspended Sediment Load Using Data-Driven Models,10.3390/w11102060,2019-10-02,2019,Tlate,2019,2009.0,2019.0,0.0,891.0,891.0
+W2984700538,"Groundwater Level Forecasting by Application of Artificial Neural Network Approach: A Case Study in Qom Plain, Iran",10.22111/jhe.2019.4972,2019-06-01,2019,Tlate,2019,1981.0,2019.0,0.0,10.0,891.0
+W2993296022,A Spiking Neural Networks Model with Fuzzy-Weighted k-Nearest Neighbour Classifier for Real-World Flood Risk Assessment,10.1007/978-3-030-36056-6_22,2019-12-05,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2998772870,River Water Level Prediction Modelling using Artificial Neural Network and Multiple Linear Regression,10.31033/ijemr.9.6.4,2019-12-31,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W3217706311,Dam Inflow Prediction by using Artificial Neural Network Reservoir Computing,10.35940/ijeat.b2990.129219,2019-12-30,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W4249569584,Flood Risk Prediction for a Hydropower System using Artificial Neural Network,10.35940/ijrte.d5134.118419,2019-11-30,2019,Tlate,2019,1997.0,2019.0,0.0,283.0,891.0
+W2993244450,River flow prediction with memory-based artificial neural networks: a case study of the Dholai river basin,10.1504/ijaip.2020.10025744,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3010596009,Modelling of Bektas Creek Daily Streamflow with Generalized Regression Neural Network Method,10.31695/ijasre.2020.33717,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3016773840,Suspended sediment prediction using integrative soft computing models: on the analogy between the butterfly optimization and genetic algorithms,10.1080/10106049.2020.1753821,2020-07-29,2020,Tlate,2020,2009.0,2020.0,0.0,891.0,891.0
+W3022501219,"Modelling runoff in a river basin, India: an integration for developing un-gauged catchment",10.1504/ijhst.2020.10029323,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3027427417,Dead Sea Water Levels Analysis Using Artificial Neural Networks and Firefly Algorithm,10.4018/ijsir.2020070102,2020-07-01,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3044641311,Possible Roles of Artificial Neural Networks in Hydraulic and Hydrological Models,10.1007/978-981-15-5436-0_42,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3047481506,Improvement of the efficiency of artificial neural network model in suspended sediment simulation using particle swarm optimization algorithm,10.22092/ijwmse.2019.125871.1638,2020-09-22,2020,Tlate,2020,2009.0,2020.0,0.0,891.0,891.0
+W3081693694,"Estimation of Sediment Load Using Adaptive Neuro-Fuzzy Inference System at Indus River Basin, India",10.1007/978-981-15-5679-1_40,2020-08-30,2020,Tlate,2020,2009.0,2020.0,0.0,891.0,891.0
+W3088996233,Using Convolutional Neural Networks for the prediction of groundwater levels,10.5194/egusphere-egu2020-2874,2020-03-23,2020,Tlate,2020,1981.0,2020.0,0.0,10.0,891.0
+W3091732740,"Assessment of Flow Discharge in a River Basin Through CFBPNN, LRNN and CANFIS",10.1007/978-981-15-5397-4_78,2020-10-04,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3123413142,Application of Artificial Neural Network and Genetic Algorithm Based Artificial Neural Network Models for River Flow Prediction,10.18280/ria.340608,2020-12-31,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3128966464,"A Behavior and Prediction of Turbidity in the Fro River (Cundinamarca, Colombia) Through Artificial Neuronal Network (Nar Algorithm)",10.24247/ijmperddec202088,2020-01-01,2020,Tlate,2020,2011.0,2020.0,0.0,1008.0,891.0
+W3155230509,ON THE EVALUATION OF THE GRADIENT TREE BOOSTING MODEL FOR GROUNDWATER LEVEL FORECASTING,10.51526/kbes.2020.1.01.48-57,2020-12-31,2020,Tlate,2020,1981.0,2020.0,0.0,10.0,891.0
+W3167372761,Assessment of dissolved oxygen in Shatt Al-Arab River by other quality parameters of water using Artificial Neural Networks,10.52113/3/mjet/2020-8-2/08-16,2020-12-30,2020,Tlate,2020,2011.0,2020.0,0.0,1008.0,891.0
+W3202767007,DEVELOPMENT OF THE INFLOW PREDICTION MODEL ON TROPICAL RESERVOIR USING ADAPTIVE NEURO FUZZY INFERENCE SYSTEM,10.34218/ijciet.11.4.2020.015,2020-05-05,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W3207997642,Rainfall Runoff Modeling using Gene Expression Programming and Artificial Neural Network,10.35940/ijeat.b4264.029320,2020-02-28,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W4232699235,River flow prediction with memory-based artificial neural networks: a case study of the Dholai river basin,10.1504/ijaip.2020.104106,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,283.0,891.0
+W2906513596,Estimation of Groundwater Level Fluctuations Using Neuro-Fuzzy and Support Vector Regression Models,10.22161/ijaers.5.12.29,2018-01-01,2018,TODlate,2018,1981.0,2021.0,3.0,10.0,891.0
+W2969462243,Dissolved oxygen prediction in prawn ponds from a group of one step predictors,10.1016/j.inpa.2019.08.002,2020-06-01,2020,TODlate,2020,2011.0,2021.0,1.0,1008.0,891.0
+W3124426807,"Estimation of Water Quality Parameters in the Sepidrood River by ANFIS, GEP and LS-SVM Models",10.22093/wwj.2020.187271.2873,2020-11-01,2020,TODlate,2020,2011.0,2021.0,1.0,1008.0,891.0
+W3105351184,Implementation of hybrid particle swarm optimization-differential evolution algorithms coupled with multi-layer perceptron for suspended sediment load estimation,10.1016/j.catena.2020.105024,2021-03-01,2021,Tlate,2021,2009.0,2021.0,0.0,891.0,891.0
+W3133683875,Hybrid FLC-LMS Algorithm for Predicting Sediment Volume in the River,10.22266/ijies2021.0430.36,2021-04-30,2021,Tlate,2021,2009.0,2021.0,0.0,891.0,891.0
+W3141346342,Modeling Short-Term Groundwater-Level Fluctuations Using Multivariate Adaptive Regression Spline,10.1007/978-3-030-59320-9_41,2021-01-01,2021,Tlate,2021,1981.0,2021.0,0.0,10.0,891.0
+W3142592751,Effects of Model Structural Complexity and Data Pre-Processing on Artificial Neural Network (ANN) Forecast Performance for Hydrological Process Modelling,10.4236/ojmh.2021.111001,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3144841829,Suspended sediment load prediction using long short-term memory neural network,10.1038/s41598-021-87415-4,2021-04-09,2021,Tlate,2021,2009.0,2021.0,0.0,891.0,891.0
+W3154152325,Forecasting Groundwater Level under Climate Change and Water Resources Management Scenarios,10.22093/wwj.2020.228870.3012,2021-01-01,2021,Tlate,2021,1981.0,2021.0,0.0,10.0,891.0
+W3154497557,A Bayesian Neural Network Ensemble Approach for Improving Large-Scale Streamflow Predictability,10.2172/1769641,2021-03-09,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3163758790,Effectiveness of heuristic approach for daily sediment flow prediction of Koyna river basin,10.5958/2455-7145.2021.00004.7,2021-01-01,2021,Tlate,2021,2009.0,2021.0,0.0,891.0,891.0
+W3169244563,Comparative implementation between neuro-emotional genetic algorithm and novel ensemble computing techniques for modelling dissolved oxygen concentration,10.1080/02626667.2021.1937179,2021-07-27,2021,Tlate,2021,2011.0,2021.0,0.0,1008.0,891.0
+W3173661232,"Concepts, procedures, and applications of artificial neural network models in streamflow forecasting",10.1016/b978-0-12-820673-7.00003-2,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3175056356,Application of different artificial neural network for streamflow forecasting,10.1016/b978-0-12-820673-7.00006-8,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3177281373,Assessment of Advanced Artificial Intelligence Techniques for Streamflow Forecasting in Jhelum River Basin,10.17582/journal.pjar/2021/34.3.580.598,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3182180206,A Comparison of Daily Streamflow Prediction by an Artificial Neural Network and the Soil and Water Assessment Tool (SWAT) in Two Small Watersheds in Central South Texas,10.13031/aim.202100593,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3190359338,Rainfall–runoff modelling using octonion-valued neural networks,10.1080/02626667.2021.1962885,2021-09-27,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3198675125,Predicting the Degree of Dissolved Oxygen Using Three Types of Multi-Layer Perceptron-Based Artificial Neural Networks,10.3390/su13179898,2021-09-03,2021,Tlate,2021,2011.0,2021.0,0.0,1008.0,891.0
+W3211506180,Groundwater Level Prediction Using a Multiple Objective Genetic Algorithm-Grey Relational Analysis Based Weighted Ensemble of ANFIS Models,10.3390/w13213130,2021-11-06,2021,Tlate,2021,1981.0,2021.0,0.0,10.0,891.0
+W3216804127,"MLP-WOA Is a Successful Algorithm for Estimating Sediment Load in Kalahandi Gauge Station, India",10.1007/978-981-16-5120-5_25,2021-11-23,2021,Tlate,2021,2009.0,2021.0,0.0,891.0,891.0
+W4200016200,Artificial Intelligence-Based Image Classification Techniques for Hydrologic Applications,10.1080/08839514.2021.2014185,2021-12-20,2021,Tlate,2021,2009.0,2021.0,0.0,891.0,891.0
+W4200606497,Forecasting water quality parameters using artificial neural network for irrigation purposes,10.1038/s41598-021-04062-5,2021-12-24,2021,Tlate,2021,2011.0,2021.0,0.0,1008.0,891.0
+W4205294314,RENFIS-MA: A Recurrent Neuro-Fuzzy Inference System for Time Series Water Level Prediction,10.1109/icisct52966.2021.9670019,2021-11-03,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W4210621346,Using Neural Networks in River Level Prediction -case study of the river La Leche-Peru,10.1109/icmlant53170.2021.9690538,2021-12-16,2021,Tlate,2021,1997.0,2021.0,0.0,283.0,891.0
+W3156413515,On AI Prediction of Hydrological Processes Based on Integration of Retrospective and Forecasting ML Techniques,10.2172/1769756,2021-04-15,2021,TODlate,2021,1997.0,2022.0,1.0,283.0,891.0
+W3217631753,Prophecy of Groundwater Level Using Hybrid ANFIS-BBO Approach,10.1007/978-981-16-5120-5_21,2021-11-23,2021,TODlate,2021,1981.0,2022.0,1.0,10.0,891.0
+W4200169973,Complex Hydrological System Inflow Prediction using Artificial Neural Network,10.17559/tv-20200721133924,2022-02-05,2022,Tlate,2022,1997.0,2022.0,0.0,283.0,891.0
+W4213385055,Analysis of Auscultation Data of a Dam Case of the Algerian Dams,10.1007/978-3-030-72896-0_29,2022-01-01,2022,Tlate,2022,1981.0,2022.0,0.0,10.0,891.0
+W4220755073,A Novel Approach for Estimation of Sediment Load in Dam Reservoir With Hybrid Intelligent Algorithms,10.3389/fenvs.2022.821079,2022-03-22,2022,Tlate,2022,2009.0,2022.0,0.0,891.0,891.0
+W4220841720,Optimizing Input variables for the Artificial Neural Network Model Using Genetic Algorithm,10.47119/ijrp100971320222996,2022-03-15,2022,Tlate,2022,2009.0,2022.0,0.0,891.0,891.0
+W4221012274,Comparison of Different Artificial Neural Network Methods in Determining Reservoir Capacity,10.18185/erzifbed.987577,2022-03-27,2022,Tlate,2022,1997.0,2022.0,0.0,283.0,891.0
+W4225654691,Dead Sea Water Levels Analysis Using Artificial Neural Networks and Firefly Algorithm,10.4018/978-1-6684-2408-7.ch052,2022-01-01,2022,Tlate,2022,1997.0,2022.0,0.0,283.0,891.0
+W4281260991,Impact of data partitioning in groundwater level prediction using artificial neural network for multiple wells,10.1080/15715124.2022.2079653,2022-06-13,2022,Tlate,2022,1981.0,2022.0,0.0,10.0,891.0
+W4283710231,Ground Water Level Prediction using Adaptive Neuro-Fuzzy Inference Systems and Simulated Annealing,10.22214/ijraset.2022.44609,2022-06-30,2022,Tlate,2022,1981.0,2022.0,0.0,10.0,891.0
+W4285207367,Neural Network Models for the Prediction of Time Series Representing Water Consumption: A Comparative Study,10.1007/978-3-031-06746-4_18,2022-01-01,2022,Tlate,2022,1997.0,2022.0,0.0,283.0,891.0
+W4285212972,Development of stage-discharge rating curve using ANN,10.1504/ijhst.2022.123643,2022-01-01,2022,Tlate,2022,1997.0,2022.0,0.0,283.0,891.0
+W4285268527,"The Basis of Artificial Neural Network (ANN): Structures, Algorithms and Functions",10.1007/978-981-19-2519-1_11,2022-01-01,2022,Tlate,2022,2011.0,2022.0,0.0,1008.0,891.0
+W4293774972,Application of Hybrid ANFIS-CSA Model in Suspended Sediment Load Prediction,10.1007/978-981-19-2980-9_24,2022-01-01,2022,Tlate,2022,2009.0,2022.0,0.0,891.0,891.0
+W4295798449,Groundwater Level Assessment in an Alluvial Aquifer Using Neural Networks,10.13189/cea.2022.100618,2022-11-01,2022,Tlate,2022,1981.0,2022.0,0.0,10.0,891.0
+W4307000157,Performance Analysis of Neural Network Architecture in Developing Real-Time Malaysian River Water Quality Model,10.1088/1757-899x/1257/1/012022,2022-10-01,2022,Tlate,2022,2011.0,2022.0,0.0,1008.0,891.0
+W4308300501,Artificial Neural Network Technique for Groundwater Modelling of Jaspura Block,10.53550/eec.2022.v28i06s.008,2022-10-31,2022,Tlate,2022,1981.0,2022.0,0.0,10.0,891.0
+W4312351994,Water Quality Status of the Narmada River Across Its Basin: Predicting Water Quality Using Artificial Neural Network,10.1007/978-3-030-95687-5_8,2022-01-01,2022,Tlate,2022,2011.0,2022.0,0.0,1008.0,891.0
+W4313129406,Reservoir release forecasting by artificial neural network at Pa Sak Jolasid Dam,10.1109/istem-ed55321.2022.9920896,2022-07-06,2022,Tlate,2022,1997.0,2022.0,0.0,283.0,891.0
+W1997453817,Real‐time recurrent learning neural network for stream‐flow forecasting,10.1002/hyp.1015,2002-04-18,2002,TOAlate,2002,2009.0,2023.0,21.0,891.0,891.0
+W1969349343,A non-linear rainfall-runoff model using radial basis function network,10.1016/j.jhydrol.2003.10.015,2004-04-01,2004,TOAlate,2004,2009.0,2023.0,19.0,891.0,891.0
+W2319659802,Artificial Intelligence Methods Applicability on Water Distribution Networks Calibration,10.1061/40737(2004)248,2004-06-25,2004,TOAlate,2004,2009.0,2023.0,19.0,891.0,891.0
+W2004944109,Artificial Intelligence-Based Inductive Models for Prediction and Classification of Fecal Coliform in Surface Waters,10.1061/(asce)0733-9372(2008)134:9(789),2008-09-01,2008,TOAlate,2008,2009.0,2023.0,15.0,891.0,891.0
+W2160266520,Thermal Mass Correction for the Evaluation of Salinity,10.1175/2008jtecho612.1,2009-03-01,2009,TODlate,2009,2009.0,2023.0,14.0,891.0,891.0
+W2313005471,Climate control on the frequency of high-magnitude floods in a seasonal 2000 year flood layer record from varved sediments of pre-alpine Lake Ammersee (South Germany),10.1016/j.quaint.2012.07.459,2012-11-01,2012,TODlate,2012,2009.0,2023.0,11.0,891.0,891.0
+W1997920226,Feature space reduction and parameter optimization with application to semi-supervised water pollutant classification,10.1109/isetc.2014.7010803,2014-11-01,2014,TODlate,2014,2009.0,2023.0,9.0,891.0,891.0
+W4237301986,Towards building a predictive model for remote river quality monitoring for mining sites,10.1109/tencon.2015.7373128,2015-11-01,2015,TODlate,2015,2009.0,2023.0,8.0,891.0,891.0
+W2269800548,"Time series modeling of biochemical oxygen demand at the upstream catchment of Feitsui Reservoir, Taiwan",10.2166/nh.2016.136,2016-01-06,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2312400300,Combining the advantages of neural networks using the concept of committee machine in the groundwater salinity prediction,10.1007/s40808-015-0072-8,2016-01-27,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2323139618,The study about the water strategy of America which is based on the data analysis of the MATLAB software,10.2991/icmmct-16.2016.33,2016-01-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2404679651,"A Comparative Study of SWAT, RFNN and RFNN-GA for Predicting River Runoff",10.17485/ijst/2016/v9i17/92308,2016-05-24,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2476661234,“Approximate” is not a pejorative word,10.1016/b978-0-12-804488-9.00011-2,2016-01-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2508215302,Fuzzy Neural Network (EFuNN) for Modelling Dissolved Oxygen Concentration (DO),10.1007/978-3-319-42993-9_11,2016-09-04,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2512920687,Rainfall-runoff Modeling Using Dynamic Evolving Neural Fuzzy Inference System with Online Learning,10.1016/j.proeng.2016.07.518,2016-01-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2513520235,Forecasting Water Quality Parameters by ANN Model Using Pre-processing Technique at the Downstream of Cheongpyeong Dam,10.1016/j.proeng.2016.07.519,2016-01-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2518001984,Using Reservoir Computing and Trend Information for Short-Term Streamflow Forecasting,10.1007/978-3-319-44781-0_37,2016-01-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2519396895,Water temperature prediction in a subtropical subalpine lake using soft computing techniques,10.15446/esrj.v20n2.43199,2016-07-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2519474534,GMDH algorithms applied to turbidity forecasting,10.1007/s13201-016-0458-4,2016-09-12,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2531485790,"Application of RBFN network and GM (1, 1) for groundwater level simulation",10.1007/s13201-016-0481-5,2016-10-13,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2556342648,Multilayer perceptron with Cuckoo search in water level prediction for flood forecasting,10.1109/ijcnn.2016.7727243,2016-07-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2563862086,Hybrid Linear Moments and ANFIS-GA to Predict Groundwater Salinity,10.12944/cwe.11.3.11,2016-12-25,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2584156502,Water levels forecast in Thailand: A case study of Chao Phraya river,10.1109/icarcv.2016.7838716,2016-11-01,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2591608868,Recurrent Neural Networks for One Day Ahead Prediction of Stream Flow,10.1145/3014340.3014345,2016-12-06,2016,TODlate,2016,2009.0,2023.0,7.0,891.0,891.0
+W2535590134,Prediction of the Quality of Fresh Water in a Basin,10.4018/978-1-5225-0997-4.ch019,2017-01-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2577441144,Prediction of Salinity Variations in a Tidal Estuary Using Artificial Neural Network and Three-Dimensional Hydrodynamic Models,10.4236/cweee.2017.61009,2017-01-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2581288677,A practical low-cost model for prediction of the groundwater quality using artificial neural networks,10.2166/aqua.2017.035,2017-01-30,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2592330325,Groundwater quality modeling using neuro-particle swarm optimization and neuro-differential evolution techniques,10.2166/nh.2017.206,2017-03-03,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2592409349,Prediction of Water Quality Indices by Using Artificial Neural Network Models,10.4018/978-1-5225-2440-3.ch020,2017-01-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2606181805,A hybrid method for forecasting river-suspended sediments in Iran,10.1080/15715124.2017.1315815,2017-04-20,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2720148859,Application of Gene Expression Programming to water dissolved oxygen concentration prediction,10.22034/ijhcum.2017.02.01.004,2017-01-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2724945533,Adaptive Prediction of Water Quality Using Computational Intelligence Techniques,10.1007/978-3-319-62395-5_4,2017-01-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2747110380,Flood Water Level Modeling and Prediction Using Radial Basis Function Neural Network: Case Study Kedah,10.1007/978-981-10-6463-0_20,2017-01-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2752575000,Estimation of Groundwater Level Using Artificial Neural Networks: a Case Study of Hatay-Turkey,10.3846/enviro.2017.092,2017-08-10,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2755471665,The prediction of daily water demand based on fuzzy neural network with an improved Levenberg-Marquardt algorithm,10.23919/chicc.2017.8027971,2017-07-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W3135058728,Improving the Water Level Prediction of Multi-Layer Perceptron with a Modified Error Function,10.5392/ijoc.2017.13.4.023,2017-12-01,2017,TODlate,2017,2009.0,2023.0,6.0,891.0,891.0
+W2787507654,Modelling Nitrate Prediction of Groundwater and Surface Water Using Artificial Neural Networks,10.2339/politeknik.385434,2018-01-29,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2791427826,Performance Evaluation of Two ANFIS Models for Predicting Water Quality Index of River Satluj (India),10.1155/2018/8971079,2018-01-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2791646042,Forecasting groundwater levels using nonlinear autoregressive networks with exogenous input (NARX),10.1016/j.jhydrol.2018.01.045,2018-12-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2804629289,Visual Analysis to Investigate the Capability of ANFIS in Modelling Hydrological Relationship Using Synthetic Dataset,10.1166/asl.2018.12989,2018-10-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2808521893,Water Quality Prediction Model of a Water Diversion Project Based on the Improved Artificial Bee Colony–Backpropagation Neural Network,10.3390/w10060806,2018-06-18,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2810743733,Hazar Gölü’ndeki Radyoaktif Seviyelerin Belirlenmesi için Uyarlamalı Sinirsel-Bulanık Çıkarım Sistemi (ANFIS) ile Modellenmesi,10.17776/csj.360319,2018-06-29,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2824858361,Spatio-temporal prediction of water quality parameters of a reservoir using genetic programming and least square support vector machine,10.1504/ijhst.2018.10014551,2018-01-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2884738788,Short-term prediction of groundwater level using improved random forest regression with a combination of random features,10.1007/s13201-018-0742-6,2018-07-24,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2898871905,Indirect Prediction System That Uses Other Predictions of Correlated Variables,10.1109/eeeic.2018.8493750,2018-06-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2901760716,Applying Macroclimatic Variables to Improve Flow Rate Forecasting Using Neural Networks Techniques,10.1007/978-3-030-04221-9_6,2018-01-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2907847652,"Simulation of Groundwater Level Using Recurrent Neural Network (RNN) in Raichur District, Karnataka",10.20546/ijcmas.2018.712.386,2018-12-10,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W4243635272,Spatio-temporal prediction of water quality parameters of a reservoir using genetic programming and least square support vector machine,10.1504/ijhst.2018.093597,2018-01-01,2018,TODlate,2018,2009.0,2023.0,5.0,891.0,891.0
+W2914572698,Eutrophication modelling of Amirkabir Reservoir (Iran) using an artificial neural network approach,10.1111/lre.12254,2019-01-30,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2921283045,NeuralHydrology – Interpreting LSTMs in Hydrology,10.1007/978-3-030-28954-6_19,2019-01-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2924026557,Influence of the range of data on the performance of ANN- and SVM- based time series models for reproducing groundwater level observations,10.7343/as-2019-376,2019-03-26,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2925021812,A hybrid model for modelling the salinity of the Tafna River in Algeria,10.2478/jwld-2019-0014,2019-03-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2927369456,Groundwater level forecasting using linear time series modeling: the case study of the thermal aquifer system of Monsummano Terme (central Italy),10.3301/rol.2019.27,2019-03-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2939924950,The Mapping of Water Quality Prediction using Adaptive Neuro-Fuzzy Inference System,10.1088/1742-6596/1196/1/012054,2019-03-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2955517043,Prediction of the Rainfall – Runoff Relationship Using Neuro-Fuzzy and Support Vector Machines,10.24193/awc2019_24,2019-03-22,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2955651076,Ground Water Level Estimation for Dörtyol region in HATAY,10.22161/ijeab/4.3.36,2019-01-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2967254573,Water Quality Modeling and Prediction Method Based on Sparse Recurrent Neural Network,10.1007/978-981-32-9050-1_83,2019-08-07,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2967948338,Viability of the advanced adaptive neuro-fuzzy inference system model on reservoir evaporation process simulation: case study of Nasser Lake in Egypt,10.1080/19942060.2019.1647879,2019-01-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2970914637,Performance of ANN for rainfall-runoff prediction,10.15740/has/ijae/12.1/112-117,2019-04-15,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2986767356,Quantification of Neural Network Uncertainties on the Hydrogeological Predictions by Probability Density Functions,10.1088/1755-1315/362/1/012112,2019-11-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2989946710,Applying Machine Learning Techniques to Evaluate Water Quality in Reservoirs,10.1002/essoar.10501069.1,2019-10-31,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2990345605,Stochastic simulation of daily runoff in the middle reaches of the Yangtze river based on SVM-Copula model,10.1080/21642583.2019.1694598,2019-01-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2996608497,Prediction of Heavy Metals Concentration in the Groundwater Resources in Razan Plain: Extreme Learning Machine vs. Artificial Neural Network and Multivariate Adaptive Regression Spline,10.5812/amh.98554,2019-12-18,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W3004198865,A Comparison of Two Data-Driven Models to Predict Hypolimnetic Dissolved Oxygen Concentration: A Case Study of the Seymareh Reservoir in Iran,10.3808/jeil.201900017,2019-01-01,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W3024226901,River Flux Prediction Via RBF Neural Networks And NARMAX Methodology,10.31873/ijetr.9.12.42,2019-12-31,2019,TODlate,2019,2009.0,2023.0,4.0,891.0,891.0
+W2985769926,Indirect prediction system for variables that have gaps in their time series,10.1016/j.chaos.2019.109509,2020-02-01,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3009523373,A polynomial neural network for river’s water-level prediction,10.1007/s42452-020-2328-9,2020-03-02,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3023046011,Model and Information Technology for Hourly Water Consumption Interval Forecasting,10.1109/tcset49122.2020.235452,2020-02-01,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3024298383,Extension of Naturalized Flow Using Linear Regression,10.1061/9780784482957.017,2020-05-14,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3038697223,Using Fuzzy Models and Time Series Analysis to Predict Water Quality,10.5815/ijisa.2020.02.01,2020-04-08,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3044479612,Study on turbidity prediction method of reservoirs based on long short term memory neural network,10.1016/j.ecolmodel.2020.109210,2020-09-01,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3087767228,The modeling and prediction of the quality of the groundwater resources in Tuyserkan plain using the optimized artificial neural network,10.22102/jaehr.2020.210891.1150,2020-04-01,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3111918475,Current and Future Intensity-Duration-Frequency Curves based on Weighted Ensemble GCMs and Temporal Dissagregation,10.17576/jsm-2020-4910-03,2020-10-31,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3127014775,Application of Machine Learning Techniques In Forecasting Groundwater Levels in the Grootfontein Aquifer,10.1109/imitec50163.2020.9334142,2020-11-25,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W4379958404,"""Forecast of the evolution of a pollutant concentration from a groundwater source """,10.56958/jesi.2020.5.2.5,2020-06-03,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W4393430952,Kolberger Heide community compositions and machine learning results,10.5281/zenodo.4062262,2020-10-11,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W4393708296,Kolberger Heide community compositions and machine learning results,10.5281/zenodo.4062263,2020-10-11,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W4394423841,Dataset used for CANYON-MED training and validation,10.6084/m9.figshare.12452795,2020-01-01,2020,TODlate,2020,2009.0,2023.0,3.0,891.0,891.0
+W3119722320,Rainfall forecast of Tongjiqiao reservoir,10.1088/1742-6596/1732/1/012097,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3152196330,A machine learning approach for early warning of cyanobacterial bloom outbreaks in a freshwater reservoir,10.1016/j.jenvman.2021.112415,2021-06-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3155793631,On Demand Machine Learning for Multi-Fidelity Biogeochemistry in River Basins Impacted by Climate Extremes,10.2172/1769757,2021-04-15,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3163315817,Classification of Groundwater by Applying Simplified Fuzzy Adaptive Resonance Theory,10.18280/ijdne.160206,2021-04-30,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3164353033,Stream Flow Forecasting with One Day Lead Using ʋ-Support Vector Regression,10.1007/978-3-319-54612-4_23,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3165126107,The Role of Data Mining in Water Resources Management,10.1007/978-981-33-4295-8_4,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3166927900,"Groundwater Level Prediction based on Neural Networks: A case study in Linze, Northwestern China",10.1051/e3sconf/202126609005,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3181463659,Generation of prognostic interval estimates of water inflows to hydroelectric reservoirs using multiparametric neural network,10.1051/e3sconf/202128901003,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3190389261,Enhanced Artificial Neural Networks for Salinity Estimation and Forecasting in the Sacramento-San Joaquin Delta of California,10.1061/(asce)wr.1943-5452.0001445,2021-10-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3199865760,"Review: Theory-guided machine learning applied to hydrogeology—state of the art, opportunities and future challenges",10.1007/s10040-021-02403-2,2021-09-20,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3201096577,Prediction of daily water level using new hybridized GS-GMDH and ANFIS-FCM models,10.1080/19942060.2021.1966837,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3212319630,Vertical Electric Sounding and Multi-Layered Deming Perceptive Classifier for Ground Water Identification and Quality Prediction Analysis,10.13189/cea.2021.090712,2021-12-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W3214784799,Kohonen Artificial Networks for the Verification of the Diameters of Water-pipes,10.54740/ros.2021.057,2021-01-01,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W4200146268,Temporal convolutional network algorithm for streamflow predictions in a subtropical river,10.36334/modsim.2021.j13.liu,2021-12-16,2021,TODlate,2021,2009.0,2023.0,2.0,891.0,891.0
+W2184514667,Polluted aquifer inverse problem solution using artificial neural networks,10.7343/as-2022-607,2022-12-20,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W3211982749,Integrating feature extraction approaches with hybrid emotional neural networks for water quality index modeling,10.1016/j.asoc.2021.108036,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4213197954,Long Short Term Memory Water Quality Predictive Model Discrepancy Mitigation Through Genetic Algorithm Optimisation and Ensemble Modeling,10.1109/access.2022.3152818,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4220967993,Salinity analysis based on multivariate nonlinear regression for web‐based visualization of oceanic data,10.1007/s44195-022-00007-1,2022-03-15,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4225616067,ANN-based model to predict groundwater salinity: A case study of West Najaf–Kerbala region,10.1515/eng-2022-0025,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4226034120,Graph Attention Neural Network for Network-Structure Clustering an Application to Water-Network Partitioning,10.2139/ssrn.4092717,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4226264230,Graph Attention Neural Network for Network-Structure Clustering an Application to Water-Network Partitioning,10.2139/ssrn.4092720,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4280601845,Study of water resources parameters using artificial intelligence techniques and learning algorithms: a survey,10.1007/s13201-022-01675-7,2022-05-13,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4281481758,Application of a hybrid model based on GA–ELMAN neural networks and VMD double processing in water level prediction,10.2166/hydro.2022.016,2022-05-25,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4285055276,Prediction of Water Quality Index of Ground Water Using the Artificial Neural Network and Genetic Algorithm,10.1007/978-981-19-0332-8_26,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4285254536,DEVELOPING A WATER QUALITY ESTIMATION MODEL BY INTEGRATING DEEP LEARNING WITH NONLINEAR TIME-SERIES ANALYSIS,10.2208/journalofjsce.10.1_288,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4286354639,AI-Based (ANN) Model for Predicting Electrical Conductivity Using Lysimeter Experiments,10.1007/978-3-031-04375-8_14,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4289667217,Water Quality Prediction Based on SSA-MIC-SMBO-ESN,10.1155/2022/1264385,2022-08-03,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4293716615,Hybrid metaheuristic machine learning approach for water level prediction: A case study in Dongting Lake,10.3389/feart.2022.928052,2022-08-31,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4304114283,Hybrid Technique to Improve the River Water Level Forecasting Using Artificial Neural Network-Based Marine Predators Algorithm,10.1155/2022/6955271,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4310215857,"A CPSOCGSA-tuned neural processor for forecasting river water salinity: Euphrates river, Iraq",10.1080/23311916.2022.2150121,2022-11-29,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4311499195,Neurohydrological prediction of water temperature and runoff time series,10.31577/ahs-2022-0023.02.0021,2022-12-06,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4312713431,Prediction of Groundwater Level Using Artificial Neural Networks Based on Efficient Input Variables Selection by Partial Mutual Information Algorithm,10.47176/jwss.26.2.34993,2022-09-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4312838070,Improving the Efficiency of Machine Learning in Simulating Sediment Heavy Metal Contamination by Adding Feature Selection Methods,10.2139/ssrn.4269885,2022-01-01,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4313502414,APPLICATION NEURAL NETWORK APPROACH FOR THE ESTIMATION OF HEAVY METAL CONCENTRATIONS IN THE INAOUEN WATERSHED,10.3846/jeelm.2022.18059,2022-12-21,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4398766769,Quantification of artificial neural network uncertainty with bootstrap percentile intervals for the prediction of a karstic aquifer's response,10.1201/9780429100314-12,2022-03-07,2022,TODlate,2022,2009.0,2023.0,1.0,891.0,891.0
+W4317757154,On the Interpretability of the Deep Learning Models Including in the Process of Neural Network Modeling of Dangerous Hydrometeorological Events to Provide a Stable Operation in Industry,10.1007/978-3-031-22311-2_33,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4318240146,Stochastic learning algorithms,10.1016/b978-0-12-821285-1.00016-6,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4319161579,Comparative evaluation of classical and SARIMA-BL time series hybrid models in predicting monthly qualitative parameters of Maroon river,10.1007/s13201-023-01876-8,2023-02-03,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4319995557,Emotional artificial neural network: A new ANN model in hydroinformatics,10.1016/b978-0-12-821961-4.00019-1,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4322618654,Modeling of Flow Rate at Sukkur Barrage using Artificial Neural Networks (ANNs),10.29138/neutron.v22i2.179,2023-02-23,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4323545149,Predicting longitudinal dispersion coefficient using ensemble models and optimized multi-layer perceptron models,10.1016/j.asej.2023.102223,2023-12-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4352995515,Adopting improved Adam optimizer to train dendritic neuron model for water quality prediction,10.3934/mbe.2023417,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4366978740,AI &amp; ML based Prediction of Electrical Conductivity of Water,10.1109/icscds56580.2023.10104788,2023-03-23,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4367023068,Streamflow Forecasting Using Novel ANFIS-GWO Approach,10.1007/978-981-19-7513-4_13,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4375927577,River Water Suspended Sediment Predictive Analytics Using Artificial Neural Network and Convolutional Neural Network Approach: A Review,10.1007/978-3-031-26580-8_10,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4377983632,A Robust Self-generating Training ANFIS Algorithm for Time Series and Non-time Series Intended for Non-linear Optimization,10.1007/978-3-031-27409-1_3,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4379380824,Comparative analysis of ANFIS models in Prediction of Streamflow: the case of Seyhan Basin,10.18100/ijamec.1308666,2023-06-30,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4380189407,Salt-Water Intrusion Prediction Using an Artificial Neural Network in the Bouregreg Estuary (Morocco),10.1007/978-3-031-31289-2_7,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4382489411,Application of Spatial Temporal Graph Neural Networks for Forecasting Data Time Series River Pollution Waste Content in Probolinggo,10.2991/978-94-6463-174-6_19,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4385245986,Machine-Learning-Based Sensor Design for Water Salinity Prediction: A Conceptual Approach,10.3390/su151411468,2023-07-24,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4385451533,Development of Neurofuzzy Prediction Models for Water Conductivity,10.1109/icesc57686.2023.10193534,2023-07-06,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4386403151,Uncertainty of the Ground Water Fluctuation Based on ANN Approach,10.20546/ijcmas.2023.1206.026,2023-06-10,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4386953348,Explainability of Machine Learning Models for Hydrological Time Series Forecasting: The Case of Neuro-Fuzzy Approaches,10.1109/iceccme57830.2023.10252284,2023-07-19,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4387671096,A Machine Learning Analysis of Groundwater Heavy Metals Contamination,10.2991/978-94-6463-250-7_9,2023-10-17,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4388038350,Analysis and ANN Modeling of Water Quality of Ramsar Site of Assam,10.1007/978-981-99-4362-3_18,2023-11-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4388073614,Modeling ion constituents in the Sacramento-San Joaquin Delta using multiple machine learning approaches,10.2166/hydro.2023.158,2023-10-31,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4389079410,The Prediction Model of Water Level in Front of the Check Gate of the LSTM Neural Network Based on AIW-CLPSO,10.1007/978-981-99-8211-0_28,2023-11-29,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4390045756,Streamflow Forecasting of Teesta River for a Hilly Sub-Tropical Humid Zone ANN ANFIS Based Models,10.1109/cisct57197.2023.10351434,2023-09-08,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4390140219,Prediction of Lake Van Water Level using Artificial Neural Network Model with Meteorological Parameters and Multiple Linear Regression Analysis: A Comparative Study,10.17798/bitlisfen.1316881,2023-12-28,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4391519390,Developing NARX Neural Networks for Accurate Water Level Forecasting,10.1007/978-981-99-3708-0_59,2023-01-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4391664197,Building Robust Machine Learning Models for Water Quality Prediction,10.1109/iciics59993.2023.10420962,2023-11-24,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4391876438,Modeling the Water Temperature Profile of Lakes: A Physics Informed Neural Network (PINN) Approach,10.47611/jsrhs.v12i4.5213,2023-11-30,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4393463841,Non-stationary SWM dataset,10.5281/zenodo.7689054,2023-03-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4393820791,Non-stationary SWM dataset,10.5281/zenodo.7689053,2023-03-01,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4396525656,Streamflow Prediction with Long Short-Term Memory Neural Networks Using High-resolution Meteorological Estimates. A Case Study in Southern Mexico,10.1109/enc60556.2023.10508664,2023-09-11,2023,Tlate,2023,2009.0,2023.0,0.0,891.0,891.0
+W4385737277,Using Adaptive Chaotic Grey Wolf Optimization for the daily streamflow prediction,10.1016/j.eswa.2023.121113,2024-03-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4388997335,Groundwater level forecasting using ensemble coactive neuro-fuzzy inference system,10.1016/j.scitotenv.2023.168760,2024-02-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4392806268,Prediction of groundwater level using GMDH artificial neural network based on climate change scenarios,10.1007/s13201-024-02126-1,2024-03-14,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4393011035,Watershed Level Forecasting Using Support Vector Regression Machine,10.1007/978-3-031-53960-2_29,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4393165624,Geneticizing input selection based advanced neural network model for sediment prediction in different climate zone,10.1016/j.asej.2024.102760,2024-07-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4393374181,A Comparison of Artificial Neural Network (ANN) and Long Short-Term Memory (LSTM) in River Water Quality Prediction,10.47191/ijcsrr/v7-i4-02,2024-04-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4393619869,Enhancing Water Quality Forecasting Reliability Through Optimal Parameterization of Neuro-Fuzzy Models via Tunicate Swarm Optimization,10.14569/ijacsa.2024.01503110,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4394908105,Interpolation and Prediction of Piezometric Multivariate Time Series Based on Data Augmentation and Transformers,10.1007/978-3-031-47724-9_22,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4395678720,Water Quality Management Using Artificial Intelligence,10.4018/979-8-3693-1702-0.ch018,2024-03-29,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4395683701,"Conceptualizing future groundwater models through a ternary framework of multisource data, human expertise, and machine intelligence",10.1016/j.watres.2024.121679,2024-04-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4396519442,Comprehensive performance analysis of training functions in flow prediction model using artificial neural network,10.17159/wsa/2024.v50.i2.4099,2024-04-30,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4396666724,"Predicting reservoir sedimentation using multilayer perceptron – Artificial neural network model with measured and forecasted hydrometeorological data in Gibe-III reservoir, Omo-Gibe River basin, Ethiopia",10.1016/j.jenvman.2024.121018,2024-05-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4396778459,A comparative survey between cascade correlation neural network (CCNN) and feedforward neural network (FFNN) machine learning models for forecasting suspended sediment concentration,10.1038/s41598-024-61339-1,2024-05-09,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4396807845,"Prediction of the Dissolved Oxygen by Using Multi-Layer Perceptron and KNN Approaches: A Case Study in Coosa River, Alabama, USA",10.24193/awc2024_21,2024-03-20,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4398202128,"Forecasting and Anomaly Detection in BEWS: Comparative Study of Theta, Croston, and Prophet Algorithms",10.3390/forecast6020019,2024-05-21,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4398782264,Bayesian Optimized CNN-RNN Hybrid Model for Predicting Streamflow in Potomac River Basin,10.1109/icaci60820.2024.10537003,2024-05-16,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4399031535,Forecasting River Water Levels Influenced by Hydropower Plant Daily Operations Using Artificial Neural Networks,10.1007/978-3-031-60840-7_10,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4399391618,Enhancing interpretability of tree-based models for downstream salinity prediction: decomposing feature importance using the Shapley additive explanation approach,10.1016/j.rineng.2024.102373,2024-06-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4399582389,Analyzing The Inflow And Outflow Of Water In Mettur Dam Using Fuzzy Time Series,10.53555/kuey.v30i4.5307,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4399741313,Multivariate Hydrological Modeling Based on Long Short-Term Memory Networks for Water Level Forecasting,10.3390/info15060358,2024-06-15,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4399920260,Design an efficient neural network for solving steady state problems,10.22436/jmcs.036.01.06,2024-06-22,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4400133090,Optimizing Input variables for the Artificial Neural Network Model Using Genetic Algorithm,10.47119/ijrp1001511620246793,2024-06-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4400226561,Study of the Effectiveness of the Removal of Heavy Metals from the Irrigation Canal with Cerium Oxide Nanoparticles Using Neu-trosophic Statistics,10.54216/ijns.250120,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4400520003,Generalizability evaluations of heterogeneous ensembles for river health predictions,10.1016/j.ecoinf.2024.102719,2024-09-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4400590186,"Evaluating the performance of Random Forest, Decision Tree, Support Vector Regression and Gradient Boosting for streamflow prediction",10.22144/ctujoisd.2024.297,2024-07-12,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4401068279,Informed Search Strategy for Synchronous Recognition of Groundwater Pollution Sources and Aquifer Parameters Based on an Improved DCN Substitute,10.3390/w16152143,2024-07-29,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4401071615,Prediction of Physico-Chemical Characteristics of Groundwater Using Machine Learning Model,10.2991/978-94-6463-471-6_60,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0
+W4401115442,Dissolved Oxygen Forecasting in the Mississippi River: Advanced Ensemble Machine Learning Models,10.1039/d4va00119b,2024-01-01,2024,Tlate,2024,2009.0,2024.0,0.0,891.0,891.0

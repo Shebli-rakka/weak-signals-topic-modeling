@@ -1,10 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1966501056,A Simulation Study Of Three Methods For Determining The Number Of Image Components,10.1207/s15327906mbr1704_4,1982-10-01,1982,TOAfirst,1982,1992.0,1992.0,10.0,122.0,,0.9774,0.0225999999999999
-W2262138590,Linear systems,10.1016/0005-1098(82)90082-6,1982-07-01,1982,TOAfirst,1982,1992.0,1992.0,10.0,122.0,,0.9748,0.0252
-W2008467127,DETERMINATION OF UNBIASED RECONSTRUCTIONS,10.1080/03081078508934880,1985-01-01,1985,TOAfirst,1985,1992.0,1992.0,7.0,122.0,558.0,0.911,0.0889999999999999
-W2138760719,Search for electromagnetic wave sources using the maximum entropy method,10.1002/ecja.4410710213,1988-02-01,1988,TOAfirst,1988,1992.0,1992.0,4.0,122.0,,0.9103,0.0897
-W1974878368,Principal component analysis of multivariate images,10.1016/0169-7439(89)80049-8,1989-03-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,122.0,,0.9645,0.0354999999999999
-W2132080276,Silicon implementation of an auto-adaptive network for real-time separation of independent signals,10.1109/iscas.1991.176169,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,122.0,,0.9937,0.0062999999999999
-W41666595,FREQUENCY ESTIMATION BY A HEBBIAN SUBSPACE LEARNING ALGORITHM,10.1016/b978-0-444-89178-5.50154-8,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,122.0,,0.9993,0.0007
-W137140375,Nonlinear Hebbian Algorithms for Sinusoidal Frequency Estimation,10.1016/b978-0-444-89488-5.50057-9,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,122.0,,0.9946,0.0053999999999999
-W2085258673,Blind separation of sources: A nonlinear neural algorithm,10.1016/s0893-6080(05)80090-5,1992-11-01,1992,Tfirst,1992,1992.0,1992.0,0.0,122.0,558.0,0.9964,0.0036
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2262138590,Linear systems,10.1016/0005-1098(82)90082-6,1982-07-01,1982,TOAfirst,1982,1995.0,1995.0,13.0,168.0,992.0
+W4255255180,ICA – Evolution is Better than Revolution,10.2166/wst.1989.0331,1989-10-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,168.0,992.0
+W2166126138,Computationally efficient determination of a polynomial discriminate function using the AIC and its systolic array implementation,10.1002/ecjc.4430730903,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,168.0,992.0
+W2132080276,Silicon implementation of an auto-adaptive network for real-time separation of independent signals,10.1109/iscas.1991.176169,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,168.0,992.0
+W2155868199,A necessary and sufficient condition for the blind identification of memoryless systems,10.1109/iscas.1991.176258,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,168.0,992.0
+W2085258673,Blind separation of sources: A nonlinear neural algorithm,10.1016/s0893-6080(05)80090-5,1992-11-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,168.0,992.0
+W2169326908,The principal components of natural images,10.1088/0954-898x_3_1_008,1992-01-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,168.0,992.0
+W4251483553,The principal components of natural images,10.1088/0954-898x/3/1/008,1992-02-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,168.0,992.0
+W1549625772,A neural net for blind separation of nonstationary signal sources,10.1109/icnn.1994.374166,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,168.0,992.0
+W2028838544,Robust learning algorithm for blind separation of signals,10.1049/el:19940956,1994-08-18,1994,TOAfirst,1994,1995.0,1995.0,1.0,168.0,992.0
+W1553035122,A geometrical based procedure for source separation mapped to a neural network,10.1007/3-540-59497-3_265,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,168.0,992.0
+W1997652134,A neural net for blind separation of nonstationary signals,10.1016/0893-6080(94)00083-x,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,168.0,992.0
+W2005967029,Linear adaptive decorrelator for signal separation,10.1049/ip-vis:19952026,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,168.0,992.0
+W2105710130,Test results of a chip for the separation of mixed and filtered signals,10.1109/82.475247,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,168.0,992.0
+W2139446648,On local convergence of a class of blind separation algorithms,10.1109/78.476456,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,168.0,992.0

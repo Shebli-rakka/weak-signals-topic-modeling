@@ -1,7 +1,7 @@
 dataset_scope,topic_slug,topic_label,n_source_configs,n_delay_observations,n_unique_delay_values,pooled_delay_mean,pooled_delay_p50,pooled_delay_p75,pooled_delay_p90,pooled_delay_p95,pooled_delay_max,run_delay_p90_min,run_delay_p90_median,run_delay_p90_mean,run_delay_p90_max,median_integrated_outliers_per_run
-all_540_configs,T10211_drug_discovery,Drug Discovery,180,4111960,44,4.356460665959785,3.0,6.0,10.0,14.0,44.0,9.0,10.0,10.207777777777785,11.0,22158.5
-all_540_configs,T10320_neural_networks,Neural Networks,180,4592843,44,5.0188850348248355,3.0,7.0,12.0,16.0,44.0,10.0,12.0,11.916666666666666,14.0,24338.5
-all_540_configs,T11273_gnn,Graph Neural Networks / GNN,180,675164,40,2.4414512622118476,2.0,3.0,5.0,7.0,43.0,4.0,5.0,5.066666666666666,6.0,3634.5
-best_configs,T10211_drug_discovery,Drug Discovery,5,159623,43,4.283543098425666,3.0,5.0,10.0,14.0,43.0,9.0,10.0,10.2,11.0,29255.0
-best_configs,T10320_neural_networks,Neural Networks,5,189778,40,5.073633403239574,3.0,7.0,12.0,16.0,40.0,12.0,12.0,12.0,12.0,36895.0
-best_configs,T11273_gnn,Graph Neural Networks / GNN,5,24364,25,2.2942456082745033,2.0,3.0,5.0,6.0,30.0,4.0,5.0,4.8,5.0,4512.0
+all_540_configs,T10211_drug_discovery,Drug Discovery,180,4240032,45,4.403995064188194,3.0,6.0,10.0,14.0,45.0,9.0,10.0,10.25,12.0,22652.0
+all_540_configs,T10320_neural_networks,Neural Networks,180,4943372,45,5.098688101967645,3.0,7.0,12.0,16.0,45.0,11.0,12.0,12.172222222222222,14.0,26232.5
+all_540_configs,T11273_gnn,Graph Neural Networks / GNN,180,670195,40,2.426468415908803,2.0,3.0,5.0,7.0,41.0,4.0,5.0,5.044444444444444,6.0,3617.5
+best_configs,T10211_drug_discovery,Drug Discovery,5,163273,43,4.209483503089917,3.0,5.0,10.0,13.0,43.0,9.0,9.0,9.4,10.0,30741.0
+best_configs,T10320_neural_networks,Neural Networks,5,203418,43,5.144647966256674,3.0,7.0,12.0,16.0,43.0,12.0,12.0,12.2,13.0,38817.0
+best_configs,T11273_gnn,Graph Neural Networks / GNN,5,25467,26,2.272234656614442,2.0,3.0,5.0,6.0,29.0,4.0,5.0,4.6,5.0,4528.0

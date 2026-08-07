@@ -1,8 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2127804882,Towards Leveraging Inference Web to Support Intuitive Explanations in Recommender Systems for Automated Career Counseling,10.1109/achi.2008.36,2008-01-01,2008,TOAfirst,2008,2016.0,2016.0,8.0,138.0,138.0,0.9873,0.0127
-W2046281687,Knowledgeable Explanations for Recommender Systems,10.1109/wi-iat.2010.131,2010-08-01,2010,TOAfirst,2010,2016.0,2016.0,6.0,138.0,138.0,0.988,0.012
-W1734443212,Relational Networks of Conditional Preferences,10.1007/978-3-642-31951-8_6,2012-01-01,2012,TOAfirst,2012,2016.0,2016.0,4.0,138.0,642.0,0.997,0.003
-W2148855470,You should read this! let me explain you why,10.1145/2396761.2398559,2012-10-29,2012,TOAfirst,2012,2016.0,2016.0,4.0,138.0,138.0,0.9973,0.0027
-W2180842386,GeoSocialRec: Explaining Recommendations in Location-Based Social Networks,10.1007/978-3-642-40683-6_7,2013-01-01,2013,TOAfirst,2013,2016.0,2016.0,3.0,138.0,138.0,0.9949,0.0050999999999999
-W1613454498,Using Hierarchical Graph Maps to Explain Collaborative Filtering Recommendations,10.1002/int.21646,2014-01-31,2014,TOAfirst,2014,2016.0,2016.0,2.0,138.0,138.0,0.9965,0.0034999999999999
-W2553048745,Explanation Retrieval in Semantic Networks - Understanding Spreading Activation based Recommendations,10.5220/0006050502910298,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,138.0,138.0,0.9124,0.0876
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2127804882,Towards Leveraging Inference Web to Support Intuitive Explanations in Recommender Systems for Automated Career Counseling,10.1109/achi.2008.36,2008-01-01,2008,TOAfirst,2008,2018.0,2018.0,10.0,115.0,115.0
+W2046281687,Knowledgeable Explanations for Recommender Systems,10.1109/wi-iat.2010.131,2010-08-01,2010,TOAfirst,2010,2018.0,2018.0,8.0,115.0,115.0
+W2148855470,You should read this! let me explain you why,10.1145/2396761.2398559,2012-10-29,2012,TOAfirst,2012,2018.0,2018.0,6.0,115.0,115.0
+W2180842386,GeoSocialRec: Explaining Recommendations in Location-Based Social Networks,10.1007/978-3-642-40683-6_7,2013-01-01,2013,TOAfirst,2013,2018.0,2018.0,5.0,115.0,
+W1613454498,Using Hierarchical Graph Maps to Explain Collaborative Filtering Recommendations,10.1002/int.21646,2014-01-31,2014,TOAfirst,2014,2018.0,2018.0,4.0,115.0,115.0
+W2553048745,Explanation Retrieval in Semantic Networks - Understanding Spreading Activation based Recommendations,10.5220/0006050502910298,2016-01-01,2016,TOAfirst,2016,2018.0,2018.0,2.0,115.0,115.0
+W2583875861,Social Collaborative Viewpoint Regression with Explainable Recommendations,10.1145/3018661.3018686,2017-02-02,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0
+W2746910012,Using Explainability for Constrained Matrix Factorization,10.1145/3109859.3109913,2017-08-27,2017,TOAfirst,2017,2018.0,2018.0,1.0,115.0,115.0
+W2798713837,Attention-driven Factor Model for Explainable Personalized Recommendation,10.1145/3209978.3210083,2018-06-27,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,
+W2801992635,Learning Heterogeneous Knowledge Base Embeddings for Explainable Recommendation,10.3390/a11090137,2018-09-13,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2807267578,Explainable Matrix Factorization with Constraints on Neighborhood in the Latent Space,10.1007/978-3-319-93803-5_10,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2810409598,SIGIR 2018 Workshop on ExplainAble Recommendation and Search (EARS 2018),10.1145/3209978.3210193,2018-06-27,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2897405591,A Reinforcement Learning Framework for Explainable Recommendation,10.1109/icdm.2018.00074,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2897977873,Enhancing explanations in recommender systems with knowledge graphs,10.1016/j.procs.2018.09.020,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0
+W2906874999,Towards Interpretation of Recommender Systems with Sorted Explanation Paths,10.1109/icdm.2018.00082,2018-11-01,2018,Tfirst,2018,2018.0,2018.0,0.0,115.0,115.0

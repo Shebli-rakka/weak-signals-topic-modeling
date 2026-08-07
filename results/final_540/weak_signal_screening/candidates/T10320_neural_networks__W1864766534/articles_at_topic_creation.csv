@@ -1,9 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2000602584,&lt;title&gt;SIMD architecture for the Alopex neural network&lt;/title&gt;,10.1117/12.19587,1990-07-01,1990,TOAfirst,1990,2002.0,2002.0,12.0,794.0,794.0,0.993,0.007
-W1864766534,Alopex algorithm for training multilayer neural networks,10.1109/ijcnn.1991.170403,1991-01-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,794.0,794.0,0.9994,0.0006
-W2064152920,Alopex: A Correlation-Based Learning Algorithm for Feedforward and Recurrent Neural Networks,10.1162/neco.1994.6.3.469,1994-05-01,1994,TOAfirst,1994,2002.0,2002.0,8.0,794.0,794.0,0.9999,9.9999999999989e-05
-W1985715258,"ALOPEX-B: A NEW, SIMPLER, BUT YET FASTER VERSION OF THE ALOPEX TRAINING ALGORITHM",10.1142/s0129065701000928,2001-12-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,794.0,794.0,0.9983,0.0017
-W2102332936,A fast learning algorithm for neural network applications,10.1109/icsmc.1991.169912,2002-12-09,2002,Tfirst,2002,2002.0,2002.0,0.0,794.0,794.0,0.9999,9.9999999999989e-05
-W2104567511,A study of possible improvements to the Alopex training algorithm,10.1109/sbrn.2000.889726,2002-11-08,2002,Tfirst,2002,2002.0,2002.0,0.0,794.0,794.0,0.9975,0.0024999999999999
-W2111608346,Generalization and comparison of Alopex learning algorithm and random optimization method for neural networks,10.1109/ijcnn.1998.685934,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,794.0,794.0,0.9993,0.0007
-W2112720239,Two Timescale Analysis of the Alopex Algorithm for Optimization,10.1162/089976602760408044,2002-11-01,2002,Tfirst,2002,2002.0,2002.0,0.0,794.0,794.0,0.9964,0.0036
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2000602584,&lt;title&gt;SIMD architecture for the Alopex neural network&lt;/title&gt;,10.1117/12.19587,1990-07-01,1990,TOAfirst,1990,2002.0,2002.0,12.0,935.0,935.0
+W1864766534,Alopex algorithm for training multilayer neural networks,10.1109/ijcnn.1991.170403,1991-01-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,935.0,935.0
+W2064152920,Alopex: A Correlation-Based Learning Algorithm for Feedforward and Recurrent Neural Networks,10.1162/neco.1994.6.3.469,1994-05-01,1994,TOAfirst,1994,2002.0,2002.0,8.0,935.0,935.0
+W1985715258,"ALOPEX-B: A NEW, SIMPLER, BUT YET FASTER VERSION OF THE ALOPEX TRAINING ALGORITHM",10.1142/s0129065701000928,2001-12-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,935.0,935.0
+W2102332936,A fast learning algorithm for neural network applications,10.1109/icsmc.1991.169912,2002-12-09,2002,Tfirst,2002,2002.0,2002.0,0.0,935.0,935.0
+W2104567511,A study of possible improvements to the Alopex training algorithm,10.1109/sbrn.2000.889726,2002-11-08,2002,Tfirst,2002,2002.0,2002.0,0.0,935.0,935.0
+W2111608346,Generalization and comparison of Alopex learning algorithm and random optimization method for neural networks,10.1109/ijcnn.1998.685934,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,935.0,935.0
+W2112720239,Two Timescale Analysis of the Alopex Algorithm for Optimization,10.1162/089976602760408044,2002-11-01,2002,Tfirst,2002,2002.0,2002.0,0.0,935.0,935.0

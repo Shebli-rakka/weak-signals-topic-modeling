@@ -1,16 +1,1 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2124864978,A framework for ordering composite beliefs in belief networks,10.1109/21.364839,1995-01-01,1995,Tlate,1995,1993.0,1995.0,0.0,1.0,701.0,0.9815,0.0184999999999999
-W1568487591,Revising Markov boundary for multiagent probabilistic inference,10.1109/iat.2004.94,2004-09-20,2004,Tlate,2004,1993.0,2004.0,0.0,1.0,701.0,0.9622,0.0377999999999999
-W2013465359,"Bayesian Networks and Decision Graphs by Finn V. Jensen, Springer, 268 pp., £64.95, ISBN 0-387-95259-4",10.1017/s0269888904210165,2004-03-01,2004,Tlate,2004,1993.0,2004.0,0.0,1.0,701.0,0.9178,0.0822
-W2123469640,Efficient probabilistic reasoning in BNs with mutual exclusion and context-specific independence,10.1002/int.20021,2004-01-01,2004,Tlate,2004,1993.0,2004.0,0.0,1.0,701.0,0.9879,0.0121
-W1974263430,Iterative Multiagent Probabilistic Inference,10.1109/iat.2006.83,2006-01-01,2006,Tlate,2006,1993.0,2006.0,0.0,1.0,701.0,0.9852,0.0148
-W2133152145,Node Level Primitives for Parallel Exact Inference,10.1109/sbac-pad.2007.18,2007-10-01,2007,Tlate,2007,1993.0,2007.0,0.0,1.0,701.0,0.9454,0.0545999999999999
-W2154826962,Composable Markov Building Blocks,10.1007/978-3-540-75410-7_10,2007-09-19,2007,Tlate,2007,1993.0,2007.0,0.0,1.0,701.0,0.9439,0.0561
-W2134480729,Marginal Calibration in Multi-agent Probabilistic Systems,10.1109/ictai.2008.70,2008-11-01,2008,Tlate,2008,1993.0,2008.0,0.0,1.0,701.0,0.9568,0.0432
-W1984223417,FAULT‐TOLERANT MULTI‐AGENT EXACT BELIEF PROPAGATION,10.1111/j.1467-8640.2008.01328.x,2009-02-01,2009,Tlate,2009,1993.0,2009.0,0.0,1.0,701.0,0.9813,0.0187
-W4238657552,Distributed parallel compilation of MSBNs,10.1002/cpe.1405,2009-02-13,2009,Tlate,2009,1993.0,2009.0,0.0,1.0,701.0,0.9845,0.0154999999999999
-W2316252901,Exact Inference on Manycore Processors using Pointer Jumping,10.2316/p.2010.724-064,2010-01-01,2010,Tlate,2010,1993.0,2010.0,0.0,1.0,701.0,0.9752,0.0248
-W2146271225,Abstraction in Markov Networks,10.1007/978-3-319-03524-6_13,2013-01-01,2013,Tlate,2013,1993.0,2013.0,0.0,1.0,701.0,0.9952,0.0048
-W2128613082,A Myopic Approach to Ordering Nodes for Parameter Elicitation in Bayesian Belief Networks,10.1109/tkde.2013.72,2014-05-01,2014,Tlate,2014,1993.0,2014.0,0.0,1.0,701.0,0.9107,0.0893
-W3094506236,Shapley Values and Meta-Explanations for Probabilistic Graphical Model Inference,10.1145/3340531.3411881,2020-10-19,2020,Tlate,2020,1993.0,2020.0,0.0,1.0,701.0,0.9985,0.0014999999999999
-W3175020825,Probabilistic Dependency Graphs,10.1609/aaai.v35i13.17445,2021-05-18,2021,Tlate,2021,1993.0,2021.0,0.0,1.0,701.0,0.9466,0.0534
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id

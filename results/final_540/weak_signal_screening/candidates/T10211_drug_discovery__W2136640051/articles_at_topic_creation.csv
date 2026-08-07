@@ -1,13 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2098303558,CEBS Chemical Effects in Biological Systems: a public data repository integrating study design and toxicity data with microarray and proteomics data,10.1093/nar/gkm755,2007-12-23,2007,TOAfirst,2007,2014.0,2014.0,7.0,800.0,800.0,0.9956,0.0043999999999999
-W1985501129,GeneComps and ChemComps: a new CTD metric to identify genes and chemicals with shared toxicogenomic profiles,10.6026/97320630004173,2009-10-11,2009,TOAfirst,2009,2014.0,2014.0,5.0,800.0,800.0,0.9999,9.9999999999989e-05
-W2083139976,Chemical databases for environmental health and clinical research,10.1016/j.toxlet.2008.10.003,2009-04-01,2009,TOAfirst,2009,2014.0,2014.0,5.0,800.0,,0.9997,0.0002999999999999
-W2136640051,Comparative Toxicogenomics Database: a knowledgebase and discovery tool for chemical-gene-disease networks,10.1093/nar/gkn580,2009-01-01,2009,TOAfirst,2009,2014.0,2014.0,5.0,800.0,800.0,0.9989,0.0010999999999999
-W2050267090,Profiles of Chemical Effects on Cells (pCEC): a toxicogenomics database with a toxicoinformatics system for risk evaluation and toxicity prediction of environmental chemicals,10.2131/jts.35.115,2010-01-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,800.0,,0.972,0.028
-W2137529286,Predicting environmental chemical factors associated with disease-related gene expression data,10.1186/1755-8794-3-17,2010-05-06,2010,TOAfirst,2010,2014.0,2014.0,4.0,800.0,800.0,0.9977,0.0022999999999999
-W2918064359,The Comparative Toxicogenomics Database: update 2011,10.1093/nar/gkq813,2010-09-22,2010,TOAfirst,2010,2014.0,2014.0,4.0,800.0,800.0,0.9996,0.0003999999999999
-W1979727782,Application of Computational Systems Biology to Explore Environmental Toxicity Hazards,10.1289/ehp.1103533,2011-12-01,2011,TOAfirst,2011,2014.0,2014.0,3.0,800.0,800.0,0.995,0.005
-W2124001239,The Comparative Toxicogenomics Database: update 2013,10.1093/nar/gks994,2012-10-23,2012,TOAfirst,2012,2014.0,2014.0,2.0,800.0,800.0,0.9974,0.0026
-W2132693232,HExpoChem: a systems biology resource to explore human exposure to chemicals,10.1093/bioinformatics/btt112,2013-03-11,2013,TOAfirst,2013,2014.0,2014.0,1.0,800.0,800.0,0.997,0.003
-W2906965660,Using integrative informatics to bridge toxicogenomics and disease biology,10.1289/isee.2013.s-2-06-02,2013-09-19,2013,TOAfirst,2013,2014.0,2014.0,1.0,800.0,800.0,0.9746,0.0253999999999999
-W2045952359,A BIPARTITE NETWORK APPROACH TO INFERRING INTERACTIONS BETWEEN ENVIRONMENTAL EXPOSURES AND HUMAN DISEASES,10.1142/9789814644730_0018,2014-11-01,2014,Tfirst,2014,2014.0,2014.0,0.0,800.0,800.0,0.9571,0.0429
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2077268918,The Comparative Toxicogenomics Database (CTD): a resource for comparative toxicological studies,10.1002/jez.a.307,2006-08-10,2006,TOAfirst,2006,2012.0,2012.0,6.0,604.0,604.0
+W2158418435,The Comparative Toxicogenomics Database: A Cross-Species Resource for Building Chemical-Gene Interaction Networks,10.1093/toxsci/kfl008,2006-05-04,2006,TOAfirst,2006,2012.0,2012.0,6.0,604.0,604.0
+W2098303558,CEBS Chemical Effects in Biological Systems: a public data repository integrating study design and toxicity data with microarray and proteomics data,10.1093/nar/gkm755,2007-12-23,2007,TOAfirst,2007,2012.0,2012.0,5.0,604.0,604.0
+W1985501129,GeneComps and ChemComps: a new CTD metric to identify genes and chemicals with shared toxicogenomic profiles,10.6026/97320630004173,2009-10-11,2009,TOAfirst,2009,2012.0,2012.0,3.0,604.0,604.0
+W2136640051,Comparative Toxicogenomics Database: a knowledgebase and discovery tool for chemical-gene-disease networks,10.1093/nar/gkn580,2009-01-01,2009,TOAfirst,2009,2012.0,2012.0,3.0,604.0,604.0
+W1966136895,Deciphering Diseases and Biological Targets for Environmental Chemicals using Toxicogenomics Networks,10.1371/journal.pcbi.1000788,2010-05-20,2010,TOAfirst,2010,2012.0,2012.0,2.0,604.0,604.0
+W2050267090,Profiles of Chemical Effects on Cells (pCEC): a toxicogenomics database with a toxicoinformatics system for risk evaluation and toxicity prediction of environmental chemicals,10.2131/jts.35.115,2010-01-01,2010,TOAfirst,2010,2012.0,2012.0,2.0,604.0,
+W2137529286,Predicting environmental chemical factors associated with disease-related gene expression data,10.1186/1755-8794-3-17,2010-05-06,2010,TOAfirst,2010,2012.0,2012.0,2.0,604.0,604.0
+W2918064359,The Comparative Toxicogenomics Database: update 2011,10.1093/nar/gkq813,2010-09-22,2010,TOAfirst,2010,2012.0,2012.0,2.0,604.0,604.0
+W1979727782,Application of Computational Systems Biology to Explore Environmental Toxicity Hazards,10.1289/ehp.1103533,2011-12-01,2011,TOAfirst,2011,2012.0,2012.0,1.0,604.0,604.0
+W2091064692,Ranking Transitive Chemical-Disease Inferences Using Local Network Topology in the Comparative Toxicogenomics Database,10.1371/journal.pone.0046524,2012-11-07,2012,Tfirst,2012,2012.0,2012.0,0.0,604.0,604.0
+W2124001239,The Comparative Toxicogenomics Database: update 2013,10.1093/nar/gks994,2012-10-23,2012,Tfirst,2012,2012.0,2012.0,0.0,604.0,604.0

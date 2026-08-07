@@ -1,40 +1,44 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2039142704,AN EVALUATION OF MULTIPLE FEED-FORWARD NETWORKS ON GPUs,10.1142/s0129065711002638,2011-02-01,2011,Tlate,2011,2010.0,2011.0,0.0,922.0,221.0,0.9998,0.0001999999999999
-W2131626954,Speedup of Implementing Fuzzy Neural Networks With High-Dimensional Inputs Through Parallel Processing on Graphic Processing Units,10.1109/tfuzz.2011.2140326,2011-08-01,2011,Tlate,2011,2010.0,2011.0,0.0,922.0,221.0,0.9995,0.0004999999999999
-W1595784263,Neural PCA and Maximum Likelihood Hebbian Learning on the GPU,10.1007/978-3-642-33266-1_17,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9998,0.0001999999999999
-W1915053626,Facial Recognition Using Neural Networks over GPGPU,10.19153/cleiej.15.3.6,2012-12-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9631,0.0369
-W1983182880,Speed-Up Method for Neural Network Learning Using GPGPU,10.1007/978-3-642-28765-7_10,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9923,0.0077
-W2042187922,Artificial Neural Network Simulation on CUDA,10.1109/ds-rt.2012.40,2012-10-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.997,0.003
-W2110926061,Speeding Up the Training of Neural Networks with CUDA Technology,10.1007/978-3-642-29347-4_4,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9997,0.0002999999999999
-W2137298273,A Highly Parallel Multi-class Pattern Classification on GPU,10.1109/ccgrid.2012.43,2012-05-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9987,0.0012999999999999
-W2312849408,OpenCL Implementation of NeuroIsing,10.1143/ptps.194.28,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9564,0.0435999999999999
-W73727566,GPU-Based Biclustering for Neural Information Processing,10.1007/978-3-642-34500-5_17,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,922.0,221.0,0.9968,0.0031999999999999
-W130809392,Practical Aspects on the Implementation of Iterative ANN Models on GPU Technology,10.1007/978-3-642-33021-6_34,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,922.0,221.0,0.9995,0.0004999999999999
-W2015706513,Acceleration of Neural Network Learning by GPGPU,10.1002/ecj.11412,2013-07-10,2013,Tlate,2013,2010.0,2013.0,0.0,922.0,221.0,0.9739,0.0261
-W2027663497,Parallel Implementation of Feedforward Neural Networks on GPUs,10.1109/bracis.2013.32,2013-10-01,2013,Tlate,2013,2010.0,2013.0,0.0,922.0,221.0,0.9995,0.0004999999999999
-W2135229999,Multicore and GPU Parallelization of Neural Networks for Face Recognition,10.1016/j.procs.2013.05.198,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,922.0,221.0,0.9998,0.0001999999999999
-W2325679878,Improving of Artifical Neural Networks Performance by Using GPU's : A Survey,10.5121/csit.2013.3405,2013-07-27,2013,Tlate,2013,2010.0,2013.0,0.0,922.0,221.0,0.9999,9.9999999999989e-05
-W237402371,Implementation of Neural Network Backpropagation in CUDA,10.1007/978-3-642-31656-2_140,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,922.0,221.0,0.9994,0.0006
-W211034479,Optimization of Industrial Neural Network Simulators for GPGPUs,10.1007/978-3-662-43454-3_3,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,922.0,221.0,0.9933,0.0067
-W2222405822,A Study of Random Neural Network Performance for Supervised Learning Tasks in CUDA,10.1007/978-3-319-07773-4_45,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,922.0,221.0,0.9995,0.0004999999999999
-W2317142420,A Feed Forward Neural Network in CUDA for a Financial Application,10.5151/meceng-wccm2012-19918,2014-05-01,2014,Tlate,2014,2010.0,2014.0,0.0,922.0,221.0,0.9988,0.0011999999999999
-W50525151,Classification of Database by Using Parallelization of Algorithms Third Generation in a GPU,10.1007/978-3-319-11071-4_3,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,922.0,221.0,0.997,0.003
-W2117906255,A Parallelization Method for Neural Network Learning,10.1002/eej.22694,2015-01-05,2015,Tlate,2015,2010.0,2015.0,0.0,922.0,221.0,0.9885,0.0114999999999999
-W2292678148,Parallel back-propagation neural network training technique using CUDA on multiple GPUs,10.1109/nemo.2015.7415056,2015-08-01,2015,Tlate,2015,2010.0,2015.0,0.0,922.0,221.0,0.984,0.016
-W2295371547,Optimization and Analysis of Parallel Back Propagation Neural Network on GPU Using CUDA,10.1007/978-3-319-26555-1_18,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,922.0,221.0,0.9956,0.0043999999999999
-W3006665629,Training Acceleration of Multi-Layer Perceptron using Multicore CPU and GPU under MATLAB Environment,10.33899/rengj.2015.101566,2015-07-28,2015,Tlate,2015,2010.0,2015.0,0.0,922.0,221.0,0.9944,0.0056
-W2522426935,Accelerating forwarding computation of artificial neural network using CUDA,10.1109/elinfocom.2016.7562974,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,922.0,221.0,0.9958,0.0041999999999999
-W2553537003,A Performance Study of Random Neural Network as Supervised Learning Tool Using CUDA,10.6138/jit.2016.17.4.20141014d,2016-07-01,2016,Tlate,2016,2010.0,2016.0,0.0,922.0,221.0,0.9714,0.0285999999999999
-W2559348759,Implementation of Artificial Neural Network on Graphics Processing Unit for Classification Problems,10.1007/978-3-319-45246-3_29,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,922.0,221.0,0.9992,0.0008
-W2584499325,GPGPU based concurrent classification using trained model of handwritten digits,10.1109/icosst.2016.7838591,2016-12-01,2016,Tlate,2016,2010.0,2016.0,0.0,922.0,221.0,0.9969,0.0030999999999999
-W2769163242,Accelerating nearest neighbor partitioning neural network classifier based on CUDA,10.1016/j.engappai.2017.10.023,2018-02-01,2018,Tlate,2018,2010.0,2018.0,0.0,922.0,221.0,0.9985,0.0014999999999999
-W2919349521,Parallel Backpropagation Neural Network Training Techniques using Graphics Processing Unit,10.14569/ijacsa.2019.0100270,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,922.0,221.0,0.9996,0.0003999999999999
-W2945737145,Comprehensive Analysis of the Uses of GPU and CUDA in Soft-Computing Techniques,10.1109/spin.2019.8711671,2019-03-01,2019,Tlate,2019,2010.0,2019.0,0.0,922.0,221.0,0.9853,0.0147
-W2966064524,GPU-Accelerated Learning of Neuro-Fuzzy System Based on Fuzzy Truth Value,10.1007/978-3-030-28163-2_11,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,922.0,221.0,0.9956,0.0043999999999999
-W2979434811,Enhancing the Proficiency of Artificial Neural Network on Prediction with GPU,10.1109/comitcon.2019.8862440,2019-02-01,2019,Tlate,2019,2010.0,2019.0,0.0,922.0,221.0,0.9977,0.0022999999999999
-W2996993492,Accelerated Training Algorithms of General Fuzzy Min-Max Neural Network Using GPU for Very High Dimensional Data,10.1007/978-3-030-36708-4_48,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,922.0,221.0,0.9998,0.0001999999999999
-W3201414104,Wavelet neural network for big data analytics in banking via GPU,10.1049/pbpc037g_ch13,2021-07-07,2021,Tlate,2021,1995.0,2021.0,0.0,221.0,221.0,0.9921,0.0079
-W4281836555,Performance Optimization on GPGPU &amp; Multicore CPU using Roofline Model: A Recent Study,10.9734/bpi/nramcs/v4/16040d,2022-05-28,2022,Tlate,2022,1995.0,2022.0,0.0,221.0,221.0,0.9406,0.0594
-W4297924708,Neural Networks Training on Graphics Processing Unit (GPU) Using Dynamic Parallelism (DP),10.1007/978-3-031-16078-3_56,2022-09-01,2022,Tlate,2022,1995.0,2022.0,0.0,221.0,221.0,0.9975,0.0024999999999999
-W4306156203,A Generic Neural Network Implementation on GPU and Its Performance Benchmark,10.1007/978-3-031-18344-7_9,2022-10-14,2022,Tlate,2022,1995.0,2022.0,0.0,221.0,221.0,0.9998,0.0001999999999999
-W4316252376,Towards a GPU accelerated selective sparsity multilayer perceptron algorithm using K-Nearest Neighbors search,10.1145/3547276.3548634,2022-08-29,2022,Tlate,2022,1995.0,2022.0,0.0,221.0,221.0,0.9985,0.0014999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2039142704,AN EVALUATION OF MULTIPLE FEED-FORWARD NETWORKS ON GPUs,10.1142/s0129065711002638,2011-02-01,2011,Tlate,2011,2010.0,2011.0,0.0,968.0,968.0
+W2131626954,Speedup of Implementing Fuzzy Neural Networks With High-Dimensional Inputs Through Parallel Processing on Graphic Processing Units,10.1109/tfuzz.2011.2140326,2011-08-01,2011,Tlate,2011,2010.0,2011.0,0.0,968.0,968.0
+W2324188577,Speed up Neural Network Learning by GPGPU,10.1541/ieejeiss.131.1889,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,968.0,968.0
+W1595784263,Neural PCA and Maximum Likelihood Hebbian Learning on the GPU,10.1007/978-3-642-33266-1_17,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W1915053626,Facial Recognition Using Neural Networks over GPGPU,10.19153/cleiej.15.3.6,2012-12-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W1983182880,Speed-Up Method for Neural Network Learning Using GPGPU,10.1007/978-3-642-28765-7_10,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W2042187922,Artificial Neural Network Simulation on CUDA,10.1109/ds-rt.2012.40,2012-10-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W2110926061,Speeding Up the Training of Neural Networks with CUDA Technology,10.1007/978-3-642-29347-4_4,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W2137298273,A Highly Parallel Multi-class Pattern Classification on GPU,10.1109/ccgrid.2012.43,2012-05-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W2312291071,The Parallelization Method for Neural Network Learning,10.1541/ieejeiss.132.1762,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W2312849408,OpenCL Implementation of NeuroIsing,10.1143/ptps.194.28,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W73727566,GPU-Based Biclustering for Neural Information Processing,10.1007/978-3-642-34500-5_17,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,968.0,968.0
+W130809392,Practical Aspects on the Implementation of Iterative ANN Models on GPU Technology,10.1007/978-3-642-33021-6_34,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,968.0,968.0
+W2015706513,Acceleration of Neural Network Learning by GPGPU,10.1002/ecj.11412,2013-07-10,2013,Tlate,2013,2010.0,2013.0,0.0,968.0,968.0
+W2027663497,Parallel Implementation of Feedforward Neural Networks on GPUs,10.1109/bracis.2013.32,2013-10-01,2013,Tlate,2013,2010.0,2013.0,0.0,968.0,968.0
+W2135229999,Multicore and GPU Parallelization of Neural Networks for Face Recognition,10.1016/j.procs.2013.05.198,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,968.0,968.0
+W2325679878,Improving of Artifical Neural Networks Performance by Using GPU's : A Survey,10.5121/csit.2013.3405,2013-07-27,2013,Tlate,2013,2010.0,2013.0,0.0,968.0,968.0
+W237402371,Implementation of Neural Network Backpropagation in CUDA,10.1007/978-3-642-31656-2_140,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,968.0,968.0
+W211034479,Optimization of Industrial Neural Network Simulators for GPGPUs,10.1007/978-3-662-43454-3_3,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,968.0,968.0
+W2222405822,A Study of Random Neural Network Performance for Supervised Learning Tasks in CUDA,10.1007/978-3-319-07773-4_45,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,968.0,968.0
+W2317142420,A Feed Forward Neural Network in CUDA for a Financial Application,10.5151/meceng-wccm2012-19918,2014-05-01,2014,Tlate,2014,2010.0,2014.0,0.0,968.0,968.0
+W50525151,Classification of Database by Using Parallelization of Algorithms Third Generation in a GPU,10.1007/978-3-319-11071-4_3,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,968.0,968.0
+W2117906255,A Parallelization Method for Neural Network Learning,10.1002/eej.22694,2015-01-05,2015,Tlate,2015,2010.0,2015.0,0.0,968.0,968.0
+W2292678148,Parallel back-propagation neural network training technique using CUDA on multiple GPUs,10.1109/nemo.2015.7415056,2015-08-01,2015,Tlate,2015,2010.0,2015.0,0.0,968.0,968.0
+W2295371547,Optimization and Analysis of Parallel Back Propagation Neural Network on GPU Using CUDA,10.1007/978-3-319-26555-1_18,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,968.0,968.0
+W3006665629,Training Acceleration of Multi-Layer Perceptron using Multicore CPU and GPU under MATLAB Environment,10.33899/rengj.2015.101566,2015-07-28,2015,Tlate,2015,2010.0,2015.0,0.0,968.0,968.0
+W4230476501,Neural Networks,10.1007/978-3-319-06938-8_3,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,968.0,968.0
+W2553537003,A Performance Study of Random Neural Network as Supervised Learning Tool Using CUDA,10.6138/jit.2016.17.4.20141014d,2016-07-01,2016,Tlate,2016,2010.0,2016.0,0.0,968.0,968.0
+W2559348759,Implementation of Artificial Neural Network on Graphics Processing Unit for Classification Problems,10.1007/978-3-319-45246-3_29,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,968.0,968.0
+W2584499325,GPGPU based concurrent classification using trained model of handwritten digits,10.1109/icosst.2016.7838591,2016-12-01,2016,Tlate,2016,2010.0,2016.0,0.0,968.0,968.0
+W2769163242,Accelerating nearest neighbor partitioning neural network classifier based on CUDA,10.1016/j.engappai.2017.10.023,2018-02-01,2018,Tlate,2018,2010.0,2018.0,0.0,968.0,968.0
+W2888532786,Parallel Computing Considerations,10.1007/978-3-319-94051-9_8,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,968.0,968.0
+W2919349521,Parallel Backpropagation Neural Network Training Techniques using Graphics Processing Unit,10.14569/ijacsa.2019.0100270,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,968.0,968.0
+W2979434811,Enhancing the Proficiency of Artificial Neural Network on Prediction with GPU,10.1109/comitcon.2019.8862440,2019-02-01,2019,Tlate,2019,2010.0,2019.0,0.0,968.0,968.0
+W2996993492,Accelerated Training Algorithms of General Fuzzy Min-Max Neural Network Using GPU for Very High Dimensional Data,10.1007/978-3-030-36708-4_48,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,968.0,968.0
+W3143934088,Machine learning model development,10.1016/b978-0-12-818279-6.00015-3,2021-01-01,2021,Tlate,2021,2010.0,2021.0,0.0,968.0,968.0
+W3159868421,Accelerating Data-Parallel Neural Network Training with Weighted-Averaging Reparameterisation,10.1142/s0129626421500092,2021-05-06,2021,Tlate,2021,2010.0,2021.0,0.0,968.0,968.0
+W3201414104,Wavelet neural network for big data analytics in banking via GPU,10.1049/pbpc037g_ch13,2021-07-07,2021,Tlate,2021,2010.0,2021.0,0.0,968.0,968.0
+W4281836555,Performance Optimization on GPGPU &amp; Multicore CPU using Roofline Model: A Recent Study,10.9734/bpi/nramcs/v4/16040d,2022-05-28,2022,Tlate,2022,2010.0,2022.0,0.0,968.0,968.0
+W4297924708,Neural Networks Training on Graphics Processing Unit (GPU) Using Dynamic Parallelism (DP),10.1007/978-3-031-16078-3_56,2022-09-01,2022,Tlate,2022,2010.0,2022.0,0.0,968.0,968.0
+W4306156203,A Generic Neural Network Implementation on GPU and Its Performance Benchmark,10.1007/978-3-031-18344-7_9,2022-10-14,2022,Tlate,2022,2010.0,2022.0,0.0,968.0,968.0
+W4313415005,Embarrassingly Parallel Independent Training of Multi-Layer Perceptrons with Heterogeneous Architectures,10.3390/ai4010002,2022-12-27,2022,Tlate,2022,2010.0,2022.0,0.0,968.0,968.0
+W4316252376,Towards a GPU accelerated selective sparsity multilayer perceptron algorithm using K-Nearest Neighbors search,10.1145/3547276.3548634,2022-08-29,2022,Tlate,2022,2010.0,2022.0,0.0,968.0,968.0

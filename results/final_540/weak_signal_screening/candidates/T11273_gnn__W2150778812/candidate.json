@@ -3,15 +3,15 @@
   "candidate_id": "T11273_gnn__W2150778812",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tfirst": 2,
-      "Tlate": 81
+      "Tfirst": 1,
+      "Tlate": 157
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 86,
-    "articles_integrated_after_creation": 83,
+    "articles_at_topic_creation": 22,
+    "articles_in_same_final_topic": 164,
+    "articles_integrated_after_creation": 158,
     "creation_taxonomy_counts": {
-      "TOAfirst": 7,
-      "Tfirst": 4
+      "TOAfirst": 12,
+      "Tfirst": 10
     }
   },
   "date": "2006-08-01",
@@ -19,27 +19,27 @@
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
   "max_toafirst_votes": 8,
-  "max_toalate_votes": 5,
+  "max_toalate_votes": 3,
   "n_supporting_settings": 10,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 329,
+    "config_id": 357,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
-    "model_slug": "bge_small_en_v1_5",
+    "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs10",
+    "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T11273_gnn/bge_small_en_v1_5/d10_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 2006,
-    "TI": 2009.0,
-    "TT": 2009.0,
-    "final_global_topic_id": 52.0,
-    "global_topic_id_at_TI": 17.0,
-    "integration_delay_years": 3.0,
+    "TI": 2012.0,
+    "TT": 2012.0,
+    "final_global_topic_id": 49.0,
+    "global_topic_id_at_TI": 34.0,
+    "integration_delay_years": 6.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Brain Connectivity Structure in Spinal Cord Injured: Evaluation by Graph Analysis",

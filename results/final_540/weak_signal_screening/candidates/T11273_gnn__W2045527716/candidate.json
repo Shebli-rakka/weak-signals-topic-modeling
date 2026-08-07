@@ -2,16 +2,12 @@
   "TA": "1983",
   "candidate_id": "T11273_gnn__W2045527716",
   "context_counts": {
-    "after_creation_taxonomy_counts": {
-      "Tfirst": 2,
-      "Tlate": 27
-    },
-    "articles_at_topic_creation": 16,
-    "articles_in_same_final_topic": 30,
-    "articles_integrated_after_creation": 29,
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
     "creation_taxonomy_counts": {
-      "TOAfirst": 15,
-      "Tfirst": 1
+      "TOAfirst": 13
     }
   },
   "date": "1983-01-01",
@@ -23,23 +19,23 @@
   "n_supporting_settings": 20,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 340,
-    "hdbscan_min_cluster_size": 5,
-    "hdbscan_min_samples": 5,
+    "config_id": 341,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d2_align0p5_mcs5",
+    "setting_id": "d2_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs5/document_trajectories.parquet",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 2
   },
   "reference_temporal_information": {
     "TA": 1983,
-    "TI": 1991.0,
-    "TT": 1991.0,
-    "final_global_topic_id": 564.0,
+    "TI": 1992.0,
+    "TT": 1992.0,
+    "final_global_topic_id": null,
     "global_topic_id_at_TI": 1.0,
-    "integration_delay_years": 8.0,
+    "integration_delay_years": 9.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Subgraph error-correcting isomorphisms for syntactic pattern recognition",

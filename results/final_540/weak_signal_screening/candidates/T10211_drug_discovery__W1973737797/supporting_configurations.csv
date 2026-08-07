@@ -1,0 +1,3 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10211_drug_discovery__W1973737797,T10211_drug_discovery,Drug Discovery,W1973737797,"Enhancement of endotoxin‐induced interleukin‐10 production by SR 31747A, a sigma ligand",10.1002/eji.1830251026,1995-10-01,1995,1995,d2_align0p5_mcs10,2,0.5,10,9,8,1,7,0.8888888888888888
+T10211_drug_discovery__W1973737797,T10211_drug_discovery,Drug Discovery,W1973737797,"Enhancement of endotoxin‐induced interleukin‐10 production by SR 31747A, a sigma ligand",10.1002/eji.1830251026,1995-10-01,1995,1995,d2_align0p7_mcs10,2,0.7,10,9,8,1,7,0.8888888888888888

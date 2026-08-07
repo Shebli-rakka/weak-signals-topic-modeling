@@ -2,41 +2,46 @@
   "TA": "1996",
   "candidate_id": "T11273_gnn__W1974323561",
   "context_counts": {
-    "after_creation_taxonomy_counts": {},
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 12,
-    "articles_integrated_after_creation": 0,
+    "after_creation_taxonomy_counts": {
+      "TOAlate": 1,
+      "TODlate": 47,
+      "Tfirst": 15,
+      "Tlate": 563
+    },
+    "articles_at_topic_creation": 77,
+    "articles_in_same_final_topic": 630,
+    "articles_integrated_after_creation": 626,
     "creation_taxonomy_counts": {
-      "TOAfirst": 11,
-      "Tfirst": 1
+      "TOAfirst": 62,
+      "Tfirst": 15
     }
   },
   "date": "1996-04-01",
   "doi": "10.1016/s0163-6383(96)90549-4",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
   "max_toafirst_votes": 6,
-  "max_toalate_votes": 3,
-  "n_supporting_settings": 8,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 357,
+    "config_id": 289,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
-    "model_slug": "all_mpnet_base_v2",
+    "model_slug": "bge_m3",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d30_align0p5_mcs10",
+    "setting_id": "d10_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 30
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/bge_m3/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
   },
   "reference_temporal_information": {
     "TA": 1996,
-    "TI": 2023.0,
-    "TT": 2023.0,
-    "final_global_topic_id": 345.0,
-    "global_topic_id_at_TI": 345.0,
-    "integration_delay_years": 27.0,
+    "TI": 2001.0,
+    "TT": 2001.0,
+    "final_global_topic_id": 206.0,
+    "global_topic_id_at_TI": 1.0,
+    "integration_delay_years": 5.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Delayed recognition, reactivation, and memory specificity in an operant task at 6 months",

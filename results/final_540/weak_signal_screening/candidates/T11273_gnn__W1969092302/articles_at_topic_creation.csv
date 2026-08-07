@@ -1,14 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1969092302,Significant Figures in Graph Interpretation,10.1021/ed073p211,1996-03-01,1996,TOAfirst,1996,2017.0,2017.0,21.0,89.0,89.0,0.9633,0.0366999999999999
-W1578396554,Towards Unitary Representations for Graph Matching,10.1007/978-3-540-31988-7_14,2005-01-01,2005,TOAfirst,2005,2017.0,2017.0,12.0,89.0,265.0,0.9981,0.0019
-W1995306914,A Working Model for Asymmetric Induction in Hydrovinylation Reactions,10.1055/s-2007-968493,2007-05-22,2007,TOAfirst,2007,2017.0,2017.0,10.0,89.0,336.0,0.9387,0.0613
-W2052310027,Graph matching using the interference of continuous-time quantum walks,10.1016/j.patcog.2008.09.001,2009-05-01,2009,TOAfirst,2009,2017.0,2017.0,8.0,89.0,265.0,0.9897,0.0102999999999999
-W4253647881,Topological Descriptor for Oxygens in Zeolites. Analysis of Ring Counting in Tetracoordinated Nets.,10.1021/jp903738w,2009-05-01,2009,TOAfirst,2009,2017.0,2017.0,8.0,89.0,336.0,0.9577,0.0423
-W2026992031,Characterizing and improving generalized belief propagation algorithms on the 2D Edwards–Anderson model,10.1088/1742-5468/2011/12/p12007,2011-12-12,2011,TOAfirst,2011,2017.0,2017.0,6.0,89.0,,0.9614,0.0385999999999999
-W4251229321,GraphITA 2011,10.1007/978-3-642-20644-3,2012-01-01,2012,TOAfirst,2012,2017.0,2017.0,5.0,89.0,336.0,0.9737,0.0262999999999999
-W2128630258,Approximate Maximum Common Sub-graph Isomorphism Based on Discrete-Time Quantum Walk,10.1109/icpr.2014.252,2014-08-01,2014,TOAfirst,2014,2017.0,2017.0,3.0,89.0,265.0,0.9961,0.0039
-W3098336268,Multiple network alignment on quantum computers,10.1007/s11128-014-0818-7,2014-09-07,2014,TOAfirst,2014,2017.0,2017.0,3.0,89.0,265.0,0.9861,0.0139
-W2234112207,Learning an efficient constructive sampler for graphs,10.1016/j.artint.2016.01.006,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,89.0,,0.9941,0.0059
-W2745591971,Chemical Reactant Recommendation Using a Network of Organic Chemistry,10.1145/3109859.3109895,2017-08-27,2017,Tfirst,2017,2017.0,2017.0,0.0,89.0,,0.9957,0.0042999999999999
-W2751304865,Magnetoelectric oxide based stochastic spin device towards solving combinatorial optimization problems,10.1038/s41598-017-11732-w,2017-09-12,2017,Tfirst,2017,2017.0,2017.0,0.0,89.0,,0.9947,0.0052999999999999
-W3100545487,Modelling Chemical Reasoning to Predict and Invent Reactions,10.1002/chem.201604556,2017-01-04,2017,Tfirst,2017,2017.0,2017.0,0.0,89.0,,0.9819,0.0181
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1969092302,Significant Figures in Graph Interpretation,10.1021/ed073p211,1996-03-01,1996,TOAfirst,1996,2017.0,2017.0,21.0,86.0,256.0
+W2952536512,Interpreting Computational Neural Network Quantitative Structure—Activity Relationship Models: A Detailed Interpretation of the Weights and Biases.,10.1002/chin.200539208,2005-08-31,2005,TOAfirst,2005,2017.0,2017.0,12.0,86.0,256.0
+W1995306914,A Working Model for Asymmetric Induction in Hydrovinylation Reactions,10.1055/s-2007-968493,2007-05-22,2007,TOAfirst,2007,2017.0,2017.0,10.0,86.0,256.0
+W4253647881,Topological Descriptor for Oxygens in Zeolites. Analysis of Ring Counting in Tetracoordinated Nets.,10.1021/jp903738w,2009-05-01,2009,TOAfirst,2009,2017.0,2017.0,8.0,86.0,256.0
+W2026992031,Characterizing and improving generalized belief propagation algorithms on the 2D Edwards–Anderson model,10.1088/1742-5468/2011/12/p12007,2011-12-12,2011,TOAfirst,2011,2017.0,2017.0,6.0,86.0,256.0
+W4251229321,GraphITA 2011,10.1007/978-3-642-20644-3,2012-01-01,2012,TOAfirst,2012,2017.0,2017.0,5.0,86.0,256.0
+W2234112207,Learning an efficient constructive sampler for graphs,10.1016/j.artint.2016.01.006,2017-03-01,2017,Tfirst,2017,2017.0,2017.0,0.0,86.0,256.0
+W2736472251,An Open-Source Data Science Platform for the Electrochemical Community,10.1149/ma2017-02/46/2036,2017-09-01,2017,Tfirst,2017,2017.0,2017.0,0.0,86.0,256.0
+W2745591971,Chemical Reactant Recommendation Using a Network of Organic Chemistry,10.1145/3109859.3109895,2017-08-27,2017,Tfirst,2017,2017.0,2017.0,0.0,86.0,256.0
+W2751304865,Magnetoelectric oxide based stochastic spin device towards solving combinatorial optimization problems,10.1038/s41598-017-11732-w,2017-09-12,2017,Tfirst,2017,2017.0,2017.0,0.0,86.0,256.0
+W3100545487,Modelling Chemical Reasoning to Predict and Invent Reactions,10.1002/chem.201604556,2017-01-04,2017,Tfirst,2017,2017.0,2017.0,0.0,86.0,256.0

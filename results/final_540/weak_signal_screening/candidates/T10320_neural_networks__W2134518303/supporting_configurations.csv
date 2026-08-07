@@ -1,0 +1,3 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W2134518303,T10320_neural_networks,Neural Networks,W2134518303,A state-based approach to the representation and recognition of gesture,10.1109/34.643892,1997-01-01,1997,1997,d5_align0p5_mcs10,5,0.5,10,9,8,8,0,0.8888888888888888
+T10320_neural_networks__W2134518303,T10320_neural_networks,Neural Networks,W2134518303,A state-based approach to the representation and recognition of gesture,10.1109/34.643892,1997-01-01,1997,1997,d5_align0p7_mcs10,5,0.7,10,9,8,8,0,0.8888888888888888

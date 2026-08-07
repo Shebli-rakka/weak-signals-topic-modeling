@@ -1,1 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2098866003,Experimental Demonstration Of The Fixed-Point Sparse Coding Performance,10.2478/cait-2014-0042,2014-12-01,2014,TODlate,2014,1993.0,2015.0,1.0,393.0,1999.0
+W2724934780,MOCHA: Morphable Locality and Compression Aware Architecture for Convolutional Neural Networks,10.1109/ipdps.2017.59,2017-05-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,3085.0,1999.0
+W2766858656,A high-performance FPGA accelerator for sparse neural networks,10.1145/3125501.3125510,2017-10-15,2017,TOAfirst,2017,2018.0,2018.0,1.0,3085.0,1999.0
+W2951523943,An Efficient Hardware Accelerator to Handle Compressed Filters and Avoid Useless Operations in CNNs,10.26754/jji-i3a.201802800,2018-05-25,2018,Tfirst,2018,2018.0,2018.0,0.0,3085.0,1999.0
+W2917710201,A Fine-Grained Sparse Accelerator for Multi-Precision DNN,10.1145/3289602.3293964,2019-02-20,2019,Tlate,2019,2009.0,2019.0,0.0,2143.0,1999.0
+W2988246957,FPGA-Based Training Accelerator Utilizing Sparseness of Convolutional Neural Network,10.1109/fpl.2019.00036,2019-09-01,2019,Tlate,2019,2009.0,2019.0,0.0,2143.0,1999.0
+W3011341896,The Sparsity and Activation Analysis of Compressed CNN Networks in a HW CNN Accelerator Model,10.1109/isocc47750.2019.9027643,2019-10-06,2019,Tlate,2019,2009.0,2019.0,0.0,2143.0,1999.0
+W3159906349,CSCNN: Algorithm-hardware Co-design for CNN Accelerators using Centrosymmetric Filters,10.1109/hpca51647.2021.00058,2021-02-01,2021,Tlate,2021,2008.0,2021.0,0.0,1999.0,1999.0
+W3167841307,S2Engine: A Novel Systolic Architecture for Sparse Convolutional Neural Networks,10.1109/tc.2021.3087946,2021-01-01,2021,Tlate,2021,2008.0,2021.0,0.0,1999.0,1999.0
+W3185424780,Hardware-Software Codesign of Weight Reshaping and Systolic Array Multiplexing for Efficient CNNs,10.23919/date51398.2021.9474215,2021-02-01,2021,Tlate,2021,2008.0,2021.0,0.0,1999.0,1999.0
+W3210597831,Memory-Efficient CNN Accelerator Based on Interlayer Feature Map Compression,10.1109/tcsi.2021.3120312,2022-02-01,2022,TODlate,2022,2008.0,2024.0,2.0,1999.0,1999.0
+W4388102742,Accelerating AI performance with the incorporation of TVM and MediaTek NeuroPilot,10.1080/09540091.2023.2272586,2023-10-30,2023,TODlate,2023,2008.0,2024.0,1.0,1999.0,1999.0
+W4392061688,DQ-STP: An Efficient Sparse On-Device Training Processor Based on Low-Rank Decomposition and Quantization for DNN,10.1109/tcsi.2024.3364093,2024-04-01,2024,Tlate,2024,2008.0,2024.0,0.0,1999.0,1999.0

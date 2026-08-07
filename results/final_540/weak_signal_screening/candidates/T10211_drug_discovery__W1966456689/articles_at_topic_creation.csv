@@ -1,7 +1,19 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1966456689,"Optical Structure Recognition Software To Recover Chemical Information: OSRA, An Open Source Solution",10.1021/ci800067r,2009-02-17,2009,TOAfirst,2009,2019.0,2019.0,10.0,2278.0,2278.0,0.9981,0.0019
-W2061890234,Markov Logic Networks for Optical Chemical Structure Recognition,10.1021/ci5002197,2014-08-06,2014,TOAfirst,2014,2019.0,2019.0,5.0,2278.0,2278.0,0.9986,0.0013999999999999
-W2834472485,Chemical structure recognition and prediction: A machine learning technique,10.1109/cibcb.2018.8404964,2018-05-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,2278.0,2278.0,0.9783,0.0217
-W2912435058,Understanding Markush Structures in Chemistry Documents With Deep Learning,10.1109/bibm.2018.8621264,2018-12-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,2278.0,2278.0,0.9753,0.0247
-W2963734039,Molecular Structure Extraction from Documents Using Deep Learning,10.1021/acs.jcim.8b00669,2019-02-13,2019,Tfirst,2019,2019.0,2019.0,0.0,2278.0,2278.0,0.9864,0.0135999999999999
-W3003595401,Chemical Structure Recognition (CSR) System: Automatic Analysis of 2D Chemical Structures in Document Images,10.1109/icdar.2019.00-41,2019-09-01,2019,Tfirst,2019,2019.0,2019.0,0.0,2278.0,2278.0,0.9982,0.0018
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1966456689,"Optical Structure Recognition Software To Recover Chemical Information: OSRA, An Open Source Solution",10.1021/ci800067r,2009-02-17,2009,TOAfirst,2009,2021.0,2021.0,12.0,1277.0,1277.0
+W2061890234,Markov Logic Networks for Optical Chemical Structure Recognition,10.1021/ci5002197,2014-08-06,2014,TOAfirst,2014,2021.0,2021.0,7.0,1277.0,1277.0
+W2834472485,Chemical structure recognition and prediction: A machine learning technique,10.1109/cibcb.2018.8404964,2018-05-01,2018,TOAfirst,2018,2021.0,2021.0,3.0,1277.0,1277.0
+W2912435058,Understanding Markush Structures in Chemistry Documents With Deep Learning,10.1109/bibm.2018.8621264,2018-12-01,2018,TOAfirst,2018,2021.0,2021.0,3.0,1277.0,1277.0
+W2963734039,Molecular Structure Extraction from Documents Using Deep Learning,10.1021/acs.jcim.8b00669,2019-02-13,2019,TOAfirst,2019,2021.0,2021.0,2.0,1277.0,1277.0
+W3003595401,Chemical Structure Recognition (CSR) System: Automatic Analysis of 2D Chemical Structures in Document Images,10.1109/icdar.2019.00-41,2019-09-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,1277.0,1277.0
+W3007750971,ChemGrapher: Optical Graph Recognition of Chemical Compounds by Deep Learning,10.1021/acs.jcim.0c00459,2020-09-14,2020,TOAfirst,2020,2021.0,2021.0,1.0,1277.0,1277.0
+W3092396754,A review of optical chemical structure recognition tools,10.1186/s13321-020-00465-0,2020-10-07,2020,TOAfirst,2020,2021.0,2021.0,1.0,1277.0,1277.0
+W3097598035,DECIMER: towards deep learning for chemical image recognition,10.1186/s13321-020-00469-w,2020-10-27,2020,TOAfirst,2020,2021.0,2021.0,1.0,1277.0,1277.0
+W3130247384,DECIMER-Segmentation: Automated extraction of chemical structure depictions from scientific literature,10.1186/s13321-021-00496-1,2021-03-08,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W3138074128,ChemPix: automated recognition of hand-drawn hydrocarbon structures using deep learning,10.1039/d1sc02957f,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W3159789740,DECIMER 1.0: deep learning for chemical image recognition using transformers,10.1186/s13321-021-00538-8,2021-08-17,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W3203895579,Img2Mol – accurate SMILES recognition from molecular graphical depictions,10.1039/d1sc01839f,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W4200319408,Preparation of Simplified Molecular Input Line Entry System Notation Datasets for use in Convolutional Neural Networks,10.1109/bibe52308.2021.9635320,2021-10-25,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W4393517527,Molecule OCR Real images Dataset,10.5281/zenodo.5356500,2021-09-01,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W4393525006,Molecule OCR Real images Dataset,10.5281/zenodo.5356499,2021-09-01,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W4393815834,Performance of chemical structure string representations for chemical image recognition using transformers dataset,10.5281/zenodo.5155036,2021-08-03,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0
+W4393893120,Performance of chemical structure string representations for chemical image recognition using transformers dataset,10.5281/zenodo.5155037,2021-08-03,2021,Tfirst,2021,2021.0,2021.0,0.0,1277.0,1277.0

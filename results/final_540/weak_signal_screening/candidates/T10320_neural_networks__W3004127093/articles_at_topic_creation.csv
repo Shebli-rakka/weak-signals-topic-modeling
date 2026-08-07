@@ -1,17 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2806370259,Adversary Is the Best Teacher: Towards Extremely Compact Neural Networks,10.1609/aaai.v32i1.12182,2018-04-29,2018,TOAfirst,2018,2020.0,2020.0,2.0,1355.0,1355.0,0.9911,0.0089
-W2891584070,Transferring Information Between Neural Networks,10.1109/icassp.2018.8461511,2018-04-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,1355.0,1355.0,0.9982,0.0018
-W2896410945,Interpolating Convolutional Neural Networks Using Batch Normalization,10.1007/978-3-030-01261-8_35,2018-01-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,1355.0,1355.0,0.9991,0.0009
-W2964111476,Knowledge Transfer via Distillation of Activation Boundaries Formed by Hidden Neurons,10.1609/aaai.v33i01.33013779,2019-07-17,2019,TOAfirst,2019,2020.0,2020.0,1.0,1355.0,1355.0,0.9997,0.0002999999999999
-W2965837769,Knowledge Distillation with Category-Aware Attention and Discriminant Logit Losses,10.1109/icme.2019.00308,2019-07-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,1355.0,1355.0,0.9919,0.0080999999999999
-W2966191944,Control Method Of perceptual Elements Based On Universal Neural Style Transfer,10.1109/icaci.2019.8778630,2019-06-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,1355.0,1355.0,0.9815,0.0184999999999999
-W3004127093,On the Efficacy of Knowledge Distillation,10.1109/iccv.2019.00489,2019-10-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,1355.0,1355.0,0.9946,0.0053999999999999
-W3035903835,Modeling Teacher-Student Techniques in Deep Neural Networks for Knowledge Distillation,10.1109/mvip49855.2020.9116923,2020-02-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9977,0.0022999999999999
-W3090286724,Search for Better Students to Learn Distilled Knowledge,10.3233/faia200214,2020-01-30,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9775,0.0224999999999999
-W3091360598,Knowledge Distillation Inspired Fine-Tuning Of Tucker Decomposed CNNS and Adversarial Robustness Analysis,10.1109/icip40778.2020.9190672,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9959,0.0040999999999999
-W3091441391,Ensemble Knowledge Distillation for Learning Improved and Efficient Networks.,10.3233/faia200188,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.988,0.012
-W3095363275,On Analysing Similarity Knowledge Transfer by Ensembles,10.1007/978-3-030-62365-4_20,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9951,0.0049
-W3108075360,Differentiable Feature Aggregation Search for Knowledge Distillation,10.1007/978-3-030-58520-4_28,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9977,0.0022999999999999
-W3113956871,Towards Understanding Architectural Effects on Knowledge Distillation,10.1109/ictc49870.2020.9289630,2020-10-21,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9914,0.0086
-W3123455322,Experimental Study of Some Properties of Knowledge Distillation,10.24193/subbi.2020.2.01,2020-10-27,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9949,0.0050999999999999
-W3169875670,Entropy Targets for Adaptive Distillation,10.1145/3449301.3449332,2020-11-20,2020,Tfirst,2020,2020.0,2020.0,0.0,1355.0,1355.0,0.9985,0.0014999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2806370259,Adversary Is the Best Teacher: Towards Extremely Compact Neural Networks,10.1609/aaai.v32i1.12182,2018-04-29,2018,TOAfirst,2018,2020.0,2020.0,2.0,1480.0,1480.0
+W2891584070,Transferring Information Between Neural Networks,10.1109/icassp.2018.8461511,2018-04-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,1480.0,1480.0
+W2964111476,Knowledge Transfer via Distillation of Activation Boundaries Formed by Hidden Neurons,10.1609/aaai.v33i01.33013779,2019-07-17,2019,TOAfirst,2019,2020.0,2020.0,1.0,1480.0,1480.0
+W2965837769,Knowledge Distillation with Category-Aware Attention and Discriminant Logit Losses,10.1109/icme.2019.00308,2019-07-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,1480.0,1480.0
+W3004127093,On the Efficacy of Knowledge Distillation,10.1109/iccv.2019.00489,2019-10-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,1480.0,1480.0
+W3035903835,Modeling Teacher-Student Techniques in Deep Neural Networks for Knowledge Distillation,10.1109/mvip49855.2020.9116923,2020-02-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3090286724,Search for Better Students to Learn Distilled Knowledge,10.3233/faia200214,2020-01-30,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3091360598,Knowledge Distillation Inspired Fine-Tuning Of Tucker Decomposed CNNS and Adversarial Robustness Analysis,10.1109/icip40778.2020.9190672,2020-10-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3091441391,Ensemble Knowledge Distillation for Learning Improved and Efficient Networks.,10.3233/faia200188,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3095363275,On Analysing Similarity Knowledge Transfer by Ensembles,10.1007/978-3-030-62365-4_20,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3108075360,Differentiable Feature Aggregation Search for Knowledge Distillation,10.1007/978-3-030-58520-4_28,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3113956871,Towards Understanding Architectural Effects on Knowledge Distillation,10.1109/ictc49870.2020.9289630,2020-10-21,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3123455322,Experimental Study of Some Properties of Knowledge Distillation,10.24193/subbi.2020.2.01,2020-10-27,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0
+W3169875670,Entropy Targets for Adaptive Distillation,10.1145/3449301.3449332,2020-11-20,2020,Tfirst,2020,2020.0,2020.0,0.0,1480.0,1480.0

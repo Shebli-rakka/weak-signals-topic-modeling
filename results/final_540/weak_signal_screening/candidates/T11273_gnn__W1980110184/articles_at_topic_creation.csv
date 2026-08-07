@@ -1,16 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1502375784,Transfer Learning in Collaborative Filtering for Sparsity Reduction,10.1609/aaai.v24i1.7578,2010-07-03,2010,TOAfirst,2010,2014.0,2014.0,4.0,53.0,268.0,0.9713,0.0286999999999999
-W1980110184,Cross-Domain Recommender Systems,10.1109/icdmw.2011.57,2011-12-01,2011,TOAfirst,2011,2014.0,2014.0,3.0,53.0,268.0,0.9931,0.0069
-W4247445178,Tags as Bridges between Domains: Improving Recommendation with Tag-Induced Cross-Domain Collaborative Filtering,10.1007/978-3-642-22362-4_26,2011-01-01,2011,TOAfirst,2011,2014.0,2014.0,3.0,53.0,268.0,0.9309,0.0691
-W2034692798,SocialTransfer,10.1145/2393347.2393437,2012-10-29,2012,TOAfirst,2012,2014.0,2014.0,2.0,53.0,,0.9933,0.0067
-W1517159343,Transfer Learning for Content-Based Recommender Systems Using Tree Matching,10.1007/978-3-642-40511-2_28,2013-01-01,2013,TOAfirst,2013,2014.0,2014.0,1.0,53.0,268.0,0.9884,0.0116
-W1532587259,One Class Collaborative Filtering Algorithm Based on Transfer Learning,10.12677/hjdm.2013.31003,2013-01-01,2013,TOAfirst,2013,2014.0,2014.0,1.0,53.0,268.0,0.9769,0.0231
-W1994576156,Transfer learning in heterogeneous collaborative filtering domains,10.1016/j.artint.2013.01.003,2013-04-01,2013,TOAfirst,2013,2014.0,2014.0,1.0,53.0,268.0,0.9531,0.0469
-W2051791739,A Cross-Domain Recommendation Model for Cyber-Physical Systems,10.1109/tetc.2013.2274044,2013-12-01,2013,TOAfirst,2013,2014.0,2014.0,1.0,53.0,53.0,0.9905,0.0094999999999999
-W2129679514,Cross-Domain Recommendation via Cluster-Level Latent Factor Model,10.1007/978-3-642-40991-2_11,2013-01-01,2013,TOAfirst,2013,2014.0,2014.0,1.0,53.0,268.0,0.9755,0.0244999999999999
-W2399386490,Active Transfer Learning for Cross-System Recommendation,10.1609/aaai.v27i1.8458,2013-06-29,2013,TOAfirst,2013,2014.0,2014.0,1.0,53.0,268.0,0.9941,0.0059
-W2037137187,Matching users and items across domains to improve the recommendation quality,10.1145/2623330.2623657,2014-08-24,2014,Tfirst,2014,2014.0,2014.0,0.0,53.0,268.0,0.9799,0.0201
-W2093522018,Semantic clustering-based cross-domain recommendation,10.1109/cidm.2014.7008659,2014-12-01,2014,Tfirst,2014,2014.0,2014.0,0.0,53.0,268.0,0.9943,0.0057
-W2146275355,SemStim at the LOD-RecSys 2014 Challenge,10.1007/978-3-319-12024-9_22,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,53.0,53.0,0.9976,0.0023999999999999
-W2181573527,A Nonlinear Cross-Site Transfer Learning Approach for Recommender Systems,10.1007/978-3-319-12637-1_62,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,53.0,268.0,0.9833,0.0167
-W267343663,Geographical Information in a Multi-domain Recommender System,10.1007/978-3-319-11538-2_29,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,53.0,268.0,0.9878,0.0121999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1502375784,Transfer Learning in Collaborative Filtering for Sparsity Reduction,10.1609/aaai.v24i1.7578,2010-07-03,2010,TOAfirst,2010,2013.0,2013.0,3.0,77.0,487.0
+W1980110184,Cross-Domain Recommender Systems,10.1109/icdmw.2011.57,2011-12-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,77.0,487.0
+W4247445178,Tags as Bridges between Domains: Improving Recommendation with Tag-Induced Cross-Domain Collaborative Filtering,10.1007/978-3-642-22362-4_26,2011-01-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,77.0,487.0
+W2034692798,SocialTransfer,10.1145/2393347.2393437,2012-10-29,2012,TOAfirst,2012,2013.0,2013.0,1.0,77.0,
+W1517159343,Transfer Learning for Content-Based Recommender Systems Using Tree Matching,10.1007/978-3-642-40511-2_28,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,77.0,77.0
+W1532587259,One Class Collaborative Filtering Algorithm Based on Transfer Learning,10.12677/hjdm.2013.31003,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,77.0,
+W1994576156,Transfer learning in heterogeneous collaborative filtering domains,10.1016/j.artint.2013.01.003,2013-04-01,2013,Tfirst,2013,2013.0,2013.0,0.0,77.0,487.0
+W2051791739,A Cross-Domain Recommendation Model for Cyber-Physical Systems,10.1109/tetc.2013.2274044,2013-12-01,2013,Tfirst,2013,2013.0,2013.0,0.0,77.0,
+W2129679514,Cross-Domain Recommendation via Cluster-Level Latent Factor Model,10.1007/978-3-642-40991-2_11,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,77.0,487.0
+W2399386490,Active Transfer Learning for Cross-System Recommendation,10.1609/aaai.v27i1.8458,2013-06-29,2013,Tfirst,2013,2013.0,2013.0,0.0,77.0,

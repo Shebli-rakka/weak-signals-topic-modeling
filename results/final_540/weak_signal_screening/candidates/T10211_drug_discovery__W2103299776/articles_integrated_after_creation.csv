@@ -1,26 +1,27 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2054790479,Simple Size-Independent Measure of Ligand Efficiency,10.1021/ci900094m,2009-05-13,2009,Tlate,2009,2008.0,2009.0,0.0,1069.0,1069.0,0.9998,0.0001999999999999
-W2127965853,Ligand Efficiency Indices (LEIs): More than a Simple Efficiency Yardstick,10.1002/minf.201000161,2011-03-14,2011,Tlate,2011,2008.0,2011.0,0.0,1069.0,1069.0,1.0,0.0
-W1603625551,Role of Physicochemical Properties and Ligand Lipophilicity Efficiency in Addressing Drug Safety Risks,10.1016/s0065-7743(10)45023-x,2010-01-01,2010,TODlate,2010,2008.0,2013.0,3.0,1069.0,1069.0,0.9993,0.0007
-W1967234247,Setting expectations in molecular optimizations: Strengths and limitations of commonly used composite parameters,10.1016/j.bmcl.2013.08.029,2013-11-01,2013,Tlate,2013,2008.0,2013.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W1977363854,The thermodynamic basis for the use of lipophilic efficiency (LipE) in enthalpic optimizations,10.1016/j.bmcl.2013.08.030,2013-11-01,2013,Tlate,2013,2008.0,2013.0,0.0,1069.0,1069.0,0.9992,0.0008
-W54275680,The Variables,10.1016/b978-0-12-404635-1.00002-5,2013-01-01,2013,Tlate,2013,2008.0,2013.0,0.0,1069.0,1069.0,0.9966,0.0033999999999999
-W1971297095,Impact of Lipophilic Efficiency on Compound Quality,10.1021/jm201388p,2012-01-24,2012,TODlate,2012,2008.0,2014.0,2.0,1069.0,1069.0,0.9995,0.0004999999999999
-W2032998461,Alternative variables in drug discovery: promises and challenges,10.4155/fmc.14.16,2014-03-20,2014,Tlate,2014,2008.0,2014.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2074409801,Validity of Ligand Efficiency Metrics,10.1021/ml500146d,2014-05-09,2014,Tlate,2014,2008.0,2014.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2141528038,The role of ligand efficiency metrics in drug discovery,10.1038/nrd4163,2014-01-31,2014,Tlate,2014,2008.0,2014.0,0.0,1069.0,1069.0,1.0,0.0
-W2297560509,"Improving Drug Design: An Update on Recent Applications of Efficiency Metrics, Strategies for Replacing Problematic Elements, and Compounds in Nontraditional Drug Space",10.1021/acs.chemrestox.6b00043,2016-03-14,2016,Tlate,2016,2008.0,2016.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2613929688,Between Descriptors and Properties: Understanding the Ligand Efficiency Trends for G Protein-Coupled Receptor and Kinase Structure–Activity Data Sets,10.1021/acs.jcim.7b00116,2017-05-19,2017,Tlate,2017,2008.0,2017.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2749017887,Ligand efficiency metrics in drug discovery: the pros and cons from a practical perspective,10.1080/17460441.2017.1365056,2017-08-17,2017,Tlate,2017,2008.0,2017.0,0.0,1069.0,1069.0,0.9997,0.0002999999999999
-W2754369139,Beware of ligand efficiency (LE): understanding LE data in modeling structure-activity and structure-economy relationships,10.1186/s13321-017-0236-9,2017-09-11,2017,Tlate,2017,2008.0,2017.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2794867021,Lipophilic Efficiency as an Important Metric in Drug Design,10.1021/acs.jmedchem.8b00077,2018-03-28,2018,Tlate,2018,2008.0,2018.0,0.0,1069.0,1069.0,0.9957,0.0042999999999999
-W2795712144,Practical application of ligand efficiency metrics in lead optimisation,10.1016/j.bmc.2018.04.004,2018-07-01,2018,Tlate,2018,2008.0,2018.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2796419445,Mapping the Efficiency and Physicochemical Trajectories of Successful Optimizations,10.1021/acs.jmedchem.8b00180,2018-04-05,2018,Tlate,2018,2008.0,2018.0,0.0,1069.0,1069.0,0.9998,0.0001999999999999
-W2912627248,The nature of ligand efficiency,10.1186/s13321-019-0330-2,2019-01-31,2019,Tlate,2019,2008.0,2019.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2947740816,"Ligand Potency, Efficiency and Drug-likeness: A Story of Intuition, Misinterpretation and Serendipity",10.2174/1389203719666190527080832,2019-10-24,2019,Tlate,2019,2008.0,2019.0,0.0,1069.0,1069.0,0.9996,0.0003999999999999
-W2962178346,"Ligand potency – an essential estimator for drug design: between intuition, misinterpretation and serendipity",10.4155/fmc-2018-0230,2019-07-01,2019,Tlate,2019,2008.0,2019.0,0.0,1069.0,1069.0,0.9999,9.9999999999989e-05
-W2969455978,"Scoring Ligand Efficiency: Potency, Ligand Efficiency and Product Ligand Efficiency within Big Data Landscape",10.2174/1570180816666190112154505,2019-10-23,2019,Tlate,2019,2008.0,2019.0,0.0,1069.0,1069.0,1.0,0.0
-W2413339906,Molecular Property Design: Does Everyone Get It?,10.1021/acsmedchemlett.5b00157,2015-05-27,2015,TODlate,2015,2008.0,2021.0,6.0,1069.0,1069.0,0.9998,0.0001999999999999
-W3127405048,Ligand efficiency indices for effective drug discovery: a unifying vector formulation,10.1080/17460441.2021.1884065,2021-03-11,2021,Tlate,2021,2008.0,2021.0,0.0,1069.0,1069.0,0.9989,0.0010999999999999
-W4386400622,Towards holistic Compound Quality Scores: Extending ligand efficiency indices with compound pharmacokinetic characteristics,10.1016/j.drudis.2023.103758,2023-11-01,2023,Tlate,2023,2008.0,2023.0,0.0,1069.0,1069.0,0.9998,0.0001999999999999
-W4401529415,"Balancing Molecular Size, Activity, Permeability, and Other Properties: Drug Candidates in the Context of Their Chemical Structure Optimization",10.1021/acs.jcim.4c00898,2024-08-13,2024,Tlate,2024,2008.0,2024.0,0.0,1069.0,1069.0,1.0,0.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1603625551,Role of Physicochemical Properties and Ligand Lipophilicity Efficiency in Addressing Drug Safety Risks,10.1016/s0065-7743(10)45023-x,2010-01-01,2010,TOAlate,2010,2013.0,2014.0,4.0,776.0,776.0
+W2032998461,Alternative variables in drug discovery: promises and challenges,10.4155/fmc.14.16,2014-03-20,2014,Tlate,2014,2013.0,2014.0,0.0,776.0,776.0
+W2074409801,Validity of Ligand Efficiency Metrics,10.1021/ml500146d,2014-05-09,2014,Tlate,2014,2013.0,2014.0,0.0,776.0,776.0
+W2141528038,The role of ligand efficiency metrics in drug discovery,10.1038/nrd4163,2014-01-31,2014,Tlate,2014,2013.0,2014.0,0.0,776.0,776.0
+W2413339906,Molecular Property Design: Does Everyone Get It?,10.1021/acsmedchemlett.5b00157,2015-05-27,2015,Tlate,2015,2013.0,2015.0,0.0,776.0,776.0
+W2495619329,Discovering and Developing Molecules with Optimal Drug-Like Properties,10.1007/978-1-4939-1399-2,2015-01-01,2015,Tlate,2015,2013.0,2015.0,0.0,776.0,776.0
+W2297560509,"Improving Drug Design: An Update on Recent Applications of Efficiency Metrics, Strategies for Replacing Problematic Elements, and Compounds in Nontraditional Drug Space",10.1021/acs.chemrestox.6b00043,2016-03-14,2016,Tlate,2016,2013.0,2016.0,0.0,776.0,776.0
+W2551896739,Updating molecular properties during early drug discovery,10.1016/j.drudis.2016.11.017,2017-06-01,2017,Tlate,2017,2013.0,2017.0,0.0,776.0,776.0
+W2749017887,Ligand efficiency metrics in drug discovery: the pros and cons from a practical perspective,10.1080/17460441.2017.1365056,2017-08-17,2017,Tlate,2017,2013.0,2017.0,0.0,776.0,776.0
+W2754369139,Beware of ligand efficiency (LE): understanding LE data in modeling structure-activity and structure-economy relationships,10.1186/s13321-017-0236-9,2017-09-11,2017,Tlate,2017,2013.0,2017.0,0.0,776.0,776.0
+W1971297095,Impact of Lipophilic Efficiency on Compound Quality,10.1021/jm201388p,2012-01-24,2012,TOAlate,2012,2013.0,2018.0,6.0,776.0,776.0
+W2794867021,Lipophilic Efficiency as an Important Metric in Drug Design,10.1021/acs.jmedchem.8b00077,2018-03-28,2018,Tlate,2018,2013.0,2018.0,0.0,776.0,776.0
+W2795712144,Practical application of ligand efficiency metrics in lead optimisation,10.1016/j.bmc.2018.04.004,2018-07-01,2018,Tlate,2018,2013.0,2018.0,0.0,776.0,776.0
+W2796419445,Mapping the Efficiency and Physicochemical Trajectories of Successful Optimizations,10.1021/acs.jmedchem.8b00180,2018-04-05,2018,Tlate,2018,2013.0,2018.0,0.0,776.0,776.0
+W2912627248,The nature of ligand efficiency,10.1186/s13321-019-0330-2,2019-01-31,2019,Tlate,2019,2013.0,2019.0,0.0,776.0,776.0
+W2947740816,"Ligand Potency, Efficiency and Drug-likeness: A Story of Intuition, Misinterpretation and Serendipity",10.2174/1389203719666190527080832,2019-10-24,2019,Tlate,2019,2013.0,2019.0,0.0,776.0,776.0
+W2962178346,"Ligand potency – an essential estimator for drug design: between intuition, misinterpretation and serendipity",10.4155/fmc-2018-0230,2019-07-01,2019,Tlate,2019,2013.0,2019.0,0.0,776.0,776.0
+W2969455978,"Scoring Ligand Efficiency: Potency, Ligand Efficiency and Product Ligand Efficiency within Big Data Landscape",10.2174/1570180816666190112154505,2019-10-23,2019,Tlate,2019,2013.0,2019.0,0.0,776.0,776.0
+W2971150572,Scoring ligand efficiency,10.32383/appdr/103847,2019-08-30,2019,Tlate,2019,2013.0,2019.0,0.0,776.0,776.0
+W3127405048,Ligand efficiency indices for effective drug discovery: a unifying vector formulation,10.1080/17460441.2021.1884065,2021-03-11,2021,Tlate,2021,2013.0,2021.0,0.0,776.0,776.0
+W3163511095,Target-Based Evaluation of “Drug-Like” Properties and Ligand Efficiencies,10.1021/acs.jmedchem.1c00416,2021-05-13,2021,Tlate,2021,2013.0,2021.0,0.0,776.0,776.0
+W4252385404,"Faculty Opinions recommendation of Target-Based Evaluation of ""Drug-Like"" Properties and Ligand Efficiencies.",10.3410/f.740105200.793585637,2021-05-15,2021,Tlate,2021,2013.0,2021.0,0.0,776.0,776.0
+W4308683713,25 Years of Small-Molecule Optimization at Novartis: A Retrospective Analysis of Chemical Series Evolution,10.1021/acs.jcim.2c00785,2022-11-09,2022,Tlate,2022,2013.0,2022.0,0.0,776.0,776.0
+W4377372318,Physicochemical Properties,10.1039/9781788018982-00001,2023-02-03,2023,Tlate,2023,2013.0,2023.0,0.0,776.0,776.0
+W4386400622,Towards holistic Compound Quality Scores: Extending ligand efficiency indices with compound pharmacokinetic characteristics,10.1016/j.drudis.2023.103758,2023-11-01,2023,Tlate,2023,2013.0,2023.0,0.0,776.0,776.0
+W4401529415,"Balancing Molecular Size, Activity, Permeability, and Other Properties: Drug Candidates in the Context of Their Chemical Structure Optimization",10.1021/acs.jcim.4c00898,2024-08-13,2024,Tlate,2024,2013.0,2024.0,0.0,776.0,776.0

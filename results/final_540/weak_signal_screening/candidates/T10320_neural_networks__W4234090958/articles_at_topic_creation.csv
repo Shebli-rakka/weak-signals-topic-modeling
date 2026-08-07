@@ -1,10 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W4234090958,Letter to the editor,10.1016/0020-7403(85)90050-5,1985-01-01,1985,TOAfirst,1985,1993.0,1993.0,8.0,388.0,2330.0,0.9771,0.0229
-W2013231368,A neural network which computes the square root,10.1016/0022-4049(90)90054-l,1990-02-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,388.0,2330.0,0.9993,0.0007
-W2047699613,Neural network approach to computing matrix inversion,10.1016/0096-3003(92)90040-8,1992-02-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,388.0,2330.0,0.9998,0.0001999999999999
-W2091497291,Recurrent neural networks for solving systems of complex-valued linear equations,10.1049/el:19921115,1992-01-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,388.0,2330.0,0.9966,0.0033999999999999
-W1968527606,Recurrent neural networks for LU decomposition and Cholesky factorization,10.1016/0895-7177(93)90121-e,1993-09-01,1993,Tfirst,1993,1993.0,1993.0,0.0,388.0,2330.0,0.9911,0.0089
-W1997270899,A recurrent neural network for real-time matrix inversion,10.1016/0096-3003(93)90007-2,1993-04-01,1993,Tfirst,1993,1993.0,1993.0,0.0,388.0,2330.0,0.9997,0.0002999999999999
-W2064135467,Recurrent neural networks for solving linear matrix equations,10.1016/0898-1221(93)90003-e,1993-11-01,1993,Tfirst,1993,1993.0,1993.0,0.0,388.0,2330.0,0.9996,0.0003999999999999
-W2064721385,A 2d neural network with application to solving a class of matrix equations,10.1002/cta.4490210604,1993-11-01,1993,Tfirst,1993,1993.0,1993.0,0.0,388.0,2330.0,1.0,0.0
-W2165552175,Regularized image reconstruction using SVD and a neural network method for matrix inversion,10.1109/78.277813,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,388.0,2330.0,0.9986,0.0013999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2128690984,Nonlinear programming without computation,10.1109/tcs.1984.1085482,1984-02-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,92.0,1671.0
+W2327903247,Multiplier Method Employing Information on Condition Number,10.9746/sicetr1965.20.396,1984-01-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,92.0,3301.0
+W396644765,On optimizing a maximin nonlinear function subject to replicated quasi- arborescence-like constraints,10.1007/bf02888547,1985-10-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,92.0,
+W4234090958,Letter to the editor,10.1016/0020-7403(85)90050-5,1985-01-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,92.0,3635.0
+W4250880486,A METHOD FOR OVERCOMING SOME PROBLEMS OF ILL-CONDITIONED MATRICES IN RIGOROUS RE-ADJUSTMENT OF TRAVERSE NETWORKS,10.1179/003962685791475297,1985-01-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,92.0,131.0
+W2102227134,"Simple 'neural' optimization networks: An A/D converter, signal decision circuit, and a linear programming circuit",10.1109/tcs.1986.1085953,1986-05-01,1986,Tfirst,1986,1986.0,1986.0,0.0,92.0,
+W2103790214,Quadratic programming analogs,10.1109/tcs.1986.1086021,1986-09-01,1986,Tfirst,1986,1986.0,1986.0,0.0,92.0,1671.0

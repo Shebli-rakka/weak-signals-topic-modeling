@@ -1,13 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2109783097,A modular architecture for efficient learning,10.1109/ijcnn.1990.137625,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,230.0,712.0,0.9989,0.0010999999999999
-W2109789307,Cooperation of neural nets for robust classification,10.1109/ijcnn.1990.137555,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,230.0,712.0,0.997,0.003
-W1979500821,Task Decomposition Through Competition in a Modular Connectionist Architecture: The What and Where Vision Tasks,10.1207/s15516709cog1502_2,1991-04-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,230.0,712.0,0.9991,0.0009
-W2005658737,&lt;title&gt;Large-scale networks via self-organizing hierarchical networks&lt;/title&gt;,10.1117/12.44986,1991-08-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,230.0,90.0,0.9994,0.0006
-W245615074,NEURAL NETS AND TASK DECOMPOSITION,10.1016/b978-0-444-89178-5.50158-5,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,230.0,712.0,0.9998,0.0001999999999999
-W4243299484,Task decomposition through competition in a modular connectionist architecture: The what and where vision tasks,10.1016/0364-0213(91)80006-q,1991-06-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,230.0,712.0,0.9936,0.0063999999999999
-W1599143667,MLP modular versus yprel classifiers,10.1007/3-540-56798-4_204,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,230.0,712.0,0.9133,0.0867
-W1606787960,Task decomposition through competition in a modular connectionist architecture: The what and where vision tasks,10.1007/3-540-56483-7_31,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,230.0,712.0,0.9984,0.0016
-W1515538578,A divide-and-conquer methodology for modular supervised neural network design,10.1109/icnn.1994.374149,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,230.0,712.0,0.9963,0.0037
-W1991313360,A parallel and modular multi-sieving neural network architecture for constructive learning,10.1049/cp:19950535,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,230.0,712.0,0.9991,0.0009
-W2004649581,Learning of modular structured networks,10.1016/0004-3702(94)00061-5,1995-05-01,1995,Tfirst,1995,1995.0,1995.0,0.0,230.0,712.0,0.999,0.001
-W2146615496,Efficient classification for multiclass problems using modular neural networks,10.1109/72.363444,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,230.0,712.0,0.9973,0.0027
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2109783097,A modular architecture for efficient learning,10.1109/ijcnn.1990.137625,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,229.0,163.0
+W2109789307,Cooperation of neural nets for robust classification,10.1109/ijcnn.1990.137555,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,229.0,163.0
+W1979500821,Task Decomposition Through Competition in a Modular Connectionist Architecture: The What and Where Vision Tasks,10.1207/s15516709cog1502_2,1991-04-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,229.0,163.0
+W2005658737,&lt;title&gt;Large-scale networks via self-organizing hierarchical networks&lt;/title&gt;,10.1117/12.44986,1991-08-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,229.0,163.0
+W245615074,NEURAL NETS AND TASK DECOMPOSITION,10.1016/b978-0-444-89178-5.50158-5,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,229.0,163.0
+W4243299484,Task decomposition through competition in a modular connectionist architecture: The what and where vision tasks,10.1016/0364-0213(91)80006-q,1991-06-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,229.0,163.0
+W1599143667,MLP modular versus yprel classifiers,10.1007/3-540-56798-4_204,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,229.0,163.0
+W1606787960,Task decomposition through competition in a modular connectionist architecture: The what and where vision tasks,10.1007/3-540-56483-7_31,1993-01-01,1993,TOAfirst,1993,1995.0,1995.0,2.0,229.0,163.0
+W1515538578,A divide-and-conquer methodology for modular supervised neural network design,10.1109/icnn.1994.374149,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,229.0,163.0
+W1607206359,On modifying the weights in a modular recurrent connectionist system,10.1109/icnn.1994.374221,1994-01-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,229.0,
+W1991313360,A parallel and modular multi-sieving neural network architecture for constructive learning,10.1049/cp:19950535,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,229.0,163.0
+W2004649581,Learning of modular structured networks,10.1016/0004-3702(94)00061-5,1995-05-01,1995,Tfirst,1995,1995.0,1995.0,0.0,229.0,163.0
+W2146615496,Efficient classification for multiclass problems using modular neural networks,10.1109/72.363444,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,229.0,163.0

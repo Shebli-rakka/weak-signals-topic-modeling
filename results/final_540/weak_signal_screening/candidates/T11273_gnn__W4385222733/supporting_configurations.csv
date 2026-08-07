@@ -1,3 +1,2 @@
 candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
-T11273_gnn__W4385222733,T11273_gnn,Graph Neural Networks / GNN,W4385222733,Knowledge Graphs for COVID-19: A Survey,10.1007/978-3-031-28631-5_1,2012-02-24,2012,2012,d30_align0p5_mcs5,30,0.5,5,9,8,7,1,0.8888888888888888
-T11273_gnn__W4385222733,T11273_gnn,Graph Neural Networks / GNN,W4385222733,Knowledge Graphs for COVID-19: A Survey,10.1007/978-3-031-28631-5_1,2012-02-24,2012,2012,d30_align0p7_mcs5,30,0.7,5,9,8,7,1,0.8888888888888888
+T11273_gnn__W4385222733,T11273_gnn,Graph Neural Networks / GNN,W4385222733,Knowledge Graphs for COVID-19: A Survey,10.1007/978-3-031-28631-5_1,2012-02-24,2012,2012,d2_align0p5_mcs5,2,0.5,5,9,8,5,3,0.8888888888888888

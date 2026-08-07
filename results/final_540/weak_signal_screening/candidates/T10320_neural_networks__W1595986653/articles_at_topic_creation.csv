@@ -1,10 +1,17 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W2008430464,Target detection using a neural network based passive sonar system,10.1109/ijcnn.1989.118605,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,250.0,1965.0,0.9985,0.0014999999999999
-W1595986653,NEURAL NETWORKS FOR SONAR SIGNAL PROCESSING,10.1016/b978-0-12-546090-3.50024-3,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,250.0,1965.0,0.9899,0.0100999999999999
-W1969086359,"The VEKTOR-AKWA, an acoustic current meter for use in 3-dimensional dynamic flows",10.1109/curm.1990.110898,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,250.0,,0.9526,0.0474
-W1863124393,Passive sonar processing using neural networks,10.1109/ijcnn.1991.170552,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,250.0,1965.0,0.9982,0.0018
-W1980771224,A neural network for target classification using passive sonar,10.1145/106965.106969,1991-05-29,1991,Tfirst,1991,1991.0,1991.0,0.0,250.0,,0.9713,0.0286999999999999
-W1995412515,Detection and classification of short duration underwater acoustic signals by Prony's method,10.1109/icassp.1991.150648,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,250.0,1965.0,0.9672,0.0328
-W2011673440,&lt;title&gt;Continuous recognition of sonar targets using neural networks&lt;/title&gt;,10.1117/12.44865,1991-08-01,1991,Tfirst,1991,1991.0,1991.0,0.0,250.0,1965.0,0.9263,0.0736999999999999
-W2013016221,&lt;title&gt;Neural network for passive acoustic discrimination between surface and submarine targets&lt;/title&gt;,10.1117/12.44875,1991-08-01,1991,Tfirst,1991,1991.0,1991.0,0.0,250.0,1965.0,0.9858,0.0141999999999999
-W2132694607,"Low-storage, second-order learning algorithms: an extended abstract",10.1109/ijcnn.1991.155592,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,250.0,1965.0,0.9896,0.0103999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2008430464,Target detection using a neural network based passive sonar system,10.1109/ijcnn.1989.118605,1989-01-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,143.0,830.0
+W1595986653,NEURAL NETWORKS FOR SONAR SIGNAL PROCESSING,10.1016/b978-0-12-546090-3.50024-3,1990-01-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,143.0,830.0
+W1863124393,Passive sonar processing using neural networks,10.1109/ijcnn.1991.170552,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,830.0
+W1980771224,A neural network for target classification using passive sonar,10.1145/106965.106969,1991-05-29,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,255.0
+W1995412515,Detection and classification of short duration underwater acoustic signals by Prony's method,10.1109/icassp.1991.150648,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,830.0
+W2011673440,&lt;title&gt;Continuous recognition of sonar targets using neural networks&lt;/title&gt;,10.1117/12.44865,1991-08-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,830.0
+W2013016221,&lt;title&gt;Neural network for passive acoustic discrimination between surface and submarine targets&lt;/title&gt;,10.1117/12.44875,1991-08-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,143.0,830.0
+W1914333649,Neural Waveform Recognition System,10.21236/ada262444,1992-11-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,
+W1970549247,Feature-based texture classification of side-scan sonar images using a neural network approach,10.1049/el:19921390,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W2015580995,Active acoustic classification of underwater targets based on time-frequency analyses.,10.1121/1.403086,1992-04-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W2065987164,Novel approach to sonar target identification using backpropagation neural networks,10.1117/12.140058,1992-09-16,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W2097844538,Using evolutionary programming for modeling: an ocean acoustic example,10.1109/48.180302,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W2124222487,"A neural network based hybrid system for detection, characterization, and classification of short-duration oceanic signals",10.1109/48.180304,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W2161285364,Neural adaptive sensory processing for undersea sonar,10.1109/48.180303,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W2163983466,Neural network error corrector for binary messages on hydro-acoustic channels,10.1109/48.180306,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0
+W27350266,Detection and Classification of Acoustic Images: Theoretical Performance,10.1007/978-1-4615-3370-2_15,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,143.0,830.0

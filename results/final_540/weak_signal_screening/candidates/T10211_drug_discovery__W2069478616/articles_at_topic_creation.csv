@@ -1,15 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1533935658,A least-squares minimization procedure to attain optimum spatial fit between homologous (molecular) structures and its application to studying protein structural homology.,10.1248/cpb.29.2737,1981-01-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,57.0,1414.0,0.9843,0.0157
-W2051368366,Comparative analysis of specificity in protein-protein interactions,10.1016/0306-9877(81)90093-1,1981-08-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,57.0,,0.9736,0.0263999999999999
-W2026237973,Prediction of secondary structure of proteins by means of hydrophobicity profiles,10.1016/0014-5793(82)81344-6,1982-12-13,1982,TOAfirst,1982,1986.0,1986.0,4.0,57.0,,0.9973,0.0027
-W2060506689,An analysis of the prediction of secondary structures,10.1016/0167-4838(82)90318-1,1982-02-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,57.0,,0.9991,0.0009
-W2069478616,Protein secondary structure,10.1111/j.1399-3011.1982.tb02620.x,1982-04-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,57.0,,0.9946,0.0053999999999999
-W2093747997,Methods for studying the dynamic behavior of biological macromolecules,10.1016/0304-3991(82)90222-4,1982-01-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,57.0,,0.996,0.004
-W2046162052,Fractal Analysis of Tertiary Structure of Protein Molecule,10.1143/jpsj.53.2162,1984-06-15,1984,TOAfirst,1984,1986.0,1986.0,2.0,57.0,226.0,0.9737,0.0262999999999999
-W2078622012,Computation of statistical secondary structure of nucleic acids,10.1093/nar/12.1part1.335,1984-01-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,57.0,,0.9678,0.0322
-W2017076384,Prediction of homology and divergence in the secondary structure of polypeptides.,10.1073/pnas.82.2.366,1985-01-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,57.0,,0.9911,0.0089
-W2024351168,Theoretical studies of protein structures: prediction of antigenic determinants,10.1016/0166-1280(85)85111-3,1985-02-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,57.0,313.0,0.9782,0.0218
-W2109080292,Determination of the autocorrelation orders of proteins,10.1111/j.1432-1033.1985.tb08935.x,1985-06-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,57.0,,0.9868,0.0131999999999999
-W2043113145,Quantitative computer analysis of signal sequence homologies in DNA,10.1093/bioinformatics/2.4.269,1986-01-01,1986,Tfirst,1986,1986.0,1986.0,0.0,57.0,,0.9785,0.0214999999999999
-W2047477743,Universal regularities in protein primary structure: Preference in bonding and periodicity,10.1007/bf01809811,1986-03-01,1986,Tfirst,1986,1986.0,1986.0,0.0,57.0,,0.9927,0.0072999999999999
-W2067918411,Prediction of protein structural class by discriminant analysis,10.1016/0167-4838(86)90119-6,1986-11-01,1986,Tfirst,1986,1986.0,1986.0,0.0,57.0,,0.9808,0.0191999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2002534195,Prediction of Secondary Structura1 Elements in the Phosphatidylcholine–Transfer Protein from Bovine Liver,10.1111/j.1432-1033.1982.tb05799.x,1982-01-01,1982,TOAfirst,1982,1984.0,1984.0,2.0,71.0,
+W2006790653,"Secondary structure prediction of sauvagine, a novel biologically active polypeptide from a frog",10.1111/j.1399-3011.1982.tb02666.x,1982-08-01,1982,TOAfirst,1982,1984.0,1984.0,2.0,71.0,451.0
+W2060506689,An analysis of the prediction of secondary structures,10.1016/0167-4838(82)90318-1,1982-02-01,1982,TOAfirst,1982,1984.0,1984.0,2.0,71.0,
+W2069478616,Protein secondary structure,10.1111/j.1399-3011.1982.tb02620.x,1982-04-01,1982,TOAfirst,1982,1984.0,1984.0,2.0,71.0,451.0
+W2034999111,Probing of the porcine serum lipoprotein surfaces by Mn(II) binding: an e.s.r. study,10.1016/0141-8130(83)90008-9,1983-08-01,1983,TOAfirst,1983,1984.0,1984.0,1.0,71.0,
+W2024390029,Construction of Estimation Regions for the Parameters of Explicit Functional Relationships,10.1002/bimj.4710260202,1984-01-01,1984,Tfirst,1984,1984.0,1984.0,0.0,71.0,
+W2046162052,Fractal Analysis of Tertiary Structure of Protein Molecule,10.1143/jpsj.53.2162,1984-06-15,1984,Tfirst,1984,1984.0,1984.0,0.0,71.0,

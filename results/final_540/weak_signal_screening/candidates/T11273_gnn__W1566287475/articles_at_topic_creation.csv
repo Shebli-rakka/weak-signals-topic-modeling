@@ -1,7 +1,17 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1566287475,All our children learning,10.1016/0272-7757(82)90042-5,1982-03-01,1982,TOAfirst,1982,1991.0,1991.0,9.0,0.0,617.0,0.9928,0.0071999999999999
-W1992552645,Computations in massively parallel networks based on the Boltzmann machine: A review,10.1016/0167-8191(89)90124-5,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,0.0,,0.9955,0.0044999999999999
-W1964626535,How connectionist models learn: The course of learning in connectionist networks,10.1017/s0140525x00079851,1990-09-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,0.0,206.0,0.9607,0.0393
-W2032945331,Adapting connectionist learning to Bayes networks,10.1016/0888-613x(90)90002-j,1990-07-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,0.0,199.0,0.9955,0.0044999999999999
-W1983572867,Symmetric Neural Networks and Propositional Logic Satisfiability,10.1162/neco.1991.3.2.282,1991-06-01,1991,Tfirst,1991,1991.0,1991.0,0.0,0.0,199.0,0.9821,0.0179
-W2078875869,Evaluation of an inference network-based retrieval model,10.1145/125187.125188,1991-07-01,1991,Tfirst,1991,1991.0,1991.0,0.0,0.0,,0.9924,0.0076
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1566287475,All our children learning,10.1016/0272-7757(82)90042-5,1982-03-01,1982,TOAfirst,1982,2017.0,2017.0,35.0,81.0,
+W2250585066,An Entity-centric Approach for Overcoming Knowledge Graph Sparsity,10.18653/v1/d15-1061,2015-01-01,2015,TOAfirst,2015,2017.0,2017.0,2.0,81.0,
+W2251363251,Context-Dependent Knowledge Graph Embedding,10.18653/v1/d15-1191,2015-01-01,2015,TOAfirst,2015,2017.0,2017.0,2.0,81.0,
+W2294137921,Scalable Learning of Entity and Predicate Embeddings for Knowledge Graph Completion,10.1109/icmla.2015.132,2015-12-01,2015,TOAfirst,2015,2017.0,2017.0,2.0,81.0,
+W2471962373,Leveraging the schema in latent factor models for knowledge graph completion,10.1145/2851613.2851841,2016-04-04,2016,TOAfirst,2016,2017.0,2017.0,1.0,81.0,193.0
+W2506536214,Knowledge Graph Completion by Embedding with Bi-directional Projections,10.1007/978-3-319-42297-8_71,2016-01-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,81.0,
+W2548491045,On Emerging Entity Detection,10.1007/978-3-319-49004-5_15,2016-01-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,81.0,
+W2584227735,HEER: Heterogeneous graph embedding for emerging relation detection from news,10.1109/bigdata.2016.7840673,2016-12-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,81.0,
+W2613301050,Translating on pairwise entity space for knowledge graph embedding,10.1016/j.neucom.2017.04.045,2017-10-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,
+W2757431232,Sparsity and Noise: Where Knowledge Graph Embeddings Fall Short,10.18653/v1/d17-1184,2017-01-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,81.0
+W2757833822,KGEval: Accuracy Estimation of Automatically Constructed Knowledge Graphs,10.18653/v1/d17-1183,2017-01-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,
+W2759136286,Knowledge Graph Embedding: A Survey of Approaches and Applications,10.1109/tkde.2017.2754499,2017-12-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,81.0
+W2766631069,Effect of maternal depression and venlafaxine treatment on the neurobehavioral development of the juvenile and adolescent rat offspring,10.1016/j.toxlet.2017.07.340,2017-10-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,194.0
+W2767287441,Learning Entity Type Embeddings for Knowledge Graph Completion,10.1145/3132847.3133095,2017-11-06,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,
+W2783344650,Connecting emerging relationships from news via tensor factorization,10.1109/bigdata.2017.8258048,2017-12-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,
+W2963406064,Knowledge Transfer for Out-of-Knowledge-Base Entities : A Graph Neural Network Approach,10.24963/ijcai.2017/250,2017-08-01,2017,Tfirst,2017,2017.0,2017.0,0.0,81.0,

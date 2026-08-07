@@ -1,0 +1,50 @@
+{
+  "TA": "2009",
+  "candidate_id": "T10211_drug_discovery__W2039987382",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 1,
+      "Tlate": 29
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 41,
+    "articles_integrated_after_creation": 30,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 2
+    }
+  },
+  "date": "2009-02-01",
+  "doi": "10.1016/j.tiv.2008.09.017",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 4,
+  "max_toalate_votes": 4,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 533,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2009,
+    "TI": 2017.0,
+    "TT": 2017.0,
+    "final_global_topic_id": 319.0,
+    "global_topic_id_at_TI": 987.0,
+    "integration_delay_years": 8.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "In silico prediction of mitochondrial toxicity by using GA-CG-SVM approach",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2039987382",
+  "year": 2009
+}

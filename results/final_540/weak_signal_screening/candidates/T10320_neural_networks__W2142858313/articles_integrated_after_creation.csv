@@ -1,10 +1,2 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
-W1971972626,Incrementally updating a hybrid rule base based on empirical data,10.1111/j.1468-0394.2007.00430.x,2007-08-17,2007,Tlate,2007,2005.0,2007.0,0.0,1240.0,1240.0,0.9952,0.0048
-W2172139333,Integrated Rule-Based Learning and Inference,10.1109/tkde.2010.79,2010-11-01,2010,Tlate,2010,2005.0,2010.0,0.0,1240.0,1240.0,0.9973,0.0027
-W2155584618,Controlling the Production of Neuro-symbolic Rules,10.1109/ictai.2012.148,2012-11-01,2012,Tlate,2012,2005.0,2012.0,0.0,1240.0,1240.0,0.9977,0.0022999999999999
-W2040380746,Improving efficiency of merging symbolic rules into integrated rules: splitting methods and mergability criteria,10.1111/exsy.12085,2014-08-21,2014,Tlate,2014,2005.0,2014.0,0.0,1240.0,1240.0,0.9844,0.0155999999999999
-W2046770040,Symbolic-neural rule based reasoning and explanation,10.1016/j.eswa.2015.01.068,2015-06-01,2015,Tlate,2015,2005.0,2015.0,0.0,1240.0,1240.0,0.9978,0.0021999999999999
-W2773194834,Using Clustering Algorithms to Improve the Production of Symbolic-Neural Rule Bases from Empirical Data,10.1142/s0218213018500021,2018-03-01,2018,Tlate,2018,2005.0,2018.0,0.0,1240.0,1240.0,0.999,0.001
-W3173486652,Neuronal Unit of Thoughts (NUTs); A Probabilistic Formalism for Higher-Order Cognition,10.1007/978-981-16-1089-9_66,2021-01-01,2021,Tlate,2021,2005.0,2021.0,0.0,1240.0,1240.0,0.9934,0.0066
-W3207262932,Exploring Aspects Regarding Reasoning in Neuro-Symbolic Rules and Connectionist Expert Systems,10.1109/iisa52424.2021.9555527,2021-07-12,2021,Tlate,2021,2005.0,2021.0,0.0,1240.0,1240.0,0.9969,0.0030999999999999
-W4200236333,Neurules and connectionist expert systems: Unexplored neuro-symbolic reasoning aspects,10.3233/idt-210211,2022-01-10,2022,Tlate,2022,2005.0,2022.0,0.0,1240.0,1240.0,0.9969,0.0030999999999999
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2773194834,Using Clustering Algorithms to Improve the Production of Symbolic-Neural Rule Bases from Empirical Data,10.1142/s0218213018500021,2018-03-01,2018,Tlate,2018,2014.0,2018.0,0.0,2767.0,1262.0

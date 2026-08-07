@@ -1,1 +1,624 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2079329032,Developments in fuzzy logic control,10.1109/cdc.1984.272140,1984-12-01,1984,Tlate,1984,1983.0,1984.0,0.0,24.0,632.0
+W2079163909,An efficient single output fuzzy control algorithm for adaptive applications,10.1016/0005-1098(85)90003-2,1985-09-01,1985,Tlate,1985,1983.0,1985.0,0.0,24.0,632.0
+W2054671707,A study of fuzzy logic controller robustness using the parameter plane,10.1016/0166-3615(86)90062-x,1986-12-01,1986,Tlate,1986,1983.0,1986.0,0.0,24.0,632.0
+W2006261073,Fuzzy self-organizing controller and its application for dynamic processes,10.1016/0165-0114(88)90205-9,1988-05-01,1988,Tlate,1988,1983.0,1988.0,0.0,24.0,632.0
+W2059965154,A design for a fuzzy logic controller,10.1016/0020-0255(88)90045-x,1988-07-01,1988,Tlate,1988,1983.0,1988.0,0.0,24.0,632.0
+W2075169251,Use of a rule-based system for process control,10.1109/37.7735,1988-10-01,1988,Tlate,1988,1983.0,1988.0,0.0,24.0,632.0
+W2157294762,A variable-structure controller,10.1109/9.392,1988-01-01,1988,Tlate,1988,1983.0,1988.0,0.0,24.0,632.0
+W2327393044,Self-Tuning Fuzzy Controller,10.9746/sicetr1965.24.191,1988-01-01,1988,Tlate,1988,1983.0,1988.0,0.0,24.0,632.0
+W125885618,Process Control Using Fuzzy Logic and Fuzzy Relational Equations,10.1016/s1474-6670(17)54366-9,1989-07-01,1989,Tlate,1989,1983.0,1989.0,0.0,24.0,632.0
+W149476042,"Fuzzy Sets Theory and Process Control: Past, Present and Future",10.1016/s1474-6670(17)54364-5,1989-07-01,1989,Tlate,1989,1983.0,1989.0,0.0,24.0,632.0
+W1527643591,An Experiment-based Comparative Study of Fuzzy Logic Control,10.23919/acc.1989.4790655,1989-06-01,1989,Tlate,1989,1983.0,1989.0,0.0,24.0,632.0
+W1577027742,A Study of Multivariable Fuzzy Controller Under Godel's Implications,10.23919/acc.1989.4790658,1989-06-01,1989,Tlate,1989,1983.0,1989.0,0.0,24.0,632.0
+W1584283723,A Real Time Fuzzy Self Tuning Control,10.23919/acc.1989.4790488,1989-06-01,1989,Tlate,1989,1983.0,1989.0,0.0,24.0,632.0
+W1975429826,Self-organizing model based expert controller,10.1109/icsyse.1989.48704,1989-01-01,1989,Tlate,1989,1983.0,1989.0,0.0,24.0,632.0
+W1984920152,A self-organizing controller for dynamic processes using neural networks,10.1109/ijcnn.1990.137869,1990-01-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W1989429171,A contribution to the identification in fuzzy-logic control,10.1135/cccc19900951,1990-01-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W1990810678,A two-level servo structure with knowledge-based tuning,10.1016/0952-1976(90)90040-s,1990-09-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W2074454494,Application of fuzzy control logic for dead-time processes in a glass melting furnace,10.1016/0165-0114(90)90200-p,1990-12-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W2074503372,Multivariable fuzzy controller under Gödel's implication,10.1016/0165-0114(90)90217-t,1990-02-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W2110740696,Fuzzy control using neural network techniques,10.1109/ijcnn.1990.137870,1990-01-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W2313399393,Construction of Self-Organizing Fuzzy Controllers by Neural Networks,10.9746/sicetr1965.26.862,1990-01-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W2334498373,A Self-Organizing Fuzzy Controller for Multivariable Cooperative Control System,10.9746/sicetr1965.26.964,1990-01-01,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W282301474,Stability and Adaptation of Neural Networks,10.21236/ada230108,1990-11-02,1990,Tlate,1990,1983.0,1990.0,0.0,24.0,632.0
+W1176775689,Fuzzy Logic Control—A Tutorial,10.1080/02564602.1991.11438775,1991-09-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W1566774506,A New Approach for Performance Analysis of Fuzzy Control Systems,10.23919/acc.1991.4791418,1991-06-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W1977078376,A Nonlinear Adaptive Controller: A Comparison between Fuzzy Logic Control and Neurocontrol,10.1093/imamci/8.3.239,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W1977138003,A proportional-plus-derivative rule-based fuzzy controller,10.1109/icsyse.1991.161120,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W1984029683,&lt;title&gt;Controller implemented by recording the fuzzy rules by backpropagation neural networks&lt;/title&gt;,10.1117/12.45016,1991-08-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W2002439712,Fuzzy I/O controller,10.1016/0165-0114(91)90072-x,1991-09-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W2045464542,&lt;title&gt;Fuzzy logic controller structures&lt;/title&gt;,10.1117/12.25168,1991-02-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W2065586384,An improved design procedure for fuzzy control systems,10.1016/0890-6955(91)90055-8,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W2115419405,Improvements in fuzzy controller design,10.1109/icsyse.1991.161122,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W2171901873,Structured logic control in glass preparation processes,10.1109/28.67540,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W2438462512,"A Fuzzy inference processor with an ""Active-Rule-Driven"" architecture",10.1109/vlsic.1991.760061,1991-01-01,1991,Tlate,1991,1983.0,1991.0,0.0,24.0,632.0
+W1859681600,Adaptive fuzzy logic control,10.1109/fuzzy.1992.258648,1992-01-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W1967710160,A rule self-regulating fuzzy controller,10.1016/0165-0114(92)90055-9,1992-04-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W1970793429,A Simple Method to Derive Output of Fuzzy Controller Based on Indirect Reasoning,10.9746/sicetr1965.28.1507,1992-01-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2050269195,A self-tuning fuzzy controller,10.1016/0165-0114(92)90073-d,1992-10-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2071449545,Advanced fuzzy logic control of a model car in extreme situations,10.1016/0165-0114(92)90250-8,1992-05-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2104799721,Self-organising fuzzy logic control and the selection of its scaling factors,10.1177/014233129201400301,1992-08-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2116308743,Self-learning fuzzy controllers based on temporal backpropagation,10.1109/72.159060,1992-01-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2118471298,A Fuzzy Tuner for Fuzzy Logic Controllers,10.23919/acc.1992.4792541,1992-06-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2145585213,Comments on 'Automated calibration of a fuzzy logic controller using a cell state space algorithm' (with reply),10.1109/37.165531,1992-06-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2156122691,Self-organising fuzzy logic controller,10.1049/ip-d.1992.0057,1992-01-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2330142509,Optimizations of Fuzzy Controller for Solving Poisson Equations with Fast Convergence.,10.1299/kikaib.58.2780,1992-01-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W237339194,Comparison of Equation Based Fuzzy Controllers,10.1016/s1474-6670(17)50568-6,1992-10-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2655750940,Performance Evaluation of Fuzzy Controllers,10.1016/s1474-6670(17)50882-4,1992-05-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W2711017582,Neurofuzzy Components based on Threshold,10.1016/s1474-6670(17)50893-9,1992-05-01,1992,Tlate,1992,1983.0,1992.0,0.0,24.0,632.0
+W1503050998,Self-Organising Fuzzy Logic Control of a Liquid Level Process,10.23919/acc.1993.4793046,1993-06-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1577967391,Automatic Knowledege Acquisition for Multivariable Fuzzy Control Using Neural Network Approach,10.23919/acc.1993.4792965,1993-06-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1718046280,Fuzzy Neural Network Control for a Single Flexible-Link Manipulator,10.3233/ifs-1993-1407,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1982409222,Controllable processes and the fuzzy controller,10.1016/0165-0114(93)90520-r,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1988118597,Control of dynamical processes using an on-line rule-adaptive fuzzy control system,10.1016/0165-0114(93)90356-m,1993-02-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1989093502,Control of dynamic systems using fuzzy logic and neural networks,10.1002/int.4550080605,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1991049704,Design of a fuzzy controller for a rotating oscillatory†,10.1080/00207729308949604,1993-10-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2007982502,Self-organizing fuzzy logic controller design,10.1016/0166-3615(93)90092-f,1993-10-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2063486201,Development of a simplified fuzzy controller and its relation to PID controller,10.1080/02533839.1993.9677477,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2075666456,Synthesis of Nonlinear Control Strategies via Fuzzy Logic,10.23919/acc.1993.4793199,1993-06-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2150532907,Steady-state analysis of a three-term fuzzy controller,10.1109/21.229475,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2152187914,Adaptive hierarchical fuzzy controller,10.1109/21.247882,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2157228368,Two-layer multiple-variable fuzzy logic controller,10.1109/21.214788,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2160025844,A fuzzy inference engine in nonlinear analog mode and its application to a fuzzy logic control,10.1109/72.217192,1993-05-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W2688191434,Parameter Tuning for a Fuzzy Logic Controller,10.1016/s1474-6670(17)49009-4,1993-07-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W4247534938,SELECTION OF PARAMETERS FOR A FUZZY LOGIC CONTROLLER,10.1016/b978-1-4832-1450-4.50034-1,1993-01-01,1993,Tlate,1993,1983.0,1993.0,0.0,24.0,632.0
+W1484696327,The Nonlinear Nature of Fuzzy Control,10.1007/978-3-642-79386-8_43,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W1707992305,Output envelope adjustment for an environmental fuzzy logic controller,10.1109/cca.1994.381473,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W1876517469,Design of Fuzzy Logic Controller with Inconsistent Rule Base,10.3233/ifs-1994-2204,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W1968280485,An experimental investigation of the dynamic performance of fuzzy logic control,10.1177/014233129401600303,1994-08-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W1995830750,A self‐organizing knn fuzzy controller and its neural network structure,10.1002/acs.4480080409,1994-07-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W1997720550,On the analysis of fuzzy logic controllers,10.1016/0165-0114(94)90272-0,1994-11-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2012949544,"""Intelligent"" fuzzy regulation of residential buildings",10.1109/cca.1994.381472,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2036628371,A heuristic self-tuning fuzzy controller,10.1016/0165-0114(94)90168-6,1994-02-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2059217221,Implementation of an on-line adaptive fuzzy controller in low-end hardware,10.1016/0952-1976(94)90032-9,1994-10-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2069605819,Towards intelligent control: flexible fuzzy controllers,10.1163/156855395x00292,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2104363961,A comparative study of two fuzzy control systems design,10.1109/cca.1994.381392,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2115539189,Adaptive fuzzy-neuro control with application to a water bath process,10.1109/cca.1994.381231,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2126985811,Neural network implementation of a fuzzy logic controller,10.1109/41.334584,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2141089704,The application of fuzzy logic to JPEG,10.1109/30.338349,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2141728609,A combined rule-based and model-based adaptive control scheme,10.1049/cp:19940356,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2146824157,Back-propagation neural-network based fuzzy controller with a self-learning teacher,10.1080/00207179408921450,1994-07-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2154326794,FUZZY SENSORS FOR FUZZY CONTROL,10.1142/s0218488594000067,1994-03-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2167308461,A hybrid neural-network-based self-organizing controller,10.1080/00207179408921461,1994-08-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2168171252,Analysis of flexible structured fuzzy logic controllers,10.1109/21.297791,1994-07-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W2171623496,A self-regulating scaling method for fuzzy control,10.1109/cca.1994.381387,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W3138104190,A Self-Organizing Fuzzy Controller Using Neural Networks,10.1115/cie1994-0475,1994-09-11,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W44751998,Input Scaling of Fuzzy Controllers,10.1007/978-3-322-86825-1_3,1994-01-01,1994,Tlate,1994,1983.0,1994.0,0.0,24.0,632.0
+W1503227111,Fuzzy modeling and control,10.1007/3-540-60286-0_105,1995-01-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W1971480228,Infinite fuzzy logic 1 controllers,10.1016/0165-0114(94)00240-8,1995-05-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W1977734284,Fuzzy logic-based variable structure controllers,10.1016/s0745-7138(05)80022-3,1995-04-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W1999114634,AN APPROACH TO THE LINGUISTIC SYNTHESIS OF FUZZY CONTROLLERS,10.1080/01969729508927506,1995-07-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2032691951,Analytic formulation of linguistic rules for fuzzy controller,10.1016/0165-0114(94)00316-y,1995-07-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2050077111,&lt;title&gt;Predictive neuro-fuzzy controller for multilink robot manipulator&lt;/title&gt;,10.1117/12.222711,1995-10-03,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2051909559,Tuning of a Multivariable Fuzzy Logic Controller,10.1080/10798587.1995.10750618,1995-01-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2059857500,Fuzzy logic control,10.1016/0026-2692(95)98950-v,1995-07-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2082719847,Applications of fuzzy logic in the control of robotic manipulators,10.1016/0165-0114(94)00219-w,1995-03-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2088447802,A model reference control structure using a fuzzy neural network,10.1016/0165-0114(94)00319-3,1995-08-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2092447266,Long-range predictive adaptive fuzzy relational control,10.1016/0165-0114(94)00226-w,1995-03-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2095202607,Neurofuzzy controller design using neurofuzzy identifier,10.1016/0888-613x(95)00057-n,1995-11-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2115860722,Scaling of fuzzy controllers using the cross-correlation,10.1109/91.366559,1995-01-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2118532263,Fuzzy logic control-a taxonomy of demonstrated benefits,10.1109/5.364487,1995-03-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2141175045,Discussion: Fuzzy Logic Control Technology: A Personal Perspective,10.1080/00401706.1995.10484328,1995-08-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2144205391,Industrial applications of fuzzy logic at General Electric,10.1109/5.364490,1995-03-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2165362567,A new methodology for designing a fuzzy logic controller,10.1109/21.364863,1995-03-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W2398106206,THE MOST ROBUST CONTROL FACTOR VALUES FOR RECORDING WITH THERMAL INTERFERENCE UNIFORMING TECHNIQUE ON DIRECT OVERWRITE MAGNETO-OPTICAL DISK,10.3379/jmsjmag.19.s1_371,1995-01-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W4237179785,Hierarchical Fuzzy Controllers,10.1016/s1474-6670(17)45050-6,1995-09-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W54649511,Neural networks for automatic fuzzy control system design,10.1007/3-540-59497-3_289,1995-01-01,1995,Tlate,1995,1983.0,1995.0,0.0,24.0,632.0
+W100016421,Tuning fuzzy logic controllers by classical techniques,10.1007/3-540-61478-8_78,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W106120320,On the Compatibility of Fuzzy Control and Conventional Control Techniques,10.1007/978-3-322-88955-3_3,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W1580284919,Linguistic Design of Nonlinear Controllers,10.3233/ifs-1996-4102,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W1667123158,Dynamic Switching of Fuzzy Resolution in Knowledge-Based Self-Tuning Control,10.3233/ifs-1996-4106,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W193465494,Dimensional Reduction of Fuzzy Relations in Multivariable Control Systems,10.1007/978-94-015-8640-5_2,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W1964788038,An approach to systematic design of the fuzzy control system,10.1016/0165-0114(95)00075-5,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W1966207578,Modified tuning of a fuzzy logic controller,10.1016/0952-1976(95)00061-5,1996-02-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W1976184009,Fuzzy Linguistic Control Systems for Process Control Applications,10.1080/03772063.1996.11415944,1996-11-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2002494938,Design of adaptive fuzzy controls based on natural control laws,10.1016/0165-0114(95)00214-6,1996-07-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2003791659,Towards a paradigm for fuzzy logic control,10.1016/0005-1098(96)85547-6,1996-02-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2028451194,A hierarchical multivariable fuzzy controller for learning with genetic algorithms,10.1080/00207179608921873,1996-03-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2030113703,Use of Adaptive Networks in Fuzzy Control of Civil Structures,10.1111/j.1467-8667.1996.tb00310.x,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2047747277,Towards a methodology for selecting good scaling factors for a fuzzy controller,10.1016/0165-0114(95)00301-0,1996-10-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2129273749,Distributed fuzzy logic for building management systems using local operating networks,10.1049/ic:19961129,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2130191459,FLC design for bounded separable functions with linear input-output relations as a special case,10.1109/91.481846,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2162421976,Dynamically focused fuzzy learning control,10.1109/3477.484438,1996-02-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2219988167,Fuzzy Logic Control: A Systematic Design and Performance Assessment Methodology,10.1007/978-3-322-88955-3_2,1996-01-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2728899688,Sensitivity-Oriented Optimal Fuzzy Controllers with Actuator Constraints,10.1016/s1474-6670(17)58045-3,1996-06-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2730630471,Helicopter Station-Keeping Using Fuzzy Logic Control and Neural Networks,10.1016/s1474-6670(17)58899-0,1996-06-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W2730932754,Analysis of the Algebraic Formula of a Class of Fuzzy Controllers,10.1016/s1474-6670(17)58050-7,1996-06-01,1996,Tlate,1996,1983.0,1996.0,0.0,24.0,632.0
+W1579400822,A self tuning fuzzy controller,10.1007/3-540-62868-1_128,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W1581796799,Logic-algebraic approach to a class of knowledge based fuzzy control systems,10.23919/ecc.1997.7082566,1997-07-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W1601819820,A fixed rule number fuzzy controller with an adaptive degree of similarity,10.23919/ecc.1997.7082605,1997-07-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2022284533,Thermal control of a discontinuously occupied building using a classical and a fuzzy logic approach,10.1016/s0378-7788(97)00011-x,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2025102166,A probabilistic alternative to fuzzy logic controllers,10.1080/07408179708966352,1997-06-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2027650066,Fuzzy control and conventional control: What is (and can be) the real contribution of Fuzzy Systems?,10.1016/s0165-0114(97)00081-x,1997-09-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2030135435,A PD-like self-tuning fuzzy controller without steady-state error,10.1016/s0165-0114(96)00022-x,1997-04-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2048977248,Hybridization of neural and fuzzy systems by a multi agent architecture for motor gearbox control,10.1016/s0165-0114(97)00014-6,1997-08-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2063556121,Applicability of the fuzzy operators in the design of fuzzy logic controllers,10.1016/0165-0114(95)00367-3,1997-02-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2082129976,FLC design for bounded separable functions with linear input-output relations as a special case,10.1109/acc.1997.611981,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2087246757,Hierarchical fuzzy controllers,10.1016/s1367-5788(97)00035-7,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2102639936,"The role of ""hierarchy"" in the design of fuzzy logic controllers",10.1109/3477.552190,1997-02-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2113993777,A method for design of a hybrid neuro-fuzzy control system based on behavior modeling,10.1109/91.554459,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2117731890,Methodological development of fuzzy-logic controllers from multivariable linear control,10.1109/3477.584965,1997-06-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2123413538,Fuzzy variable structure control,10.1109/3477.558824,1997-04-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2133422181,A hybrid fuzzy logic and neural network algorithm for robot motion control,10.1109/41.585840,1997-06-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2133535333,A new approach to adaptive fuzzy control: the controller output error method,10.1109/3477.604113,1997-08-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2138232753,Self-learning fuzzy neural networks for control of uncertain systems with time delays,10.1109/3477.552196,1997-02-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2146291799,Design and implementation of the tree-based fuzzy logic controller,10.1109/3477.584954,1997-06-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2153189635,A comparative design and tuning for conventional fuzzy control,10.1109/3477.623242,1997-10-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2515007041,Self-Learning ULR Fuzzy Controllers Using Temporal Back Propagation,10.1541/ieejeiss1987.117.12_1794,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2616959517,An Adaptive Hybrid Fuzzy - Neural Controller,10.1016/s1474-6670(17)41461-3,1997-09-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2618333986,Design of a Fuzzy Logic Control Using a Single Variable,10.1016/s1474-6670(17)42735-2,1997-07-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2618719258,Conventional PI Controller Versus Its Fuzzy Variants,10.1016/s1474-6670(17)41203-1,1997-10-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2620674222,A Tutorial to Clarify the Vague Image of Fuzzy Logic Control,10.1016/s1474-6670(17)44437-5,1997-05-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2621263871,Fuzzy Logic and Its Application on the Design of Supervised Real-Time Control Systems,10.1016/s1474-6670(17)44511-3,1997-04-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W2621373395,Fuzzy Logic Controllers: A Comparative Study,10.1016/s1474-6670(17)43456-2,1997-05-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W4229592976,Control Using Logic-Based Switching,10.1007/bfb0036078,1997-01-01,1997,Tlate,1997,1983.0,1997.0,0.0,24.0,632.0
+W151268041,"Fuzzy Controller Design for Different Applications: Evolution, Methods, and Practical Recommendations",10.1007/978-3-7908-1885-7_12,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W1669703123,Refrigerator temperature control with soft computing,10.3233/ifs-1998-062,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W1965488441,Simulator for studies of fuzzy control methods,10.1016/s0165-0114(96)00196-0,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W1993005059,Control Curve Design for Nonlinear (or Fuzzy) Proportional Actions Using Spline-based Functions,10.1016/s0005-1098(98)00060-0,1998-09-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W1997763217,Training neural-net controllers with the help of trajectories generated with fuzzy rules (demonstrated with the truck backup task),10.1016/s0925-2312(97)00071-4,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2003022739,Accurate new scaling routines for any table/function based FET model including temperature and noise behaviour,10.1109/euma.1998.338132,1998-10-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2032048509,A study on learning scheme of self-learning rule-based fuzzy controller using random variable sequence,10.1109/acc.1998.707341,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2036442275,"Helicopter station-keeping: comparing LQR, fuzzy-logic and neural-net controllers",10.1016/s0952-1976(98)00005-0,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2048545030,A Self-Tuning Fuzzy PD Controller,10.1080/03772063.1998.11416044,1998-07-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2049931657,On the design of neural‐fuzzy control system,10.1002/(sici)1098-111x(199801)13:13.0.co;2-#,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2071540804,A simulated annealing approach to switching grey prediction fuzzy control system design,10.1080/00207729808929556,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2078244264,&lt;title&gt;User-friendly method for tuning fuzzy logic controllers&lt;/title&gt;,10.1117/12.332811,1998-11-20,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2087221406,The effects of the number of rules on the output of a fuzzy logic controller employed to a PM d.c. motor,10.1016/s0045-7906(97)00021-9,1998-05-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2090341586,Fuzzy Logic-Based Tuning of the Boundary Layer Thickness of the Variable Structure Controller,10.1080/10798587.1998.10750734,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2115009562,Fuzzy controllers design using space-filling curves,10.1109/acc.1998.707339,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2136201037,A practical and useful self-learning fuzzy controller,10.1049/cp:19980243,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2136716574,Toward intelligent machining: hierarchical fuzzy control for the end milling process,10.1109/87.664186,1998-03-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2317899558,Vibration Control of a Hydraulic System using a Learning Fuzzy Logic Controller.,10.1299/kikaic.64.2867,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2334701155,Fuzzy Visual Feedback Control System for Swirling Flow Melting Furnace,10.9746/sicetr1965.34.1448,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2344799032,Design of a Fuzzy Logic Controller for Water Level Control in an Advanced Boiling Water Reactor Based on Input-Output Data,10.13182/nt98-a2873,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W2618972944,Simple Adaptive Neuro-Fuzzy Controller,10.1016/s1474-6670(17)36394-2,1998-09-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W959902087,A Universal Approach to Adaptive Fuzzy Logic Controller Design with an Application to a Power Generator Excitation Control,10.1007/978-3-7908-1885-7_17,1998-01-01,1998,Tfirst,1998,1998.0,1998.0,0.0,231.0,632.0
+W101791668,Fuzzy Logic Normal Forms for Control Law Representation,10.1007/978-94-011-4405-6_5,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W1510193350,Fuzzy Control to Non-minimal Phase Processes,10.1007/3-540-48774-3_42,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W195563526,Fuzzy Systems in Control Engineering,10.1007/978-94-011-4405-6_1,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W1978402869,Analysis of the typical fuzzy logic controller using cell concept,10.1109/fuzzy.1999.793212,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W1992597141,Synthesis of fuzzy controllers that achieve linguistic performance objectives,10.1016/s0016-0032(99)00017-4,1999-08-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W2026722041,Dynamical Behavior of Fuzzy Logic Based Velocity Control Autopilot with Respect to Changes in Linguistic Variables Membership Functions Shape,10.11610/isij.0307,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W2041074972,A new approach for the design of fuzzy controllers in real time,10.1109/fuzzy.1999.793295,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W207851598,Online Self-Organizing Fuzzy Logic Controller Using a Fuzzy Auto-Regressive Moving Average Model and Its Application,10.1016/b978-012443870-5.50032-0,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W20958407,Optimal Adjustment of Scaling for Fuzzy Controllers Using Correlation Techniques,10.1016/b978-012443870-5.50034-4,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W2103382264,Higher order fuzzy control structure for higher order or time-delay systems,10.1109/91.797978,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W2138096710,A robust self-tuning scheme for PI- and PD-type fuzzy controllers,10.1109/91.746295,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W2151850904,A systematic method for design of multivariable fuzzy logic control systems,10.1109/91.811245,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W2731237677,Identification of Boiler Models and its Fuzzy Logic Control Strategy,10.1016/s1474-6670(17)57239-0,1999-07-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W299771412,A Practical Design Method of Fuzzy Controller Based on Control Surface,10.3156/jfuzzy.11.5_137,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W639376074,Cascade Fuzzy Controller Using to Large Scale System,10.1541/ieejeiss1987.119.12_1548,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W78832896,Computing with Words in Control,10.1007/978-3-7908-1872-7_13,1999-01-01,1999,Tlate,1999,1998.0,1999.0,0.0,231.0,632.0
+W1496821210,Optimal fuzzy regulator,10.3233/ifs-2000-099,2000-04-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W1976988765,CONTROLLING A BOUNCING BALL,10.1142/s0218127400000396,2000-03-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W2041679232,Tuning fuzzy logic controllers using response envelope method,10.1016/s0165-0114(98)00246-2,2000-10-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W2089364123,A self-tuning fuzzy PI controller,10.1016/s0165-0114(98)00147-x,2000-10-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W2107702568,Flexible complexity reduced PID-like fuzzy controllers,10.1109/3477.865168,2000-01-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W2164063421,Design and stability analysis of single-input fuzzy logic controller,10.1109/3477.836378,2000-04-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W2620374874,Application of Self-Tuning Fuzzy Logic Controller on Process Control,10.1016/s1474-6670(17)37876-x,2000-12-01,2000,Tlate,2000,1998.0,2000.0,0.0,231.0,632.0
+W2091821619,Fuzzy control of unknown multiple-input-multiple-output plants,10.1016/s0165-0114(97)00217-0,1999-06-01,1999,TODlate,1999,1998.0,2001.0,2.0,235.0,632.0
+W1558786224,A Novel Approach to Self-Adaptation of Neuro-Fuzzy Controllers in Real Time,10.1007/3-540-45720-8_63,2001-01-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2004173414,Nested design of fuzzy controllers with partial fuzzy rule base,10.1016/s0165-0114(98)00404-7,2001-05-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2034142206,"Design of a near-optimal, wide-range fuzzy logic controller",10.1016/s0165-0114(99)00007-x,2001-05-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2045383245,Fuzzification Using Space-Filling Curves,10.1080/10798587.2000.10642813,2001-01-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2049212153,Design of a PID-like compound fuzzy logic controller,10.1016/s0952-1976(02)00014-3,2001-12-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2093903410,A new methodology for deriving the rule-base of a fuzzy logic controller with a new internal structure,10.1016/s0952-1976(01)00035-5,2001-10-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2127189589,A neuro-fuzzy supervisory control system for industrial batch processes,10.1109/91.940969,2001-08-01,2001,Tlate,2001,1998.0,2001.0,0.0,235.0,632.0
+W2090759308,On some idea of a neuro-fuzzy controller,10.1016/s0020-0255(99)00069-9,1999-11-01,1999,TODlate,1999,1999.0,2002.0,3.0,254.0,632.0
+W1966293307,Evaluating controller robustness using cell mapping,10.1016/s0165-0114(99)00168-2,2001-07-01,2001,TODlate,2001,1998.0,2002.0,1.0,235.0,632.0
+W106181952,NEURO-FUZZY NETWORK BASED ADAPTIVE INTEGRATING COTNROL,10.3182/20020721-6-es-1901.00705,2002-01-01,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1277949641,Fuzzy logic fundamentals,10.1016/b978-075065558-3/50006-4,2002-01-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1490455410,Designing a fuzzy controller for civil structures,10.1109/isuma.1995.527670,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1495012426,An advanced system for the generation and tuning of fuzzy controller knowledge-base,10.1109/ias.1993.299174,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1497740062,A double-level fuzzy controller with an intelligently adjusting strategy of quantization and scale factors,10.1109/icsmc.1996.569781,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1507272647,New Methodology for Structure Identification of Fuzzy Corollers in Real Time,10.1007/3-540-36131-6_86,2002-01-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1510099414,Real-time control via an adaptive hierarchical fuzzy controller,10.1109/fuzzy.1997.622842,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1510927393,NEFCON-I: an X-Window based simulator for neural fuzzy controllers,10.1109/icnn.1994.374401,2002-12-17,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1510933479,Real-time operation of an autonomous fuzzy controller,10.1109/fuzzy.1993.327443,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1512963360,Harmonic control of a planar complex using limited-path-guidance learning,10.1109/icnn.1995.487805,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1514178949,Truck backer-upper control using neuro-fuzzy systems,10.1109/anziis.1994.396948,2002-12-17,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1515956386,Hierarchical versus adaptive fuzzy logic controllers: design and performance,10.1109/anziis.1994.396916,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1518486503,Tuning of scaling factors in fuzzy controllers using correlation functions,10.1109/fuzzy.1993.327405,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1537123812,Self-tuning neurofuzzy control for nonlinear systems with offset,10.1109/nafips.2001.944745,2002-11-13,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1542962082,Practical adaptation of the least-mean-square method for tuning of fuzzy logic controllers,10.1109/anziis.1994.396919,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1546637093,Design of stable fuzzy-logic-controlled feedback systems,10.1109/fuzzy.1993.327507,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1547195336,Aspects of fuzzy logic in controller design,10.1109/iacc.1995.465863,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1549057919,A new self tuning fuzzy controller design and experiments,10.1109/fuzzy.1993.327444,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1551406587,A design methodology for fuzzy controllers and comparison with an optimal PD controller for a nonlinear control system,10.1109/mwscas.1993.343116,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1555045807,Considerations for an international standard on fuzzy logic industrial control,10.1109/icit.1994.467204,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1556675458,A fuzzy-logic concept for highly fast and accurate position control of industrial robots,10.1109/robot.1995.525441,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1561836572,A self-tuning fuzzy controller design,10.1109/icnn.1995.487355,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1566535990,A satisficing fuzzy logic controller,10.1109/fuzzy.1996.551753,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1574451095,Disturbance reduction using fuzzy control,10.1109/mwscas.1993.343117,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1584306096,An adaptive ULR fuzzy controller through reinforcement learning,10.1109/fuzzy.1995.409851,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1592214146,A Gain Adaptive Fuzzy Logic Controller,10.1007/3-540-45631-7_9,2002-01-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1593450515,Design of heuristic fuzzy controller,10.1109/fuzzy.1996.552793,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1595222090,Completeness of fuzzy controller carrying a mapping f:R/sup 1/ to R/sup 1/,10.1109/fuzzy.1993.327484,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1603805063,On the absolute stability of the single-input fuzzy logic controller,10.1109/nafips.2001.943731,2002-11-13,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1626462934,A new class of fuzzy logic controllers: The CT-FLC,10.1109/fuzzy.1993.327456,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1632687536,Applying modular networks and fuzzy-logic controllers to nonlinear flexible structures,10.1109/nafips.1997.624018,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1644010332,An automatic design method of fuzzy controllers for linguistic requirements,10.1109/fuzzy.1996.552691,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1645754729,Automatic tuning of a fuzzy logic controller using neural network,10.1109/icit.1994.467187,2002-12-17,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1650503563,Toward an automated design station for fuzzy controller application development,10.1109/ifis.1993.324211,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1669996016,Merger of rule based and variable structure controller,10.1109/cca.1993.348316,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1720031763,Fuzzy rule based approach in the design of control systems,10.1109/isic.1993.397660,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1793697562,A fuzzy adaptive controller using reinforcement learning neural networks,10.1109/fuzzy.1993.327494,2002-12-30,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1804771508,Backpropagation neurofuzzy controller for nonlinear dynamic system,10.1109/fuzzy.1996.552345,2002-12-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1809119338,A design method for a class of fuzzy hierarchical controllers,10.1109/fuzzy.1993.327491,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1826962666,A design neurofuzzy controller for level process control,10.1109/ccece.2001.933573,2002-11-13,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1830245878,Experiments on using fuzzy clustering for fuzzy control system design,10.1109/fuzzy.1996.553536,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1831511213,Event-based fuzzy logic control system,10.1109/isic.1993.397627,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1833195328,Design and implementation of a reduced rule fuzzy logic PID controller,10.1109/nafips.2000.877475,2002-11-08,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1833825907,Design of a sliding mode control type fuzzy logic control,10.1109/isic.1997.626510,2002-11-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1842890876,Adaptive scaling factors algorithm for the fuzzy logic controller,10.1109/fuzzy.1997.622848,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1849581443,The optimized fuzzy logic in control systems,10.1109/icit.1994.467203,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1855687203,Linguistic rule synthesis of a fuzzy logic controller,10.1109/iecon.1994.397991,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1865789639,Methods for automated design of a singleton fuzzy logic controller,10.1109/cca.1998.728587,2002-11-27,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1886806891,Effect of cell map granularity on fuzzy control system analysis,10.1109/fuzzy.1996.551776,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1892324726,Model following servo control for fuzzy linguistical systems,10.1109/fuzzy.1996.552384,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1895101195,A new benchmark system for evaluation of intelligent controllers: an yo-yo system,10.1109/fuzzy.1995.409858,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1909466067,Fuzzy logic learning algorithm for identifying inverse dynamics of a system,10.1109/naecon.1996.517688,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1914566572,Some elements on sensitivity of fuzzy controllers,10.1109/fuzzy.1995.409968,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1916535968,Considerations about the tuning of fuzzy logic controllers,10.1109/isie.1995.497238,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1919612781,Fuzzy logic controllers design: a case study,10.1109/ines.1997.632422,2002-11-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1925163030,A optimal design of neural network control based on fuzzy logic,10.1109/wcica.2000.863375,2002-11-07,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1932016728,Tuning of multivariable fuzzy logic controller,10.1109/fuzzy.1993.327404,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1936532442,Combining mathematical model and heuristics into controllers: an adaptive fuzzy control approach,10.1109/cdc.1994.411592,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1946857954,Fuzzy-controller for flow and mixture regulation in an aircraft deicing vehicle,10.1109/fuzzy.1993.327488,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1948777652,Adaptive fuzzy control for flexible-link manipulators: A hybrid frequency-time domain scheme,10.1109/fuzzy.1993.327452,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1950224734,Experiments and comparative analyses in adaptive fuzzy control,10.1109/isic.1996.556173,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1952819740,Efficient representation of nonlinear functions by fuzzy controller design algorithms,10.1109/icecs.2000.911600,2002-11-11,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1953013004,Indirect adaptive control of a robot using fuzzy neural network,10.1109/tencon.2000.888752,2002-11-08,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W1955070356,Analysis and systematic design method of fuzzy controllers,10.1109/wcica.2000.862794,2002-11-07,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1956147719,The design methodology for the multivariable fuzzy controller and its learning rule,10.1109/icips.1997.672780,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1959170038,The design of an FLC using fuzzy evaluation in a phase plane,10.1109/fuzzy.1996.552782,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2007761894,Adaptive fuzzy control: theory versus implementation,10.1002/stc.5,2002-04-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2019803081,A linear output structure for fuzzy logic controllers,10.1016/s0165-0114(02)00110-0,2002-10-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2092280031,A study on design of fuzzy logic controller using adaptive scaling factor,10.1109/isie.2002.1026086,2002-01-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2097348102,Autonomous control hardware for real-time applications,10.1109/fuzzy.1994.343865,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2097461613,A design method of fuzzy controllers using simplified characteristic parameters,10.1109/sice.2001.977853,2002-11-13,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2097537669,Neural integrated fuzzy controller (NiF-T) and real-time implementation of a ball balancing beam (BBB),10.1109/robot.1996.506939,2002-12-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2099667807,Elastic fuzzy logic for self-learning control systems,10.1109/icnn.1995.488251,2002-11-19,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2099910895,Performance comparison of fuzzy and proportional controllers in the application of image compression,10.1109/icsmc.1996.569800,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2099949530,Adaptive multi-model controller using trust,10.1109/icsmc.1995.538442,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2100432448,Neuro-fuzzy control of a robot manipulator for a trajectory design,10.1109/roman.1997.646992,2002-11-22,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2100442623,A self-tuning fuzzy controller via fuzzy inference network,10.1109/fuzzy.1995.409985,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2100514385,Fuzzy controller hardware design and implementation,10.1109/icasic.1996.562818,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2103246560,Design of a neuro-fuzzy controller,10.1109/icsmc.1997.633083,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2104094815,Self-adaptive fuzzy controller based on an exact fast simulated annealing algorithm,10.1109/fuzz.2001.1007365,2002-11-14,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2104166530,Self organizing fuzzy linguistic control with application to arc welding,10.1109/iros.1990.262528,2002-12-04,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2106361548,Multiple fuzzy logic systems: a controller for the flexible pole-cart balancing problem,10.1109/robot.1996.506503,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2106523648,Fuzzy-logic controller synthesis based on sinusoidal-input describing functions and optimization,10.1109/cca.1997.627542,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2108887198,On description of dynamical behavior of fuzzy control systems and a linguistic design method of fuzzy controllers,10.1109/annes.1995.499463,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2109088541,A self-tuning fuzzy logic controller for temperature control of superheated steam,10.1109/fuzzy.1994.343927,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2110005337,Design of fuzzy controllers with local response neurons,10.1109/icsmc.1994.400149,2002-12-17,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2110261350,Hardware implementation of a fuzzy controller for nonlinear application,10.1109/iecon.1995.484176,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2110337864,Analysis and design of a proportional plus derivative fuzzy logic controller,10.1109/naecon.1996.517681,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2111584251,Design and stability analysis of adaptive-fuzzy controllers for a class of nonlinear systems,10.1109/cdc.1996.573519,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2111644905,Adaptive-fuzzy logic control of robot manipulators,10.1109/robot.1996.506555,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2112029791,Fuzzy control system design by fuzzy clustering and self-organization,10.1109/nafips.1996.534777,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2112743726,Fuzzy logic controllers: from development to deployment,10.1109/icnn.1993.298545,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2113628089,"Some issues of reasoning in fuzzy control: principle, practice and perspective",10.1109/tai.1994.346496,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2114493376,Fuzzy controller based on MacVicar-Whelan matrix,10.1109/iecon.1994.397989,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2116244922,A review of neural-fuzzy controllers for robotic manipulators,10.1109/ias.1997.628956,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2116259290,Correction of errors due to flexibility of dynamic systems,10.1109/robot.1996.506181,2002-12-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2117199989,Experimental comparative analysis of adaptive fuzzy logic controllers,10.1109/87.987070,2002-03-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2117510150,A hybrid design methodology for conventional fuzzy control,10.1109/fuzzy.1998.687518,2002-11-27,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2119061130,Fuzzy control with fuzzy inputs: the need for new rule semantics,10.1109/fuzzy.1994.343717,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2119890273,Introduction of information in fuzzy control systems,10.1109/mwscas.1993.343010,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2120193341,Analysis and performance evaluation of linear-like fuzzy PI and PID controllers,10.1109/fuzzy.1997.616399,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2121486593,Composite fuzzy-conventional controls,10.1109/icsmc.1993.390795,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2121770407,Fine tuning of fuzzy controllers using a two-stage algorithm,10.1109/fuzz.2001.1008941,2002-11-14,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2121811038,Application of a supervisory fuzzy controller for controlling nonlinear processes,10.1109/fuzzy.1996.551804,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2123713671,Input scaling factors in fuzzy control systems,10.1109/fuzzy.1994.343947,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2124486253,A fuzzy Venetian blind controller-hardware implementation,10.1109/fuzzy.1994.343905,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2125101769,Unconventional integration of the fundamental elements of soft computing and traditional methods in adaptive robot control,10.1109/robot.2000.845281,2002-11-07,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2126788444,Self-tuning fuzzy controller with variable universe of discourse,10.1109/icsmc.1995.538179,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2127925112,Goal-oriented control of VLSI design processes based on fuzzy sets,10.1109/ismvl.1990.122652,2002-12-04,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2127938635,A novel real time integrated environment for the design of practical fuzzy logic controllers,10.1109/kes.1998.725906,2002-11-27,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2128285606,Reducing the order of fuzzy logic controllers based on control surface rotation,10.1109/ccece.1997.608359,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2128831751,Introduction to fuzzy logic,10.1109/iecon.1995.483332,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2129528848,State feedback effects in fuzzy logic control: a fuzzy modeling approach,10.1109/icsmc.1990.142142,2002-12-04,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2132888028,Tuning of a multivariable PI-like fuzzy logic controller,10.1109/fuzzy.1994.343666,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2133217453,Real time control of a direct drive motor by a learning neuro-fuzzy controller,10.1109/icsmc.1997.638250,2002-11-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2133615482,A neuro-fuzzy systems for control applications,10.1109/isnfs.1996.603829,2002-12-24,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2135165274,Computer-aided analysis and design of fuzzy controller,10.1109/apwam.1993.316219,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2136157766,Application of fuzzy neural network control to automatic train operation and tuning of its control rules,10.1109/fuzzy.1995.409917,2002-11-19,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2136780223,When and when not to use fuzzy logic in industrial control,10.1109/ias.1993.299142,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2137274236,The effect of fuzzy logic theory on a fuzzy sliding mode controller's performance,10.1109/ijcf.1994.375136,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2138896787,Computer aided tuning tool for fuzzy controllers,10.1109/fuzzy.1993.327447,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2139016627,Adaptive aggregation of modular fuzzy control,10.1109/icsmc.1997.638157,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2139610263,Self-tuning fuzzy logic controller for reactive navigation,10.1109/ivs.1996.566358,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2139660435,A switching type of fuzzy controller,10.1109/fuzzy.1994.343680,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2140009573,Fuzzy control engineering: reality and challenges,10.1109/fuzzy.1995.409724,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2141768391,An automatic design method of fuzzy controllers based on linguistic specifications and fuzzy model of controlled object,10.1109/amc.1996.509395,2002-12-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2142905395,Embedding fuzzy knowledge into neural networks for control applications,10.1109/ivs.1995.528260,2002-11-19,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2143786052,Towards a paradigm for fuzzy logic control,10.1109/ijcf.1994.375143,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2145135215,The use of neuro-fuzzy networks in the control of nonlinear systems,10.1109/iecon.1994.397994,2002-12-17,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2147171344,Twenty years of fuzzy control: experiences gained and lessons learnt,10.1109/fuzzy.1993.327439,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2147187224,Symbolic analysis and synthesis of linguistic parametrizations in fuzzy controllers,10.1109/fuzzy.1994.343724,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2150195416,Evolution of fuzzy controller design,10.1109/fuzzy.1997.616418,2002-11-22,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2150956680,Real time direct adaptive rule for fuzzy controller,10.1109/fuzzy.1996.552284,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2151412648,A multi-region fuzzy logic controller for controlling processes with nonlinear gains,10.1109/isic.1993.397672,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2152615962,An architecture for the supervision of fuzzy controllers,10.1109/iros.1990.262514,2002-12-04,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2153861927,A hybrid control architecture with a fuzzy supervisory controller and slave controller modules,10.1109/amc.1996.509393,2002-12-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2155028506,Neuromorphic fuzzy variable structure controller,10.1109/iecon.1990.149311,2002-12-04,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2155388409,Neuro-fuzzy techniques under MATLAB/SIMULINK applied to a real plant,10.1109/fuzzy.1998.687549,2002-11-27,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2157253527,Automated multi-mode fuzzy logic controller design,10.1109/isic.2001.971539,2002-11-13,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2157422692,Fuzzy logic control of non-minimum phase system,10.1109/fuzzy.1994.343686,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2159755700,A two-stage approach to self-learning direct fuzzy controllers,10.1016/s0888-613x(01)00068-8,2002-03-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2163529498,Fuzzy modeling of human control strategy for over head crane,10.1109/fuzz.2001.1008840,2002-11-14,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2164031919,The dimensions effect of FAM rule table in fuzzy PID logic control systems,10.1109/fuzzy.1993.327508,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2164245129,Fuzzy logic controller design based on variable structure control,10.1109/iros.1993.583265,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2164793737,A high precision fuzzy-neural controller based on data remodification,10.1109/nafips.1996.534732,2002-12-23,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2165812473,Autotuner for fuzzy controller-relay based approach,10.1109/fuzzy.1995.409951,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2165954139,State observers fuzzy controller for real-time process,10.1109/icsmc.1996.561333,2002-12-24,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2167521208,Passive two-rule-based fuzzy logic controllers: analysis and application to stabilization,10.1109/fuzzy.1994.343862,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2170248510,Design of stable recurrent fuzzy-logic-controllers,10.1109/fuzzy.1994.343857,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2170756123,Fuzzy controller design for parametric controllers,10.1109/isic.1997.626415,2002-11-23,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2171620193,Simulated annealing for fuzzy controller optimization: principles and applications,10.1109/icsmc.1995.538505,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2172109044,An investigation of the effects of fuzzy resolution on control inference using explicit relationships,10.1109/icsmc.1995.537868,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2534800684,Fuzzy and neural networks controller,10.1109/iecon.1991.239131,2002-12-09,2002,Tlate,2002,1999.0,2002.0,0.0,254.0,632.0
+W2535149622,Fuzzy logic controller design for a laser scanner system,10.1109/amc.1998.743633,2002-11-27,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2535613892,The cell-to-cell mapping design approach improves the behaviors of fuzzy controllers,10.1109/iecon.1991.239099,2002-12-09,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W2541127915,Design of a fuzzy learning controller and its application to robot manipulators,10.1109/tencon.1993.320489,2002-12-30,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W94502591,AUTO-TUNING OF FUZZY PID CONTROLLERS,10.3182/20020721-6-es-1901.00681,2002-01-01,2002,Tlate,2002,1998.0,2002.0,0.0,235.0,632.0
+W1999765292,A fuzzy-neural network for adaptive control of nonlinear dynamic systems,10.1109/fuzzy.1999.793282,1999-01-01,1999,TODlate,1999,1999.0,2003.0,4.0,254.0,632.0
+W2066312550,Rule Base Refactoring Design for Fuzzy Logic Controllers,10.1080/10798587.2000.10642820,2001-01-01,2001,TODlate,2001,1998.0,2003.0,2.0,235.0,632.0
+W1919883366,Lexicographic tuning of a fuzzy controller using Box's 'complex' algorithm,10.1109/fuzzy.1993.327448,2002-12-30,2002,TODlate,2002,1998.0,2003.0,1.0,235.0,632.0
+W2112085988,Control of metal-cutting process using neural fuzzy controller,10.1109/fuzzy.1993.327497,2002-12-30,2002,TODlate,2002,1999.0,2003.0,1.0,254.0,632.0
+W2129463041,Constructive experiments with a new fuzzy adaptive controller,10.1109/ijcf.1994.375085,2002-12-17,2002,TODlate,2002,1998.0,2003.0,1.0,235.0,632.0
+W2156394011,On developing an adaptive neural-fuzzy control system,10.1109/iros.1993.583263,2002-12-30,2002,TODlate,2002,1999.0,2003.0,1.0,254.0,632.0
+W2163221052,The formulation of a simple fuzzy model tuning predictive controller for MIMO systems,10.1109/fuzzy.1994.343664,2002-12-17,2002,TODlate,2002,1998.0,2003.0,1.0,235.0,632.0
+W2168537742,A hierarchical fuzzy-neural-PD controller for robot manipulators,10.1109/fuzzy.1994.343653,2002-12-17,2002,TODlate,2002,1999.0,2003.0,1.0,254.0,632.0
+W1486811916,Self-learning fuzzy controller,10.1109/iecon.1992.254431,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1493796724,Systematic design of fuzzy controllers using inductive reasoning,10.1109/isic.1992.225091,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1518022329,A practical guide to tune of proportional and integral (PI) like fuzzy controllers,10.1109/fuzzy.1992.258734,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1529727645,Performance evaluation of a self-tuning fuzzy controller,10.1109/fuzzy.1992.258646,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1549746598,Transient response analysis of a fuzzy logic controller,10.1109/fuzzy.1992.258665,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1618487892,Fuzzy logic controller with dynamic rule set,10.1109/isic.1992.225094,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1634624060,Adaptive fuzzy logic controller based on weight adjustment and parameter estimation,10.1109/icsmc.1992.271560,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1657168373,Model reference fuzzy control,10.1109/cdc.1989.70218,2003-01-07,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1795162433,Neuro-fuzzy controller and convention controller: a comparison,10.1109/wac.2002.1049546,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,254.0,632.0
+W1822851171,Adaptive fuzzy logic controller based on parameter estimation,10.1109/mwscas.1992.271200,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1836071417,Design of cognitive feedback controller,10.1109/cdc.1988.194285,2003-01-06,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1870971994,Hierarchical fuzzy control schemes for nonlinear systems,10.1109/icmlc.2002.1167492,2003-06-26,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1896805219,"A comparison between fuzzy, PI and B-spline control",10.1109/isic.1992.225118,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1909583238,A self-learning fuzzy controller,10.1109/fuzzy.1992.258616,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1987332956,Neurofuzzy network based self-tuning control with offset eliminating,10.1080/0020772031000115551,2003-02-01,2003,Tlate,2003,1999.0,2003.0,0.0,254.0,632.0
+W1989072564,A new approach to process control for a bottling plant,10.1016/s0924-0136(02)00214-5,2003-02-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2068702554,Fuzzy logic controller in a packaging plant,10.1002/pts.608,2003-01-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2102469434,A new adaptive fuzzy controller,10.1109/icit.2002.1189326,2003-10-15,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2102524241,Manipulating state variables in a fuzzy controller,10.1109/mwscas.1999.867326,2003-01-22,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2104889740,Control law partitioning via fuzzy logic control,10.1109/nafips.2002.1018125,2003-06-25,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2111668273,Design of an online rule-adaptive fuzzy control system,10.1109/fuzzy.1992.258600,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2111851940,Comparisons of MRAFCS with the Smith predictor method and a PID controller for a time delay plant,10.1109/iecon.1999.819391,2003-01-20,2003,Tlate,2003,1999.0,2003.0,0.0,254.0,632.0
+W2114154907,Principle and design of fuzzy controller based on fuzzy learning from examples,10.1109/icmlc.2002.1167445,2003-06-26,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2118556951,Structure identification of fuzzy controllers in real time,10.1109/fuzz.2002.1005023,2003-06-25,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2122870147,Fuzzy logic control and disturbance reduction,10.1109/mwscas.1992.271329,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2130095701,Fuzzy control is often better than manual control of the very experts whose knowledge it uses: an explanation,10.1109/tai.1992.246357,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2135891541,Fuzzy control with fuzzy inputs,10.1109/tfuzz.2003.814831,2003-08-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2136294523,The robust controller design using self learning fuzzy logic,10.1109/tencon.1992.271928,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2152726839,A neural-fuzzy logic approach for modeling and control of nonlinear systems,10.1109/isic.2002.1157774,2003-06-25,2003,Tlate,2003,1999.0,2003.0,0.0,254.0,632.0
+W2153495565,A fuzzy cerebellar model articulation controller,10.1109/fuzzy.1992.258722,2003-01-02,2003,Tlate,2003,1999.0,2003.0,0.0,254.0,632.0
+W2157147220,Godel's implication operators for fuzzy logic control,10.1109/cdc.1989.70217,2003-01-07,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2157646931,A new self-tuning method for fuzzy control,10.1109/melecon.2002.1014661,2003-06-25,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2158269037,Self-organizing fuzzy logic control for servo systems,10.1109/icsmc.1992.271608,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2159762304,Modeling and experiments in fuzzy control,10.1109/fuzzy.1992.258747,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2163499493,Fuzzy controller design without domain experts,10.1109/fuzzy.1992.258631,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2168698916,Design of a fuzzy logic controller for a target tracking system,10.1109/fuzzy.1992.258717,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2170242738,STFC-self-tuning fuzzy controller,10.1109/icsmc.1992.271509,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2171467679,Two-rule-based linguistic fuzzy controllers,10.1109/tfuzz.2002.806318,2003-02-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W24608834,Dynamics of Structural Systems with Devices Driven by Fuzzy Controllers,10.1007/978-94-017-0371-0_4,2003-01-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2535549361,Hierarchical fuzzy-logic control for a single-phase voltage-source UPS inverter,10.1109/iecon.2002.1187518,2003-10-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2539657649,The application of multi-criterion satisfactory optimization in fuzzy controller design,10.1109/iwads.2002.1194666,2003-11-04,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2544725823,Multi degree of freedom fuzzy controller,10.1109/isic.2003.1254649,2003-01-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2545461848,Simulation of the application fuzzy logic controller in 3 phase induction motor speed control by selecting membership function parameter,10.1109/tencon.2002.1182745,2003-10-08,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W2548475009,Control by adaptive table,10.1109/iecon.2002.1185528,2003-10-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W274275310,On Fault-Tolerant Fuzzy Controllers Based on Shifting Fuzzy Variables,10.3156/jsoft.15.98,2003-01-01,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W4256043030,Fuzzy model reference learning control,10.1109/cca.1992.269764,2003-01-02,2003,Tlate,2003,1998.0,2003.0,0.0,235.0,632.0
+W1964855109,Neural-network-based self-organized fuzzy logic control for arc welding,10.1016/s0952-1976(00)00057-9,2001-04-01,2001,TODlate,2001,1999.0,2004.0,3.0,254.0,632.0
+W1481454594,Emotional temporal difference learning based intelligent controller,10.1109/cca.2003.1223346,2004-03-02,2004,Tlate,2004,1999.0,2004.0,0.0,254.0,632.0
+W1519335295,Design of Neuro-fuzzy Controller Based on Dynamic Weights Updating,10.1007/978-3-540-30561-3_7,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,254.0,632.0
+W1554603707,Para-Fuzzy Logic Controller,10.1007/978-3-540-30133-2_123,2004-01-01,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W1607177785,Tuning of Fuzzy Controllers,10.1007/978-3-540-24694-7_81,2004-01-01,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W1950833487,Neural networks and fuzzy nonlinear controllers applied to an induction machine,10.1109/isccsp.2004.1296333,2004-01-01,2004,Tlate,2004,1999.0,2004.0,0.0,254.0,632.0
+W1992918127,Online Global Learning in Direct Fuzzy Controllers,10.1109/tfuzz.2004.825081,2004-04-01,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W2044332194,Genetic design of logic-based fuzzy controller,10.1049/el:20040212,2004-01-01,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W2045157695,A systematic approach for designing multistage fuzzy control systems,10.1016/s0165-0114(03)00203-3,2004-04-01,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W2129778834,A more effective fuzzy controher,10.1109/icnsc.2004.1297151,2004-06-10,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W2132229073,Fuzzy operations' parameters versus membership functions' parameters influence on fuzzy control systems properties,10.1109/is.2004.1344670,2004-10-26,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W2135093183,On Comparison of Hybrid Fuzzy PI Plus Conventional D Controller Versus Fuzzy PI&amp;gt;tex&amp;lt;$+$&amp;gt;/tex&amp;lt;D Controller,10.1109/tie.2003.821893,2004-02-01,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W2144885705,A new PI+D type hierarchical fuzzy logic controller,10.1109/cca.2003.1223499,2004-03-02,2004,Tlate,2004,1998.0,2004.0,0.0,235.0,632.0
+W1516143778,Fuzzy logic in voltage control,10.1109/korus.2004.1555362,2005-12-22,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1517479771,On Logic-based Intelligent Systems,10.1109/icca.2005.1528094,2005-11-15,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1536445094,VLSI Implementation of a Self-tuning Fuzzy Controller Based on Variable Universe of Discourse,10.1007/11539506_129,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1573402138,Design of Fuzzy Controller and Parameter Optimizer for Non-linear System Based on Operator’s Knowledge,10.1007/11539506_102,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1577071826,Auto-tuned fuzzy logic control,10.1109/acc.1994.735002,2005-08-25,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1577839063,An adaptive fuzzy neural based controller and its application to smart structures,10.1109/acc.1994.751805,2005-08-24,2005,Tlate,2005,1999.0,2005.0,0.0,254.0,632.0
+W1895518536,How to tune fuzzy controllers,10.1109/fuzzy.2004.1375353,2005-02-22,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1929645461,Dynamically focused fuzzy learning control,10.1109/acc.1995.533840,2005-08-24,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1942112869,A new linguistic design method of fuzzy controller using a description of dynamical behavior of fuzzy control systems,10.1109/acc.1995.531378,2005-08-24,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W1953594610,Learning Fuzzy Control of Nonlinear Processes,10.15388/informatica.2005.116,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2034497827,Self-organization of fuzzy logic controller using fuzzy auto-regressive moving average (FARMA) model,10.1109/acc.1994.751720,2005-08-24,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2062017643,A recursive rule base adjustment algorithm for a fuzzy logic controller,10.1016/j.fss.2005.05.043,2005-12-01,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2116190479,Robust fuzzy control for a plant with fuzzy linear model,10.1109/tfuzz.2004.839653,2005-02-01,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2125739418,Integrated structure design for CMAC-based fuzzy logic controller,10.1109/ijcnn.2004.1380044,2005-04-05,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2143013855,An Intelligent Fuzzy Logic Controller For One-dimension Motion Control,10.1109/nnat.1993.586064,2005-08-24,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2147732356,Fine control of monotonic systems using a global self-learning adaptive fuzzy controller,10.1109/fuzzy.2004.1375355,2005-02-22,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2167716694,The study on a new-type self-adaptive fuzzy logic control system in EDM process,10.1109/icmlc.2005.1527039,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2168321804,An adaptive fuzzy logic controller with self-tuning scaling factors based on neural networks,10.1109/isads.2005.1452096,2005-07-27,2005,Tlate,2005,1998.0,2005.0,0.0,235.0,632.0
+W2130111336,An analytical approach to the derivation of fuzzy PI scaling factors,10.1109/peds.1997.618717,2002-11-22,2002,TOAlate,2002,2004.0,2006.0,4.0,478.0,632.0
+W1522291096,Fuzzy-based self-organizing control for building systems,10.1109/acc.1994.735133,2005-08-24,2005,TODlate,2005,2004.0,2006.0,1.0,478.0,632.0
+W1544819307,Tuning and analysis of a fuzzy logic controller based on gain and phase margins,10.1109/acc.1995.532200,2005-08-24,2005,TODlate,2005,2004.0,2006.0,1.0,478.0,632.0
+W111766798,A MARITIME CONTROL EXAMPLE OF FUZZY LOGIC FOR EDUCATIONAL PURPOSES,10.3182/20060621-3-es-2905.00014,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W1499922202,Design and Tuning of Fuzzy Control Surfaces with Bezier Functions,10.1109/icsmc.2005.1571474,2006-01-18,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W1577276937,Mathematical Aspects of Fuzzy Control,10.1007/10983652_11,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W1602072221,"Software Implementation of Fuzzy Controller with Conditionally Firing Rules, and Experimental Comparisons",10.1007/11676935_25,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W1843609587,Adaptive hybrid neural fuzzy controller using augmented error method,10.1109/ieeegcc.2006.5686250,2006-03-01,2006,Tlate,2006,1999.0,2006.0,0.0,254.0,632.0
+W2050469392,Modified Distance Based Operators in Fuzzy Approximate Reasoning,10.1109/icmech.2006.252542,2006-07-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2051266323,System Behavior Investigation Depending on FLC Parameter Choice,10.1109/ines.2006.1689337,2006-09-22,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2070894846,Design of A Two-Stage Adaptive Fuzzy Controller,10.1109/icsmc.2006.385092,2006-10-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2078176508,Automated Microwave Filter Tuning by Extracting Human Experience in Terms of Linguistic Rules using Fuzzy Controllers,10.1109/mwsym.2006.249541,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2079395759,Neuro-Fuzzy Implementation of a Self-Tuning Fuzzy Controller,10.1109/icsmc.2006.385111,2006-10-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2115244042,Matrix Expression of Logic and Fuzzy Control,10.1109/cdc.2005.1582666,2006-10-04,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2118037610,Modeling and Simulation of a Fuzzy Supervisory Controller for an Industrial Boiler,10.1177/0037549707076910,2006-12-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2125543445,Fuzzy Controller Design Utilizing Experts' Knowledge,10.1109/fuzzy.2006.1681982,2006-01-01,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2166257156,Is fuzzy logic a practical choice in resourceconstrained embedded control systems implemented using general-purpose microcontrollers?,10.1109/amc.2006.1631744,2006-06-08,2006,Tlate,2006,2004.0,2006.0,0.0,478.0,632.0
+W2033816215,A fuzzy PLC with gain-scheduling control resolution for a thermal process – a case study,10.1016/s0967-0661(99)00007-6,1999-04-01,1999,TOAlate,1999,2004.0,2007.0,8.0,478.0,632.0
+W2313724093,"Direct comparison of neural network, fuzzy logic and model predictive variable structure vortex flow controllers",10.2514/6.1999-4279,1999-08-09,1999,TOAlate,1999,2004.0,2007.0,8.0,478.0,632.0
+W2618843715,Nonlinear Position Control by Using Multiple Positiondependent Self-Organizing Fuzzy Logic Controllers,10.1016/s1474-6670(17)37910-7,2000-09-01,2000,TOAlate,2000,2004.0,2007.0,7.0,478.0,632.0
+W2619217682,Fuzzy Logic Control Versus Conventional PID Control for Controlling Indoor Temperature of a Building Space,10.1016/s1474-6670(17)36900-8,2000-09-01,2000,TOAlate,2000,2004.0,2007.0,7.0,478.0,632.0
+W1977629388,Backing up a simulated truck via grey relational analysis,10.1080/02533839.2001.9670670,2001-09-01,2001,TOAlate,2001,2004.0,2007.0,6.0,478.0,632.0
+W2022274497,The design of intelligent control of a kitchen refrigerator,10.1016/s0378-4754(01)00281-6,2001-06-01,2001,TOAlate,2001,2004.0,2007.0,6.0,478.0,632.0
+W2160212754,Target tracking using a hierarchical grey-fuzzy motion decision-making method,10.1109/3468.925657,2001-05-01,2001,TOAlate,2001,2004.0,2007.0,6.0,478.0,632.0
+W1495104238,A design methodology for an intelligent controller using fuzzy logic and artificial neural networks,10.1109/iecon.1993.339043,2002-12-30,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1516389272,Neural net control vs. anticipatory fuzzy control for a flexible beam: a comparison,10.1109/icnn.1994.374586,2002-12-17,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1538470172,Flexible intelligence machine control and its application to jacket tank temperature control,10.1109/icsmc.1998.728075,2002-11-27,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1556751786,Design and development of fuzzy systems at Siemens R&D,10.1109/fuzzy.1993.327592,2002-12-30,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1822465423,A practical computer-aided tuning technique for fuzzy control,10.1109/fuzzy.1993.327403,2002-12-30,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1898136900,Effects of different slopes of membership functions on the fuzzy control of DC-DC converters,10.1109/ipemc.2000.882996,2002-11-08,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1926149074,An integrated hybrid approach to the design of high-performance intelligent controllers,10.1109/iacet.1995.527600,2002-11-19,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1968610827,Fuzzy controlled central heating system,10.1002/er.819,2002-01-01,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2018945760,Applying fuzzy logic in a complex temperature control system,10.1117/12.455859,2002-12-01,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2031192504,μ-Law Tuning of a Fuzzy Lookup Table,10.1080/10798587.2002.10644193,2002-01-01,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2112210191,Fuzzy logic control of wind tunnel temperature processes,10.1109/fuzzy.1994.343842,2002-12-17,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2117818633,Intelligent robot hand control system using a tailorable parallel computer concept,10.1109/iros.1994.407388,2002-12-17,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2139502753,Combination of fuzzy logic and neural networks for the intelligent control of micro robotic systems,10.1109/iros.1993.583864,2002-12-30,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2148183471,Fuzzy neural controller for robot manipulator force control,10.1109/fuzzy.1995.409785,2002-11-19,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2156623912,Inverse learning for fuzzy controller design,10.1109/cca.1995.555726,2002-11-19,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W2179355183,Computational intelligence in control-a comparison of several neuro-fuzzy systems,10.1109/isie.2000.930481,2002-11-11,2002,TOAlate,2002,2004.0,2007.0,5.0,478.0,632.0
+W1849729851,A fuzzy controller that learn from past performance,10.1109/icit.2002.1189981,2003-06-26,2003,TOAlate,2003,2004.0,2007.0,4.0,478.0,632.0
+W2120818154,Efficient computer implementation of a rule-based three-term controller,10.1109/cdc.1988.194733,2003-01-06,2003,TOAlate,2003,2004.0,2007.0,4.0,478.0,632.0
+W1549141793,Hybrid self-learning fuzzy PD+I control of unknown linear and nonlinear systems,10.1109/enc.2004.1342611,2004-11-08,2004,TODlate,2004,2004.0,2007.0,3.0,478.0,632.0
+W1488154562,Development of feedback error learning strategies for training neurofuzzy controllers on-line,10.1109/fuzz.2001.1009134,2005-08-25,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W1498128018,Polynomial operator-based digital controller structures of high stability performance and computation efficiency,10.1109/icarcv.2004.1469299,2005-07-27,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W1499780876,An application of fuzzy neural networks to design of adaptive fuzzy controllers,10.1109/ijcnn.1993.716994,2005-08-24,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W2004794974,IMPROVED MOGA-TUNING AND VISUALIZATION FOR A HYBRID CONTROL SYSTEM,10.3182/20050703-6-cz-1902.00870,2005-01-01,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W2110661486,Neuro-fuzzy controller for helicopter motion control,10.1109/fuzz.2001.1009024,2005-08-25,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W2168112677,Adaptive fuzzy neural controller design,10.1109/acc.1995.532737,2005-08-24,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W89255680,BOILER PERFORMANCE OPTIMIZATION USING FUZZY LOGIC CONTROLLER,10.3182/20050703-6-cz-1902.01780,2005-01-01,2005,TODlate,2005,2004.0,2007.0,2.0,478.0,632.0
+W1571767574,An overview of fuzzy logic in power and control systems,10.1109/mwscas.2003.1562474,2006-01-05,2006,TODlate,2006,2004.0,2007.0,1.0,478.0,632.0
+W172130353,Creative Design of Fuzzy Logic Controller,10.1007/1-4020-8151-0_8,2006-03-07,2006,TODlate,2006,2004.0,2007.0,1.0,478.0,632.0
+W1965136196,EMBEDDED FUZZY CONTROLLER FOR ADAPTIVE HEATING SYSTEM CONTROL,10.3182/20061002-4-bg-4905.00013,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,478.0,632.0
+W2019464359,A Novel Neuro-Fuzzy Controller Based On Both Trigonometric Series and Fuzzy Clusters,10.1109/icit.2006.372231,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,478.0,632.0
+W2101643161,The Research of Multi-variables Hierarchical Fuzzy Decouple Control Strategy Based on Human Knowledge,10.1109/wcica.2006.1713096,2006-01-01,2006,TODlate,2006,2004.0,2007.0,1.0,478.0,632.0
+W2546073464,A Robust Scheme for Tuning of Fuzzy PI Type Controller,10.1109/is.2006.348435,2006-09-01,2006,TODlate,2006,2004.0,2007.0,1.0,478.0,632.0
+W1550780522,Rule-Based Fuzzy Logic Controller with Adaptable Reference,10.5281/zenodo.1055717,2007-11-25,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W1993007275,A High-precision Fuzzy Control Algorithm with Self-regulating Factor for Thermo Therapy of Tumor,10.1109/icca.2007.4376596,2007-05-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W2082225751,A New Control Method Based on Flexible Logic,10.1109/fskd.2007.72,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W2099362648,System of data acquisition applied to a level control using fuzzy logic,10.1109/conielecomp.2007.37,2007-02-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W2125356593,A Fuzzy Neural Network Control System Based on Embedded System,10.1109/icma.2007.4303929,2007-08-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W2135832426,Neurofuzzy modeling of manual control system with a human operator,10.1109/iccas.2007.4407002,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W2150586159,Fault Recovery Using Evolvable Fuzzy Systems,10.1109/weah.2007.361708,2007-01-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W2171552501,BOXES-based Cooperative Fuzzy Control for Cartpole System,10.5391/ijfis.2007.7.1.022,2007-03-01,2007,Tlate,2007,2004.0,2007.0,0.0,478.0,632.0
+W1946206874,Dynamic fuzzy logic functor,10.22201/icat.16656423.2008.6.02.510,2008-08-01,2008,Tlate,2008,2004.0,2008.0,0.0,478.0,632.0
+W1984609839,FUZZY HYSTERESIS COORDINATOR FOR NEURO-FUZZY POSITION CONTROLLED MANIPULATORS,10.3182/20080706-5-kr-1001.01550,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,634.0,632.0
+W1996570959,Study on the structure and algorithm of a feedback fuzzy controller,10.1109/iccis.2008.4670825,2008-09-01,2008,Tlate,2008,2004.0,2008.0,0.0,478.0,632.0
+W2010700041,Design and Tuning of Fuzzy Control Surfaces with Bezier Functions,10.1080/10798587.2008.10642979,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,478.0,632.0
+W2040396499,ADAPTIVE FUZZY NEURAL NETWORK FOR INVERSE MODELING OF ROBOT MANIPULATORS,10.3182/20080706-5-kr-1001.00893,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,634.0,632.0
+W2070574250,Whether the Spreaded Good Opinion About Fuzzy Controllers is Justified,10.3182/20080706-5-kr-1001.01750,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,478.0,632.0
+W2117185057,A Cognitive Map-Fuzzy Logic Controller model: Experiments on control objectives sensibility,10.1109/nafips.2008.4531340,2008-05-01,2008,Tlate,2008,2004.0,2008.0,0.0,478.0,632.0
+W2135576332,Fuzzy logic in gain scheduling of multivariable control,10.1109/iciea.2008.4582721,2008-06-01,2008,Tlate,2008,2004.0,2008.0,0.0,478.0,632.0
+W1979201660,Design of self-tuning fuzzy logic controller for the control of an unknown industrial process,10.1049/iet-cta.2007.0334,2009-04-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W1985502404,Adaptive neuro-fuzzy inference system-based controllers for smart material actuator modelling,10.1243/09544100jaero522,2009-06-01,2009,Tlate,2009,2008.0,2009.0,0.0,634.0,632.0
+W1989951812,Boiler water-level fuzzy control system design and parameters optimization based on rough set theory,10.1109/supergen.2009.5347951,2009-04-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W2052040518,A rule base modification scheme in fuzzy controllers for time-delay systems,10.1016/j.eswa.2008.10.072,2009-05-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W2067478757,Exploiting Multi-sensors for a Fuzzy Controller in the Photo Bioreactor,10.1109/icmtma.2009.354,2009-04-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W2093861225,On-Line Inference for Fuzzy Controllers in Continuous Domains,10.1007/978-3-642-03664-4_118,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W2102417047,Decision-Making of the Feedforward Control Agents,10.1109/icicta.2009.715,2009-01-01,2009,Tlate,2009,2008.0,2009.0,0.0,634.0,632.0
+W2107195315,Methodology to simplify the tuning process of self-organizing fuzzy logic controllers,10.1109/ines.2009.4924738,2009-04-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W2121917564,Optimal tuning of PI-like fuzzy controller using variable membership function' s slope,10.1109/isam.2009.5376964,2009-11-01,2009,Tlate,2009,2004.0,2009.0,0.0,478.0,632.0
+W4873837,NEURO-FUZZY CONTROL OF NONLINEAR SYSTEMS - Application in a Ball and Beam System,10.5220/0002202502010206,2009-01-01,2009,Tlate,2009,2008.0,2009.0,0.0,634.0,632.0
+W1626888157,A fuzzy control for optimizing the design of passive electrical circuits,10.1109/lascas.2010.7410126,2010-02-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W1933519149,Analysis of the effect of linguistic variables of consequence membership function,10.1109/iccas.2010.5670116,2010-10-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2002447570,Reduced rule base self-tuning fuzzy PI controller for TCSC,10.1016/j.ijepes.2010.02.004,2010-11-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2014387502,Fuzzy logic controller implementation on a FPGA using VHDL,10.1109/nafips.2010.5548192,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2019688469,Whether the opinion about superiority of fuzzy controllers is justified,10.2478/v10175-010-0006-6,2010-03-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2036653253,Modeling and Simulation of Fuzzy Inference System,10.1109/icste.2010.5608970,2010-10-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2049816660,Fuzzy logic control of ball and beam system,10.1109/icetc.2010.5529494,2010-06-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2072831565,Design and Implementation of a Visual Fuzzy Control in FPGA for the Ball and Plate System,10.1109/reconfig.2010.69,2010-12-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2100301887,Visual evaluation and fuzzy voice commands for controlling a robot manipulator,10.1504/ijmms.2010.033186,2010-01-01,2010,Tlate,2010,2008.0,2010.0,0.0,634.0,632.0
+W2105969475,Online self-organizing adaptive fuzzy controller: Application to a nonlinear servo system,10.1109/fuzzy.2010.5584027,2010-07-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2542957320,Analytical structures of Gain-Scheduled fuzzy PI controllers,10.1109/iecr.2010.5720138,2010-12-01,2010,Tlate,2010,2004.0,2010.0,0.0,478.0,632.0
+W2584334088,Flexible Intelligence Machine Control and its Application to Jacket Tank Temperature Control,10.20965/jrm.2000.p0650,2000-12-20,2000,TOAlate,2000,2008.0,2011.0,11.0,632.0,632.0
+W2136137381,Adaptive environmental control for optimal energy consumption in hospitals,10.1109/cbms.1995.465434,2002-11-19,2002,TOAlate,2002,2008.0,2011.0,9.0,632.0,632.0
+W1793826633,Fuzzy logic-based digital filtering for temperature measurement via K-type thermocouple,10.1109/cimsa.2003.1227194,2004-03-22,2004,TOAlate,2004,2008.0,2011.0,7.0,632.0,632.0
+W2136973986,Microprocessor based temperature monitoring and control system using fuzzy logic controller,10.1109/icece.2008.4769335,2008-01-01,2008,TODlate,2008,2008.0,2011.0,3.0,632.0,632.0
+W92327506,Tuning of Fuzzy Controllers,10.1007/978-3-642-03664-4_73,2009-01-01,2009,TODlate,2009,2008.0,2011.0,2.0,632.0,632.0
+W1979814292,Hybrid Neural-Fuzzy Controller for Motorized Robot Arm,10.4028/www.scientific.net/amr.403-408.5068,2011-11-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W1988082265,Study of the effect in the output membership function when tuning a Fuzzy Logic Controller,10.1109/iccsce.2011.6190485,2011-11-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W2058312182,Realization of adaptive fuzzy neural networks intelligence coordination control system on DCS,10.1109/icmic.2011.5973740,2011-06-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W2091646527,A simulation study of a helicopter in hover subjected to air blasts,10.1109/icsmc.2011.6084035,2011-10-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W2094998732,Design and implementation of robust multivariable PI-like fuzzy logic controller for aerodynamic plant,10.1504/ijaip.2011.043430,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W2132482896,A Study on Double-Stage Fuzzy Control of Drum Level in Waste Heat Boiler,10.4028/www.scientific.net/amr.383-390.4329,2011-11-22,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W2260350154,Development of a Self-Tuning Fuzzy Controller through Relay Feedback Approach,10.1007/978-3-642-25734-6_67,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W2548392355,Self-organizes fuzzy neural network and its application to build modeling of the ratio of fuel to water control system in the ultra supercritical unit,10.1109/tmee.2011.6199376,2011-12-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W44031117,Step by Step Modeling and Tuning for Fuzzy Logic Controller,10.1007/978-3-642-25899-2_12,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W44624382,Novel Lazy Learning Variable Universe Fuzzy Controller for Temperature System,10.1007/978-3-642-22694-6_51,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W46980347,Design and Implementation of Fuzzy Controllers for Optimal Signals Sampling,10.1115/1.859902.paper108,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,632.0,632.0
+W1509190785,Enhancing Fuzzy Controllers Using Generalized Orthogonality Principle,10.5772/51608,2012-09-27,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W1592625581,Hierarchical Fuzzy Control,10.5772/48627,2012-09-27,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W1983282426,A multistage fuzzy controller: Toolbox for industrial applications,10.1109/icit.2012.6210094,2012-03-01,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W1990589784,Analysis of Adaptive Neuro-Fuzzy Inference System in Different Environmental Conditions,10.1016/j.aasri.2012.09.019,2012-01-01,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W2015824605,A PD-type self-tuning FLC for second-order systems with dead-time,10.1109/icaccct.2012.6320812,2012-08-01,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W2140717544,A novel policy to reduce the electrical cost of a real time control process using an on-line Adaptive Fuzzy Logic Controller,10.1109/icmcs.2012.6320117,2012-05-01,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W2144436453,A self-tuning fuzzy PID controller with real-time implementation on a position control system,10.1109/eait.2012.6407855,2012-11-01,2012,Tlate,2012,2008.0,2012.0,0.0,632.0,632.0
+W1979213455,Neuro-fuzzy inverse model control structure of robotic manipulators utilized for physiotherapy applications,10.1016/j.asej.2013.02.010,2013-12-01,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W1989048398,Brain-inspired modular controller with fuzzy module selection,10.1109/icciautom.2013.6912862,2013-12-01,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W2047202798,New Online Self-Evolving Neuro Fuzzy controller based on the TaSe-NF model,10.1016/j.ins.2012.02.041,2013-01-01,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W2109897960,Automatic expert system for fuzzy control of robot trajectory in joint space,10.1109/icma.2013.6618061,2013-08-01,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W2147445097,Fuzzy Logic-Based Techniques for Modeling the Correlation between the Weld Bead Dimension and the Process Parameters in MIG Welding,10.1155/2013/230463,2013-09-30,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W2174014915,Neuro-Fuzzy Control,10.1007/978-3-319-02135-5_7,2013-11-29,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W2551956378,Fuzzy PI-controller with self tuning scaling factors,10.1109/icet.2013.6743511,2013-12-01,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W4233834666,Fuzzy Control,10.1007/978-3-319-02135-5_5,2013-11-29,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W4251458742,Fuzzy Control,10.1007/978-1-4471-5013-8_19,2013-01-01,2013,Tlate,2013,2008.0,2013.0,0.0,632.0,632.0
+W2031675513,Tuning and implementation of fuzzy logic controller using simulated annealing in a nonlinear real-time system,10.1109/iccpct.2014.7054808,2014-03-01,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W2033410929,Research and Design of Fuzzy Control Jigger Control System,10.1109/ihmsc.2014.94,2014-08-01,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W2101340893,Washing Machine Using Fuzzy Logic,10.11648/j.acis.20140203.11,2014-01-01,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W2115202543,Reduced Base Fuzzy Logic Controller for Robot Actuators,10.4028/www.scientific.net/amm.555.249,2014-06-01,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W2166729534,Improved shape control performance of a Sendzimir mill using wavelet radial basis function network and fuzzy logic actuator,10.1177/0954406214534405,2014-05-07,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W2323042273,Fuzzy logic controller design and implementation for industrial applications,10.1109/icepe.2014.6969873,2014-10-01,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W2964313972,Temperature Control using Fuzzy Logic,10.5121/ijics.2014.4101,2014-01-31,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W304373719,Intelligent Tuning of Fuzzy Controllers by Learning and Optimization,10.2991/978-94-6239-082-9_7,2014-01-01,2014,Tlate,2014,2008.0,2014.0,0.0,632.0,632.0
+W1500636302,A Novel Online Self-Structuring Fuzzy Control Algorithm and Its Application,10.1155/2015/386073,2015-01-01,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W1520463716,Design of fuzzy controller based on data mining,10.1109/chicc.2015.7260195,2015-07-01,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W1801734875,Effect of Output Error on Fuzzy Interface for VDRC of Second Order Systems,10.5120/ijca2015906161,2015-09-17,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W1896825352,Fuzzy Based Temperature Controller Using Membership Functions in Fuzzy Toolbox Using Matlab,10.1109/icacce.2015.90,2015-05-01,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W2399953974,Hybrid Controller with the Combination of FLC and Neural Network-Based IMC for Nonlinear Processes,10.1007/978-3-319-26555-1_24,2015-01-01,2015,Tlate,2015,2002.0,2015.0,0.0,342.0,632.0
+W2408975589,Real-Time Fuzzy Logic Controllers,10.1007/978-3-319-26656-5_3,2015-12-20,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W2517922346,"A Graphical User Interface, Fuzzy Based Intelligent Rice Cooker",10.1109/cicn.2015.234,2015-12-01,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W2549037618,From adaptive to evolving fuzzy control policy: Critical processing steps and configuration,10.1109/icocs.2015.7483220,2015-11-01,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W781434083,"Hardware Implementation of Fuzzy Logic Controller -Designability, Stability and Robustness-",10.1007/978-3-319-14636-2_13,2015-01-01,2015,Tlate,2015,2008.0,2015.0,0.0,632.0,632.0
+W2553941272,Intuitionistic Neo-Fuzzy predictive control,10.1109/is.2016.7737494,2016-09-01,2016,Tlate,2016,2002.0,2016.0,0.0,342.0,632.0
+W2563346000,Temperature intelligent control based on soft computing technology,10.1109/icepe.2016.7781295,2016-10-01,2016,Tlate,2016,2008.0,2016.0,0.0,632.0,632.0
+W4229780839,Fuzzy Control,10.1007/978-1-4471-7296-3_19,2016-01-01,2016,Tlate,2016,2008.0,2016.0,0.0,632.0,632.0
+W2538654664,Class Incremental ELM and Application for Image Recognition,10.14257/ijsip.2016.9.9.26,2016-09-30,2016,TODlate,2016,2002.0,2017.0,1.0,342.0,632.0
+W2618987831,Fuzzy-based interaction prediction approach for hierarchical control of large-scale systems,10.1016/j.fss.2017.05.018,2017-12-01,2017,Tlate,2017,2008.0,2017.0,0.0,632.0,632.0
+W2620699442,Equivalence between Fuzzy PID Controllers and Conventional PID Controllers,10.3390/app7060513,2017-06-02,2017,Tlate,2017,2008.0,2017.0,0.0,632.0,632.0
+W2741022715,Fuzzy logic controller for an adaptive Huang cooling of simulated annealing,10.1145/3090354.3090420,2017-03-29,2017,Tlate,2017,2008.0,2017.0,0.0,632.0,632.0
+W2756300711,Bounded control of robotic manipulators via fuzzy logic systems,10.23919/chicc.2017.8027334,2017-07-01,2017,Tlate,2017,2002.0,2017.0,0.0,342.0,632.0
+W2769076719,Online evolving fuzzy control design: An application to a CSTR plant,10.1109/indin.2017.8104774,2017-07-01,2017,Tlate,2017,2008.0,2017.0,0.0,632.0,632.0
+W2768698326,Flexible Fuzzy PID Controller (FFPIDC) and a Nature-Inspired Method for Its Construction,10.1109/tii.2017.2771953,2018-03-01,2018,Tlate,2018,2008.0,2018.0,0.0,632.0,632.0
+W2856507333,Neural fuzzy adaptive control for mobile smart objects,10.1109/isce.2018.8408914,2018-05-01,2018,Tlate,2018,2002.0,2018.0,0.0,342.0,632.0
+W2889280619,Fuzzy Controller Design I: Stochastic Algorithm-Based Approach,10.1007/978-981-13-1298-4_3,2018-01-01,2018,Tlate,2018,2008.0,2018.0,0.0,632.0,632.0
+W2889347762,Fuzzy Controller Design V: Robust Hybrid Adaptive Approaches,10.1007/978-981-13-1298-4_7,2018-01-01,2018,Tlate,2018,2008.0,2018.0,0.0,632.0,632.0
+W2904258728,Temperature Fuzzy Control System with Mamdani Controller,10.1109/icepe.2018.8559861,2018-10-01,2018,Tlate,2018,2008.0,2018.0,0.0,632.0,632.0
+W2053470715,Temperature Control using Fuzzy Logic,10.5281/zenodo.4303882,2020-12-03,2020,Tlate,2020,2008.0,2020.0,0.0,632.0,632.0
+W3096582758,Mapping and Visualization of Fuzzy Control Research,10.1145/3421766.3421778,2020-10-15,2020,Tlate,2020,2010.0,2020.0,0.0,731.0,632.0
+W3112116538,Loop Control and Tuning in Distributed Control System Using Fuzzy Controller (Dept.E),10.21608/bfemu.2020.126542,2020-12-30,2020,Tlate,2020,2010.0,2020.0,0.0,731.0,632.0
+W2995029671,An educational fuzzy temperature control system,10.11591/ijece.v10i3.pp2463-2473,2020-06-01,2020,TODlate,2020,2010.0,2021.0,1.0,731.0,632.0
+W3164088508,On fuzzy alternate control systems,10.1109/icaci52617.2021.9435911,2021-05-14,2021,Tlate,2021,2010.0,2021.0,0.0,731.0,632.0
+W3175908015,Dissimilarity Clustering Algorithm for Designing the PID-like Fuzzy Controllers,10.31341/jios.45.1.12,2021-06-15,2021,Tlate,2021,2010.0,2021.0,0.0,731.0,632.0
+W2988804144,Novel Internet of Things (IoT) for controlling indoor temperature via Gaussian type-2 fuzzy logic,10.1080/02286203.2019.1682420,2019-11-07,2019,TODlate,2019,2010.0,2022.0,3.0,731.0,632.0
+W3214381476,Optimal fuzzy PD control for a two-link robot manipulator based on stochastic fractal search,10.1140/epjs/s11734-021-00339-y,2021-11-13,2021,TODlate,2021,2010.0,2022.0,1.0,731.0,632.0
+W3132343310,Compensatory Adaptive Neural Fuzzy Inference System,10.5772/intechopen.96050,2022-01-12,2022,Tlate,2022,2010.0,2022.0,0.0,731.0,632.0
+W4308160779,Direct Adaptive Fuzzy Control with a Self-regulated Structure,10.1007/978-3-031-17393-6_8,2022-11-03,2022,Tlate,2022,2010.0,2022.0,0.0,731.0,632.0
+W4312222619,Fuzzy Logic,10.1007/978-3-031-21877-4_5,2022-12-27,2022,Tlate,2022,2010.0,2022.0,0.0,731.0,632.0
+W4318142166,Fuzzy neurofeedback control induces designed modulation in presence of physiological noise,10.1117/12.2648985,2023-03-27,2023,Tlate,2023,2010.0,2023.0,0.0,731.0,632.0
+W4321021926,A Fuzzy Neural Network Controller Using Compromise Features for Timeliness Problem,10.1109/access.2023.3246265,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,731.0,632.0
+W4377826074,A new on-line self-adapting fuzzy controller design using unidimensional input-output with dynamical membership functions,10.3233/jifs-222142,2023-08-01,2023,Tlate,2023,2010.0,2023.0,0.0,731.0,632.0
+W4389545394,An Improved Real-Time Implementation of Adaptive Neuro-Fuzzy Controller,10.1109/icee59167.2023.10334915,2023-05-09,2023,Tlate,2023,2010.0,2023.0,0.0,731.0,632.0
+W4398198276,A PLC-based Control of Thermoelectric Module: An Experimental Investigation,10.1109/wispnet61464.2024.10532937,2024-03-21,2024,Tlate,2024,2008.0,2024.0,0.0,632.0,632.0

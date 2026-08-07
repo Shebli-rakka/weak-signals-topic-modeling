@@ -1,0 +1,279 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2903963001,Entity Alignment between Knowledge Graphs Using Attribute Embeddings,10.1609/aaai.v33i01.3301297,2019-07-17,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2913224127,Semi-Supervised Entity Alignment via Knowledge Graph Embedding with Awareness of Degree Difference,10.1145/3308558.3313646,2019-05-13,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2941929666,Unsupervised Entity Alignment Using Attribute Triples and Relation Triples,10.1007/978-3-030-18576-3_22,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2963870853,MMKG: Multi-modal Knowledge Graphs,10.1007/978-3-030-21348-0_30,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2964569231,Entity Alignment for Cross-lingual Knowledge Graph with Graph Convolutional Networks,10.24963/ijcai.2019/929,2019-08-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2964855489,Multi-view Knowledge Graph Embedding for Entity Alignment,10.24963/ijcai.2019/754,2019-08-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2966055354,Neighborhood-Aware Attentional Representation for Multilingual Knowledge Graphs,10.24963/ijcai.2019/269,2019-08-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2966126249,Improving Cross-lingual Entity Alignment via Optimal Transport,10.24963/ijcai.2019/448,2019-08-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2969324147,Two-Stage Entity Alignment: Combining Hybrid Knowledge Graph Embedding with Similarity-Based Relation Alignment,10.1007/978-3-030-29908-8_13,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2970188762,Jointly Learning Entity and Relation Representations for Entity Alignment,10.18653/v1/d19-1023,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2970503913,Modeling Multi-mapping Relations for Precise Cross-lingual Entity Alignment,10.18653/v1/d19-1075,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2970921796,Semi-supervised Entity Alignment via Joint Knowledge Embedding Model and Cross-graph Model,10.18653/v1/d19-1274,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2984010241,COEA: An Efficient Method for Entity Alignment in Online Encyclopedias,10.1007/978-3-030-35231-8_57,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2985590881,Node Embeddings for Graph Merging: Case of Knowledge Graph Construction,10.18653/v1/d19-5321,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2985936085,Entity Alignment Algorithm Based on Dual-Attention and Incremental Learning Mechanism,10.1109/access.2019.2951785,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2986711944,A Vectorized Relational Graph Convolutional Network for Multi-Relational Network Alignment,10.24963/ijcai.2019/574,2019-08-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W3003456796,Guiding Cross-lingual Entity Alignment via Adversarial Knowledge Embedding,10.1109/icdm.2019.00053,2019-11-01,2019,Tlate,2019,2018.0,2019.0,0.0,115.0,115.0
+W2996993961,COTSAE: CO-Training of Structure and Attribute Embeddings for Entity Alignment,10.1609/aaai.v34i03.5696,2020-04-03,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W2997062749,Knowledge Graph Alignment Network with Gated Multi-Hop Neighborhood Aggregation,10.1609/aaai.v34i01.5354,2020-04-03,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W2997102664,Coordinated Reasoning for Cross-Lingual Knowledge Graph Alignment,10.1609/aaai.v34i05.6476,2020-04-03,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3000861238,EASA: Entity Alignment Algorithm Based on Semantic Aggregation and Attribute Attention,10.1109/access.2020.2968620,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3001896264,MRAEA,10.1145/3336191.3371804,2020-01-20,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3003794126,Multilingual Knowledge Graph Embeddings with Neural Networks,10.1007/978-981-15-2810-1_15,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3012000912,A benchmarking study of embedding-based entity alignment for knowledge graphs,10.14778/3407790.3407828,2020-08-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3012715399,Collective Multi-type Entity Alignment Between Knowledge Graphs,10.1145/3366423.3380289,2020-04-20,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3013746676,Iterative Representation Learning for Entity Alignment Leveraging Textual Information,10.1007/978-3-030-43823-4_40,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3016623647,Knowledge Graph Entity Alignment with Graph Convolutional Networks: Lessons Learned,10.1007/978-3-030-45442-5_1,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3021180531,Automatic Knowledge Fusion in Transferrable Networks for Semantic Text Matching,10.1145/3366424.3382703,2020-04-20,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3021522339,Iterative Cross-Lingual Entity Alignment Based on TransC,10.1587/transinf.2019dal0001,2020-05-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3030216914,Collective Entity Alignment via Adaptive Features,10.1109/icde48307.2020.00191,2020-04-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3032567415,JarKA: Modeling Attribute Interactions for Cross-lingual Knowledge Alignment,10.1007/978-3-030-47426-3_65,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3034521981,Global Structure and Local Semantics-Preserved Embeddings for Entity Alignment,10.24963/ijcai.2020/506,2020-07-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3035191547,BERT-INT:A BERT-based Interaction Model For Knowledge Graph Alignment,10.24963/ijcai.2020/439,2020-07-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3036597030,CTEA: Context and Topic Enhanced Entity Alignment for knowledge graphs,10.1016/j.neucom.2020.06.054,2020-10-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3063772768,Learning Rule Embeddings over Knowledge Graphs,10.1145/3366424.3382710,2020-08-05,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3073603798,NovEA: A Novel Model of Entity Alignment Using Attribute Triples and Relation Triples,10.1007/978-3-030-55130-8_14,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3078516413,MMEA: Entity Alignment for Multi-modal Knowledge Graph,10.1007/978-3-030-55130-8_12,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3080506591,An Experimental Study of State-of-the-Art Entity Alignment Approaches,10.1109/tkde.2020.3018741,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3080541257,Seeds Optimization for Entity Alignment in Knowledge Graph Embedding,10.1109/dsc50466.2020.00058,2020-07-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3080800398,REA: Robust Cross-lingual Entity Alignment Between Knowledge Graphs,10.1145/3394486.3403268,2020-08-20,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3086764607,Embedding-Based Entity Alignment Using Relation Structural Similarity,10.1109/icbk50248.2020.00027,2020-08-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3088067452,RE-GCN: Relation Enhanced Graph Convolutional Network for Entity Alignment in Heterogeneous Knowledge Graphs,10.1007/978-3-030-59416-9_26,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3088354812,SAEA: Self-Attentive Heterogeneous Sequence Learning Model for Entity Alignment,10.1007/978-3-030-59410-7_31,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3092372104,Boosting Cross-lingual Entity Alignment with Textual Embedding,10.1007/978-3-030-60457-8_17,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3096054746,A Joint Embedding Method of Relations and Attributes for Entity Alignment,10.18178/ijmlc.2020.10.5.980,2020-10-05,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3096899923,Joint Entity Summary and Attribute Embeddings for Entity Alignment Between Knowledge Graphs,10.1007/978-3-030-61705-9_10,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3098038527,"Exploring and Evaluating Attributes, Values, and Structures for Entity Alignment",10.18653/v1/2020.emnlp-main.515,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3098984027,Knowledge Graph Alignment with Entity-Pair Embedding,10.18653/v1/2020.emnlp-main.130,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3110887761,CAREA: Cotraining Attribute and Relation Embeddings for Cross-Lingual Entity Alignment in Knowledge Graphs,10.1155/2020/6831603,2020-12-08,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3114092594,SHIKEBLCU at SemEval-2020 Task 2: An External Knowledge-enhanced Matrix for Multilingual and Cross-Lingual Lexical Entailment,10.18653/v1/2020.semeval-1.31,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3115586753,A Contextual Alignment Enhanced Cross Graph Attention Network for Cross-lingual Entity Alignment,10.18653/v1/2020.coling-main.520,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3117053671,An Industry Evaluation of Embedding-based Entity Alignment,10.18653/v1/2020.coling-industry.17,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3117340985,Dual Attention Network for Cross-lingual Entity Alignment,10.18653/v1/2020.coling-main.284,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3120368727,Graph-based Aspect Representation Learning for Entity Resolution,10.18653/v1/2020.textgraphs-1.2,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3127065230,Entity Alignment across Power Knowledge Graphs,10.1109/icpds51559.2020.9332479,2020-12-12,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3140409011,Embedding Attribute and Relation Information for Person Entity Alignment,10.1109/bigdia51454.2020.00044,2020-12-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3176996944,Interpretable and Fair Comparison of Link Prediction or Entity Alignment Methods,10.1109/wiiat50758.2020.00053,2020-12-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3201749091,An Entity Alignment Algorithm Based on GCN and Translation Model,10.1109/icdsba51020.2020.00064,2020-09-01,2020,Tlate,2020,2018.0,2020.0,0.0,115.0,115.0
+W3089874281,Visual Pivoting for (Unsupervised) Entity Alignment,10.1609/aaai.v35i5.16550,2021-05-18,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3111851097,Relation-Aware Neighborhood Matching Model for Entity Alignment,10.1609/aaai.v35i5.16606,2021-05-18,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3134298455,Entity Alignment: Optimization by Seed Selection,10.1007/978-3-030-71590-8_6,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3146861984,Active Learning for Entity Alignment,10.1007/978-3-030-72113-8_4,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3148407586,A Critical Assessment of State-of-the-Art in Entity Alignment,10.1007/978-3-030-72240-1_2,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3154547779,Make It Easy,10.1145/3404835.3462870,2021-07-11,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3155355417,Knowledge Embedding Based Graph Convolutional Network,10.1145/3442381.3449925,2021-04-19,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3155399633,Cross-lingual Entity Alignment with Incidental Supervision,10.18653/v1/2021.eacl-main.53,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3156850293,A comprehensive survey of entity alignment for knowledge graphs,10.1016/j.aiopen.2021.02.002,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3157026315,Towards Entity Alignment in the Open World: An Unsupervised Approach,10.1007/978-3-030-73194-6_19,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3157819612,Reinforcement Learning–based Collective Entity Alignment with Adaptive Features,10.1145/3446428,2021-05-05,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3161248896,RAGA: Relation-Aware Graph Attention Networks for Global Entity Alignment,10.1007/978-3-030-75762-5_40,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3166926436,Knowledge Graph Entity Similarity Calculation under Active Learning,10.1155/2021/3522609,2021-06-11,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3171266048,Multi-modal entity alignment in hyperbolic space,10.1016/j.neucom.2021.03.132,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3174516954,HyperEA: Hyperbolic Entity Alignment between Knowledge Graphs,10.1109/icaibd51990.2021.9459046,2021-05-28,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3174671931,A Systematic Investigation of KB-Text Embedding Alignment at Scale,10.18653/v1/2021.acl-long.139,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3175398775,Knowing the No-match: Entity Alignment with Dangling Cases,10.18653/v1/2021.acl-long.278,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3175988714,OntoEA: Ontology-guided Entity Alignment via Joint Knowledge Graph Embedding,10.18653/v1/2021.findings-acl.96,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3176770704,Entity Alignment for Knowledge Graphs with Multi-order Convolutional Networks (Extended Abstract),10.1109/icde51399.2021.00247,2021-04-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3177317072,Dynamic Knowledge Graph Alignment,10.1609/aaai.v35i5.16585,2021-05-18,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3187888899,Global Entity Alignment with Gated Latent Space Neighborhood Aggregation,10.1007/978-3-030-84186-7_25,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3189175665,Graph Semantics Based Neighboring Attentional Entity Alignment for Knowledge Graphs,10.1007/978-3-030-84529-2_30,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3189907793,Unsupervised Knowledge Graph Alignment by Probabilistic Reasoning and Semantic Embedding,10.24963/ijcai.2021/278,2021-08-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3191683531,Entity Alignment Between Knowledge Graphs Using Entity Type Matching,10.1007/978-3-030-82136-4_47,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3194426973,Research on knowledge graph alignment model based on deep learning,10.1016/j.eswa.2021.115768,2021-12-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3196546758,Adaptive Entity Alignment for Cross-Lingual Knowledge Graph,10.1007/978-3-030-82147-0_39,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3197058307,Soft-self and Hard-cross Graph Attention Network for Knowledge Graph Entity Alignment,10.1016/j.knosys.2021.107415,2021-11-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3198296722,From Alignment to Assignment: Frustratingly Simple Unsupervised Entity Alignment,10.18653/v1/2021.emnlp-main.226,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3198954224,Entity Alignment of Knowledge Graph by Joint Graph Attention and Translation Representation,10.1007/978-3-030-87571-8_30,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3199033413,Heterogeneous Embeddings for Relational Data Integration Tasks,10.1007/978-3-030-87571-8_59,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3201097880,A Multi -Role Graph Attention Network for Knowledge Graph Alignment,10.1109/ijcnn52387.2021.9533889,2021-07-18,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3207204673,BRCEA: Bootstrapping Relation-Aware Cross-Lingual Entity Alignment,10.1007/978-3-030-88480-2_20,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3208449220,Entity and Relation Matching Consensus for Entity Alignment,10.1145/3459637.3482338,2021-10-26,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3209946240,Research on Chinese-Korean Entity Alignment Method Combining TransH and GAT,10.1007/978-981-16-6471-7_10,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3209967235,Are Negative Samples Necessary in Entity Alignment?,10.1145/3459637.3482232,2021-10-26,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3210247849,Reinforced Active Entity Alignment,10.1145/3459637.3482472,2021-10-26,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3213474592,Adversarial Attack against Cross-lingual Knowledge Graph Alignment,10.18653/v1/2021.emnlp-main.432,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3217040326,Dual Gated Graph Attention Networks with Dynamic Iterative Training for Cross-Lingual Entity Alignment,10.1145/3471165,2021-11-17,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4200020653,Russian-English dataset and comparative analysis of algorithms for cross-language embedding-based entity alignment,10.1088/1742-6596/2099/1/012023,2021-11-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4205978409,"Encoding the Meaning Triangle (Object, Entity, and Concept) as the Semantic Foundation for Entity Alignment",10.1007/978-3-030-90888-1_19,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4210628244,A Joint Model of Adaptive Clustering and Multi-kernel Learning for Entity Alignment,10.1145/3502300.3502313,2021-11-19,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4210797700,LargeEA,10.14778/3489496.3489504,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4214760866,Cross-lingual Knowledge Graph Alignment via Neighborhood Reconstruction Network,10.1145/3488933.3489028,2021-09-24,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4226327959,Domain Adversarial Entity Alignment Model between Knowledge Graphs,10.1109/cecit53797.2021.00099,2021-12-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4251197623,Relation-Aware Neighborhood Aggregation for Cross-lingual Entity Alignment,10.23919/fusion49465.2021.9626917,2021-11-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4285327646,TAGCN: Typed Attention Graph Convolutional Networks for Entity Alignment in Cross-lingual Knowledge Graphs,10.1109/hpcc-dss-smartcity-dependsys53884.2021.00306,2021-12-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4285355278,A Review of Entity Alignment based on Graph Convolutional Neural Network,10.1109/dsc53577.2021.00027,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4285355576,A Survey on Translating Embedding based Entity Alignment in Knowledge Graphs,10.1109/dsc53577.2021.00033,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4285358022,An Overview of Entity Alignment: Cross-lingual and Graph Approaches,10.1109/dsc53577.2021.00054,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W4289868300,METHODS OF PROCESSING TEXTUAL INFORMATION IN ENTITY ALIGNMENT ALGORITHMS,10.31144/bncc.cs.2542-1972.2021.n45.p49-58,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,115.0,115.0
+W3098893606,Entity Alignment for Knowledge Graphs With Multi-Order Convolutional Networks,10.1109/tkde.2020.3038654,2022-09-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W3202494030,Fuzzy entity alignment via knowledge embedding with awareness of uncertainty measure,10.1016/j.neucom.2021.10.026,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W3205467272,TAG: Toward Accurate Social Media Content Tagging with a Concept Graph,10.1145/3534678.3539077,2022-08-14,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W3211203754,Multi-heterogeneous neighborhood-aware for Knowledge Graphs alignment,10.1016/j.ipm.2021.102790,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W3211883989,Combining embedding-based and symbol-based methods for entity alignment,10.1016/j.patcog.2021.108433,2022-04-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W3212432088,MSM: A Method of Multi-Neighborhood Sampling Matching for Entity Alignment,10.32604/iasc.2022.020218,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W3217272865,Discovering alignment relations with Graph Convolutional Networks: A biomedical case study,10.3233/sw-210452,2022-04-06,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4200281664,MHGCN: Multiview highway graph convolutional network for cross-lingual entity alignment,10.26599/tst.2021.9010056,2022-08-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4200382150,Cross-knowledge-graph entity alignment via relation prediction,10.1016/j.knosys.2021.107813,2022-03-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4206939502,A Survey of Entity Alignment of Knowledge Graph Based on Embedded Representation,10.1088/1742-6596/2171/1/012050,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4207037423,Semantic Embedding-Based Entity Alignment for Cybersecurity Knowledge Graphs,10.1007/978-981-16-9576-6_5,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4210595653,Toward Entity Alignment in the Open World: An Unsupervised Approach with Confidence Modeling,10.1007/s41019-022-00178-4,2022-01-29,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4210630641,Entity alignment via summary and attribute embeddings,10.1093/jigpal/jzac021,2022-02-18,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4211041839,Degree aware based adversarial graph convolutional networks for entity alignment in heterogeneous knowledge graph,10.1016/j.neucom.2022.02.002,2022-05-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4211042320,Entity alignment with adaptive margin learning knowledge graph embedding,10.1016/j.datak.2022.101987,2022-05-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4213116392,Informed Multi-context Entity Alignment,10.1145/3488560.3498523,2022-02-11,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4221139742,An Accurate Unsupervised Method for Joint Entity Alignment and Dangling Entity Detection,10.18653/v1/2022.findings-acl.183,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4224309032,SelfKG: Self-Supervised Entity Alignment in Knowledge Graphs,10.1145/3485447.3511945,2022-04-25,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4224310474,Uncertainty-aware Pseudo Label Refinery for Entity Alignment,10.1145/3485447.3511926,2022-04-25,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4224316123,Graph Alignment with Noisy Supervision,10.1145/3485447.3512089,2022-04-25,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4226341500,Empowering Transformer with Hybrid Matching Knowledge for Entity Matching,10.1007/978-3-031-00129-1_4,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4229005798,Knowledge graph entity alignment networks with multi-information aggregation,10.1117/12.2636404,2022-05-06,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4229332279,Dangling-Aware Entity Alignment with Mixed High-Order Proximities,10.18653/v1/2022.findings-naacl.88,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4281387326,MultiJAF: Multi-modal joint entity alignment framework for multi-modal knowledge graph,10.1016/j.neucom.2022.05.058,2022-08-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4281394493,ClusterEA: Scalable Entity Alignment with Stochastic Training and Normalized Mini-batch Similarities,10.1145/3534678.3539331,2022-08-14,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4281721601,Entity Resolution with Hierarchical Graph Attention Networks,10.1145/3514221.3517872,2022-06-10,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4283806419,Ensemble Semi-supervised Entity Alignment via Cycle-Teaching,10.1609/aaai.v36i4.20348,2022-06-28,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4285129469,Cross-Knowledge Graph Entity Alignment via Neural Tensor Network,10.1007/978-981-19-2456-9_8,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4285600445,Entity Alignment with Reliable Path Reasoning and Relation-aware Heterogeneous Graph Transformer,10.24963/ijcai.2022/268,2022-07-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4286435951,Entity alignment based on relational semantics augmentation for multilingual knowledge graphs,10.1016/j.knosys.2022.109494,2022-09-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4286500817,Deep Model-Based Security-Aware Entity Alignment Method for Edge-Specific Knowledge Graphs,10.3390/su14148877,2022-07-20,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4287252285,A benchmark and comprehensive survey on knowledge graph entity alignment via representation learning,10.1007/s00778-022-00747-z,2022-05-24,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4288059827,Knowledge Graph Entity Alignment Using Relation Structural Similarity,10.4018/jdm.305733,2022-07-26,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4289533781,Semantics Driven Embedding Learning for Effective Entity Alignment,10.1109/icde53745.2022.00205,2022-05-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4289533913,Unsupervised Matching of Data and Text,10.1109/icde53745.2022.00084,2022-05-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4290982019,AEP: Aligning knowledge graphs via embedding propagation,10.1016/j.neucom.2022.08.018,2022-10-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4292794811,Revisiting Embedding-based Entity Alignment: A Robust and Adaptive Method,10.1109/tkde.2022.3200981,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4292946824,High-quality Task Division for Large-scale Entity Alignment,10.1145/3511808.3557352,2022-10-17,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4293112802,"Large-scale Entity Alignment via Knowledge Graph Merging, Partitioning and Embedding",10.1145/3511808.3557374,2022-10-17,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4293262063,"RePS: Relation, Position and Structure aware Entity Alignment",10.1145/3487553.3524720,2022-04-25,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4295038232,Entity Alignment in the Construction of Knowledge Graphs for Civilian Transportation Equipment,10.1109/bigdia56350.2022.9874246,2022-08-24,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4296466940,Knowledge Graph Alignment Network with Node-Level Strong Fusion,10.3390/app12199434,2022-09-20,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4297106897,Knowledge Fusion Analysis and Research Based on Knowledge Graph,10.56028/aetr.1.2.537,2022-09-24,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4297982955,Knowledge Fusion Analysis and Research Based on Knowledge Graph,10.56028/aetr.2.1.537,2022-09-24,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4298394181,Fast Hubness-Reduced Nearest Neighbor Search for Entity Alignment in Knowledge Graphs,10.1007/s42979-022-01417-1,2022-10-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4303627799,Person Entity Alignment Method Based on Multimodal Information Aggregation,10.3390/electronics11193163,2022-10-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4303685487,Leveraging Multi-Modal Information for Cross-Lingual Entity Matching across Knowledge Graphs,10.3390/app121910107,2022-10-08,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4304140549,Self-Supervised Entity Alignment Based on Multi-Modal Contrastive Learning,10.1109/jas.2022.105962,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4304162912,Collective Entity Alignment for Knowledge Fusion of Power Grid Dispatching Knowledge Graphs,10.1109/jas.2022.105947,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4304185157,Influence of Embeddings Construction Methods on Entity Alignment Approaches,10.25205/1818-7900-2022-20-2-5-17,2022-10-08,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4306317022,Interactive Contrastive Learning for Self-Supervised Entity Alignment,10.1145/3511808.3557364,2022-10-17,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4310476767,SMGNN: an entity alignment method based on subgraph matching and graph neural network,10.1117/12.2659374,2022-11-30,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4312336421,A Novel Compressed Sensing-Based Graph Isomorphic Network for Key Node Recognition and Entity Alignment,10.4018/ijswis.315600,2022-12-16,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4312378740,Impact of entity names embeddings on the quality of entity alignment,10.20948/abrau-2022-12,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4312559202,Bidirectional Relation Attention for Entity Alignment Based on Graph Convolutional Network,10.1007/978-3-031-17995-2_21,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4312744320,SubGraph Networks Based Entity Alignment for Cross-Lingual Knowledge Graph,10.1007/978-981-19-7532-5_7,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4312939522,Bi-Directional Neighborhood-Aware Network for Entity Alignment in Knowledge Graphs,10.1007/978-3-031-20309-1_6,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4313000383,Semi-supervised Entity Alignment via Relation-based Adaptive Neighborhood Matching,10.1109/tkde.2022.3222811,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4313016497,Facing Changes: Continual Entity Alignment for Growing Knowledge Graphs,10.1007/978-3-031-19433-7_12,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4313302731,A lightweight semantic‐enhanced interactive network for efficient short‐text matching,10.1002/asi.24731,2022-12-16,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4313307255,Relation Transformation based on Graph Convolution Network for Entity Alignment,10.1109/nana56854.2022.00060,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4315750649,Knowledge Alignment Based on Negative Sampling of Potential Topic Similarities,10.1109/icicml57342.2022.10009724,2022-10-28,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4318822975,TENALIGN: Joint Tensor Alignment and Coupled Factorization,10.1109/icdm54844.2022.00067,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4320060459,Conflict-Aware Pseudo Labeling via Optimal Transport for Entity Alignment,10.1109/icdm54844.2022.00107,2022-11-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4385574247,Adaptive Graph Convolutional Network for Knowledge Graph Entity Alignment,10.18653/v1/2022.findings-emnlp.444,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4393615156,Kiez Benchmarking Knowledge Graph Embeddings,10.5281/zenodo.6258619,2022-03-14,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4394032962,Kiez Benchmarking Knowledge Graph Embeddings,10.5281/zenodo.6258620,2022-03-14,2022,Tlate,2022,2018.0,2022.0,0.0,115.0,115.0
+W4220992341,Duality-Induced Regularizer for Semantic Matching Knowledge Graph Embeddings,10.1109/tpami.2022.3161804,2023-02-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4285818910,Multirelational Tensor Graph Attention Networks for Knowledge Fusion in Smart Enterprise Systems,10.1109/tii.2022.3190548,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4290785452,FuAlign: Cross-lingual entity alignment via multi-view representation learning of fused knowledge graphs,10.1016/j.inffus.2022.08.002,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4296771270,DFMKE: A dual fusion multi-modal knowledge graph embedding framework for entity alignment,10.1016/j.inffus.2022.09.012,2023-02-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4304693730,A Semantically Driven Hybrid Network for Unsupervised Entity Alignment,10.1145/3567829,2023-03-16,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4310354946,Neural entity alignment with cross-modal supervision,10.1016/j.ipm.2022.103174,2023-03-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4312754379,Independent Relation Representation With Line Graph for Cross-Lingual Entity Alignment,10.1109/tkde.2022.3232138,2023-11-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4313889511,Relation-aware Graph Convolutional Networks for Multi-relational Network Alignment,10.1145/3579827,2023-02-16,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4319983067,Knowledge Graph Entity Alignment Powered by Active Learning,10.1007/978-3-031-25198-6_24,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4319983165,Probing the Impacts of Visual Context in Multimodal Entity Alignment,10.1007/978-3-031-25198-6_20,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4320039080,Generative adversarial network for unsupervised multi-lingual knowledge graph entity alignment,10.1007/s11280-023-01140-8,2023-02-11,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4321440141,BG-INT: An Entity Alignment Interaction Model Based on BERT and GCN,10.1007/978-981-19-9865-2_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4321485156,Dependency-aware Self-training for Entity Alignment,10.1145/3539597.3570370,2023-02-27,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4321485574,Weakly Supervised Entity Alignment with Positional Inspiration,10.1145/3539597.3570394,2023-02-27,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4321793983,An effective knowledge graph entity alignment model based on multiple information,10.1016/j.neunet.2023.02.029,2023-05-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4322730971,Semi-Supervised Entity Alignment With Global Alignment and Local Information Aggregation,10.1109/tkde.2023.3238993,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4323047591,Cross-Language Entity Alignment Based on Dual-Relation Graph and Neighbor Entity Screening,10.3390/electronics12051211,2023-03-03,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4352977273,Multi-Modal Entity Alignment Using Uncertainty Quantification for Modality Importance,10.1109/access.2023.3259987,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4361803071,Cross-platform Product Matching Based on Knowledge Graph,10.1007/978-981-99-1354-1_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4362555417,Probing the Impacts of Visual Context in Multimodal Entity Alignment,10.1007/s41019-023-00208-9,2023-04-04,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4365420204,Robust Bidirectional Poly-Matching,10.1109/tkde.2023.3266480,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4365794599,MulEA: Multi-type Entity Alignment of Heterogeneous Medical Knowledge Graphs,10.1007/978-3-031-30672-3_49,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4366233371,SEA: A Scalable Entity Alignment System,10.1145/3539618.3591816,2023-07-18,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4366281011,A Multi-Modal Entity Alignment Method with Inter-Modal Enhancement,10.3390/bdcc7020077,2023-04-18,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4366770814,Fusing Attribute Character Embeddings with Truncated Negative Sampling for Entity Alignment,10.3390/electronics12081947,2023-04-21,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4367046733,Attribute-Consistent Knowledge Graph Representation Learning for Multi-Modal Entity Alignment,10.1145/3543507.3583328,2023-04-30,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4368283499,Matching Knowledge Graphs in Entity Embedding Spaces: An Experimental Study,10.1109/tkde.2023.3272584,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4375851152,Leveraging multimodal features for knowledge graph entity alignment based on dynamic self-attention networks,10.1016/j.eswa.2023.120363,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4375869235,"Vision, Deduction and Alignment: An Empirical Study on Multi-Modal Knowledge Graph Alignment",10.1109/icassp49357.2023.10094863,2023-06-04,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4376138914,A Novel Embedding Model for Knowledge Graph Entity Alignment Based on Graph Neural Networks,10.3390/app13105876,2023-05-10,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4378438616,Improving Knowledge Graph Entity Alignment with Graph Augmentation,10.1007/978-3-031-33377-4_1,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4378876753,Are These Descriptions Referring to the Same Entity or Just to Similar Ones?,10.1007/978-3-031-34107-6_31,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4379116403,Entity Alignment and Entity Links Analysis Based on the Knowledge Graph,10.1109/iccece58074.2023.10135415,2023-01-06,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4379233207,Multi-Modal Entity Alignment Method Based on Feature Enhancement,10.3390/app13116747,2023-06-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4379280607,Structural Bias in Knowledge Graphs for the Entity Alignment Task,10.1007/978-3-031-33455-9_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4379790799,Subgraph-aware virtual node matching Graph Attention Network for entity alignment,10.1016/j.eswa.2023.120694,2023-11-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4381329932,Deep Active Alignment of Knowledge Graph Entities and Schemata,10.1145/3589304,2023-06-13,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4382658002,Entity Alignment Method Based on Joint Learning of Entity and Attribute Representations,10.3390/app13095748,2023-05-06,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4382722394,Knowledge graph embedding methods for entity alignment: experimental review,10.1007/s10618-023-00941-9,2023-06-29,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385304428,Bi-Neighborhood Graph Neural Network for cross-lingual entity alignment,10.1016/j.knosys.2023.110841,2023-10-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385431628,MMIEA: Multi-modal Interaction Entity Alignment model for knowledge graphs,10.1016/j.inffus.2023.101935,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385482758,Iterative Fusion Method Based on Heterogeneous Graph Neural Network for Entity Alignment,10.1109/ijcnn54540.2023.10191734,2023-06-18,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385484621,Dual Relation-Aware Entity Alignment for Knowledge Graph,10.1109/ijcnn54540.2023.10191597,2023-06-18,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385569986,From Alignment to Entailment: A Unified Textual Entailment Framework for Entity Alignment,10.18653/v1/2023.findings-acl.559,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385570275,RHGN: Relation-gated Heterogeneous Graph Network for Entity Alignment in Knowledge Graphs,10.18653/v1/2023.findings-acl.553,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385571113,Align-then-Enhance: Multilingual Entailment Graph Enhancement with Soft Predicate Alignment,10.18653/v1/2023.findings-acl.56,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385572193,A Fused Gromov-Wasserstein Framework for Unsupervised Knowledge Graph Entity Alignment,10.18653/v1/2023.findings-acl.205,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385647272,Graph matching for knowledge graph alignment using edge-coloring propagation,10.1016/j.patcog.2023.109851,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385653999,Enhanced Entity Interaction Modeling for Multi-Modal Entity Alignment,10.1007/978-3-031-40286-9_18,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385654088,Semi-supervised Entity Alignment via Noisy Student-Based Self Training,10.1007/978-3-031-40286-9_28,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385654698,Cascade Sampling via Dual Uncertainty for Active Entity Alignment,10.1007/978-3-031-40286-9_15,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385657310,Variety-aware GAN and online learning augmented self-training model for knowledge graph entity alignment,10.1016/j.ipm.2023.103472,2023-09-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385709265,i-Align: an interpretable knowledge graph alignment model,10.1007/s10618-023-00963-3,2023-08-09,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385734275,Text-To-KG Alignment: Comparing Current Methods on Classification Tasks,10.18653/v1/2023.matching-1.1,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385737608,Enhancing Cross-Lingual Entity Alignment in Knowledge Graphs through Structure Similarity Rearrangement,10.3390/s23167096,2023-08-10,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4385812464,A Domain-Oriented Entity Alignment Approach Based on Filtering Multi-Type Graph Neural Networks,10.3390/app13169237,2023-08-14,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4386323272,Research on Alignment Method of Civil Aviation Equipment Domain and General Knowledge Graph Entity Based on Graph Neural Network Embedding,10.1109/isoirs59890.2023.00052,2023-05-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4386324158,Research on Entity Alignment Method in Civil Aviation Equipment Domain Based on Translation Embedding,10.1109/isoirs59890.2023.00051,2023-05-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4386510271,Cross-Knowledge Graph Relation Completion for Non-isomorphic Cross‐lingual Entity Alignment,10.18293/dmsviva2023-051,2023-06-29,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4386534383,An Entity Alignment Method Based on Graph Attention Network with Pre-classification,10.1007/978-981-99-6222-8_25,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4386811781,Unsupervised Deep Cross-Language Entity Alignment,10.1007/978-3-031-43421-1_1,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387428108,RMGCN: Masked Graph Convolutional Networks for Relation-Aware Entity Alignment with Dangling Cases,10.1007/978-3-031-44693-1_22,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387943335,Multimodal Entity Alignment,10.1007/978-981-99-4250-3_9,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387943361,Recent Advance of Representation Learning Stage,10.1007/978-981-99-4250-3_3,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387943404,Large-Scale Entity Alignment,10.1007/978-981-99-4250-3_5,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387943423,Long-Tail Entity Alignment,10.1007/978-981-99-4250-3_6,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387943466,Weakly Supervised Entity Alignment,10.1007/978-981-99-4250-3_7,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387943540,State-of-the-Art Approaches,10.1007/978-981-99-4250-3_2,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387967963,MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid,10.1145/3581783.3611786,2023-10-26,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387968068,Cross-Modal Graph Attention Network for Entity Alignment,10.1145/3581783.3612151,2023-10-26,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387968155,PSNEA: Pseudo-Siamese Network for Entity Alignment between Multi-modal Knowledge Graphs,10.1145/3581783.3611778,2023-10-26,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4388144313,Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment,10.1007/978-3-031-47240-4_7,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4388551882,Parameter-Lite Adapter for Dynamic Entity Alignment,10.1007/978-981-99-7019-3_36,2023-11-10,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4388658722,Cross-Lingual Entity Alignment via Two-Hop Neighbour Sampling and Distinguishable Relation Embedding,10.1007/978-981-99-7869-4_24,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4389080413,SMAAMA: A named entity alignment method based on Siamese network character feature and multi-attribute importance feature for Chinese civil aviation,10.1016/j.jksuci.2023.101856,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4389146766,Entity alignment via graph neural networks: a component-level study,10.1007/s11280-023-01221-8,2023-11-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4389263893,Complex Representation Learning with Graph Convolutional Networks for Knowledge Graph Alignment,10.1155/2023/5494961,2023-12-02,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4389372055,An Entity Alignment Method Integrating Dual Entity Classification and Graph Attention Networks in Power Domain,10.1109/powercon58120.2023.10331189,2023-09-21,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4389520134,Multi-Modal Knowledge Graph Transformer Framework for Multi-Modal Entity Alignment,10.18653/v1/2023.findings-emnlp.70,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4391381751,A-REA: Relation-Aware Graph Convolutional Network Entity Alignment Via a Differential Adjacency Matrix,10.1109/ipec57296.2023.00024,2023-04-14,2023,Tlate,2023,2018.0,2023.0,0.0,115.0,115.0
+W4387717527,Knowledge Graph Alignment Under Scarce Supervision: A General Framework With Active Cross-View Contrastive Learning,10.1109/tnnls.2023.3321900,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4387789903,AutoAlign: Fully Automatic and Effective Knowledge Graph Alignment Enabled by Large Language Models,10.1109/tkde.2023.3325484,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4389614144,Entity alignment with fusing relation representation,10.3233/aic-220214,2024-03-21,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4390381374,Similarity propagation based semi-supervised entity alignment,10.1016/j.engappai.2023.107787,2024-04-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4390393145,Diverse Structure-Aware Relation Representation in Cross-Lingual Entity Alignment,10.1145/3638778,2024-02-13,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4391255995,Embedding-Based Entity Alignment of Cross-Lingual Temporal Knowledge Graphs,10.1016/j.neunet.2024.106143,2024-04-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4391837005,SCMEA: A stacked co-enhanced model for entity alignment based on multi-aspect information fusion and bidirectional contrastive learning,10.1016/j.neunet.2024.106178,2024-05-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4392902945,Attr-Int: A Simple and Effective Entity Alignment Framework for Heterogeneous Knowledge Graphs,10.1109/icassp48485.2024.10445901,2024-04-14,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4393322029,Cross-lingual entity alignment method based on attribute weight updating network,10.1051/jnwpu/20244210157,2024-02-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4394919102,A Novel Method for Boosting Knowledge Representation Learning in Entity Alignment through Triple Confidence,10.3390/math12081214,2024-04-18,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4395464813,MDSEA: Knowledge Graph Entity Alignment Based on Multimodal Data Supervision,10.3390/app14093648,2024-04-25,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4395475597,Embedding-based entity alignment between multi-source temporal knowledge graphs,10.1016/j.engappai.2024.108451,2024-07-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4396669598,Relation-aware heterogeneous graph neural network for entity alignment,10.1016/j.neucom.2024.127797,2024-05-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4396723211,Toward Practical Entity Alignment Method Design: Insights from New Highly Heterogeneous Knowledge Graph Datasets,10.1145/3589334.3645720,2024-05-13,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4398235151,Integration of Semantic and Topological Structural Similarity Comparison for Entity Alignment without Pre-Training,10.3390/electronics13112036,2024-05-23,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4399152810,ZeroEA: A Zero-Training Entity Alignment Framework via Pre-Trained Language Model,10.14778/3654621.3654640,2024-03-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4399671464,Entity Alignment with Global Information Aggregation,10.3390/electronics13122331,2024-06-14,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4399851095,Triplet-aware graph neural networks for factorized multi-modal knowledge graph entity alignment,10.1016/j.neunet.2024.106479,2024-11-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4400336433,Automatic construction and optimization method of enterprise data asset knowledge graph based on graph attention network,10.1016/j.jrras.2024.101023,2024-09-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4400640522,Entity-Alignment Interaction Model Based on Chinese RoBERTa,10.3390/app14146162,2024-07-15,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4401046945,An unsupervised multi-view contrastive learning framework with attention-based reranking strategy for entity alignment,10.1016/j.neunet.2024.106583,2024-07-01,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4401301042,A survey: knowledge graph entity alignment research based on graph embedding,10.1007/s10462-024-10866-4,2024-08-03,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0
+W4401863517,SimDiff: Simple Denoising Probabilistic Latent Diffusion Model for Data Augmentation on Multi-modal Knowledge Graph,10.1145/3637528.3671769,2024-08-24,2024,Tlate,2024,2018.0,2024.0,0.0,115.0,115.0

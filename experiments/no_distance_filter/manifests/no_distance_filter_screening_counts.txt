@@ -1,0 +1,11 @@
+experiment=no_distance_filter
+validated_runs=540
+settings=60
+models=9
+candidates=1048
+supporting_configurations=5417
+model_votes=48753
+consistency_check=5417*9=48753
+filtered_reference_candidates=1123
+filtered_reference_supporting_configurations=5656
+filtered_reference_model_votes=50904

@@ -10,9 +10,9 @@
     "T11273_gnn": 219
   },
   "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
   "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
-  "code_source_commit": "cfb276dd785d3e3bb662e0335c91d032b39203f8",
+  "code_source_commit": "a3b29c7456d900ff3081524a696b0afdbb19cfc0",
   "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "csv_schemas": {
     "candidate_context": {

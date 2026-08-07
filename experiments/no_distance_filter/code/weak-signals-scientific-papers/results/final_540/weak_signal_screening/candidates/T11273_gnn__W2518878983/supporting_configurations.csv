@@ -1,0 +1,5 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T11273_gnn__W2518878983,T11273_gnn,Graph Neural Networks / GNN,W2518878983,Stationary graph processes: Nonparametric spectral estimation,10.1109/sam.2016.7569746,2016-07-01,2016,2016,d10_align0p5_mcs5,10,0.5,5,9,8,7,1,0.8888888888888888
+T11273_gnn__W2518878983,T11273_gnn,Graph Neural Networks / GNN,W2518878983,Stationary graph processes: Nonparametric spectral estimation,10.1109/sam.2016.7569746,2016-07-01,2016,2016,d10_align0p7_mcs5,10,0.7,5,9,8,7,1,0.8888888888888888
+T11273_gnn__W2518878983,T11273_gnn,Graph Neural Networks / GNN,W2518878983,Stationary graph processes: Nonparametric spectral estimation,10.1109/sam.2016.7569746,2016-07-01,2016,2016,d30_align0p5_mcs5,30,0.5,5,9,8,8,0,0.8888888888888888
+T11273_gnn__W2518878983,T11273_gnn,Graph Neural Networks / GNN,W2518878983,Stationary graph processes: Nonparametric spectral estimation,10.1109/sam.2016.7569746,2016-07-01,2016,2016,d30_align0p7_mcs5,30,0.7,5,9,8,8,0,0.8888888888888888

@@ -7,7 +7,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from scripts.lib.common import PROJECT_DIR, TOPICS, load_models, topic_dataset_path
+from scripts.lib.common import (
+    EMBEDDING_OUTPUT_ROOT,
+    PROJECT_DIR,
+    RUN_OUTPUT_ROOT,
+    TOPICS,
+    load_models,
+    topic_dataset_path,
+)
 
 
 UMAP_DIMS = [2, 5, 10, 20, 30]
@@ -38,8 +45,13 @@ def main() -> None:
                                 "hdbscan_min_cluster_size": mcs,
                                 "hdbscan_min_samples": mcs,
                                 "input_dataset_path": topic_dataset_path(info["topic_slug"]),
-                                "embedding_output_dir": PROJECT_DIR / "outputs/embeddings" / info["topic_slug"] / model["model_slug"],
-                                "run_output_dir": PROJECT_DIR / "outputs/runs" / info["topic_slug"] / model["model_slug"] / run_name,
+                                "embedding_output_dir": EMBEDDING_OUTPUT_ROOT
+                                / info["topic_slug"]
+                                / model["model_slug"],
+                                "run_output_dir": RUN_OUTPUT_ROOT
+                                / info["topic_slug"]
+                                / model["model_slug"]
+                                / run_name,
                             }
                         )
                         config_id += 1

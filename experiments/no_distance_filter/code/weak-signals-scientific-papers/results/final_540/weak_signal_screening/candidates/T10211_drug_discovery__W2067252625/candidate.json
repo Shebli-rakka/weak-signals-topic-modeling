@@ -1,0 +1,53 @@
+{
+  "TA": "1980",
+  "candidate_id": "T10211_drug_discovery__W2067252625",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAfirst": 1,
+      "TOAlate": 1,
+      "TODlate": 150,
+      "Tfirst": 42,
+      "Tlate": 716
+    },
+    "articles_at_topic_creation": 8,
+    "articles_in_same_final_topic": 919,
+    "articles_integrated_after_creation": 910,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "Tfirst": 3
+    }
+  },
+  "date": "1980-06-01",
+  "doi": "10.1016/0378-8741(80)90008-2",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 6,
+  "n_supporting_settings": 14,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 513,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "bge_small_en_v1_5",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/bge_small_en_v1_5/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 1980,
+    "TI": 2001.0,
+    "TT": 2001.0,
+    "final_global_topic_id": 1034.0,
+    "global_topic_id_at_TI": 244.0,
+    "integration_delay_years": 21.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Active principles of plants of traditional medicine as models of new drugs",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2067252625",
+  "year": 1980
+}

@@ -6,10 +6,14 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=4G
 
+REPOSITORY_ROOT="${SLURM_SUBMIT_DIR:-$(pwd)}"
+source "${REPOSITORY_ROOT}/scripts/project_env.sh"
+cd "${PROJECT_DIR}"
+
 set -euo pipefail
 
 REPOSITORY_ROOT="${PREPROCESSING_REPO_ROOT:-${SLURM_SUBMIT_DIR:-$PWD}}"
-PYTHON_BIN="${PREPROCESSING_PYTHON:-/home/shebli/.conda/envs/weak_signals/bin/python}"
+PYTHON_BIN="${PREPROCESSING_PYTHON:-${PYTHON_BIN}}"
 
 cd "${REPOSITORY_ROOT}"
 module load python/anaconda3 || true

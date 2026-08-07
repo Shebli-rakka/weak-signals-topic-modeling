@@ -1,0 +1,5 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W120177810,T10320_neural_networks,Neural Networks,W120177810,Automated Quality Control in Sound Speaker Manufacturing,10.1007/978-3-7908-1766-9_10,2003-01-01,2003,2003,d10_align0p5_mcs5,10,0.5,5,9,8,7,1,0.8888888888888888
+T10320_neural_networks__W120177810,T10320_neural_networks,Neural Networks,W120177810,Automated Quality Control in Sound Speaker Manufacturing,10.1007/978-3-7908-1766-9_10,2003-01-01,2003,2003,d10_align0p7_mcs5,10,0.7,5,9,8,7,1,0.8888888888888888
+T10320_neural_networks__W120177810,T10320_neural_networks,Neural Networks,W120177810,Automated Quality Control in Sound Speaker Manufacturing,10.1007/978-3-7908-1766-9_10,2003-01-01,2003,2003,d20_align0p5_mcs5,20,0.5,5,9,9,7,2,1.0
+T10320_neural_networks__W120177810,T10320_neural_networks,Neural Networks,W120177810,Automated Quality Control in Sound Speaker Manufacturing,10.1007/978-3-7908-1766-9_10,2003-01-01,2003,2003,d20_align0p7_mcs5,20,0.7,5,9,9,7,2,1.0

@@ -37,7 +37,7 @@ models:
     batch_size: 64
   - model_id: Snowflake/snowflake-arctic-embed-l-v2.0
     model_slug: snowflake_arctic_embed_l_v2
-    revision: 0e9d59f2885649c6c1e6bd6cdb2d2e79c5b27f3b
+    revision: ac6544c8a46e00af67e330e85a9028c66b8cfd9a
     expected_dimension: 1024
     language: multilingual
     normalize_embeddings: true

@@ -12,12 +12,18 @@ import yaml
 PROJECT_DIR = Path(
     os.environ.get("PROJECT_DIR", Path(__file__).resolve().parents[2])
 ).expanduser().resolve()
+DEFAULT_FILTERED_DIR = (
+    PROJECT_DIR.parents[1] / "data" / "processed"
+).resolve()
 FILTERED_DIR = Path(
-    os.environ.get(
-        "FILTERED_DIR",
-        PROJECT_DIR.parent / "02_SEPARATE_TOPIC_ANALYSIS" / "outputs" / "by_topic",
-    )
+    os.environ.get("FILTERED_DIR", DEFAULT_FILTERED_DIR)
 ).expanduser().resolve()
+EMBEDDING_OUTPUT_ROOT = Path(
+    os.environ.get("EMBEDDING_OUTPUT_ROOT", "outputs/embeddings")
+).expanduser()
+RUN_OUTPUT_ROOT = Path(
+    os.environ.get("RUN_OUTPUT_ROOT", "outputs/runs")
+).expanduser()
 
 TOPICS = {
     "T10320": {"topic_slug": "T10320_neural_networks", "topic_label": "Neural Networks"},
@@ -64,7 +70,10 @@ def load_models(path: Path | None = None) -> list[dict[str, Any]]:
 
 
 def topic_dataset_path(topic_slug: str) -> Path:
-    return FILTERED_DIR / topic_slug / "final" / f"final_{topic_slug}_unique_articles.parquet"
+    path = FILTERED_DIR / topic_slug / "unique_articles.parquet"
+    if FILTERED_DIR == DEFAULT_FILTERED_DIR:
+        return Path(os.path.relpath(path, PROJECT_DIR))
+    return path
 
 
 def first_existing(columns: list[str], candidates: list[str]) -> str | None:

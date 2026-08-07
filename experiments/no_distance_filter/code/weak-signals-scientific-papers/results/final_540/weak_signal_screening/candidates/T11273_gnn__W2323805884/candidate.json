@@ -1,0 +1,49 @@
+{
+  "TA": "1989",
+  "candidate_id": "T11273_gnn__W2323805884",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tfirst": 4,
+      "Tlate": 21
+    },
+    "articles_at_topic_creation": 14,
+    "articles_in_same_final_topic": 26,
+    "articles_integrated_after_creation": 25,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 14
+    }
+  },
+  "date": "1989-01-01",
+  "doi": "10.1016/0377-2217(89)90479-7",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 20,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 340,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d2_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1989,
+    "TI": 1991.0,
+    "TT": 1991.0,
+    "final_global_topic_id": 61.0,
+    "global_topic_id_at_TI": 1.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Managerial decision analysis",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2323805884",
+  "year": 1989
+}

@@ -1,0 +1,50 @@
+{
+  "TA": "1980",
+  "candidate_id": "T10211_drug_discovery__W2294783891",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tfirst": 1,
+      "Tlate": 19
+    },
+    "articles_at_topic_creation": 64,
+    "articles_in_same_final_topic": 25,
+    "articles_integrated_after_creation": 20,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 55
+    }
+  },
+  "date": "1980-11-28",
+  "doi": "10.1017/cbo9780511662690.007",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 473,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/bge_m3/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 1980,
+    "TI": 1991.0,
+    "TT": 1991.0,
+    "final_global_topic_id": 643.0,
+    "global_topic_id_at_TI": 86.0,
+    "integration_delay_years": 11.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "K-theory",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2294783891",
+  "year": 1980
+}

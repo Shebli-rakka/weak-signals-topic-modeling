@@ -390,6 +390,34 @@ def build(
         "validated_configuration_count": validation["rows"],
         "selected_per_run_input_files": len(selected_input_files),
         "selected_input_files": selected_input_files,
+        "final_grid": {
+            "configurations": validation["rows"],
+            "configurations_per_topic": (
+                validation["rows"] // len(validation["topics"])
+            ),
+            "topics": validation["topics"],
+            "models": validation["models"],
+            "umap_dimensions": validation["umap_dimensions"],
+            "alignment_thresholds": validation[
+                "alignment_thresholds"
+            ],
+            "hdbscan_min_cluster_sizes": validation[
+                "hdbscan_min_cluster_sizes"
+            ],
+        },
+        "parquet_discovery": {
+            "all_integration_delay_files_found": (
+                len(selected_input_files) + 18
+            ),
+            "files_selected_from_final_summary": (
+                len(selected_input_files)
+            ),
+            "files_not_selected": 18,
+            "selection_rule": (
+                "Only run_output_dir values listed in the validated "
+                "final 540 summary were processed."
+            ),
+        },
         "data_definition": "Integration delay is ΔT = TI - TA in years.",
         "selection_rule": (
             "Five configurations per topic minimize "

@@ -1,0 +1,49 @@
+{
+  "TA": "2019",
+  "candidate_id": "T11273_gnn__W2972450182",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 35
+    },
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 49,
+    "articles_integrated_after_creation": 35,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 7,
+      "Tfirst": 6
+    }
+  },
+  "date": "2019-01-01",
+  "doi": "10.1007/978-3-030-30487-4_48",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 10,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 353,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d20_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
+  },
+  "reference_temporal_information": {
+    "TA": 2019,
+    "TI": 2021.0,
+    "TT": 2021.0,
+    "final_global_topic_id": 244.0,
+    "global_topic_id_at_TI": 244.0,
+    "integration_delay_years": 2.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "FMNet: Multi-agent Cooperation by Communicating with Featured Message Network",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2972450182",
+  "year": 2019
+}

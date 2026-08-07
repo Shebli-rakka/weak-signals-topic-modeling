@@ -1,0 +1,5 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T10320_neural_networks__W9295894,T10320_neural_networks,Neural Networks,W9295894,SEARCHING FOR STRUCTURE: THE GMDH ALGORITHM,10.1016/b978-0-08-030156-3.50018-7,1984-01-01,1984,1984,d2_align0p5_mcs10,2,0.5,10,9,8,4,4,0.8888888888888888
+T10320_neural_networks__W9295894,T10320_neural_networks,Neural Networks,W9295894,SEARCHING FOR STRUCTURE: THE GMDH ALGORITHM,10.1016/b978-0-08-030156-3.50018-7,1984-01-01,1984,1984,d2_align0p7_mcs10,2,0.7,10,9,8,4,4,0.8888888888888888
+T10320_neural_networks__W9295894,T10320_neural_networks,Neural Networks,W9295894,SEARCHING FOR STRUCTURE: THE GMDH ALGORITHM,10.1016/b978-0-08-030156-3.50018-7,1984-01-01,1984,1984,d10_align0p5_mcs5,10,0.5,5,9,8,7,1,0.8888888888888888
+T10320_neural_networks__W9295894,T10320_neural_networks,Neural Networks,W9295894,SEARCHING FOR STRUCTURE: THE GMDH ALGORITHM,10.1016/b978-0-08-030156-3.50018-7,1984-01-01,1984,1984,d10_align0p7_mcs5,10,0.7,5,9,8,7,1,0.8888888888888888

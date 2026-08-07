@@ -1,0 +1,162 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1562230501,Contextual Image Processing in MRI — Applications,10.1007/978-3-642-73015-3_47,1987-01-01,1987,Tlate,1987,1983.0,1987.0,0.0,47.0,3237.0
+W2147867231,Automatic detection of abnormal brain tissue in MR image,10.1109/iembs.2002.1106272,2002-01-01,2002,TODlate,2002,1999.0,2006.0,4.0,787.0,3237.0
+W2043326568,Automatic tumor segmentation using optimal texture features,10.1049/cp:20060381,2006-01-01,2006,Tlate,2006,1999.0,2006.0,0.0,787.0,3237.0
+W1561758081,Neuron Networks in Recognition the Brain Lesions.,10.1109/ictta.2006.1684655,2006-10-24,2006,TOAfirst,2006,2007.0,2007.0,1.0,1830.0,3237.0
+W2050066649,Brain MRI Slices Classification Using Least Squares Support Vector Machine,10.1080/1931308x.2007.10644134,2007-01-01,2007,Tfirst,2007,2007.0,2007.0,0.0,1830.0,3237.0
+W1516975559,Classification of Brain Glioma by Using SVMs Bagging with Feature Selection,10.1007/11691730_13,2006-01-01,2006,TOAlate,2006,2007.0,2008.0,2.0,1830.0,3237.0
+W2075003314,Content based image retrieval applied to contrast enhancing brain tumors,10.1117/12.771030,2008-03-06,2008,Tlate,2008,2007.0,2008.0,0.0,1830.0,3237.0
+W2133827853,A wavelet-based optimal texture feature set for classification of brain tumours,10.1080/03091900701455524,2008-01-01,2008,Tlate,2008,2007.0,2008.0,0.0,1830.0,3237.0
+W2155001226,Brain tumour diagnosis with Wavelets and Support Vector Machines,10.1109/iske.2008.4731161,2008-11-01,2008,Tlate,2008,2007.0,2008.0,0.0,1830.0,3237.0
+W2075948754,Support vector machine (SVM) classifier for brain tumor detection,10.1145/1523103.1523191,2009-01-23,2009,Tlate,2009,2007.0,2009.0,0.0,1830.0,3237.0
+W2156639319,Multi-kernel SVM based classification for brain tumor segmentation of MRI multi-sequence,10.1109/icip.2009.5413878,2009-11-01,2009,Tlate,2009,2007.0,2009.0,0.0,1830.0,3237.0
+W1970866679,An algorithm for detecting brain tumors in MRI images,10.1109/icces.2010.5674887,2010-11-01,2010,Tlate,2010,2007.0,2010.0,0.0,1830.0,3237.0
+W2027220904,Automated classification of magnetic resonance brain images using Wavelet Genetic Algorithm and Support Vector Machine,10.1109/coginf.2010.5599712,2010-07-01,2010,Tlate,2010,2007.0,2010.0,0.0,1830.0,3237.0
+W2109209964,FEATURE EXTRACTION OF BRAIN MRI BY STATIONARY WAVELET TRANSFORM AND ITS APPLICATIONS,10.1142/s0218339010003652,2010-10-01,2010,Tlate,2010,2007.0,2010.0,0.0,1830.0,3237.0
+W2120781804,Classification of Brain Cancer using Artificial Neural Network,10.1109/icectech.2010.5479975,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,1830.0,3237.0
+W1993566723,Brain MRI classification using an ensemble system and LH and HL wavelet sub-bands features,10.1109/cimi.2011.5952041,2011-04-01,2011,Tlate,2011,2007.0,2011.0,0.0,1830.0,3237.0
+W2065162118,Neural networks and SMO based classification for brain tumor,10.1109/wict.2011.6141390,2011-12-01,2011,Tlate,2011,2007.0,2011.0,0.0,1830.0,3237.0
+W2129267635,Comparison of ANFIS and SVM for the classification of brain MRI Pathologies,10.1109/mwscas.2011.6026437,2011-08-01,2011,Tlate,2011,2007.0,2011.0,0.0,1830.0,3237.0
+W953213877,An Implementation of Hybrid Algorithm for Diagnosing MRI Images Using Image Mining Concepts,10.1007/978-3-642-25453-6_13,2011-01-01,2011,Tlate,2011,2007.0,2011.0,0.0,1830.0,3237.0
+W2010637364,Wavelets based decomposition and classification of diseased fMRI brain images for inter racial disease types of Alzheimer's Vs tumors using SOFM and enhancement by LVQ neural networks,10.1109/pdgc.2012.6449929,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2043136718,An efficient approach for brain tumour detection based on modified region growing and neural network in MRI images,10.1109/icceet.2012.6203809,2012-03-01,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2081286625,"Brain tumor detection from MR images: Image processing, slicing and PCA based reconstruction",10.1109/eait.2012.6407871,2012-11-01,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2081788196,Machine learning approach for brain tumor detection,10.1145/2222444.2222467,2012-04-03,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2133159685,Analysis of CT Brain Images using Radial Basis Function Neural Network,10.14429/dsj.62.1830,2012-07-06,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2141597874,A support vector machine based classifier to extract abnormal features from breast magnetic resonance images,10.1145/2401603.2401637,2012-10-23,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2544836246,Implementation of classification system for Brain Cancer using backpropagation network and MRI,10.1109/nuicone.2012.6493237,2012-12-01,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W2962729745,Brain Tumor MRI Image Classification with Feature Selection and Extraction using Linear Discriminant Analysis,10.5121/ijist.2012.2413,2012-07-31,2012,Tlate,2012,2007.0,2012.0,0.0,1830.0,3237.0
+W1994285159,Detection of brain tumor using neural network,10.1109/icccnt.2013.6726524,2013-07-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2010600341,Detection of brain tumour from MRI image using modified region growing and neural network,10.1179/1743131x12y.0000000018,2013-09-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2032054866,MRI brain image classification using neural networks,10.1109/icceee.2013.6633943,2013-08-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2058760036,Brain Tumor Classification using Discrete Cosine Transform and Probabilistic Neural Network,10.1109/icsipr.2013.6497966,2013-02-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2078194855,Lobe asymmetry-based automatic classification of brain magnetic resonance images,10.1109/iscas.2013.6572146,2013-05-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2129011754,Modified support vector machines for MR brain images recognition,10.1109/codit.2013.6689515,2013-05-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2187456659,"Abnormality Segmentation and Classification of Brain MR Images using Combined Edge, Texture Region Features and Radial basics Function",10.19026/rjaset.6.3507,2013-11-20,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W2312579913,Computer aided detection of tumor in MRI brain images using cascaded correlation neural network,10.1049/ic.2013.0365,2013-01-01,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W3127950313,An Efficient Fuzzy Technique For Detection Of Brain Tumor,10.26634/jse.7.4.2316,2013-06-15,2013,Tlate,2013,2007.0,2013.0,0.0,1830.0,3237.0
+W1863065783,Classification of Brain Tumor Using Neural Network,10.15866/irecos.v9i4.553,2014-04-30,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W1951562033,Pixel-based Bayesian classification for meningioma brain tumor detection using post contrast T&lt;inf&gt;1&lt;/inf&gt;-weighted magnetic resonance image,10.1109/isspit.2014.7300615,2014-12-01,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W1977675577,Brain Tumor Segmentation with Wavelet Watershed and Detection Using Multi-SVM Classifier,10.15866/irecos.v9i11.4497,2014-11-30,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2004439558,Multidimensional Texture Characterization: On Analysis for Brain Tumor Tissues Using MRS and MRI,10.1007/s10278-013-9669-5,2014-02-05,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2070306108,Intelligent Computer Aided Detection of Tumor in MRI Brain Images Using Cascaded Correlation Neural Network Classifier,10.4028/www.scientific.net/amm.626.65,2014-08-01,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2082738326,MRI image classification using GLCM texture features,10.1109/icgccee.2014.6922461,2014-03-01,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2110858095,A Survey on Brain Tumor Detection and Classification System based on Artificial Neural Network,10.5120/15820-4651,2014-03-26,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2114589799,Brain tumor identification using Gaussian Mixture Model features and Decision Trees classifier,10.1109/ciss.2014.6814077,2014-03-01,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2115511861,Design and Comparative Analysis of SVM and PR Neural Network for Classification of Brain Tumour in MRI,10.5120/16101-5287,2014-04-18,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2116896806,Brain Tumor Detection based on Machine Learning Algorithms,10.5120/18036-6883,2014-10-18,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2122495730,Detection of Tumor in MRI Images Using Artificial Neural Networks,10.15662/ijareeie.2014.0309008,2014-09-20,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2151440719,An Efficient Scheme for Brain Tumor Detection of MRI Brain Images Using Euclidean Distance,10.4304/jetwi.6.4.429-434,2014-01-11,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2183203436,Robust Classification of Primary Brain Tumor in MRI Images using Wavelet as the Input of ANFIS,10.19026/rjaset.8.1038,2014-08-20,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2533894008,Classification of Brain Tumor Types in MRI Scans Using Normalized Cross-Correlation in Polynomial Domain,10.1109/fit.2014.59,2014-12-01,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W2780196095,Application of karhunen-loeve transormation for human MRI analysis,10.20535/2312-1807.2014.19.5.38812,2014-10-31,2014,Tlate,2014,2007.0,2014.0,0.0,1830.0,3237.0
+W1508368463,Feature extraction using image mining techniques to identify brain tumors,10.1109/iciiecs.2015.7193248,2015-03-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W1524400700,Brain tumor diagnosis from MRI feature analysis - A comparative study,10.1109/iciiecs.2015.7193137,2015-03-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W1556158994,A simple and intelligent approach for brain MRI classification,10.3233/ifs-141396,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W1839184654,Classification of Brain MRI Images using Computational Intelligent Techniques,10.5120/ijca2015905796,2015-08-18,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2010856534,The brain MRI classification problem from wavelets perspective,10.1117/12.2180561,2015-02-12,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W213114031,Brain Image Classification Using Learning Machine Approach and Brain Structure Analysis,10.1016/j.procs.2015.04.030,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2308961649,Hybrid approach for brain tumor detection and classification in magnetic resonance images,10.1109/ccintels.2015.7437900,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2401810193,Application of Support Vector Machine Classifier for Computer Aided Diagnosis of Brain Tumor from MRI,10.1007/978-3-319-20294-5_45,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2506272526,Brain Tumor Extraction Approach in MRI Images Based on Soft Computing Techniques,10.1109/icinis.2015.29,2015-11-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2511275475,BRAIN TUMOR CLASSIFICATION USING ARTIFICIAL NEURAL NETWORK ON MRI IMAGES,10.15623/ijret.2015.0412042,2015-12-25,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2619734354,Brain Tumor Classification using ProbabilisticNeural Network,10.15680/ijirset.2015.0409165,2015-01-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W606205799,Effect of spider-web-plot in MR brain image classification,10.1016/j.patrec.2015.04.016,2015-09-01,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W636074773,Brain Tumor Classification using Principal Component Analysis and Probabilistic Neural Network,10.5120/21205-3885,2015-06-18,2015,Tlate,2015,2007.0,2015.0,0.0,1830.0,3237.0
+W2310668632,Implementation of Biography Based Neural Clustering (BBNC) with Genetic Processing for Tumor Detection from Medical Images,10.4172/2329-9533.1000121,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2519579976,Early Stage Identification of Localized Brain Atrophy Using Bioimage Processing Algorithms,10.1007/978-981-10-1708-7_120,2016-09-18,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2554633333,Classification of Brain MRI using Wavelet Decomposition and SVM,10.5120/ijca2016912140,2016-11-17,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2575109195,Detection of brain tumor using NNE approach,10.1109/rteict.2016.7808158,2016-05-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2581964080,AUTOMATED SEGMENTATION AND CLASSIFICATION OF MAGNETIC RESONANCE IMAGES FOR BRAIN TUMOR DETECTION,10.15623/ijret.2016.0512012,2016-12-25,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2600069358,Segmentation and classification of brain tumor using wavelet and Zernike based features on MRI,10.1109/icaca.2016.7887944,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2602499291,Feature extraction and selection from MRI images for the brain tumor classification,10.1109/cesys.2016.7889969,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2611504798,Knowledge abstraction from textural features of brain MRI images for diagnosing brain tumor using statistical techniques and associative classification,10.1109/icsmb.2016.7915086,2016-01-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2611622702,A novel data mining approach for brain tumour detection,10.1109/ic3i.2016.7917933,2016-12-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2730293435,MR image feature extraction using advanced statistical matrices,10.1109/scopes.2016.7955759,2016-10-01,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2996227493,ANALYSIS OF DIFFERENT WAVELETS FOR BRAIN IMAGE CLASSIFICATION USING SUPPORT VECTOR MACHINE,10.29284/ijasis.2.1.2016.1-4,2016-06-30,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W3098913461,Brain Tumor Detection and Classification with Feed Forward Back-Prop Neural Network,10.5120/ijca2016910738,2016-07-15,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W4253861679,Brain Tumor Detection Using Texture Characterisation and Classification Based on the Grey-Level Co-Occurrence Matrix,10.37391/ijeer.040204,2016-06-30,2016,Tlate,2016,2007.0,2016.0,0.0,1830.0,3237.0
+W2519698625,Image Classification using MRI Images in Brain Tumor,10.5958/2249-7315.2016.00974.6,2016-01-01,2016,TODlate,2016,2002.0,2017.0,1.0,1077.0,3237.0
+W2593116758,Comparison of Brain Tumor MRI Classification Methods Using Probabilistic Features,10.2316/p.2017.852-059,2017-01-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2593270401,Automatic Brain Tumor Detection in MRI Using Image Processing Techniques,10.11648/j.bsi.20170202.16,2017-03-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2606140507,Detection and Classification of MRI Brain Images For Head/Brain Injury Using Soft Computing Techniques,10.5958/0974-360x.2017.00134.2,2017-01-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2615290756,CANFIS based glioma brain tumor classification and retrieval system for tumor diagnosis,10.1002/ima.22215,2017-05-18,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2718656419,Using Probabilistic Classification Technique and Statistical Features for Brain Magnetic Resonance Imaging (MRI) Classification: An Application of AI Technique in Bio-Science,10.14257/ijbsbt.2016.8.6.10,2017-12-31,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2721461275,Brain Cancer classification Based on Features and Artificial Neural Network,10.17148/ijarcce.2017.6125,2017-01-30,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2735966083,MRI images classification based on software agent,10.1109/ntict.2017.7976135,2017-03-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2746120198,Performance analysis of computer aided brain tumor detection system using ANFIS classifier,10.1002/ima.22232,2017-08-17,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2765825392,Brain tumor classification using mixed method approach,10.1109/icices.2017.8070748,2017-02-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2765825637,Brain tumor detection using SVM classifier,10.1109/ssps.2017.8071613,2017-05-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2767272695,Classification of Hematomas in Brain CT Images Using Support Vector Machine,10.1007/978-981-10-3920-1_39,2017-11-08,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2787389963,Automated system for Brain tumour detection and classification using eXtreme Gradient Boosted decision trees,10.1109/icsoftcomp.2017.8280091,2017-12-01,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2793425405,Real-Time Noise Classification of Medical Image via Online Machine Learning Algorithm,10.14738/aivp.56.4084,2017-12-31,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2801293717,Diagnosis of lesion with statistical method of Anova1 &amp; two ways for multi-MRI images with format. dicom,10.14419/ijet.v7i1.2.9289,2017-12-28,2017,Tlate,2017,2002.0,2017.0,0.0,1077.0,3237.0
+W2332223376,Brain Tumor Detection by using Artificial Neural Network,10.1109/iccceee.2018.8515763,2018-08-01,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2792767808,SVM Classification of Brain images from MRI Scans using Morphological Transformation and GLCM Texture Features,10.1504/ijcsyse.2018.10011250,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2794712043,Classification of brain tumor types using multiclass kernel-based Hellinger decision method for HD-Tree and HD-Forest,10.14419/ijet.v7i1.8571,2018-02-07,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2802469528,Development of an Efficient Cascade Pathological-Brain Detection System using a Median Filter and Quadratic Discriminant Analysis,10.5573/ieiespc.2018.7.2.140,2018-04-30,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2887439240,Fractional Sobel Filter Based Brain Tumor Detection and Segmentation Using Statistical Features and SVM,10.1007/978-981-13-0776-8_15,2018-08-02,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2900486477,A novel feature extraction approach for tumour detection and classification of data based on hybrid SP classifier,10.1504/ijris.2018.10017502,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2902821614,Automated Classification of Cancerous Brain Tumours Using Haarlet Transform and Probabilistic Neural Network,10.1007/978-981-13-2673-8_3,2018-11-28,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W4240059362,A novel feature extraction approach for tumour detection and classification of data based on hybrid SP classifier,10.1504/ijris.2018.096208,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,1077.0,3237.0
+W2912325388,Detection and Classification of Tumour in Brain MRI,10.5815/ijem.2019.01.02,2019-01-08,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W2953717264,Computer aided automatic detection of glioblastoma tumour in the brain using CANFIS classifier,10.1504/ijbet.2019.10022218,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W2959321216,Detection and Classification of Brain Tumors by Analyzing Images from MRI Using the Support Vector Machines (SVM) Algorithm,10.31031/sbb.2019.03.000563,2019-06-24,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W2976677714,A Novel Approach for Brain Tumor Detection Using Hierarchical Centroid Shape Descriptor,10.1007/978-981-13-8942-9_50,2019-09-25,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W2995601881,Novel Method for Brain Tumor Classification Based on Use of Image Entropy and Seven Hu’s Invariant Moments,10.18280/ts.360602,2019-12-29,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W3025324485,"Multiple Sclerosis Detection via Machine Learning Algorithm, Accurate Simulated Database 3D MRI to 2D Images, using value of Binary Pattern Classification - A Case Study",10.1109/coginfocom47531.2019.9089962,2019-10-01,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W3181329501,Detection of Brain Tumor Using Combination of BWT and K-SVM,10.2139/ssrn.3429564,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4213308333,Combining Wavelet statistical texture and recurrent neural network for tumour detection and classification over MRI,10.35940/ijeat.f9388.088619,2019-08-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4241552808,Exploring Statistical Parameters of Machine Learning Techniques for Detection and Classification of Brain Tumor,10.35940/ijitee.j9860.0881019,2019-08-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4244463753,Diagnosis and Classification of Brain Tumor,10.35940/ijeat.f8767.109119,2019-10-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4244537949,Cumulant Features based Classification of Brain MR Images using ANN and LS-SVM Algorithm,10.35940/ijitee.k2431.0981119,2019-09-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4247835571,ABC Based Neural Network Method for Brain Tumor Identification from MRI and CT Images,10.35940/ijrte.d7677.118419,2019-11-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4251866118,Computer aided automatic detection of glioblastoma tumour in the brain using CANFIS classifier,10.1504/ijbet.2019.100557,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4252643920,A Novel Classification of MRI Brain Images using ANFIS and 3D Reconstruction,10.35940/ijeat.a3082.109119,2019-10-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W4255080533,"MRI Brain Image Classification Based on S-Transform, Sammon Mapping and Naïve Bayes Classifier",10.35940/ijitee.l3202.1081219,2019-10-30,2019,Tlate,2019,2002.0,2019.0,0.0,1077.0,3237.0
+W2986870600,"Detection and recognition of brain tumor based on DWT, PCA and ANN",10.11591/ijeecs.v18.i1.pp56-63,2020-04-01,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W2999630680,Segmentation and Classification of Primary Brain Tumor Using Multilayer Perceptron,10.1007/978-3-030-37218-7_86,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3020860518,ON-Line MRI Image Selection and Tumor Classification using Artificial Neural Network,10.30526/33.1.2363,2020-01-20,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3031635573,An MR image classification scheme based on fourier moment analysis and linear support vector machine,10.1080/02522667.2020.1734296,2020-05-26,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3082453991,Enhanced and Effective Computerized Multi Layered Perceptron based Back Propagation Brain Tumor Detection with Gaussian Filtering,10.1109/icirca48905.2020.9182921,2020-07-01,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3097084764,A Review on Some Classification Methods of Brain Tumor MRI Datasets,10.32628/cseit2062114,2020-04-15,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3106920194,An Efficient Region of Interest Detection and Segmentation in MRI Images Using Optimal ANFIS Network,10.1007/978-981-15-7834-2_50,2020-11-24,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3114092738,An Intelligent System for Classification of Brain Tumours With GLCM and Back Propagation Neural Network,10.1109/iceca49313.2020.9297541,2020-11-05,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3118790212,A Novel Algorithm to Detect Brain Tumor using Staged-Type-II Fuzzy Classifier,10.1109/ssci47803.2020.9308426,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W4237407513,Image Processing Concepts for Brain Tumor MRI Image Classification,10.35940/ijitee.j7419.0891020,2020-08-30,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W4247741195,"Brain Tumor Classification and S egmentation using DTCW Transform , Back Propagation Neural Network and Spatial Fuzzy C Means Clustering",10.35940/ijitee.l2489.039520,2020-03-30,2020,Tfirst,2020,2020.0,2020.0,0.0,3237.0,3237.0
+W3125689612,MRI Probabilistic Neural Network Screening System: a benign and malignant recognition case study,10.24996/ijs.2021.si.1.22,2021-01-13,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W3148528323,Automatic brain tumour detection using image processing and data mining techniques,10.1504/ijitm.2021.10036778,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W3158940658,A machine learning classification approach based glioma brain tumor detection,10.1002/ima.22590,2021-04-29,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W3177494830,HMM Model for Brain Tumor Detection and Classification,10.1007/978-981-16-1295-4_35,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W3195235356,Brain Tumor Detection Using Machine Learning in MR Images,10.1109/csnt51715.2021.9509695,2021-06-18,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W3200681532,ANN-Based Brain Tumor Classification: Performance Analysis Using K-Means and FCM Clustering With Various Training Functions,10.1201/9781003172772-6,2021-09-16,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W3217466913,Automated Brain Tumor Detection Model Using Modified Intrinsic Extrema Pattern based Machine Learning Classifier,10.1109/icecct52121.2021.9616764,2021-09-15,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W4200179201,Advanced Technique for Classification and Detection of Brain Tumor in Magnetic Resonance Images,10.51201/jusst/21/09644,2021-10-04,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W4200385937,Powerful and Novel Tumour Detection in Brain MRI Images Employing Hybrid Computational Techniques,10.3233/apc210279,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W4206422104,Extricating Brain Tumor in MRI Images with the aid of MATLAB software,10.22214/ijraset.2021.35578,2021-07-10,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W4206812219,Supervised Classification Approaches for Brain Tumour Classification Using Fused Wavelet Features,10.37506/ijfmt.v15i2.14943,2021-03-24,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W4244807670,Classification &amp; Feature extraction of Brain tumor from MRI Images using Modified ANN Approach,10.37391/ijeer.090202,2021-06-30,2021,Tlate,2021,2020.0,2021.0,0.0,3237.0,3237.0
+W4224219694,Analysis of brain tumour MRI with stress level using frequency analysis,10.53730/ijhs.v6ns3.6197,2022-04-17,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4225107702,Hybridized Deep Neural Network Using Adaptive Rain Optimizer Algorithm for Multi-Grade Brain Tumor Classification of MRI Images,10.54963/dtra.v1i1.28,2022-01-26,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4225939400,An MRI based approach for measuring the size of brain tumors,10.1063/5.0078330,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4226443477,A Conceptual and Effective Scheme for Brain Tumor Identification Using Robust Random Forest Classifier,10.1007/978-981-16-7618-5_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4290018445,Machine learning approach for automatic brain tumour detection using patch-based feature extraction and classification,10.1504/ijbet.2022.124665,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4293093675,Brain Tumor Classification via Optimal Feature Selection and Optimal Trained Neural Network,10.1109/conit55038.2022.9848013,2022-06-24,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4293239955,Detection and Diagnosis of Brain Tumor Using Wavelet Transform and Machine Learning Model,10.9756/iajir/v9i1/iajir0901,2022-04-28,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4296949393,Brain Tumor Classification using a Support Vector Machine,10.5120/ijca2022922347,2022-09-24,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4312990818,Enchodroma Tumor Detection From MRI Images Using SVM Classifier,10.4018/978-1-6684-7544-7.ch054,2022-09-09,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4317987759,Machine learning based CAD system,10.1109/sta56120.2022.10019088,2022-12-19,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4320715332,A Machine Learning Approach for The Brain Tumor Classification Using MR Imaging,10.3390/mol2net-08-13943,2022-12-31,2022,Tlate,2022,2020.0,2022.0,0.0,3237.0,3237.0
+W4320502922,Edge Detection of MRI Brain Images Based on Segmentation and Classification Using Support Vector Machines and Neural Networks Pattern Recognition,10.1007/978-3-031-21216-1_11,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4386427269,Design of Adaptive Gabor Filter Bank for Feature Extraction of MRI Images and Classification using Support Vector Machine,10.1109/conecct57959.2023.10234741,2023-07-14,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4386695606,New Proposed Mixed Transforms: CAW and FAW and Their Application in Medical Image Classification,10.11113/ijic.v13n1-2.414,2023-09-13,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4386710067,Automated Classification of Brain Tumor Images Employing DWT and Deep Neural Networks,10.55041/ijsrem25688,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4386898330,BRAIN TUMOR DETECTION WITH MRI IMAGE USING ANISOTROPHIC FILTER AND SEGMENTATION,10.55041/ijsrem25764,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4386920108,Multilayer Perceptron for Brain Image Classification using Stationary Wavelets,10.1109/icaiss58487.2023.10250708,2023-08-23,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4386968938,Multiclass Classification of Brain MRI through DWT and GLCM Feature Extraction with Various Machine Learning Algorithms,10.17762/ijritcc.v11i7.8003,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4388144771,Enhanced System for Computer-Aided Detection of MRI Brain Tumors,10.14569/ijacsa.2023.0141028,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4389428891,A Model of a Two-Stage Classification System for Glial Tumors in Magnetic Resonance Imaging,10.1109/icai58806.2023.10339009,2023-10-05,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4390045437,Machine Learning Techniques to Classify Brain Tumor,10.1109/iiceta57613.2023.10351260,2023-07-15,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4390045509,Enactment of KNN in Brain Tumor Recognition: A Censorious Explication,10.1109/iiceta57613.2023.10351255,2023-07-15,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0
+W4391585343,Optimized classification system for MRIs with MOO technique and SVM,10.1109/ssd58187.2023.10411195,2023-02-20,2023,Tlate,2023,2020.0,2023.0,0.0,3237.0,3237.0

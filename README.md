@@ -21,14 +21,17 @@ Total: 540 configurations.
 ## Re-execution
 
 The pipeline is relocatable. From a fresh clone, set the Python interpreter and
-the external filtered-data directory, then submit the complete dependency
-chain:
+the processed-data root, then choose an explicit execution mode:
 
 ```bash
 export PYTHON_BIN="/path/to/topic_modeling_gpu_py310/bin/python"
-export FILTERED_DIR="/path/to/02_SEPARATE_TOPIC_ANALYSIS/outputs/by_topic"
-bash scripts/submit_topic_modeling_pipeline_cluster.sh
+export FILTERED_DIR="/path/to/data/processed"
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode historical-reuse
 ```
+
+Use `--mode verified-recompute` instead to build new embeddings and runs with
+the pinned model revisions. The two modes never mix their embedding artifacts.
 
 The final collection stage intentionally fails unless it finds exactly 540
 unique configuration summaries (`config_id` 0 through 539). See
@@ -65,7 +68,8 @@ unique configuration summaries (`config_id` 0 through 539). See
 The stable full-pipeline entry point remains:
 
 ```bash
-bash scripts/submit_topic_modeling_pipeline_cluster.sh
+bash scripts/submit_topic_modeling_pipeline_cluster.sh \
+  --mode historical-reuse
 ```
 
 SLURM jobs call the grouped implementation paths directly. When moving a
@@ -83,3 +87,7 @@ Large experimental artifacts are not included in this repository:
 - cluster logs
 
 These files are stored separately on the LIP6 cluster.
+
+## Cluster data layout
+
+See [`docs/CLUSTER_LAYOUT.md`](docs/CLUSTER_LAYOUT.md) for the portable GitLab/cluster organization and path conventions.

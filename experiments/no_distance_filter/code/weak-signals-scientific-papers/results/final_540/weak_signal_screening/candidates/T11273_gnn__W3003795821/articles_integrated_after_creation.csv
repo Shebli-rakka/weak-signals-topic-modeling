@@ -1,0 +1,299 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2782554945,Curriculum Learning for Heterogeneous Star Network Embedding via Deep Reinforcement Learning,10.1145/3159652.3159711,2018-02-02,2018,TOAlate,2018,2020.0,2021.0,3.0,200.0,200.0
+W2789042518,Deep Collective Classification in Heterogeneous Information Networks,10.1145/3178876.3186106,2018-01-01,2018,TOAlate,2018,2020.0,2021.0,3.0,200.0,200.0
+W2981223243,GraphInception: Convolutional Neural Networks for Collective Classification in Heterogeneous Information Networks,10.1109/tkde.2019.2947458,2019-01-01,2019,TOAlate,2019,2020.0,2021.0,2.0,200.0,200.0
+W2999693458,Meta-GNN,10.1145/3341161.3342859,2019-08-27,2019,TOAlate,2019,2020.0,2021.0,2.0,200.0,200.0
+W3007407495,Non-local Attention Learning on Large Heterogeneous Information Networks,10.1109/bigdata47090.2019.9006463,2019-12-01,2019,TOAlate,2019,2020.0,2021.0,2.0,200.0,200.0
+W2997461192,An Attention-Based Graph Neural Network for Heterogeneous Structural Learning,10.1609/aaai.v34i04.5833,2020-04-03,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3010597664,WMGCN: Weighted Meta-Graph Based Graph Convolutional Networks for Representation Learning in Heterogeneous Networks,10.1109/access.2020.2977332,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3012646920,Task-Oriented Genetic Activation for Large-Scale Complex Heterogeneous Graph Embedding,10.1145/3366423.3380230,2020-04-20,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3066186145,HEAM: Heterogeneous Network Embedding with Automatic Meta-path Construction,10.1007/978-3-030-55130-8_27,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3080220224,Multi-modal Network Representation Learning,10.1145/3394486.3406475,2020-08-20,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3080590811,HGCN: A Heterogeneous Graph Convolutional Network-Based Deep Learning Model Toward Collective Classification,10.1145/3394486.3403169,2020-08-20,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3084222834,SR-HGAT: Symmetric Relations Based Heterogeneous Graph Attention Network,10.1109/access.2020.3022664,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3088802008,Link Inference via Heterogeneous Multi-view Graph Neural Networks,10.1007/978-3-030-59410-7_48,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3088939354,Semantic Enhanced Top-k Similarity Search on Heterogeneous Information Networks,10.1007/978-3-030-59419-0_7,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3089094711,mSHINE: A Multiple-meta-paths Simultaneous Learning Framework for Heterogeneous Information Network Embedding,10.1109/tkde.2020.3025464,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3089959590,Heterogeneous Information Network Embedding with Convolutional Graph Attention Networks,10.1109/ijcnn48605.2020.9206610,2020-07-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3091034095,W-Com2Vec: A topic-driven meta-path- based intra-community embedding for content-based heterogeneous information network,10.3233/ida-194843,2020-09-30,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3091434197,Meta-Path Generation Online for Heterogeneous Network Embedding,10.1109/ijcnn48605.2020.9206882,2020-07-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3107721972,Mix2Vec: Unsupervised Mixed Data Representation,10.1109/dsaa49011.2020.00024,2020-10-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3109145515,CO2Vec: Embeddings of Co-Ordered Networks Based on Mutual Reinforcement,10.1109/dsaa49011.2020.00027,2020-10-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3112602881,A Semantic Aware Meta-Path Model for Heterogeneous Network Representation Learning,10.1109/access.2020.3043269,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3113770502,GAHNE: Graph-Aggregated Heterogeneous Network Embedding,10.1109/ictai50040.2020.00157,2020-11-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3126197523,Tree Structure-Aware Graph Representation Learning via Integrated Hierarchical Aggregation and Relational Metric Learning,10.1109/icdm50108.2020.00052,2020-11-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3137564625,MLANE: Meta-Learning Based Adaptive Network Embedding,10.1109/bigdata50022.2020.9377928,2020-12-10,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W3142979823,GAN-based Complex Semantics Augmented Heterogeneous Information Network Embedding,10.1109/bigdia51454.2020.00047,2020-12-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W4240062029,Heterogeneous Hyperedge Convolutional Network,10.32604/cmc.2020.011609,2020-01-01,2020,TODlate,2020,2020.0,2021.0,1.0,200.0,200.0
+W2990487322,MixSp: A Framework for Embedding Heterogeneous Information Networks With Arbitrary Number of Node and Edge Types,10.1109/tkde.2019.2955945,2021-06-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3088609916,Attention-Aware Encoder–Decoder Neural Networks for Heterogeneous Graphs of Things,10.1109/tii.2020.3025592,2021-04-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3092470702,Learning Embeddings Based on Global Structural Similarity in Heterogeneous Networks,10.1109/mis.2020.3027677,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3096365805,Large-scale online multi-view graph neural network and applications,10.1016/j.future.2020.10.018,2021-03-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3099749441,Link prediction in heterogeneous information networks: An improved deep graph convolution approach,10.1016/j.dss.2020.113448,2021-02-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3118882610,CMG2Vec: A composite meta-graph based heterogeneous information network embedding approach,10.1016/j.knosys.2020.106661,2021-03-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3130120950,Heterogeneous Hypergraph Variational Autoencoder for Link Prediction,10.1109/tpami.2021.3059313,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3131850459,Attributed Heterogeneous Network Embedding for Link Prediction,10.1007/978-3-030-69886-7_9,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3133594215,CHNE: Context-aware Heterogeneous Network Embedding,10.1109/bigcomp51126.2021.00074,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3137933686,A survey on heterogeneous network representation learning,10.1016/j.patcog.2021.107936,2021-08-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3144932260,Learning On Heterogeneous Graphs Using High-Order Relations,10.1109/icassp39728.2021.9413417,2021-06-06,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3151728914,KG2Vec: A node2vec-based vectorization model for knowledge graph,10.1371/journal.pone.0248552,2021-03-30,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3156968278,Self-Supervised Learning of Contextual Embeddings for Link Prediction in Heterogeneous Networks,10.1145/3442381.3450060,2021-04-19,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3157706510,W-MMP2Vec: Topic-driven network embedding model for link prediction in content-based heterogeneous information network,10.3233/ida-205168,2021-04-20,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3159283119,PGRA: Projected graph relation-feature attention network for heterogeneous information network embedding,10.1016/j.ins.2021.04.070,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3159723170,Learning the Implicit Semantic Representation on Graph-Structured Data,10.1007/978-3-030-73194-6_1,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3161072801,Heterogeneous Graph Propagation Network,10.1109/tkde.2021.3079239,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3167467900,Multiple clusterings of heterogeneous information networks,10.1007/s10994-021-06000-y,2021-06-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3168811791,Revisiting Graph Neural Networks for Node Classification in Heterogeneous Graphs,10.1109/icme51207.2021.9428354,2021-07-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3170278102,FallbackWalk: A Random Walk Based Fallback for Heterogeneous Information Network,10.1109/icccbda51879.2021.9442589,2021-04-24,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3171583818,Attributed Heterogeneous Network Embedding Based on Graph Convolutional Neural Network,10.1109/cisce52179.2021.9446004,2021-05-14,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3173429910,GraphMSE: Efficient Meta-path Selection in Semantically Aligned Feature Space for Graph Neural Networks,10.1609/aaai.v35i5.16544,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3174486806,DDHH: A Decentralized Deep Learning Framework for Large-scale Heterogeneous Networks,10.1109/icde51399.2021.00196,2021-04-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3174830053,Local Structural Aware Heterogeneous Information Network Embedding Based on Relational Self-Attention Graph Neural Network,10.1109/access.2021.3090055,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3176047499,Leveraging Meta-path Contexts for Classification in Heterogeneous Information Networks,10.1109/icde51399.2021.00084,2021-04-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3178951948,Heterogeneous Information Network Embedding with Adversarial Disentangler,10.1109/tkde.2021.3096231,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3184838450,Representation learning using Attention Network and CNN for Heterogeneous networks,10.1016/j.eswa.2021.115628,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3189626311,Interpretable and Efficient Heterogeneous Graph Convolutional Network,10.1109/tkde.2021.3101356,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3194078153,The 4th Workshop on Heterogeneous Information Network Analysis and Applications (HENA 2021),10.1145/3447548.3469445,2021-08-14,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3196742759,AttrHIN: Network Representation Learning Method for Heterogeneous Information Network,10.1109/access.2021.3110200,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3199923598,PHGNN: Position-aware Graph Neural Network for Heterogeneous Graph Embedding,10.1109/ijcnn52387.2021.9533575,2021-07-18,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3200590570,AHNA: Adaptive representation learning for attributed heterogeneous networks,10.1002/int.22664,2021-09-15,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3200592478,Representation Learning on Multi-layered Heterogeneous Network,10.1007/978-3-030-86520-7_25,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3200633302,Sequence Contained Heterogeneous Graph Neural Network,10.1109/ijcnn52387.2021.9533391,2021-07-18,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3200650376,Attention-aware heterogeneous graph neural network,10.26599/bdma.2021.9020008,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3200804773,Heterogeneous Graph Gated Attention Network,10.1109/ijcnn52387.2021.9533711,2021-07-18,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3204063499,Heterogeneous Graph Embedding Based on Edge-aware Neighborhood Convolution,10.1109/ijcnn52387.2021.9534203,2021-07-18,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3205731400,Higher-Order Attribute-Enhancing Heterogeneous Graph Neural Networks,10.1109/tkde.2021.3074654,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3206323083,Heterogeneous Information Network Representation Learning Framework Based on Graph Attention Network,10.11999/jeit200034,2021-04-20,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3208301480,Relation Prediction via Graph Neural Network in Heterogeneous Information Networks with Missing Type Information,10.1145/3459637.3482384,2021-10-26,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3208308319,MSGCN: Multi-Subgraph Based Heterogeneous Graph Convolution Network Embedding,10.3390/app11219832,2021-10-21,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3209694784,Neural PathSim for Inductive Similarity Search in Heterogeneous Information Networks,10.1145/3459637.3482454,2021-10-26,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3210249909,Topic-aware Heterogeneous Graph Neural Network for Link Prediction,10.1145/3459637.3482485,2021-10-26,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W3213979931,Meta-neighbor Aggregated Graph Attention Network for Heterogeneous Graph Representation,10.1109/iccc52777.2021.9580337,2021-07-28,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4200376103,Exploiting Triangle Patterns for Heterogeneous Graph Attention Network,10.1007/978-3-030-92231-3_7,2021-12-08,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4200531663,Heterogeneous Network Embedding With Enhanced Event Awareness Via Triplet Network,10.1109/nana53684.2021.00047,2021-10-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4205232924,Combined Metapath Based Attention Network for Heterogenous Networks Node Classification,10.1145/3503047.3503109,2021-11-26,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4206006227,HNECV: Heterogeneous Network Embedding via Cloud Model and Variational Inference,10.1007/978-3-030-93046-2_63,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4206044214,Label Preserved Heterogeneous Network Embedding,10.1007/978-3-030-92270-2_11,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4206929635,Heterogeneous Graph Neural Architecture Search,10.1109/icdm51629.2021.00124,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4206940663,StarGAT: Star-Shaped Hierarchical Graph Attentional Network for Heterogeneous Network Representation Learning,10.1109/icdm51629.2021.00144,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4207002557,Deep Generation of Heterogeneous Networks,10.1109/icdm51629.2021.00049,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4207022248,Heterogeneous Graph Neural Network with Distance Encoding,10.1109/icdm51629.2021.00135,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210316355,Structure-Preserved Heterogeneous Graph Representation,10.1007/978-981-16-6166-2_3,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210399169,Introduction,10.1007/978-981-16-6166-2_1,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210441873,Emerging Topics of Heterogeneous Graph Representation,10.1007/978-981-16-6166-2_6,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210507342,The State-of-the-Art of Heterogeneous Graph Representation,10.1007/978-981-16-6166-2_2,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210513314,Platforms and Practice of Heterogeneous Graph Representation Learning,10.1007/978-981-16-6166-2_10,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210608431,Future Research Directions,10.1007/978-981-16-6166-2_11,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210735037,Attribute-Assisted Heterogeneous Graph Representation,10.1007/978-981-16-6166-2_4,2021-11-05,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4210955532,"Network Embedding: Theories, Methods, and Applications",10.2200/s01063ed1v01y202012aim048,2021-03-22,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W4285544886,Network Embedding for Heterogeneous Graphs,10.1007/978-3-031-01590-8_9,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,200.0,200.0
+W2883734673,Representation Learning for Classification in Heterogeneous Graphs with Application to Social Networks,10.1145/3201603,2018-07-20,2018,TOAlate,2018,2020.0,2022.0,4.0,200.0,200.0
+W3012871709,Heterogeneous Graph Transformer,10.1145/3366423.3380027,2020-04-20,2020,TODlate,2020,2020.0,2022.0,2.0,200.0,200.0
+W3094094218,Towards Locality-Aware Meta-Learning of Tail Node Embeddings on Networks,10.1145/3340531.3411910,2020-10-19,2020,TODlate,2020,2020.0,2022.0,2.0,200.0,200.0
+W3111515166,Decoupling graph convolutional networks for large-scale supervised classification,10.1016/j.procs.2020.11.035,2020-01-01,2020,TODlate,2020,2020.0,2022.0,2.0,200.0,200.0
+W3118220192,Modeling Context Pair Interaction for Pairwise Tasks on Graphs,10.1145/3437963.3441744,2021-03-08,2021,TODlate,2021,2020.0,2022.0,1.0,200.0,200.0
+W3166222118,Dropout Graph Product for Improved Relationship Discovery Across Multiple Heterogeneous Graphs,10.1109/access.2021.3087185,2021-01-01,2021,TODlate,2021,2020.0,2022.0,1.0,200.0,200.0
+W3166423611,Pre-training on Large-Scale Heterogeneous Graph,10.1145/3447548.3467396,2021-08-14,2021,TODlate,2021,2020.0,2022.0,1.0,200.0,200.0
+W3169933688,HGK-GNN,10.1145/3447548.3467429,2021-08-14,2021,TODlate,2021,2020.0,2022.0,1.0,200.0,200.0
+W3175971420,Heterogeneous Graph Structure Learning for Graph Neural Networks,10.1609/aaai.v35i5.16600,2021-05-18,2021,TODlate,2021,2020.0,2022.0,1.0,200.0,200.0
+W4285378361,Are we really making much progress?,10.1145/3447548.3467350,2021-08-14,2021,TODlate,2021,2020.0,2022.0,1.0,200.0,200.0
+W3014537556,RHINE: Relation Structure-Aware Heterogeneous Information Network Embedding,10.1109/tkde.2020.2982898,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3023845949,mg2vec: Learning Relationship-Preserving Heterogeneous Graph Representations via Metagraph Embedding,10.1109/tkde.2020.2992500,2022-03-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3024257429,Dynamic Heterogeneous Information Network Embedding With Meta-Path Based Proximity,10.1109/tkde.2020.2993870,2022-03-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3114303065,Heterogeneous Network Representation Learning: A Unified Framework With Survey and Benchmark,10.1109/tkde.2020.3045924,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3143205592,Walking With Attention: Self-Guided Walking for Heterogeneous Graph Embedding,10.1109/tkde.2021.3069983,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3164473340,Heterogeneous Graph Representation Learning with Relation Awareness,10.1109/tkde.2022.3160208,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3172503809,MHNF: Multi-Hop Heterogeneous Neighborhood Information Fusion Graph Representation Learning,10.1109/tkde.2022.3186158,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3199726267,HIN2Grid: A disentangled CNN-based framework for heterogeneous network learning,10.1016/j.eswa.2021.115823,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3202298983,Heterogeneous graph embedding by aggregating meta-path and meta-structure through attention mechanism,10.1016/j.neucom.2021.10.001,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3207061671,CoarSAS2hvec: Heterogeneous Information Network Embedding with Balanced Network Sampling,10.3390/e24020276,2022-02-14,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3210073855,Megnn: Meta-path extracted graph neural network for heterogeneous graph representation learning,10.1016/j.knosys.2021.107611,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3216568231,Heterogeneous graph convolutional network with local influence,10.1016/j.knosys.2021.107699,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4200398959,Heterogeneous graph neural networks with denoising for graph embeddings,10.1016/j.knosys.2021.107899,2022-02-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4205096726,Heterogeneous Graph Neural Networks,10.1007/978-981-16-6054-2_16,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4205646925,ABLE: Meta-Path Prediction in Heterogeneous Information Networks,10.1145/3494558,2022-01-08,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4210547182,Heterogeneous Graph Representation Learning and Applications,10.1007/978-981-16-6166-2,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4212874394,Cluster-Aware Heterogeneous Information Network Embedding,10.1145/3488560.3498385,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4213068984,AngHNE,10.1145/3488560.3498510,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4213086502,Interpretable Relation Learning on Heterogeneous Graphs,10.1145/3488560.3498508,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4213128466,Dynamic Heterogeneous User Generated Contents-Driven Relation Assessment via Graph Representation Learning,10.3390/s22041402,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4221093201,SchemaWalk: Schema Aware Random Walks for Heterogeneous Graph Embedding,10.1145/3487553.3524728,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4224324119,Collaborative Knowledge Distillation for Heterogeneous Information Network Embedding,10.1145/3485447.3512209,2022-04-25,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4225283329,Heterogeneous Graph Node Classification With Multi-Hops Relation Features,10.1109/icassp43922.2022.9746392,2022-05-23,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4225794780,Toward an Adaptive Skip-Gram Model for Network Representation Learning,10.1109/access.2022.3164670,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4226010993,Heterogeneous graph embedding with single-level aggregation and infomax encoding,10.1007/s10994-022-06160-5,2022-04-05,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4226115637,Approximate personalized propagation for unsupervised embedding in heterogeneous graphs,10.1016/j.ins.2022.04.002,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4226204438,Space4HGNN,10.1145/3477495.3531720,2022-07-06,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4226291731,Representation Learning in Heterogeneous Information Networks Based on Hyper Adjacency Matrix,10.1007/978-3-031-00123-9_60,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4283122448,Semantic enhanced Top-k similarity search on weighted HIN,10.1007/s00521-022-07339-6,2022-06-18,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4283718688,Position encoding for heterogeneous graph neural networks,10.1117/12.2639209,2022-07-22,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4283761696,Latent Influence Based Self-Attention Framework for Heterogeneous Network Embedding,10.1587/transinf.2021edl8093,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4283806386,MMAN: Metapath Based Multi-Level Graph Attention Networks for Heterogeneous Network Embedding (Student Abstract),10.1609/aaai.v36i11.21639,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4285194161,Explicit Message-Passing Heterogeneous Graph Neural Network,10.1109/tkde.2022.3185128,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4285605745,SGAT: Simplicial Graph Attention Network,10.24963/ijcai.2022/443,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4288081186,Heterogeneous Network Embedding Based on Random Walks of Type and Inner Constraint,10.3390/math10152623,2022-07-27,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4288808421,Latent neighborhood-based heterogeneous graph representation,10.1016/j.neunet.2022.07.028,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4289534032,"Uniting Heterogeneity, Inductiveness, and Efficiency for Graph Representation Learning (Extended Abstract)",10.1109/icde53745.2022.00143,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4290948206,Multiplex Heterogeneous Graph Convolutional Network,10.1145/3534678.3539482,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4291653205,LEHAN: Link-Feature Enhanced Heterogeneous Graph Attention Network,10.1109/access.2022.3198941,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4292260091,MFHE: Multi-View Fusion-Based Heterogeneous Information Network Embedding,10.3390/app12168218,2022-08-17,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4292267310,Collaborative representation learning for nodes and relations via heterogeneous graph neural network,10.1016/j.knosys.2022.109673,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4293151331,HIRE: Distilling high-order relational knowledge from heterogeneous graph neural networks,10.1016/j.neucom.2022.08.022,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4295788917,PF-HIN:Pre-Training for Heterogeneous Information Networks,10.1109/tkde.2022.3206597,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4298616241,Personalised meta-path generation for heterogeneous graph neural networks,10.1007/s10618-022-00862-z,2022-10-02,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4306317244,OpenHGNN: An Open Source Toolkit for Heterogeneous Graph Neural Network,10.1145/3511808.3557664,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4306317368,A Simple Meta-path-free Framework for Heterogeneous Network Embedding,10.1145/3511808.3557223,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4306317442,PyDHNet: A Python Library for Dynamic Heterogeneous Network Representation Learning and Evaluation,10.1145/3511808.3557181,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4306999348,THE PROGRESS OF THE HETEROGENEOUS NEURAL NETWORK,10.37539/0929.2022.37.57.003,2022-10-21,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4308995321,Towards a systematic multi-modal representation learning for network data,10.1145/3563766.3564108,2022-11-14,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4309125008,Heterogeneous Graph Neural Networks,10.1007/978-3-031-16174-2_4,2022-11-17,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4310376439,An Attention-Based Adversarial Disentangle Heterogeneous Embedding for Improving Node Classification,10.1080/01969722.2022.2151172,2022-11-30,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4312325544,A Double-layer Attention Heterogeneous Graph Neural Network Based on Coupled P System,10.1109/aemcse55572.2022.00088,2022-04-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4312731321,Heterogeneous information networks,10.14778/3554821.3554901,2022-08-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4312737388,Heterogeneous Graph Neural Network with Hypernetworks for Knowledge Graph Embedding,10.1007/978-3-031-19433-7_17,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4316923917,Heterogeneous Network Representation Learning Based on Adaptive Multi-channel Graph Convolution,10.1007/978-3-031-24521-3_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4317515942,Embedding Representation of Academic Heterogeneous Information Networks Based on Federated Learning,10.1109/ccis57298.2022.10016355,2022-11-26,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4318609270,Sparse Representation for Heterogeneous Information Networks,10.2139/ssrn.4179869,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4318828902,Revisiting Link Prediction on Heterogeneous Graphs with a Multi-view Perspective,10.1109/icdm54844.2022.00046,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4319309674,SUMSHINE: Scalable Unsupervised Multi-Source Heterogeneous Information Network Embeddings,10.1109/ickg55886.2022.00012,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4319309797,PropInit: Scalable Inductive Initialization for Heterogeneous Graph Neural Networks,10.1109/ickg55886.2022.00009,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4319586095,Deep Heterogeneous Graph Neural Networks via Similarity Regularization Loss and Hierarchical Fusion,10.1109/icdmw58026.2022.00104,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4320025322,Relation Heterogeneous Graph Neural Network,10.1109/iccwamtip56608.2022.10016506,2022-12-16,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4321511640,A Graph Neural Network with Type-Feature Attention for Node Classification on Heterogeneous Graphs,10.1109/icarce55724.2022.10046551,2022-12-16,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4321636644,HGL: Accelerating Heterogeneous GNN Training with Holistic Representation and Optimization,10.1109/sc41404.2022.00077,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4323061031,NorBERT: NetwOrk Representations Through BERT for Network Analysis &amp; Management,10.1109/mascots56607.2022.00012,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4360764284,HeteroGenius: An Improvised ‘Intelligence’ in Heterogeneous Graph Transformers,10.1109/icmla55696.2022.00093,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W4385572692,MetaFill: Text Infilling for Meta-Path Generation on Heterogeneous Information Networks,10.18653/v1/2022.emnlp-main.341,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,200.0,200.0
+W3032806675,TransN: Heterogeneous Network Representation Learning by Translating Node Embeddings,10.1109/icde48307.2020.00057,2020-04-01,2020,TODlate,2020,2020.0,2023.0,3.0,200.0,200.0
+W3094859785,GripNet: Graph information propagation on supergraph for heterogeneous graphs,10.1016/j.patcog.2022.108973,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W3108202858,"A Survey on Heterogeneous Graph Embedding: Methods, Techniques, Applications and Sources",10.1109/tbdata.2022.3177455,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W3198399091,HMSG: Heterogeneous graph neural network based on Metapath SubGraph learning,10.1016/j.knosys.2023.110930,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W3215556681,GCN for HIN via Implicit Utilization of Attention and Meta-Paths,10.1109/tkde.2021.3130712,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4205339518,DeHIN: A Decentralized Framework for Embedding Large-Scale Heterogeneous Information Networks,10.1109/tkde.2022.3141951,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4205873986,HGATE: Heterogeneous Graph Attention Auto-Encoders,10.1109/tkde.2021.3138788,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4226020006,Semantic Tradeoff for Heterogeneous Graph Embedding,10.1109/tcss.2022.3163471,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4296640258,Meta-HGT: Metapath-aware HyperGraph Transformer for heterogeneous information network embedding,10.1016/j.neunet.2022.08.028,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4297379527,Hypergraph Transformer Neural Networks,10.1145/3565028,2023-04-07,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4309193724,A robust feature reinforcement framework for heterogeneous graphs neural networks,10.1016/j.future.2022.11.009,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4311752818,Heterogeneous graphlets-guided network embedding via eulerian-trail-based representation,10.1016/j.ins.2022.12.009,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4312331995,Heterogeneous Graph Neural Network With Multi-View Representation Learning,10.1109/tkde.2022.3224193,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4312729251,Learning Bi-Typed Multi-Relational Heterogeneous Graph Via Dual Hierarchical Attention Networks,10.1109/tkde.2022.3221099,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4317721443,Robust representation learning for heterogeneous attributed networks,10.1016/j.ins.2023.01.038,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4317810022,Learning Heterogeneous Graph Embedding with Metapath-Based Aggregation for Link Prediction,10.3390/math11030578,2023-01-21,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4318477386,Heterogeneous Graph Transformer for Meta-structure Learning with Application in Text Classification,10.1145/3580508,2023-05-22,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4319318244,Unsupervised Embedding Learning for Large-Scale Heterogeneous Networks Based on Metapath Graph Sampling,10.3390/e25020297,2023-02-04,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4319793241,HINChip: Heterogeneous Information Network Representation with Community Hierarchy Preserving,10.1016/j.knosys.2023.110343,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4320037796,A Top-k Similarity Node Search Method Based on Convolutional Neural Network in Complex Network,10.1007/978-981-19-6613-2_70,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4320482389,Source-Aware Embedding Training on Heterogeneous Information Networks,10.1162/dint_a_00200,2023-02-11,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4323543166,Heterogeneous Graph Convolutional Network Based on Correlation Matrix,10.1016/j.bdr.2023.100379,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4323669763,HetReGAT-FC: Heterogeneous Residual Graph Attention Network via Feature Completion,10.1016/j.ins.2023.03.034,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4328125665,Heterogeneous Graph Purification Network: Purifying Noisy Heterogeneity without Metapaths,10.3390/app13063989,2023-03-21,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4361247926,SR-HGN: Semantic- and Relation-Aware Heterogeneous Graph Neural Network,10.1016/j.eswa.2023.119982,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4361291551,Relation-Aware Weighted Embedding for Heterogeneous Graphs,10.5755/j01.itc.52.1.32390,2023-03-28,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4361860392,muxGNN: Multiplex Graph Neural Network for Heterogeneous Graphs,10.1109/tpami.2023.3263079,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4362598544,A Post-Training Framework for Improving Heterogeneous Graph Neural Networks,10.1145/3543507.3583282,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4365802862,Meta-Path Based Social Relation Reasoning in a Deep and Robust Way,10.1007/978-3-031-30675-4_1,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4367046744,Link Prediction on Latent Heterogeneous Graphs,10.1145/3543507.3583284,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4367047306,HINormer: Representation Learning On Heterogeneous Information Networks with Graph Transformer,10.1145/3543507.3583493,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4367047312,Auto-HeG: Automated Graph Neural Network on Heterophilic Graphs,10.1145/3543507.3583498,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4372194416,Link prediction in heterogeneous networks based on metapath projection and aggregation,10.1016/j.eswa.2023.120325,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4372260321,TreeXGNN: can gradient-boosted decision trees help boost heterogeneous graph neural networks?,10.1109/icassp49357.2023.10096251,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4375866459,HeMGNN: Heterogeneous Network Embedding Based on a Mixed Graph Neural Network,10.3390/electronics12092124,2023-05-06,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4375950854,Robust and fast representation learning for heterogeneous information networks,10.3389/fphy.2023.1196294,2023-05-09,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4376171375,OSGNN: Original graph and Subgraph aggregated Graph Neural Network,10.1016/j.eswa.2023.120115,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4376466686,Self-Supervised Nodes-Hyperedges Embedding for Heterogeneous Information Network Learning,10.1109/tbdata.2023.3275374,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4376491109,Heterogeneous Network Embedding: A Survey,10.32604/cmes.2023.024781,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4377130907,Seq-HGNN: Learning Sequential Node Representation on Heterogeneous Graph,10.1145/3539618.3591765,2023-07-18,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4378966397,An effective heterogeneous information network representation learning framework,10.1016/j.future.2023.05.026,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4379620251,G-HIN2Vec: Distributed heterogeneous graph representations for cardholder transactions,10.1145/3555776.3577740,2023-03-27,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4380632725,ASIAM-HGNN: Automatic Selection and Interpretable Aggregation of Meta-Path Instances for Heterogeneous Graph Neural Network,10.31577/cai_2023_2_257,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4380742436,Semantic-guided graph neural network for heterogeneous graph embedding,10.1016/j.eswa.2023.120810,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4381329316,Prerequisite-driven Fair Clustering on Heterogeneous Information Networks,10.1145/3589267,2023-06-13,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4381744470,Multi-View Heterogeneous Graph Attention Network,10.1109/cscwd57460.2023.10152688,2023-05-24,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4382202833,Simple and Efficient Heterogeneous Graph Neural Network,10.1609/aaai.v37i9.26283,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4382202909,Dynamic Heterogeneous Graph Attention Neural Architecture Search,10.1609/aaai.v37i9.26338,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4382237536,Differentiable Meta Multigraph Search with Partial Message Propagation on Heterogeneous Information Networks,10.1609/aaai.v37i7.26026,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4382789901,HeteEdgeWalk: A Heterogeneous Edge Memory Random Walk for Heterogeneous Information Network Embedding,10.3390/e25070998,2023-06-29,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4384276699,Neighborhood overlap-aware heterogeneous hypergraph neural network for link prediction,10.1016/j.patcog.2023.109818,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4384705346,GraphMetaP: Efficient MetaPath Generation for Dynamic Heterogeneous Graph Models,10.1109/ipdps54959.2023.00012,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4385337082,Heterogeneous graph attention network with motif clique,10.1016/j.neucom.2023.126608,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4385562555,Heterformer: Transformer-based Deep Node Representation Learning on Heterogeneous Text-Rich Networks,10.1145/3580305.3599376,2023-08-04,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4385562708,Multiplex Heterogeneous Graph Neural Network with Behavior Pattern Modeling,10.1145/3580305.3599441,2023-08-04,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4385567998,Leveraging Relational Graph Neural Network for Transductive Model Ensemble,10.1145/3580305.3599414,2023-08-04,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4385636941,Resisting the Edge-Type Disturbance for Link Prediction in Heterogeneous Networks,10.1145/3614099,2023-11-13,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4385895467,MIGTNet: Metapath Instance-based Graph Transformation Network for heterogeneous graph embedding,10.1016/j.future.2023.07.038,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4386001640,Adaptive Neighbor Graph Aggregated Graph Attention Network for Heterogeneous Graph Embedding,10.1145/3616377,2023-10-16,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4386160319,Improving the Homophily of Heterophilic Graphs for Semi-Supervised Node Classification,10.1109/icme55011.2023.00320,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4386204625,MSLS: Meta-graph Search with Learnable Supernet for Heterogeneous Graph Neural Networks,10.1145/3603719.3603727,2023-07-10,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4386534364,Heterogeneous Graphs Embedding Learning with Metapath Instance Contexts,10.1007/978-981-99-6222-8_13,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4386562631,Enabling Homogeneous GNNs to Handle Heterogeneous Graphs via Relation Embedding,10.1109/tbdata.2023.3313031,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4387100318,MIED : An Improved Graph Neural Network for Node Embedding in Heterogeneous Graphs,10.4108/eetsis.3824,2023-09-27,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4387807033,Embedding Propagation over Heterogeneous Information Networks,10.5753/webmedia_estendido.2023.233762,2023-10-23,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4387848706,Multi-Order Relations Hyperbolic Fusion for Heterogeneous Graphs,10.1145/3583780.3614979,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4387848898,Node-dependent Semantic Search over Heterogeneous Graph Neural Networks,10.1145/3583780.3614989,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4387848991,Datasets and Interfaces for Benchmarking Heterogeneous Graph Neural Networks,10.1145/3583780.3615117,2023-10-21,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4388348954,Heterogeneous Line Graph Neural Network for Link Prediction,10.1007/978-3-031-46677-9_1,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4388627046,An End-to-End Dense Connected Heterogeneous Graph Convolutional Neural Network,10.1007/978-981-99-8079-6_36,2023-11-14,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4389060259,Multi-view learning-based heterogeneous network representation learning,10.1016/j.jksuci.2023.101855,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4389077416,Fine-Tuned Heterogeneous Graph Convolutional Network Embedding,10.1109/icmlc58545.2023.10327935,2023-07-09,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4389492829,Trans-Trip: Translation-based embedding with Triplets for Heterogeneous Graphs.,10.1016/j.procs.2023.10.098,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W4391760754,Relative Relation Representation Aware Link Prediction in Heterogeneous Information Network,10.1145/3632754.3632766,2023-12-15,2023,Tlate,2023,2020.0,2023.0,0.0,200.0,200.0
+W2604934021,Deep Collective Inference,10.1609/aaai.v31i1.10868,2017-02-13,2017,TOAlate,2017,2020.0,2024.0,7.0,200.0,200.0
+W2963920355,Column Networks for Collective Classification,10.1609/aaai.v31i1.10851,2017-02-13,2017,TOAlate,2017,2020.0,2024.0,7.0,200.0,200.0
+W2949403962,A 2 CMHNE,10.1145/3321506,2019-05-31,2019,TOAlate,2019,2020.0,2024.0,5.0,200.0,200.0
+W2988416191,Collective Representation Learning on Spatiotemporal Heterogeneous Information Networks,10.1145/3347146.3359104,2019-11-05,2019,TOAlate,2019,2020.0,2024.0,5.0,200.0,200.0
+W3025114004,Multi-source information fusion based heterogeneous network embedding,10.1016/j.ins.2020.05.012,2020-09-01,2020,TODlate,2020,2020.0,2024.0,4.0,200.0,200.0
+W3155886566,Heterogeneous Graph Neural Network via Attribute Completion,10.1145/3442381.3449914,2021-04-19,2021,TODlate,2021,2020.0,2024.0,3.0,200.0,200.0
+W4281857361,MBHAN: Motif-Based Heterogeneous Graph Attention Network,10.3390/app12125931,2022-06-10,2022,TODlate,2022,2020.0,2024.0,2.0,200.0,200.0
+W4282979603,Heterogeneous graph neural network for attribute completion,10.1016/j.knosys.2022.109171,2022-09-01,2022,TODlate,2022,2020.0,2024.0,2.0,200.0,200.0
+W4285045533,An end-to-end heterogeneous network for graph similarity learning,10.1016/j.neucom.2022.07.001,2022-09-01,2022,TODlate,2022,2020.0,2024.0,2.0,200.0,200.0
+W4318823615,Active Heterogeneous Graph Neural Networks with Per-step Meta-Q-Learning,10.1109/icdm54844.2022.00176,2022-11-01,2022,TODlate,2022,2020.0,2024.0,2.0,200.0,200.0
+W4316039444,Sparse representation for heterogeneous information networks,10.1016/j.neucom.2023.01.035,2023-03-01,2023,TODlate,2023,2020.0,2024.0,1.0,200.0,200.0
+W4362735233,Construction and analysis of multi-relationship bipartite network model,10.1007/s40747-023-01038-y,2023-04-10,2023,TODlate,2023,2020.0,2024.0,1.0,200.0,200.0
+W4385270111,AutoAC: Towards Automated Attribute Completion for Heterogeneous Graph Neural Network,10.1109/icde55515.2023.00215,2023-04-01,2023,TODlate,2023,2020.0,2024.0,1.0,200.0,200.0
+W4387846849,Seq-HyGAN: Sequence Classification via Hypergraph Attention Network,10.1145/3583780.3615057,2023-10-21,2023,TODlate,2023,2020.0,2024.0,1.0,200.0,200.0
+W4390191043,Heterogeneous Graph Attribute Completion via Efficient Meta-path Context-Aware Learning,10.1007/978-981-99-8546-3_32,2023-12-26,2023,TODlate,2023,2020.0,2024.0,1.0,200.0,200.0
+W4393174497,HGCAN: Heterogeneous Graph Completion Method Based on Attribute Neighborhood,10.31577/cai_2023_6_1281,2023-01-01,2023,TODlate,2023,2020.0,2024.0,1.0,200.0,200.0
+W4220672543,Analyzing Heterogeneous Networks With Missing Attributes by Unsupervised Contrastive Learning,10.1109/tnnls.2022.3149997,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4313644241,HGBER: Heterogeneous Graph Neural Network With Bidirectional Encoding Representation,10.1109/tnnls.2022.3232709,2024-07-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4315473684,Representation Learning on Heterostructures via Heterogeneous Anonymous Walks,10.1109/tnnls.2023.3234005,2024-07-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4320015696,A Heterogeneous Graph Neural Network With Attribute Enhancement and Structure-Aware Attention,10.1109/tcss.2023.3239034,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4361029838,An Adaptive Semantic Mining Framework for Heterogeneous Information Network Embedding,10.1109/tcss.2023.3260118,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4385569542,Distance Information Improves Heterogeneous Graph Neural Networks,10.1109/tkde.2023.3300879,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4386012785,Exploring Multiple Hypergraphs for Heterogeneous Graph Neural Networks,10.1016/j.eswa.2023.121230,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4386648158,Multiplex heterogeneous network representation learning with unipath based global awareness neural network,10.1016/j.future.2023.09.007,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4386920533,Metarelation2vec: A Metapath-Free Scalable Representation Learning Model for Heterogeneous Networks,10.26599/tst.2023.9010044,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4388283125,Revisiting multi-view learning: A perspective of implicitly heterogeneous Graph Convolutional Network,10.1016/j.neunet.2023.10.052,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4388591574,Centrality-based Relation aware Heterogeneous Graph Neural Network,10.1016/j.knosys.2023.111174,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4388626299,MECCH: Metapath Context Convolution-based Heterogeneous Graph Neural Networks,10.1016/j.neunet.2023.11.030,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4389765086,Meta-structure-based graph attention networks,10.1016/j.neunet.2023.12.025,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4389816626,Heterogeneous graph knowledge distillation neural network incorporating multiple relations and cross-semantic interactions,10.1016/j.ins.2023.120004,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391074539,A multi-level semantic-assisted unsupervised heterogeneous network representation learning model,10.1016/j.neucom.2024.127274,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391130243,HeGAE-AC: Heterogeneous graph auto-encoder for attribute completion,10.1016/j.knosys.2024.111436,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391253501,NAGNE: Node-to-Attribute Generation Network Embedding for Heterogeneous Network,10.3390/app14031053,2024-01-26,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391274540,Prototype-Enhanced Hypergraph Learning for Heterogeneous Information Networks,10.1007/978-3-031-53311-2_34,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391508051,Heterogeneous Link Prediction via Mutual Information Maximization Between Node Pairs,10.1007/978-981-99-8850-1_37,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391807537,HGNN-QSSA: Heterogeneous Graph Neural Networks with Quantitative Sampling and Structure-aware Attention,10.1109/access.2024.3366231,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4391848748,Meta-multigraph search: Rethinking meta-structure on heterogeneous information networks,10.1016/j.knosys.2024.111524,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4392133405,ASSL-HGAT: Active semi-supervised learning empowered heterogeneous graph attention network,10.1016/j.knosys.2024.111567,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4392341864,MHGCN+: Multiplex Heterogeneous Graph Convolutional Network,10.1145/3650046,2024-04-15,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4392381667,Attributed Multi-Order Graph Convolutional Network for heterogeneous graphs,10.1016/j.neunet.2024.106225,2024-06-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4392562731,Hierarchical bottleneck for heterogeneous graph representation,10.1016/j.ins.2024.120422,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4392699488,Meta-path and Hypergraph Fused Distillation Framework for Heterogeneous Information Networks Embedding,10.1016/j.ins.2024.120453,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4392902732,Meta Structure Search for Link Weight Prediction in Heterogeneous Graphs,10.1109/icassp48485.2024.10448349,2024-04-14,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4393148149,An Efficient Subgraph-Inferring Framework for Large-Scale Heterogeneous Graphs,10.1609/aaai.v38i8.28797,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4393183640,Quintuple-based Representation Learning for Bipartite Heterogeneous Networks,10.1145/3653978,2024-05-17,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4393850905,A one-step graph clustering method on heterogeneous graphs via variational graph embedding,10.3934/era.2024125,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4394743710,Hybrid-attention mechanism based heterogeneous graph representation learning,10.1016/j.eswa.2024.123963,2024-09-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4396233700,Structure and Semantic Contrastive Learning for Nodes Clustering in Heterogeneous Information Networks,10.1007/978-981-97-2966-1_5,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4396843923,Exploiting Associations among Multi-Aspect Node Properties in Heterogeneous Graphs for Link Prediction,10.1145/3589335.3651502,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4399228302,A Structure-Enhanced Heterogeneous Graph Representation Learning with Attention-Supplemented Embedding Fusion,10.1142/s0218488524500132,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4399304344,An Efficient and Scalable Approach to Build Co-occurrence Matrix for DNN's Embedding Layer,10.1145/3650200.3656629,2024-05-30,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4399598836,Multi-view heterogeneous graph representation learning with fusion of high-order information and low-order information,10.1117/12.3033607,2024-06-13,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4399974437,Multi-view Heterogeneous Graph Neural Networks for Node Classification,10.1007/s41019-024-00253-y,2024-06-24,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4400645966,Efficient Learning for Billion-scale Heterogeneous Information Networks,10.1109/tbdata.2024.3428331,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4400776978,AGHE - Approach for Generating Enhanced Heterogeneous Embeddings from Heterogeneous Graphs,10.5753/semish.2024.3051,2024-07-21,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4400975182,Heterogeneous node feature learning method based on low-order and high-order joint learning,10.1109/access.2024.3433423,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4401857173,HiGPT: Heterogeneous Graph Language Model,10.1145/3637528.3671987,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4401863926,Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network,10.1145/3637528.3671965,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,200.0,200.0
+W4380150128,Meta-path infomax joint structure enhancement for multiplex network representation learning,10.1016/j.knosys.2023.110701,2023-09-01,2023,TODlate,2023,2020.0,2025.0,2.0,200.0,200.0

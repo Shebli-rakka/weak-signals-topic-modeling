@@ -1,0 +1,16 @@
+rank,config_id,topic_slug,topic_label,model_slug,model_label,umap_dim,alignment_threshold,hdbscan_min_cluster_size,silhouette_sampled_final_window,final_noise_ratio,n_TOAfirst,n_TOAlate,n_TODlate
+1,517,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,30,0.5,10,0.5896567106246948,0.4540312574634038,5331,3025,13342
+2,519,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,30,0.7,10,0.5896567106246948,0.4540312574634038,5331,3025,13342
+3,453,T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,20,0.5,10,0.5843382477760315,0.4463304809781501,6262,2640,13318
+4,455,T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,20,0.7,10,0.5843382477760315,0.4463304809781501,6262,2640,13318
+5,509,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,10,0.5,10,0.5833244919776917,0.4497148615666012,5288,2591,13644
+6,511,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,10,0.7,10,0.5833244919776917,0.4497148615666012,5288,2591,13644
+7,449,T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,10,0.5,10,0.5813626050949097,0.4425965946490671,6427,2919,13076
+8,451,T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,snowflake-arctic-embed-l-v2,10,0.7,10,0.5813626050949097,0.4425965946490671,6427,2919,13076
+9,505,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,5,0.5,10,0.5786285400390625,0.4476586027925509,5517,3216,13243
+10,507,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,5,0.7,10,0.5786285400390625,0.4476586027925509,5517,3216,13243
+11,513,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,20,0.5,10,0.5748279094696045,0.4510954092420968,5800,2606,14421
+12,515,T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,BGE-small-en-v1.5,20,0.7,10,0.5748279094696045,0.4510954092420968,5800,2606,14421
+13,497,T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.5,10,0.568652868270874,0.4200359990912851,6432,2894,12614
+14,499,T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,30,0.7,10,0.568652868270874,0.4200359990912851,6432,2894,12614
+15,493,T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,Qwen3-Embedding-0.6B,20,0.5,10,0.5667180418968201,0.4210320904520856,6302,2771,13612

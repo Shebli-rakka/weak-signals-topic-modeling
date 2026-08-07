@@ -1,0 +1,136 @@
+topic_slug,topic_label,model_slug,metric,filtered_mean,no_filter_mean,delta,n_settings
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,silhouette_sampled_final_window,0.49287850856781007,0.48746482133865354,-0.0054136872291565274,20
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,final_noise_ratio,0.42303664921465967,0.4231634929603719,0.00012684374571225732,20
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,theta_integrat_p90,9.8,10.1,0.29999999999999893,20
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,toa_share,0.049479132385938665,0.04931118243617152,-0.00016794994976714744,20
+T10211_drug_discovery,Drug Discovery,all_mpnet_base_v2,global_topics_per_1k,15.762453253552732,15.780766699093032,0.018313445540300677,20
+T10211_drug_discovery,Drug Discovery,bge_m3,silhouette_sampled_final_window,0.4874515414237976,0.48547205328941345,-0.001979488134384144,20
+T10211_drug_discovery,Drug Discovery,bge_m3,final_noise_ratio,0.4262390426327599,0.43637888752322757,0.010139844890467653,20
+T10211_drug_discovery,Drug Discovery,bge_m3,theta_integrat_p90,9.8,10.1,0.29999999999999893,20
+T10211_drug_discovery,Drug Discovery,bge_m3,toa_share,0.04179207180254301,0.043184055548112374,0.0013919837455693626,20
+T10211_drug_discovery,Drug Discovery,bge_m3,global_topics_per_1k,12.869409124906506,13.165589994815665,0.2961808699091595,20
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,silhouette_sampled_final_window,0.5237852185964584,0.5286330908536911,0.00484787225723271,20
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,final_noise_ratio,0.4286623784592371,0.4382778687139936,0.009615490254756498,20
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,theta_integrat_p90,9.8,10.0,0.1999999999999993,20
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,toa_share,0.04922423335826478,0.04898497707824852,-0.00023925628001626037,20
+T10211_drug_discovery,Drug Discovery,bge_small_en_v1_5,global_topics_per_1k,15.262228870605833,15.407378066184737,0.14514919557890416,20
+T10211_drug_discovery,Drug Discovery,labse,silhouette_sampled_final_window,0.3957348734140396,0.3802485316991806,-0.01548634171485902,20
+T10211_drug_discovery,Drug Discovery,labse,final_noise_ratio,0.5307877337322364,0.5271129078295111,-0.003674825902725276,20
+T10211_drug_discovery,Drug Discovery,labse,theta_integrat_p90,10.6,10.3,-0.29999999999999893,20
+T10211_drug_discovery,Drug Discovery,labse,toa_share,0.042124158563949146,0.04053451077933955,-0.001589647784609599,20
+T10211_drug_discovery,Drug Discovery,labse,global_topics_per_1k,11.10067314884069,10.991081778518211,-0.10959137032247845,20
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,silhouette_sampled_final_window,0.49614292085170747,0.5020154863595963,0.005872565507888783,20
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,final_noise_ratio,0.4340332086761406,0.4339451625492948,-8.80461268457644e-05,20
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,theta_integrat_p90,10.2,10.0,-0.1999999999999993,20
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,toa_share,0.04473896783844428,0.04535710749049053,0.000618139652046254,20
+T10211_drug_discovery,Drug Discovery,multilingual_e5_large,global_topics_per_1k,13.793268511593121,13.666256968270702,-0.12701154332241948,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,silhouette_sampled_final_window,0.48569552302360536,0.4778675749897957,-0.00782794803380965,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,final_noise_ratio,0.4267937172774869,0.4233397021046071,-0.0034540151728797985,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,theta_integrat_p90,10.370000000000072,10.75,0.37999999999992795,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,toa_share,0.04165863874345549,0.042588439515119036,0.000929800771663547,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_minilm_l12_v2,global_topics_per_1k,12.698279730740463,12.566478904416005,-0.1318008263244579,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,silhouette_sampled_final_window,0.469176772236824,0.47402273416519164,0.004845961928367615,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,final_noise_ratio,0.3944951383694838,0.41113001031041935,0.016634871940935547,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,theta_integrat_p90,10.9,10.5,-0.40000000000000036,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,toa_share,0.04340942408376963,0.04196049420111726,-0.0014489298826523694,20
+T10211_drug_discovery,Drug Discovery,paraphrase_multilingual_mpnet_base_v2,global_topics_per_1k,12.649214659685864,12.688514658853274,0.039299999167409894,20
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,silhouette_sampled_final_window,0.5161514043807983,0.5083358496427536,-0.007815554738044739,20
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,final_noise_ratio,0.408117875841436,0.4032684611844749,-0.004849414656961093,20
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,theta_integrat_p90,10.2,10.3,0.10000000000000142,20
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,toa_share,0.05141480927449514,0.05083327993662297,-0.000581529337872172,20
+T10211_drug_discovery,Drug Discovery,qwen3_embedding_0_6b,global_topics_per_1k,15.724158563949143,15.810474687046732,0.08631612309758907,20
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,silhouette_sampled_final_window,0.5112416088581085,0.5192594438791275,0.008017835021018938,20
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,final_noise_ratio,0.42595183246073304,0.42579352365862616,-0.0001583088021068768,20
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,theta_integrat_p90,10.2,10.2,0.0,20
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,toa_share,0.05207180254300673,0.05140763437039453,-0.000664168172612202,20
+T10211_drug_discovery,Drug Discovery,snowflake_arctic_embed_l_v2,global_topics_per_1k,15.14913986537023,15.195927093102503,0.046787227732272285,20
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,silhouette_sampled_final_window,0.5126345694065094,0.5000999242067337,-0.012534645199775762,20
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,final_noise_ratio,0.4400264292669355,0.4400509034828982,2.4474215962688728e-05,20
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,theta_integrat_p90,11.7,11.9,0.20000000000000107,20
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,toa_share,0.05167443316177493,0.05185091318907085,0.00017648002729591522,20
+T10320_neural_networks,Neural Networks,all_mpnet_base_v2,global_topics_per_1k,15.575879816386148,15.468942943882146,-0.10693687250400252,20
+T10320_neural_networks,Neural Networks,bge_m3,silhouette_sampled_final_window,0.4679846465587616,0.4729141369462013,0.004929490387439728,20
+T10320_neural_networks,Neural Networks,bge_m3,final_noise_ratio,0.4698741132285436,0.4797620909252678,0.00988797769672417,20
+T10320_neural_networks,Neural Networks,bge_m3,theta_integrat_p90,11.9,11.8,-0.09999999999999964,20
+T10320_neural_networks,Neural Networks,bge_m3,toa_share,0.048207910233226695,0.04852223522370032,0.0003143249904736245,20
+T10320_neural_networks,Neural Networks,bge_m3,global_topics_per_1k,13.24593128390597,13.2540482828163,0.008116998910329798,20
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,silhouette_sampled_final_window,0.5099301308393478,0.504211962223053,-0.005718168616294816,20
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,final_noise_ratio,0.46868827375156485,0.47168817302870325,0.002999899277138396,20
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,theta_integrat_p90,11.6,12.0,0.40000000000000036,20
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,toa_share,0.0529535864978903,0.05465006551666496,0.0016964790187746562,20
+T10320_neural_networks,Neural Networks,bge_small_en_v1_5,global_topics_per_1k,15.394468400797516,15.540121542850056,0.14565314205253976,20
+T10320_neural_networks,Neural Networks,labse,silhouette_sampled_final_window,0.3742437526583672,0.38617726862430574,0.011933515965938557,20
+T10320_neural_networks,Neural Networks,labse,final_noise_ratio,0.5932950224880604,0.6003459172063478,0.007050894718287348,20
+T10320_neural_networks,Neural Networks,labse,theta_integrat_p90,12.15,12.35,0.1999999999999993,20
+T10320_neural_networks,Neural Networks,labse,toa_share,0.044348136041174005,0.043439166563313904,-0.0009089694778601012,20
+T10320_neural_networks,Neural Networks,labse,global_topics_per_1k,10.978288589048084,11.32144147447546,0.34315288542737576,20
+T10320_neural_networks,Neural Networks,multilingual_e5_large,silhouette_sampled_final_window,0.4740398436784744,0.4684915006160736,-0.005548343062400818,20
+T10320_neural_networks,Neural Networks,multilingual_e5_large,final_noise_ratio,0.47638087123846606,0.4739799082227457,-0.0024009630157203476,20
+T10320_neural_networks,Neural Networks,multilingual_e5_large,theta_integrat_p90,11.75,11.9,0.15000000000000036,20
+T10320_neural_networks,Neural Networks,multilingual_e5_large,toa_share,0.05317527936198822,0.052760597253153164,-0.00041468210883505857,20
+T10320_neural_networks,Neural Networks,multilingual_e5_large,global_topics_per_1k,14.3071590856401,14.267804086298659,-0.039354999341441044,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,silhouette_sampled_final_window,0.48873254507780073,0.490199014544487,0.001466469466686271,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,final_noise_ratio,0.45902333426067593,0.45908335984556403,6.00255848881015e-05,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,theta_integrat_p90,12.25,12.7,0.4499999999999993,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,toa_share,0.041726654147540225,0.042103758984950036,0.00037710483740981127,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_minilm_l12_v2,global_topics_per_1k,12.556799740344044,12.494270662014893,-0.06252907832915078,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,silhouette_sampled_final_window,0.47219037264585495,0.4754592806100845,0.0032689079642295726,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,final_noise_ratio,0.46100639866462656,0.4624176997449433,0.0014113010803167292,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,theta_integrat_p90,12.4,12.7,0.29999999999999893,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,toa_share,0.04312259470487319,0.04511375095039607,0.0019911562455228807,20
+T10320_neural_networks,Neural Networks,paraphrase_multilingual_mpnet_base_v2,global_topics_per_1k,12.409873881392869,12.51718801395532,0.10731413256245048,20
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,silhouette_sampled_final_window,0.49598900973796844,0.49513334333896636,-0.0008556663990020863,20
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,final_noise_ratio,0.4340526035146288,0.44446559431433974,0.01041299079971092,20
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,theta_integrat_p90,11.7,12.1,0.40000000000000036,20
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,toa_share,0.053154703945843186,0.053409293121019795,0.00025458917517660884,20
+T10320_neural_networks,Neural Networks,qwen3_embedding_0_6b,global_topics_per_1k,15.15277970974174,15.34599809111939,0.19321838137764935,20
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,silhouette_sampled_final_window,0.4957257926464081,0.48797242939472196,-0.0077533632516861295,20
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,final_noise_ratio,0.4619012843696388,0.46996640585821436,0.008065121488575577,20
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,theta_integrat_p90,11.8,12.1,0.29999999999999893,20
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,toa_share,0.05411740158575602,0.05440956812924308,0.0002921665434870574,20
+T10320_neural_networks,Neural Networks,snowflake_arctic_embed_l_v2,global_topics_per_1k,15.068739277600034,15.19474356831258,0.1260042907125456,20
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,silhouette_sampled_final_window,0.5905903160572052,0.5872547328472137,-0.0033355832099914995,20
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,final_noise_ratio,0.3292723897091327,0.320448146410136,-0.00882424329899667,20
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,theta_integrat_p90,4.9,4.9,0.0,20
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,toa_share,0.05268617569917189,0.05109983575786016,-0.001586339941311729,20
+T11273_gnn,Graph Neural Networks / GNN,all_mpnet_base_v2,global_topics_per_1k,17.281112781068575,17.31288127639606,0.03176849532748349,20
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,silhouette_sampled_final_window,0.5162158310413361,0.5231608599424362,0.006945028901100159,20
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,final_noise_ratio,0.39613355730409927,0.40337576255279217,0.007242205248692901,20
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,theta_integrat_p90,5.0,5.1,0.09999999999999964,20
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,toa_share,0.051581056788377086,0.05145178320037541,-0.00012927358800167432,20
+T11273_gnn,Graph Neural Networks / GNN,bge_m3,global_topics_per_1k,14.452008369433884,14.652745190051618,0.20073682061773468,20
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,silhouette_sampled_final_window,0.5825094938278198,0.577159869670868,-0.005349624156951838,20
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,final_noise_ratio,0.3357498600182713,0.3391453542937587,0.0033954942754874096,20
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,theta_integrat_p90,5.0,5.0,0.0,20
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,toa_share,0.05080010609141544,0.0502375645236978,-0.0005625415677176435,20
+T11273_gnn,Graph Neural Networks / GNN,bge_small_en_v1_5,global_topics_per_1k,16.676981109834085,16.878812763960585,0.20183165412650084,20
+T11273_gnn,Graph Neural Networks / GNN,labse,silhouette_sampled_final_window,0.476815328001976,0.47180095911026,-0.005014368891716026,20
+T11273_gnn,Graph Neural Networks / GNN,labse,final_noise_ratio,0.5344973919193704,0.5352973955889253,0.0008000036695549051,20
+T11273_gnn,Graph Neural Networks / GNN,labse,theta_integrat_p90,5.0,4.8,-0.20000000000000018,20
+T11273_gnn,Graph Neural Networks / GNN,labse,toa_share,0.03945716559101759,0.037737564523697795,-0.0017196010673197967,20
+T11273_gnn,Graph Neural Networks / GNN,labse,global_topics_per_1k,12.003064863112602,12.09526044110746,0.09219557799485756,20
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,silhouette_sampled_final_window,0.5747376561164856,0.5742481887340546,-0.0004894673824310525,20
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,final_noise_ratio,0.37976011552176353,0.3872155091506334,0.0074553936288698774,20
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,theta_integrat_p90,5.2,5.0,-0.20000000000000018,20
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,toa_share,0.05552117407833083,0.05331710464570625,-0.002204069432624578,20
+T11273_gnn,Graph Neural Networks / GNN,multilingual_e5_large,global_topics_per_1k,15.524710458845373,15.500351947442516,-0.024358511402857275,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,silhouette_sampled_final_window,0.565139552950859,0.5739164903759957,0.008776937425136633,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,final_noise_ratio,0.369834674210945,0.37509238620366026,0.005257711992715242,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,theta_integrat_p90,5.4,5.4,0.0,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,toa_share,0.051136062240297056,0.05091213045518537,-0.0002239317851116876,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_minilm_l12_v2,global_topics_per_1k,15.589544101612,15.749648052557484,0.16010395094548358,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,silhouette_sampled_final_window,0.5866358816623688,0.5836675941944123,-0.0029682874679565208,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,final_noise_ratio,0.3747826599475436,0.3815286250586579,0.006745965111114305,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,theta_integrat_p90,5.1,5.4,0.3000000000000007,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,toa_share,0.05066454483835794,0.053466682308775215,0.0028021374704172777,20
+T11273_gnn,Graph Neural Networks / GNN,paraphrase_multilingual_mpnet_base_v2,global_topics_per_1k,15.336103498069724,15.884561238854996,0.5484577407852722,20
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,silhouette_sampled_final_window,0.6086669445037842,0.5947312831878662,-0.013935661315918058,20
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,final_noise_ratio,0.32615448088881027,0.3264811121539183,0.00032663126510801277,20
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,theta_integrat_p90,4.9,4.9,0.0,20
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,toa_share,0.05492883034214482,0.05349894415767246,-0.0014298861844723593,20
+T11273_gnn,Graph Neural Networks / GNN,qwen3_embedding_0_6b,global_topics_per_1k,17.693690507765304,17.518183951196626,-0.17550655656867775,20
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,silhouette_sampled_final_window,0.5887336671352387,0.5806979358196258,-0.00803573131561286,20
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,final_noise_ratio,0.3779565614593463,0.375759619896762,-0.0021969415625843203,20
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,theta_integrat_p90,5.1,4.9,-0.1999999999999993,20
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,toa_share,0.05385907523649545,0.05263080713280151,-0.00122826810369394,20
+T11273_gnn,Graph Neural Networks / GNN,snowflake_arctic_embed_l_v2,global_topics_per_1k,16.659299207261373,16.49167057719381,-0.1676286300675649,20

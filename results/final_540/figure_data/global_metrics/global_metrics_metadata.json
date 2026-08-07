@@ -4,9 +4,9 @@
     "topic_level": "Mean, median, minimum, and maximum across 180 configurations per topic."
   },
   "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "canonical_source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+  "canonical_source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
   "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
-  "code_source_commit": "cb4e69be98da41b85384c2d14321c12d26473095",
+  "code_source_commit": "6628bae28a94973d587b8751edb45555638df414",
   "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "figures": [
     "global_final_clusters_by_model",
@@ -20,7 +20,7 @@
   "generating_scripts": [
     "scripts/figures/generate_global_metrics_figures.py"
   ],
-  "generation_time_utc": "2026-07-28T14:29:42.331895+00:00",
+  "generation_time_utc": "2026-08-04T13:46:47.070511+00:00",
   "grid": {
     "alignment_thresholds": [
       0.5,
@@ -127,6 +127,7 @@
       30
     ]
   },
+  "path_portability_resynchronization": "Canonical source SHA-256 resynchronized after path-only portability normalization; scientific configuration columns are unchanged.",
   "provenance_schema_version": 2,
   "redundancy_policy": {
     "comparison_dashboard": "Removed because it duplicates individual topic-level figures.",
@@ -138,7 +139,7 @@
   "source": {
     "path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
     "rows": 540,
-    "sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
+    "sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
     "unique_full_grid_configurations": 540
   },
   "validated_configuration_count": 540,

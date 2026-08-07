@@ -1,0 +1,127 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2055086018,Neuro-wavelet parametric modeling,10.1109/ijcnn.2000.860820,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,884.0,1124.0
+W1497414364,Wavelet Packet Multi-layer Perceptron for Chaotic Time Series Prediction: Effects of Weight Initialization,10.1007/3-540-45718-6_35,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,1117.0,1124.0
+W79405556,Wavelet Based Smoothing in Time Series Prediction with Neural Networks,10.1007/978-3-7091-6230-9_9,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,1117.0,1124.0
+W1507870564,Recurrent wavelet networks,10.1109/icnn.1994.374736,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W158273615,Nonlinear Prediction of Time Series Using Wavelet Network Method,10.1007/978-1-4615-0931-8_9,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W1934533992,Measuring predictability using multiscale embedding,10.1109/nnsp.1996.548345,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W1955031778,ScaleNet-multiscale neural network architecture for time series prediction,10.1109/eeis.1996.566940,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2052429958,On the use of the wavelet decomposition for time series prediction,10.1016/s0925-2312(01)00648-8,2002-10-01,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2109099170,Predicting time series with wavelet packet neural networks,10.1109/ijcnn.2001.938397,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2137285593,Prediction of chaotic time series based on wavelet neural network,10.1109/oceans.2001.968312,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2151889247,Time series prediction with wavelet neural networks,10.1109/neurel.2000.902374,2002-11-11,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2164946555,Hierarchical wavelet neural networks,10.1109/nnsp.1993.471883,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2166923909,Measuring predictability using multiresolution embedding,10.1109/cifer.1997.618916,2002-11-22,2002,Tfirst,2002,2002.0,2002.0,0.0,1117.0,1124.0
+W2041424410,"Wave-net: a multiresolution, hierarchical neural network with localized learning",10.1002/aic.690390108,1993-01-01,1993,TOAlate,1993,2002.0,2003.0,10.0,1117.0,1124.0
+W1599084656,Wavelets as basis functions for localized learning in a multi-resolution hierarchy,10.1109/ijcnn.1992.227017,2003-01-02,2003,Tlate,2003,2002.0,2003.0,0.0,1117.0,1124.0
+W1647933517,The application of wavelet neural network in time series prediction and system modeling based on multiresolution learning,10.1109/icsmc.1999.814129,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,1117.0,1124.0
+W1737664362,Preprocessing based solution for the vanishing gradient problem in recurrent neural networks,10.1109/iscas.2003.1206412,2003-11-04,2003,Tlate,2003,2002.0,2003.0,0.0,1117.0,1124.0
+W2105407744,Nonlinear prediction of time series using radial wavelet networks,10.1109/tftsa.1992.274205,2003-01-02,2003,Tlate,2003,2002.0,2003.0,0.0,1117.0,1124.0
+W2319036097,A compression method for ENSO time series data based on MRA,10.3154/jvs.23.supplement1_65,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,1117.0,1124.0
+W2536474563,A TVAR parametric model based on WNN,10.1109/icnnsp.2003.1279397,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,1117.0,1124.0
+W2103400745,Mixed time scale recursive algorithms,10.1109/78.934153,2001-01-01,2001,TOAlate,2001,2002.0,2004.0,3.0,1117.0,1124.0
+W1541850096,Wavelet Neural Networks for Nonlinear Time Series Analysis,10.1007/978-3-540-28648-6_68,2004-01-01,2004,Tlate,2004,2002.0,2004.0,0.0,1117.0,1124.0
+W1663364204,Short-term prediction of chaotic time series by wavelet networks,10.1109/wcica.2004.1341916,2004-11-08,2004,Tlate,2004,2002.0,2004.0,0.0,1117.0,1124.0
+W1946475413,Attempting to reduce the vanishing gradient effect through a novel recurrent multiscale architecture,10.1109/ijcnn.2003.1224018,2004-06-22,2004,Tlate,2004,2002.0,2004.0,0.0,1117.0,1124.0
+W1982117133,Wavelet-based time series prediction for air traffic data,10.1117/12.516075,2004-02-27,2004,Tlate,2004,2002.0,2004.0,0.0,1117.0,1124.0
+W1529927787,Short-Term Prediction on Parameter-Varying Systems by Multiwavelets Neural Network,10.1007/11539117_23,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,1117.0,1124.0
+W2114732563,A dynamic wavelet neural network for prediction of speech signal,10.1109/icmlc.2004.1380400,2005-02-22,2005,Tlate,2005,2002.0,2005.0,0.0,1117.0,1124.0
+W2119374546,Wavelet-Based Combined Signal Filtering and Prediction,10.1109/tsmcb.2005.850182,2005-12-01,2005,Tfirst,2005,2005.0,2005.0,0.0,1622.0,1124.0
+W2122790906,Wavelet-Network based on L1-Norm minimisation for learning chaotic time series,10.22201/icat.16656423.2005.3.03.561,2005-12-01,2005,Tlate,2005,2002.0,2005.0,0.0,1117.0,1124.0
+W2127058106,Multiwavelet networks for prediction of chaotic time series,10.1109/icsmc.2004.1400855,2005-04-12,2005,Tlate,2005,2002.0,2005.0,0.0,1117.0,1124.0
+W2226826689,A novel subband forecast method for nonlinear time series using wavelet transform,10.7498/aps.54.1988,2005-01-01,2005,Tfirst,2005,2005.0,2005.0,0.0,1622.0,1124.0
+W2071617815,Time-series forecasting through wavelets transformation and a mixture of expert models,10.1016/s0925-2312(98)00120-9,1999-10-01,1999,TOAfirst,1999,2006.0,2006.0,7.0,1777.0,1124.0
+W1761634762,A Prediction Method for Time Series Based on Wavelet Neural Networks,10.1007/11596448_134,2005-01-01,2005,TOAfirst,2005,2006.0,2006.0,1.0,1777.0,1124.0
+W1925710949,Wavelet Method Combining BP Networks and Time Series ARMA Modeling for Data Mining Forecasting,10.1007/11539117_21,2005-01-01,2005,TOAfirst,2005,2006.0,2006.0,1.0,1777.0,1124.0
+W1486045064,Nonlinear Time Series Prediction Using Wavelet Networks with Kalman Filter Based Algorithm,10.1109/icit.2005.1600822,2006-03-10,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W1492189303,A Wavelet Analysis Based Data Processing for Time Series of Data Mining Predicting,10.1007/11731139_91,2006-01-01,2006,Tfirst,2006,2006.0,2006.0,0.0,1777.0,1124.0
+W1555279091,Learning and Approximation of Chaotic Time Series Using Wavelet-Networks,10.1109/enc.2005.27,2006-02-15,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W1560106415,Polynomial Trend Removal in Signals Using Back-propagation Neural Network,10.6266/jcoe.2006.0601.02,2006-04-01,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2017507607,Single-Step Prediction of Chaotic Time Series Using Wavelet-Networks,10.1109/cerma.2006.86,2006-09-01,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2025785406,Nonlinear Time Series Prediction Using Wavelet Network with Kalman Filter Based Algorithm,10.1541/ieejeiss.126.1255,2006-01-01,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2045973627,An Approach for Short-Term Prediction on Time Series from Parameter-Varying Systems,10.1360/jos171042,2006-01-01,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2062336288,Long term prediction of non-linear time series using multiresolution wavelet models,10.1080/00207170600621447,2006-06-01,2006,Tlate,2006,2005.0,2006.0,0.0,1622.0,1124.0
+W2131721308,Testing the Suitability of Wavelet Preprocessing for TSK Fuzzy Models,10.1109/fuzzy.2006.1681878,2006-01-01,2006,Tfirst,2006,2006.0,2006.0,0.0,1777.0,1124.0
+W2139051838,Chaotic Time Series Approximation Using Iterative Wavelet-Networks,10.1109/conielecomp.2006.21,2006-03-22,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2139896736,Improving Wavelet-Networks Performance with a New Correlation-based Initialisation Method and Training Algorithm,10.1109/cic.2006.41,2006-11-01,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2143933342,Generalized Wavelet Neural Network Model and its Application in Time Series Prediction,10.1109/ijcnn.2006.246778,2006-01-01,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W2535031495,Multiscale Wavelet Preprocessing for Fuzzy Systems,10.1109/cima.2005.1662357,2006-08-08,2006,Tfirst,2006,2006.0,2006.0,0.0,1777.0,1124.0
+W4240619481,Generalized Wavelet Neural Network Model and its Application in Time Series Prediction,10.1109/ijcnn.2006.1716189,2006-10-30,2006,Tlate,2006,2002.0,2006.0,0.0,1117.0,1124.0
+W1583707719,Wavelet Enhanced Analytical and Evolutionary Approaches to Time Series Forecasting,10.1007/978-3-540-71618-1_6,2007-07-03,2007,Tlate,2007,2006.0,2007.0,0.0,1777.0,1124.0
+W2067984959,FORECASTING TIME SERIES USING WAVELETS,10.1142/s0219691307002002,2007-09-01,2007,Tlate,2007,2006.0,2007.0,0.0,1777.0,1124.0
+W2108227759,A WAVELET TRANSFER MODEL FOR TIME SERIES FORECASTING,10.1142/s0218127407019585,2007-10-01,2007,Tlate,2007,2006.0,2007.0,0.0,1777.0,1124.0
+W1600163756,Mutual Information Based Input Variable Selection Algorithm and Wavelet Neural Network for Time Series Prediction,10.1007/978-3-540-87536-9_82,2008-09-05,2008,Tlate,2008,2002.0,2008.0,0.0,1117.0,1124.0
+W2094239208,Time series prediction using wavelet process neural network,10.1088/1674-1056/17/6/011,2008-06-01,2008,Tlate,2008,2002.0,2008.0,0.0,1117.0,1124.0
+W2117750700,A genetic-based input variable selection algorithm using mutual information and wavelet network for time series prediction,10.1109/icsmc.2008.4811607,2008-10-01,2008,Tlate,2008,2002.0,2008.0,0.0,1117.0,1124.0
+W2139259878,Prediction of Chaotic Time Series Based on Kernel Function and Multi-scales Wavelet Transform,10.1109/cisp.2008.394,2008-01-01,2008,Tlate,2008,2002.0,2008.0,0.0,1117.0,1124.0
+W2159221747,Wavelet decomposition and autoregressive model for time series prediction,10.1016/j.amc.2007.09.067,2008-05-01,2008,Tlate,2008,2006.0,2008.0,0.0,1777.0,1124.0
+W1560514707,MATLAB Routines for Moving Median with Trend and Seasonality for Time Series Prediction,10.2139/ssrn.1522944,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,1777.0,1124.0
+W1969596983,Real time prediction method of sensor output time series,10.1109/icemi.2009.5274390,2009-08-01,2009,Tlate,2009,2002.0,2009.0,0.0,1117.0,1124.0
+W2153718818,A Forecast Method of Economic Data and Its Application,10.1109/icmss.2009.5301751,2009-09-01,2009,Tlate,2009,2006.0,2009.0,0.0,1777.0,1124.0
+W2274003954,Some New Methods for Prediction of Time Series by Wavelets,10.18869/acadpub.jsri.6.1.73,2009-09-01,2009,Tlate,2009,2006.0,2009.0,0.0,1777.0,1124.0
+W131367198,Composite Recurrent Neural Networks for Long-Term Prediction of Highly-Dynamic Time Series Supported by Wavelet Decomposition,10.1007/978-3-642-15534-5_16,2010-01-01,2010,Tlate,2010,2002.0,2010.0,0.0,1123.0,1124.0
+W1676955177,Seasonal Time Series Data Forecasting by Using Neural Networks Multiscale Autoregressive Model,10.3844/ajassp.2010.1372.1378,2010-10-01,2010,Tlate,2010,2006.0,2010.0,0.0,1777.0,1124.0
+W2049031543,An integrated multistep prediction system based on wavelet filter analysis and improved instance based learning (IIBL),10.1145/1722024.1722078,2010-02-15,2010,Tlate,2010,2006.0,2010.0,0.0,1777.0,1124.0
+W2050517431,Wavelet neural network based on MSUKF and its applications in chaotic time series prediction,10.1109/iccae.2010.5451605,2010-02-01,2010,Tlate,2010,2002.0,2010.0,0.0,1123.0,1124.0
+W2071101252,Time series forecasting using recurrent neural networks and wavelet reconstructed signals,10.1109/conielecomp.2010.5440775,2010-02-01,2010,Tlate,2010,2006.0,2010.0,0.0,1777.0,1124.0
+W2085131141,Time Series Forecasting Method Based on Huang Transform and BP Neural Network,10.1109/cis.2011.116,2011-12-01,2011,Tlate,2011,2006.0,2011.0,0.0,1777.0,1124.0
+W2105624175,A New Approach of Fuzzy-Wavelet Method’s Implementation in Time Series Analysis,10.22146/ijccs.2020,2011-07-31,2011,Tlate,2011,2006.0,2011.0,0.0,1777.0,1124.0
+W2296853153,Using Wavelets and Splines to Forecast Non-Stationary Time Series,10.18869/acadpub.jsri.7.2.213,2011-03-01,2011,Tlate,2011,2006.0,2011.0,0.0,1777.0,1124.0
+W3123623627,Wavelet Neural Networks: A Practical Guide,10.2139/ssrn.1923020,2011-01-01,2011,Tlate,2011,2005.0,2011.0,0.0,1622.0,1124.0
+W1551692594,Model Identification in Wavelet Neural Networks Framework,10.1007/978-1-4419-0221-4_32,2009-01-01,2009,TODlate,2009,2005.0,2012.0,3.0,1622.0,1124.0
+W1978858637,Local recurrent sigmoidal–wavelet neurons in feed-forward neural network for forecasting of dynamic systems: Theory,10.1016/j.asoc.2011.10.019,2012-03-01,2012,Tlate,2012,2005.0,2012.0,0.0,1622.0,1124.0
+W2046138726,Nonlinear time series modeling and prediction using functional weights wavelet neural network-based state-dependent AR model,10.1016/j.neucom.2012.01.010,2012-06-01,2012,Tlate,2012,2005.0,2012.0,0.0,1622.0,1124.0
+W2496295926,Volterra Filter Nonlinear Adaptive Forecasting of Chaotic Time Series Based on Wavelet Packet Transform,10.1109/ic3t.2012.73,2012-02-01,2012,Tlate,2012,2005.0,2012.0,0.0,1622.0,1124.0
+W2006447203,Wavelet neural networks: A practical guide,10.1016/j.neunet.2013.01.008,2013-06-01,2013,Tlate,2013,2002.0,2013.0,0.0,1123.0,1124.0
+W2037615575,Application of Wavelet Neural Network for Chaos Time Series Prediction,10.1109/ihmsc.2013.68,2013-08-01,2013,Tlate,2013,2002.0,2013.0,0.0,1123.0,1124.0
+W2751687025,A Wavelet-Based Hybrid Prediction Method for Chaotic Time Series Combined with RBF Neural Networks and Chaos Model,10.1109/mines.2013.37,2013-11-01,2013,Tlate,2013,2002.0,2013.0,0.0,1123.0,1124.0
+W149860662,Nonlinear Dynamics and Wavelets for Business Cycle Analysis,10.1007/978-3-319-07061-2_4,2014-01-01,2014,Tlate,2014,1998.0,2014.0,0.0,708.0,1124.0
+W2116481538,Real Time Prediction Method of Sensor Output Time Series,10.4028/www.scientific.net/amr.912-914.1322,2014-04-01,2014,Tlate,2014,2002.0,2014.0,0.0,1123.0,1124.0
+W2323655005,Wavelet Decomposition for Time Series : Determining Input Model by Using mRMR Criterion,10.15672/hjms.2014117462,2014-10-11,2014,Tlate,2014,2006.0,2014.0,0.0,1777.0,1124.0
+W1959565508,Chaotic forecasting method based on Wavelet Transform,10.3233/kes-2006-10105,2006-02-05,2006,TODlate,2006,2002.0,2015.0,9.0,1123.0,1124.0
+W2171258157,Recurrent Sigmoid-Wavelet Neurons for Forecasting of Dynamic Systems,10.1109/iri.2007.4296679,2007-08-01,2007,TODlate,2007,2002.0,2015.0,8.0,1123.0,1124.0
+W2157169080,Forecasting Chaotic Time Series Based on Improved Genetic Wnn,10.1109/icnc.2008.283,2008-01-01,2008,TODlate,2008,2002.0,2015.0,7.0,1123.0,1124.0
+W165791173,A Wavelet Transform Approach to Chaotic Short-Term Forecasting,10.1007/978-3-642-33439-9_8,2013-01-01,2013,TODlate,2013,2002.0,2015.0,2.0,1123.0,1124.0
+W1811517108,The Wavelet Transform with best decomposition Level and Relevant Vector Machine Based Approach for Chaotic Time Series Forecasting,10.2991/icmra-15.2015.184,2015-01-01,2015,Tlate,2015,2002.0,2015.0,0.0,1123.0,1124.0
+W1988665629,Wavelet Volterra Coupled Models for forecasting of nonlinear and non-stationary time series,10.1016/j.neucom.2014.07.027,2015-02-01,2015,Tlate,2015,2006.0,2015.0,0.0,1777.0,1124.0
+W2094246830,A WNN-CSO model for accurate forecasting of chaotic and nonlinear time series,10.1109/spices.2015.7091522,2015-02-01,2015,Tlate,2015,2002.0,2015.0,0.0,1123.0,1124.0
+W2235962786,A Curvelet based Approach to Time Series Forecasting,10.1016/j.procs.2015.07.116,2015-01-01,2015,Tlate,2015,2002.0,2015.0,0.0,1123.0,1124.0
+W1980418485,Time-series prediction using a local linear wavelet neural network,10.1016/j.neucom.2005.02.006,2006-01-01,2006,TODlate,2006,2002.0,2016.0,10.0,1123.0,1124.0
+W1982342544,Generalized Wavelet Neuro-Fuzzy Model and its Application in Time Series Forecasting,10.1109/isefs.2006.251139,2006-09-01,2006,TODlate,2006,2002.0,2016.0,10.0,1123.0,1124.0
+W2015752537,Tuning of the Structure and Parameters of Wavelet Neural Network Using Improved Chaotic PSO,10.1109/chicc.2006.4347595,2006-07-01,2006,TODlate,2006,2002.0,2016.0,10.0,1123.0,1124.0
+W2106252342,Examination of Broiler Price Periods Using Wavelet Transforms and Variance Analysis,10.1109/csie.2009.324,2009-01-01,2009,TODlate,2009,2002.0,2016.0,7.0,1123.0,1124.0
+W1577073159,A Type-2 Fuzzy Wavelet Neural Network for Time Series Prediction,10.1007/978-3-642-13033-5_53,2010-01-01,2010,TODlate,2010,2002.0,2016.0,6.0,1123.0,1124.0
+W2030896821,Treatment Method on Vary Interval Data Serial Based on Chaotic Neural Network and Improved Chaotic Wavelet,10.1109/iceee.2010.5661065,2010-11-01,2010,TODlate,2010,2002.0,2016.0,6.0,1123.0,1124.0
+W2078610602,Research on examination of broiler price periods in data mining,10.1109/icmlc.2010.5580750,2010-07-01,2010,TODlate,2010,2002.0,2016.0,6.0,1123.0,1124.0
+W2527048707,ommodity price forecasting using ARIMA-GARCH models and neural networks with wavelets: old technologies - new results,10.1590/s0080-21072010000200008,2010-06-01,2010,TODlate,2010,2002.0,2016.0,6.0,1123.0,1124.0
+W2094175511,Fuzzy transforms method in prediction data analysis,10.1016/j.fss.2010.11.009,2011-10-01,2011,TODlate,2011,2002.0,2016.0,5.0,1123.0,1124.0
+W2156945493,Forecasting Chaotic Time Series with Wavelet Neural Network Improved by Particle Swarm Optimization,10.14257/ijhit.2013.6.6.33,2013-11-30,2013,TODlate,2013,2002.0,2016.0,3.0,1123.0,1124.0
+W2036664543,A wavelet-based multiscale vector-ANN model to predict comovement of econophysical systems,10.1016/j.eswa.2014.03.030,2014-10-01,2014,TODlate,2014,2002.0,2016.0,2.0,1123.0,1124.0
+W2323200699,Forecasting business cycle with chaotic time series based on neural network with weighted fuzzy membership functions,10.1016/j.chaos.2016.03.037,2016-09-01,2016,Tlate,2016,2002.0,2016.0,0.0,1123.0,1124.0
+W2335120127,Comparison of some designs of wavelet model for time series,10.1063/1.4940861,2016-01-01,2016,Tlate,2016,2002.0,2016.0,0.0,1123.0,1124.0
+W2505998416,Multiresolution radial basis model for nonlinear time series prediction,10.1063/1.4958542,2016-01-01,2016,Tlate,2016,2002.0,2016.0,0.0,1123.0,1124.0
+W2781816319,Time Series Prediction using ARIMA and DBNs with MODWT,10.7232/jkiie.2017.43.6.474,2017-12-31,2017,Tlate,2017,2002.0,2017.0,0.0,1123.0,1124.0
+W2790302019,Efficiency of Authored Mixed Prediction Model with Application to the Labor Market,10.5539/emr.v7n1p46,2018-02-27,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W2793444054,System for Prediction of Non Stationary Time Series based on the Wavelet Radial Bases Function Neural Network Model,10.11591/ijece.v8i4.pp2327-2337,2018-08-01,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W2794745322,Time Series Forecasting Based on Wavelet Decomposition and Correlation Feature Subset Selection,10.1166/asl.2018.12976,2018-10-01,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W2803310843,Wavelet analysis for Forecasting Prices and Arrivals of Black Pepper in Karnataka,10.20546/ijcmas.2018.705.082,2018-05-10,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W2885228583,Future Trend Forecast by Empirical Wavelet Transform and Autoregressive Moving Average,10.3390/s18082621,2018-08-10,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W2907619224,A novel wavelet artificial neural networks method to predict non-stationary time series,10.1080/03610926.2018.1549259,2018-12-28,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W3007607347,Fast wavelet transform assisted predictors of streaming time series,10.1016/j.softx.2017.09.006,2018-07-01,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W649855407,Foundations of Wavelet Networks and Applications,10.1201/9781315273679,2018-10-08,2018,Tlate,2018,2002.0,2018.0,0.0,1123.0,1124.0
+W2940493495,Optimizing wavelet neural networks using modified cuckoo search for multi-step ahead chaotic time series prediction,10.1016/j.asoc.2019.04.016,2019-07-01,2019,Tlate,2019,2002.0,2019.0,0.0,1123.0,1124.0
+W2983149012,Chaotic time series prediction using wavelet transform and multi-model hybrid method,10.21595/jve.2019.20579,2019-11-15,2019,Tlate,2019,2002.0,2019.0,0.0,1123.0,1124.0
+W3032525757,A Method to Predict Random Time-Delay of Networked Control System,10.1080/03772063.2020.1768907,2020-05-27,2020,Tlate,2020,2002.0,2020.0,0.0,1124.0,1124.0
+W3110065895,High-Performance Time Series Prediction With Predictive Error Compensated Wavelet Neural Networks,10.1109/access.2020.3038724,2020-01-01,2020,Tlate,2020,2002.0,2020.0,0.0,1124.0,1124.0
+W3170800341,A Wavelet-Neural Networks Model for Time Series,10.1109/iscaie51753.2021.9431777,2021-04-03,2021,Tfirst,2021,2021.0,2021.0,0.0,3416.0,1124.0
+W3216586734,Predictive Error Compensating Wavelet Neural Network Model for Multivariable Time Series Prediction,10.18421/tem104-61,2021-11-26,2021,Tfirst,2021,2021.0,2021.0,0.0,3417.0,1124.0
+W4206587731,"A New Strategy of Hybrid Models using ARIMA, ANN, and DWT in Time Series Modelling",10.18642/jsata_7100122182,2021-04-05,2021,Tfirst,2021,2021.0,2021.0,0.0,3416.0,1124.0
+W4221104919,Comparative Study of Wavelet-SARIMA and EMD-SARIMA for Forecasting Daily Temperature Series,10.28924/2291-8639-20-2022-17,2022-03-18,2022,Tlate,2022,2021.0,2022.0,0.0,3416.0,1124.0
+W4289350352,Analysis of multivariate time series for some linear models by using multi-dimensional wavelet shrinkage,10.21533/pen.v10i4.3121,2022-07-12,2022,TODlate,2022,2002.0,2023.0,1.0,1124.0,1124.0
+W4308293212,Self-organizing pipelined recurrent wavelet neural network for time series prediction,10.1016/j.eswa.2022.119215,2023-03-01,2023,Tlate,2023,2002.0,2023.0,0.0,1124.0,1124.0
+W4320912367,An optimized wavelet neural networks using cuckoo search algorithm for function approximation and chaotic time series prediction,10.1016/j.dajour.2023.100188,2023-03-01,2023,Tlate,2023,2002.0,2023.0,0.0,1124.0,1124.0
+W4322703641,USO DE REDES NEURAIS RECORRENTES PARA PREVISÃO DE TENDÊNCIAS EM SÉRIES TEMPORAIS DE CRIPTOMOEDAS,10.37885/230111845,2023-01-01,2023,Tlate,2023,2002.0,2023.0,0.0,1124.0,1124.0
+W4384028929,Extend Nearly Pseudo Quasi-2-Absorbing submodules(II),10.30526/36.2.3060,2023-04-20,2023,Tlate,2023,2002.0,2023.0,0.0,1124.0,1124.0
+W4390918767,Can Denoising Enhance Prediction Accuracy of Learning Models? A Case of Wavelet Decomposition Approach,10.3390/forecast6010005,2024-01-16,2024,Tlate,2024,2002.0,2024.0,0.0,1124.0,1124.0
+W4392545171,Regional economic forecast using Elman neural networks with wavelet function,10.1371/journal.pone.0299657,2024-03-07,2024,Tlate,2024,2002.0,2024.0,0.0,1124.0,1124.0
+W4396721426,The Optimization of LSTM Model by Wavelet Transform and Simulated Annealing Algorithm,10.1088/1742-6596/2747/1/012021,2024-05-01,2024,Tlate,2024,2002.0,2024.0,0.0,1124.0,1124.0

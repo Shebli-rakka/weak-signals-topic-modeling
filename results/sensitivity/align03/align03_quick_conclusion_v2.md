@@ -15,4 +15,4 @@ The lower alignment threshold 0.3 does not substantially change the results comp
 
 ## Output CSV
 
-/home/shebli/Shebli_STAGE/09_new_data_topic_analysis/01_FILTERING_TOP3_TOPICS_DISTANCE/03_SEPARATE_TOPIC_MODELING/outputs/reports/align03_quick_comparison_v2.csv
+results/sensitivity/align03/align03_quick_comparison_v2.csv

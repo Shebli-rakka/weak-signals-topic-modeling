@@ -1,0 +1,32 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W200791079,On the Semantic Representation and Extraction of Complex Category Descriptors,10.1007/978-3-319-07983-7_6,2014-01-01,2014,TOAfirst,2014,2020.0,2020.0,6.0,149.0,
+W2250877157,Sentence Modeling with Gated Recursive Neural Network,10.18653/v1/d15-1092,2015-01-01,2015,TOAfirst,2015,2020.0,2020.0,5.0,149.0,149.0
+W2470040910,Deep LSTM based Feature Mapping for Query Classification,10.18653/v1/n16-1176,2016-01-01,2016,TOAfirst,2016,2020.0,2020.0,4.0,149.0,
+W2514193701,Image and tag retrieval by leveraging image-group links with multi-domain graph embedding,10.1109/icip.2016.7532351,2016-09-01,2016,TOAfirst,2016,2020.0,2020.0,4.0,149.0,149.0
+W2563044023,Long Short-Term Memory With Quadratic Connections in Recursive Neural Networks for Representing Compositional Semantics,10.1109/access.2016.2647384,2017-01-01,2017,TOAfirst,2017,2020.0,2020.0,3.0,149.0,
+W2765092920,Hierarchical Parameter Sharing in Recursive Neural Networks with Long Short-Term Memory,10.1007/978-3-319-70096-0_60,2017-01-01,2017,TOAfirst,2017,2020.0,2020.0,3.0,149.0,
+W2788667846,Large-Scale Hierarchical Text Classification with Recursively Regularized Deep Graph-CNN,10.1145/3178876.3186005,2018-01-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,149.0,149.0
+W2896594257,Web Table Understanding by Collective Inference,10.1145/3269206.3271729,2018-10-17,2018,TOAfirst,2018,2020.0,2020.0,2.0,149.0,
+W2908641552,Bag of textual graphs (BoTG): A general graph‐based text representation model,10.1002/asi.24167,2019-01-13,2019,TOAfirst,2019,2020.0,2020.0,1.0,149.0,149.0
+W2980362870,A Text Categorization Method Using Graph Convolutional Network based on Sparse Representation,10.23919/chicc.2019.8865940,2019-07-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,149.0,149.0
+W2998913931,Table Detection in Invoice Documents by Graph Neural Networks,10.1109/icdar.2019.00028,2019-09-01,2019,TOAfirst,2019,2020.0,2020.0,1.0,149.0,149.0
+W3012304049,An empirical comparison of distance/similarity measures for Natural Language Processing,10.5753/eniac.2019.9328,2019-10-15,2019,TOAfirst,2019,2020.0,2020.0,1.0,149.0,149.0
+W2996832783,Structure Learning for Headline Generation,10.1609/aaai.v34i05.6501,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,
+W2997162759,Tensor Graph Convolutional Networks for Text Classification,10.1609/aaai.v34i05.6359,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3022049376,Graph-Based Text Representation and Matching: A Review of the State of the Art and Future Challenges,10.1109/access.2020.2993191,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3023672669,VGCN-BERT: Augmenting BERT with Graph Embedding for Text Classification,10.1007/978-3-030-45439-5_25,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3035568641,Every Document Owns Its Structure: Inductive Text Classification via Graph Neural Networks,10.18653/v1/2020.acl-main.31,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3086447340,BaKGraSTeC: A Background Knowledge Graph Based Method for Short Text Classification,10.1109/icbk50248.2020.00058,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3087903283,A Hybrid Classification Approach using Topic Modeling and Graph Convolution Networks,10.1109/compe49325.2020.9200037,2020-07-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3088604029,Web Table Column Type Detection Using Deep Learning and Probability Graph Model,10.1007/978-3-030-60029-7_37,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,
+W3094398869,CGTR,10.1145/3340531.3412073,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3094670257,Recurrent Graph Neural Networks for Text Classification,10.1109/icsess49938.2020.9237709,2020-10-16,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3098739824,Hitachi at MRP 2020: Text-to-Graph-Notation Transducer,10.18653/v1/2020.conll-shared.4,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3099372209,Regularized Graph Convolutional Networks for Short Text Classification,10.18653/v1/2020.coling-industry.22,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3101233295,Text Graph Transformer for Document Classification,10.18653/v1/2020.emnlp-main.668,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3106229813,Be More with Less: Hypergraph Attention Networks for Inductive Text Classification,10.18653/v1/2020.emnlp-main.399,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3109662464,Sentence Modeling via Graph Construction and Graph Neural Networks for Semantic Textual Similarity,10.1109/cisp-bmei51763.2020.9263691,2020-10-17,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3111899316,Automatic short answer grading by encoding student responses via a graph convolutional network,10.1080/10494820.2020.1855207,2020-12-11,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3114398283,Learning Graph Topology Representation with Attention Networks,10.1109/vcip49819.2020.9301864,2020-12-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3127403316,TextGCN based on data enhancement,10.1145/3443467.3443845,2020-11-06,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0
+W3160127659,Prediction of Category of Scientific Article by Graph Convolution,10.1109/iiai-aai50415.2020.00023,2020-09-01,2020,Tfirst,2020,2020.0,2020.0,0.0,149.0,149.0

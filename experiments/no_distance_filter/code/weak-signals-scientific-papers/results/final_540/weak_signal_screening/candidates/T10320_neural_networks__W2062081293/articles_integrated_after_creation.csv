@@ -1,0 +1,49 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2130313186,Continuous restricted Boltzmann machine with an implementable training algorithm,10.1049/ip-vis:20030362,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,1081.0,2758.0
+W2116825644,Training restricted Boltzmann machines using approximations to the likelihood gradient,10.1145/1390156.1390290,2008-01-01,2008,Tlate,2008,2002.0,2008.0,0.0,1081.0,2758.0
+W2156740722,Justifying and Generalizing Contrastive Divergence,10.1162/neco.2008.11-07-647,2009-06-01,2009,Tlate,2009,2002.0,2009.0,0.0,1081.0,2758.0
+W2103819961,Parallel tempering is efficient for learning restricted Boltzmann machines,10.1109/ijcnn.2010.5596837,2010-07-01,2010,Tlate,2010,2002.0,2010.0,0.0,1081.0,2758.0
+W1964751685,Learning algorithm in restricted Boltzmann machines using Kullback-Leibler importance estimation procedure,10.1587/nolta.2.153,2011-01-01,2011,Tlate,2011,1996.0,2011.0,0.0,642.0,2758.0
+W2136936677,Improved Learning of Gaussian-Bernoulli Restricted Boltzmann Machines,10.1007/978-3-642-21735-7_2,2011-01-01,2011,Tlate,2011,1996.0,2011.0,0.0,642.0,2758.0
+W155873922,Contrastive Divergence Learning of Restricted Boltzmann Machine,10.1109/icetce.2012.173,2012-05-18,2012,Tlate,2012,1996.0,2012.0,0.0,642.0,2758.0
+W44815768,A Practical Guide to Training Restricted Boltzmann Machines,10.1007/978-3-642-35289-8_32,2012-01-01,2012,Tlate,2012,1996.0,2012.0,0.0,642.0,2758.0
+W2054912984,Gaussian-Bernoulli deep Boltzmann machine,10.1109/ijcnn.2013.6706831,2013-08-01,2013,Tlate,2013,1996.0,2013.0,0.0,642.0,2758.0
+W2055150415,Restricted Boltzmann machines for pre-training deep Gaussian networks,10.1109/ijcnn.2013.6706918,2013-08-01,2013,Tlate,2013,1996.0,2013.0,0.0,642.0,2758.0
+W2085295302,Contrastive divergence learning for the Restricted Boltzmann Machine,10.1109/icnc.2013.6817936,2013-07-01,2013,Tlate,2013,1996.0,2013.0,0.0,642.0,2758.0
+W1893568037,Low-Cost Representation for Restricted Boltzmann Machines,10.1007/978-3-319-12637-1_9,2014-01-01,2014,Tlate,2014,1996.0,2014.0,0.0,642.0,2758.0
+W1963812370,Discriminative restricted Boltzmann machine for invariant pattern recognition with linear transformations,10.1016/j.patrec.2014.03.022,2014-08-01,2014,Tlate,2014,1996.0,2014.0,0.0,642.0,2758.0
+W2018168021,Training restricted Boltzmann machines: An introduction,10.1016/j.patcog.2013.05.025,2014-01-01,2014,Tlate,2014,1996.0,2014.0,0.0,642.0,2758.0
+W1490565416,Convergence Analysis of Contrastive Divergence Algorithm Based on Gradient Method with Errors,10.1155/2015/350102,2015-01-01,2015,Tfirst,2015,2015.0,2015.0,0.0,2758.0,2758.0
+W2064487597,Measuring the usefulness of hidden units in Boltzmann machines with mutual information,10.1016/j.neunet.2014.09.004,2015-04-01,2015,Tlate,2015,1996.0,2015.0,0.0,642.0,2758.0
+W2173456159,An incremental learning approach for restricted boltzmann machines,10.1109/iccais.2015.7338643,2015-10-01,2015,Tlate,2015,1996.0,2015.0,0.0,642.0,2758.0
+W2315637207,Learning Invariant Features Using Subspace Restricted Boltzmann Machine,10.1007/s11063-016-9519-9,2016-04-07,2016,Tlate,2016,1996.0,2016.0,0.0,642.0,2758.0
+W2520624146,Mutual information-based RBM neural networks,10.13016/m25v4b,2016-12-01,2016,Tlate,2016,1996.0,2016.0,0.0,642.0,2758.0
+W2526882078,A Structural Learning Method of Restricted Boltzmann Machine by Neuron Generation and Annihilation Algorithm,10.1007/978-3-319-46681-1_45,2016-01-01,2016,Tlate,2016,1996.0,2016.0,0.0,642.0,2758.0
+W2529425452,Training restricted Boltzmann Machine with dynamic learning rate,10.1109/iccse.2016.7581563,2016-08-01,2016,Tlate,2016,1996.0,2016.0,0.0,642.0,2758.0
+W2534737101,Boltzmann Machine and its Applications in Image Recognition,10.1007/978-3-319-48390-0_12,2016-01-01,2016,Tlate,2016,2013.0,2016.0,0.0,2569.0,2758.0
+W4253809711,Mutual information-based RBM neural networks,10.1109/icpr.2016.7900005,2016-12-01,2016,Tlate,2016,1996.0,2016.0,0.0,642.0,2758.0
+W2588217037,A new regularized restricted Boltzmann machine based on class preserving,10.1016/j.knosys.2017.02.012,2017-05-01,2017,Tlate,2017,1996.0,2017.0,0.0,642.0,2758.0
+W2766567897,Learning framework of multimodal Gaussian–Bernoulli RBM handling real-value input data,10.1016/j.neucom.2017.10.018,2018-01-01,2018,Tlate,2018,1996.0,2018.0,0.0,642.0,2758.0
+W2806947805,Accelerated Learning for Restricted Boltzmann Machine with a Novel Momentum Algorithm,10.1049/cje.2018.03.013,2018-05-01,2018,Tlate,2018,1996.0,2018.0,0.0,642.0,2758.0
+W2905548429,Continuous restricted Boltzmann machines,10.1007/s11276-018-01903-6,2018-12-11,2018,Tlate,2018,2015.0,2018.0,0.0,2758.0,2758.0
+W2921258572,Investigation on the Effect of L1 an L2 Regularization on Image Features Extracted Using Restricted Boltzmann Machine,10.1109/iccons.2018.8663071,2018-06-01,2018,Tlate,2018,1996.0,2018.0,0.0,642.0,2758.0
+W2964176408,Population-Contrastive-Divergence: Does consistency help with RBM training?,10.1016/j.patrec.2017.11.022,2018-01-01,2018,Tlate,2018,2015.0,2018.0,0.0,2758.0,2758.0
+W2905268556,Investigation of Incremental Learning as Temporal Feature Extraction,10.1016/j.procs.2018.11.082,2018-01-01,2018,TODlate,2018,1996.0,2019.0,1.0,642.0,2758.0
+W2922408907,An Alternative to Restricted-Boltzmann Learning for Binary Latent Variables based on the Criterion of Maximal Mutual Information,10.5220/0007618608650868,2019-01-01,2019,Tlate,2019,1996.0,2019.0,0.0,642.0,2758.0
+W2939177846,Sparse Restricted Boltzmann Machine Based on Data Class Entropy,10.1088/1757-899x/490/4/042003,2019-04-10,2019,Tlate,2019,1996.0,2019.0,0.0,642.0,2758.0
+W2947209861,Resource-Aware Data Stream Mining Using the Restricted Boltzmann Machine,10.1007/978-3-030-20915-5_35,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,2758.0,2758.0
+W2965906479,Improved Gaussian–Bernoulli restricted Boltzmann machine for learning discriminative representations,10.1016/j.knosys.2019.104911,2019-12-01,2019,Tlate,2019,1996.0,2019.0,0.0,642.0,2758.0
+W2977597994,κ-Entropy Based Restricted Boltzmann Machines,10.1109/ijcnn.2019.8851714,2019-07-01,2019,Tlate,2019,1996.0,2019.0,0.0,642.0,2758.0
+W3080988086,A Novel Deep Learning Model by Stacking Conditional Restricted Boltzmann Machine and Deep Neural Network,10.1145/3394486.3403184,2020-08-20,2020,Tlate,2020,1996.0,2020.0,0.0,642.0,2758.0
+W3199235763,ボルツマンマシンを基盤とした変化検知システムの検証,10.5687/iscie.34.167,2021-06-15,2021,Tlate,2021,1996.0,2021.0,0.0,642.0,2758.0
+W4282933092,Learning Rate Estimation Model in Restricted Boltizmann Machine Neural Network for Building Recommender Systems,10.1109/micest54286.2022.9790240,2022-03-16,2022,Tlate,2022,1996.0,2022.0,0.0,642.0,2758.0
+W4361981832,Effective learning algorithm for restricted Boltzmann machines via spatial Monte Carlo integration,10.1587/nolta.14.228,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,2758.0,2758.0
+W2789376757,Simplified learning with binary orthogonal constraints,10.1109/icassp.2016.7472177,2016-03-01,2016,TODlate,2016,2015.0,2024.0,8.0,2758.0,2758.0
+W2556341799,Emergence of Compositional Representations in Restricted Boltzmann Machines,10.1103/physrevlett.118.138301,2017-03-28,2017,TODlate,2017,2015.0,2024.0,7.0,2758.0,2758.0
+W2680168859,Improving the Generalization Ability of Restricted Boltzmann Machines via Theta Pure Dependency,10.1145/3094243.3094246,2017-06-02,2017,TODlate,2017,2015.0,2024.0,7.0,2758.0,2758.0
+W2963585353,Generalising the Discriminative Restricted Boltzmann Machines,10.1007/978-3-319-68612-7_13,2017-01-01,2017,TODlate,2017,2015.0,2024.0,7.0,2758.0,2758.0
+W3032898705,Mode-assisted unsupervised learning of restricted Boltzmann machines,10.1038/s42005-020-0373-8,2020-06-05,2020,TODlate,2020,2015.0,2024.0,4.0,2758.0,2758.0
+W4226096684,A random energy approach to deep learning,10.1088/1742-5468/ac7794,2022-07-01,2022,TODlate,2022,2015.0,2024.0,2.0,2758.0,2758.0
+W4312933093,Trainable Compound Activation Functions for Machine Learning,10.23919/eusipco55093.2022.9909774,2022-08-29,2022,TODlate,2022,2015.0,2024.0,2.0,2758.0,2758.0
+W4393360854,Effective sampling on Gaussian-Bernoulli restricted Boltzmann machines,10.1587/nolta.15.217,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,2758.0,2758.0
+W4395462502,Growing RBM on the Fly for Unsupervised Representation toward Classification and Regression,10.1142/9789811286711_0003,2024-04-24,2024,Tlate,2024,2015.0,2024.0,0.0,2758.0,2758.0

@@ -1,0 +1,41 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2099498449,MATLAB Simulation of Gradient-Based Neural Network for Online Matrix Inversion,10.1007/978-3-540-74205-0_12,2007-01-01,2007,Tlate,2007,1993.0,2007.0,0.0,395.0,3635.0
+W2073032608,MATLAB Simulink Modeling and Simulation of Zhang Neural Network for Online Time-Varying Matrix Inversion,10.1109/icnsc.2008.4525454,2008-04-01,2008,Tfirst,2008,2008.0,2008.0,0.0,2002.0,3635.0
+W2111346249,Zhang neural network without using time-derivative information for constant and time-varying matrix inversion,10.1109/ijcnn.2008.4633780,2008-06-01,2008,Tfirst,2008,2008.0,2008.0,0.0,2002.0,3635.0
+W2114763931,On the Variable Step-Size of Discrete-Time Zhang Neural Network and Newton Iteration for Constant Matrix Inversion,10.1109/iita.2008.128,2008-12-01,2008,Tfirst,2008,2008.0,2008.0,0.0,2002.0,3635.0
+W2119267891,The link between newton iteration for matrix inversion and Zhang neural network (ZNN),10.1109/icit.2008.4608578,2008-04-01,2008,Tfirst,2008,2008.0,2008.0,0.0,2002.0,3635.0
+W2001629397,Simulation and verification of Zhang neural network for online time-varying matrix inversion,10.1016/j.simpat.2009.07.001,2009-11-01,2009,Tlate,2009,2008.0,2009.0,0.0,2002.0,3635.0
+W2138244240,From Zhang Neural Network to Newton Iteration for Matrix Inversion,10.1109/tcsi.2008.2007065,2009-07-01,2009,Tlate,2009,2008.0,2009.0,0.0,2002.0,3635.0
+W2138594241,Performance Analysis of Gradient Neural Network Exploited for Online Time-Varying Matrix Inversion,10.1109/tac.2009.2023779,2009-08-01,2009,Tlate,2009,2008.0,2009.0,0.0,2002.0,3635.0
+W2154410492,Global exponential convergence and stability of gradient-based neural network for online matrix inversion,10.1016/j.amc.2009.06.048,2009-10-01,2009,Tlate,2009,2008.0,2009.0,0.0,2002.0,3635.0
+W2112968087,More than Newton iterations generalized from Zhang neural network for constant matrix inversion aided with line-search algorithm,10.1109/icca.2010.5524442,2010-06-01,2010,Tlate,2010,2008.0,2010.0,0.0,2002.0,3635.0
+W1964693520,Complex-valued Zhang neural network for online complex-valued time-varying matrix inversion,10.1016/j.amc.2011.04.085,2011-08-01,2011,Tlate,2011,2008.0,2011.0,0.0,2002.0,3635.0
+W2000497217,Three nonlinearly-activated discrete-Time ZNN models for time-varying matrix inversion,10.1109/icnc.2012.6234672,2012-05-01,2012,Tlate,2012,2008.0,2012.0,0.0,2002.0,3635.0
+W81955793,Time-Varying Moore-Penrose Inverse Solving Shows Different Zhang Functions Leading to Different ZNN Models,10.1007/978-3-642-31346-2_12,2012-01-01,2012,Tlate,2012,2008.0,2012.0,0.0,2002.0,3635.0
+W2074739448,Recurrent implicit dynamics for online matrix inversion,10.1016/j.amc.2013.03.117,2013-06-01,2013,Tlate,2013,2008.0,2013.0,0.0,2002.0,3635.0
+W2005104409,Different Complex ZFs Leading to Different Complex ZNN Models for Time-Varying Complex Generalized Inverse Matrices,10.1109/tnnls.2013.2271779,2014-09-01,2014,Tlate,2014,2008.0,2014.0,0.0,2002.0,3635.0
+W2008972119,Three new ZNN models with economical dimension and exponential convergence for real-time solution of moore-penrose pseudoinverse,10.1109/ijcnn.2014.6889544,2014-07-01,2014,Tlate,2014,2008.0,2014.0,0.0,2002.0,3635.0
+W2081918564,Finite-time convergence analysis and verification of improved ZNN for real-time matrix inversion,10.1109/icist.2014.6920385,2014-04-01,2014,Tlate,2014,2008.0,2014.0,0.0,2002.0,3635.0
+W2070775210,Infinitely many Zhang functions resulting in various ZNN models for time-varying matrix inversion with link to Drazin inverse,10.1016/j.ipl.2015.03.007,2015-09-01,2015,Tlate,2015,2008.0,2015.0,0.0,2002.0,3635.0
+W2244061464,"Proposal, verification and comparison on infinitely many ZTFs leading to various nets for Zhang matrix inverse solving",10.1109/icicip.2015.7388196,2015-11-01,2015,Tlate,2015,2008.0,2015.0,0.0,2002.0,3635.0
+W2198639552,Robustness analysis of a hybrid of recursive neural dynamics for online matrix inversion,10.1016/j.amc.2015.10.026,2016-01-01,2016,Tlate,2016,2008.0,2016.0,0.0,2002.0,3635.0
+W2344929049,Integration-Enhanced Zhang Neural Network for Real-Time-Varying Matrix Inversion in the Presence of Various Kinds of Noises,10.1109/tnnls.2015.2497715,2016-12-01,2016,Tlate,2016,2008.0,2016.0,0.0,2002.0,3635.0
+W2350066278,Enhanced discrete-time Zhang neural network for time-variant matrix inversion in the presence of bias noises,10.1016/j.neucom.2016.05.010,2016-09-01,2016,Tlate,2016,2008.0,2016.0,0.0,2002.0,3635.0
+W2467076724,Complex Neural Network Models for Time-Varying Drazin Inverse,10.1162/neco_a_00866,2016-12-01,2016,Tlate,2016,2008.0,2016.0,0.0,2002.0,3635.0
+W2493842963,A new design formula exploited for accelerating Zhang neural network and its application to time-varying matrix inversion,10.1016/j.tcs.2016.07.024,2016-09-01,2016,Tlate,2016,2008.0,2016.0,0.0,2002.0,3635.0
+W2586662914,Novel Discrete-Time Zhang Neural Network for Time-Varying Matrix Inversion,10.1109/tsmc.2017.2656941,2017-08-01,2017,Tlate,2017,2008.0,2017.0,0.0,2002.0,3635.0
+W2754458221,Euler-discretized GZ-type complex neuronet computing real-time varying complex matrix inverse,10.23919/chicc.2017.8027969,2017-07-01,2017,Tlate,2017,2008.0,2017.0,0.0,2002.0,3635.0
+W2755955664,Robustness Analyses and Optimal Sampling Gap of Recurrent Neural Network for Dynamic Matrix Pseudoinversion,10.20965/jaciii.2017.p0778,2017-09-20,2017,Tlate,2017,2008.0,2017.0,0.0,2002.0,3635.0
+W2600111037,Two finite-time convergent Zhang neural network models for time-varying complex matrix Drazin inverse,10.1016/j.laa.2017.03.014,2018-04-01,2018,Tlate,2018,2008.0,2018.0,0.0,2002.0,3635.0
+W2759128848,Complex ZFs for computing time-varying complex outer inverses,10.1016/j.neucom.2017.09.034,2018-01-01,2018,Tlate,2018,2008.0,2018.0,0.0,2002.0,3635.0
+W2763178799,From Zhang Neural Network to scaled hyperpower iterations,10.1016/j.cam.2017.09.048,2018-03-01,2018,Tlate,2018,2008.0,2018.0,0.0,2002.0,3635.0
+W2792469261,A noise-tolerant Z-type neural network for time-dependent pseudoinverse matrices,10.1016/j.ijleo.2018.03.078,2018-07-01,2018,Tlate,2018,2008.0,2018.0,0.0,2002.0,3635.0
+W2895006387,Implicit Neural Dynamics for Real-Time Matrix Inversion,10.1007/978-3-030-00214-5_28,2018-10-05,2018,Tlate,2018,2008.0,2018.0,0.0,2002.0,3635.0
+W2906921444,GMDS-ZNN Variants Having Errors Proportional to Sampling Gap as Compared with Models 1 and 2 Having Higher Precision,10.1109/icsai.2018.8599354,2018-11-01,2018,Tlate,2018,2008.0,2018.0,0.0,2002.0,3635.0
+W2924622400,Improved GNN Models for Constant Matrix Inversion,10.1007/s11063-019-10025-9,2019-03-28,2019,Tlate,2019,2008.0,2019.0,0.0,2002.0,3635.0
+W2928129767,Varying-parameter Zhang neural network for approximating some expressions involving outer inverses,10.1080/10556788.2019.1594806,2019-03-27,2019,Tlate,2019,2008.0,2019.0,0.0,2002.0,3635.0
+W3010926782,Computing Time-Varying ML-Weighted Pseudoinverse by the Zhang Neural Networks,10.1080/01630563.2020.1740887,2020-03-17,2020,Tlate,2020,2008.0,2020.0,0.0,2002.0,3635.0
+W3125141891,Convergence of a Finite-Time Zhang Neural Network for Moore–Penrose Matrix Inversion,10.1007/978-981-15-8443-5_68,2021-01-01,2021,Tlate,2021,2008.0,2021.0,0.0,2002.0,3635.0
+W4235451152,Three Different Continuous-Time GMDS-ZNN Models and Multiple-Instant Discrete-Time Ones for Time-Varying Matrix Inversion with Comparisons,10.1109/cac53003.2021.9728668,2021-10-22,2021,Tlate,2021,2008.0,2021.0,0.0,2002.0,3635.0
+W4315750651,Loose Error Bounds and Exponential Convergence Rates of GMDS-ZNN for Time-Dependent Inverse Computing,10.1109/iciea54703.2022.10006206,2022-12-16,2022,Tlate,2022,2021.0,2022.0,0.0,3435.0,3635.0
+W4398782258,Nonlinear Functions Activated Gradient-based Neural Dynamics for Online Matrix Inversion,10.1109/icaci60820.2024.10537000,2024-05-16,2024,Tlate,2024,2023.0,2024.0,0.0,3635.0,3635.0

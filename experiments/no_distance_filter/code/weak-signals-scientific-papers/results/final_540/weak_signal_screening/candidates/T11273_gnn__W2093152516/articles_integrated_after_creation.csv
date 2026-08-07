@@ -1,0 +1,48 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2021560054,A new algorithm for subgraph optimal isomorphism,10.1016/s0031-3203(97)00041-1,1998-02-01,1998,Tlate,1998,1994.0,1998.0,0.0,3.0,76.0
+W1569671123,Data Dependent Circuit Design: A Case Study,10.1007/978-3-540-45234-8_111,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,6.0,76.0
+W2056477044,Common subgraph isomorphism detection by backtracking search,10.1002/spe.588,2004-03-24,2004,Tlate,2004,2003.0,2004.0,0.0,6.0,76.0
+W2143163611,AllDifferent-based filtering for subgraph isomorphism,10.1016/j.artint.2010.05.002,2010-08-01,2010,TODlate,2010,2010.0,2011.0,1.0,32.0,76.0
+W2052774267,A Study of Laplacian Spectra of Graph for Subgraph Queries,10.1109/icdm.2011.17,2011-12-01,2011,Tlate,2011,2010.0,2011.0,0.0,32.0,76.0
+W8219814,Fast Subgraph Isomorphism Detection for Graph-Based Retrieval,10.1007/978-3-642-23291-6_24,2011-01-01,2011,TODlate,2011,2010.0,2012.0,1.0,32.0,76.0
+W2078717290,Faster subgraph isomorphism detection by well-founded total order indexing,10.1016/j.patrec.2012.04.017,2012-11-01,2012,Tlate,2012,2010.0,2012.0,0.0,32.0,76.0
+W2136422125,Developing Heuristic for Subgraph Isomorphism Problem,10.1007/978-3-642-32129-0_10,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,32.0,76.0
+W2963832509,SubGraD- An Approach for Subgraph Detection,10.5121/csit.2012.2234,2012-05-20,2012,Tlate,2012,2010.0,2012.0,0.0,32.0,76.0
+W1487058251,Indexing with Well-Founded Total Order for Faster Subgraph Isomorphism Detection,10.1007/978-3-642-20844-7_19,2011-01-01,2011,TODlate,2011,2010.0,2013.0,2.0,24.0,76.0
+W2163184742,A subgraph isomorphism algorithm and its application to biochemical data,10.1186/1471-2105-14-s7-s13,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,24.0,76.0
+W197513625,Search Strategies for Subgraph Isomorphism Algorithms,10.1007/978-3-319-04126-1_7,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,61.0,76.0
+W2065982363,On the subgraph epimorphism problem,10.1016/j.dam.2013.08.008,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,61.0,76.0
+W2245915005,Scoring-Based Neighborhood Dominance for the Subgraph Isomorphism Problem,10.1007/978-3-319-10428-7_12,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,61.0,76.0
+W1649819934,Improvements to Ullmann's Algorithm for the Subgraph Isomorphism Problem,10.1142/s0218001415500251,2015-09-28,2015,Tlate,2015,2014.0,2015.0,0.0,61.0,76.0
+W2072836707,An Improved Invariant for Matching Molecular Graphs Based on VF2 Algorithm,10.1109/tsmc.2014.2327058,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,61.0,76.0
+W2211800283,Identifying smallest unique subgraphs in a heterogeneous social network,10.1109/bigdata.2015.7363820,2015-10-01,2015,Tlate,2015,2014.0,2015.0,0.0,61.0,76.0
+W2542507283,Analyzing Subgraph Isomorphism on Graphs with Diverse Structural Properties,10.1145/2837060.2837088,2015-10-20,2015,Tlate,2015,2014.0,2015.0,0.0,61.0,76.0
+W4254708154,Tight Bounds for Graph Homomorphism and Subgraph Isomorphism,10.1137/1.9781611974331.ch112,2015-12-21,2015,Tlate,2015,2014.0,2015.0,0.0,61.0,76.0
+W772516776,VF2 Plus: An Improved version of VF2 for Biological Graphs,10.1007/978-3-319-18224-7_17,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,61.0,76.0
+W2345132433,On the Variable Ordering in Subgraph Isomorphism Algorithms,10.1109/tcbb.2016.2515595,2017-01-01,2017,Tlate,2017,2016.0,2017.0,0.0,85.0,76.0
+W2604114816,Between Subgraph Isomorphism and Maximum Common Subgraph,10.1609/aaai.v31i1.11137,2017-02-12,2017,Tlate,2017,2016.0,2017.0,0.0,85.0,76.0
+W2613146847,Introducing VF3: A New Algorithm for Subgraph Isomorphism,10.1007/978-3-319-58961-9_12,2017-01-01,2017,Tlate,2017,2016.0,2017.0,0.0,85.0,76.0
+W2254833717,Exploiting vertex relationships in speeding up subgraph isomorphism over large graphs,10.14778/2735479.2735493,2015-01-01,2015,TODlate,2015,2014.0,2018.0,3.0,61.0,76.0
+W2608355501,Challenging the Time Complexity of Exact Subgraph Isomorphism for Huge and Dense Graphs with VF3,10.1109/tpami.2017.2696940,2018-04-01,2018,Tlate,2018,2014.0,2018.0,0.0,61.0,76.0
+W2790083100,Experimental Clarification of Some Issues in Subgraph Isomorphism Algorithms,10.1007/978-3-319-75420-8_7,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,61.0,76.0
+W2795196889,VF2++—An improved subgraph isomorphism algorithm,10.1016/j.dam.2018.02.018,2018-06-01,2018,Tlate,2018,2014.0,2018.0,0.0,61.0,76.0
+W2799599036,Simple Pattern-only Heuristics Lead to Fast Subgraph Matching Strategies on Very Large Networks,10.1007/978-3-319-98702-6_16,2018-08-17,2018,Tlate,2018,2014.0,2018.0,0.0,61.0,76.0
+W2886575626,The VF3-Light Subgraph Isomorphism Algorithm: When Doing Less Is More Effective,10.1007/978-3-319-97785-0_30,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,61.0,76.0
+W2943320886,InfMatch: Finding isomorphism subgraph on a big target graph based on the importance of vertex,10.1016/j.physa.2019.121278,2019-08-01,2019,Tlate,2019,2014.0,2019.0,0.0,61.0,76.0
+W2948437140,Experimental Evaluation of Subgraph Isomorphism Solvers,10.1007/978-3-030-20081-7_1,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,61.0,76.0
+W2954758077,VF3-Light: A lightweight subgraph isomorphism algorithm and its experimental evaluation,10.1016/j.patrec.2019.07.001,2019-07-01,2019,Tlate,2019,2014.0,2019.0,0.0,61.0,76.0
+W2969473021,A Novel Approach for Subgraph Isomorphism Problem on Bipartite Graphs,10.1109/siu.2019.8806332,2019-04-01,2019,Tlate,2019,2014.0,2019.0,0.0,61.0,76.0
+W3036598394,A comparison of refinement techniques for the backtracking algorithms for the subgraph isomorphism problem,10.1109/informatics47936.2019.9119286,2019-11-01,2019,Tlate,2019,2014.0,2019.0,0.0,61.0,76.0
+W2998336143,A Learning Based Branch and Bound for Maximum Common Subgraph Related Problems,10.1609/aaai.v34i03.5619,2020-04-03,2020,Tlate,2020,2014.0,2020.0,0.0,61.0,76.0
+W3025380722,The Glasgow Subgraph Solver: Using Constraint Programming to Tackle Hard Subgraph Isomorphism Problem Variants,10.1007/978-3-030-51372-6_19,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,61.0,76.0
+W3115011580,An experimental evaluation of refinement techniques for the subgraph isomorphism backtracking algorithms,10.1515/comp-2020-0149,2020-12-17,2020,Tlate,2020,2014.0,2020.0,0.0,61.0,76.0
+W3126784804,Subgraph Matching on Multiplex Networks,10.1109/tnse.2021.3056329,2021-04-01,2021,Tlate,2021,2014.0,2021.0,0.0,61.0,76.0
+W3149080653,Mapping Induced Subgraph Isomorphism Problems to Ising Models and Its Evaluations by an Ising Machine,10.1587/transinf.2020edp7026,2021-04-01,2021,Tlate,2021,2014.0,2021.0,0.0,61.0,76.0
+W3191028777,Solving Graph Homomorphism and Subgraph Isomorphism Problems Faster Through Clique Neighbourhood Constraints,10.24963/ijcai.2021/193,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,61.0,76.0
+W4280565832,A Strengthened Branch and Bound Algorithm for the Maximum Common (Connected) Subgraph Problem,10.24963/ijcai.2022/265,2022-07-01,2022,Tlate,2022,2007.0,2022.0,0.0,17.0,76.0
+W4313116586,Scaling Subgraph Matching by Improving Ullmann Algorithm,10.31577/cai_2022_4_1002,2022-01-01,2022,Tlate,2022,2007.0,2022.0,0.0,17.0,76.0
+W4324266469,Fast and Exact Subgraph Isomorphism Querying: Using Embedding and Searching Techniques,10.1145/3579654.3579688,2022-12-23,2022,Tlate,2022,2007.0,2022.0,0.0,17.0,76.0
+W4315630803,Structural Equivalence in Subgraph Matching,10.1109/tnse.2023.3236028,2023-07-01,2023,Tlate,2023,2015.0,2023.0,0.0,76.0,76.0
+W4385574997,Billion-scale Detection of Isomorphic Nodes,10.1109/ipdpsw59300.2023.00046,2023-05-01,2023,Tlate,2023,2015.0,2023.0,0.0,76.0,76.0
+W4385763853,PathLAD+: An Improved Exact Algorithm for Subgraph Isomorphism Problem,10.24963/ijcai.2023/626,2023-08-01,2023,Tlate,2023,2015.0,2023.0,0.0,76.0,76.0
+W4400530640,GraphSlimmer: Preserving Read Mappability with the Minimum Number of Variants,10.1089/cmb.2024.0601,2024-07-11,2024,Tlate,2024,2015.0,2024.0,0.0,76.0,76.0

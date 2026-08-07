@@ -1,20 +1,21 @@
 {
-  "source_file": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "source_sha256": "35ce4cee91c423d14728d594533d347719c8dd64786a528aae28f3127d35fb8b",
-  "source_rows": 540,
-  "source_columns": 34,
-  "unique_configurations": 540,
   "output_rows": {
+    "best_configurations_by_criterion.csv": 21,
     "dataset_summary.csv": 3,
     "model_dataset_summary.csv": 27,
-    "best_configurations_by_criterion.csv": 21,
     "silhouette_noise_pareto_front.csv": 38,
     "validation_audit.csv": 16
   },
+  "path_portability_resynchronization": "Canonical source SHA-256 resynchronized after path-only portability normalization; scientific configuration columns are unchanged.",
+  "source_columns": 34,
+  "source_file": "results/final_540/source_data/topic_modeling_configurations_540.csv",
   "source_path_columns_are_provenance_only": [
     "input_dataset_path",
     "embedding_output_dir",
     "run_output_dir",
     "summary_path"
-  ]
+  ],
+  "source_rows": 540,
+  "source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
+  "unique_configurations": 540
 }

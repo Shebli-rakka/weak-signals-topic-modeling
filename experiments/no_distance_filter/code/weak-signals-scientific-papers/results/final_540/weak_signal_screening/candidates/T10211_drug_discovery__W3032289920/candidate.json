@@ -1,0 +1,49 @@
+{
+  "TA": "2008",
+  "candidate_id": "T10211_drug_discovery__W3032289920",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 14
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 25,
+    "articles_integrated_after_creation": 14,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 2
+    }
+  },
+  "date": "2008-08-31",
+  "doi": "10.3760/cma.j.issn.1673-4203.2008.08.017",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 477,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/bge_m3/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 2008,
+    "TI": 2012.0,
+    "TT": 2012.0,
+    "final_global_topic_id": 210.0,
+    "global_topic_id_at_TI": 519.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Progress on ADAM9 in tumors",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W3032289920",
+  "year": 2008
+}

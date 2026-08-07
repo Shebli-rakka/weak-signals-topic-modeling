@@ -1,0 +1,67 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2391555403,FINAL,10.1145/2939672.2939766,2016-08-13,2016,Tlate,2016,2013.0,2016.0,0.0,43.0,116.0
+W2767593692,Community-Based Network Alignment for Large Attributed Network,10.1145/3132847.3132904,2017-11-06,2017,Tfirst,2017,2017.0,2017.0,0.0,88.0,116.0
+W2774127592,iNEAT: Incomplete Network Alignment,10.1109/icdm.2017.160,2017-11-01,2017,TODlate,2017,2017.0,2018.0,1.0,88.0,116.0
+W2790621384,A Bootstrapping Framework With Interactive Information Modeling for Network Alignment,10.1109/access.2018.2811721,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,88.0,116.0
+W2807756691,HashAlign: Hash-Based Alignment of Multiple Graphs,10.1007/978-3-319-93040-4_57,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,88.0,116.0
+W2808605874,DeepMatching: A Structural Seed Identification Framework for Social Network Alignment,10.1109/icdcs.2018.00065,2018-07-01,2018,Tlate,2018,2017.0,2018.0,0.0,88.0,116.0
+W2962819988,An Iterative Global Structure-Assisted Labeled Network Aligner,10.1145/3219819.3220079,2018-07-19,2018,Tlate,2018,2017.0,2018.0,0.0,88.0,116.0
+W2891773754,Attributed Network Alignment: Problem Definitions and Fast Solutions,10.1109/tkde.2018.2866440,2019-09-01,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W2914268208,Multilevel Network Alignment,10.1145/3308558.3313484,2019-05-13,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W2914547623,Cross-Network Embedding for Multi-Network Alignment,10.1145/3308558.3313499,2019-05-13,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W2918992089,Disentangled Network Alignment with Matching Explainability,10.1109/infocom.2019.8737411,2019-04-01,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W2969940419,Network Alignment by Representation Learning on Structure and Attribute,10.1007/978-3-030-29911-8_54,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W3000092338,OPTANE,10.1145/3341161.3342937,2019-08-27,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W3003961212,Dual Adversarial Learning Based Network Alignment,10.1109/icdm.2019.00162,2019-11-01,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W3008765623,ORIGIN: Non-Rigid Network Alignment,10.1109/bigdata47090.2019.9005663,2019-12-01,2019,Tlate,2019,2018.0,2019.0,0.0,116.0,116.0
+W3005431696,Extracting Dense and Connected Communities in Dual Networks: An Alignment Based Algorithm,10.1109/access.2020.3020924,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3030424116,Adaptive Network Alignment with Unsupervised and Multi-order Convolutional Networks,10.1109/icde48307.2020.00015,2020-04-01,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3040911262,Incomplete Network Alignment,10.1145/3384203,2020-05-30,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3046983129,Fast Network Alignment via Graph Meta-Learning,10.1109/infocom41043.2020.9155456,2020-07-01,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3085678997,Domain-adversarial Network Alignment,10.1109/tkde.2020.3023589,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3089266724,Cross-Graph Representation Learning for Unsupervised Graph Alignment,10.1007/978-3-030-59416-9_22,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3094189775,Network Alignment,10.1145/3340531.3412168,2020-10-19,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3138576342,Unsupervised Multiple Network Alignment with Multinominal GAN and Variational Inference,10.1109/bigdata50022.2020.9377929,2020-12-10,2020,Tlate,2020,2018.0,2020.0,0.0,116.0,116.0
+W3072859496,Structural representation learning for network alignment with self-supervised anchor links,10.1016/j.eswa.2020.113857,2021-03-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3081923590,HUNA: A Method of Hierarchical Unsupervised Network Alignment for IoT,10.1109/jiot.2020.3020951,2021-03-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3125808187,Refining Network Alignment to Improve Matched Neighborhood Consistency,10.1137/1.9781611976700.20,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3155862922,Robust Network Alignment via Attack Signal Scaling and Adversarial Perturbation Elimination,10.1145/3442381.3449823,2021-04-19,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3156017714,Attent: Active Attributed Network Alignment,10.1145/3442381.3449886,2021-04-19,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3156855620,BRIGHT: A Bridging Algorithm for Network Alignment,10.1145/3442381.3450053,2021-04-19,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3166212038,Joint Graph Embedding and Alignment with Spectral Pivot,10.1145/3447548.3467377,2021-08-14,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3170451879,Balancing Consistency and Disparity in Network Alignment,10.1145/3447548.3467331,2021-08-14,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3171051766,Unsupervised Graph Alignment with Wasserstein Distance Discriminator,10.1145/3447548.3467332,2021-08-14,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3188591660,Network Alignment with Holistic Embeddings,10.1109/tkde.2021.3101840,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3195763375,Uncertainty‐aware network alignment,10.1002/int.22613,2021-08-21,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3197527207,Multi-level Graph Attention Network based Unsupervised Network Alignment,10.1109/lcn52139.2021.9524999,2021-10-04,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3198190700,Embedding-Based Network Alignment Using Neural Tensor Networks,10.1007/978-3-030-82153-1_33,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3198505789,Deep graph alignment network,10.1016/j.neucom.2021.08.135,2021-11-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3209336272,Boosting Graph Alignment Algorithms,10.1145/3459637.3482067,2021-10-26,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3210998975,Unsupervised Adversarial Network Alignment with Reinforcement Learning,10.1145/3477050,2021-10-22,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3211009556,Deep Adversarial Network Alignment,10.1145/3459637.3482418,2021-10-26,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W4207058659,Constrained Non-Affine Alignment of Embeddings,10.1109/icdm51629.2021.00179,2021-12-01,2021,Tlate,2021,2018.0,2021.0,0.0,116.0,116.0
+W3201656724,GrAR: A novel framework for Graph Alignment based on Relativity concept,10.1016/j.eswa.2021.115908,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4205271068,Aligning Networks by Maximizing Topological Consistency Between Neighborhoods,10.1007/978-981-16-9709-8_15,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4283257236,Geometry interaction network alignment,10.1016/j.neucom.2022.06.077,2022-08-01,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4283790743,Grad-Align: Gradual Network Alignment via Graph Neural Networks (Student Abstract),10.1609/aaai.v36i11.21650,2022-06-28,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4286559488,HCNA: Hyperbolic Contrastive Learning Framework for Self-Supervised Network Alignment,10.1016/j.ipm.2022.103021,2022-09-01,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4289534055,Network Alignment with Holistic Embeddings (Extended Abstract),10.1109/icde53745.2022.00131,2022-05-01,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4306317785,GradAlign+: Empowering Gradual Network Alignment Using Attribute Augmentation,10.1145/3511808.3557605,2022-10-17,2022,Tlate,2022,2018.0,2022.0,0.0,116.0,116.0
+W4225568060,HackGAN: Harmonious Cross-Network Mapping Using CycleGAN With Wasserstein–Procrustes Learning for Unsupervised Network Alignment,10.1109/tcss.2022.3144350,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4312843444,DAWN: Domain Generalization Based Network Alignment,10.1109/tbdata.2022.3218128,2023-06-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4317810009,An Unsupervised Rapid Network Alignment Framework via Network Coarsening,10.3390/math11030573,2023-01-21,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4320489345,Iterative Deep Graph Learning with Local Feature Augmentation for Network Alignment,10.1007/978-3-031-25158-0_41,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4367016889,Cross-Graph Embedding With Trainable Proximity for Graph Alignment,10.1109/tkde.2023.3270119,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4367046806,PARROT: Position-Aware Regularized Optimal Transport for Network Alignment,10.1145/3543507.3583357,2023-04-30,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4367624631,Deep Cross-Network Alignment with Anchor Node Pair Diverse Local Structure,10.3390/a16050234,2023-04-28,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4384153546,SAlign: A Graph Neural Attention Framework for Aligning Structurally Heterogeneous Networks,10.1613/jair.1.14427,2023-07-12,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4384890951,Multi-order Matched Neighborhood Consistent Graph Alignment in a Union Vector Space,10.1145/3539618.3591735,2023-07-18,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4385270344,Towards Higher-order Topological Consistency for Unsupervised Network Alignment,10.1109/icde55515.2023.00021,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4385284171,Robust Attributed Graph Alignment via Joint Structure Learning and Optimal Transport,10.1109/icde55515.2023.00129,2023-04-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4385444726,On the Power of Gradual Network Alignment Using Dual-Perception Similarities,10.1109/tpami.2023.3300877,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4391549787,Robust Network Alignment with the Combination of Structure and Attribute Embeddings,10.1109/icdm58522.2023.00059,2023-12-01,2023,Tlate,2023,2018.0,2023.0,0.0,116.0,116.0
+W4386469831,GTCAlign: Global Topology Consistency-based Graph Alignment,10.1109/tkde.2023.3312358,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,116.0,116.0
+W4388709685,Graph Alignment Neural Network Model With Graph to Sequence Learning,10.1109/tkde.2023.3329380,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,116.0,116.0
+W4390003026,Distributional Learning for Network Alignment with Global Constraints,10.1145/3638056,2024-02-12,2024,Tlate,2024,2018.0,2024.0,0.0,116.0,116.0
+W4391973742,Generalized Gromov Wasserstein Distance for Seed-Informed Network Alignment,10.1007/978-3-031-53472-0_22,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,116.0,116.0
+W4394876611,Improving Unsupervised Network Alignment with Matched Neighborhood Consistency,10.3390/math12081211,2024-04-17,2024,Tlate,2024,2018.0,2024.0,0.0,116.0,116.0

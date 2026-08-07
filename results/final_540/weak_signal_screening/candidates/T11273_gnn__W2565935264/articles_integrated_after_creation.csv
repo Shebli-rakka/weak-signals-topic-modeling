@@ -1,20 +1,195 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2998528434,Diachronic Embedding for Temporal Knowledge Graph Completion,10.1609/aaai.v34i04.5815,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,716.0
-W3101611558,Temporal Knowledge Base Completion: New Algorithms and Evaluation Protocols,10.18653/v1/2020.emnlp-main.305,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,716.0
-W3168861085,Specific Time Embedding for Temporal Knowledge Graph Completion,10.1109/iccicc50026.2020.9450214,2020-09-26,2020,Tfirst,2020,2020.0,2020.0,0.0,342.0,716.0
-W3117206239,Learning Dynamic Embeddings for Temporal Knowledge Graphs,10.1145/3437963.3441741,2021-03-08,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W3122065261,AHyTE: An Adaptive Hyperplane-based Method for Time-aware Knowledge Graph Embedding,10.1088/1742-6596/1738/1/012031,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W3150133442,Spatial-Temporal Attention Network for Temporal Knowledge Graph Completion,10.1007/978-3-030-73194-6_15,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W3159839105,Learning BiLSTM-based Embeddings for Relation Prediction in Temporal Knowledge Graph,10.1088/1742-6596/1871/1/012050,2021-04-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W3166480893,RTFE: A Recursive Temporal Fact Embedding Framework for Temporal Knowledge Graph Completion,10.18653/v1/2021.naacl-main.451,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W3175289776,Leveraging Static Models for Link Prediction in Temporal Knowledge Graphs,10.1109/ictai52525.2021.00165,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W3175405178,ChronoR: Rotation Based Temporal Knowledge Graph Embedding,10.1609/aaai.v35i7.16802,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,342.0,716.0
-W4200131106,Hyperplane-based time-aware knowledge graph embedding for temporal knowledge graph completion,10.3233/jifs-211950,2022-04-28,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,716.0
-W4226108537,TRHyTE: Temporal Knowledge Graph Embedding Based on Temporal-Relational Hyperplanes,10.1007/978-3-031-00123-9_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,716.0
-W4309223161,Sequence Encoder-based Spatiotemporal Knowledge Graph Completion,10.13052/jwe1540-9589.2166,2022-11-09,2022,Tlate,2022,2020.0,2022.0,0.0,342.0,716.0
-W4367146309,Dynamic knowledge graph completion through time-aware relational message passing,10.1109/csicc58665.2023.10105381,2023-01-25,2023,Tlate,2023,2021.0,2023.0,0.0,427.0,716.0
-W4377971427,QDN: A Quadruplet Distributor Network for Temporal Knowledge Graph Completion,10.1109/tnnls.2023.3274230,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,427.0,716.0
-W4378650929,HTSE: hierarchical time-surface model for temporal knowledge graph embedding,10.1007/s11280-023-01170-2,2023-05-29,2023,Tlate,2023,2021.0,2023.0,0.0,427.0,716.0
-W4386429923,An Improvement of Diachronic Embedding for Temporal Knowledge Graph Completion,10.1007/978-981-99-5837-5_10,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,427.0,716.0
-W4386932064,Hierarchical Diachronic Embedding of Knowledge Graph Combined with Fragmentary Information Filtering,10.1007/978-3-031-44216-2_36,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,427.0,716.0
-W4386938055,LorenTzE: Temporal Knowledge Graph Embedding Based on Lorentz Transformation,10.1007/978-3-031-44223-0_38,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,427.0,716.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2919424135,Evolving Knowledge Graphs,10.1109/infocom.2019.8737547,2019-04-01,2019,Tlate,2019,2018.0,2019.0,0.0,212.0,345.0,0.9998,0.0001999999999999
+W2984134369,Context-Aware Temporal Knowledge Graph Embedding,10.1007/978-3-030-34223-4_37,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,212.0,345.0,0.9999,9.9999999999989e-05
+W3006180822,Hybrid-TE: Hybrid Translation-Based Temporal Knowledge Graph Embedding,10.1109/ictai.2019.00205,2019-11-01,2019,Tlate,2019,2018.0,2019.0,0.0,212.0,345.0,0.9999,9.9999999999989e-05
+W2998528434,Diachronic Embedding for Temporal Knowledge Graph Completion,10.1609/aaai.v34i04.5815,2020-04-03,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W3000172280,Timespan-Aware Dynamic Knowledge Graph Embedding by Incorporating Temporal Evolution,10.1109/access.2020.2964028,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,1.0,0.0
+W3084610728,Dynamic Relation Extraction with A Learnable Temporal Encoding Method,10.1109/icbk50248.2020.00042,2020-08-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9992,0.0008
+W3093847257,Towards Temporal Knowledge Graph Embeddings with Arbitrary Time Precision,10.1145/3340531.3412028,2020-10-19,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3096795485,TKGFrame: A Two-Phase Framework for Temporal-Aware Knowledge Graph Completion,10.1007/978-3-030-60259-8_16,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3099845049,TeMP: Temporal Message Passing for Temporal Knowledge Graph Completion,10.18653/v1/2020.emnlp-main.462,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3101611558,Temporal Knowledge Base Completion: New Algorithms and Evaluation Protocols,10.18653/v1/2020.emnlp-main.305,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.998,0.002
+W3106844781,Temporal Knowledge Graph Completion Based on Time Series Gaussian Embedding,10.1007/978-3-030-62419-4_37,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3115318530,TeRo: A Time-aware Knowledge Graph Embedding via Temporal Rotation,10.18653/v1/2020.coling-main.139,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,1.0,0.0
+W3168861085,Specific Time Embedding for Temporal Knowledge Graph Completion,10.1109/iccicc50026.2020.9450214,2020-09-26,2020,Tfirst,2020,2020.0,2020.0,0.0,345.0,345.0,0.9993,0.0007
+W3117206239,Learning Dynamic Embeddings for Temporal Knowledge Graphs,10.1145/3437963.3441741,2021-03-08,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W3122065261,AHyTE: An Adaptive Hyperplane-based Method for Time-aware Knowledge Graph Embedding,10.1088/1742-6596/1738/1/012031,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,1.0,0.0
+W3150091618,Reasoning over temporal knowledge graph with temporal consistency constraints,10.3233/jifs-210064,2021-06-21,2021,Tfirst,2021,2021.0,2021.0,0.0,411.0,345.0,0.9995,0.0004999999999999
+W3150133442,Spatial-Temporal Attention Network for Temporal Knowledge Graph Completion,10.1007/978-3-030-73194-6_15,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3152688462,TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion,10.1145/3404835.3462961,2021-07-11,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W3156393901,TPmod: A Tendency-Guided Prediction Model for Temporal Knowledge Graph Completion,10.1145/3443687,2021-04-21,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3159839105,Learning BiLSTM-based Embeddings for Relation Prediction in Temporal Knowledge Graph,10.1088/1742-6596/1871/1/012050,2021-04-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W3162044698,Temporal Link Prediction Via Reinforcement Learning,10.1109/icassp39728.2021.9413413,2021-06-06,2021,Tfirst,2021,2021.0,2021.0,0.0,411.0,345.0,0.9993,0.0007
+W3164118822,RETRA: Recurrent Transformers for Learning Temporally Contextualized Knowledge Graph Embeddings,10.1007/978-3-030-77385-4_25,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3166480893,RTFE: A Recursive Temporal Fact Embedding Framework for Temporal Knowledge Graph Completion,10.18653/v1/2021.naacl-main.451,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.999,0.001
+W3167316272,Temporal Knowledge Graph Completion using a Linear Temporal Regularizer and Multivector Embeddings,10.18653/v1/2021.naacl-main.202,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9996,0.0003999999999999
+W3169228325,Learning to Walk across Time for Interpretable Temporal Knowledge Graph Completion,10.1145/3447548.3467292,2021-08-14,2021,Tfirst,2021,2021.0,2021.0,0.0,411.0,345.0,0.9999,9.9999999999989e-05
+W3174368915,Learning from History: Modeling Temporal Knowledge Graphs with Sequential Copy-Generation Networks,10.1609/aaai.v35i5.16604,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9984,0.0016
+W3175289776,Leveraging Static Models for Link Prediction in Temporal Knowledge Graphs,10.1109/ictai52525.2021.00165,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9983,0.0017
+W3175405178,ChronoR: Rotation Based Temporal Knowledge Graph Embedding,10.1609/aaai.v35i7.16802,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9993,0.0007
+W3182741322,Temporal Knowledge Graph Reasoning Based on Evolutional Representation Learning,10.1145/3404835.3462963,2021-07-11,2021,Tfirst,2021,2021.0,2021.0,0.0,411.0,345.0,0.9999,9.9999999999989e-05
+W3196669501,TimeTraveler: Reinforcement Learning for Temporal Knowledge Graph Forecasting,10.18653/v1/2021.emnlp-main.655,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,411.0,345.0,1.0,0.0
+W3198473235,A Framework of Data Fusion Through Spatio-Temporal Knowledge Graph,10.1007/978-3-030-82136-4_18,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W3200062304,Time-Aware Representation Learning of Knowledge Graphs,10.1109/ijcnn52387.2021.9533920,2021-07-18,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3201005883,Focus on Inherent Attributes for Temporal Knowledge Graph Completion,10.1109/ijcnn52387.2021.9533516,2021-07-18,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,1.0,0.0
+W3203076314,Learning Description-Based Representations for Temporal Knowledge Graph Reasoning via Attentive CNN,10.1088/1742-6596/2025/1/012003,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3208015520,Time-Aware Graph Embedding: A Temporal Smoothness and Task-Oriented Approach,10.1145/3480243,2021-10-22,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3211214398,DACHA: A Dual Graph Convolution Based Temporal Knowledge Graph Representation Learning Method Using Historical Relation,10.1145/3477051,2021-10-22,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W3211666987,Learning Neural Ordinary Equations for Forecasting Future Links on Temporal Knowledge Graphs,10.18653/v1/2021.emnlp-main.658,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,411.0,345.0,0.9997,0.0002999999999999
+W3212526230,Time-dependent Entity Embedding is not All You Need: A Re-evaluation of Temporal Knowledge Graph Completion Models under a Unified Framework,10.18653/v1/2021.emnlp-main.639,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4205508634,Learning Diachronic Embedding and Time-Encoding Sequences for Temporal Knowledge Graph Completion,10.1145/3474198.3478171,2021-05-21,2021,Tlate,2021,2020.0,2021.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W3187578449,Search from History and Reason for Future: Two-stage Reasoning on Temporal Knowledge Graphs,10.18653/v1/2021.acl-long.365,2021-01-01,2021,TODlate,2021,2020.0,2022.0,1.0,345.0,345.0,0.9986,0.0013999999999999
+W3205027972,Embedding Symbolic Temporal Knowledge into Deep Sequential Models,10.1109/icra48506.2021.9561952,2021-05-30,2021,TODlate,2021,2020.0,2022.0,1.0,345.0,345.0,0.9958,0.0041999999999999
+W3199561489,Temporal Knowledge Graph Completion Using Box Embeddings,10.1609/aaai.v36i7.20746,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4200131106,Hyperplane-based time-aware knowledge graph embedding for temporal knowledge graph completion,10.3233/jifs-211950,2022-04-28,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,1.0,0.0
+W4213337779,Geometric Algebra based Embeddings for Static and Temporal Knowledge Graph Completion,10.1109/tkde.2022.3151435,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4221126228,EvoKG,10.1145/3488560.3498451,2022-02-11,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4225854430,Aligning Internal Regularity and External Influence of Multi-granularity for Temporal Knowledge Graph Embedding,10.1007/978-3-031-00129-1_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4226108537,TRHyTE: Temporal Knowledge Graph Embedding Based on Temporal-Relational Hyperplanes,10.1007/978-3-031-00123-9_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4226350104,TLogic: Temporal Logical Rules for Explainable Link Forecasting on Temporal Knowledge Graphs,10.1609/aaai.v36i4.20330,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9983,0.0017
+W4282974123,Temporal knowledge graph representation learning with local and global evolutions,10.1016/j.knosys.2022.109234,2022-09-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4285105337,STKE: Temporal Knowledge Graph Embedding in the Spherical Coordinate System,10.1007/978-3-031-06767-9_24,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4285290570,TempCaps: A Capsule Network-based Embedding Model for Temporal Knowledge Graph Completion,10.18653/v1/2022.spnlp-1.3,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9996,0.0003999999999999
+W4285600519,TiRGN: Time-Guided Recurrent Graph Network with Local-Global Historical Patterns for Temporal Knowledge Graph Reasoning,10.24963/ijcai.2022/299,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9985,0.0014999999999999
+W4285600843,Modeling Precursors for Temporal Knowledge Graph Reasoning via Auto-encoder Structure,10.24963/ijcai.2022/284,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9983,0.0017
+W4285818953,Dynamic Embedding Graph Attention Networks for Temporal Knowledge Graph Completion,10.1007/978-3-031-10983-6_55,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,1.0,0.0
+W4292257276,Human-Centric Machine Learning for Temporal Knowledge Graphs: Towards Understanding the European Alternative Fuels Market,10.1109/vl/hcc53370.2022.9833109,2022-09-12,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9989,0.0010999999999999
+W4293124987,Learning neighborhood-based embedding sequence for link prediction in temporal knowledge graphs,10.3233/jifs-210943,2022-11-11,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4301184467,T2V-TransD: A Method of Temporal Knowledge Representation Learning Based on Mapping Matrix,10.1109/prai55851.2022.9904287,2022-08-19,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4306317226,Along the Time,10.1145/3511808.3557233,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4306317492,DA-Net,10.1145/3511808.3557280,2022-10-17,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4309223161,Sequence Encoder-based Spatiotemporal Knowledge Graph Completion,10.13052/jwe1540-9589.2166,2022-11-09,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9971,0.0029
+W4311387087,"ERGCN: Enhanced Relational Graph Convolution Network, an Optimization for Entity Prediction Tasks on Temporal Knowledge Graphs",10.3390/fi14120376,2022-12-13,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4312278436,Modeling Unseen Entities from a Semantic Evidence View in Temporal Knowledge Graphs,10.1109/dsc55868.2022.00052,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4312307393,Temporal Knowledge Graph Reasoning based on Graph Convolution Network,10.1109/icdis55630.2022.00055,2022-08-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4312378953,CRNet: Modeling Concurrent Events over Temporal Knowledge Graph,10.1007/978-3-031-19433-7_30,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9995,0.0004999999999999
+W4312702703,Each Snapshot to Each Space: Space Adaptation for Temporal Knowledge Graph Completion,10.1007/978-3-031-19433-7_15,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4312949985,Multi-view Based Entity Frequency-Aware Graph Neural Network for Temporal Knowledge Graph Link Prediction,10.1007/978-3-031-20309-1_9,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4312990567,Learning Temporal and Spatial Embedding for Temporal Knowledge Graph Reasoning,10.1007/978-3-031-20865-2_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4313133026,Semantic Reasoning Technology on Temporal Knowledge Graph,10.1007/978-3-031-20309-1_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9992,0.0008
+W4313154059,Temporal Knowledge Graph Embedding for Link Prediction,10.1007/978-3-031-20309-1_1,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4317496110,Modeling Dynamic Entities in Temporal Knowledge Graphs,10.1109/ccis57298.2022.10016312,2022-11-26,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4318812263,Temporal Knowledge Graph Reasoning via Time-Distributed Representation Learning,10.1109/icdm54844.2022.00038,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4318823771,THOR: Self-Supervised Temporal Knowledge Graph Embedding via Three-Tower Graph Convolutional Networks,10.1109/icdm54844.2022.00127,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4319309398,Hierarchy-Aware Temporal Knowledge Graph Embedding,10.1109/ickg55886.2022.00054,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4323520190,An effective Time-Aware Encoder for Temporal Knowledge Graph Reasoning,10.1145/3578741.3578758,2022-12-23,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4360996029,A Temporal Knowledge Graph Completion Method with Text Descriptions Enhancement for Bank Compliance Management,10.1109/icftic57696.2022.10075264,2022-12-02,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9984,0.0016
+W4361852575,Multi-timescale History Modeling for Temporal Knowledge Graph Completion,10.1109/msn57253.2022.00082,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4362564144,Zero-Shot Entity Representation Learning for Temporal Knowledge Graph,10.1109/icece57408.2022.10088563,2022-12-21,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9992,0.0008
+W4385301333,Jointly Learning Time-Structure-History Graph Embedding for Temporal Knowledge Graph Reasoning,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00200,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,1.0,0.0
+W4385326814,Query-Specific Temporal Knowledge Graph Representation Learning Model,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00190,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4385567036,Search to Pass Messages for Temporal Knowledge Graph Completion,10.18653/v1/2022.findings-emnlp.458,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4385573535,HiSMatch: Historical Structure Matching based Temporal Knowledge Graph Reasoning,10.18653/v1/2022.findings-emnlp.542,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9975,0.0024999999999999
+W4385573865,MetaTKG: Learning Evolutionary Meta-Knowledge for Temporal Knowledge Graph Reasoning,10.18653/v1/2022.emnlp-main.487,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.9977,0.0022999999999999
+W4385574119,An Adaptive Logical Rule Embedding Model for Inductive Reasoning over Temporal Knowledge Graphs,10.18653/v1/2022.emnlp-main.493,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,345.0,345.0,0.993,0.007
+W4310016294,Temporal knowledge graphs reasoning with iterative guidance by temporal logical rules,10.1016/j.ins.2022.11.096,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4312055489,Temporal knowledge graph embedding via sparse transfer matrix,10.1016/j.ins.2022.12.019,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4315928916,Adaptive pseudo-Siamese policy network for temporal knowledge prediction,10.1016/j.neunet.2023.01.004,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9994,0.0006
+W4316654926,Temporal-structural importance weighted graph convolutional network for temporal knowledge graph completion,10.1016/j.future.2023.01.012,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4318192362,Extrapolation over temporal knowledge graph via hyperbolic embedding,10.1049/cit2.12186,2023-01-26,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4318833223,Few-shot link prediction for temporal knowledge graphs based on time-aware translation and attention mechanism,10.1016/j.neunet.2023.01.043,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4318960923,PTKE: Translation-based temporal knowledge graph embedding in polar coordinate system,10.1016/j.neucom.2023.01.079,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4320008416,A Survey on Temporal Knowledge Graphs-Extrapolation and Interpolation Tasks,10.1007/978-3-031-20738-9_110,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9989,0.0010999999999999
+W4323670020,Multi-hop temporal knowledge graph reasoning with temporal path rules guidance,10.1016/j.eswa.2023.119804,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4327652238,Enhance Temporal Knowledge Graph Completion via Time-Aware Attention Graph Convolutional Network,10.1007/978-3-031-26390-3_8,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4365802392,Evolving Temporal Knowledge Graphs by Iterative Spatio-Temporal Walks,10.1007/978-981-99-1639-9_42,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4365802864,Time-aware Quaternion Convolutional Network for Temporal Knowledge Graph Reasoning,10.1007/978-981-99-1639-9_25,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4366091946,IMF: Interpretable Multi-Hop Forecasting on Temporal Knowledge Graphs,10.3390/e25040666,2023-04-16,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4366834312,RoAN: A relation-oriented attention network for temporal knowledge graph completion,10.1016/j.engappai.2023.106308,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4367046931,Mutually-paced Knowledge Distillation for Cross-lingual Temporal Knowledge Graph Reasoning,10.1145/3543507.3583407,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9996,0.0003999999999999
+W4367046977,Hierarchical Self-Attention Embedding for Temporal Knowledge Graph Completion,10.1145/3543507.3583397,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4367047514,Learning Long- and Short-term Representations for Temporal Knowledge Graph Reasoning,10.1145/3543507.3583242,2023-04-30,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4367052837,Householder Transformation-Based Temporal Knowledge Graph Reasoning,10.3390/electronics12092001,2023-04-26,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4367146309,Dynamic knowledge graph completion through time-aware relational message passing,10.1109/csicc58665.2023.10105381,2023-01-25,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4372260609,Hierarchical Hypergraph Recurrent Attention Network for Temporal Knowledge Graph Reasoning,10.1109/icassp49357.2023.10095378,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4377971427,QDN: A Quadruplet Distributor Network for Temporal Knowledge Graph Completion,10.1109/tnnls.2023.3274230,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4378364360,T-GAE: A Timespan-aware Graph Attention-based Embedding Model for Temporal Knowledge Graph Completion,10.1016/j.ins.2023.119225,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4378419907,A Novel Explainable Link Forecasting Framework for Temporal Knowledge Graphs Using Time-Relaxed Cyclic and Acyclic Rules,10.1007/978-3-031-33374-3_21,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9985,0.0014999999999999
+W4378650929,HTSE: hierarchical time-surface model for temporal knowledge graph embedding,10.1007/s11280-023-01170-2,2023-05-29,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4379034048,TARGAT: A Time-Aware Relational Graph Attention Model for Temporal Knowledge Graph Embedding,10.1109/taslp.2023.3282101,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4379931835,Sub-Entity Embedding for inductive spatio-temporal knowledge graph completion,10.1016/j.future.2023.05.030,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4380344018,Hierarchical graph attention network for temporal knowledge graph reasoning,10.1016/j.neucom.2023.126390,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4382239641,Logic and Commonsense-Guided Temporal Knowledge Graph Completion,10.1609/aaai.v37i4.25579,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9975,0.0024999999999999
+W4382239895,Temporal Knowledge Graph Reasoning with Historical Contrastive Learning,10.1609/aaai.v37i4.25601,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9967,0.0032999999999999
+W4383890628,Present Causal Relationship Retrieval for Historical Analogy,10.1007/978-3-031-34732-0_41,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9802,0.0198
+W4384643637,Incorporating Structured Sentences with Time-enhanced BERT for Fully-inductive Temporal Relation Prediction,10.1145/3539618.3591700,2023-07-18,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4384648591,StreamE: Learning to Update Representations for Temporal Knowledge Graphs in Streaming Scenarios,10.1145/3539618.3591772,2023-07-18,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4384659456,Learn from Relational Correlations and Periodic Events for Temporal Knowledge Graph Reasoning,10.1145/3539618.3591711,2023-07-18,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4385285758,RETIA: Relation-Entity Twin-Interact Aggregation for Temporal Knowledge Graph Extrapolation,10.1109/icde55515.2023.00138,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4385392868,A Time-Aware Graph Attention Network for Temporal Knowledge Graphs Reasoning,10.1007/978-981-99-4752-2_4,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4385570457,Pre-trained Language Model with Prompts for Temporal Knowledge Graph Completion,10.18653/v1/2023.findings-acl.493,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9973,0.0027
+W4385572069,Holistic Prediction on a Time-Evolving Attributed Graph,10.18653/v1/2023.acl-long.765,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4385768178,Temporal Knowledge Graph Completion: A Survey,10.24963/ijcai.2023/734,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4385768247,Adaptive Path-Memory Network for Temporal Knowledge Graph Reasoning,10.24963/ijcai.2023/232,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9994,0.0006
+W4385893887,TECHS: Temporal Logical Graph Networks for Explainable Extrapolation Reasoning,10.18653/v1/2023.acl-long.71,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9953,0.0047
+W4386076974,Modifier Embedding for Temporal Knowledge Graph Embedding,10.1109/jcice59059.2023.00040,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9994,0.0006
+W4386429923,An Improvement of Diachronic Embedding for Temporal Knowledge Graph Completion,10.1007/978-981-99-5837-5_10,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4386554269,Rule-Enhanced Evolutional Dual Graph Convolutional Network for Temporal Knowledge Graph Link Prediction,10.1007/978-981-99-6222-8_6,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4386803892,Comparing Apples and Oranges? On the Evaluation of Methods for Temporal Knowledge Graph Forecasting,10.1007/978-3-031-43418-1_32,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4386859171,TKGF-NTP: Temporal Knowledge Graph Forecasting via Neural Temporal Point Process,10.1109/icws60048.2023.00051,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4386932064,Hierarchical Diachronic Embedding of Knowledge Graph Combined with Fragmentary Information Filtering,10.1007/978-3-031-44216-2_36,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4386932121,Sequence-Based Modeling for Temporal Knowledge Graph Link Prediction,10.1007/978-3-031-44216-2_45,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4386932122,LogE-Net: Logic Evolution Network for Temporal Knowledge Graph Forecasting,10.1007/978-3-031-44216-2_39,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4386938055,LorenTzE: Temporal Knowledge Graph Embedding Based on Lorentz Transformation,10.1007/978-3-031-44223-0_38,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4387259484,MSEN: A Multi-Scale Evolutionary Network for Modeling the Evolution of Temporal Knowledge Graphs,10.3390/fi15100327,2023-09-30,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4387426938,A Novel Semantic-Enhanced Time-Aware Model for Temporal Knowledge Graph Completion,10.1007/978-3-031-44696-2_12,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4387957891,TouriER: Temporal Knowledge Graph Completion by Leveraging Fourier Transforms,10.1007/978-3-031-46781-3_7,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4388071373,Multi-Hop Reasoning of Temporal Knowledge Graph Based on Reinforcement Learning,10.1109/docs60977.2023.10294552,2023-09-22,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4388115921,Neuro-Logic Learning for Relation Reasoning over Event Knowledge Graph,10.1109/isi58743.2023.10297212,2023-10-02,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4388348974,Joint Embedding of Local Structures and Evolutionary Patterns for Temporal Link Prediction,10.1007/978-3-031-46664-9_8,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4388349108,TKGAT: Temporal Knowledge Graph Representation Learning Using Attention Network,10.1007/978-3-031-46664-9_4,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4388653259,Design of a multi-level domain knowledge graph reasoning framework based on temporal data,10.1117/12.3008408,2023-11-14,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4388660501,TKGR-RHETNE: A New Temporal Knowledge Graph Reasoning Model via Jointly Modeling Relevant Historical Event and Temporal Neighborhood Event Context,10.1007/978-981-99-8073-4_26,2023-11-15,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4388734258,Enhanced Temporal Knowledge Graph Completion via Learning High-Order Connectivity and Attribute Information,10.3390/app132212392,2023-11-16,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4389221719,Short-Term Sequential Pattern for Temporal Knowledge Graph Reasoning,10.3233/faia230878,2023-11-30,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9996,0.0003999999999999
+W4389302147,Multi-layer Long Short-Term Memory Recursive Perceptual Network for Temporal Knowledge Graph Representation Learning,10.1109/prai59366.2023.10331942,2023-08-18,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,1.0,0.0
+W4389518808,NeuSTIP: A Neuro-Symbolic Model for Link and Time Prediction in Temporal Knowledge Graphs,10.18653/v1/2023.emnlp-main.274,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9983,0.0017
+W4389519294,Temporal Knowledge Graph Forecasting Without Knowledge Using In-Context Learning,10.18653/v1/2023.emnlp-main.36,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9743,0.0256999999999999
+W4389519542,Temporal Knowledge Graph Reasoning Based on N-tuple Modeling,10.18653/v1/2023.findings-emnlp.77,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9976,0.0023999999999999
+W4389519891,SiMFy: A Simple Yet Effective Approach for Temporal Knowledge Graph Reasoning,10.18653/v1/2023.findings-emnlp.249,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9992,0.0008
+W4389520014,Re-Temp: Relation-Aware Temporal Representation Learning for Temporal Knowledge Graph Completion,10.18653/v1/2023.findings-emnlp.20,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4389523868,Temporal Extrapolation and Knowledge Transfer for Lifelong Temporal Knowledge Graph Reasoning,10.18653/v1/2023.findings-emnlp.448,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9995,0.0004999999999999
+W4390355063,FS-Net: Frequency Statistical Network for Temporal Knowledge Graph Reasoning,10.21655/ijsi.1673-7288.00308,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9984,0.0016
+W4391528805,Homogeneous Entity Context Enhanced Representation Network for Temporal Knowledge Graph Reasoning,10.1109/icdm58522.2023.00196,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9852,0.0148
+W4391528862,IE-Evo: Internal and External Evolution-Enhanced Temporal Knowledge Graph Forecasting,10.1109/icdm58522.2023.00050,2023-12-01,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9895,0.0104999999999999
+W4391557947,Deep Outdated Fact Detection in Knowledge Graphs,10.1109/icdmw60847.2023.00184,2023-12-04,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.999,0.001
+W4392445489,Temporal Knowledge Graph Reasoning Method Based on Multi-Dimensional Entity Encoding,10.1145/3616901.3616952,2023-04-14,2023,Tlate,2023,2020.0,2023.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4361217552,DuCape: Dual Quaternion and Capsule Network–Based Temporal Knowledge Graph Embedding,10.1145/3589644,2023-05-04,2023,TODlate,2023,2020.0,2024.0,1.0,345.0,345.0,0.9998,0.0001999999999999
+W4365794597,BiQCap: A Biquaternion and Capsule Network-Based Embedding Model for Temporal Knowledge Graph Completion,10.1007/978-3-031-30672-3_45,2023-01-01,2023,TODlate,2023,2020.0,2024.0,1.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4385893172,Transformer-based Temporal Knowledge Graph Completion,10.1109/ccai57533.2023.10201286,2023-05-26,2023,TODlate,2023,2020.0,2024.0,1.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4387424271,Reinforcement learning with time intervals for temporal knowledge graph reasoning,10.1016/j.is.2023.102292,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,1.0,0.0
+W4388451578,Learning to compensate for lack of information: Extracting latent knowledge for effective temporal knowledge graph completion,10.1016/j.ins.2023.119857,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4388755528,GTRL: An Entity Group-Aware Temporal Knowledge Graph Representation Learning Method,10.1109/tkde.2023.3334165,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.999,0.001
+W4389586432,Multi-hop path reasoning over sparse temporal knowledge graphs based on path completion and reward shaping,10.1016/j.ipm.2023.103605,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,1.0,0.0
+W4389841615,Hierarchical Pattern-Based Complex Query of Temporal Knowledge Graph,10.1016/j.knosys.2023.111301,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9977,0.0022999999999999
+W4390431442,Wasserstein adversarial learning based temporal knowledge graph embedding,10.1016/j.ins.2023.120061,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9989,0.0010999999999999
+W4390589757,Time Split Network for Temporal Knowledge Graph Completion,10.1007/978-981-99-9637-7_25,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,1.0,0.0
+W4390628433,Learning dual disentangled representation with self-supervision for temporal knowledge graph reasoning,10.1016/j.ipm.2023.103618,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9993,0.0007
+W4391057581,CDRGN-SDE: Cross-Dimensional Recurrent Graph Network with neural Stochastic Differential Equation for temporal knowledge graph embedding,10.1016/j.eswa.2024.123295,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4391326681,A Simple But Powerful Graph Encoder for Temporal Knowledge Graph Completion,10.1007/978-3-031-47715-7_49,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4391351762,IndRT-GCNets: Knowledge Reasoning with Independent Recurrent Temporal Graph Convolutional Representations,10.32604/cmc.2023.045486,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9896,0.0103999999999999
+W4391425775,Temporal inductive path neural network for temporal knowledge graph reasoning,10.1016/j.artint.2024.104085,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4391719933,Quadruple mention text-enhanced temporal knowledge graph reasoning,10.1016/j.engappai.2024.108058,2024-07-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9985,0.0014999999999999
+W4391742592,CTHTC: A Hybrid Architecture for Temporal Knowledge Graph Completion,10.1109/imcom60618.2024.10418441,2024-01-03,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9894,0.0106
+W4391827219,Temporal Interaction Embedding for Link Prediction in Global News Event Graph,10.1109/tcss.2024.3357696,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9783,0.0217
+W4391883834,Intricate Spatiotemporal Dependency Learning for Temporal Knowledge Graph Reasoning,10.1145/3648366,2024-04-12,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4392053868,tHR-Net: A Hybrid Reasoning Framework for Temporal Knowledge Graph,10.1007/978-3-031-54528-3_13,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4392303384,An Inductive Reasoning Model based on Interpretable Logical Rules over temporal knowledge graph,10.1016/j.neunet.2024.106219,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4392349682,Complex expressional characterizations learning based on block decomposition for temporal knowledge graph completion,10.1016/j.knosys.2024.111591,2024-04-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4392505299,SANe: Space adaptation network for temporal knowledge graph completion,10.1016/j.ins.2024.120430,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4392786690,Bayesian hypernetwork collaborates with time-difference evolutional network for temporal knowledge prediction,10.1016/j.neunet.2024.106146,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4392907537,Spatiotemporal knowledge graph completion via diachronic and transregional word embedding,10.1016/j.ins.2024.120477,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4392911065,DHyper: A Recurrent Dual Hypergraph Neural Network for Event Prediction in Temporal Knowledge Graphs,10.1145/3653015,2024-04-29,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,1.0,0.0
+W4392931611,Temporal Knowledge Graph Embedding using Householder Transformations,10.1109/icassp48485.2024.10447572,2024-04-14,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9802,0.0198
+W4393156643,TEILP: Time Prediction over Knowledge Graphs via Logical Reasoning,10.1609/aaai.v38i14.29544,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9781,0.0219
+W4394725694,ConvTKG: A query-aware convolutional neural network-based embedding model for temporal knowledge graph completion,10.1016/j.neucom.2024.127680,2024-07-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4394939026,Temporal Knowledge Graph Reasoning With Dynamic Memory Enhancement,10.1109/tkde.2024.3390683,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9618,0.0382
+W4396609149,An embedding model for temporal knowledge graphs with long and irregular intervals,10.1016/j.knosys.2024.111893,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9996,0.0003999999999999
+W4396802144,Transformer-based Reasoning for Learning Evolutionary Chain of Events on Temporal Knowledge Graph,10.1145/3626772.3657706,2024-07-10,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9956,0.0043999999999999
+W4396843701,Tackling Long-Tail Entities for Temporal Knowledge Graph Completion,10.1145/3589335.3651565,2024-05-13,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9998,0.0001999999999999
+W4397029721,Leveraging Pre-trained Language Models for Time Interval Prediction in Text-Enhanced Temporal Knowledge Graphs,10.1007/978-3-031-60626-7_4,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9997,0.0002999999999999
+W4398765413,MetaTKG++: Learning evolving factor enhanced meta-knowledge for temporal knowledge graph reasoning,10.1016/j.patcog.2024.110629,2024-11-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9994,0.0006
+W4400020866,HierarT: Multi-hop temporal knowledge graph forecasting with hierarchical reinforcement learning,10.1016/j.knosys.2024.112164,2024-06-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9984,0.0016
+W4400381467,PLEASING: Exploring the historical and potential events for temporal knowledge graph reasoning,10.1016/j.neunet.2024.106516,2024-11-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9999,9.9999999999989e-05
+W4400579181,Flow to Candidate: Temporal Knowledge Graph Reasoning With Candidate-Oriented Relational Graph,10.1109/tnnls.2024.3406869,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.999,0.001
+W4401024296,Temporal Knowledge Graph Extrapolation via Causal Subhistory Identification,10.24963/ijcai.2024/365,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,345.0,345.0,0.9858,0.0141999999999999

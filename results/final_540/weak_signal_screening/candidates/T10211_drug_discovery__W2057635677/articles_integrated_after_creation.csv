@@ -1,8 +1,3 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2885454863,"Abstract B096: canSAR, a cancer research and drug discovery knowledgebase",10.1158/1535-7163.targ-17-b096,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,1776.0,1776.0
-W2898868646,Pathway-Based Drug Repositioning for Cancers: Computational Prediction and Experimental Validation,10.1021/acs.jmedchem.8b01044,2018-10-29,2018,Tlate,2018,2014.0,2018.0,0.0,1776.0,1776.0
-W2903181389,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gky1129,2018-11-28,2018,Tlate,2018,2014.0,2018.0,0.0,1776.0,1776.0
-W3015254604,Online informatics resources to facilitate cancer target and chemical probe discovery,10.1039/d0md00012d,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,1776.0,1776.0
-W4232460528,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkaa1059,2020-11-21,2020,Tlate,2020,2014.0,2020.0,0.0,1776.0,1776.0
-W4221127555,Prognostic Pathways Guide Drug Indications in Pan-Cancers,10.3389/fonc.2022.849552,2022-03-14,2022,Tlate,2022,2014.0,2022.0,0.0,1776.0,1776.0
-W4310239597,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkac1004,2022-11-29,2022,Tlate,2022,2014.0,2022.0,0.0,1776.0,1776.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4232460528,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkaa1059,2020-11-21,2020,Tlate,2020,2018.0,2020.0,0.0,1714.0,1714.0,0.9995,0.0004999999999999
+W4310239597,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gkac1004,2022-11-29,2022,Tlate,2022,2018.0,2022.0,0.0,1714.0,1714.0,0.9999,9.9999999999989e-05

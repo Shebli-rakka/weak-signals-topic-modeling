@@ -1,8 +1,31 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2062081293,On the complexity of vector computations in binary tree machines,10.1016/0020-0190(81)90124-1,1981-12-01,1981,TOAfirst,1981,2002.0,2002.0,21.0,1081.0,2758.0
-W2083380015,Connectionist learning of belief networks,10.1016/0004-3702(92)90065-6,1992-07-01,1992,TOAfirst,1992,2002.0,2002.0,10.0,1081.0,
-W1516678598,Variational Learning in Graphical Models and Neural Networks,10.1007/978-1-4471-1599-1_2,1998-01-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,1081.0,
-W2010629420,Variational Learning in Nonlinear Gaussian Belief Networks,10.1162/089976699300016872,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,1081.0,
-W2079182758,Products of experts,10.1049/cp:19991075,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,1081.0,
-W1924339273,A Continuous Restricted Boltzmann Machine with a Hardware- Amenable Learning Algorithm,10.1007/3-540-46084-5_58,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,1081.0,
-W2116064496,Training Products of Experts by Minimizing Contrastive Divergence,10.1162/089976602760128018,2002-08-01,2002,Tfirst,2002,2002.0,2002.0,0.0,1081.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2062081293,On the complexity of vector computations in binary tree machines,10.1016/0020-0190(81)90124-1,1981-12-01,1981,TOAfirst,1981,2010.0,2010.0,29.0,921.0,383.0,0.9883,0.0117
+W2083380015,Connectionist learning of belief networks,10.1016/0004-3702(92)90065-6,1992-07-01,1992,TOAfirst,1992,2010.0,2010.0,18.0,921.0,,0.9989,0.0010999999999999
+W1516678598,Variational Learning in Graphical Models and Neural Networks,10.1007/978-1-4471-1599-1_2,1998-01-01,1998,TOAfirst,1998,2010.0,2010.0,12.0,921.0,,0.9974,0.0026
+W2010629420,Variational Learning in Nonlinear Gaussian Belief Networks,10.1162/089976699300016872,1999-01-01,1999,TOAfirst,1999,2010.0,2010.0,11.0,921.0,,0.9823,0.0177
+W1841224528,Object Lesson: Discovering and Learning to Recognize Objects,10.21236/ada434695,2002-01-01,2002,TOAfirst,2002,2010.0,2010.0,8.0,921.0,,0.9917,0.0082999999999999
+W2116064496,Training Products of Experts by Minimizing Contrastive Divergence,10.1162/089976602760128018,2002-08-01,2002,TOAfirst,2002,2010.0,2010.0,8.0,921.0,383.0,0.9967,0.0032999999999999
+W2127920171,Soft multiple winners for sparse feature extraction,10.1109/icnn.1996.548892,2002-12-23,2002,TOAfirst,2002,2010.0,2010.0,8.0,921.0,,0.9999,9.9999999999989e-05
+W2130182302,CNN image processing for the automatic classification of oranges,10.1109/cnna.1994.381631,2002-12-17,2002,TOAfirst,2002,2010.0,2010.0,8.0,921.0,,0.986,0.014
+W2152199220,Generalization and maximum likelihood from small data sets,10.1109/nnsp.1993.471869,2002-12-30,2002,TOAfirst,2002,2010.0,2010.0,8.0,921.0,,0.9982,0.0018
+W2130313186,Continuous restricted Boltzmann machine with an implementable training algorithm,10.1049/ip-vis:20030362,2003-01-01,2003,TOAfirst,2003,2010.0,2010.0,7.0,921.0,383.0,0.9982,0.0018
+W2102231540,Multi Class Adult Image Classification Using Neural Networks,10.1007/11424918_23,2005-01-01,2005,TOAfirst,2005,2010.0,2010.0,5.0,921.0,,0.9916,0.0083999999999999
+W2135425132,Neural Network Based Adult Image Classification,10.1007/11550822_75,2005-01-01,2005,TOAfirst,2005,2010.0,2010.0,5.0,921.0,,0.9948,0.0051999999999999
+W2136922672,A Fast Learning Algorithm for Deep Belief Nets,10.1162/neco.2006.18.7.1527,2006-07-01,2006,TOAfirst,2006,2010.0,2010.0,4.0,921.0,157.0,0.9973,0.0027
+W1994197834,An empirical evaluation of deep architectures on problems with many factors of variation,10.1145/1273496.1273556,2007-06-20,2007,TOAfirst,2007,2010.0,2010.0,3.0,921.0,1525.0,0.9974,0.0026
+W2033272835,"Deep, Narrow Sigmoid Belief Networks Are Universal Approximators",10.1162/neco.2008.12-07-661,2008-11-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,921.0,,0.9985,0.0014999999999999
+W2116825644,Training restricted Boltzmann machines using approximations to the likelihood gradient,10.1145/1390156.1390290,2008-01-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,921.0,383.0,0.994,0.006
+W1989598732,Inductive transfer through neural network error and dataset regrouping,10.1109/icicisys.2009.5358025,2009-11-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,921.0,,0.9959,0.0040999999999999
+W2120432001,Large-scale deep unsupervised learning using graphics processors,10.1145/1553374.1553486,2009-06-14,2009,TOAfirst,2009,2010.0,2010.0,1.0,921.0,157.0,0.9991,0.0009
+W2156740722,Justifying and Generalizing Contrastive Divergence,10.1162/neco.2008.11-07-647,2009-06-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,921.0,383.0,0.9915,0.0084999999999999
+W1509802482,Logistic Regression for Transductive Transfer Learning from Multiple Sources,10.1007/978-3-642-17313-4_18,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.9717,0.0282999999999999
+W1983334819,Modeling pixel means and covariances using factorized third-order boltzmann machines,10.1109/cvpr.2010.5539962,2010-06-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.9973,0.0027
+W1998399571,Deep Machine Learning - A New Frontier in Artificial Intelligence Research [Research Frontier],10.1109/mci.2010.938364,2010-11-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,1525.0,0.9965,0.0034999999999999
+W1998897434,Feature Extraction for Simple Classification,10.1109/icpr.2010.377,2010-08-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.9983,0.0017
+W2050204256,A deep-learning model-based and data-driven hybrid architecture for image annotation,10.1145/1878137.1878141,2010-10-29,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.9972,0.0028
+W2066744132,Deep adaptive networks for image classification,10.1145/1937728.1937743,2010-12-30,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,157.0,0.9942,0.0058
+W2103819961,Parallel tempering is efficient for learning restricted Boltzmann machines,10.1109/ijcnn.2010.5596837,2010-07-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,383.0,0.995,0.005
+W2111838090,Deep Belief Networks Are Compact Universal Approximators,10.1162/neco.2010.08-09-1081,2010-08-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.9963,0.0037
+W2116754965,Discriminative feature extraction with Deep Neural Networks,10.1109/ijcnn.2010.5596329,2010-07-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,157.0,0.9987,0.0012999999999999
+W2129973717,Augmented Efficient BackProp for backpropagation learning in deep autoassociative neural networks,10.1109/ijcnn.2010.5596828,2010-07-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.9967,0.0032999999999999
+W2155095447,Latent learning in deep neural nets,10.1109/ijcnn.2010.5596774,2010-07-01,2010,Tfirst,2010,2010.0,2010.0,0.0,921.0,,0.997,0.003

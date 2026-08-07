@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2078510115,The “Brain-State-in-a-Box” neural model is a gradient descent algorithm,10.1016/0022-2496(86)90043-x,1986-03-01,1986,TOAfirst,1986,1996.0,1996.0,10.0,472.0,472.0
-W2089902148,Remarks on the stability of asymmetric dynamical neural networks,10.1109/ijcnn.1990.137883,1990-01-01,1990,TOAfirst,1990,1996.0,1996.0,6.0,472.0,472.0
-W2140575957,Dynamical analysis of the brain-state-in-a-box (BSB) neural models,10.1109/72.105420,1992-01-01,1992,TOAfirst,1992,1996.0,1996.0,4.0,472.0,472.0
-W1968012884,Stability and Optimization Analyses of the Generalized Brain-State-in-a-Box Neural Network Model,10.1006/jmps.1993.1017,1993-06-01,1993,TOAfirst,1993,1996.0,1996.0,3.0,472.0,472.0
-W2153579835,Synthesis of Brain-State-in-a-Box (BSB) based associative memories,10.1109/72.317725,1994-01-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,472.0,472.0
-W2058139211,Learning and Forgetting in Generalized Brain-state-in-a-box (BSB) Neural Associative Memories,10.1016/0893-6080(95)00101-8,1996-07-01,1996,Tfirst,1996,1996.0,1996.0,0.0,472.0,472.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2078510115,The “Brain-State-in-a-Box” neural model is a gradient descent algorithm,10.1016/0022-2496(86)90043-x,1986-03-01,1986,TOAfirst,1986,1996.0,1996.0,10.0,432.0,432.0,0.998,0.002
+W2089902148,Remarks on the stability of asymmetric dynamical neural networks,10.1109/ijcnn.1990.137883,1990-01-01,1990,TOAfirst,1990,1996.0,1996.0,6.0,432.0,432.0,0.9993,0.0007
+W2140575957,Dynamical analysis of the brain-state-in-a-box (BSB) neural models,10.1109/72.105420,1992-01-01,1992,TOAfirst,1992,1996.0,1996.0,4.0,432.0,432.0,0.9976,0.0023999999999999
+W1968012884,Stability and Optimization Analyses of the Generalized Brain-State-in-a-Box Neural Network Model,10.1006/jmps.1993.1017,1993-06-01,1993,TOAfirst,1993,1996.0,1996.0,3.0,432.0,432.0,0.9962,0.0038
+W2153579835,Synthesis of Brain-State-in-a-Box (BSB) based associative memories,10.1109/72.317725,1994-01-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,432.0,432.0,0.999,0.001
+W2058139211,Learning and Forgetting in Generalized Brain-state-in-a-box (BSB) Neural Associative Memories,10.1016/0893-6080(95)00101-8,1996-07-01,1996,Tfirst,1996,1996.0,1996.0,0.0,432.0,432.0,0.9991,0.0009

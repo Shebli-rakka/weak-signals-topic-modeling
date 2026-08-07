@@ -3,15 +3,15 @@
   "candidate_id": "T10320_neural_networks__W629038625",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TOAfirst": 1,
-      "TOAlate": 3,
-      "TODlate": 654,
-      "Tfirst": 152,
-      "Tlate": 3588
+      "TOAfirst": 2,
+      "TOAlate": 25,
+      "TODlate": 791,
+      "Tfirst": 92,
+      "Tlate": 3219
     },
     "articles_at_topic_creation": 15,
-    "articles_in_same_final_topic": 4409,
-    "articles_integrated_after_creation": 4398,
+    "articles_in_same_final_topic": 4141,
+    "articles_integrated_after_creation": 4129,
     "creation_taxonomy_counts": {
       "TOAfirst": 11,
       "Tfirst": 4
@@ -21,27 +21,27 @@
   "doi": "10.1007/978-3-642-45517-9_3",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 4,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 2,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 1,
   "reference_configuration": {
-    "alignment_threshold": 0.5,
-    "config_id": 101,
+    "alignment_threshold": 0.7,
+    "config_id": 103,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "bge_m3",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d2_align0p5_mcs10",
+    "setting_id": "d2_align0p7_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/bge_m3/d2_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/bge_m3/d2_align0p7_mcs10/document_trajectories.parquet",
     "umap_dim": 2
   },
   "reference_temporal_information": {
     "TA": 1980,
     "TI": 1988.0,
     "TT": 1988.0,
-    "final_global_topic_id": 931.0,
-    "global_topic_id_at_TI": 63.0,
+    "final_global_topic_id": 1049.0,
+    "global_topic_id_at_TI": 47.0,
     "integration_delay_years": 8.0,
     "taxonomy_case": "TOAfirst"
   },

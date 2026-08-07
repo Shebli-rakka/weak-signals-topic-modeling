@@ -1,11 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2747312115,Semantics-aware Recommender Systems Exploiting Linked Open Data and Graph-based Features,10.1145/3184558.3186233,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,91.0,5.0
-W2897347942,Improving Network-Based Top-N Recommendation with Background Knowledge from Linked Open Data,10.1007/978-3-030-01298-4_16,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,91.0,5.0
-W2901587336,Computing User Similarity by Combining Item Ratings and Background Knowledge from Linked Open Data,10.1007/978-3-030-02934-0_43,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,91.0,5.0
-W2907441913,Semantic Distance Spreading Across Entities in Linked Open Data,10.3390/info10010015,2019-01-02,2019,Tlate,2019,2017.0,2019.0,0.0,91.0,5.0
-W2946732250,Similarity-based knowledge graph queries for recommendation retrieval,10.3233/sw-190353,2019-10-28,2019,Tlate,2019,2017.0,2019.0,0.0,91.0,5.0
-W2954144043,Bridging the gap between linked open data-based recommender systems and distributed representations,10.1016/j.is.2019.07.001,2019-12-01,2019,Tlate,2019,2017.0,2019.0,0.0,91.0,5.0
-W3007471979,PLDSD,10.1145/3366030.3366041,2019-12-02,2019,Tlate,2019,2017.0,2019.0,0.0,91.0,5.0
-W3037210629,Dealing with Pure New User Cold-Start Problem in Recommendation System Based on Linked Open Data and Social Network Features,10.1155/2020/8912065,2020-06-23,2020,Tlate,2020,2017.0,2020.0,0.0,91.0,5.0
-W4283756975,Balancing the trade-off between accuracy and diversity in recommender systems with personalized explanations based on Linked Open Data,10.1016/j.knosys.2022.109333,2022-09-01,2022,Tlate,2022,2017.0,2022.0,0.0,91.0,5.0
-W4285115991,CD-SemMF: Cross-Domain Semantic Relatedness Based Matrix Factorization Model Enabled With Linked Open Data for User Cold Start Issue,10.1109/access.2022.3175566,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,91.0,5.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2747312115,Semantics-aware Recommender Systems Exploiting Linked Open Data and Graph-based Features,10.1145/3184558.3186233,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,104.0,93.0,0.9983,0.0017
+W2897347942,Improving Network-Based Top-N Recommendation with Background Knowledge from Linked Open Data,10.1007/978-3-030-01298-4_16,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,104.0,93.0,0.9981,0.0019
+W2901587336,Computing User Similarity by Combining Item Ratings and Background Knowledge from Linked Open Data,10.1007/978-3-030-02934-0_43,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,104.0,93.0,0.9927,0.0072999999999999
+W2907441913,Semantic Distance Spreading Across Entities in Linked Open Data,10.3390/info10010015,2019-01-02,2019,Tlate,2019,2017.0,2019.0,0.0,93.0,93.0,0.9951,0.0049
+W2946732250,Similarity-based knowledge graph queries for recommendation retrieval,10.3233/sw-190353,2019-10-28,2019,Tlate,2019,2017.0,2019.0,0.0,93.0,93.0,0.9966,0.0033999999999999
+W2954144043,Bridging the gap between linked open data-based recommender systems and distributed representations,10.1016/j.is.2019.07.001,2019-12-01,2019,Tlate,2019,2017.0,2019.0,0.0,93.0,93.0,0.9975,0.0024999999999999
+W3007471979,PLDSD,10.1145/3366030.3366041,2019-12-02,2019,Tlate,2019,2017.0,2019.0,0.0,93.0,93.0,0.9873,0.0127
+W3037210629,Dealing with Pure New User Cold-Start Problem in Recommendation System Based on Linked Open Data and Social Network Features,10.1155/2020/8912065,2020-06-23,2020,Tlate,2020,2017.0,2020.0,0.0,93.0,93.0,0.9944,0.0056
+W4283756975,Balancing the trade-off between accuracy and diversity in recommender systems with personalized explanations based on Linked Open Data,10.1016/j.knosys.2022.109333,2022-09-01,2022,Tlate,2022,2017.0,2022.0,0.0,93.0,93.0,0.9954,0.0046
+W4285115991,CD-SemMF: Cross-Domain Semantic Relatedness Based Matrix Factorization Model Enabled With Linked Open Data for User Cold Start Issue,10.1109/access.2022.3175566,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,93.0,93.0,0.9939,0.0060999999999999

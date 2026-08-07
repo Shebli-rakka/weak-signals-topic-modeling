@@ -617,8 +617,19 @@ def validate_context_frame(path: Path, frame: pd.DataFrame) -> None:
             "integration_delay_years",
             "global_topic_id_at_TI",
             "final_global_topic_id",
+            "topic_score",
+            "topic_distance",
         ],
     )
+    if not frame.empty:
+        score = pd.to_numeric(frame["topic_score"], errors="coerce")
+        distance = pd.to_numeric(frame["topic_distance"], errors="coerce")
+        if score.isna().any() or distance.isna().any():
+            fail(f"{path} contains missing topic score/distance values")
+        if not score.between(0, 1).all() or not distance.between(0, 1).all():
+            fail(f"{path} topic score/distance falls outside [0, 1]")
+        if not np.allclose(score + distance, 1.0, rtol=0, atol=1e-12):
+            fail(f"{path} topic_distance is not 1 - topic_score")
 
 
 def validate_evolution(

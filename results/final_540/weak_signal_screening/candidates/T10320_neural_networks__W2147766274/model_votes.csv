@@ -1,0 +1,10 @@
+candidate_id,topic_slug,work_id,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,model_slug,taxonomy_case,is_toa_vote,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,all_mpnet_base_v2,TOAfirst,True,2002.0,2002.0,1.0,1046.0,1046.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,bge_m3,TOAlate,True,2002.0,2004.0,3.0,1007.0,1332.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,bge_small_en_v1_5,TOAfirst,True,2002.0,2002.0,1.0,1036.0,1604.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,labse,TOAlate,True,2002.0,2003.0,2.0,646.0,646.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,multilingual_e5_large,TOAfirst,True,2003.0,2003.0,2.0,1229.0,1441.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,paraphrase_multilingual_minilm_l12_v2,TOAlate,True,2002.0,2003.0,2.0,935.0,
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,paraphrase_multilingual_mpnet_base_v2,Tfirst,False,2001.0,2001.0,0.0,739.0,1160.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,qwen3_embedding_0_6b,TOAfirst,True,2002.0,2002.0,1.0,901.0,1227.0
+T10320_neural_networks__W2147766274,T10320_neural_networks,W2147766274,d10_align0p7_mcs5,10,0.7,5,snowflake_arctic_embed_l_v2,TOAfirst,True,2002.0,2002.0,1.0,950.0,175.0

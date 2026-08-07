@@ -1,14 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1997377500,Kinetics of catalyzed tritium oxidation in air at ambient temperature,10.1016/0020-708x(80)90272-0,1980-08-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,59.0,718.0
-W2023036951,Guillain-Barré Syndrome in Recipients of A/New Jersey Influenza Vaccine,10.1001/jama.1980.03300500016019,1980-06-27,1980,TOAfirst,1980,1986.0,1986.0,6.0,59.0,839.0
-W2079736304,Inoculation of Dengue Virus into Nude Mice,10.1099/0022-1317-52-1-71,1981-01-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,59.0,
-W2336863223,Guillain-Barré Syndrome and the 1978–1979 Influenza Vaccine,10.1056/nejm198106253042601,1981-06-25,1981,TOAfirst,1981,1986.0,1986.0,5.0,59.0,839.0
-W1588679088,Specialist Periodical Reports of the Royal Society of Chemistry: Biosynthesis. Volume 6,10.1016/0307-4412(82)90155-8,1982-04-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,59.0,718.0
-W4317564053,"Guillain-Barré Syndrome in the United States, 1979-1980 and 1980-1981",10.1001/jama.1982.03330060038030,1982-08-13,1982,TOAfirst,1982,1986.0,1986.0,4.0,59.0,839.0
-W2060643612,A coordinating role for the nurse clinician in a Phase I interferon study,10.1097/00002820-198310000-00006,1983-10-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,59.0,
-W1507974608,Experimental neuritis induced by a mixture of neural antigens and influenza vaccines,10.1016/0165-5728(84)90037-7,1984-02-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,59.0,839.0
-W4244484601,The Status of YATP and Maintenance Energy as Biologically Interpretable Phenomena,10.1146/annurev.micro.38.1.459,1984-01-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,59.0,
-W2077380919,Guillain-Barre syndrome following zimeldine treatment.,10.1136/jnnp.48.1.65,1985-01-01,1985,TOAfirst,1985,1986.0,1986.0,1.0,59.0,839.0
-W1981632097,Delayed treatment with combinations of antiviral drugs in mice infected with herpes simplex virus and application of the median effect method of analysis,10.1128/aac.30.3.491,1986-09-01,1986,Tfirst,1986,1986.0,1986.0,0.0,59.0,
-W2013639624,Approaches to drug design using global energy minimization pattern recognition and molecular graphics modelling,10.1016/0263-7855(86)80075-3,1986-12-01,1986,Tfirst,1986,1986.0,1986.0,0.0,59.0,
-W2119881367,The Pharmacology and Toxicology of the Interferons: An Overview,10.1146/annurev.pa.26.040186.002323,1986-04-01,1986,Tfirst,1986,1986.0,1986.0,0.0,59.0,1384.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1997377500,Kinetics of catalyzed tritium oxidation in air at ambient temperature,10.1016/0020-708x(80)90272-0,1980-08-01,1980,TOAfirst,1980,1986.0,1986.0,6.0,51.0,1161.0,0.9391,0.0608999999999999
+W2023036951,Guillain-Barré Syndrome in Recipients of A/New Jersey Influenza Vaccine,10.1001/jama.1980.03300500016019,1980-06-27,1980,TOAfirst,1980,1986.0,1986.0,6.0,51.0,1356.0,0.9483,0.0516999999999999
+W2079736304,Inoculation of Dengue Virus into Nude Mice,10.1099/0022-1317-52-1-71,1981-01-01,1981,TOAfirst,1981,1986.0,1986.0,5.0,51.0,,0.9649,0.0351
+W2336863223,Guillain-Barré Syndrome and the 1978–1979 Influenza Vaccine,10.1056/nejm198106253042601,1981-06-25,1981,TOAfirst,1981,1986.0,1986.0,5.0,51.0,1356.0,0.9133,0.0867
+W1588679088,Specialist Periodical Reports of the Royal Society of Chemistry: Biosynthesis. Volume 6,10.1016/0307-4412(82)90155-8,1982-04-01,1982,TOAfirst,1982,1986.0,1986.0,4.0,51.0,1161.0,0.9641,0.0359
+W4317564053,"Guillain-Barré Syndrome in the United States, 1979-1980 and 1980-1981",10.1001/jama.1982.03330060038030,1982-08-13,1982,TOAfirst,1982,1986.0,1986.0,4.0,51.0,1356.0,0.9109,0.0890999999999999
+W2060643612,A coordinating role for the nurse clinician in a Phase I interferon study,10.1097/00002820-198310000-00006,1983-10-01,1983,TOAfirst,1983,1986.0,1986.0,3.0,51.0,430.0,0.9459,0.0541
+W1507974608,Experimental neuritis induced by a mixture of neural antigens and influenza vaccines,10.1016/0165-5728(84)90037-7,1984-02-01,1984,TOAfirst,1984,1986.0,1986.0,2.0,51.0,1356.0,0.9851,0.0149
+W1981632097,Delayed treatment with combinations of antiviral drugs in mice infected with herpes simplex virus and application of the median effect method of analysis,10.1128/aac.30.3.491,1986-09-01,1986,Tfirst,1986,1986.0,1986.0,0.0,51.0,,0.9948,0.0051999999999999
+W2013639624,Approaches to drug design using global energy minimization pattern recognition and molecular graphics modelling,10.1016/0263-7855(86)80075-3,1986-12-01,1986,Tfirst,1986,1986.0,1986.0,0.0,51.0,,0.9968,0.0031999999999999
+W2119881367,The Pharmacology and Toxicology of the Interferons: An Overview,10.1146/annurev.pa.26.040186.002323,1986-04-01,1986,Tfirst,1986,1986.0,1986.0,0.0,51.0,1359.0,0.993,0.007

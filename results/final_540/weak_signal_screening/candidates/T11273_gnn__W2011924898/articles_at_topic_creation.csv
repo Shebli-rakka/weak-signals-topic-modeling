@@ -1,15 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2011924898,Latent classes and group membership,10.1016/0378-8733(81)90015-0,1981-01-01,1981,TOAfirst,1981,1991.0,1991.0,10.0,1.0,
-W2093152516,A subgraph isomorphism algorithm using resolution,10.1016/0031-3203(81)90093-5,1981-01-01,1981,TOAfirst,1981,1991.0,1991.0,10.0,1.0,272.0
-W2316054642,A Survey of Statistical Methods for Graph Analysis,10.2307/270740,1981-01-01,1981,TOAfirst,1981,1991.0,1991.0,10.0,1.0,201.0
-W2045527716,Subgraph error-correcting isomorphisms for syntactic pattern recognition,10.1109/tsmc.1983.6313029,1983-01-01,1983,TOAfirst,1983,1991.0,1991.0,8.0,1.0,
-W4239623249,Combining relational and network retrieval methods,10.1145/602274.602277,1984-01-01,1984,TOAfirst,1984,1991.0,1991.0,7.0,1.0,
-W1971105294,Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition,10.1109/tpami.1985.4767707,1985-09-01,1985,TOAfirst,1985,1991.0,1991.0,6.0,1.0,
-W2033023857,Communication network in a multicenter trial,10.1016/0197-2456(86)90133-9,1986-09-01,1986,TOAfirst,1986,1991.0,1991.0,5.0,1.0,
-W2114371657,A digraph equation for homomorphic images,10.1155/s0161171286000510,1986-01-01,1986,TOAfirst,1986,1991.0,1991.0,5.0,1.0,75.0
-W1601492989,Parallel garbage collection for graph machines,10.1007/3-540-18420-1_59,1987-01-01,1987,TOAfirst,1987,1991.0,1991.0,4.0,1.0,204.0
-W1596369312,Fast algorithm for ring perception,10.1002/jcc.540090503,1988-07-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,1.0,264.0
-W2055188574,Distributed Graph Recognition with Malicious Faultsa,10.1111/j.1749-6632.1989.tb16426.x,1989-12-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,1.0,91.0
-W2060781734,Graph matching by stochastic optimisation applied to the implementation of multi layer perceptrons on transputer networks,10.1016/0167-8191(89)90013-6,1989-04-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,1.0,
-W2323805884,Managerial decision analysis,10.1016/0377-2217(89)90479-7,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,1.0,61.0
-W2999831041,Successive approximation in parallel graph algorithms,10.1007/bfb0028985,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,1.0,122.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2011924898,Latent classes and group membership,10.1016/0378-8733(81)90015-0,1981-01-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,3.0,,0.9067,0.0933
+W2316054642,A Survey of Statistical Methods for Graph Analysis,10.2307/270740,1981-01-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,3.0,407.0,0.9671,0.0329
+W2055188574,Distributed Graph Recognition with Malicious Faultsa,10.1111/j.1749-6632.1989.tb16426.x,1989-12-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,3.0,51.0,0.9688,0.0312
+W2999831041,Successive approximation in parallel graph algorithms,10.1007/bfb0028985,1989-01-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,3.0,108.0,0.9757,0.0242999999999999
+W2095867140,Incremental clustering of attributed graphs,10.1109/21.260671,1993-01-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,3.0,,0.9934,0.0066
+W2147580846,Approximating maximum clique with a Hopfield network,10.1109/72.377977,1995-05-01,1995,TOAfirst,1995,2001.0,2001.0,6.0,3.0,15.0,0.9993,0.0007
+W1774549437,Improved sampling with applications to dynamic graph algorithms,10.1007/3-540-61440-0_136,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,3.0,37.0,0.9987,0.0012999999999999
+W2038674278,Applying the INN model to the maximum clique problem,10.1090/dimacs/026/08,1996-10-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,3.0,15.0,0.9268,0.0732
+W4243916146,Preface,10.1002/1097-0037(200007)35:43.0.co;2-f,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,3.0,51.0,0.911,0.0889999999999999
+W1575611224,Fast Approximation Algorithms for Finding Node-Independent Paths in Networks,10.2139/ssrn.1831790,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,3.0,27.0,0.9879,0.0121
+W2036868373,GRAPH-BASED HIERARCHICAL CONCEPTUAL CLUSTERING,10.1142/s0218213001000441,2001-03-01,2001,Tfirst,2001,2001.0,2001.0,0.0,3.0,,0.9889,0.0110999999999999
+W2171707538,A faster algorithm for betweenness centrality*,10.1080/0022250x.2001.9990249,2001-06-01,2001,Tfirst,2001,2001.0,2001.0,0.0,3.0,27.0,0.987,0.013
+W4252943641,Contributions of Jayme Luiz Szwarcfiter to graph theory and computer science,10.1590/s0104-65002001000200003,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,3.0,51.0,0.9047,0.0953

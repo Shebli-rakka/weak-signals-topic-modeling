@@ -1,0 +1,8 @@
+data/
+environment/runtime.env
+code/weak-signals-scientific-papers/outputs/
+code/weak-signals-scientific-papers/cache/
+code/weak-signals-scientific-papers/logs/
+*.before_*
+__pycache__/
+*.pyc

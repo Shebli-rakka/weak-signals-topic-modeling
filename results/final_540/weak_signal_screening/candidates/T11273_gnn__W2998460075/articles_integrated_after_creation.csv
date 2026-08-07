@@ -1,205 +1,196 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W3112044954,Personalized Cross-Silo Federated Learning on Non-IID Data,10.1609/aaai.v35i9.16960,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3127520698,Provably Secure Federated Learning against Malicious Clients,10.1609/aaai.v35i8.16849,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3135855722,An Asynchronous and Real-Time Update Paradigm of Federated Learning for Fault Diagnosis,10.1109/tii.2021.3063482,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3152624284,P-FedAvg: Parallelizing Federated Learning with Theoretical Guarantees,10.1109/infocom42981.2021.9488877,2021-05-10,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3154474445,Java Federated Learning Framework Architecture,10.1109/elconrus51938.2021.9396508,2021-01-26,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3163919248,Towards a Federated Fuzzy Learning System,10.1109/fuzz45933.2021.9494392,2021-07-11,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3170490848,Fedns: Improving Federated Learning for Collaborative Image Classification on Mobile Clients,10.1109/icme51207.2021.9428075,2021-07-05,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3172811949,Slashing Communication Traffic in Federated Learning by Transmitting Clustered Model Updates,10.1109/jsac.2021.3087262,2021-08-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3184492975,Research on Block Chain Defense against Malicious Attack in Federated Learning,10.1145/3460537.3460540,2021-03-26,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3186057751,A Network Resource Aware Federated Learning Approach using Knowledge Distillation,10.1109/infocomwkshps51825.2021.9484597,2021-05-10,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3190936032,BayGo: Joint Bayesian Learning and Information-Aware Graph Optimization,10.1109/icc42927.2021.9500613,2021-06-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3192067577,A Survey on Tree Aggregation,10.1109/fuzz45933.2021.9494546,2021-07-11,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3196953114,FedPS: Model Aggregation with Pseudo Samples,10.1007/978-3-030-82136-4_7,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3197272920,An Asynchronous Quasi‐Cloud/Edge/Client Collaborative Federated Learning Mechanism for Fault Diagnosis,10.1049/cje.2021.07.008,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3197991416,Glint: Decentralized Federated Graph Learning with Traffic Throttling and Flow Scheduling,10.1109/iwqos52092.2021.9521331,2021-06-25,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3198563652,PFL-MoE: Personalized Federated Learning Based on Mixture of Experts,10.1007/978-3-030-85896-4_37,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3198696615,Communication-efficient asynchronous federated learning in resource-constrained edge computing,10.1016/j.comnet.2021.108429,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3199700302,Federated User Clustering for non-IID Federated Learning,10.14279/tuj.eceasst.80.1130.1081,2021-09-08,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3201879251,CFedAvg: Achieving Efficient Communication and Fast Convergence in Non-IID Federated Learning,10.23919/wiopt52861.2021.9589061,2021-10-18,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3203177227,SHARE: Shaping Data Distribution at Edge for Communication-Efficient Hierarchical Federated Learning,10.1109/icdcs51616.2021.00012,2021-07-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3205001736,Research on Federated learning algorithms under communication constraints,10.1088/1742-6596/2035/1/012007,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3206112800,Privacy-Preserving Kernel Computation For Vertically Partitioned Data,10.14428/esann/2021.es2021-152,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3208693455,FedAT,10.1145/3458817.3476211,2021-11-13,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3210323622,Federated Learning for Non-IID Data: From Theory to Algorithm,10.1007/978-3-030-89188-6_3,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W4200111429,Ontology Design of Distributed Computing System Based on Hierarchical Federated Learning,10.1109/bigdia53151.2021.9619655,2021-10-29,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W4200476643,Electricity Federated Strategies Based on Restricted Solution Space,10.1109/ccisp52774.2021.9639260,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W4206123967,Clustered Federated Learning Based on Data Distribution,10.1145/3503047.3503102,2021-11-26,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W4210539494,Joint Client Selection and Task Assignment for Multi-Task Federated Learning in MEC Networks,10.1109/globecom46510.2021.9685698,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W4243286777,Privacy Protection in Federated Learning Based on Differential Privacy and Mutual Information,10.1145/3495018.3495093,2021-10-23,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0
-W3111009493,Ternary Compression for Communication-Efficient Federated Learning,10.1109/tnnls.2020.3041185,2022-03-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W3157244365,XORBoost: Tree Boosting in the Multiparty Computation Setting,10.56553/popets-2022-0099,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W3174440551,Privacy-Preserving Asynchronous Vertical Federated Learning Algorithms for Multiparty Collaborative Learning,10.1109/tnnls.2021.3072238,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W3196084215,Cross-Silo Federated Learning for Multi-Tier Networks with Vertical and Horizontal Data Partitioning,10.1145/3543433,2022-09-22,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W3196257770,Federated FCM: Clustering Under Privacy Requirements,10.1109/tfuzz.2021.3105193,2022-08-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W3198939852,Federated Learning With Soft Clustering,10.1109/jiot.2021.3113927,2022-05-15,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W3206207913,FedMe: Federated Learning via Model Exchange,10.1137/1.9781611977172.52,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4205456523,Personalised Federated Learning with BERT Fine Tuning. Case Study on Twitter Sentiment Analysis,10.1007/978-3-030-85365-5_19,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4213435773,A Simple Data Privacy and Security Protection Algorithm Based on Federated Learning,10.1088/1742-6596/2203/1/012048,2022-02-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4224211339,Federated Multi-task Graph Learning,10.1145/3527622,2022-06-11,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4224269053,Stable Federated Learning with Dataset Condensation,10.5626/jcse.2022.16.1.52,2022-03-31,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4226416253,Federated Learning Communication-Efficiency Framework via Corset Construction,10.1093/comjnl/bxac062,2022-05-20,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4283260449,Multi-View Federated Learning with Data Collaboration,10.1145/3529836.3529904,2022-02-18,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4283378871,A Nearest Neighbor Under-sampling Strategy for Vertical Federated Learning in Financial Domain,10.1145/3531536.3532960,2022-06-23,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4283702393,Defense against backdoor attack in federated learning,10.1016/j.cose.2022.102819,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4283795007,Is Your Data Relevant?: Dynamic Selection of Relevant Data for Federated Learning,10.1609/aaai.v36i7.20755,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4283812328,AsyncFL: Asynchronous Federated Learning Using Majority Voting with Quantized Model Updates (Student Abstract),10.1609/aaai.v36i11.21624,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4285059826,Peer-to-Peer Variational Federated Learning Over Arbitrary Graphs,10.1109/jsait.2022.3189051,2022-06-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4285101059,N-FedAvg: Novel Federated Average Algorithm Based on FedAvg,10.1109/iccsn55126.2022.9817607,2022-06-10,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4285275762,Overcoming Forgetting in Local Adaptation of Federated Learning Model,10.1007/978-3-031-05933-9_48,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4285606214,Personalized Federated Learning With a Graph,10.24963/ijcai.2022/357,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4287023804,Collaboration Equilibrium in Federated Learning,10.1145/3534678.3539237,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4287332481,Federated Learning on Non-IID Data Silos: An Experimental Study,10.1109/icde53745.2022.00077,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4290996173,Clustered Hierarchical Distributed Federated Learning,10.1109/icc45855.2022.9838880,2022-05-16,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4293093712,Privacy-Preserving Detection of Poisoning Attacks in Federated Learning,10.1109/pst55820.2022.9851993,2022-08-22,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4293251874,A Review of Federated Learning in Energy Systems,10.48550/arxiv.2208.10941,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4293519362,Cascade Vertical Federated Learning,10.1109/icme52920.2022.9859921,2022-07-18,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4293588330,A Blockchain-Empowered Federated Learning System and the Promising Use in Drug Discovery,10.1007/978-981-19-2976-2_6,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4293691241,Communication Efficient Federated Learning Framework with Local Momentum,10.1109/hsi55341.2022.9869493,2022-07-28,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4293770422,Addressing modern and practical challenges in machine learning: a survey of online federated and transfer learning,10.1007/s10489-022-04065-3,2022-08-30,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4295867458,Uncertainty Measured Active Client Selection for Federated Learning in Smart Grid,10.1109/smartiot55134.2022.00032,2022-08-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4295935595,Graphcs: Graph-Based Client Selection for Heterogeneity in Federated Learning,10.2139/ssrn.4218438,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4296207781,FedBCD: A Communication-Efficient Collaborative Learning Framework for Distributed Features,10.1109/tsp.2022.3198176,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4298325559,Graph-regularized federated learning with shareable side information,10.1016/j.knosys.2022.109960,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4302275297,HetVis: A Visual Analysis Approach for Identifying Data Heterogeneity in Horizontal Federated Learning,10.1109/tvcg.2022.3209347,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4309344917,FedGosp: A Novel Framework of Gossip Federated Learning for Data Heterogeneity,10.1109/smc53654.2022.9945192,2022-10-09,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4310731502,HSFL: An Efficient Split Federated Learning Framework via Hierarchical Organization,10.23919/cnsm55787.2022.9964646,2022-10-31,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4310902702,DiPLe: Learning Directed Collaboration Graphs for Peer-to-Peer Personalized Learning,10.1109/itw54588.2022.9965838,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4310982091,Communication Efficient Federated Learning,10.1007/978-981-19-7083-2_2,2022-11-30,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4311625823,Cyclic Federated Learning Method Based on Distribution Information Sharing and Knowledge Distillation for Medical Data,10.3390/electronics11234039,2022-12-05,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312229041,An Asynchronous Federated Learning Optimization Scheme Based on Model Partition,10.1007/978-3-031-19211-1_31,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312357259,Dynamic Clustering Federated Learning for Non-IID Data,10.1007/978-3-031-20503-3_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312416173,Clustering-based Curriculum Construction for Sample-Balanced Federated Learning,10.1007/978-3-031-20503-3_13,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312454804,FedVar : Federated Learning Algorithm with Weight Variation in Clients,10.1109/itc-cscc55581.2022.9894899,2022-07-05,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312551160,CD2-pFed: Cyclic Distillation-guided Channel Decoupling for Model Personalization in Federated Learning,10.1109/cvpr52688.2022.00980,2022-06-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312866531,Blockchain-Enabled Hierarchical Federated Learning in Resource-Constrained Power Systems,10.1007/978-981-19-6901-0_21,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4312970728,Federated learning with incremental clustering for heterogeneous data,10.1109/ijcnn55064.2022.9892653,2022-07-18,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4313053154,Split Learning Based on Self-supervised Learning,10.1007/978-981-19-6901-0_11,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4313158263,FedALP: An Adaptive Layer-Based Approach for Improved Personalized Federated Learning,10.1007/978-3-031-19214-2_7,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4315605949,ChannelFed: Enabling Personalized Federated Learning via Localized Channel Attention,10.1109/globecom48099.2022.10000892,2022-12-04,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4315630377,FedAegis: Edge-Based Byzantine-Robust Federated Learning for Heterogeneous Data,10.1109/globecom48099.2022.10000981,2022-12-04,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4318823526,Federated Fingerprint Learning with Heterogeneous Architectures,10.1109/icdm54844.2022.00013,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4319586478,BASS: Blockchain-Based Asynchronous SignSGD for Robust Collaborative Data Mining,10.1109/dsaa54385.2022.10032341,2022-10-13,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4320067073,FedCLS:A federated learning client selection algorithm based on cluster label information,10.1109/vtc2022-fall57202.2022.10013064,2022-09-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4324266427,FedDDB: Clustered Federated Learning based on Data Distribution Difference,10.1145/3579654.3579732,2022-12-23,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4327774269,Communication Size Reduction of Federated Learning based on Neural ODE Model,10.1109/candarw57323.2022.00084,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4361860884,Federated Learning for Personalized Healthcare,10.1007/978-981-19-7584-4_19,2022-11-12,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0
-W4308519493,A distributed joint extraction framework for sedimentological entities and relations with federated learning,10.1016/j.eswa.2022.119216,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4312202157,Leveraging heuristic client selection for enhanced secure federated submodel learning,10.1016/j.ipm.2022.103211,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4312269833,Efficient Asynchronous Federated Learning Research in the Internet of Vehicles,10.1109/jiot.2022.3230412,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4312639476,Chronos: Accelerating Federated Learning With Resource Aware Training Volume Tuning at Network Edges,10.1109/tvt.2022.3218155,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4313639536,Optimizing the Numbers of Queries and Replies in Convex Federated Learning With Differential Privacy,10.1109/tdsc.2023.3234599,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4318619411,Optimizing Communication Topology for Collaborative Learning Across Datacenters,10.1007/978-981-19-9697-9_15,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4320489075,Robust Clustered Federated Learning with Bootstrap Median-of-Means,10.1007/978-3-031-25158-0_19,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4321203763,Decentralized Federated Learning: A Defense Against Gradient Inversion Attack,10.1007/978-3-031-27041-3_4,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4321380896,FedMPT: Federated Learning for Multiple Personalized Tasks Over Mobile Computing,10.1109/tnse.2023.3246463,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4321488700,GDFed: Dynamic Federated Learning for Heterogenous Device Using Graph Neural Network,10.1109/icoin56518.2023.10048926,2023-01-11,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4322576473,Data Quality Detection Mechanism Against Label Flipping Attacks in Federated Learning,10.1109/tifs.2023.3249568,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4322771378,WGM-dSAGA: Federated Learning Strategies with Byzantine Robustness Based on Weighted Geometric Median,10.3390/electronics12051190,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4323781370,Federated Learning for Industrial Entity Extraction,10.1007/978-981-99-0856-1_36,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4328007429,Tree Learning: Towards Promoting Coordination in Scalable Multi-Client Training Acceleration,10.1109/tmc.2023.3259007,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4328105406,GraphCS: Graph-based client selection for heterogeneity in federated learning,10.1016/j.jpdc.2023.03.003,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4353100171,The Improvement of Federated Learning in communication efficiency,10.54097/hset.v34i.5446,2023-02-28,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4361801766,Cross-source Data Error Detection Approach Based on Federated Learning,10.21655/ijsi.1673-7288.00295,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4362005646,Dual-Objective Personalized Federated Service System With Partially-Labeled Data Over Wireless Networks,10.1109/tsc.2023.3263370,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4362015277,A Federated Named Entity Recognition Model with Explicit Relation for Power Grid,10.32604/cmc.2023.034439,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4362670454,Performance Analysis of Model-Contrastive Algorithm,10.54097/hset.v39i.6600,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4363647298,Federated Learning With Server Learning for Non-IID Data,10.1109/ciss56502.2023.10089643,2023-03-22,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4364378676,Exploring personalization via federated representation Learning on non-IID data,10.1016/j.neunet.2023.04.007,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4365511397,FedMBC: Personalized federated learning via mutually beneficial collaboration,10.1016/j.comcom.2023.04.012,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4366814673,A Semi-Federated Active Learning Framework for Unlabeled Online Network Data,10.3390/math11081972,2023-04-21,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4372260488,FedSD: A New Federated Learning Structure Used in Non-iid Data,10.1109/icassp49357.2023.10095595,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4372346575,Quantifying Catastrophic Forgetting in Continual Federated Learning,10.1109/icassp49357.2023.10097140,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4375869044,FED-3DA: A Dynamic and Personalized Federated Learning Framework,10.1109/icassp49357.2023.10096221,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4376608686,DEFEAT: A decentralized federated learning against gradient attacks,10.1016/j.hcc.2023.100128,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4378213179,Federal learning for security and privacy protection,10.1117/12.2675351,2023-05-25,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4380091325,Contrastive encoder pre-training-based clustered federated learning for heterogeneous data,10.1016/j.neunet.2023.06.010,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4381744296,Applying Robust Gradient Difference Compression to Federated Learning,10.1109/cscwd57460.2023.10152826,2023-05-24,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4381744345,A Framework Using Absolute Compression Hard-Threshold for Improving The Robustness of Federated Learning Model,10.1109/cscwd57460.2023.10152807,2023-05-24,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4382318242,Clustered Federated Learning for Heterogeneous Data (Student Abstract),10.1609/aaai.v37i13.27049,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4382404965,A dynamic adaptive iterative clustered federated learning scheme,10.1016/j.knosys.2023.110741,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4382932028,FedDNA: Federated learning using dynamic node alignment,10.1371/journal.pone.0288157,2023-07-03,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4384026677,Proof of Directed Guiding Gradients: A New Proof of Learning Consensus Mechanism with Constant-time Verification,10.1109/icbc56567.2023.10174890,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4384518485,k-PFed: Communication-efficient Personalized Federated Clustering,10.1109/icetci57876.2023.10176651,2023-05-26,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385270278,Amalur: Data Integration Meets Machine Learning,10.1109/icde55515.2023.00301,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385329468,Distributed Model Interpretation for Vertical Federated Learning with Feature Discrepancy,10.1109/iwqos57198.2023.10188708,2023-06-19,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385488556,Personalized Federated Learning with Multi-branch Architecture,10.1109/ijcnn54540.2023.10191899,2023-06-18,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385567954,International Workshop on Federated Learning for Distributed Data Mining,10.1145/3580305.3599198,2023-08-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385615086,Multimodal Federated Learning: A Survey,10.3390/s23156986,2023-08-06,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385767875,HyperFed: Hyperbolic Prototypes Exploration with Consistent Aggregation for Non-IID Data in Federated Learning,10.24963/ijcai.2023/440,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385801067,Many-Task Federated Learning: A New Problem Setting and A Simple Baseline,10.1109/cvprw59228.2023.00532,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385882104,A Machine Learning Based Computing Node Selection Algorithm,10.1109/bmsb58369.2023.10211175,2023-06-14,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4385951195,A composition–decomposition based federated learning,10.1007/s40747-023-01198-x,2023-08-17,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386076621,Reliable and Interpretable Personalized Federated Learning,10.1109/cvpr52729.2023.01956,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386102378,FedCSR: A new cluster sampling based on rotation mechanism in horizontal federated learning,10.1016/j.comcom.2023.08.016,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386160071,Cross-Training with Prototypical Distillation for improving the generalization of Federated Learning,10.1109/icme55011.2023.00117,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386211319,Federated Topology Preserving Domain Adaptation for Human Activity Recognition,10.1109/siu59756.2023.10223939,2023-07-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386214762,Fed-SIc: Selecting Important Clients for Federated Learning,10.1109/siu59756.2023.10223869,2023-07-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386243234,A Reinforcement Learning Approach for Minimizing Job Completion Time in Clustered Federated Learning,10.1109/infocom53939.2023.10228925,2023-05-17,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386260712,FedSDG-FS: Efficient and Secure Feature Selection for Vertical Federated Learning,10.1109/infocom53939.2023.10228895,2023-05-17,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386598276,MDFD: Study of Distributed Non-IID Scenarios and Frechet Distance-Based Evaluation,10.1109/icip49359.2023.10222893,2023-10-08,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386937983,Graph Federated Learning Based on the Decentralized Framework,10.1007/978-3-031-44213-1_38,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386938061,pFedLHNs: Personalized Federated Learning via Local Hypernetworks,10.1007/978-3-031-44213-1_43,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4386938171,Prototype Contrastive Learning for Personalized Federated Learning,10.1007/978-3-031-44213-1_44,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387005305,FedGen: Generalizable Federated Learning for Sequential Data,10.1109/cloud60044.2023.00044,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387007274,A Reinforcement Learning Approach for Minimizing Job Completion Time in Clustered Federated Learning,10.1145/3603165.3607394,2023-07-28,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387123275,Hierarchical Democratized Learning Towards Computation and Communication Efficient Distributed Systems,10.1109/cyber59472.2023.10256596,2023-07-11,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387544170,Hwamei: A Learning-Based Synchronization Scheme for Hierarchical Federated Learning,10.1109/icdcs57875.2023.00047,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387544199,Two-Stage Coded Distributed Learning: A Dynamic Partial Gradient Coding Perspective,10.1109/icdcs57875.2023.00020,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387544215,TradeFL: A Trading Mechanism for Cross-Silo Federated Learning,10.1109/icdcs57875.2023.00051,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4387646069,Federated Learning Meets HPC and Cloud,10.1007/978-3-031-34167-0_39,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388012912,Federated Learning of Explainable Artificial Intelligence Models for Predicting Parkinson’s Disease Progression,10.1007/978-3-031-44064-9_34,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388041468,Flame,10.1145/3620678.3624665,2023-10-30,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388117845,Towards Model-Agnostic Federated Learning over Networks,10.23919/eusipco58844.2023.10290116,2023-09-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388191526,Federated and Transfer Learning Applications,10.3390/app132111722,2023-10-26,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388349009,A Hessian-Based Federated Learning Approach to Tackle Statistical Heterogeneity,10.1007/978-3-031-46664-9_28,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388483330,Model-Agnostic Federated Learning for Privacy-Preserving Systems,10.1109/secdev56634.2023.00024,2023-10-18,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388820684,Effectiveness of Model and Data Scale Contrastive Learning in Non-IID Federated Learning,10.1109/atc58710.2023.10318526,2023-10-19,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4388937189,A Distributed Learning Architecture for Semantic Communication in Autonomous Driving Networks for Task Offloading,10.1109/mcom.002.2200765,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4389109070,Poster: Dynamic Clustered Federated Framework for Multi-domain Network Anomaly Detection,10.1145/3624354.3630086,2023-12-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4389286438,Decentralized Federated Learning-Enabled Relation Aggregation for Anomaly Detection,10.3390/info14120647,2023-12-03,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4389988704,Poster: Verifiable Blockchain-Based Decentralized Learning,10.1109/icnp59255.2023.10355616,2023-10-10,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4390190671,Window-based Model Averaging Improves Generalization in Heterogeneous Federated Learning,10.1109/iccvw60793.2023.00240,2023-10-02,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4390376301,Efficient and Secure Multi-Server Based Hierarchical Clustering Federated Learning on Non-IID Data,10.47116/apjcri.2023.12.02,2023-12-31,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4390467352,FLGQM: Robust Federated Learning Based on Geometric and Qualitative Metrics,10.3390/app14010351,2023-12-30,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4390970550,RobustHealthFL: Robust Strategy Against Malicious Clients in Non-iid Healthcare Federated Learning*,10.1109/bibm58861.2023.10385849,2023-12-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4391129789,Adaptive client training scale orchestration for federated learning,10.1109/ictc58733.2023.10393732,2023-10-11,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4395057297,MDFL: Model-Distance Federated Learning on Non-IID data,10.1145/3638884.3638973,2023-12-14,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4396853304,"Self-Organizing Hierarchical Topology in Peer-to-Peer Federated Learning: Strategies for Scalability, Robustness, and Non-lID Data",10.1109/fnwf58287.2023.10520530,2023-11-13,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0
-W4285058207,Credibility Assessment Based Byzantine-Resilient Decentralized Learning,10.1109/tdsc.2022.3183337,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4307232117,Non-IID Federated Learning With Sharper Risk Bound,10.1109/tnnls.2022.3213187,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4384787634,SAFARI: Sparsity-Enabled Federated Learning With Limited and Unreliable Communications,10.1109/tmc.2023.3296624,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4389060243,Dominating Set Model Aggregation for communication-efficient decentralized deep learning,10.1016/j.neunet.2023.11.057,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4389857883,Federated learning on non-IID and globally long-tailed data via meta re-weighting networks,10.1142/s0219691323500637,2024-01-05,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4390187325,Allosteric Feature Collaboration for Model-Heterogeneous Federated Learning,10.1109/tnnls.2023.3344084,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4390589886,Accelerating Unsupervised Federated Graph Neural Networks via Semi-asynchronous Communication,10.1007/978-981-99-9637-7_28,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4390972018,MMVFL: A Simple Vertical Federated Learning Framework for Multi-Class Multi-Participant Scenarios,10.3390/s24020619,2024-01-18,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4390990564,Communication-efficient and privacy-preserving large-scale federated learning counteracting heterogeneity,10.1016/j.ins.2024.120167,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4391806767,A Communication-Efficient Hierarchical Federated Learning Framework via Shaping Data Distribution at Edge,10.1109/tnet.2024.3363916,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4392100053,Graph-aware federated learning,10.1016/b978-0-44-319037-7.00018-1,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4392706612,pvFed: Personalized Vertical Federated learning for Client‐Specific Tasks,10.1002/tee.24049,2024-03-12,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4392787343,Greedy‐based user selection for federated graph neural networks with limited communication resources,10.1111/coin.12637,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4392903598,Federated Learning via Consensus Mechanism on Heterogeneous Data: A New Perspective on Convergence,10.1109/icassp48485.2024.10446892,2024-04-14,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4392910824,Energy-Efficient Decentralized Learning Via Graph Sparsification,10.1109/icassp48485.2024.10445868,2024-04-14,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4393049075,MiniPFL: Mini federations for hierarchical personalized federated learning,10.1016/j.future.2024.03.026,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4393156671,FedTGP: Trainable Global Prototypes with Adaptive-Margin-Enhanced Contrastive Learning for Data and Model Heterogeneity in Federated Learning,10.1609/aaai.v38i15.29617,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4393159638,Calibrated One Round Federated Learning with Bayesian Inference in the Predictive Space,10.1609/aaai.v38i11.29122,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4393159974,MIND: Multi-Task Incremental Network Distillation,10.1609/aaai.v38i10.28987,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4393160079,CLIP-Guided Federated Learning on Heterogeneity and Long-Tailed Data,10.1609/aaai.v38i13.29416,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4394202132,Predicting Heart Diseases in IoT-Based Electronic Health Records: A Federated Learning Approach,10.52783/jes.1465,2024-04-04,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4394570929,Predicting Heart Diseases in IoT-Based Electronic Health Records: A Federated Learning Approach,10.52783/jes.1759,2024-03-31,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4394951232,Topology-Driven Synchronization Interval Optimization for Latency-Constrained Geo-Decentralized Federated Learning,10.1109/ojcoms.2024.3391731,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4395066733,Rethinking Personalized Federated Learning with Clustering-Based Dynamic Graph Propagation,10.1007/978-981-97-2259-4_12,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4396665812,Few-Shot Federated Learning: A Federated Learning Model for Small-Sample Scenarios,10.3390/app14093919,2024-05-04,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4396951630,A Survey of Advances in Multimodal Federated Learning with Applications,10.1007/978-3-031-53092-0_15,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4398151635,FRACTAL: Data-aware Clustering and Communication Optimization for Decentralized Federated Learning,10.1109/tbdata.2024.3403381,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4399110787,Understanding and Improving Model Averaging in Federated Learning on Heterogeneous Data,10.1109/tmc.2024.3406554,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4399336288,Multi-Level Personalized Federated Learning on Heterogeneous and Long-Tailed Data,10.1109/tmc.2024.3409159,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4399385668,A fault‐tolerant and scalable boosting method over vertically partitioned data,10.1049/cit2.12339,2024-06-05,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4399534763,Clustered federated learning based on nonconvex pairwise fusion,10.1016/j.ins.2024.120956,2024-09-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4400199044,Exploring Federated Learning Tendencies Using a Semantic Keyword Clustering Approach,10.3390/info15070379,2024-06-28,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4400770729,Topology Design and Graph Embedding for Decentralized Federated Learning,10.23919/icn.2024.0008,2024-06-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4401023879,FBLG: A Local Graph Based Approach for Handling Dual Skewed Non-IID Data in Federated Learning,10.24963/ijcai.2024/585,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4401024756,Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks,10.24963/ijcai.2024/788,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
-W4401857432,FedKDD: International Joint Workshop on Federated Learning for Data Mining and Graph Analytics,10.1145/3637528.3671490,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W3112044954,Personalized Cross-Silo Federated Learning on Non-IID Data,10.1609/aaai.v35i9.16960,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9717,0.0282999999999999
+W3127520698,Provably Secure Federated Learning against Malicious Clients,10.1609/aaai.v35i8.16849,2021-05-18,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9597,0.0403
+W3135855722,An Asynchronous and Real-Time Update Paradigm of Federated Learning for Fault Diagnosis,10.1109/tii.2021.3063482,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.976,0.024
+W3136204826,Interpretable collaborative data analysis on distributed data,10.1016/j.eswa.2021.114891,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.991,0.009
+W3152624284,P-FedAvg: Parallelizing Federated Learning with Theoretical Guarantees,10.1109/infocom42981.2021.9488877,2021-05-10,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9925,0.0074999999999999
+W3154474445,Java Federated Learning Framework Architecture,10.1109/elconrus51938.2021.9396508,2021-01-26,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9928,0.0071999999999999
+W3163919248,Towards a Federated Fuzzy Learning System,10.1109/fuzz45933.2021.9494392,2021-07-11,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9955,0.0044999999999999
+W3170490848,Fedns: Improving Federated Learning for Collaborative Image Classification on Mobile Clients,10.1109/icme51207.2021.9428075,2021-07-05,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9166,0.0834
+W3172811949,Slashing Communication Traffic in Federated Learning by Transmitting Clustered Model Updates,10.1109/jsac.2021.3087262,2021-08-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9731,0.0269
+W3184492975,Research on Block Chain Defense against Malicious Attack in Federated Learning,10.1145/3460537.3460540,2021-03-26,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9364,0.0635999999999999
+W3186057751,A Network Resource Aware Federated Learning Approach using Knowledge Distillation,10.1109/infocomwkshps51825.2021.9484597,2021-05-10,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9632,0.0368
+W3190936032,BayGo: Joint Bayesian Learning and Information-Aware Graph Optimization,10.1109/icc42927.2021.9500613,2021-06-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9951,0.0049
+W3192067577,A Survey on Tree Aggregation,10.1109/fuzz45933.2021.9494546,2021-07-11,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.994,0.006
+W3196953114,FedPS: Model Aggregation with Pseudo Samples,10.1007/978-3-030-82136-4_7,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.974,0.026
+W3197272920,An Asynchronous Quasi‐Cloud/Edge/Client Collaborative Federated Learning Mechanism for Fault Diagnosis,10.1049/cje.2021.07.008,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9815,0.0184999999999999
+W3197991416,Glint: Decentralized Federated Graph Learning with Traffic Throttling and Flow Scheduling,10.1109/iwqos52092.2021.9521331,2021-06-25,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9941,0.0059
+W3198563652,PFL-MoE: Personalized Federated Learning Based on Mixture of Experts,10.1007/978-3-030-85896-4_37,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9581,0.0419
+W3198696615,Communication-efficient asynchronous federated learning in resource-constrained edge computing,10.1016/j.comnet.2021.108429,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9727,0.0272999999999999
+W3199700302,Federated User Clustering for non-IID Federated Learning,10.14279/tuj.eceasst.80.1130.1081,2021-09-08,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9454,0.0545999999999999
+W3201879251,CFedAvg: Achieving Efficient Communication and Fast Convergence in Non-IID Federated Learning,10.23919/wiopt52861.2021.9589061,2021-10-18,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9644,0.0355999999999999
+W3203177227,SHARE: Shaping Data Distribution at Edge for Communication-Efficient Hierarchical Federated Learning,10.1109/icdcs51616.2021.00012,2021-07-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9548,0.0452
+W3205001736,Research on Federated learning algorithms under communication constraints,10.1088/1742-6596/2035/1/012007,2021-09-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9805,0.0194999999999999
+W3206112800,Privacy-Preserving Kernel Computation For Vertically Partitioned Data,10.14428/esann/2021.es2021-152,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9557,0.0443
+W3208693455,FedAT,10.1145/3458817.3476211,2021-11-13,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9874,0.0125999999999999
+W3210323622,Federated Learning for Non-IID Data: From Theory to Algorithm,10.1007/978-3-030-89188-6_3,2021-01-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.969,0.031
+W4200111429,Ontology Design of Distributed Computing System Based on Hierarchical Federated Learning,10.1109/bigdia53151.2021.9619655,2021-10-29,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9755,0.0244999999999999
+W4200476643,Electricity Federated Strategies Based on Restricted Solution Space,10.1109/ccisp52774.2021.9639260,2021-11-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.995,0.005
+W4206123967,Clustered Federated Learning Based on Data Distribution,10.1145/3503047.3503102,2021-11-26,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9655,0.0344999999999999
+W4210539494,Joint Client Selection and Task Assignment for Multi-Task Federated Learning in MEC Networks,10.1109/globecom46510.2021.9685698,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9597,0.0403
+W4226054611,Splitting chemical structure data sets for federated privacy-preserving machine learning,10.1186/s13321-021-00576-2,2021-12-01,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9905,0.0094999999999999
+W4243286777,Privacy Protection in Federated Learning Based on Differential Privacy and Mutual Information,10.1145/3495018.3495093,2021-10-23,2021,Tlate,2021,2020.0,2021.0,0.0,168.0,168.0,0.9072,0.0928
+W3111009493,Ternary Compression for Communication-Efficient Federated Learning,10.1109/tnnls.2020.3041185,2022-03-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9735,0.0264999999999999
+W3157244365,XORBoost: Tree Boosting in the Multiparty Computation Setting,10.56553/popets-2022-0099,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9916,0.0083999999999999
+W3174440551,Privacy-Preserving Asynchronous Vertical Federated Learning Algorithms for Multiparty Collaborative Learning,10.1109/tnnls.2021.3072238,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9387,0.0613
+W3196084215,Cross-Silo Federated Learning for Multi-Tier Networks with Vertical and Horizontal Data Partitioning,10.1145/3543433,2022-09-22,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9724,0.0275999999999999
+W3196257770,Federated FCM: Clustering Under Privacy Requirements,10.1109/tfuzz.2021.3105193,2022-08-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.98,0.02
+W3198939852,Federated Learning With Soft Clustering,10.1109/jiot.2021.3113927,2022-05-15,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9151,0.0848999999999999
+W3206207913,FedMe: Federated Learning via Model Exchange,10.1137/1.9781611977172.52,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9875,0.0124999999999999
+W4205456523,Personalised Federated Learning with BERT Fine Tuning. Case Study on Twitter Sentiment Analysis,10.1007/978-3-030-85365-5_19,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9907,0.0092999999999999
+W4213435773,A Simple Data Privacy and Security Protection Algorithm Based on Federated Learning,10.1088/1742-6596/2203/1/012048,2022-02-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.996,0.004
+W4224269053,Stable Federated Learning with Dataset Condensation,10.5626/jcse.2022.16.1.52,2022-03-31,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9282,0.0717999999999999
+W4226416253,Federated Learning Communication-Efficiency Framework via Corset Construction,10.1093/comjnl/bxac062,2022-05-20,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9845,0.0154999999999999
+W4283260449,Multi-View Federated Learning with Data Collaboration,10.1145/3529836.3529904,2022-02-18,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9943,0.0057
+W4283378871,A Nearest Neighbor Under-sampling Strategy for Vertical Federated Learning in Financial Domain,10.1145/3531536.3532960,2022-06-23,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9538,0.0462
+W4283652321,A Federated Approach for Learning from Electronic Health Records,10.1109/bigdatasecurityhpscids54978.2022.00049,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9994,0.0006
+W4283795007,Is Your Data Relevant?: Dynamic Selection of Relevant Data for Federated Learning,10.1609/aaai.v36i7.20755,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9848,0.0151999999999999
+W4283812328,AsyncFL: Asynchronous Federated Learning Using Majority Voting with Quantized Model Updates (Student Abstract),10.1609/aaai.v36i11.21624,2022-06-28,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9916,0.0083999999999999
+W4285059826,Peer-to-Peer Variational Federated Learning Over Arbitrary Graphs,10.1109/jsait.2022.3189051,2022-06-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9911,0.0089
+W4285101059,N-FedAvg: Novel Federated Average Algorithm Based on FedAvg,10.1109/iccsn55126.2022.9817607,2022-06-10,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9559,0.0441
+W4285275762,Overcoming Forgetting in Local Adaptation of Federated Learning Model,10.1007/978-3-031-05933-9_48,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9344,0.0655999999999999
+W4285606214,Personalized Federated Learning With a Graph,10.24963/ijcai.2022/357,2022-07-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9157,0.0843
+W4287023804,Collaboration Equilibrium in Federated Learning,10.1145/3534678.3539237,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9608,0.0392
+W4287332481,Federated Learning on Non-IID Data Silos: An Experimental Study,10.1109/icde53745.2022.00077,2022-05-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9737,0.0262999999999999
+W4290876045,Integrity Authentication in Tree Models,10.1145/3534678.3539428,2022-08-14,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9725,0.0274999999999999
+W4290996173,Clustered Hierarchical Distributed Federated Learning,10.1109/icc45855.2022.9838880,2022-05-16,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9888,0.0111999999999999
+W4293093712,Privacy-Preserving Detection of Poisoning Attacks in Federated Learning,10.1109/pst55820.2022.9851993,2022-08-22,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.943,0.057
+W4293251874,A Review of Federated Learning in Energy Systems,10.48550/arxiv.2208.10941,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9884,0.0116
+W4293519362,Cascade Vertical Federated Learning,10.1109/icme52920.2022.9859921,2022-07-18,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.923,0.0769999999999999
+W4293588330,A Blockchain-Empowered Federated Learning System and the Promising Use in Drug Discovery,10.1007/978-981-19-2976-2_6,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9711,0.0289
+W4293691241,Communication Efficient Federated Learning Framework with Local Momentum,10.1109/hsi55341.2022.9869493,2022-07-28,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9546,0.0453999999999999
+W4293770422,Addressing modern and practical challenges in machine learning: a survey of online federated and transfer learning,10.1007/s10489-022-04065-3,2022-08-30,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9766,0.0233999999999999
+W4295867458,Uncertainty Measured Active Client Selection for Federated Learning in Smart Grid,10.1109/smartiot55134.2022.00032,2022-08-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9776,0.0223999999999999
+W4295935595,Graphcs: Graph-Based Client Selection for Heterogeneity in Federated Learning,10.2139/ssrn.4218438,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9821,0.0179
+W4296207781,FedBCD: A Communication-Efficient Collaborative Learning Framework for Distributed Features,10.1109/tsp.2022.3198176,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9908,0.0091999999999999
+W4298325559,Graph-regularized federated learning with shareable side information,10.1016/j.knosys.2022.109960,2022-12-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9559,0.0441
+W4302275297,HetVis: A Visual Analysis Approach for Identifying Data Heterogeneity in Horizontal Federated Learning,10.1109/tvcg.2022.3209347,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9327,0.0673
+W4309344917,FedGosp: A Novel Framework of Gossip Federated Learning for Data Heterogeneity,10.1109/smc53654.2022.9945192,2022-10-09,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.984,0.016
+W4310731502,HSFL: An Efficient Split Federated Learning Framework via Hierarchical Organization,10.23919/cnsm55787.2022.9964646,2022-10-31,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9506,0.0494
+W4310902702,DiPLe: Learning Directed Collaboration Graphs for Peer-to-Peer Personalized Learning,10.1109/itw54588.2022.9965838,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9872,0.0128
+W4311625823,Cyclic Federated Learning Method Based on Distribution Information Sharing and Knowledge Distillation for Medical Data,10.3390/electronics11234039,2022-12-05,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9052,0.0948
+W4312229041,An Asynchronous Federated Learning Optimization Scheme Based on Model Partition,10.1007/978-3-031-19211-1_31,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9787,0.0212999999999999
+W4312357259,Dynamic Clustering Federated Learning for Non-IID Data,10.1007/978-3-031-20503-3_10,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9697,0.0302999999999999
+W4312416173,Clustering-based Curriculum Construction for Sample-Balanced Federated Learning,10.1007/978-3-031-20503-3_13,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9651,0.0349
+W4312454804,FedVar : Federated Learning Algorithm with Weight Variation in Clients,10.1109/itc-cscc55581.2022.9894899,2022-07-05,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9695,0.0304999999999999
+W4312551160,CD2-pFed: Cyclic Distillation-guided Channel Decoupling for Model Personalization in Federated Learning,10.1109/cvpr52688.2022.00980,2022-06-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9784,0.0215999999999999
+W4312970728,Federated learning with incremental clustering for heterogeneous data,10.1109/ijcnn55064.2022.9892653,2022-07-18,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9723,0.0276999999999999
+W4313053154,Split Learning Based on Self-supervised Learning,10.1007/978-981-19-6901-0_11,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9426,0.0574
+W4313158263,FedALP: An Adaptive Layer-Based Approach for Improved Personalized Federated Learning,10.1007/978-3-031-19214-2_7,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9737,0.0262999999999999
+W4315605949,ChannelFed: Enabling Personalized Federated Learning via Localized Channel Attention,10.1109/globecom48099.2022.10000892,2022-12-04,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9009,0.0990999999999999
+W4315630377,FedAegis: Edge-Based Byzantine-Robust Federated Learning for Heterogeneous Data,10.1109/globecom48099.2022.10000981,2022-12-04,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9631,0.0369
+W4318823526,Federated Fingerprint Learning with Heterogeneous Architectures,10.1109/icdm54844.2022.00013,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9748,0.0252
+W4319586478,BASS: Blockchain-Based Asynchronous SignSGD for Robust Collaborative Data Mining,10.1109/dsaa54385.2022.10032341,2022-10-13,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9824,0.0175999999999999
+W4320067073,FedCLS:A federated learning client selection algorithm based on cluster label information,10.1109/vtc2022-fall57202.2022.10013064,2022-09-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.955,0.045
+W4323646022,A Shapley value-enhanced evaluation technique for effective aggregation in Federated Learning,10.1109/fnwf55208.2022.00024,2022-10-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9197,0.0803
+W4327774269,Communication Size Reduction of Federated Learning based on Neural ODE Model,10.1109/candarw57323.2022.00084,2022-11-01,2022,Tlate,2022,2020.0,2022.0,0.0,168.0,168.0,0.9411,0.0588999999999999
+W4306181508,Analysis on methods to effectively improve transfer learning performance,10.1016/j.tcs.2022.09.023,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9862,0.0138
+W4308519493,A distributed joint extraction framework for sedimentological entities and relations with federated learning,10.1016/j.eswa.2022.119216,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9925,0.0074999999999999
+W4312202157,Leveraging heuristic client selection for enhanced secure federated submodel learning,10.1016/j.ipm.2022.103211,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9759,0.0241
+W4312269833,Efficient Asynchronous Federated Learning Research in the Internet of Vehicles,10.1109/jiot.2022.3230412,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9692,0.0308
+W4312639476,Chronos: Accelerating Federated Learning With Resource Aware Training Volume Tuning at Network Edges,10.1109/tvt.2022.3218155,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9815,0.0184999999999999
+W4318619411,Optimizing Communication Topology for Collaborative Learning Across Datacenters,10.1007/978-981-19-9697-9_15,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9966,0.0033999999999999
+W4320489075,Robust Clustered Federated Learning with Bootstrap Median-of-Means,10.1007/978-3-031-25158-0_19,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9494,0.0505999999999999
+W4321203763,Decentralized Federated Learning: A Defense Against Gradient Inversion Attack,10.1007/978-3-031-27041-3_4,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9884,0.0116
+W4321380896,FedMPT: Federated Learning for Multiple Personalized Tasks Over Mobile Computing,10.1109/tnse.2023.3246463,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9679,0.0321
+W4321488700,GDFed: Dynamic Federated Learning for Heterogenous Device Using Graph Neural Network,10.1109/icoin56518.2023.10048926,2023-01-11,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9974,0.0026
+W4322576473,Data Quality Detection Mechanism Against Label Flipping Attacks in Federated Learning,10.1109/tifs.2023.3249568,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9766,0.0233999999999999
+W4322771378,WGM-dSAGA: Federated Learning Strategies with Byzantine Robustness Based on Weighted Geometric Median,10.3390/electronics12051190,2023-03-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9847,0.0152999999999999
+W4323781370,Federated Learning for Industrial Entity Extraction,10.1007/978-981-99-0856-1_36,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9727,0.0272999999999999
+W4328007429,Tree Learning: Towards Promoting Coordination in Scalable Multi-Client Training Acceleration,10.1109/tmc.2023.3259007,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9663,0.0336999999999999
+W4328105406,GraphCS: Graph-based client selection for heterogeneity in federated learning,10.1016/j.jpdc.2023.03.003,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9697,0.0302999999999999
+W4353100171,The Improvement of Federated Learning in communication efficiency,10.54097/hset.v34i.5446,2023-02-28,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9596,0.0403999999999999
+W4361801766,Cross-source Data Error Detection Approach Based on Federated Learning,10.21655/ijsi.1673-7288.00295,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9127,0.0873
+W4362005646,Dual-Objective Personalized Federated Service System With Partially-Labeled Data Over Wireless Networks,10.1109/tsc.2023.3263370,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9663,0.0336999999999999
+W4362015277,A Federated Named Entity Recognition Model with Explicit Relation for Power Grid,10.32604/cmc.2023.034439,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9826,0.0173999999999999
+W4362670454,Performance Analysis of Model-Contrastive Algorithm,10.54097/hset.v39i.6600,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9827,0.0172999999999999
+W4363647298,Federated Learning With Server Learning for Non-IID Data,10.1109/ciss56502.2023.10089643,2023-03-22,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9912,0.0088
+W4364378676,Exploring personalization via federated representation Learning on non-IID data,10.1016/j.neunet.2023.04.007,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9629,0.0371
+W4365511397,FedMBC: Personalized federated learning via mutually beneficial collaboration,10.1016/j.comcom.2023.04.012,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9551,0.0449
+W4366425120,Federated Learning Strategies Over Wireless Channels,10.1007/978-3-031-30258-9_47,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9718,0.0282
+W4366814673,A Semi-Federated Active Learning Framework for Unlabeled Online Network Data,10.3390/math11081972,2023-04-21,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.985,0.015
+W4372346575,Quantifying Catastrophic Forgetting in Continual Federated Learning,10.1109/icassp49357.2023.10097140,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9282,0.0717999999999999
+W4375869044,FED-3DA: A Dynamic and Personalized Federated Learning Framework,10.1109/icassp49357.2023.10096221,2023-06-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9704,0.0295999999999999
+W4376608686,DEFEAT: A decentralized federated learning against gradient attacks,10.1016/j.hcc.2023.100128,2023-09-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9854,0.0145999999999999
+W4380091325,Contrastive encoder pre-training-based clustered federated learning for heterogeneous data,10.1016/j.neunet.2023.06.010,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9288,0.0712
+W4381744296,Applying Robust Gradient Difference Compression to Federated Learning,10.1109/cscwd57460.2023.10152826,2023-05-24,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9799,0.0201
+W4381744345,A Framework Using Absolute Compression Hard-Threshold for Improving The Robustness of Federated Learning Model,10.1109/cscwd57460.2023.10152807,2023-05-24,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9785,0.0214999999999999
+W4382318242,Clustered Federated Learning for Heterogeneous Data (Student Abstract),10.1609/aaai.v37i13.27049,2023-06-26,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9843,0.0157
+W4382932028,FedDNA: Federated learning using dynamic node alignment,10.1371/journal.pone.0288157,2023-07-03,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9706,0.0293999999999999
+W4384026677,Proof of Directed Guiding Gradients: A New Proof of Learning Consensus Mechanism with Constant-time Verification,10.1109/icbc56567.2023.10174890,2023-05-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9961,0.0039
+W4384518485,k-PFed: Communication-efficient Personalized Federated Clustering,10.1109/icetci57876.2023.10176651,2023-05-26,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.93,0.0699999999999999
+W4385270278,Amalur: Data Integration Meets Machine Learning,10.1109/icde55515.2023.00301,2023-04-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.988,0.012
+W4385329468,Distributed Model Interpretation for Vertical Federated Learning with Feature Discrepancy,10.1109/iwqos57198.2023.10188708,2023-06-19,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9545,0.0454999999999999
+W4385488556,Personalized Federated Learning with Multi-branch Architecture,10.1109/ijcnn54540.2023.10191899,2023-06-18,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9626,0.0373999999999999
+W4385567954,International Workshop on Federated Learning for Distributed Data Mining,10.1145/3580305.3599198,2023-08-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.963,0.037
+W4385615086,Multimodal Federated Learning: A Survey,10.3390/s23156986,2023-08-06,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9507,0.0493
+W4385767875,HyperFed: Hyperbolic Prototypes Exploration with Consistent Aggregation for Non-IID Data in Federated Learning,10.24963/ijcai.2023/440,2023-08-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9118,0.0881999999999999
+W4385801067,Many-Task Federated Learning: A New Problem Setting and A Simple Baseline,10.1109/cvprw59228.2023.00532,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9269,0.0731
+W4385882104,A Machine Learning Based Computing Node Selection Algorithm,10.1109/bmsb58369.2023.10211175,2023-06-14,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9843,0.0157
+W4385951195,A composition–decomposition based federated learning,10.1007/s40747-023-01198-x,2023-08-17,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9547,0.0453
+W4386076621,Reliable and Interpretable Personalized Federated Learning,10.1109/cvpr52729.2023.01956,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9295,0.0705
+W4386102378,FedCSR: A new cluster sampling based on rotation mechanism in horizontal federated learning,10.1016/j.comcom.2023.08.016,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9747,0.0252999999999999
+W4386160071,Cross-Training with Prototypical Distillation for improving the generalization of Federated Learning,10.1109/icme55011.2023.00117,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9112,0.0887999999999999
+W4386211319,Federated Topology Preserving Domain Adaptation for Human Activity Recognition,10.1109/siu59756.2023.10223939,2023-07-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9896,0.0103999999999999
+W4386214762,Fed-SIc: Selecting Important Clients for Federated Learning,10.1109/siu59756.2023.10223869,2023-07-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9607,0.0393
+W4386243234,A Reinforcement Learning Approach for Minimizing Job Completion Time in Clustered Federated Learning,10.1109/infocom53939.2023.10228925,2023-05-17,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9778,0.0221999999999999
+W4386260712,FedSDG-FS: Efficient and Secure Feature Selection for Vertical Federated Learning,10.1109/infocom53939.2023.10228895,2023-05-17,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9826,0.0173999999999999
+W4386598276,MDFD: Study of Distributed Non-IID Scenarios and Frechet Distance-Based Evaluation,10.1109/icip49359.2023.10222893,2023-10-08,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.994,0.006
+W4386630603,Research on Power Marketing Data Sharing Framework Based on Semi-supervised Vertical Federated Learning,10.1109/cccai59026.2023.00026,2023-06-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9729,0.0271
+W4386938061,pFedLHNs: Personalized Federated Learning via Local Hypernetworks,10.1007/978-3-031-44213-1_43,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9337,0.0663
+W4386938171,Prototype Contrastive Learning for Personalized Federated Learning,10.1007/978-3-031-44213-1_44,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9076,0.0924
+W4387005305,FedGen: Generalizable Federated Learning for Sequential Data,10.1109/cloud60044.2023.00044,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9422,0.0577999999999999
+W4387007274,A Reinforcement Learning Approach for Minimizing Job Completion Time in Clustered Federated Learning,10.1145/3603165.3607394,2023-07-28,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9735,0.0264999999999999
+W4387123275,Hierarchical Democratized Learning Towards Computation and Communication Efficient Distributed Systems,10.1109/cyber59472.2023.10256596,2023-07-11,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.99,0.01
+W4387544170,Hwamei: A Learning-Based Synchronization Scheme for Hierarchical Federated Learning,10.1109/icdcs57875.2023.00047,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9632,0.0368
+W4387544199,Two-Stage Coded Distributed Learning: A Dynamic Partial Gradient Coding Perspective,10.1109/icdcs57875.2023.00020,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9897,0.0102999999999999
+W4387544215,TradeFL: A Trading Mechanism for Cross-Silo Federated Learning,10.1109/icdcs57875.2023.00051,2023-07-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9731,0.0269
+W4387646069,Federated Learning Meets HPC and Cloud,10.1007/978-3-031-34167-0_39,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9957,0.0042999999999999
+W4388012912,Federated Learning of Explainable Artificial Intelligence Models for Predicting Parkinson’s Disease Progression,10.1007/978-3-031-44064-9_34,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9496,0.0504
+W4388117845,Towards Model-Agnostic Federated Learning over Networks,10.23919/eusipco58844.2023.10290116,2023-09-04,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9937,0.0062999999999999
+W4388349009,A Hessian-Based Federated Learning Approach to Tackle Statistical Heterogeneity,10.1007/978-3-031-46664-9_28,2023-01-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9975,0.0024999999999999
+W4388483330,Model-Agnostic Federated Learning for Privacy-Preserving Systems,10.1109/secdev56634.2023.00024,2023-10-18,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.984,0.016
+W4388820684,Effectiveness of Model and Data Scale Contrastive Learning in Non-IID Federated Learning,10.1109/atc58710.2023.10318526,2023-10-19,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9017,0.0983
+W4388937189,A Distributed Learning Architecture for Semantic Communication in Autonomous Driving Networks for Task Offloading,10.1109/mcom.002.2200765,2023-11-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9833,0.0167
+W4389286438,Decentralized Federated Learning-Enabled Relation Aggregation for Anomaly Detection,10.3390/info14120647,2023-12-03,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9634,0.0365999999999999
+W4389988704,Poster: Verifiable Blockchain-Based Decentralized Learning,10.1109/icnp59255.2023.10355616,2023-10-10,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9508,0.0492
+W4390190671,Window-based Model Averaging Improves Generalization in Heterogeneous Federated Learning,10.1109/iccvw60793.2023.00240,2023-10-02,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9429,0.0571
+W4390376301,Efficient and Secure Multi-Server Based Hierarchical Clustering Federated Learning on Non-IID Data,10.47116/apjcri.2023.12.02,2023-12-31,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9503,0.0496999999999999
+W4390467352,FLGQM: Robust Federated Learning Based on Geometric and Qualitative Metrics,10.3390/app14010351,2023-12-30,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9919,0.0080999999999999
+W4390873218,Reducing Training Time in Cross-Silo Federated Learning using Multigraph Topology,10.1109/iccv51070.2023.01778,2023-10-01,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9594,0.0405999999999999
+W4390970550,RobustHealthFL: Robust Strategy Against Malicious Clients in Non-iid Healthcare Federated Learning*,10.1109/bibm58861.2023.10385849,2023-12-05,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9146,0.0854
+W4391129789,Adaptive client training scale orchestration for federated learning,10.1109/ictc58733.2023.10393732,2023-10-11,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.963,0.037
+W4395057297,MDFL: Model-Distance Federated Learning on Non-IID data,10.1145/3638884.3638973,2023-12-14,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9671,0.0329
+W4396853304,"Self-Organizing Hierarchical Topology in Peer-to-Peer Federated Learning: Strategies for Scalability, Robustness, and Non-lID Data",10.1109/fnwf58287.2023.10520530,2023-11-13,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9917,0.0082999999999999
+W4399169270,Personalized Wireless Ad Hoc Federated Learning for Label Preference Skew,10.1109/wf-iot58464.2023.10539563,2023-10-12,2023,Tlate,2023,2020.0,2023.0,0.0,168.0,168.0,0.9724,0.0275999999999999
+W4307232117,Non-IID Federated Learning With Sharper Risk Bound,10.1109/tnnls.2022.3213187,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9738,0.0262
+W4384787634,SAFARI: Sparsity-Enabled Federated Learning With Limited and Unreliable Communications,10.1109/tmc.2023.3296624,2024-05-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.957,0.043
+W4389060243,Dominating Set Model Aggregation for communication-efficient decentralized deep learning,10.1016/j.neunet.2023.11.057,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9989,0.0010999999999999
+W4390187325,Allosteric Feature Collaboration for Model-Heterogeneous Federated Learning,10.1109/tnnls.2023.3344084,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9247,0.0753
+W4390972018,MMVFL: A Simple Vertical Federated Learning Framework for Multi-Class Multi-Participant Scenarios,10.3390/s24020619,2024-01-18,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9192,0.0807999999999999
+W4390990564,Communication-efficient and privacy-preserving large-scale federated learning counteracting heterogeneity,10.1016/j.ins.2024.120167,2024-03-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9726,0.0273999999999999
+W4391806767,A Communication-Efficient Hierarchical Federated Learning Framework via Shaping Data Distribution at Edge,10.1109/tnet.2024.3363916,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9315,0.0685
+W4392100053,Graph-aware federated learning,10.1016/b978-0-44-319037-7.00018-1,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9956,0.0043999999999999
+W4392706612,pvFed: Personalized Vertical Federated learning for Client‐Specific Tasks,10.1002/tee.24049,2024-03-12,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9645,0.0354999999999999
+W4392787343,Greedy‐based user selection for federated graph neural networks with limited communication resources,10.1111/coin.12637,2024-02-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9976,0.0023999999999999
+W4392903598,Federated Learning via Consensus Mechanism on Heterogeneous Data: A New Perspective on Convergence,10.1109/icassp48485.2024.10446892,2024-04-14,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9735,0.0264999999999999
+W4392910824,Energy-Efficient Decentralized Learning Via Graph Sparsification,10.1109/icassp48485.2024.10445868,2024-04-14,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9953,0.0047
+W4393049075,MiniPFL: Mini federations for hierarchical personalized federated learning,10.1016/j.future.2024.03.026,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9534,0.0465999999999999
+W4393156671,FedTGP: Trainable Global Prototypes with Adaptive-Margin-Enhanced Contrastive Learning for Data and Model Heterogeneity in Federated Learning,10.1609/aaai.v38i15.29617,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9628,0.0372
+W4393159638,Calibrated One Round Federated Learning with Bayesian Inference in the Predictive Space,10.1609/aaai.v38i11.29122,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9795,0.0204999999999999
+W4393159974,MIND: Multi-Task Incremental Network Distillation,10.1609/aaai.v38i10.28987,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9709,0.0291
+W4393160079,CLIP-Guided Federated Learning on Heterogeneity and Long-Tailed Data,10.1609/aaai.v38i13.29416,2024-03-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9726,0.0273999999999999
+W4394202132,Predicting Heart Diseases in IoT-Based Electronic Health Records: A Federated Learning Approach,10.52783/jes.1465,2024-04-04,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9904,0.0096
+W4394570929,Predicting Heart Diseases in IoT-Based Electronic Health Records: A Federated Learning Approach,10.52783/jes.1759,2024-03-31,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9904,0.0096
+W4394951232,Topology-Driven Synchronization Interval Optimization for Latency-Constrained Geo-Decentralized Federated Learning,10.1109/ojcoms.2024.3391731,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9958,0.0041999999999999
+W4395066733,Rethinking Personalized Federated Learning with Clustering-Based Dynamic Graph Propagation,10.1007/978-981-97-2259-4_12,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.997,0.003
+W4396665812,Few-Shot Federated Learning: A Federated Learning Model for Small-Sample Scenarios,10.3390/app14093919,2024-05-04,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9759,0.0241
+W4396951630,A Survey of Advances in Multimodal Federated Learning with Applications,10.1007/978-3-031-53092-0_15,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.982,0.018
+W4399110787,Understanding and Improving Model Averaging in Federated Learning on Heterogeneous Data,10.1109/tmc.2024.3406554,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9337,0.0663
+W4399336288,Multi-Level Personalized Federated Learning on Heterogeneous and Long-Tailed Data,10.1109/tmc.2024.3409159,2024-01-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9327,0.0673
+W4399385668,A fault‐tolerant and scalable boosting method over vertically partitioned data,10.1049/cit2.12339,2024-06-05,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9897,0.0102999999999999
+W4399534763,Clustered federated learning based on nonconvex pairwise fusion,10.1016/j.ins.2024.120956,2024-09-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9715,0.0284999999999999
+W4400199044,Exploring Federated Learning Tendencies Using a Semantic Keyword Clustering Approach,10.3390/info15070379,2024-06-28,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9765,0.0234999999999999
+W4400770729,Topology Design and Graph Embedding for Decentralized Federated Learning,10.23919/icn.2024.0008,2024-06-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.976,0.024
+W4401023879,FBLG: A Local Graph Based Approach for Handling Dual Skewed Non-IID Data in Federated Learning,10.24963/ijcai.2024/585,2024-08-01,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9449,0.0551
+W4401857432,FedKDD: International Joint Workshop on Federated Learning for Data Mining and Graph Analytics,10.1145/3637528.3671490,2024-08-24,2024,Tlate,2024,2020.0,2024.0,0.0,168.0,168.0,0.9663,0.0336999999999999

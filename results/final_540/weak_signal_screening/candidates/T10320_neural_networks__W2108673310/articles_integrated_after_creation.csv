@@ -1,24 +1,24 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1806425909,Artificial Neural Networks in Identifying Areas with Homogeneous Survival Time,10.1007/978-3-540-24844-6_157,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,585.0,585.0
-W2086883878,Improving Cox survival analysis with a neural‐Bayesian approach,10.1002/sim.1904,2004-08-24,2004,Tlate,2004,2003.0,2004.0,0.0,585.0,585.0
-W2159997439,Survival analysis and neural networks,10.1109/ijcnn.2003.1223982,2004-06-22,2004,Tlate,2004,2003.0,2004.0,0.0,585.0,585.0
-W2153201321,An information geometric approach to survival analysis and feature selection by neural networks,10.1109/ijcnn.2004.1381195,2005-02-28,2005,Tlate,2005,2003.0,2005.0,0.0,585.0,585.0
-W2128274108,Ensemble of Dipolar Neural Networks in Application to Survival Data,10.1007/978-3-540-69731-2_9,2008-08-12,2008,Tlate,2008,2003.0,2008.0,0.0,585.0,585.0
-W4237690945,Conditional Hazard Estimating Neural Networks,10.4018/9781599048499.ch060,2011-01-18,2011,Tlate,2011,2003.0,2011.0,0.0,585.0,585.0
-W1409000119,Neural Network Analysis of Right-Censored Observations for Occurrence Time Prediction,10.1007/978-3-642-29873-8_10,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,585.0,585.0
-W1974278975,Feed forward neural networks models for survival analysis,10.1109/icssbe.2012.6396583,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,585.0,585.0
-W204096490,Interval Uncertainty in CPL Models for Computer Aided Prognosis,10.1007/978-3-642-23172-8_29,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,585.0,585.0
-W2044940238,Linear Regression Modeling of Interval-censored Survival Times Based on a Convex Piecewise-linear Criterion Function,10.1016/s0208-5216(12)70043-8,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,585.0,585.0
-W2049320546,Risk group detection and survival function estimation for interval coded survival methods,10.1016/j.neucom.2012.12.049,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,585.0,585.0
-W2126954547,Estimation and optimisation of right-censored data in survival analysis by neural network,10.1504/ijbis.2013.056720,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,585.0,585.0
-W2470778090,Designing prognostic models by reinforcing linear separation.,10.3233/978-1-61499-240-0-36,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,585.0,585.0
-W3091863669,Joint Models for Event Prediction From Time Series and Survival Data,10.1080/00401706.2020.1832582,2020-11-25,2020,Tlate,2020,2003.0,2020.0,0.0,585.0,585.0
-W3169998668,Deep Learning-Based Survival Analysis for High-Dimensional Survival Data,10.3390/math9111244,2021-05-28,2021,Tlate,2021,2003.0,2021.0,0.0,585.0,585.0
-W4313167909,PARTIALLY LINEAR ADDITIVE HAZARDS REGRESSION FOR CLUSTERED AND RIGHT CENSORED DATA,10.5109/4844359,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,585.0,585.0
-W4394368018,Transformation-Invariant Learning of Optimal Individualized Decision Rules with Time-to-Event Outcomes,10.6084/m9.figshare.19669158,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,585.0,585.0
-W2945236379,Calibration and Uncertainty in Neural Time-to-Event Modeling,10.1109/tnnls.2020.3029631,2023-04-01,2023,Tlate,2023,2003.0,2023.0,0.0,585.0,585.0
-W3209066171,Metaparametric Neural Networks for Survival Analysis,10.1109/tnnls.2021.3119510,2023-08-01,2023,Tlate,2023,2003.0,2023.0,0.0,585.0,585.0
-W4394403813,Recurrent neural network for complex survival problems,10.6084/m9.figshare.22109041,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,585.0,585.0
-W4391275573,Machine Learning for Time-to-Event Prediction and Survival Clustering: A Review from Statistics to Deep Neural Networks,10.1007/978-981-97-0065-3_13,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,585.0,585.0
-W4391951341,"Case-Base Neural Network: Survival analysis with time-varying, higher-order interactions",10.1016/j.mlwa.2024.100535,2024-02-01,2024,Tlate,2024,2003.0,2024.0,0.0,585.0,585.0
-W4399881378,Efficient Training of Probabilistic Neural Networks for Survival Analysis,10.1109/jbhi.2024.3417369,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,585.0,585.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1806425909,Artificial Neural Networks in Identifying Areas with Homogeneous Survival Time,10.1007/978-3-540-24844-6_157,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,546.0,546.0,0.9935,0.0064999999999999
+W2086883878,Improving Cox survival analysis with a neural‐Bayesian approach,10.1002/sim.1904,2004-08-24,2004,Tlate,2004,2003.0,2004.0,0.0,546.0,546.0,0.9996,0.0003999999999999
+W2159997439,Survival analysis and neural networks,10.1109/ijcnn.2003.1223982,2004-06-22,2004,Tlate,2004,2003.0,2004.0,0.0,546.0,546.0,0.9878,0.0121999999999999
+W2153201321,An information geometric approach to survival analysis and feature selection by neural networks,10.1109/ijcnn.2004.1381195,2005-02-28,2005,Tlate,2005,2003.0,2005.0,0.0,546.0,546.0,0.9645,0.0354999999999999
+W2128274108,Ensemble of Dipolar Neural Networks in Application to Survival Data,10.1007/978-3-540-69731-2_9,2008-08-12,2008,Tlate,2008,2003.0,2008.0,0.0,546.0,546.0,0.9984,0.0016
+W1409000119,Neural Network Analysis of Right-Censored Observations for Occurrence Time Prediction,10.1007/978-3-642-29873-8_10,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,546.0,546.0,0.9992,0.0008
+W1974278975,Feed forward neural networks models for survival analysis,10.1109/icssbe.2012.6396583,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,546.0,546.0,0.9729,0.0271
+W204096490,Interval Uncertainty in CPL Models for Computer Aided Prognosis,10.1007/978-3-642-23172-8_29,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,546.0,546.0,0.9826,0.0173999999999999
+W2044940238,Linear Regression Modeling of Interval-censored Survival Times Based on a Convex Piecewise-linear Criterion Function,10.1016/s0208-5216(12)70043-8,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,546.0,546.0,0.9672,0.0328
+W2049320546,Risk group detection and survival function estimation for interval coded survival methods,10.1016/j.neucom.2012.12.049,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,546.0,546.0,0.9876,0.0123999999999999
+W2126954547,Estimation and optimisation of right-censored data in survival analysis by neural network,10.1504/ijbis.2013.056720,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,546.0,546.0,0.961,0.039
+W2470778090,Designing prognostic models by reinforcing linear separation.,10.3233/978-1-61499-240-0-36,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,546.0,546.0,0.9232,0.0767999999999999
+W2898962395,Interval Kernels for Combining Biometric Measurements from Multiple Prostate Samples per Patient in Prognostic Models with Transductive Semi-Supervised Support Vector Regression,10.1109/embc.2018.8513386,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,546.0,546.0,0.9612,0.0387999999999999
+W2556618756,APTER: Aggregated Prognosis Through Exponential Re-weighting,10.1007/978-3-030-26176-4_35,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,546.0,546.0,0.9928,0.0071999999999999
+W3091863669,Joint Models for Event Prediction From Time Series and Survival Data,10.1080/00401706.2020.1832582,2020-11-25,2020,Tlate,2020,2003.0,2020.0,0.0,546.0,546.0,0.986,0.014
+W3169998668,Deep Learning-Based Survival Analysis for High-Dimensional Survival Data,10.3390/math9111244,2021-05-28,2021,Tlate,2021,2003.0,2021.0,0.0,546.0,546.0,0.9854,0.0145999999999999
+W4394368018,Transformation-Invariant Learning of Optimal Individualized Decision Rules with Time-to-Event Outcomes,10.6084/m9.figshare.19669158,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,546.0,546.0,0.9419,0.0581
+W2945236379,Calibration and Uncertainty in Neural Time-to-Event Modeling,10.1109/tnnls.2020.3029631,2023-04-01,2023,Tlate,2023,2003.0,2023.0,0.0,546.0,546.0,0.9798,0.0201999999999999
+W3209066171,Metaparametric Neural Networks for Survival Analysis,10.1109/tnnls.2021.3119510,2023-08-01,2023,Tlate,2023,2003.0,2023.0,0.0,546.0,546.0,0.9227,0.0773
+W4385814908,"Survival Prediction with Extreme Learning Machine, Supervised Principal Components and Regularized Cox Models in High-Dimensional Survival Data by Simulation",10.35378/gujs.1223015,2024-06-01,2024,Tlate,2024,2003.0,2024.0,0.0,546.0,546.0,0.9766,0.0233999999999999
+W4391275573,Machine Learning for Time-to-Event Prediction and Survival Clustering: A Review from Statistics to Deep Neural Networks,10.1007/978-981-97-0065-3_13,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,546.0,546.0,0.9596,0.0403999999999999
+W4391951341,"Case-Base Neural Network: Survival analysis with time-varying, higher-order interactions",10.1016/j.mlwa.2024.100535,2024-02-01,2024,Tlate,2024,2003.0,2024.0,0.0,546.0,546.0,0.9797,0.0202999999999999
+W4399881378,Efficient Training of Probabilistic Neural Networks for Survival Analysis,10.1109/jbhi.2024.3417369,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,546.0,546.0,0.9174,0.0826

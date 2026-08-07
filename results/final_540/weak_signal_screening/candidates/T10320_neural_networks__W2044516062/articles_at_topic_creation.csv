@@ -1,13 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2044516062,Application of decision feedback equaliser in an environment with narrowband interfering signals,10.1049/el:19800559,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,17.0,1763.0
-W2079538659,Adaptive Kalman filter equaliser,10.1049/el:19800381,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,17.0,1763.0
-W2097987904,Self-Recovering Equalization and Carrier Tracking in Two-Dimensional Data Communication Systems,10.1109/tcom.1980.1094608,1980-11-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,17.0,1763.0
-W2166655808,A General Class of PAM Equalizers,10.1109/tcom.1980.1094737,1980-06-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,17.0,1763.0
-W1984039969,Adaptive equalisation of discrete channels via fast convolution techniques,10.1049/ip-e:19810047,1981-11-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W1998741985,Least-Squares Algorithms for Adaptive Equalizers,10.1002/j.1538-7305.1981.tb00302.x,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W2002287392,Adaptive mean-square-error transversal equaliser,10.1049/ip-f-1:19810048,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W2018595806,Fast converging stochastic gradient algorithm,10.1049/ip-f-1:19810045,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W2131370339,Adaptive Equalization Via Fast Quantized-State Methods,10.1109/tcom.1981.1094889,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W2169104688,On the Rapid Initial Convergence of Least-Squares Equalizer Adjustment Algorithms,10.1002/j.1538-7305.1981.tb00229.x,1981-12-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W4238016092,Fast converging stochastic gradient algorithm,10.1049/ip-f-1.1981.0045,1981-01-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
-W4255932373,Adaptive equalisation of discrete channels via fast convolution techniques,10.1049/ip-e.1981.0047,1981-01-01,1981,Tfirst,1981,1981.0,1981.0,0.0,17.0,1763.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2044516062,Application of decision feedback equaliser in an environment with narrowband interfering signals,10.1049/el:19800559,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,15.0,2240.0,0.9931,0.0069
+W2079538659,Adaptive Kalman filter equaliser,10.1049/el:19800381,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,15.0,3410.0,0.979,0.021
+W2097987904,Self-Recovering Equalization and Carrier Tracking in Two-Dimensional Data Communication Systems,10.1109/tcom.1980.1094608,1980-11-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,15.0,2240.0,0.9909,0.0090999999999999
+W2166655808,A General Class of PAM Equalizers,10.1109/tcom.1980.1094737,1980-06-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,15.0,2240.0,0.9893,0.0107
+W1984039969,Adaptive equalisation of discrete channels via fast convolution techniques,10.1049/ip-e:19810047,1981-11-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9776,0.0223999999999999
+W1998741985,Least-Squares Algorithms for Adaptive Equalizers,10.1002/j.1538-7305.1981.tb00302.x,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9932,0.0068
+W2002287392,Adaptive mean-square-error transversal equaliser,10.1049/ip-f-1:19810048,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9947,0.0052999999999999
+W2018595806,Fast converging stochastic gradient algorithm,10.1049/ip-f-1:19810045,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9991,0.0009
+W2131370339,Adaptive Equalization Via Fast Quantized-State Methods,10.1109/tcom.1981.1094889,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9925,0.0074999999999999
+W2169104688,On the Rapid Initial Convergence of Least-Squares Equalizer Adjustment Algorithms,10.1002/j.1538-7305.1981.tb00229.x,1981-12-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9967,0.0032999999999999
+W4238016092,Fast converging stochastic gradient algorithm,10.1049/ip-f-1.1981.0045,1981-01-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.954,0.046
+W4255932373,Adaptive equalisation of discrete channels via fast convolution techniques,10.1049/ip-e.1981.0047,1981-01-01,1981,Tfirst,1981,1981.0,1981.0,0.0,15.0,2240.0,0.9619,0.0381

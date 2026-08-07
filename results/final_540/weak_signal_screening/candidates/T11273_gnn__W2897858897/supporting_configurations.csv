@@ -1,0 +1,3 @@
+candidate_id,topic_slug,topic_label,work_id,title,doi,date,year,TA,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,n_models,toa_votes,toafirst_votes,toalate_votes,agreement_ratio
+T11273_gnn__W2897858897,T11273_gnn,Graph Neural Networks / GNN,W2897858897,Efficient Scheduling in Training Deep Convolutional Networks at Large Scale,10.1109/access.2018.2875407,2018-01-01,2018,2018,d5_align0p5_mcs10,5,0.5,10,9,9,9,0,1.0
+T11273_gnn__W2897858897,T11273_gnn,Graph Neural Networks / GNN,W2897858897,Efficient Scheduling in Training Deep Convolutional Networks at Large Scale,10.1109/access.2018.2875407,2018-01-01,2018,2018,d5_align0p7_mcs10,5,0.7,10,9,9,9,0,1.0

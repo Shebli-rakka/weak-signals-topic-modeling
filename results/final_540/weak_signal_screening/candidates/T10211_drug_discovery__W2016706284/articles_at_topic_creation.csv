@@ -1,12 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2047132220,High-Density Miniaturized Thermal Shift Assays as a General Strategy for Drug Discovery,10.1177/108705710100600609,2001-12-01,2001,TOAfirst,2001,2013.0,2013.0,12.0,729.0,1287.0
-W2016706284,"Racquets, Hoppers, and Felt Boards--Low-Tech Devices for Processing Seeds",10.1353/npj.2004.0013,2004-01-01,2004,TOAfirst,2004,2013.0,2013.0,9.0,729.0,729.0
-W2079029484,Evaluation of fluorescence-based thermal shift assays for hit identification in drug discovery,10.1016/j.ab.2004.04.031,2004-09-01,2004,TOAfirst,2004,2013.0,2013.0,9.0,729.0,1287.0
-W1988161337,Identification of Ligand Binding by Protein Stabilization: Comparison of ATLAS with Biophysical and Enzymatic Methods,10.1089/adt.2007.100,2008-02-01,2008,TOAfirst,2008,2013.0,2013.0,5.0,729.0,1287.0
-W2005541552,"INTERMITTENT DHT ADMINISTRATION ENHANCES EFFECT OF DOCETAXEL IN A XENOGRAFT MODEL BY MODULATION OF ERβ, AR AND NEK2",10.1016/s1569-9056(08)60824-6,2008-03-01,2008,TOAfirst,2008,2013.0,2013.0,5.0,729.0,729.0
-W2340903097,Chapter 8. Protein Thermal Denaturation Measurements via a Fluorescent Dye,10.1039/9781849732666-00247,2011-04-08,2011,TOAfirst,2011,2013.0,2013.0,2.0,729.0,1287.0
-W2067400543,Thermodynamic analysis of protein-ligand binding interactions in complex biological mixtures using the stability of proteins from rates of oxidation,10.1038/nprot.2012.146,2012-12-20,2012,TOAfirst,2012,2013.0,2013.0,1.0,729.0,
-W1993251792,Monitoring Drug Target Engagement in Cells and Tissues Using the Cellular Thermal Shift Assay,10.1126/science.1233606,2013-07-05,2013,Tfirst,2013,2013.0,2013.0,0.0,729.0,729.0
-W2163459234,Interrogating Fragments Using a Protein Thermal Shift Assay,10.1071/ch13279,2013-01-01,2013,Tfirst,2013,2013.0,2013.0,0.0,729.0,1287.0
-W4210579052,Faculty Opinions recommendation of Monitoring drug target engagement in cells and tissues using the cellular thermal shift assay.,10.3410/f.718025942.793479702,2013-07-05,2013,Tfirst,2013,2013.0,2013.0,0.0,729.0,729.0
-W4237979927,Tracking Drugs,10.1056/nejmcibr1308868,2013-09-19,2013,Tfirst,2013,2013.0,2013.0,0.0,729.0,729.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2016706284,"Racquets, Hoppers, and Felt Boards--Low-Tech Devices for Processing Seeds",10.1353/npj.2004.0013,2004-01-01,2004,TOAfirst,2004,2013.0,2013.0,9.0,1476.0,1476.0,0.9943,0.0057
+W2005541552,"INTERMITTENT DHT ADMINISTRATION ENHANCES EFFECT OF DOCETAXEL IN A XENOGRAFT MODEL BY MODULATION OF ERβ, AR AND NEK2",10.1016/s1569-9056(08)60824-6,2008-03-01,2008,TOAfirst,2008,2013.0,2013.0,5.0,1476.0,1476.0,0.9494,0.0505999999999999
+W2067400543,Thermodynamic analysis of protein-ligand binding interactions in complex biological mixtures using the stability of proteins from rates of oxidation,10.1038/nprot.2012.146,2012-12-20,2012,TOAfirst,2012,2013.0,2013.0,1.0,1476.0,1476.0,0.9993,0.0007
+W1993251792,Monitoring Drug Target Engagement in Cells and Tissues Using the Cellular Thermal Shift Assay,10.1126/science.1233606,2013-07-05,2013,Tfirst,2013,2013.0,2013.0,0.0,1476.0,1476.0,0.9999,9.9999999999989e-05
+W4210579052,Faculty Opinions recommendation of Monitoring drug target engagement in cells and tissues using the cellular thermal shift assay.,10.3410/f.718025942.793479702,2013-07-05,2013,Tfirst,2013,2013.0,2013.0,0.0,1476.0,1476.0,0.9908,0.0091999999999999
+W4237979927,Tracking Drugs,10.1056/nejmcibr1308868,2013-09-19,2013,Tfirst,2013,2013.0,2013.0,0.0,1476.0,1476.0,0.999,0.001

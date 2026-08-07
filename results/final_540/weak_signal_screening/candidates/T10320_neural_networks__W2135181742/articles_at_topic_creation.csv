@@ -1,7 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2000821228,A combination of statistical and syntactical pattern recognition applied to classification of unconstrained handwritten numerals,10.1016/0031-3203(80)90043-6,1980-01-01,1980,TOAfirst,1980,1985.0,1985.0,5.0,85.0,3718.0
-W2135181742,Identification and decomposition of fast handwriting system,10.1109/tcs.1983.1085302,1983-11-01,1983,TOAfirst,1983,1985.0,1985.0,2.0,85.0,
-W1995564620,Decision tree design using a probabilistic model (Corresp.),10.1109/tit.1984.1056834,1984-01-01,1984,TOAfirst,1984,1985.0,1985.0,1.0,85.0,3718.0
-W2007503470,Handwritten numeral recognition by tree classification methods,10.1016/0262-8856(84)90050-7,1984-08-01,1984,TOAfirst,1984,1985.0,1985.0,1.0,85.0,3718.0
-W2033693159,Digital recording and processing of handwriting movements,10.1016/0167-9457(84)90011-3,1984-03-01,1984,TOAfirst,1984,1985.0,1985.0,1.0,85.0,
-W1987800003,Optical character recognition based on analog preprocessing and automatic feature extraction,10.1016/s0734-189x(85)80068-2,1985-11-01,1985,Tfirst,1985,1985.0,1985.0,0.0,85.0,3719.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2000821228,A combination of statistical and syntactical pattern recognition applied to classification of unconstrained handwritten numerals,10.1016/0031-3203(80)90043-6,1980-01-01,1980,TOAfirst,1980,1988.0,1988.0,8.0,54.0,555.0,0.9923,0.0077
+W2135181742,Identification and decomposition of fast handwriting system,10.1109/tcs.1983.1085302,1983-11-01,1983,TOAfirst,1983,1988.0,1988.0,5.0,54.0,555.0,0.9958,0.0041999999999999
+W1995564620,Decision tree design using a probabilistic model (Corresp.),10.1109/tit.1984.1056834,1984-01-01,1984,TOAfirst,1984,1988.0,1988.0,4.0,54.0,555.0,0.9602,0.0397999999999999
+W2007503470,Handwritten numeral recognition by tree classification methods,10.1016/0262-8856(84)90050-7,1984-08-01,1984,TOAfirst,1984,1988.0,1988.0,4.0,54.0,555.0,0.989,0.011
+W2033693159,Digital recording and processing of handwriting movements,10.1016/0167-9457(84)90011-3,1984-03-01,1984,TOAfirst,1984,1988.0,1988.0,4.0,54.0,,0.9741,0.0259
+W1987800003,Optical character recognition based on analog preprocessing and automatic feature extraction,10.1016/s0734-189x(85)80068-2,1985-11-01,1985,TOAfirst,1985,1988.0,1988.0,3.0,54.0,555.0,0.9898,0.0101999999999999
+W1827860940,Distortion invariant character recognition by a multi-layer perceptron and back-propagation learning,10.1109/icnn.1988.23899,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W1968914733,A Neural Network Architecture For Evidence Combination,10.1117/12.946661,1988-08-09,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W2003252555,A heuristic noise reduction algorithm applied to handwritten numeric characters,10.1016/0167-8655(88)90038-4,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9037,0.0963
+W2022528707,Character recognition of cursive scripts,10.1145/55674.55736,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9649,0.0351
+W2054211364,Handprinted Chinese character recognition via neural networks,10.1016/0167-8655(88)90040-2,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9791,0.0209
+W2061325608,Image Rotation Correction With CORDIC Array Processor,10.1117/12.968990,1988-10-25,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,,0.9301,0.0698999999999999
+W2130811076,Back and counter propagation aberrations,10.1109/icnn.1988.23881,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9935,0.0064999999999999
+W2143278815,Neural network models and their application to handwritten digit recognition,10.1109/icnn.1988.23913,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9999,9.9999999999989e-05
+W2149272334,Experiments on neural net recognition of spoken and written text,10.1109/29.1643,1988-07-01,1988,Tfirst,1988,1988.0,1988.0,0.0,54.0,555.0,0.9995,0.0004999999999999

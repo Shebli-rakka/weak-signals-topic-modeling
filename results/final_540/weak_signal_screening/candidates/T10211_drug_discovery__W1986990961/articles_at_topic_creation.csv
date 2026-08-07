@@ -1,14 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W4235911921,Introduction,10.1007/978-1-349-05555-5_1,1981-01-01,1981,TOAfirst,1981,1990.0,1990.0,9.0,80.0,
-W1986990961,Receptor classification by selective agonists: coping with circularity and circumstantial evidence,10.1016/0165-6147(83)90410-8,1983-01-01,1983,TOAfirst,1983,1990.0,1990.0,7.0,80.0,5.0
-W2472695189,N.m.r. studies of drug-receptor interactions as an aid to drug design,10.1007/978-1-349-86029-6_13,1984-01-01,1984,TOAfirst,1984,1990.0,1990.0,6.0,80.0,
-W2041935619,Imprecision in presentation of binding studies,10.1016/0165-6147(85)90092-6,1985-01-01,1985,TOAfirst,1985,1990.0,1990.0,5.0,80.0,
-W1964217000,Antagonism of receptor-activated biological effects mediated by second messenger pathways,10.1016/0024-3205(86)90310-3,1986-01-01,1986,TOAfirst,1986,1990.0,1990.0,4.0,80.0,
-W2116802274,"The inverse relationship between drug affinity and effectiveness: Prediction under rate theory, paradox under occupancy theory",10.1016/0306-9877(87)90025-9,1987-07-01,1987,TOAfirst,1987,1990.0,1990.0,3.0,80.0,
-W41934413,Allosteric Sites and Conformational Transitions of the Acetylcholine Receptor: Models for Short-term Regulation of Receptor Response,10.1007/978-1-349-08949-9_14,1987-01-01,1987,TOAfirst,1987,1990.0,1990.0,3.0,80.0,
-W2158066978,Estimation of the affinities of allosteric ligands using radioligand binding and pharmacological null methods.,10.1016/s0026-895x(25)13145-3,1988-02-01,1988,TOAfirst,1988,1990.0,1990.0,2.0,80.0,854.0
-W2064798568,Null method or operational model?,10.1016/0165-6147(89)90098-9,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,80.0,854.0
-W2091082049,Do pharmacological methods for the quantification of agonists work when the ternary complex mechanism operates?,10.1016/s0022-5193(89)80094-3,1989-10-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,80.0,
-W2009087137,"Estimation of agonist affinity and efficacy by direct, operational model-fitting",10.1016/0160-5402(90)90066-t,1990-05-01,1990,Tfirst,1990,1990.0,1990.0,0.0,80.0,
-W2033935500,Agonist potency and apparent affinity: interpretation using classical and steady-state ternary-complex models,10.1016/0165-6147(90)90036-8,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,80.0,854.0
-W2041119236,"Pharmacological receptors: The need for a compendium of classification, nomenclature and structure",10.1016/0165-6147(90)90035-7,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,80.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1986990961,Receptor classification by selective agonists: coping with circularity and circumstantial evidence,10.1016/0165-6147(83)90410-8,1983-01-01,1983,TOAfirst,1983,1991.0,1991.0,8.0,91.0,91.0,0.9466,0.0534
+W2041935619,Imprecision in presentation of binding studies,10.1016/0165-6147(85)90092-6,1985-01-01,1985,TOAfirst,1985,1991.0,1991.0,6.0,91.0,,0.9713,0.0286999999999999
+W1964217000,Antagonism of receptor-activated biological effects mediated by second messenger pathways,10.1016/0024-3205(86)90310-3,1986-01-01,1986,TOAfirst,1986,1991.0,1991.0,5.0,91.0,91.0,0.9863,0.0137
+W41934413,Allosteric Sites and Conformational Transitions of the Acetylcholine Receptor: Models for Short-term Regulation of Receptor Response,10.1007/978-1-349-08949-9_14,1987-01-01,1987,TOAfirst,1987,1991.0,1991.0,4.0,91.0,,0.9848,0.0151999999999999
+W2153779310,An Exact Correction to the “Cheng-Prusoff” Correction,10.3109/10799898809049010,1988-01-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,91.0,,0.998,0.002
+W2158066978,Estimation of the affinities of allosteric ligands using radioligand binding and pharmacological null methods.,10.1016/s0026-895x(25)13145-3,1988-02-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,91.0,,0.9898,0.0101999999999999
+W1558643823,Three States for the Formyl Peptide Receptor on Intact Cells,10.1016/s0021-9258(18)81815-4,1989-05-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,91.0,,0.9721,0.0279
+W2064798568,Null method or operational model?,10.1016/0165-6147(89)90098-9,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,91.0,91.0,0.9995,0.0004999999999999
+W2091082049,Do pharmacological methods for the quantification of agonists work when the ternary complex mechanism operates?,10.1016/s0022-5193(89)80094-3,1989-10-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,91.0,,0.9957,0.0042999999999999
+W2009087137,"Estimation of agonist affinity and efficacy by direct, operational model-fitting",10.1016/0160-5402(90)90066-t,1990-05-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,91.0,,0.9942,0.0058
+W2033935500,Agonist potency and apparent affinity: interpretation using classical and steady-state ternary-complex models,10.1016/0165-6147(90)90036-8,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,91.0,91.0,0.9931,0.0069
+W1518314315,Tuning the responsiveness of a sensory receptor via covalent modification,10.1016/s0021-9258(18)52321-8,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,91.0,,0.9879,0.0121

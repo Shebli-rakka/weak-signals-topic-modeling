@@ -3,16 +3,16 @@
     0.5,
     0.7
   ],
-  "candidate_count": 1048,
+  "candidate_count": 1123,
   "candidate_count_by_topic": {
-    "T10211_drug_discovery": 431,
-    "T10320_neural_networks": 430,
-    "T11273_gnn": 187
+    "T10211_drug_discovery": 425,
+    "T10320_neural_networks": 479,
+    "T11273_gnn": 219
   },
   "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "canonical_source_sha256": "cd14d46c46aa02c755400e27d91eea9cc67df00af05e4acf648a51928c478789",
+  "canonical_source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
   "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
-  "code_source_commit": "b3b9d9f97ad1c93dd624827ec1c782a4361fcc2e",
+  "code_source_commit": "a3b29c7456d900ff3081524a696b0afdbb19cfc0",
   "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "csv_schemas": {
     "candidate_context": {
@@ -28,7 +28,9 @@
         "TI",
         "integration_delay_years",
         "global_topic_id_at_TI",
-        "final_global_topic_id"
+        "final_global_topic_id",
+        "topic_score",
+        "topic_distance"
       ],
       "evolution_by_appearance_year": [
         "TA",
@@ -120,7 +122,7 @@
       "agreement_ratio"
     ]
   },
-  "generator": "scripts/screening/generate_weak_signal_candidate_listing.py",
+  "generator": "scripts/screening/resynchronize_checked_in_screening.py",
   "hdbscan_min_cluster_sizes": [
     5,
     10
@@ -136,7 +138,7 @@
     "qwen3_embedding_0_6b",
     "snowflake_arctic_embed_l_v2"
   ],
-  "model_vote_row_count": 48753,
+  "model_vote_row_count": 50904,
   "models_per_setting": 9,
   "per_candidate_context_generated": true,
   "provenance_schema_version": 2,
@@ -148,6 +150,7 @@
     "hdbscan_min_cluster_size",
     "hdbscan_min_samples"
   ],
+  "scientific_payload_origin": "Audited PR4 screening tables; IDs, paths, empty-table schemas, and provenance resynchronized against the canonical source. Fresh pipeline runs use all 540 trajectories instead.",
   "selection": {
     "accepted_taxonomy_cases": [
       "TOAfirst",
@@ -157,7 +160,7 @@
     "minimum_toa_votes": 8,
     "required_models_per_setting": 9
   },
-  "supporting_configuration_count": 5417,
+  "supporting_configuration_count": 5656,
   "topics": [
     "T10211_drug_discovery",
     "T10320_neural_networks",

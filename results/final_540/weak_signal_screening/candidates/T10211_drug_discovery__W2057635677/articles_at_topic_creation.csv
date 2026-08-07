@@ -1,6 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2057635677,canSAR: an integrated cancer public translational research and drug discovery resource,10.1093/nar/gkr881,2011-10-19,2011,TOAfirst,2011,2017.0,2017.0,6.0,2174.0,1776.0
-W2053999127,World's largest cancer database launched,10.1016/s0262-4079(13)62659-7,2013-11-01,2013,TOAfirst,2013,2017.0,2017.0,4.0,2174.0,1776.0
-W4210799517,canSAR: updated cancer research and drug discovery knowledgebase,10.1093/nar/gkt1182,2013-12-03,2013,TOAfirst,2013,2017.0,2017.0,4.0,2174.0,1776.0
-W2061623393,canSAR: an updated cancer research and drug discovery knowledgebase,10.1093/nar/gkv1030,2015-12-15,2015,TOAfirst,2015,2017.0,2017.0,2.0,2174.0,1776.0
-W2746039456,CTD2 Dashboard: a searchable web interface to connect validated results from the Cancer Target Discovery and Development Network,10.1093/database/bax054,2017-01-01,2017,Tfirst,2017,2017.0,2017.0,0.0,2174.0,1776.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2044561455,Abstract CN01-02: canSAR: An integrated cancer drug discovery informatics platform allowing systematic target evaluation.,10.1158/1535-7163.targ-11-cn01-02,2011-11-01,2011,TOAfirst,2011,2018.0,2018.0,7.0,1714.0,1714.0,0.9661,0.0339
+W2057635677,canSAR: an integrated cancer public translational research and drug discovery resource,10.1093/nar/gkr881,2011-10-19,2011,TOAfirst,2011,2018.0,2018.0,7.0,1714.0,1714.0,0.9991,0.0009
+W4210799517,canSAR: updated cancer research and drug discovery knowledgebase,10.1093/nar/gkt1182,2013-12-03,2013,TOAfirst,2013,2018.0,2018.0,5.0,1714.0,1714.0,0.9987,0.0012999999999999
+W2061623393,canSAR: an updated cancer research and drug discovery knowledgebase,10.1093/nar/gkv1030,2015-12-15,2015,TOAfirst,2015,2018.0,2018.0,3.0,1714.0,1714.0,0.9986,0.0013999999999999
+W2885454863,"Abstract B096: canSAR, a cancer research and drug discovery knowledgebase",10.1158/1535-7163.targ-17-b096,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,1714.0,1714.0,0.9936,0.0063999999999999
+W2903181389,canSAR: update to the cancer translational research and drug discovery knowledgebase,10.1093/nar/gky1129,2018-11-28,2018,Tfirst,2018,2018.0,2018.0,0.0,1714.0,1714.0,0.9963,0.0037

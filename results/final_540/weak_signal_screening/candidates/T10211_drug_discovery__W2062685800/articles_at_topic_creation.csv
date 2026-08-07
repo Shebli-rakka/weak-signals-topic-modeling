@@ -1,6 +1,5 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2062685800,History of pharmacokinetics,10.1016/0163-7258(81)90097-8,1981-01-01,1981,TOAfirst,1981,1996.0,1996.0,15.0,310.0,1926.0
-W1961241993,Nuclear localization of vertebrate cyclin a correlates with its ability to form complexes with cdk catalytic subunits,10.1242/jcs.106.2.535,1993-10-01,1993,TOAfirst,1993,1996.0,1996.0,3.0,310.0,369.0
-W2063530798,Substrate-Specificity of Cdc2 Kinase from Human HeLa-Cells as Determined with Synthetic Peptides and Molecular Modeling,10.1006/abbi.1994.1519,1994-12-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,310.0,369.0
-W2003014984,Demonstration and definition of the noncovalent binding selectivity of agents related to CC-1065 by an affinity cleavage agent: noncovalent binding coincidental with alkylation,10.1016/0968-0896(96)00073-9,1996-06-01,1996,Tfirst,1996,1996.0,1996.0,0.0,310.0,1926.0
-W2050158839,"The unusual protonation constants of cyclam. A potentiometric, crystallographic and molecular mechanics study",10.1039/p29960001925,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,310.0,156.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2062685800,History of pharmacokinetics,10.1016/0163-7258(81)90097-8,1981-01-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,560.0,,0.9972,0.0028
+W2063530798,Substrate-Specificity of Cdc2 Kinase from Human HeLa-Cells as Determined with Synthetic Peptides and Molecular Modeling,10.1006/abbi.1994.1519,1994-12-01,1994,TOAfirst,1994,2001.0,2001.0,7.0,560.0,606.0,0.9922,0.0078
+W2047222471,Combinatorial target-guided ligand assembly: Identification of potent subtype-selective c-Src inhibitors,10.1073/pnas.97.6.2419,2000-03-14,2000,TOAfirst,2000,2001.0,2001.0,1.0,560.0,,0.9963,0.0037
+W2950780081,ChemInform Abstract: 3D QSAR Analyses of Novel Tyrosine Kinase Inhibitors Based on Pharmacophore Alignment.,10.1002/chin.200145259,2001-11-06,2001,Tfirst,2001,2001.0,2001.0,0.0,560.0,,0.9975,0.0024999999999999

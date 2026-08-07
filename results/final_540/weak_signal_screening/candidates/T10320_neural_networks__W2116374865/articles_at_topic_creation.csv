@@ -1,9 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1521017064,Time Series Prediction by Using Negatively Correlated Neural Networks,10.1007/3-540-48873-1_43,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1459.0,1459.0
-W2061119986,Ensemble learning via negative correlation,10.1016/s0893-6080(99)00073-8,1999-12-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1459.0,1459.0
-W2116374865,Simultaneous training of negatively correlated neural networks in an ensemble,10.1109/3477.809027,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1459.0,1459.0
-W1910104793,Neural network ensembles and their application to traffic flow prediction in telecommunications networks,10.1109/ijcnn.2001.939108,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,1459.0,1459.0
-W2164043174,A cooperative ensemble learning system,10.1109/ijcnn.1998.687202,2002-11-27,2002,TOAfirst,2002,2003.0,2003.0,1.0,1459.0,1459.0
-W2106390255,A constructive algorithm for training cooperative neural network ensembles,10.1109/tnn.2003.813832,2003-07-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1459.0,1459.0
-W2144199528,An experimental comparison of ensemble learning methods on decision boundaries,10.1109/ijcnn.2002.1005473,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,1459.0,1459.0
-W30037725,Designing Neural Network Ensembles by Minimizing Mutual Information,10.4018/978-1-59140-037-0.ch001,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1459.0,1459.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1521017064,Time Series Prediction by Using Negatively Correlated Neural Networks,10.1007/3-540-48873-1_43,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1316.0,1316.0,0.9995,0.0004999999999999
+W2061119986,Ensemble learning via negative correlation,10.1016/s0893-6080(99)00073-8,1999-12-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1316.0,1316.0,0.9997,0.0002999999999999
+W2116374865,Simultaneous training of negatively correlated neural networks in an ensemble,10.1109/3477.809027,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1316.0,1316.0,0.9999,9.9999999999989e-05
+W1540210097,Adaptive neural network ensemble that learns from imperfect supervisor,10.1109/iconip.2002.1201957,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,1316.0,,0.9998,0.0001999999999999
+W1910104793,Neural network ensembles and their application to traffic flow prediction in telecommunications networks,10.1109/ijcnn.2001.939108,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,1316.0,1316.0,0.9996,0.0003999999999999
+W2019759102,EXTRACTING THE PRINCIPAL BEHAVIOR OF A PROBABILISTIC SUPERVISOR THROUGH NEURAL NETWORKS ENSEMBLE,10.1142/s0129065702001126,2002-06-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,1316.0,,0.9998,0.0001999999999999
+W2164043174,A cooperative ensemble learning system,10.1109/ijcnn.1998.687202,2002-11-27,2002,TOAfirst,2002,2003.0,2003.0,1.0,1316.0,1316.0,0.9999,9.9999999999989e-05
+W2106390255,A constructive algorithm for training cooperative neural network ensembles,10.1109/tnn.2003.813832,2003-07-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1316.0,1316.0,0.9998,0.0001999999999999
+W2144199528,An experimental comparison of ensemble learning methods on decision boundaries,10.1109/ijcnn.2002.1005473,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,1316.0,,0.9992,0.0008
+W30037725,Designing Neural Network Ensembles by Minimizing Mutual Information,10.4018/978-1-59140-037-0.ch001,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,1316.0,1316.0,0.9998,0.0001999999999999

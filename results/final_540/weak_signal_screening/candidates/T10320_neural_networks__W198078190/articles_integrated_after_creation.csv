@@ -1,20 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2068327287,A new hybrid Self Organizing Migrating Genetic Algorithm for function optimization,10.1109/cec.2007.4424825,2007-09-01,2007,Tlate,2007,2006.0,2007.0,0.0,1408.0,2199.0
-W2112786162,Synchronized Oriented Mutations Algorithm for Training Neural Controllers,10.1007/978-3-642-03040-6_30,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,1408.0,2199.0
-W2172225500,Differential Migration: Sensitivity analysis and comparison study,10.1109/cec.2009.4983150,2009-05-01,2009,Tlate,2009,2006.0,2009.0,0.0,1408.0,2199.0
-W1535335971,Log-logistic SOMA with quadratic approximation crossover,10.1109/ccaa.2015.7148380,2015-05-01,2015,Tlate,2015,2014.0,2015.0,0.0,2199.0,2199.0
-W2068434253,A Time Performance Evaluation of the Soma Asynchronous Parallel Distribution in Java and C#,10.1016/j.proeng.2015.01.542,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,2199.0,2199.0
-W2469641956,SOMA and Strange Dynamics,10.1007/978-3-319-28161-2_3,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,2199.0,2199.0
-W4231111334,SOMA—Self-organizing Migrating Algorithm,10.1007/978-3-319-28161-2_1,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,2199.0,2199.0
-W2559403659,Modified Nelder-Mead self organizing migrating algorithm for function optimization and its application,10.1016/j.asoc.2016.11.043,2017-02-01,2017,Tlate,2017,2014.0,2017.0,0.0,2199.0,2199.0
-W2943470844,On the Self-organizing Migrating Algorithm Comparison by Means of Centrality Measures,10.1007/978-3-030-14907-9_33,2019-04-13,2019,Tlate,2019,2014.0,2019.0,0.0,2199.0,2199.0
-W2953906998,On the Leader Selection in the Self-Organizing Migrating Algorithm,10.13164/mendel.2019.1.171,2019-06-24,2019,Tlate,2019,2014.0,2019.0,0.0,2199.0,2199.0
-W2967670591,Introducing Self-Adaptive Parameters to Self-organizing Migrating Algorithm,10.1109/cec.2019.8790283,2019-06-01,2019,Tlate,2019,2014.0,2019.0,0.0,2199.0,2199.0
-W2968642391,The Ensemble of Strategies and Perturbation Parameter in Self-organizing Migrating Algorithm Solving CEC 2019 100-Digit Challenge,10.1109/cec.2019.8790012,2019-06-01,2019,Tlate,2019,2014.0,2019.0,0.0,2199.0,2199.0
-W2981825558,Self-adapting self-organizing migrating algorithm,10.1016/j.swevo.2019.100593,2019-12-01,2019,Tlate,2019,2014.0,2019.0,0.0,2199.0,2199.0
-W2998109503,Self-organizing Migrating Algorithm with Non-binary Perturbation,10.1007/978-3-030-37838-7_5,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,2199.0,2199.0
-W3046509190,Ensemble of strategies and perturbation parameter based SOMA for optimal stabilization of chaotic oscillations,10.1145/3377929.3398145,2020-07-08,2020,Tlate,2020,2014.0,2020.0,0.0,2199.0,2199.0
-W3046854310,Self-organizing migrating algorithm with clustering-aided migration,10.1145/3377929.3398129,2020-07-08,2020,Tlate,2020,2014.0,2020.0,0.0,2199.0,2199.0
-W3178949385,SOMA-CLP for competition on bound constrained single objective numerical optimization benchmark,10.1145/3449726.3463286,2021-07-07,2021,Tlate,2021,2014.0,2021.0,0.0,2199.0,2199.0
-W4226062099,"Self-organizing migrating algorithm: review, improvements and comparison",10.1007/s10462-022-10167-8,2022-04-04,2022,Tlate,2022,2014.0,2022.0,0.0,2199.0,2199.0
-W4385188700,Exploring Adaptive Components of SOMA,10.1145/3583133.3596421,2023-07-15,2023,Tlate,2023,2014.0,2023.0,0.0,2199.0,2199.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2943470844,On the Self-organizing Migrating Algorithm Comparison by Means of Centrality Measures,10.1007/978-3-030-14907-9_33,2019-04-13,2019,Tlate,2019,2017.0,2019.0,0.0,1274.0,1274.0,0.9846,0.0153999999999999
+W2953906998,On the Leader Selection in the Self-Organizing Migrating Algorithm,10.13164/mendel.2019.1.171,2019-06-24,2019,Tlate,2019,2017.0,2019.0,0.0,1274.0,1274.0,0.9953,0.0047
+W2967670591,Introducing Self-Adaptive Parameters to Self-organizing Migrating Algorithm,10.1109/cec.2019.8790283,2019-06-01,2019,Tlate,2019,2017.0,2019.0,0.0,1274.0,1274.0,0.998,0.002
+W2968642391,The Ensemble of Strategies and Perturbation Parameter in Self-organizing Migrating Algorithm Solving CEC 2019 100-Digit Challenge,10.1109/cec.2019.8790012,2019-06-01,2019,Tlate,2019,2017.0,2019.0,0.0,1274.0,1274.0,0.981,0.019
+W2981825558,Self-adapting self-organizing migrating algorithm,10.1016/j.swevo.2019.100593,2019-12-01,2019,Tlate,2019,2017.0,2019.0,0.0,1274.0,1274.0,0.975,0.025
+W2998109503,Self-organizing Migrating Algorithm with Non-binary Perturbation,10.1007/978-3-030-37838-7_5,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,1274.0,1274.0,0.9476,0.0524
+W3046854310,Self-organizing migrating algorithm with clustering-aided migration,10.1145/3377929.3398129,2020-07-08,2020,Tlate,2020,2017.0,2020.0,0.0,1274.0,1274.0,0.9979,0.0020999999999999
+W3178949385,SOMA-CLP for competition on bound constrained single objective numerical optimization benchmark,10.1145/3449726.3463286,2021-07-07,2021,Tlate,2021,2017.0,2021.0,0.0,1274.0,1274.0,0.9898,0.0101999999999999
+W4226062099,"Self-organizing migrating algorithm: review, improvements and comparison",10.1007/s10462-022-10167-8,2022-04-04,2022,Tlate,2022,2017.0,2022.0,0.0,1274.0,1274.0,0.9795,0.0204999999999999
+W4385188700,Exploring Adaptive Components of SOMA,10.1145/3583133.3596421,2023-07-15,2023,Tlate,2023,2017.0,2023.0,0.0,1274.0,1274.0,0.9951,0.0049

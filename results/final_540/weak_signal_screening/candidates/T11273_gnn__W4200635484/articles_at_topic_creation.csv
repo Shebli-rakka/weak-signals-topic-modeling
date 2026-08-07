@@ -1,0 +1,14 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4200635484,OOD-GNN: Out-of-Distribution Generalized Graph Neural Network,10.1109/tkde.2022.3193725,2022-01-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,352.0,352.0,0.9999,9.9999999999989e-05
+W4283725254,End-to-End Open-Set Semi-Supervised Node Classification with Out-of-Distribution Detection,10.24963/ijcai.2022/290,2022-07-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,352.0,352.0,0.9979,0.0020999999999999
+W4289533998,BA-GNN: On Learning Bias-Aware Graph Neural Network,10.1109/icde53745.2022.00271,2022-05-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,352.0,,0.9999,9.9999999999989e-05
+W4290875057,Learning on Graphs with Out-of-Distribution Nodes,10.1145/3534678.3539457,2022-08-14,2022,TOAfirst,2022,2023.0,2023.0,1.0,352.0,352.0,0.9972,0.0028
+W4318812254,Invariant Factor Graph Neural Networks,10.1109/icdm54844.2022.00110,2022-11-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,352.0,352.0,0.999,0.001
+W4380433640,Invariant Node Representation Learning under Distribution Shifts with Multiple Latent Environments,10.1145/3604427,2023-08-18,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9999,9.9999999999989e-05
+W4382568066,Individual and Structural Graph Information Bottlenecks for Out-of-Distribution Generalization,10.1109/tkde.2023.3290792,2023-01-01,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9996,0.0003999999999999
+W4385488539,Open-World Lifelong Graph Learning,10.1109/ijcnn54540.2023.10191071,2023-06-18,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9914,0.0086
+W4385562584,A Data-centric Framework to Endow Graph Neural Networks with Out-Of-Distribution Detection Ability,10.1145/3580305.3599244,2023-08-04,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9897,0.0102999999999999
+W4385565521,FLOOD: A Flexible Invariant Learning Framework for Out-of-Distribution Generalization on Graphs,10.1145/3580305.3599355,2023-08-04,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,1.0,0.0
+W4386072181,Mind the Label Shift of Augmentation-based Graph OOD Generalization,10.1109/cvpr52729.2023.01118,2023-06-01,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9999,9.9999999999989e-05
+W4386520475,Invariant Graph Neural Network for Out-of-Distribution Nodes,10.1145/3587716.3587748,2023-02-17,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9993,0.0007
+W4387848678,Causality and Independence Enhancement for Biased Node Classification,10.1145/3583780.3614804,2023-10-21,2023,Tfirst,2023,2023.0,2023.0,0.0,352.0,352.0,0.9999,9.9999999999989e-05

@@ -1,1 +1,43 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2000735856,A two-layer Radon transform cellular neural network,10.1109/82.160175,1992-07-01,1992,Tlate,1992,1990.0,1992.0,0.0,94.0,490.0,0.9898,0.0101999999999999
+W2084192127,Discrete‐time cellular neural networks,10.1002/cta.4490200503,1992-09-01,1992,Tlate,1992,1990.0,1992.0,0.0,94.0,490.0,0.9972,0.0028
+W2105461788,Cellular neural network design for solving specific image‐processing problems,10.1002/cta.4490200515,1992-09-01,1992,Tlate,1992,1990.0,1992.0,0.0,94.0,490.0,0.9974,0.0026
+W2064349160,Fuzzy Cellular Neural Network: a new paradigm for image processing,10.1002/(sici)1097-007x(199711/12)25:63.0.co;2-1,1997-11-01,1997,Tlate,1997,1990.0,1997.0,0.0,94.0,490.0,0.996,0.004
+W2277727152,Design of Cellular Neural Networks for Binary and Gray Level Image Processing,10.1007/978-1-4471-1599-1_114,1998-01-01,1998,Tlate,1998,1990.0,1998.0,0.0,94.0,490.0,0.996,0.004
+W1853377166,An investigation into cellular neural networks internal dynamics applied to image processing,10.1007/bfb0100510,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,94.0,490.0,0.9973,0.0027
+W2129256871,CNN-based models for color vision and visual illusions,10.1109/81.747190,1999-01-01,1999,Tlate,1999,1990.0,1999.0,0.0,94.0,490.0,0.9746,0.0253999999999999
+W2313815834,Three-Output Cellular Neural Network and Its Application to Diagnosing Liver Diseases.,10.1299/kikaic.67.185,2001-01-01,2001,Tlate,2001,1990.0,2001.0,0.0,94.0,490.0,0.9726,0.0273999999999999
+W1539469849,Cellular neural network application to moire pattern filtering,10.1109/cnna.1990.207517,2002-12-04,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9911,0.0089
+W1553722839,Linear cellular neural networks,10.1109/iscas.2001.921341,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9979,0.0020999999999999
+W1569955827,Determination of cellular neural networks parameters for feature detection of two-dimensional images,10.1109/cnna.1990.207510,2002-12-04,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9982,0.0018
+W1908835685,Several image processing examples by CNN,10.1109/cnna.1990.207512,2002-12-04,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9971,0.0029
+W2110651731,Fuzzy reasoning for the design of CNN-based image processing systems,10.1109/iscas.2000.856350,2002-11-07,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9978,0.0021999999999999
+W2112035837,Recurrent perceptron learning algorithm for completely stable cellular neural networks,10.1109/cnna.1994.381688,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9975,0.0024999999999999
+W2162304341,CNNs with radial basis input function,10.1109/cnna.1996.566562,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9957,0.0042999999999999
+W2534129618,New functions of cellular neural network: image restoration and symmetrization,10.1109/tencon.1993.320166,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,491.0,490.0,0.9953,0.0047
+W1547663422,Progressive image reconstruction via cellular neural networks,10.1109/iscas.2002.1009820,2003-06-25,2003,Tlate,2003,2002.0,2003.0,0.0,490.0,490.0,0.9992,0.0008
+W1917863412,Tri-output cellular neural network and its application to diagnosing liver diseases,10.1109/icsmc.1999.823233,2003-01-20,2003,Tlate,2003,2002.0,2003.0,0.0,490.0,490.0,0.9892,0.0108
+W2144512405,PDE based histogram modification with embedded morphological processing of the level-sets,10.1109/cnna.2002.1035066,2003-06-25,2003,Tlate,2003,2002.0,2003.0,0.0,490.0,490.0,0.998,0.002
+W2165397309,Cellular neural network template for rotation of grey-scale images,10.1049/el:20031197,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,490.0,490.0,0.9922,0.0078
+W2330943263,Cellular Neural Networks and Its Application for Abnormal Detection,10.9746/sicetr1965.39.209,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,490.0,490.0,0.9941,0.0059
+W1594410117,A Novel CNN Template Design Method Based on GIM,10.1007/11427391_71,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,490.0,490.0,0.9966,0.0033999999999999
+W1925403833,Local Binary Pattern Feature Vector Extraction with CNN,10.1109/cnna.2005.1543196,2005-12-10,2005,Tlate,2005,2002.0,2005.0,0.0,490.0,490.0,0.9943,0.0057
+W1984373218,A KIND OF TWO-INPUT CNN WITH APPLICATION,10.1142/s021812740501443x,2005-12-01,2005,Tlate,2005,2002.0,2005.0,0.0,490.0,490.0,0.9973,0.0027
+W2132284979,New horizon for CNN: with fuzzy paradigms for multimedia,10.1109/mcas.2005.1438737,2005-01-01,2005,Tlate,2005,2002.0,2005.0,0.0,490.0,490.0,0.9985,0.0014999999999999
+W2133254412,Discrete-feedback cellular neural network and its applications,10.1109/icccas.2005.1495264,2005-08-16,2005,Tlate,2005,2002.0,2005.0,0.0,490.0,490.0,0.9831,0.0169
+W2162202965,Real-time reconstruction of symmetrical image using Cellular Neural Network,10.1109/icarcv.2008.4795679,2008-12-01,2008,Tlate,2008,2002.0,2008.0,0.0,490.0,490.0,0.9977,0.0022999999999999
+W2012779775,TEXTURE GENERATION USING CELLULAR NEURAL NETWORKS,10.1142/s021812740601704x,2006-12-01,2006,TODlate,2006,2002.0,2009.0,3.0,490.0,490.0,0.9906,0.0093999999999999
+W2000135173,A method for designing CNN templates,10.1109/iceee.2007.4344996,2007-09-01,2007,TODlate,2007,2002.0,2009.0,2.0,490.0,490.0,0.9985,0.0014999999999999
+W2080853145,Texture synthesis using a combination of Cellular Neural Networks and Wei-Levoy method,10.1109/icses.2008.4673395,2008-01-01,2008,TODlate,2008,2002.0,2009.0,1.0,490.0,490.0,0.9853,0.0147
+W2107833261,Multistable cellular neural networks and their application to image decomposition,10.1109/mwscas.2009.5235905,2009-08-01,2009,Tlate,2009,2002.0,2009.0,0.0,490.0,490.0,0.9896,0.0103999999999999
+W2034800515,GENERATION OF COMPLEX STOCHASTIC TEXTURES USING CELLULAR NEURAL NETWORKS,10.1142/s0218127407018932,2007-09-01,2007,TODlate,2007,2002.0,2010.0,3.0,490.0,490.0,0.9932,0.0068
+W2100198700,Face-Vase Illusion CNN,10.1109/cis.2008.135,2008-12-01,2008,TODlate,2008,2002.0,2010.0,2.0,490.0,490.0,0.9954,0.0046
+W2088206456,Image processing application using CNN with dynamic template,10.1109/cnna.2010.5430330,2010-02-01,2010,Tlate,2010,2002.0,2010.0,0.0,490.0,490.0,0.9898,0.0101999999999999
+W2160667290,Fast generation of natural textures with Cellular Neural Networks-based stitching,10.1109/cnna.2010.5430311,2010-02-01,2010,Tlate,2010,2002.0,2010.0,0.0,490.0,490.0,0.9621,0.0379
+W2088620790,CNN template design using back propagation algorithm,10.1109/cnna.2010.5430327,2010-02-01,2010,TODlate,2010,2002.0,2011.0,1.0,490.0,490.0,0.9904,0.0096
+W2059043269,Neurofuzzy selfmade network for image processing based on CNN networks,10.1109/iceee.2011.6106639,2011-10-01,2011,Tlate,2011,2002.0,2011.0,0.0,490.0,490.0,0.9977,0.0022999999999999
+W2047396518,ADVANCED IMAGE PROCESSING CELLULAR NEURAL NETWORKS,10.1142/s0218127407017896,2007-04-01,2007,TODlate,2007,2002.0,2013.0,6.0,490.0,490.0,0.9936,0.0063999999999999
+W2049014644,Image processing by three-layer cellular neural networks with a new layer arrangement,10.1109/iscas.2013.6572341,2013-05-01,2013,Tlate,2013,2002.0,2013.0,0.0,490.0,490.0,0.9927,0.0072999999999999
+W2088299138,Sufficient conditions for one-dimensional cellular neural networks to perform connected component detection,10.1016/j.nonrwa.2010.05.007,2010-10-01,2010,TODlate,2010,2002.0,2017.0,7.0,490.0,490.0,0.9943,0.0057
+W2787670184,Image processing by cellular neural networks with switching two templates,10.1109/primeasia.2017.8280359,2017-10-01,2017,Tlate,2017,2002.0,2017.0,0.0,490.0,490.0,0.9896,0.0103999999999999
+W3127604239,Maintaining Images by Cellular Neural Networks with Switching Two Templates,10.1109/isocc50952.2020.9332939,2020-10-21,2020,Tlate,2020,2002.0,2020.0,0.0,490.0,490.0,0.9965,0.0034999999999999

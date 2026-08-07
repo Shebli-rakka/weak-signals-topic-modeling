@@ -1,14 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2048660001,A document retrieval system based on citations using fuzzy graphs,10.1016/0165-0114(90)90150-5,1990-11-01,1990,TOAfirst,1990,2010.0,2010.0,20.0,18.0,41.0
-W1572029900,The EigenRumor Algorithm for Calculating Contributions in Cyberspace Communities,10.1007/11532095_4,2005-01-01,2005,TOAfirst,2005,2010.0,2010.0,5.0,18.0,41.0
-W2151755225,Semantic and Event-Based Approach for Link Prediction,10.1007/978-3-540-89447-6_7,2008-01-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,18.0,41.0
-W1554307494,Using Time Dependent Link Reduction to Improve the Efficiency of Topic Prediction in Co-Authorship Graphs,10.1007/978-3-642-01206-8_15,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,18.0,41.0
-W2118644426,An Evaluation Method for the Performance of Research Personnel Based on Scientific Collaboration Networks,10.1109/icmss.2009.5302551,2009-09-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,18.0,41.0
-W1503440698,Topic-driven multi-type citation network analysis,10.5555/1937055.1937062,2010-04-28,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W1592889466,Discovering Collaboration Opportunities in Research-Oriented Networks,10.3233/978-1-60750-606-5-1143,2010-08-04,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W1894591429,Constructing and mining a semantic-based academic social network,10.3233/ifs-2010-0451,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W1977503607,Using Abstract Information and Community Alignment Information for Link Prediction,10.1109/icmlc.2010.25,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W2003804154,A supervised machine learning link prediction approach for academic collaboration recommendation,10.1145/1864708.1864760,2010-09-26,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W2014511000,LiterMiner: An Academic Literature Mining System,10.1109/isme.2010.170,2010-08-01,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W2047927219,A New Approach to Detect Communities in Multi-weighted Co-authorship Networks,10.1109/sccc.2010.31,2010-11-01,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
-W2246213091,Metadata Impact on Research Paper Similarity,10.1007/978-3-642-15464-5_56,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,18.0,41.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4237072256,Introduction,10.1016/0740-624x(84)90030-3,1984-01-01,1984,TOAfirst,1984,2003.0,2003.0,19.0,9.0,60.0,0.9332,0.0667999999999999
+W2048660001,A document retrieval system based on citations using fuzzy graphs,10.1016/0165-0114(90)90150-5,1990-11-01,1990,TOAfirst,1990,2003.0,2003.0,13.0,9.0,9.0,0.9594,0.0405999999999999
+W2094686274,Towards and analytical framework for CSCdistanceL,10.3115/222020.222119,1995-01-01,1995,TOAfirst,1995,2003.0,2003.0,8.0,9.0,9.0,0.9019,0.0980999999999999
+W1969092302,Significant Figures in Graph Interpretation,10.1021/ed073p211,1996-03-01,1996,TOAfirst,1996,2003.0,2003.0,7.0,9.0,9.0,0.9633,0.0366999999999999
+W2119993753,Accuracy or consequential validity: which is the better standard for job analysis data?,10.1002/1099-1379(200011)21:73.0.co;2-o,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,9.0,60.0,0.9528,0.0472
+W4253987360,Analysis of papers from twenty-five years of SIGIR conferences,10.1145/945546.945550,2003-04-01,2003,Tfirst,2003,2003.0,2003.0,0.0,9.0,9.0,0.9733,0.0266999999999999

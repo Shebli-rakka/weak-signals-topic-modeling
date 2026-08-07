@@ -1,0 +1,51 @@
+{
+  "TA": "1992",
+  "candidate_id": "T10320_neural_networks__W2073669242",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAlate": 1,
+      "TODlate": 1,
+      "Tlate": 5
+    },
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 18,
+    "articles_integrated_after_creation": 7,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 1
+    }
+  },
+  "date": "1992-07-01",
+  "doi": "10.1117/12.140143",
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.7,
+    "config_id": 111,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p7_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/bge_m3/d10_align0p7_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1992,
+    "TI": 2003.0,
+    "TT": 2003.0,
+    "final_global_topic_id": 96.0,
+    "global_topic_id_at_TI": 431.0,
+    "integration_delay_years": 11.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "&lt;title&gt;How projection-pursuit learning works in high dimensions&lt;/title&gt;",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2073669242",
+  "year": 1992
+}

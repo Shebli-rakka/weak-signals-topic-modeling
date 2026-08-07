@@ -1,0 +1,9 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W182512399,Learning from Heterogeneous Sources via Gradient Boosting Consensus,10.1137/1.9781611972825.20,2012-04-26,2012,TOAfirst,2012,2014.0,2014.0,2.0,95.0,,0.9999,9.9999999999989e-05
+W2075499829,Dimensionality Reduction on Heterogeneous Feature Space,10.1109/icdm.2012.30,2012-12-01,2012,TOAfirst,2012,2014.0,2014.0,2.0,95.0,371.0,0.9994,0.0006
+W2094450455,PathRank,10.1145/2396761.2398488,2012-10-29,2012,TOAfirst,2012,2014.0,2014.0,2.0,95.0,,0.9955,0.0044999999999999
+W1481453831,GBC: Gradient boosting consensus model for heterogeneous data†,10.1002/sam.11193,2013-05-22,2013,TOAfirst,2013,2014.0,2014.0,1.0,95.0,,0.9995,0.0004999999999999
+W1981302634,PathRank: Ranking nodes on a heterogeneous graph for flexible hybrid recommender systems,10.1016/j.eswa.2012.08.004,2013-02-01,2013,TOAfirst,2013,2014.0,2014.0,1.0,95.0,,0.9859,0.0141
+W2070700141,Recommendation in heterogeneous information networks with implicit user feedback,10.1145/2507157.2507230,2013-10-12,2013,TOAfirst,2013,2014.0,2014.0,1.0,95.0,,0.9892,0.0108
+W1984899418,Reconstructing Storyline Graphs for Image Recommendation from Web Community Photos,10.1109/cvpr.2014.496,2014-06-01,2014,Tfirst,2014,2014.0,2014.0,0.0,95.0,,0.9937,0.0062999999999999
+W2044687533,Heterogeneous Embedding via Aggregating Multiple Sources,10.1007/s40745-014-0006-8,2014-03-01,2014,Tfirst,2014,2014.0,2014.0,0.0,95.0,455.0,0.9993,0.0007

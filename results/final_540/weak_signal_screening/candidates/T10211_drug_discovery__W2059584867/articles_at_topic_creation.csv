@@ -1,6 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1967798396,AI in chemistry,10.1038/296690a0,1982-04-01,1982,TOAfirst,1982,1993.0,1993.0,11.0,248.0,
-W2059584867,Problems in the application of artificial intelligence in analytical chemistry,10.1016/s0003-2670(00)85455-0,1983-01-01,1983,TOAfirst,1983,1993.0,1993.0,10.0,248.0,526.0
-W1491334673,Chapter 13 Neural Networks in Analytical Chemistry,10.1016/s0922-3487(08)70163-1,1990-01-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,248.0,
-W1993014696,Artificial Intelligence in Chemistry,10.1135/cccc19922413,1992-01-01,1992,TOAfirst,1992,1993.0,1993.0,1.0,248.0,526.0
-W1541941616,Colored information from a black box?,10.1016/0003-2670(93)80431-j,1993-05-01,1993,Tfirst,1993,1993.0,1993.0,0.0,248.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2059584867,Problems in the application of artificial intelligence in analytical chemistry,10.1016/s0003-2670(00)85455-0,1983-01-01,1983,TOAfirst,1983,2006.0,2006.0,23.0,311.0,587.0,0.9972,0.0028
+W1993014696,Artificial Intelligence in Chemistry,10.1135/cccc19922413,1992-01-01,1992,TOAfirst,1992,2006.0,2006.0,14.0,311.0,,0.9714,0.0285999999999999
+W4246726718,"EMIL, a System for Computer-Aided Structure Transformation of Bioactive Compounds",10.1021/bk-1994-0551.ch028,1993-12-20,1993,TOAfirst,1993,2006.0,2006.0,13.0,311.0,,0.9864,0.0135999999999999
+W1027606566,The Molecular Modeling Perspective in Drug Design,10.1016/b978-012178245-0/50002-0,1996-01-01,1996,TOAfirst,1996,2006.0,2006.0,10.0,311.0,587.0,0.9996,0.0003999999999999
+W1651572706,Artificial Intelligence Support for Computational Chemistry,10.1016/s0065-3276(08)60225-7,1997-01-01,1997,TOAfirst,1997,2006.0,2006.0,9.0,311.0,587.0,0.9966,0.0033999999999999
+W2048901278,The role of computational chemistry in translating genomic information into bioactive small molecules (abstract only),10.1145/369133.369217,2001-04-22,2001,TOAfirst,2001,2006.0,2006.0,5.0,311.0,587.0,0.9842,0.0158
+W2145600675,Artificial Chemistries—A Review,10.1162/106454601753238636,2001-07-01,2001,TOAfirst,2001,2006.0,2006.0,5.0,311.0,587.0,0.96,0.04
+W2017503815,Atom Economy and Yield of Synthesis Sequences,10.1002/hlca.200490050,2004-02-01,2004,TOAfirst,2004,2006.0,2006.0,2.0,311.0,587.0,0.984,0.016
+W1554655959,An Ontological Approach to Represent Molecular Structure Information,10.1007/11573067_30,2005-01-01,2005,TOAfirst,2005,2006.0,2006.0,1.0,311.0,,0.9956,0.0043999999999999
+W2087156944,New Global Communication Process in Thermodynamics: Impact on Quality of Published Experimental Data,10.1021/ci600208f,2006-10-11,2006,Tfirst,2006,2006.0,2006.0,0.0,311.0,587.0,0.98,0.02

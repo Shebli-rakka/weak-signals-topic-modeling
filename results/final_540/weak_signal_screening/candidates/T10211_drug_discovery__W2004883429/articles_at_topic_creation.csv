@@ -1,13 +1,19 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2004883429,Design of Substrate-Based Inhibitors of Human β-Secretase,10.1021/jm0155695,2001-12-20,2001,TOAfirst,2001,2005.0,2005.0,4.0,372.0,
-W1999660763,"KMI-008, a novel β-Secretase inhibitor containing a hydroxymethylcarbonyl isostere as a transition-State mimic: design and synthesis of substrate-based octapeptides",10.1016/j.bmcl.2003.09.053,2003-12-01,2003,TOAfirst,2003,2005.0,2005.0,2.0,372.0,252.0
-W2150703360,Synthesis of potent β-secretase inhibitors containing a hydroxyethylamine dipeptide isostere and their structure–activity relationship studies,10.1039/b304842j,2003-01-01,2003,TOAfirst,2003,2005.0,2005.0,2.0,372.0,252.0
-W1966499966,P4-199 Kinetic of degradation of different molecular forms of amyloid beta 42 used as substrate for NEP and IDE,10.1016/s0197-4580(04)81757-3,2004-07-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,372.0,252.0
-W2003720531,Modeling the binding affinities of β-secretase inhibitors: application to subsite specificity,10.1016/j.bmcl.2004.07.044,2004-10-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,372.0,778.0
-W2006590767,P4-196 Analysis of the secretion mechanism of beta-secretases,10.1016/s0197-4580(04)81754-8,2004-07-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,372.0,252.0
-W2043644648,Synthesis and SAR of bis-statine based peptides as BACE 1 inhibitors,10.1016/j.bmcl.2004.04.068,2004-07-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,372.0,
-W2046385565,P2-121 In vivo consequences of BACE1 and BACE2 deficiency,10.1016/s0197-4580(04)80868-6,2004-07-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,372.0,
-W2098785916,Rational design and synthesis of selective BACE-1 inhibitors,10.1016/j.bmcl.2003.11.061,2004-02-01,2004,TOAfirst,2004,2005.0,2005.0,1.0,372.0,252.0
-W2017858568,Identification of Privileged Scaffolds from a Diversified Chemical Library for&amp;#946;-Secretase Inhibition,10.2174/157018005774717352,2005-12-01,2005,Tfirst,2005,2005.0,2005.0,0.0,372.0,778.0
-W2041377224,Design of β-Secretase Inhibitors by Introduction of a Mandelyl Moiety in DAPT Analogues,10.1071/ch05102,2005-01-01,2005,Tfirst,2005,2005.0,2005.0,0.0,372.0,252.0
-W2171436731,"Design and synthesis of highly active Alzheimer’s β-secretase (BACE1) inhibitors, KMI-420 and KMI-429, with enhanced chemical stability",10.1016/j.bmcl.2004.09.090,2005-01-01,2005,Tfirst,2005,2005.0,2005.0,0.0,372.0,252.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2004883429,Design of Substrate-Based Inhibitors of Human β-Secretase,10.1021/jm0155695,2001-12-20,2001,TOAfirst,2001,2006.0,2006.0,5.0,414.0,,0.9911,0.0089
+W1999660763,"KMI-008, a novel β-Secretase inhibitor containing a hydroxymethylcarbonyl isostere as a transition-State mimic: design and synthesis of substrate-based octapeptides",10.1016/j.bmcl.2003.09.053,2003-12-01,2003,TOAfirst,2003,2006.0,2006.0,3.0,414.0,443.0,0.9988,0.0011999999999999
+W2150703360,Synthesis of potent β-secretase inhibitors containing a hydroxyethylamine dipeptide isostere and their structure–activity relationship studies,10.1039/b304842j,2003-01-01,2003,TOAfirst,2003,2006.0,2006.0,3.0,414.0,443.0,0.9979,0.0020999999999999
+W1966499966,P4-199 Kinetic of degradation of different molecular forms of amyloid beta 42 used as substrate for NEP and IDE,10.1016/s0197-4580(04)81757-3,2004-07-01,2004,TOAfirst,2004,2006.0,2006.0,2.0,414.0,,0.9937,0.0062999999999999
+W2006590767,P4-196 Analysis of the secretion mechanism of beta-secretases,10.1016/s0197-4580(04)81754-8,2004-07-01,2004,TOAfirst,2004,2006.0,2006.0,2.0,414.0,,0.9961,0.0039
+W2043644648,Synthesis and SAR of bis-statine based peptides as BACE 1 inhibitors,10.1016/j.bmcl.2004.04.068,2004-07-01,2004,TOAfirst,2004,2006.0,2006.0,2.0,414.0,,0.9997,0.0002999999999999
+W2046385565,P2-121 In vivo consequences of BACE1 and BACE2 deficiency,10.1016/s0197-4580(04)80868-6,2004-07-01,2004,TOAfirst,2004,2006.0,2006.0,2.0,414.0,321.0,0.9826,0.0173999999999999
+W2098785916,Rational design and synthesis of selective BACE-1 inhibitors,10.1016/j.bmcl.2003.11.061,2004-02-01,2004,TOAfirst,2004,2006.0,2006.0,2.0,414.0,,0.9976,0.0023999999999999
+W2041377224,Design of β-Secretase Inhibitors by Introduction of a Mandelyl Moiety in DAPT Analogues,10.1071/ch05102,2005-01-01,2005,TOAfirst,2005,2006.0,2006.0,1.0,414.0,,0.9943,0.0057
+W2171436731,"Design and synthesis of highly active Alzheimer’s β-secretase (BACE1) inhibitors, KMI-420 and KMI-429, with enhanced chemical stability",10.1016/j.bmcl.2004.09.090,2005-01-01,2005,TOAfirst,2005,2006.0,2006.0,1.0,414.0,443.0,0.9997,0.0002999999999999
+W1968284673,Synthesis of Tetramic and Tetronic Acids as β-Secretase Inhibitors,10.1021/cc0600021,2006-05-26,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,,0.9987,0.0012999999999999
+W2007848221,β-Secretase inhibitors: Modification at the P4 position and improvement of inhibitory activity in cultured cells,10.1016/j.bmcl.2006.05.046,2006-08-01,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,,0.9974,0.0026
+W2008547919,Aminoethylenes: A Tetrahedral Intermediate Isostere Yielding Potent Inhibitors of the Aspartyl Protease BACE-1,10.1021/jm0509142,2006-01-12,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,443.0,0.9969,0.0030999999999999
+W2039516482,"Naphthyl and Coumarinyl Biarylpiperazine Derivatives as Highly Potent Human β-Secretase Inhibitors. Design, Synthesis, and Enzymatic BACE-1 and Cell Assays",10.1021/jm0602864,2006-06-10,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,,0.9955,0.0044999999999999
+W2049947545,A novel approach to identifying β-secretase inhibitors: Bis-statine peptide mimetics discovered using structure and spot synthesis,10.1016/j.peptides.2006.02.003,2006-07-01,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,,0.9997,0.0002999999999999
+W2082084415,Small-sized BACE1 inhibitors,10.1358/dof.2006.031.01.957326,2006-01-01,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,443.0,0.9895,0.0104999999999999
+W2091646057,BACE-1 inhibition by a series of ψ[CH2NH] reduced amide isosteres,10.1016/j.bmcl.2006.04.076,2006-07-01,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,,0.9984,0.0016
+W2179551254,Design and synthesis of potent β-secretase (BACE1) inhibitors with P1′ carboxylic acid bioisosteres,10.1016/j.bmcl.2006.01.108,2006-05-01,2006,Tfirst,2006,2006.0,2006.0,0.0,414.0,443.0,0.9997,0.0002999999999999

@@ -1,12 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1788953784,Weight value initialization for improving training speed in the backpropagation network,10.1109/ijcnn.1991.170747,1991-01-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,295.0,298.0
-W1969275328,A study on initial value setting of the back‐propagation learning algorithm,10.1002/scj.4690221009,1991-01-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,295.0,298.0
-W110959266,SCAWI: an algorithm for weight initialization of a sigmoidal neural network,10.1016/b978-0-444-89488-5.50034-8,1992-01-01,1992,TOAfirst,1992,1997.0,1997.0,5.0,295.0,298.0
-W2044953748,An analysis of premature saturation in back propagation learning,10.1016/s0893-6080(05)80116-9,1993-01-01,1993,TOAfirst,1993,1997.0,1997.0,4.0,295.0,298.0
-W2728476961,Initialization of Back Propagation Algorithms for Multilayer Neural Networks,10.1016/s1474-6670(17)47907-9,1994-07-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,295.0,298.0
-W2084043151,&lt;title&gt;Ortho-ordent initialization of feedforward artificial neural networks (FFANNs) to improve their generalization ability&lt;/title&gt;,10.1117/12.205191,1995-04-17,1995,TOAfirst,1995,1997.0,1997.0,2.0,295.0,298.0
-W2171367362,Initializing Weights of a Multilayer Perceptron Network by Using the Orthogonal Least Squares Algorithm,10.1162/neco.1995.7.5.982,1995-09-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,295.0,298.0
-W2264399532,Premature saturation in backpropagation networks: Mechanism and necessary conditions,10.2172/211552,1995-12-31,1995,TOAfirst,1995,1997.0,1997.0,2.0,295.0,298.0
-W1976830627,A new method in determining initial weights of feedforward neural networks for training enhancement,10.1016/s0925-2312(96)00058-6,1997-07-01,1997,Tfirst,1997,1997.0,1997.0,0.0,295.0,298.0
-W2026624453,Premature Saturation in Backpropagation Networks: Mechanism and Necessary Conditions,10.1016/s0893-6080(96)00117-7,1997-06-01,1997,Tfirst,1997,1997.0,1997.0,0.0,295.0,298.0
-W2118162660,High-order and multilayer perceptron initialization,10.1109/72.557673,1997-03-01,1997,Tfirst,1997,1997.0,1997.0,0.0,295.0,298.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2002096058,Improving the learning speed of 2-layer neural networks by choosing initial values of the adaptive weights,10.1109/ijcnn.1990.137819,1990-01-01,1990,TOAfirst,1990,1997.0,1997.0,7.0,204.0,204.0,0.9989,0.0010999999999999
+W2507751091,An Initial Value Determination Method of Backpropagation Algorithm Applied to Discrimination Task,10.1541/ieejeiss1987.110.3_119,1990-01-01,1990,TOAfirst,1990,1997.0,1997.0,7.0,204.0,204.0,0.9753,0.0247
+W1788953784,Weight value initialization for improving training speed in the backpropagation network,10.1109/ijcnn.1991.170747,1991-01-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,204.0,204.0,0.9962,0.0038
+W1969275328,A study on initial value setting of the back‐propagation learning algorithm,10.1002/scj.4690221009,1991-01-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,204.0,204.0,0.9999,9.9999999999989e-05
+W110959266,SCAWI: an algorithm for weight initialization of a sigmoidal neural network,10.1016/b978-0-444-89488-5.50034-8,1992-01-01,1992,TOAfirst,1992,1997.0,1997.0,5.0,204.0,204.0,0.9996,0.0003999999999999
+W1997237410,Initializing back propagation networks with prototypes,10.1016/0893-6080(93)90003-f,1993-01-01,1993,TOAfirst,1993,1997.0,1997.0,4.0,204.0,204.0,0.9961,0.0039
+W2728476961,Initialization of Back Propagation Algorithms for Multilayer Neural Networks,10.1016/s1474-6670(17)47907-9,1994-07-01,1994,TOAfirst,1994,1997.0,1997.0,3.0,204.0,204.0,0.9999,9.9999999999989e-05
+W1486989822,Neural network initialization,10.1007/3-540-59497-3_220,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,204.0,204.0,0.9998,0.0001999999999999
+W2171367362,Initializing Weights of a Multilayer Perceptron Network by Using the Orthogonal Least Squares Algorithm,10.1162/neco.1995.7.5.982,1995-09-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,204.0,204.0,0.9997,0.0002999999999999
+W1976830627,A new method in determining initial weights of feedforward neural networks for training enhancement,10.1016/s0925-2312(96)00058-6,1997-07-01,1997,Tfirst,1997,1997.0,1997.0,0.0,204.0,204.0,0.999,0.001
+W2067396018,An inhibitory weight initialization improves the speed and quality of recurrent neural networks learning,10.1016/s0925-2312(97)00032-5,1997-09-01,1997,Tfirst,1997,1997.0,1997.0,0.0,204.0,204.0,0.9999,9.9999999999989e-05
+W2118162660,High-order and multilayer perceptron initialization,10.1109/72.557673,1997-03-01,1997,Tfirst,1997,1997.0,1997.0,0.0,204.0,204.0,0.9998,0.0001999999999999

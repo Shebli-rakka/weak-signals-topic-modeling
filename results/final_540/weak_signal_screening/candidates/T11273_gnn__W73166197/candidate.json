@@ -3,44 +3,44 @@
   "candidate_id": "T11273_gnn__W73166197",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 1,
-      "Tfirst": 1,
-      "Tlate": 127
+      "TODlate": 2,
+      "Tfirst": 5,
+      "Tlate": 111
     },
-    "articles_at_topic_creation": 29,
-    "articles_in_same_final_topic": 134,
-    "articles_integrated_after_creation": 129,
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 123,
+    "articles_integrated_after_creation": 118,
     "creation_taxonomy_counts": {
-      "TOAfirst": 24,
-      "Tfirst": 5
+      "TOAfirst": 11,
+      "Tfirst": 1
     }
   },
   "date": "1994-01-01",
   "doi": "10.1007/978-1-4612-2660-4_19",
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
-  "max_toafirst_votes": 5,
-  "max_toalate_votes": 7,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 3,
   "n_supporting_settings": 8,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 353,
+    "config_id": 357,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d20_align0p5_mcs10",
+    "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 20
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1994,
-    "TI": 1995.0,
-    "TT": 1995.0,
-    "final_global_topic_id": 14.0,
+    "TI": 1996.0,
+    "TT": 1996.0,
+    "final_global_topic_id": 22.0,
     "global_topic_id_at_TI": 1.0,
-    "integration_delay_years": 1.0,
+    "integration_delay_years": 2.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Causal inference in artificial intelligence",

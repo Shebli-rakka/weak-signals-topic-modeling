@@ -1,1 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2106435568,A fast kernel-based multilevel algorithm for graph clustering,10.1145/1081870.1081948,2005-08-21,2005,Tlate,2005,2004.0,2005.0,0.0,11.0,725.0,0.9909,0.0090999999999999
+W2589446409,Exploratory Item Classification Via Spectral Graph Clustering,10.1177/0146621617692977,2017-02-01,2017,TOAlate,2017,2018.0,2024.0,7.0,272.0,725.0,0.9423,0.0576999999999999
+W4312824443,Effective Clustering via Structured Graph Learning,10.1109/tkde.2022.3222411,2022-01-01,2022,TODlate,2022,2018.0,2024.0,2.0,272.0,725.0,0.9969,0.0030999999999999
+W4321483917,"JGSED: An End-to-End Spectral Clustering Model for Joint Graph Construction, Spectral Embedding and Discretization",10.1109/tetci.2023.3243945,2023-12-01,2023,TODlate,2023,2018.0,2024.0,1.0,272.0,725.0,0.9903,0.0097
+W4367047017,Fairness-Aware Clique-Preserving Spectral Clustering of Temporal Graphs,10.1145/3543507.3583423,2023-04-30,2023,TODlate,2023,2018.0,2024.0,1.0,272.0,725.0,0.9304,0.0696
+W4393168441,An iterative spectral algorithm for digraph clustering,10.1093/comnet/cnae016,2024-02-21,2024,Tlate,2024,2018.0,2024.0,0.0,272.0,725.0,0.9951,0.0049

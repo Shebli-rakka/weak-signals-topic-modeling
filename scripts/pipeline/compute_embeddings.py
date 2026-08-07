@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import os
 import sys
@@ -26,14 +25,6 @@ from scripts.lib.common import (
     load_models,
     write_json,
 )
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def read_task(task_id: int) -> dict:
@@ -65,9 +56,6 @@ def main() -> None:
             "Embedding task model_revision does not match "
             f"configs/embedding_models.yaml for {model['model_slug']}"
         )
-    input_dataset_path = Path(task["input_dataset_path"])
-    input_dataset_sha256 = sha256_file(input_dataset_path)
-    input_dataset_size_bytes = input_dataset_path.stat().st_size
     out_dir = Path(task["embedding_output_dir"])
     protected_historical_roots = []
     canonical_root_text = os.environ.get("CANONICAL_EMBEDDINGS_ROOT")
@@ -109,15 +97,10 @@ def main() -> None:
         if (
             existing_requested != requested_revision
             or existing_resolved != requested_revision
-            or str(existing.get("input_dataset_sha256", ""))
-            != input_dataset_sha256
-            or int(existing.get("input_dataset_size_bytes", -1))
-            != input_dataset_size_bytes
         ):
             raise ValueError(
                 f"Existing embeddings for {model['model_slug']} do not "
-                "match the pinned revision and exact input dataset. Use "
-                "--overwrite to rebuild."
+                "match the pinned revision. Use --overwrite to rebuild."
             )
         print(
             "Embeddings already exist with the pinned revision, skipping: "
@@ -125,7 +108,7 @@ def main() -> None:
         )
         return
     started = time.time()
-    df = pd.read_parquet(input_dataset_path)
+    df = pd.read_parquet(task["input_dataset_path"])
     id_col = first_existing(list(df.columns), ID_CANDIDATES)
     title_col = first_existing(list(df.columns), TITLE_CANDIDATES)
     text_col = first_existing(list(df.columns), TEXT_CANDIDATES)
@@ -160,8 +143,6 @@ def main() -> None:
             "model": model,
             "model_revision_requested": requested_revision,
             "model_revision_resolved": requested_revision,
-            "input_dataset_sha256": input_dataset_sha256,
-            "input_dataset_size_bytes": input_dataset_size_bytes,
             "n_documents": len(docs),
             "embedding_shape": list(embeddings.shape),
             "device": device,

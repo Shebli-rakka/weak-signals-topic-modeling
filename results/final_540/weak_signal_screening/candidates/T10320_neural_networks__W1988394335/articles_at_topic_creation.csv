@@ -1,13 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2166903900,Global Aspects of the Dissipative Dynamical Systems. I: -- Statistical Identification and Fractal Properties of the Lorenz Chaos --,10.1143/ptp.68.64,1982-07-01,1982,TOAfirst,1982,1987.0,1987.0,5.0,50.0,
-W4251342652,Odd chaos,10.1016/0375-9601(82)90692-2,1982-01-01,1982,TOAfirst,1982,1987.0,1987.0,5.0,50.0,
-W1988394335,The fractal dimension of the Lorenz attractor,10.1016/0375-9601(83)90052-x,1983-11-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,50.0,
-W2082410277,Non-Uniform Chaotic Dynamics with Implications to Information Processing,10.1515/zna-1983-1101,1983-11-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,50.0,
-W2086406945,Chaotic modulation of correlation functions,10.1016/0375-9601(83)90319-5,1983-07-01,1983,TOAfirst,1983,1987.0,1987.0,4.0,50.0,
-W1504709155,Nonuniform Information Processing by Strange Attractors of Chaotic Maps and Flows,10.1007/978-3-642-69591-9_13,1984-01-01,1984,TOAfirst,1984,1987.0,1987.0,3.0,50.0,
-W1965160026,"Dimension, entropy and Lyapunov exponents in differentiable dynamical systems",10.1016/0378-4371(84)90280-2,1984-03-01,1984,TOAfirst,1984,1987.0,1987.0,3.0,50.0,1240.0
-W2355031603,ON THE NONCONVERGENCE PROBLEM IN COMPUTING THE CAPACITY OF STRANGE ATTRACTORS,10.7498/aps.33.437,1984-01-01,1984,TOAfirst,1984,1987.0,1987.0,3.0,50.0,
-W2065535497,State Predictability and Information Flow in Simple Chaotic Systems,10.1515/zna-1986-0607,1986-06-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,50.0,
-W2413434225,A Study Program of Chaotic Dynamics Applied to Information Processing,10.1007/978-3-642-71004-9_23,1986-01-01,1986,TOAfirst,1986,1987.0,1987.0,1.0,50.0,
-W2049550748,Time series analysis of chaotic signals,10.1016/0167-2789(87)90029-7,1987-10-01,1987,Tfirst,1987,1987.0,1987.0,0.0,50.0,517.0
-W2332387709,Statistical Model for a Chaotic System of two Kinds of Interacting Modes,10.1088/0253-6102/7/1/15,1987-01-01,1987,Tfirst,1987,1987.0,1987.0,0.0,50.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2017023649,The effect of noise on the structure of strange attractors,10.1016/0375-9601(81)90628-9,1981-09-01,1981,TOAfirst,1981,1984.0,1984.0,3.0,61.0,,0.9733,0.0266999999999999
+W1988394335,The fractal dimension of the Lorenz attractor,10.1016/0375-9601(83)90052-x,1983-11-01,1983,TOAfirst,1983,1984.0,1984.0,1.0,61.0,,0.9898,0.0101999999999999
+W2045818275,Relationship between the bulk modulus and the conductivity on a fractal,10.1103/physrevb.28.4831,1983-10-15,1983,TOAfirst,1983,1984.0,1984.0,1.0,61.0,,0.939,0.061
+W14323204,"Sensitive Dependence to Parameters, Fat Fractals, and Universal Strange Attractors",10.1007/978-3-642-46508-6_18,1984-01-01,1984,Tfirst,1984,1984.0,1984.0,0.0,61.0,,0.9517,0.0483
+W1988935769,Position space renormalisation group for directed diffusion limited aggregation,10.1088/0305-4470/17/8/009,1984-06-01,1984,Tfirst,1984,1984.0,1984.0,0.0,61.0,,0.9649,0.0351
+W2052956684,Phase transitions on fractals. II. Sierpinski gaskets,10.1088/0305-4470/17/2/028,1984-02-01,1984,Tfirst,1984,1984.0,1984.0,0.0,61.0,,0.9915,0.0084999999999999
+W2501715810,FREQUENCY SPECTRUM OF AN ELASTIC SIERPINSKI GASKET,10.1016/b978-0-444-86912-8.50040-7,1984-01-01,1984,Tfirst,1984,1984.0,1984.0,0.0,61.0,747.0,0.9617,0.0383
+W2548888583,Analysis of electric discharge with fractal dimension,10.1109/eidp.1984.7684013,1984-10-01,1984,Tfirst,1984,1984.0,1984.0,0.0,61.0,1069.0,0.9662,0.0338

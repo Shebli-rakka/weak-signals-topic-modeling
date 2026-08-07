@@ -1,18 +1,23 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W3018332606,Tourism Recommendation System based on Knowledge Graph Feature Learning,10.1109/iccmc48092.2020.iccmc-00022,2020-03-01,2020,Tlate,2020,2018.0,2020.0,0.0,109.0,257.0
-W3057815231,Event-centric Tourism Knowledge Graph—A Case Study of Hainan,10.1007/978-3-030-55130-8_1,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,109.0,257.0
-W3142803507,Hotel Recommender System based on Knowledge Graph and Collaborative Approach,10.47839/ijc.20.1.2093,2021-03-30,2021,Tlate,2021,2018.0,2021.0,0.0,109.0,257.0
-W3215365270,Travel Buddy: Travel Companion using Knowledge Graph Attention Networks,10.2139/ssrn.3867158,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,109.0,257.0
-W4200575592,A personalized attractions recommendation model based on tourism knowledge graph,10.1117/12.2625599,2021-12-09,2021,Tlate,2021,2018.0,2021.0,0.0,109.0,257.0
-W4210846605,A Travelling Recommendation System based on Knowledge Graph,10.1109/iaecst54258.2021.9695769,2021-12-10,2021,Tlate,2021,2018.0,2021.0,0.0,109.0,257.0
-W3215039417,Multi-view Graph Attention Network for Travel Recommendation,10.1016/j.eswa.2021.116234,2022-04-01,2022,Tfirst,2022,2022.0,2022.0,0.0,257.0,257.0
-W4297201084,Travelling Route Recommendation Method Based on Graph Neural Network for Improving Travel Experience,10.1142/s0218126623501025,2022-10-25,2022,Tfirst,2022,2022.0,2022.0,0.0,257.0,257.0
-W4304606360,Personalized Chinese Tourism Recommendation Algorithm Based on Knowledge Graph,10.3390/app122010226,2022-10-11,2022,Tfirst,2022,2022.0,2022.0,0.0,257.0,257.0
-W4312597818,Study on Time-sharing Reservation Recommendation System of Scenic Spots Based on Relationship Graph,10.1109/cost57098.2022.00014,2022-08-01,2022,Tfirst,2022,2022.0,2022.0,0.0,257.0,257.0
-W4312955273,Knowledge Graph-based Conversational Recommender System in Travel,10.1109/ijcnn55064.2022.9892176,2022-07-18,2022,Tfirst,2022,2022.0,2022.0,0.0,257.0,257.0
-W4313287944,A Knowledge Graph Convolutional Networks Method for Countryside Ecological Patterns Recommendation by Mining Geographical Features,10.3390/ijgi11120625,2022-12-15,2022,Tlate,2022,2018.0,2022.0,0.0,109.0,257.0
-W4327631899,An Improved Dual-Channel Deep Q-Network Model for Tourism Recommendation,10.1089/big.2021.0353,2023-08-01,2023,Tlate,2023,2022.0,2023.0,0.0,257.0,257.0
-W4382052891,Tourism Event Knowledge Graph for Attractions Recommendation,10.1109/icccbda56900.2023.10154876,2023-04-26,2023,Tlate,2023,2022.0,2023.0,0.0,257.0,257.0
-W4386867901,Travel recommendation system using graph neural networks,10.33545/27076571.2023.v4.i2a.66,2023-07-01,2023,Tlate,2023,2022.0,2023.0,0.0,257.0,257.0
-W4391103910,Geography-aware Heterogeneous Graph Contrastive Learning for Travel Recommendation,10.1145/3641277,2024-01-22,2024,Tlate,2024,2022.0,2024.0,0.0,257.0,257.0
-W4392558162,MMKG-PAR: Multi-Modal Knowledge Graphs-Based Personalized Attraction Recommendation,10.3390/su16052211,2024-03-06,2024,Tlate,2024,2022.0,2024.0,0.0,257.0,257.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2891563063,Travel Attractions Recommendation with Travel Spatial-Temporal Knowledge Graphs,10.1007/978-981-13-2206-8_19,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,168.0,389.0,0.9974,0.0026
+W2892473650,Tourist Attraction Recommendation Based on Knowledge Graph,10.1007/978-3-030-00828-4_9,2018-01-01,2018,Tlate,2018,2017.0,2018.0,0.0,168.0,389.0,0.9993,0.0007
+W3018332606,Tourism Recommendation System based on Knowledge Graph Feature Learning,10.1109/iccmc48092.2020.iccmc-00022,2020-03-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,389.0,389.0,0.9817,0.0182999999999999
+W3057815231,Event-centric Tourism Knowledge Graph—A Case Study of Hainan,10.1007/978-3-030-55130-8_1,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,389.0,389.0,0.998,0.002
+W3142803507,Hotel Recommender System based on Knowledge Graph and Collaborative Approach,10.47839/ijc.20.1.2093,2021-03-30,2021,Tfirst,2021,2021.0,2021.0,0.0,389.0,389.0,0.9482,0.0517999999999999
+W3215365270,Travel Buddy: Travel Companion using Knowledge Graph Attention Networks,10.2139/ssrn.3867158,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,389.0,389.0,0.9839,0.0161
+W4200575592,A personalized attractions recommendation model based on tourism knowledge graph,10.1117/12.2625599,2021-12-09,2021,Tfirst,2021,2021.0,2021.0,0.0,389.0,389.0,0.967,0.033
+W4210846605,A Travelling Recommendation System based on Knowledge Graph,10.1109/iaecst54258.2021.9695769,2021-12-10,2021,Tfirst,2021,2021.0,2021.0,0.0,389.0,389.0,0.9911,0.0089
+W3215039417,Multi-view Graph Attention Network for Travel Recommendation,10.1016/j.eswa.2021.116234,2022-04-01,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.996,0.004
+W4224316552,DTCRSKG: A Deep Travel Conversational Recommender System Incorporating Knowledge Graph,10.3390/math10091402,2022-04-22,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.9865,0.0134999999999999
+W4297201084,Travelling Route Recommendation Method Based on Graph Neural Network for Improving Travel Experience,10.1142/s0218126623501025,2022-10-25,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.9799,0.0201
+W4304606360,Personalized Chinese Tourism Recommendation Algorithm Based on Knowledge Graph,10.3390/app122010226,2022-10-11,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.9984,0.0016
+W4312597818,Study on Time-sharing Reservation Recommendation System of Scenic Spots Based on Relationship Graph,10.1109/cost57098.2022.00014,2022-08-01,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.9902,0.0098
+W4312955273,Knowledge Graph-based Conversational Recommender System in Travel,10.1109/ijcnn55064.2022.9892176,2022-07-18,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.9919,0.0080999999999999
+W4313287944,A Knowledge Graph Convolutional Networks Method for Countryside Ecological Patterns Recommendation by Mining Geographical Features,10.3390/ijgi11120625,2022-12-15,2022,Tlate,2022,2021.0,2022.0,0.0,389.0,389.0,0.9719,0.0281
+W4321597828,Precise Recommendation Method of Suitable Planting Areas of Maize Varieties Based on Knowledge Graph,10.3390/agriculture13030526,2023-02-22,2023,Tlate,2023,2021.0,2023.0,0.0,389.0,389.0,0.949,0.051
+W4327631899,An Improved Dual-Channel Deep Q-Network Model for Tourism Recommendation,10.1089/big.2021.0353,2023-08-01,2023,Tlate,2023,2021.0,2023.0,0.0,389.0,389.0,0.938,0.062
+W4382052891,Tourism Event Knowledge Graph for Attractions Recommendation,10.1109/icccbda56900.2023.10154876,2023-04-26,2023,Tlate,2023,2021.0,2023.0,0.0,389.0,389.0,0.9996,0.0003999999999999
+W4386867901,Travel recommendation system using graph neural networks,10.33545/27076571.2023.v4.i2a.66,2023-07-01,2023,Tlate,2023,2021.0,2023.0,0.0,389.0,389.0,0.9537,0.0463
+W4388262306,Few-shot learning-based lesser-known POI category estimation based on syntactic and semantic information,10.1109/access.2023.3327636,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,389.0,389.0,0.9918,0.0081999999999999
+W4391103910,Geography-aware Heterogeneous Graph Contrastive Learning for Travel Recommendation,10.1145/3641277,2024-01-22,2024,Tlate,2024,2021.0,2024.0,0.0,389.0,389.0,0.9944,0.0056
+W4392558162,MMKG-PAR: Multi-Modal Knowledge Graphs-Based Personalized Attraction Recommendation,10.3390/su16052211,2024-03-06,2024,Tlate,2024,2021.0,2024.0,0.0,389.0,389.0,0.9979,0.0020999999999999

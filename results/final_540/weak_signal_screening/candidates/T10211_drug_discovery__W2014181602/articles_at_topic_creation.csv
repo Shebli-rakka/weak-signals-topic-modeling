@@ -1,7 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1521970253,Relationships between Chemical Structure and Biological Activity,10.1007/978-3-642-93155-0_17,1980-01-01,1980,TOAfirst,1980,1993.0,1993.0,13.0,302.0,
-W2060284559,Use of molecular negentropy to encode structure governing biological activity,10.1002/jps.2600690717,1980-07-01,1980,TOAfirst,1980,1993.0,1993.0,13.0,302.0,
-W2014181602,The use of mass spectrometric data to predict biological activity,10.1002/bms.1200080916,1981-09-01,1981,TOAfirst,1981,1993.0,1993.0,12.0,302.0,
-W2074355153,Anwendung “künstlicher Intelligenz”in der Chemie;Computersimulationen von Struktur‐Eigenschafts‐Beziehungen,10.1002/zfch.19880280203,1988-02-01,1988,TOAfirst,1988,1993.0,1993.0,5.0,302.0,
-W2132433713,Computer assisted structure–taste studies on sulfamates by pattern recognition method using graph theoretical invariants,10.1002/jcc.540090609,1988-09-01,1988,TOAfirst,1988,1993.0,1993.0,5.0,302.0,
-W2005162839,DNA and peptide sequences and chemical processes multivariately modelled by principal component analysis and partial least-squares projections to latent structures,10.1016/0003-2670(93)80437-p,1993-05-01,1993,Tfirst,1993,1993.0,1993.0,0.0,302.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2014181602,The use of mass spectrometric data to predict biological activity,10.1002/bms.1200080916,1981-09-01,1981,TOAfirst,1981,1996.0,1996.0,15.0,374.0,,0.9861,0.0139
+W1976469309,The beauty of molecular surfaces as revealed by self-organizing neural networks,10.1016/0263-7855(94)80073-1,1994-06-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,374.0,,0.9344,0.0655999999999999
+W2077976363,Self-organizing maps and molecular similarity,10.1016/0263-7855(94)00007-f,1995-02-01,1995,TOAfirst,1995,1996.0,1996.0,1.0,374.0,2023.0,0.9738,0.0262
+W1827045696,A New Nonlinear Neural Mapping Technique for Visual Exploration of QSAR Data,10.1016/b978-012213815-7/50011-x,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,374.0,,0.9608,0.0392
+W2026762398,Designing Molecules with Specific Properties from Intercommunicating Hybrid Systems,10.1021/ci960022y,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,374.0,,0.9975,0.0024999999999999
+W2077583250,Locating Biologically Active Compounds in Medium-Sized Heterogeneous Datasets by Topological Autocorrelation Vectors: Dopamine and Benzodiazepine Agonists,10.1021/ci960346m,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,374.0,,0.999,0.001
+W610608852,Genetic Algorithms in Molecular Modeling,10.1016/b978-0-12-213810-2.x5000-2,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,374.0,,0.9352,0.0647999999999999
+W965437993,Evaluation of Molecular Surface Properties Using a Kohonen Neural Network,10.1016/b978-012213815-7/50010-8,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,374.0,,0.9998,0.0001999999999999

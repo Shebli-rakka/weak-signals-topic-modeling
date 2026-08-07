@@ -1,0 +1,50 @@
+{
+  "TA": "1995",
+  "candidate_id": "T10211_drug_discovery__W2013125897",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TODlate": 6,
+      "Tlate": 14
+    },
+    "articles_at_topic_creation": 10,
+    "articles_in_same_final_topic": 29,
+    "articles_integrated_after_creation": 20,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 9,
+      "Tfirst": 1
+    }
+  },
+  "date": "1995-03-01",
+  "doi": "10.1016/0022-2860(95)08558-d",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 529,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 1995,
+    "TI": 2003.0,
+    "TT": 2003.0,
+    "final_global_topic_id": 304.0,
+    "global_topic_id_at_TI": 304.0,
+    "integration_delay_years": 8.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Spectroscopic investigations of synthetic beta amyloid peptides of Alzheimer's disease",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2013125897",
+  "year": 1995
+}

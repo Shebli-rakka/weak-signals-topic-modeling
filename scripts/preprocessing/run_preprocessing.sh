@@ -14,7 +14,6 @@ INPUT_DIR="${PREPROCESSING_INPUT_DIR:-}"
 OUTPUT_DIR="${PREPROCESSING_OUTPUT_DIR:-${REPOSITORY_ROOT}/results/preprocessing}"
 PYTHON_BIN="${PREPROCESSING_PYTHON:-python3}"
 TOPICS="${PREPROCESSING_TOPICS:-T10320,T11273,T10211}"
-APPLY_DISTANCE_FILTER="${PREPROCESSING_APPLY_DISTANCE_FILTER:-true}"
 DISTANCE_THRESHOLD="${PREPROCESSING_DISTANCE_THRESHOLD:-0.1}"
 MIN_YEAR="${PREPROCESSING_MIN_YEAR:-1980}"
 MIN_WORDS="${PREPROCESSING_MIN_WORDS:-20}"
@@ -33,7 +32,6 @@ run_filtering() {
   "${PYTHON_BIN}" "${REPOSITORY_ROOT}/scripts/preprocessing/filter_separate_topics.py" \
     --input-dir "${INPUT_DIR}" \
     --output-dir "${OUTPUT_DIR}" \
-    --apply-distance-filter "${APPLY_DISTANCE_FILTER}" \
     --distance-threshold "${DISTANCE_THRESHOLD}" \
     --min-year "${MIN_YEAR}" \
     --min-words "${MIN_WORDS}" \

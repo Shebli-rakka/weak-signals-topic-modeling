@@ -1,399 +1,483 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2148224971,Literature recommendation based on reference graph,10.1109/icacte.2010.5579583,2010-08-01,2010,TODlate,2010,2010.0,2011.0,1.0,18.0,41.0
-W1562713921,Topic-Dependent Document Ranking: Citation Network Analysis by Analogy to Memory Retrieval in the Brain,10.1007/978-3-642-21735-7_46,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,18.0,41.0
-W1828964362,Finding Relevant Papers Based on Citation Relations,10.1007/978-3-642-23535-1_35,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,18.0,41.0
-W2054902217,A Uniform Semantic Web Framework for Co-authorship Networks,10.1109/dasc.2011.159,2011-12-01,2011,Tlate,2011,2010.0,2011.0,0.0,18.0,41.0
-W2121259645,CollabSeer,10.1145/1998076.1998121,2011-06-13,2011,Tlate,2011,2010.0,2011.0,0.0,18.0,41.0
-W2142354303,Using Bayesian networks to discover relationships between bibliometric indices. A case study of computer science and artificial intelligence journals,10.1007/s11192-011-0486-7,2011-08-23,2011,Tlate,2011,2010.0,2011.0,0.0,18.0,41.0
-W2170359906,Mining Research Topic-Related Influence between Academia and Industry,10.1007/978-3-642-23783-6_2,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,18.0,41.0
-W100235795,Modeling Collaborative Knowledge of Publishing Activities for Research Recommendation,10.1007/978-3-642-34630-9_5,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W1509465329,Computing Scientometrics in Large-Scale Academic Search Engines with MapReduce,10.1007/978-3-642-35063-4_44,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W2060886272,Exploiting Scholar��s Background Knowledge to Improve Recommender System for Digital Libraries,10.4156/jdcta.vol6.issue22.12,2012-12-31,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W2093945069,Enhancing citation recommendation with various evidences,10.1109/fskd.2012.6234002,2012-05-01,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W2119717503,Topic-Centric Recommender Systems for Bibliographic Datasets,10.1007/978-3-642-35527-1_57,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W2124610812,A multi-criteria hybrid citation recommendation system based on linked data,10.1109/iccke.2012.6395393,2012-10-01,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W2157579779,Link Prediction in Social Network Using Co-clustering Based Approach,10.1109/waina.2012.189,2012-03-01,2012,Tlate,2012,2010.0,2012.0,0.0,18.0,41.0
-W142875750,"Ranking Scientific Articles by Exploiting Citations, Authors, Journals, and Time Information",10.1609/aaai.v27i1.8627,2013-06-30,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W17454506,A Fast Algorithm for Predicting Topics of Scientific Papers Based on Co-authorship Graph Model,10.1007/978-3-642-34300-1_8,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W1964831508,ResearchBroker,10.1145/2441955.2441957,2013-02-23,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W1970572480,Introducing Docear's research paper recommender system,10.1145/2467696.2467786,2013-07-22,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W1982077547,A unified graph model for personalized query-oriented reference paper recommendation,10.1145/2505515.2507831,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W1997249077,Discovering influential authors in heterogeneous academic networks by a co-ranking method,10.1145/2505515.2505534,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2025672729,OverCite,10.1145/2492517.2500255,2013-08-25,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2039612391,Analyzing future communities in growing citation networks,10.1145/2513549.2513553,2013-10-28,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2059719146,2013 international workshop on computational scientometrics,10.1145/2505515.2505809,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2067240625,A Novel Method for Mining the Advisor-Student Relationships in Academic Social Network,10.4028/www.scientific.net/amr.655-657.1795,2013-01-25,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2076941457,Who Needs Replication?,10.11139/cj.30.1.10-15,2013-01-31,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2103829868,Using Link Prediction to Estimate the Collaborative Influence of Researchers,10.1109/escience.2013.32,2013-10-01,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W2163089586,Exploiting potential citation papers in scholarly paper recommendation,10.1145/2467696.2467701,2013-07-22,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W4001208,Trend Based Vertex Similarity for Academic Collaboration Recommendation,10.1007/978-3-642-40495-5_2,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,18.0,41.0
-W130690153,Relatedness measures between conferences in computer science,10.1145/2567948.2579035,2014-04-07,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W1483710101,A novel personalized academic venue hybrid recommender,10.1109/cinti.2014.7028720,2014-11-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W1515010318,Future Collaboration Prediction in Co-authorship Network,10.1109/iceccs.2014.45,2014-12-18,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W1564324713,A profile‐boosted research analytics framework to recommend journals for manuscripts,10.1002/asi.23150,2014-05-07,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W1982893092,Cross-Domain Scientific Collaborations Prediction with Citation Information,10.1109/compsacw.2014.127,2014-07-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W1982921899,Recommending funding collaborators with scholar social networks,10.1109/dsaa.2014.7058062,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W1997254067,Analyzing future communities in growing citation networks,10.1016/j.knosys.2014.04.036,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W2002604366,Recommending missing citations for newly granted patents,10.1109/dsaa.2014.7058110,2014-10-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W2011031351,New methods for calculating trend-based vertex similarity for collaboration recommendation,10.15625/1813-9663/29/4/4341,2014-01-16,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W2025194265,Contents and time sensitive document ranking of scientific literature,10.1016/j.joi.2014.04.006,2014-07-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W2029099433,Full-text based context-rich heterogeneous network mining approach for citation recommendation,10.5555/2740769.2740831,2014-09-08,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W2062424259,Tri-Rank: An Authority Ranking Framework in Heterogeneous Academic Networks by Mutual Reinforce,10.1109/ictai.2014.80,2014-11-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W2086191743,Assessing Document Relevance by Modeling Citation Networks with Probabilistic Graphs,10.1016/j.procs.2014.10.013,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W2094864959,CitNetExplorer: A new software tool for analyzing and visualizing citation networks,10.1016/j.joi.2014.07.006,2014-10-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W2095274250,Scientific Research Collaboration Hypernetwork Modeling and Node Importance Measuring,10.1109/icmecg.2014.31,2014-10-01,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W4231105674,Future Collaboration Prediction in Co-authorship Network,10.1109/eco-friendly.2014.45,2014-12-01,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W4242615813,Full-text based context-rich heterogeneous network mining approach for citation recommendation,10.1109/jcdl.2014.6970191,2014-09-01,2014,Tlate,2014,2010.0,2014.0,0.0,18.0,41.0
-W4251014909,New methods for calculating trend-based vertex similarity for collaboration recommendation,10.15625/jcc.v29i4.4341,2014-01-16,2014,Tfirst,2014,2014.0,2014.0,0.0,41.0,41.0
-W2130287326,The Architecture and Datasets of Docear's Research Paper Recommender System,10.1045/november14-beel,2014-11-01,2014,TODlate,2014,2010.0,2015.0,1.0,18.0,41.0
-W1480013115,DiSCern: A diversified citation recommendation system for scientific queries,10.1109/icde.2015.7113314,2015-04-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W1905577015,Exploiting heterogeneous scientific literature networks to combat ranking bias: Evidence from the computational linguistics area,10.1002/asi.23463,2015-06-24,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W1932168181,AVER,10.1145/2740908.2741738,2015-05-18,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2175496004,A Personalization-Oriented Academic Literature Recommendation Method,10.5334/dsj-2015-017,2015-05-22,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2248458545,Examining influences of publication dates on citation recommendation systems,10.1109/fskd.2015.7382149,2015-08-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2260151140,SimCS: An Effective Method to Compute Similarity of Scientific Papers Based on Contribution Scores,10.1587/transinf.2015edl8131,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2275558987,Dispersion Based Similarity for Mining Similar Papers in Citation Network,10.1109/icdmw.2015.166,2015-11-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2294512233,Where to Begin? Using Network Analytics for the Recommendation of Scientific Papers,10.1007/978-3-319-22747-4_10,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2295307921,Academic Paper Recommendation Based on Heterogeneous Graph,10.1007/978-3-319-25816-4_31,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2295380190,Ranking Scientific Articles over Heterogeneous Academic Network,10.1109/skg.2015.51,2015-08-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2540838803,Collaboration Prediction in Heterogeneous Information Networks,10.1109/smartcity.2015.71,2015-12-01,2015,Tlate,2015,2014.0,2015.0,0.0,41.0,41.0
-W2963810545,CITEX: A new citation index to measure the relative importance of authors and papers in scientific publications,10.1109/icc.2015.7248495,2015-06-01,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W926830766,A Neural Probabilistic Model for Context Based Citation Recommendation,10.1609/aaai.v29i1.9528,2015-02-19,2015,Tlate,2015,2010.0,2015.0,0.0,18.0,41.0
-W2191466049,SimCC: A novel method to consider both content and citations for computing similarity of scientific papers,10.1016/j.ins.2015.12.001,2016-03-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2336512584,A Query-oriented Approach for Relevance in Citation Networks,10.1145/2872518.2890518,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2344535803,Scientific Article Recommendation: Exploiting Common Author Relations and Historical Preferences,10.1109/tbdata.2016.2555318,2016-06-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2465787853,Author2Vec,10.1145/2872518.2889382,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,41.0,41.0
-W2519092575,Predicating paper influence in academic network,10.1109/cscwd.2016.7566047,2016-05-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2519468781,Academic Paper Recommendation Based on Community Detection in Citation-Collaboration Networks,10.1007/978-3-319-45817-5_10,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2522915018,A Domain-Driven Literature Retrieval Method for Systematic Brain Informatics,10.1007/978-3-319-47103-7_18,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2522918725,AdaWIRL: A Novel Bayesian Ranking Approach for Personal Big-Hit Paper Prediction,10.1007/978-3-319-39958-4_27,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2554936549,A platform for identifying experts and paper retrieval in citation networks,10.5555/3192424.3192677,2016-08-18,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2557342800,Flows of Knowledge in Citation Networks,10.1007/978-3-319-50901-3_13,2016-11-30,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2560959782,Rough co-citation as a measure of relationship to expand co-citation networks for scientific paper searches,10.1002/pra2.2016.14505301131,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2583130930,A Comparative Analysis of Network-Based Similarity Measures for Scientific Paper Recommendations,10.1109/enic.2016.011,2016-09-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2585718388,Context-Specific Recommendation System for Predicting Similar PubMed Articles,10.1109/icdmw.2016.0146,2016-12-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2592615259,Finding Influential Papers in Citation Networks,10.1109/dsc.2016.55,2016-06-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2596049410,"Visualization, analysis and structural pattern infusion of DBLP co-authorship network using Gephi",10.1109/ngct.2016.7877466,2016-10-01,2016,Tlate,2016,2014.0,2016.0,0.0,41.0,41.0
-W3121226486,"Bibliographic analysis on research publications using authors, categorical labels and the citation network",10.1007/s10994-016-5554-z,2016-03-11,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W4238152770,A platform for identifying experts and paper retrieval in citation networks,10.1109/asonam.2016.7752417,2016-08-01,2016,Tlate,2016,2010.0,2016.0,0.0,18.0,41.0
-W2417417885,Mining Advisor-Advisee Relationships in Scholarly Big Data,10.1145/2910896.2925435,2016-06-19,2016,TODlate,2016,2014.0,2017.0,1.0,41.0,41.0
-W2592806513,Inferring Advisor-Student Relationships from Publication Networks Based on Approximate MaxConfidence Measure,10.1155/2017/8135464,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2604213103,FairScholar: Balancing Relevance and Diversity for Scientific Paper Recommendation,10.1007/978-3-319-56608-5_76,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2604227417,Paper2vec: Combining Graph and Text Information for Scientific Paper Representation,10.1007/978-3-319-56608-5_30,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2608114468,Coauthorship network-based literature recommendation with topic model,10.1108/oir-06-2016-0166,2017-06-12,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2609338574,From Citation Network to Study Map,10.1145/3041021.3053059,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2612281806,Scientific Article Recommendation by using Distributed Representations of Text and Graph,10.1145/3041021.3053062,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2613217977,Co-author Recommender System,10.1007/978-3-319-56829-4_18,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2614046775,Shifu,10.1145/3041021.3054159,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2623833065,Building hybrid Scientific similarity networks using research papers and social networks,10.1016/j.procs.2017.05.274,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2724398475,Exploiting Fine-Grained Co-Authorship for Personalized Citation Recommendation,10.1109/access.2017.2721934,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2729836165,Personalized Research Paper Recommendation using Deep Learning,10.1145/3079628.3079708,2017-07-09,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2740348562,Learning to predict citation-based impact measures,10.5555/3200334.3200341,2017-06-19,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2740900805,Neural Citation Network for Context-Aware Citation Recommendation,10.1145/3077136.3080730,2017-08-07,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2745591971,Chemical Reactant Recommendation Using a Network of Organic Chemistry,10.1145/3109859.3109895,2017-08-27,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2763807380,A collaborative approach for research paper recommender system,10.1371/journal.pone.0184516,2017-10-05,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2765320439,Research collaboration prediction and recommendation based on network embedding in co‐authorship networks,10.1002/pra2.2017.14505401182,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2766056648,Academic Access Data Analysis for Literature Recommendation,10.1007/978-3-319-68699-8_4,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2770022692,An Analysis of Citation Recommender Systems,10.1145/3110025.3110150,2017-07-31,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2770098434,Towards a Social Trust Based Measure of Scientific Productivity,10.1145/3110025.3110082,2017-07-31,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2770804468,A Supervised Learning Method for Prediction Citation Count of Scientists in Citation Networks,10.1145/3110025.3110160,2017-07-31,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W2787483775,"Academic Community Explorer (ACE) for Syntactic, Semantic and Pragmatic Document Analysis",10.1109/icdar.2017.51,2017-11-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W3105854860,Quantifying and suppressing ranking bias in a large citation network,10.1016/j.joi.2017.05.014,2017-08-01,2017,Tlate,2017,2010.0,2017.0,0.0,18.0,41.0
-W3135952444,Representing a Content-based link Prediction Algorithm in Scientific Social Networks,10.7508/jist.2017.19.001,2017-10-01,2017,Tlate,2017,2014.0,2017.0,0.0,41.0,41.0
-W2751688341,Recommendation for Cross-Disciplinary Collaboration Based on Potential Research Field Discovery,10.1109/cbd.2017.67,2017-08-01,2017,TODlate,2017,2010.0,2018.0,1.0,18.0,41.0
-W2765431210,Academic paper recommender system using multilevel simultaneous citation networks,10.1016/j.dss.2017.10.011,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2772486182,PAVE: Personalized Academic Venue recommendation Exploiting co-publication networks,10.1016/j.jnca.2017.12.004,2018-02-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2776421527,Query-Focused Personalized Citation Recommendation With Mutually Reinforced Ranking,10.1109/access.2017.2787179,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2789032889,Generative Adversarial Network Based Heterogeneous Bibliographic Network Representation for Personalized Citation Recommendation,10.1609/aaai.v32i1.12037,2018-04-26,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2789365706,CITEWERTs: A System Combining Cite-Worthiness with Citation Recommendation,10.1007/978-3-319-76941-7_82,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2793544332,Link prediction for interdisciplinary collaboration via co-authorship network,10.1007/s13278-018-0501-6,2018-03-27,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2798621783,Cross-language Citation Recommendation via Hierarchical Representation Learning on Heterogeneous Graph,10.1145/3209978.3210032,2018-06-27,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2802966978,A Three-Layered Mutually Reinforced Model for Personalized Citation Recommendation,10.1109/tnnls.2018.2817245,2018-12-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2804452400,Global citation recommendation using knowledge graphs,10.3233/jifs-169493,2018-05-24,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2805128757,Ranking Scientific Papers and Venues in Heterogeneous Academic Networks by Mutual Reinforcement,10.1145/3197026.3197070,2018-05-23,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2806865696,Cross-language Citation Recommendation via Publication Content and Citation Representation Fusion,10.1145/3197026.3203898,2018-05-23,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2807177649,Recommending Co-authorship via Network Embeddings and Feature Engineering,10.1145/3197026.3203911,2018-05-23,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2807563359,Citation Recommendation Using Distributed Representation of Discourse Facets in Scientific Articles,10.1145/3197026.3197059,2018-05-23,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2807639072,Editor matching for academic journals through rich semantic network development,10.1109/sieds.2018.8374753,2018-04-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2859124246,Citation Function Classification Based on Ontologies and Convolutional Neural Networks,10.1007/978-3-319-95522-3_10,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2883199673,Research Paper Recommender Systems on Big Scholarly Data,10.1007/978-3-319-97289-3_20,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2884209963,Identifying advisor-advisee relationships from co-author networks via a novel deep model,10.1016/j.ins.2018.07.064,2018-10-01,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2886659220,Recommending authors and papers based on ACTTM community and bilayer citation network,10.1109/cc.2018.8424608,2018-07-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2887678204,Document- and Keyword-based Author Co-citation Analysis,10.2478/dim-2018-0009,2018-09-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2889465551,PePSI: Personalized Prediction of Scholars’ Impact in Heterogeneous Temporal Academic Networks,10.1109/access.2018.2863938,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2891115359,Query-oriented citation recommendation based on network correlation,10.3233/jifs-172039,2018-10-27,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2892511454,Using citation-context to reduce topic drifting on pure citation-based recommendation,10.1145/3240323.3240379,2018-09-27,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2895425213,Contributive Research,10.1145/3240431.3240435,2018-10-03,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2895692483,A LSTM Based Model for Personalized Context-Aware Citation Recommendation,10.1109/access.2018.2872730,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,18.0,41.0
-W2899173160,Identifying Prominent Authors from Scientific Collaboration Multiplex Social Networks,10.1007/978-981-13-2324-9_29,2018-11-03,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2905614987,Research collaboration model in academic social networks,10.1080/17517575.2018.1556812,2018-12-20,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2907921960,Joint Node-Edge Network Embedding for Link Prediction,10.1007/978-3-030-11027-7_3,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2908075458,Co-authorship Network Embedding and Recommending Collaborators via Network Embedding,10.1007/978-3-030-11027-7_4,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2951074736,Visualizing Co-Authorship Social Networks and Collaboration Recommendations With CNARe,10.4018/978-1-5225-2814-2.ch011,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,41.0,41.0
-W2586960503,Recommendation of research papers in DBpia: A Hybrid approach exploiting content and collaborative data,10.1109/smc.2016.7844691,2016-10-01,2016,TODlate,2016,2010.0,2019.0,3.0,18.0,41.0
-W2905223067,Collaboration Network Analysis Based on Normalized Citation Count and Eigenvector Centrality,10.4018/ijrsda.2019010104,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2905586594,Bibliographic Network Representation Based Personalized Citation Recommendation,10.1109/access.2018.2885507,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2907230994,Scientific Paper Recommendation: A Survey,10.1109/access.2018.2890388,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2909129151,A Review on Personalized Academic Paper Recommendation,10.5539/cis.v12n1p33,2019-01-18,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2910026207,Dual network embedding for representing research interests in the link prediction problem on co-authorship networks,10.7717/peerj-cs.172,2019-01-21,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2912817456,Link Prediction in Co-authorship Networks Using Scopus Data,10.1007/978-3-030-11680-4_10,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2915262604,Citation Recommendation as Edge Prediction in Heterogeneous Bibliographic Network: A Network Representation Approach,10.1109/access.2019.2899907,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2918188868,A Hybrid Approach Toward Research Paper Recommendation Using Centrality Measures and Author Ranking,10.1109/access.2019.2900520,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2923988880,Personalised Reranking of Paper Recommendations Using Paper Content and User Behavior,10.1145/3312528,2019-03-16,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2924329464,Academic Venue Recommendations Based on Similarity Learning of an Extended Nearby Citation Network,10.1109/access.2019.2906106,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2926059331,Ranking scientific articles based on bibliometric networks with a weighting scheme,10.1016/j.joi.2019.03.013,2019-05-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2943316512,A Case Study on A Miner Dataset: Identifying leading research through various Models,10.21817/indjcse/2019/v10i1/191002017,2019-04-30,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2946190525,A novel hybrid publication recommendation system using compound information,10.1007/s11280-019-00687-9,2019-05-17,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2947878167,Towards Award Prediction Based on Big Data Co-author Network,10.1109/icccbda.2019.8725612,2019-04-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2948511598,Link Prediction Regression for Weighted Co-authorship Networks,10.1007/978-3-030-20518-8_55,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2948864564,Attention-Based Personalized Encoder-Decoder Model for Local Citation Recommendation,10.1155/2019/1232581,2019-06-03,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2952059922,Personalized Scientific Paper Recommendation Based on Heterogeneous Graph Representation,10.1109/access.2019.2923293,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2952667294,Extended co-citation search: Graph-based document retrieval on a co-citation network containing citation context information,10.1016/j.ipm.2019.05.007,2019-11-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2955196807,Link Definition Ameliorating Community Detection in Collaboration Networks,10.3389/fdata.2019.00022,2019-06-26,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2960306074,Exploring Scientists’ Research Behaviors Based on LDA,10.1007/978-3-030-22868-2_14,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2965416129,Higher School of Economics Co-Authorship Network Study,10.1109/cais.2019.8769556,2019-05-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2966408329,Predicting Collaborations in Co-authorship Network,10.1109/smap.2019.8864887,2019-06-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2966899020,A Multiview Clustering Approach To Identify Out-of-Scope Submissions in Peer Review,10.1109/jcdl.2019.00086,2019-06-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2968578859,Analyzing growth potential of young researchers’ h-Index and co-author networks in biological science fields,10.1117/12.2521258,2019-03-22,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2969614207,Predicting Scientific Impact via Heterogeneous Academic Network Embedding,10.1007/978-3-030-29911-8_43,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2970710933,Collective intelligence value discovery based on citation of science article,10.1504/ijcse.2019.10023460,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2972793871,Evaluation of Scholar’s Contribution to Team Based on Weighted Co-author Network,10.1007/978-981-15-0118-0_5,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2976209669,Feature-enriched author ranking in incomplete networks,10.1007/s41109-019-0182-8,2019-09-23,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2981067452,Link prediction in paper citation network to construct paper correlation graph,10.1186/s13638-019-1561-7,2019-10-16,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2981573248,A Hybrid Recommendation System in Co-authorship Networks,10.1109/idap.2019.8875989,2019-09-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W2982446255,Many-to-Many Collaborator Recommendation Based on Matching Markets Theory,10.1109/dasc/picom/cbdcom/cyberscitech.2019.00032,2019-08-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2983389028,Building a Conference Recommender System Based on SciGraph and WikiCFP,10.1007/978-3-030-33220-4_9,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2995574516,API: An Index for Quantifying a Scholar’s Academic Potential,10.1109/access.2019.2958649,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2998766128,Citation Recommendation with a Content-Sensitive DeepWalk Based Approach,10.1109/icdmw.2019.00082,2019-11-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W2999040954,Supervised Link Prediction in Co-Authorship Networks Based on Research Performance and Similarity of Research Interests and Affiliations,10.1109/icmlc48188.2019.8949320,2019-07-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W3003117292,Predicting Collaboration Relationships on Social Network,10.1109/ubmyk48245.2019.8965485,2019-11-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W3003952093,Dataset Recommendation via Variational Graph Autoencoder,10.1109/icdm.2019.00011,2019-11-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W3006299741,Recommending Relevant Research Articles based on Citation Graph and Textual Information,10.1109/ispcc48220.2019.8988367,2019-10-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W3007052840,RecCite: A Hybrid Approach to Recommend Potential Papers,10.1109/bigdata47090.2019.9006220,2019-12-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W3007103258,Paper Recommendation Based on Citation Relation,10.1109/bigdata47090.2019.9006200,2019-12-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W3013374655,Recommendation of Research Collaborator Based on Semantic Link Network,10.1109/skg49510.2019.00011,2019-09-01,2019,Tlate,2019,2014.0,2019.0,0.0,41.0,41.0
-W3102679464,Token-Curated Registry with Citation Graph,10.5195/ledger.2019.182,2019-12-13,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W4231801152,Document Recommendation Based on Interests of Co-authors for Brain Science,10.1007/978-3-030-32962-4_11,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W4254414927,Collective intelligence value discovery based on citation of science article,10.1504/ijcse.2019.101883,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,18.0,41.0
-W1544763578,Recommending High Utility Queries via Query-Reformulation Graph,10.1155/2015/956468,2015-01-01,2015,TODlate,2015,2014.0,2020.0,5.0,41.0,41.0
-W1960169192,Information Retrieval and Graph Analysis Approaches for Book Recommendation,10.1155/2015/926418,2015-01-01,2015,TODlate,2015,2014.0,2020.0,5.0,41.0,41.0
-W2337399039,AMiner,10.1145/2872518.2890513,2016-01-01,2016,TODlate,2016,2014.0,2020.0,4.0,41.0,41.0
-W2507464350,Finding the Needle in a Haystack: Who are the Most Central Authors Within a Domain?,10.1007/978-3-319-45153-4_79,2016-01-01,2016,TODlate,2016,2014.0,2020.0,4.0,41.0,41.0
-W2612375389,Random Walk-based Beneficial Collaborators Recommendation Exploiting Dynamic Research Interests and Academic Influence,10.1145/3041021.3051154,2017-01-01,2017,TODlate,2017,2014.0,2020.0,3.0,41.0,41.0
-W2766115035,Disciplinary assessment of scientific content by higher‐order citation mining,10.1002/pra2.2017.14505401042,2017-01-01,2017,TODlate,2017,2014.0,2020.0,3.0,41.0,41.0
-W2589264714,The Structure and Citation Landscape of IEEE Transactions on Fuzzy Systems (1994–2015),10.1109/tfuzz.2017.2672732,2018-04-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2777715678,Modeling of cross-disciplinary collaboration for potential field discovery and recommendation based on scholarly big data,10.1016/j.future.2017.12.038,2018-10-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2788725334,Camel,10.1145/3178876.3186152,2018-01-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2797995360,Heterogeneous Information Network Embedding based Personalized Query-Focused Astronomy Reference Paper Recommendation,10.2991/ijcis.11.1.44,2018-01-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2803389808,Detecting trends in academic research from a citation network using network representation learning,10.1371/journal.pone.0197260,2018-05-21,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2809069427,The contribution of cause-effect link to representing the core of scientific paper—The role of Semantic Link Network,10.1371/journal.pone.0199303,2018-06-21,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2809435178,Context-aware Academic Collaborator Recommendation,10.1145/3219819.3220050,2018-07-19,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2885840844,A unified knowledge compiler to provide support the scientific community,10.1016/j.knosys.2018.07.044,2018-12-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2895669450,A Novel Personalized Citation Recommendation Approach Based on GAN,10.1007/978-3-030-01851-1_26,2018-01-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2897298647,Homepage Augmentation by Predicting Links in Heterogenous Networks,10.1145/3269206.3269249,2018-10-17,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2900238410,Academic Community Network Analysis of Artificial Neural Network,10.1088/1757-899x/439/3/032004,2018-11-05,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2905297080,TNERec: Topic-Aware Network Embedding for Scientific Collaborator Recommendation,10.1109/smartworld.2018.00177,2018-10-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2914799454,Mining top-k Popular Datasets via a Deep Generative Model,10.1109/bigdata.2018.8621957,2018-12-01,2018,TODlate,2018,2014.0,2020.0,2.0,41.0,41.0
-W2903212270,Peer recommendation in dynamic attributed graphs,10.1016/j.eswa.2018.12.002,2019-04-01,2019,TODlate,2019,2014.0,2020.0,1.0,41.0,41.0
-W2913350752,"Academic social networks: Modeling, analysis, mining and applications",10.1016/j.jnca.2019.01.029,2019-04-01,2019,TODlate,2019,2014.0,2020.0,1.0,41.0,41.0
-W2954080034,Information Processing in Research Paper Recommender System Classes,10.4018/978-1-5225-8437-7.ch005,2019-01-01,2019,TODlate,2019,2014.0,2020.0,1.0,41.0,41.0
-W2979436055,Document recommendation based on interests of co-authors for brain science,10.1007/s13755-019-0088-y,2019-11-04,2019,TODlate,2019,2014.0,2020.0,1.0,41.0,41.0
-W2985096261,Author Set Identification via Quasi-Clique Discovery,10.1145/3357384.3357966,2019-11-03,2019,TODlate,2019,2014.0,2020.0,1.0,41.0,41.0
-W2980731290,CNAVER: A Content and Network-based Academic VEnue Recommender system,10.1016/j.knosys.2019.105092,2020-02-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W2981132250,Attribute-Aware Graph Recurrent Networks for Scholarly Friend Recommendation Based on Internet of Scholars in Scholarly Big Data,10.1109/tii.2019.2947066,2020-04-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W2982667460,Attentive Stacked Denoising Autoencoder With Bi-LSTM for Personalized Context-Aware Citation Recommendation,10.1109/taslp.2019.2949925,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W2989102295,A hybrid personalized scholarly venue recommender system integrating social network analysis and contextual similarity,10.1016/j.future.2019.11.017,2020-09-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W2997896225,HeteroRWR: A Novel Algorithm for Top-&lt;i&gt;k&lt;/i&gt; Co-Author Recommendation with Fusion of Citation Networks,10.1587/transinf.2019edp7108,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3006333391,Content-based Node2Vec for representation of papers in the scientific literature,10.1016/j.datak.2020.101794,2020-05-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3009242205,"unarXive: a large scholarly data set with publications’ full-text, annotated in-text citations, and links to metadata",10.1007/s11192-020-03382-z,2020-03-02,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3011086770,A Collaborative Approach Toward Scientific Paper Recommendation Using Citation Context,10.1109/access.2020.2980589,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3011643233,A multi-level fusion based decision support system for academic collaborator recommendation,10.1016/j.knosys.2020.105784,2020-06-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3012504363,Dynamic network embedding enhanced advisor–advisee relationship identification based on internet of scholars,10.1016/j.future.2020.03.024,2020-07-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3015494591,Structured Citation Trend Prediction Using Graph Neural Networks,10.1109/icassp40776.2020.9054769,2020-05-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3019969889,Keywords-Driven and Popularity-Aware Paper Recommendation Based on Undirected Paper Citation Graph,10.1155/2020/2085638,2020-04-24,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3020269638,Citation Recommendations Considering Content and Structural Context Embedding,10.1109/bigcomp48618.2020.0-109,2020-02-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3021784390,Metapath-Guided Credit Allocation for Identifying Representative Works,10.1145/3366424.3382672,2020-04-20,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3021829830,Fine-Grained Analysis of Bridging Social Capital with Triadic Analysis in a Co-author Network,10.1007/978-981-15-3338-9_14,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3022238032,Personalized Citation Recommendation Using an Ensemble Model of DSSM and Bibliographic Information,10.1007/978-3-030-41099-5_10,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3022312705,"Predicting future influence of papers, researchers, and venues in a dynamic academic network",10.1016/j.joi.2020.101035,2020-05-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3031353169,Deep memory network with Bi-LSTM for personalized context-aware citation recommendation,10.1016/j.neucom.2020.05.047,2020-10-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3035324702,SPECTER: Document-level Representation Learning using Citation-informed Transformers,10.18653/v1/2020.acl-main.207,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3038111897,DocCit2Vec: Citation Recommendation via Embedding of Content and Structural Contexts,10.1109/access.2020.3004599,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3043016077,A context-aware citation recommendation model with BERT and graph convolutional networks,10.1007/s11192-020-03561-y,2020-07-13,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3044384472,Deep learning in citation recommendation models survey,10.1016/j.eswa.2020.113790,2020-12-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3046588732,ConvCN: A CNN-Based Citation Network Embedding Algorithm towards Citation Recommendation,10.1145/3383583.3398609,2020-08-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3046803055,Scientific Paper Recommendation Using Author’s Dual Role Citation Relationship,10.1007/978-3-030-46931-3_12,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3083241648,S2RSCS: An Efficient Scientific Submission Recommendation System for Computer Science,10.1007/978-3-030-55789-8_17,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3091120322,A Hybrid Paper Recommendation Method by Using Heterogeneous Graph and Metadata,10.1109/ijcnn48605.2020.9206733,2020-07-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3092009239,Navigation-based candidate expansion and pretrained language models for citation recommendation,10.1007/s11192-020-03718-9,2020-10-10,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3094572050,SVD-CNN: A Convolutional Neural Network Model with Orthogonal Constraints Based on SVD for Context-Aware Citation Recommendation,10.1155/2020/5343214,2020-10-22,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3095220389,Author Contributed Representation for Scholarly Network,10.1007/978-3-030-60259-8_41,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3097319379,(Not) Part of the System: Resolving Epistemic Disconnect Through Archival Reference,10.5771/0943-7444-2020-6-441,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3098033069,Multi-task Peer-Review Score Prediction,10.18653/v1/2020.sdp-1.14,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3106777270,Attributed Collaboration Network Embedding for Academic Relationship Mining,10.1145/3409736,2020-11-24,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3113881182,A Metadata Application Profile to Structure a Scientific Database for Social Network Analysis (SNA),10.1109/conisoft50191.2020.00038,2020-11-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3116183272,An efficient approach for paper submission recommendation,10.1109/tencon50793.2020.9293909,2020-11-16,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3123849929,Directed Graph-based Researcher Recommendation by Random Walk with Restart and Cosine Similarity,10.1109/scisisis50064.2020.9322700,2020-12-05,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3127308880,Recommendation of Academic Papers based on Heterogeneous Information Networks,10.1109/aiccsa50499.2020.9316516,2020-11-01,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W3134173509,Collaborator Recommendation Based on Dynamic Attribute Network Representation Learning,10.1109/besc51023.2020.9348323,2020-11-05,2020,Tlate,2020,2014.0,2020.0,0.0,41.0,41.0
-W2800937088,VOPRec: Vector Representation Learning of Papers with Text Information and Structural Identity for Recommendation,10.1109/tetc.2018.2830698,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W2802659538,Distributed Relationship Mining over Big Scholar Data,10.1109/tetc.2018.2829772,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W2884319684,Academic Influence Aware and Multidimensional Network Analysis for Research Collaboration Navigation Based on Scholarly Big Data,10.1109/tetc.2018.2860051,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W2892199954,"Multilevel Graph-Based Decision Making in Big Scholarly Data: An Approach to Identify Expert Reviewer, Finding Quality Impact Factor, Ranking Journals and Researchers",10.1109/tetc.2018.2869458,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3087283978,A New Citation Recommendation Strategy Based on Term Functions in Related Studies Section,10.2478/jdis-2021-0022,2021-05-09,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3119669344,SIMILAR – Systematic iterative multilayer literature review method,10.1016/j.joi.2020.101111,2021-02-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3121236087,Citation Recommendation with Random Walking,10.1007/978-3-030-66093-2_4,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3121945582,S2CFT: A New Approach for Paper Submission Recommendation,10.1007/978-3-030-67731-2_41,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3124962741,Recommending scientific paper via heterogeneous knowledge embedding based attentive recurrent neural networks,10.1016/j.knosys.2021.106744,2021-03-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3127205262,A citation recommendation method based on context correlation,10.3233/ida-195041,2021-01-26,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3129186574,Interinstitutional Research Team Formation Based on Bibliographic Network Embedding,10.1155/2021/6629520,2021-02-11,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3130673365,Content-Enhanced Network Embedding for Academic Collaborator Recommendation,10.1155/2021/7035467,2021-02-25,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3131951639,Chronological citation recommendation with time preference,10.1007/s11192-021-03878-2,2021-02-14,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3136812231,A content-sensitive citation representation approach for citation recommendation,10.1007/s12652-021-03153-5,2021-03-21,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3139266014,Global citation recommendation employing generative adversarial network,10.1016/j.eswa.2021.114888,2021-10-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3152922902,HINTS: Citation Time Series Prediction for New Publications via Dynamic Heterogeneous Information Network Embedding,10.1145/3442381.3450107,2021-04-19,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3157917721,Global Citation Recommendation employing Multi-view Heterogeneous Network Embedding,10.1109/ciss50987.2021.9400311,2021-03-24,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3158256174,Academic Paper Recommendation Method Combining Heterogeneous Network and Temporal Attributes,10.1007/978-981-16-2540-4_33,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3159336892,Academic Field and Future Influence Prediction for Scholar Profile Construction,10.1007/978-981-16-1964-9_24,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3160871093,Scoring the resourcefulness of researchers using bibliographic coupling patterns,10.1016/j.joi.2021.101168,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3162745513,"Article-level classification of scientific publications: A comparison of deep learning, direct citation and bibliographic coupling",10.1371/journal.pone.0251493,2021-05-11,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3165613826,Prediction of new scientific collaborations through multiplex networks,10.1140/epjds/s13688-021-00282-x,2021-05-13,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3166765294,C-Rex: A Comprehensive System for Recommending In-Text Citations with Explanations,10.1145/3442442.3451366,2021-04-19,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3167132658,A Hybrid Personalized Scientific Paper Recommendation Approach Integrating Public Contextual Metadata,10.1109/access.2021.3086964,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3168839214,Scholar2vec: Vector Representation of Scholars for Lifetime Collaborator Prediction,10.1145/3442199,2021-04-21,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3170132730,Heterogeneous academic network embedding based multivariate random-walk model for predicting scientific impact,10.1007/s10489-021-02468-2,2021-06-05,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3170378157,Deep Learning meets Knowledge Graphs for Scholarly Data Classification,10.1145/3442442.3451361,2021-04-19,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3171727748,Paper Recommendation Based on Author-paper Interest and Graph Structure,10.1109/cscwd49262.2021.9437743,2021-05-05,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3173517142,Proximity‐aware research leadership recommendation in research collaboration via deep neural networks,10.1002/asi.24546,2021-06-28,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3174312634,Ranking Papers by their Short-Term Scientific Impact,10.1109/icde51399.2021.00190,2021-04-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3175920872,Integrating Graph-Based Document Recommendation in Digital Libraries of Theses Collection,10.1007/978-3-030-79757-7_22,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3185093206,Predicting the Global Impact of Authors from the Learning Analytics Community — A Case Study grounded in CNA,10.1109/cscs52396.2021.00078,2021-05-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3192439024,A Hybrid Approach for Paper Recommendation,10.1587/transinf.2020bdp0008,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3193488692,A Research Collaborator Recommendation Model with Role and Directed Graph,10.3156/jsoft.33.3_686,2021-08-15,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3194076621,Co-authorship Prediction Based on Temporal Graph Attention,10.1007/978-3-030-85896-4_1,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3196103614,Discovering the role model of authors by embedding research history,10.1177/01655515211034407,2021-08-11,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3196350734,An Effective Scholarly Search by Combining Inverted Indices and Structured Search With Citation Networks Analysis,10.1109/access.2021.3107939,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3200169037,Semantic Influence Score: Tracing Beautiful Minds Through Knowledge Diffusion and Derivative Works,10.1007/978-3-030-87101-7_11,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3200699326,A Weakly Supervised Academic Search Model Based on Knowledge-Enhanced Feature Representation,10.1155/2021/4411524,2021-09-22,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3202664189,An Empirical Study on Knowledge Aggregation in Academic Virtual Community Based on Deep Learning,10.2478/dim-2021-0010,2021-10-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3202897848,SmartReviews: Towards Human- and Machine-Actionable Reviews,10.1007/978-3-030-86324-1_22,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3205330218,Measurement of Interdisciplinarity: Quantifying Distance‐Based Disparity Using Node2vec,10.1002/pra2.498,2021-10-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3206340552,An Investigation of Covid-19 Papers for a Content-Based Recommendation System,10.1007/978-3-030-89899-1_16,2021-10-20,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3206671553,NeuSub: A Neural Submodular Approach for Citation Recommendation,10.1109/access.2021.3120727,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3209579372,VPALG,10.1145/3459637.3482490,2021-10-26,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3211674378,Evaluating Scholarly Impact: Towards Content-Aware Bibliometrics,10.18653/v1/2021.emnlp-main.488,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3211980212,Further improvements on estimating the popularity of recently published papers,10.1162/qss_a_00165,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3214927639,Link Prediction Between Structured Geopolitical Events: Models and Experiments,10.3389/fdata.2021.779792,2021-11-30,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3215452972,Detection of Potential Citation Clubs in Bibliographic Networks,10.1007/978-981-16-5348-3_56,2021-11-23,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3215915038,Interpretable Aspect-Aware Capsule Network for Peer Review Based Citation Count Prediction,10.1145/3466640,2021-11-24,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3217274797,Graph Embedding for Scholar Recommendation in Academic Social Networks,10.3389/fphy.2021.768006,2021-11-29,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4200033321,Personalization of the collaborator recommendation system in multi‐layer scientific social networks: A case study of ResearchGate,10.1111/exsy.12932,2021-12-30,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4205784171,CoBERT: Scientific Collaboration Prediction via Sequential Recommendation,10.1109/icdmw53433.2021.00013,2021-12-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4210803625,ISPREC: Integrated Scientific Paper Recommendation using heterogeneous information network,10.1109/ikt54664.2021.9686013,2021-12-14,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4214498981,FF-PRec: A Feature Fusion-Based Paper Recommendation Method on Academic Big Data of Heterogeneous Network,10.1109/cisai54367.2021.00114,2021-09-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4225726556,Research on Project Cooperation Prediction based on Metapath2vec,10.1145/3503928.3503940,2021-11-12,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4230433081,Conference Ranking based on Academic Network Embedding and Bipartite cross voting,10.1016/j.procs.2021.04.151,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4285327146,Cooperative Relationship Prediction between Scholars in Heterogeneous Academic Network,10.1109/hpcc-dss-smartcity-dependsys53884.2021.00356,2021-12-01,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W4321847028,HOW HAS THE LAK COMMUNITY EVOLVED IN ITS FIRST DECADE? A DETAILED MODELING THROUGH INTERACTIVE CNA SOCIOGRAMS,10.12753/2066-026x-21-080,2021-04-22,2021,Tlate,2021,2014.0,2021.0,0.0,41.0,41.0
-W3097918897,Collaborative Filtering With Network Representation Learning for Citation Recommendation,10.1109/tbdata.2020.3034976,2022-10-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W3201602502,Citation recommendation using semantic representation of cited papers’ relations and content,10.1016/j.eswa.2021.115826,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W3217006972,Local Citation Recommendation with Hierarchical-Attention Text Encoder and SciBERT-Based Reranking,10.1007/978-3-030-99736-6_19,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W3217437816,Citation Network Applications in a Scientific Co-authorship Recommender System,10.1007/978-3-031-16500-9_24,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4200595950,Heterogeneous dynamical academic network for learning scientific impact propagation,10.1016/j.knosys.2021.107839,2022-02-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4206478093,Combining Citation Network Information and Text Similarity for Research Article Recommender Systems,10.1109/access.2021.3137960,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4206794059,IRIS: Learning the Underlying Information of Scientific Research Interests Using Heterogeneous Network Representation,10.24251/hicss.2022.344,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4210346896,Academic Collaborator Recommendation Based on Attributed Network Embedding,10.2478/jdis-2022-0005,2022-02-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4210369546,Deep learning based dual encoder retrieval model for citation recommendation,10.1016/j.techfore.2022.121545,2022-04-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4210849987,A scientific research topic trend prediction model based on multi‐LSTM and graph convolutional network,10.1002/int.22846,2022-02-09,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4210896246,Heterogeneous Information Network enhanced Academic Paper Recommendation,10.1109/scset55041.2022.00067,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4220780553,Assessing Network Representations for Identifying Interdisciplinarity,10.1145/3487553.3524653,2022-04-25,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4221129909,Dual Attention Model for Citation Recommendation with Analyses on Explainability of Attention Mechanisms and Qualitative Experiments,10.1162/coli_a_00438,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4224121201,Recommendation System for Research Studies Based on GCR,10.1109/mecon53876.2022.9751920,2022-03-10,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4224242992,GraphCite: Citation Intent Classification in Scientific Publications via Graph Embeddings,10.1145/3487553.3524657,2022-04-25,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4224244258,PSRMTE: Paper submission recommendation using mixtures of transformer,10.1016/j.eswa.2022.117096,2022-09-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4226343674,Keywords-Driven Paper Recommendation Based on Mobile Edge Computing Environment Framework,10.1155/2022/3943419,2022-04-08,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4226445050,SciNoBo: A Hierarchical Multi-Label Classifier of Scientific Publications,10.1145/3487553.3524677,2022-04-25,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4281608944,Mutually reinforced network embedding: An integrated approach to research paper recommendation,10.1016/j.eswa.2022.117616,2022-10-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4281628828,Pre-trained transformer-based citation context-aware citation network embeddings,10.1145/3529372.3533290,2022-06-20,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4281655610,Recommending scientific datasets using author networks in ensemble methods,10.3233/ds-220056,2022-07-20,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4281964506,Discovering Interdisciplinary Research Based on Neural Networks,10.3389/fbioe.2022.908733,2022-06-03,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4283381968,Quantifying the structural and temporal characteristics of negative links in signed citation networks,10.1016/j.ipm.2022.102996,2022-07-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4283798273,DisenCite: Graph-Based Disentangled Representation Learning for Context-Specific Citation Generation,10.1609/aaai.v36i10.21397,2022-06-28,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4284677343,DeSCoVeR: Debiased Semantic Context Prior for Venue Recommendation,10.1145/3477495.3531877,2022-07-06,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4285216898,Collaboration Prediction Based on Multilayer All-Author Tripartite Citation Networks: A Case Study of Gene Editing,10.2139/ssrn.4121285,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4285818902,Learning Advisor-Advisee Relationship from Multiplex Network Structure,10.1007/978-3-031-10989-8_9,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4285820222,Scientific Item Recommendation Using a Citation Network,10.1007/978-3-031-10986-7_38,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4285820457,Hypergraph-Based Academic Paper Recommendation,10.1007/978-3-031-10989-8_36,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4286544467,Joint Embedding Multiple Feature and Rule for Paper Recommendation,10.1007/978-981-19-4549-6_5,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4287883446,Thesis Intelligent Evaluation Model based on Heterogeneous Graph Neural Network,10.1109/icetci55101.2022.9832389,2022-05-27,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4288468799,A Heterogeneous Network Representation Learning Approach for Academic Behavior Prediction,10.1007/978-3-031-12423-5_20,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4288738895,Institutional collaboration recommendation: An expertise-based framework using NLP and network analysis,10.1016/j.eswa.2022.118317,2022-12-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4289533951,Subspace Embedding Based New Paper Recommendation,10.1109/icde53745.2022.00178,2022-05-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4289639924,Dataset of identified scholars mentioned in acknowledgement statements,10.1038/s41597-022-01585-y,2022-08-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4293262037,Mining Multivariate Implicit Relationships in Academic Networks,10.1145/3487553.3524727,2022-04-25,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4297329988,"Towards efficient navigation in digital libraries: Leveraging popularity, semantics and communities to recommend scholarly articles",10.1016/j.joi.2022.101336,2022-11-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4298629920,SHARE: Designing multiple criteria-based personalized research paper recommendation system,10.1016/j.ins.2022.09.064,2022-12-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4306317406,Modeling Dynamic Heterogeneous Graph and Node Importance for Future Citation Prediction,10.1145/3511808.3557398,2022-10-17,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4306317908,Extreme Systematic Reviews: A Large Literature Screening Dataset to Support Environmental Policymaking,10.1145/3511808.3557600,2022-10-17,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4308449511,Link Prediction in Co-authorship Networks,10.25271/sjuoz.2022.10.4.1040,2022-11-07,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4312342051,Integrating Title and Citation Context Semantics of Citing Paper via Weighted Attentions for Local Citation Recommendation,10.1109/ijcnn55064.2022.9892003,2022-07-18,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4312525327,Research Papers Recommendation,10.1007/978-3-031-16500-9_22,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4312589670,Newly-Published Paper Recommendation With a Joint Multi-Relational Model,10.1109/access.2022.3223679,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4312590368,A Collaborators Recommendation Method Based on Multi-feature Fusion,10.1007/978-981-19-6142-7_19,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4317515498,Scientific Paper Classification Based on Graph Neural Network with Hypergraph Self-attention Mechanism,10.1109/ccis57298.2022.10016409,2022-11-26,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4318147814,Academic Graph: A Literature Review System,10.1109/bigdata55660.2022.10020376,2022-12-17,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4319779688,"The Quality Evaluation of Academic Papers in Carbon Capture, Utilization, and Storage",10.1109/mlcr57210.2022.00026,2022-10-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4377236676,Research on Scholars’ Influence Based on Data Integration Under the Academic Big Data,10.1109/mlbdbi58171.2022.00058,2022-10-01,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4393632253,FI_WD20K &amp; SI_WD20K: Datasets For Hyper-Relational Inductive Link Prediction,10.5281/zenodo.6581274,2022-05-25,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W4393775689,FI_WD20K &amp; SI_WD20K: Datasets For Hyper-Relational Inductive Link Prediction,10.5281/zenodo.6581273,2022-05-25,2022,Tlate,2022,2014.0,2022.0,0.0,41.0,41.0
-W3216489786,Scientific Paper Recommender Systems: A Review,10.1007/978-3-030-92038-8_92,2021-11-25,2021,TODlate,2021,2014.0,2023.0,2.0,41.0,41.0
-W2899163623,Research Collaboration Analysis Using Text and Graph Features,10.1007/978-3-031-23804-8_33,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4295066769,Identification of Potential Cooperation Relationships Among Scientists,10.1089/big.2021.0398,2023-04-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4313367797,HNERec: Scientific collaborator recommendation model based on heterogeneous network embedding,10.1016/j.ipm.2022.103253,2023-03-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4316038575,Measuring Academic Representative Papers Based on Graph Autoencoder Framework,10.3390/electronics12020398,2023-01-12,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4316372451,Hotspot Information Network and Domain Knowledge Graph Aggregation in Heterogeneous Network for Literature Recommendation,10.3390/app13021093,2023-01-13,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4321483891,A Trend of AI Conference Convergence in Similarity: An Empirical Study Through Trans-Temporal Heterogeneous Graph,10.1109/tkde.2023.3243602,2023-09-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4323022390,A Scientific Paper Recommendation Framework Based on Multi-Topic Communities and Modified PageRank,10.1109/access.2023.3251189,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4328120210,Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis,10.1002/asi.24748,2023-03-21,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4361251287,Collaborator Recommendation Based on Multiple Information Graphs,10.1109/itnec56291.2023.10082304,2023-02-24,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4362470482,Research on the formation mechanism of research leadership relations: An exponential random graph model analysis approach,10.1016/j.joi.2023.101401,2023-05-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4376610880,On the role of network topology in German-Jewish recommendation letter networks in the early twentieth century,10.1007/s41109-023-00550-x,2023-05-15,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4379058366,A Systematic Review of Citation Recommendation Over the Past Two Decades,10.4018/ijswis.324071,2023-06-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4379185762,Impact-Oriented Contextual Scholar Profiling using Self-Citation Graphs,10.1145/3580305.3599845,2023-08-04,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4379283754,Scholarly recommendation systems: a literature survey,10.1007/s10115-023-01901-x,2023-06-04,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4380302422,A Hybrid Neural Network Based on Multi-feature Fusion for Paper Recommendation,10.1109/icaci58115.2023.10146171,2023-05-06,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4381995879,An author credit allocation method with improved distinguishability and robustness,10.2478/jdis-2023-0016,2023-06-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4382021120,A Data-Driven Approach to Interdisciplinary Collaborative Discovery and Recommendation,10.1088/1742-6596/2522/1/012009,2023-06-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4382468081,Predicting the Future Popularity of Academic Publications Using Deep Learning by Considering It as Temporal Citation Networks,10.1109/access.2023.3290906,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4382519129,Citation Prediction via Influence Representation Using Temporal Graphs,10.1007/978-981-99-3925-1_14,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4383999522,A journal name semantic augmented multi-dimensional feature fusion model for scholarly journal recommendation,10.1016/j.ipm.2023.103460,2023-09-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4384518321,A Field of Study-Centric Approach to Evaluating Paper Similarity,10.1109/icetci57876.2023.10176424,2023-05-26,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4384827181,Researcher Network Visualization Using Matrix Researcher2vec,10.20965/jaciii.2023.p0603,2023-07-20,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4385289243,Revisiting Citation Prediction with Cluster-Aware Text-Enhanced Heterogeneous Graph Neural Networks,10.1109/icde55515.2023.00058,2023-04-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4385568269,Weakly Supervised Multi-Label Classification of Full-Text Scientific Papers,10.1145/3580305.3599544,2023-08-04,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4385654550,Citation Recommendation Based on Knowledge Graph and Multi-task Learning,10.1007/978-3-031-40289-0_31,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4386267302,Riding the Wave of ChatGPT Research: An Analysis of Early-Stage Scholarly Output and the Associated Authorship Anomalies,10.2139/ssrn.4553479,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4386485463,Detecting Pseudo-Manipulated Citations in Scientific Literature through Perturbations of the Citation Graph,10.3390/math11183820,2023-09-06,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4386552940,Research on Predicting the Impact of Venue Based on Academic Heterogeneous Network,10.1007/978-981-99-6222-8_16,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4386694561,"Analysing educational scientific collaboration through multilayer networks: patterns, impact and network generation model",10.1093/comnet/cnad033,2023-09-05,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4387150591,H2CGL: Modeling dynamics of citation network for impact prediction,10.1016/j.ipm.2023.103512,2023-11-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4387299761,CoCon: A Data Set on Combined Contextualized Research Artifact Use,10.1109/jcdl57899.2023.00016,2023-06-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4387431577,TCRec: A novel paper recommendation method based on ternary coauthor interaction,10.1016/j.knosys.2023.111065,2023-11-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4387847216,Selecting Top-k Data Science Models by Example Dataset,10.1145/3583780.3615051,2023-10-21,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4387848871,Citation Intent Classification and Its Supporting Evidence Extraction for Citation Graph Construction,10.1145/3583780.3614808,2023-10-21,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4387860370,Investigating Academic Graph‐Based Factors behind Funding Success in National Institutes of Health,10.1002/pra2.833,2023-10-01,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4388039806,Exploiting Content-Based Filtering for Publication Venue Recommendations,10.1109/eecsi59885.2023.10295831,2023-09-20,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4388409031,Knowledge Graph-based Embedding for Connecting Scholars in Academic Social Networks,10.1109/dsaa60987.2023.10302507,2023-10-09,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4388937603,Network Analysis of Research Base Papers: Metrics and Potential use,10.1109/icccnt56998.2023.10307301,2023-07-06,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4389681359,AHM: A Novel Model for Mining Academic Hot Spots Based on a Scientific Knowledge Graph,10.1007/978-981-99-8764-1_6,2023-12-14,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4393956823,HTGAT: A Heterogeneous Temporal Graph Attention Network for Scholars’ Impact Prediction,10.1145/3644523.3644594,2023-10-13,2023,Tlate,2023,2014.0,2023.0,0.0,41.0,41.0
-W4389509806,Enhancing local citation recommendation with recurrent highway networks and SciBERT-based embedding,10.1016/j.eswa.2023.122911,2024-06-01,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4390579889,Similarity Metrics and Visualization of Scholars Based on Variational Graph Normalized Auto-Encoders,10.1007/978-981-99-9637-7_5,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4390729431,Citation Recommendation Employing Proximity-Based Heterogeneous Network Embeddings,10.1007/978-3-031-47721-8_32,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4392245098,CR‐M‐SpanBERT: Multiple embedding‐based DNN coreference resolution using self‐attention SpanBERT,10.4218/etrij.2023-0308,2024-02-01,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4392646602,Spotting Suspicious Academic Citations Using Self-Learning Graph Transformers,10.3390/math12060814,2024-03-10,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4396941398,Dynamic Heterogeneous Graph Learning: An Adaptive Research Academic Network,10.1109/access.2024.3401460,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4399054604,SSRES: A Student Academic Paper Social Recommendation Model Based on a Heterogeneous Graph Approach,10.3390/math12111667,2024-05-27,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4399490040,Multi-Feature-Enhanced Academic Paper Recommendation Model with Knowledge Graph,10.3390/app14125022,2024-06-09,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4399848002,Enhancing research publication choices: A comparative study of journal recommender systems and their effectiveness,10.21833/ijaas.2024.05.024,2024-05-01,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
-W4400872189,FutureCite: Predicting Research Articles’ Impact Using Machine Learning and Text and Graph Mining Techniques,10.3390/mca29040059,2024-07-21,2024,Tlate,2024,2014.0,2024.0,0.0,41.0,41.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2065296562,A Kernel-based Account of Bibliometric Measures,10.1527/tjsai.19.530,2004-01-01,2004,Tlate,2004,2003.0,2004.0,0.0,9.0,9.0,0.9342,0.0657999999999999
+W2104535569,Application of kernels to link analysis,10.1145/1081870.1081941,2005-08-21,2005,Tlate,2005,2003.0,2005.0,0.0,9.0,9.0,0.9666,0.0333999999999999
+W2112578714,Investigating the Effect of Multiple Communities on Kernel-Based Citation Analysis,10.1109/icdew.2006.70,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,9.0,9.0,0.9984,0.0016
+W2017555797,BibNetMiner,10.1145/1376616.1376770,2008-06-09,2008,Tlate,2008,2003.0,2008.0,0.0,9.0,9.0,0.9816,0.0183999999999999
+W2151755225,Semantic and Event-Based Approach for Link Prediction,10.1007/978-3-540-89447-6_7,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,9.0,9.0,0.9958,0.0041999999999999
+W1554307494,Using Time Dependent Link Reduction to Improve the Efficiency of Topic Prediction in Co-Authorship Graphs,10.1007/978-3-642-01206-8_15,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W2118644426,An Evaluation Method for the Performance of Research Personnel Based on Scientific Collaboration Networks,10.1109/icmss.2009.5302551,2009-09-01,2009,Tlate,2009,2003.0,2009.0,0.0,9.0,9.0,0.9166,0.0834
+W2480900019,Association Analytics for Network Connectivity in a Bibliographic and Expertise Dataset,10.4018/978-1-60566-112-4.ch008,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,9.0,9.0,0.9826,0.0173999999999999
+W1503440698,Topic-driven multi-type citation network analysis,10.5555/1937055.1937062,2010-04-28,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9935,0.0064999999999999
+W1512504476,Finding Research Community in Collaboration Network with Expertise Profiling,10.1007/978-3-642-14922-1_42,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9942,0.0058
+W1592889466,Discovering Collaboration Opportunities in Research-Oriented Networks,10.3233/978-1-60750-606-5-1143,2010-08-04,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9635,0.0364999999999999
+W1894591429,Constructing and mining a semantic-based academic social network,10.3233/ifs-2010-0451,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9859,0.0141
+W1977503607,Using Abstract Information and Community Alignment Information for Link Prediction,10.1109/icmlc.2010.25,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9936,0.0063999999999999
+W2003804154,A supervised machine learning link prediction approach for academic collaboration recommendation,10.1145/1864708.1864760,2010-09-26,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9933,0.0067
+W2014511000,LiterMiner: An Academic Literature Mining System,10.1109/isme.2010.170,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9908,0.0091999999999999
+W2047927219,A New Approach to Detect Communities in Multi-weighted Co-authorship Networks,10.1109/sccc.2010.31,2010-11-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.988,0.012
+W2148224971,Literature recommendation based on reference graph,10.1109/icacte.2010.5579583,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9933,0.0067
+W2246213091,Metadata Impact on Research Paper Similarity,10.1007/978-3-642-15464-5_56,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,9.0,9.0,0.9934,0.0066
+W153814288,How to Become a Group Leader? or Modeling Author Types Based on Graph Mining,10.1007/978-3-642-24469-8_4,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9983,0.0017
+W1562713921,Topic-Dependent Document Ranking: Citation Network Analysis by Analogy to Memory Retrieval in the Brain,10.1007/978-3-642-21735-7_46,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9876,0.0123999999999999
+W1828964362,Finding Relevant Papers Based on Citation Relations,10.1007/978-3-642-23535-1_35,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9991,0.0009
+W1992331468,Link prediction in citation networks,10.1002/asi.21664,2011-10-13,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9945,0.0054999999999999
+W2054902217,A Uniform Semantic Web Framework for Co-authorship Networks,10.1109/dasc.2011.159,2011-12-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9834,0.0165999999999999
+W2109480754,Co-author Relationship Prediction in Heterogeneous Bibliographic Networks,10.1109/asonam.2011.112,2011-07-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9989,0.0010999999999999
+W2121259645,CollabSeer,10.1145/1998076.1998121,2011-06-13,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9982,0.0018
+W2142354303,Using Bayesian networks to discover relationships between bibliometric indices. A case study of computer science and artificial intelligence journals,10.1007/s11192-011-0486-7,2011-08-23,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9508,0.0492
+W2167527504,Serendipitous recommendation for scholarly papers considering relations among researchers,10.1145/1998076.1998133,2011-06-13,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9932,0.0068
+W2170359906,Mining Research Topic-Related Influence between Academia and Industry,10.1007/978-3-642-23783-6_2,2011-01-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9896,0.0103999999999999
+W2171050530,BibClus: A Clustering Algorithm of Bibliographic Networks by Message Passing on Center Linkage Structure,10.1109/icdm.2011.27,2011-12-01,2011,Tlate,2011,2003.0,2011.0,0.0,9.0,9.0,0.9964,0.0036
+W100235795,Modeling Collaborative Knowledge of Publishing Activities for Research Recommendation,10.1007/978-3-642-34630-9_5,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9927,0.0072999999999999
+W1994882408,Link Prediction in a Modified Heterogeneous Bibliographic Network,10.1109/asonam.2012.78,2012-08-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9991,0.0009
+W2003746971,A Hybrid Recommender Model for Scientific Research Resources,10.1109/wicom.2012.6478294,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9807,0.0192999999999999
+W2020462942,A conversation with Professor Bo Zhang,10.1145/2207243.2207266,2012-05-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9451,0.0548999999999999
+W2027888018,Academic Recommendation on Graph with Dynamic Transfer Chain,10.1109/cgc.2012.44,2012-11-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.984,0.016
+W2045116116,Fast Recommendation on Bibliographic Networks,10.1109/asonam.2012.82,2012-08-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.999,0.001
+W2052759387,Leveraging publication metadata and social data into FolkRank for scientific publication recommendation,10.1145/2365934.2365937,2012-09-09,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9902,0.0098
+W2060886272,Exploiting Scholar��s Background Knowledge to Improve Recommender System for Digital Libraries,10.4156/jdcta.vol6.issue22.12,2012-12-31,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9938,0.0061999999999999
+W2093945069,Enhancing citation recommendation with various evidences,10.1109/fskd.2012.6234002,2012-05-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9981,0.0019
+W2119717503,Topic-Centric Recommender Systems for Bibliographic Datasets,10.1007/978-3-642-35527-1_57,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9965,0.0034999999999999
+W2124610812,A multi-criteria hybrid citation recommendation system based on linked data,10.1109/iccke.2012.6395393,2012-10-01,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9833,0.0167
+W2394638270,Citation Prediction in Heterogeneous Bibliographic Networks,10.1137/1.9781611972825.96,2012-04-26,2012,Tlate,2012,2003.0,2012.0,0.0,9.0,9.0,0.9982,0.0018
+W142875750,"Ranking Scientific Articles by Exploiting Citations, Authors, Journals, and Time Information",10.1609/aaai.v27i1.8627,2013-06-30,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9924,0.0076
+W167378754,Trust-Based Recommendations for Scientific Papers Based on the Researcher’s Current Interest,10.1007/978-3-642-39112-5_96,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9818,0.0181999999999999
+W17454506,A Fast Algorithm for Predicting Topics of Scientific Papers Based on Co-authorship Graph Model,10.1007/978-3-642-34300-1_8,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9881,0.0119
+W1964831508,ResearchBroker,10.1145/2441955.2441957,2013-02-23,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.943,0.057
+W1970572480,Introducing Docear's research paper recommender system,10.1145/2467696.2467786,2013-07-22,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9919,0.0080999999999999
+W1982077547,A unified graph model for personalized query-oriented reference paper recommendation,10.1145/2505515.2507831,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9956,0.0043999999999999
+W1997249077,Discovering influential authors in heterogeneous academic networks by a co-ranking method,10.1145/2505515.2505534,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9963,0.0037
+W2025672729,OverCite,10.1145/2492517.2500255,2013-08-25,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9925,0.0074999999999999
+W2039612391,Analyzing future communities in growing citation networks,10.1145/2513549.2513553,2013-10-28,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9919,0.0080999999999999
+W2103829868,Using Link Prediction to Estimate the Collaborative Influence of Researchers,10.1109/escience.2013.32,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.99,0.01
+W2163089586,Exploiting potential citation papers in scholarly paper recommendation,10.1145/2467696.2467701,2013-07-22,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9969,0.0030999999999999
+W4001208,Trend Based Vertex Similarity for Academic Collaboration Recommendation,10.1007/978-3-642-40495-5_2,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,9.0,9.0,0.9958,0.0041999999999999
+W130690153,Relatedness measures between conferences in computer science,10.1145/2567948.2579035,2014-04-07,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9656,0.0343999999999999
+W1483710101,A novel personalized academic venue hybrid recommender,10.1109/cinti.2014.7028720,2014-11-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9867,0.0132999999999999
+W1515010318,Future Collaboration Prediction in Co-authorship Network,10.1109/iceccs.2014.45,2014-12-18,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9962,0.0038
+W1564324713,A profile‐boosted research analytics framework to recommend journals for manuscripts,10.1002/asi.23150,2014-05-07,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9906,0.0093999999999999
+W1982893092,Cross-Domain Scientific Collaborations Prediction with Citation Information,10.1109/compsacw.2014.127,2014-07-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9989,0.0010999999999999
+W1982921899,Recommending funding collaborators with scholar social networks,10.1109/dsaa.2014.7058062,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9819,0.0181
+W1996013209,Cross-domain citation recommendation based on Co-Citation Selection,10.1109/ecticon.2014.6839810,2014-05-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9928,0.0071999999999999
+W1997254067,Analyzing future communities in growing citation networks,10.1016/j.knosys.2014.04.036,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9932,0.0068
+W2005391945,Analysis of Erd&amp;#x00F6;s Collaboration Graph and the Paper Citation Network,10.1109/iiki.2014.28,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9778,0.0221999999999999
+W2011031351,New methods for calculating trend-based vertex similarity for collaboration recommendation,10.15625/1813-9663/29/4/4341,2014-01-16,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9937,0.0062999999999999
+W2025194265,Contents and time sensitive document ranking of scientific literature,10.1016/j.joi.2014.04.006,2014-07-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9924,0.0076
+W2029099433,Full-text based context-rich heterogeneous network mining approach for citation recommendation,10.5555/2740769.2740831,2014-09-08,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9971,0.0029
+W2062424259,Tri-Rank: An Authority Ranking Framework in Heterogeneous Academic Networks by Mutual Reinforce,10.1109/ictai.2014.80,2014-11-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9972,0.0028
+W2086191743,Assessing Document Relevance by Modeling Citation Networks with Probabilistic Graphs,10.1016/j.procs.2014.10.013,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9867,0.0132999999999999
+W2094864959,CitNetExplorer: A new software tool for analyzing and visualizing citation networks,10.1016/j.joi.2014.07.006,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9584,0.0415999999999999
+W2095274250,Scientific Research Collaboration Hypernetwork Modeling and Node Importance Measuring,10.1109/icmecg.2014.31,2014-10-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9801,0.0199
+W2130287326,The Architecture and Datasets of Docear's Research Paper Recommender System,10.1045/november14-beel,2014-11-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9905,0.0094999999999999
+W2136772044,A network analytic‐based method for facilitating interdisciplinary dialogue at conferences,10.1002/meet.2014.14505101168,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.925,0.0749999999999999
+W2166141468,Citation segmentation from sparse &amp; noisy data: A joint inference approach with Markov logic networks,10.1093/llc/fqu061,2014-12-08,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W4231105674,Future Collaboration Prediction in Co-authorship Network,10.1109/eco-friendly.2014.45,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9962,0.0038
+W4242615813,Full-text based context-rich heterogeneous network mining approach for citation recommendation,10.1109/jcdl.2014.6970191,2014-09-01,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9984,0.0016
+W4251014909,New methods for calculating trend-based vertex similarity for collaboration recommendation,10.15625/jcc.v29i4.4341,2014-01-16,2014,Tlate,2014,2003.0,2014.0,0.0,9.0,9.0,0.9937,0.0062999999999999
+W1480013115,DiSCern: A diversified citation recommendation system for scientific queries,10.1109/icde.2015.7113314,2015-04-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W1905577015,Exploiting heterogeneous scientific literature networks to combat ranking bias: Evidence from the computational linguistics area,10.1002/asi.23463,2015-06-24,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9917,0.0082999999999999
+W1932168181,AVER,10.1145/2740908.2741738,2015-05-18,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9973,0.0027
+W2028777193,Link prediction in multiplex networks,10.3934/nhm.2015.10.17,2015-02-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9992,0.0008
+W2126348233,Mapping Ceramics Research and Its Evolution,10.1111/jace.13699,2015-07-03,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9826,0.0173999999999999
+W2175496004,A Personalization-Oriented Academic Literature Recommendation Method,10.5334/dsj-2015-017,2015-05-22,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9861,0.0139
+W2245972515,An entity-centric query expansion approach to cumulative citation recommendation in Knowledge Base acceleration,10.1109/fskd.2015.7382141,2015-08-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W2248458545,Examining influences of publication dates on citation recommendation systems,10.1109/fskd.2015.7382149,2015-08-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9989,0.0010999999999999
+W2260151140,SimCS: An Effective Method to Compute Similarity of Scientific Papers Based on Contribution Scores,10.1587/transinf.2015edl8131,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.996,0.004
+W2275558987,Dispersion Based Similarity for Mining Similar Papers in Citation Network,10.1109/icdmw.2015.166,2015-11-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9974,0.0026
+W2294177197,Proposing Ties in a Dense Hypergraph of Academics,10.1007/978-3-319-27433-1_15,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W2294512233,Where to Begin? Using Network Analytics for the Recommendation of Scientific Papers,10.1007/978-3-319-22747-4_10,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9827,0.0172999999999999
+W2295307921,Academic Paper Recommendation Based on Heterogeneous Graph,10.1007/978-3-319-25816-4_31,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9991,0.0009
+W2295380190,Ranking Scientific Articles over Heterogeneous Academic Network,10.1109/skg.2015.51,2015-08-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9981,0.0019
+W2540838803,Collaboration Prediction in Heterogeneous Information Networks,10.1109/smartcity.2015.71,2015-12-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9974,0.0026
+W2963810545,CITEX: A new citation index to measure the relative importance of authors and papers in scientific publications,10.1109/icc.2015.7248495,2015-06-01,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9753,0.0247
+W926830766,A Neural Probabilistic Model for Context Based Citation Recommendation,10.1609/aaai.v29i1.9528,2015-02-19,2015,Tlate,2015,2003.0,2015.0,0.0,9.0,9.0,0.9955,0.0044999999999999
+W2191466049,SimCC: A novel method to consider both content and citations for computing similarity of scientific papers,10.1016/j.ins.2015.12.001,2016-03-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9979,0.0020999999999999
+W2319021114,Online Argumentation-Based Platform for Recommending Medical Literature,10.1007/978-3-319-26860-6_6,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9808,0.0191999999999999
+W2336512584,A Query-oriented Approach for Relevance in Citation Networks,10.1145/2872518.2890518,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9974,0.0026
+W2337399039,AMiner,10.1145/2872518.2890513,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.997,0.003
+W2344535803,Scientific Article Recommendation: Exploiting Common Author Relations and Historical Preferences,10.1109/tbdata.2016.2555318,2016-06-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9966,0.0033999999999999
+W2419343644,A Scientometric Analysis of Research in Recommender Systems,10.5530/jscires.5.1.10,2016-04-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9656,0.0343999999999999
+W2465787853,Author2Vec,10.1145/2872518.2889382,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W2507464350,Finding the Needle in a Haystack: Who are the Most Central Authors Within a Domain?,10.1007/978-3-319-45153-4_79,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.998,0.002
+W2512862346,User Embedding for Scholarly Microblog Recommendation,10.18653/v1/p16-2073,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9954,0.0046
+W2519092575,Predicating paper influence in academic network,10.1109/cscwd.2016.7566047,2016-05-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9985,0.0014999999999999
+W2519468781,Academic Paper Recommendation Based on Community Detection in Citation-Collaboration Networks,10.1007/978-3-319-45817-5_10,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.995,0.005
+W2522918725,AdaWIRL: A Novel Bayesian Ranking Approach for Personal Big-Hit Paper Prediction,10.1007/978-3-319-39958-4_27,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9827,0.0172999999999999
+W2528798012,An Efficient and Simple Graph Model for Scientific Article Cold Start Recommendation,10.1007/978-3-319-46397-1_19,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.996,0.004
+W2539042976,Analysis of an Optimal Measurement Index Based on the Complex Network,10.1515/cait-2016-0058,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9711,0.0289
+W2554936549,A platform for identifying experts and paper retrieval in citation networks,10.5555/3192424.3192677,2016-08-18,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9919,0.0080999999999999
+W2557342800,Flows of Knowledge in Citation Networks,10.1007/978-3-319-50901-3_13,2016-11-30,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9881,0.0119
+W2560959782,Rough co-citation as a measure of relationship to expand co-citation networks for scientific paper searches,10.1002/pra2.2016.14505301131,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9866,0.0133999999999999
+W2561495171,Comparative evaluation of bibliometric content networks by tomographic content analysis: An application to Parkinson's disease,10.1002/asi.23752,2016-12-21,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9549,0.0451
+W2571311827,Discussion of “Coauthorship and citation networks for statisticians”,10.1214/16-aoas977,2016-12-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9908,0.0091999999999999
+W2583130930,A Comparative Analysis of Network-Based Similarity Measures for Scientific Paper Recommendations,10.1109/enic.2016.011,2016-09-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9931,0.0069
+W2585718388,Context-Specific Recommendation System for Predicting Similar PubMed Articles,10.1109/icdmw.2016.0146,2016-12-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9992,0.0008
+W2586960503,Recommendation of research papers in DBpia: A Hybrid approach exploiting content and collaborative data,10.1109/smc.2016.7844691,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9765,0.0234999999999999
+W2592615259,Finding Influential Papers in Citation Networks,10.1109/dsc.2016.55,2016-06-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9896,0.0103999999999999
+W2593792969,Improve the Performance of Link Prediction Methods in Citation Network by Using H-Index,10.1109/cyberc.2016.51,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9964,0.0036
+W2594637024,Link Prediction Based on Clustering Information in Scientific Coauthorship Networks,10.1109/dsc.2016.58,2016-06-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.979,0.021
+W2596049410,"Visualization, analysis and structural pattern infusion of DBLP co-authorship network using Gephi",10.1109/ngct.2016.7877466,2016-10-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9836,0.0163999999999999
+W2610858834,Deep Learning Based Link Prediction with Social Pattern and External Attribute Knowledge in Bibliographic Networks,10.1109/ithings-greencom-cpscom-smartdata.2016.170,2016-12-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W3121226486,"Bibliographic analysis on research publications using authors, categorical labels and the citation network",10.1007/s10994-016-5554-z,2016-03-11,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.998,0.002
+W4238152770,A platform for identifying experts and paper retrieval in citation networks,10.1109/asonam.2016.7752417,2016-08-01,2016,Tlate,2016,2003.0,2016.0,0.0,9.0,9.0,0.9919,0.0080999999999999
+W2592554334,Top Downloads in IEEE Xplore [Reader's Choice],10.1109/msp.2017.2668518,2017-05-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2601695516,The strength of co-authorship ties through different topological properties,10.1186/s13173-017-0055-x,2017-03-20,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9903,0.0097
+W2604213103,FairScholar: Balancing Relevance and Diversity for Scientific Paper Recommendation,10.1007/978-3-319-56608-5_76,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9978,0.0021999999999999
+W2604227417,Paper2vec: Combining Graph and Text Information for Scientific Paper Representation,10.1007/978-3-319-56608-5_30,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W2608114468,Coauthorship network-based literature recommendation with topic model,10.1108/oir-06-2016-0166,2017-06-12,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9972,0.0028
+W2609338574,From Citation Network to Study Map,10.1145/3041021.3053059,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9842,0.0158
+W2612281806,Scientific Article Recommendation by using Distributed Representations of Text and Graph,10.1145/3041021.3053062,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2612375389,Random Walk-based Beneficial Collaborators Recommendation Exploiting Dynamic Research Interests and Academic Influence,10.1145/3041021.3051154,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9956,0.0043999999999999
+W2612887014,An Extensible Recommendation System for Health Research,10.1145/3077286.3077296,2017-04-13,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9928,0.0071999999999999
+W2613217977,Co-author Recommender System,10.1007/978-3-319-56829-4_18,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9945,0.0054999999999999
+W2619907356,Building recommender systems for scholarly information,10.1145/3057148.3057152,2017-02-10,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9973,0.0027
+W2621887320,Strength-Based Link Prediction in Scientific Bibliographic Networks,10.4018/jitr.2017070106,2017-07-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.996,0.004
+W2623833065,Building hybrid Scientific similarity networks using research papers and social networks,10.1016/j.procs.2017.05.274,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9678,0.0322
+W2724398475,Exploiting Fine-Grained Co-Authorship for Personalized Citation Recommendation,10.1109/access.2017.2721934,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9978,0.0021999999999999
+W2729836165,Personalized Research Paper Recommendation using Deep Learning,10.1145/3079628.3079708,2017-07-09,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.994,0.006
+W2740348562,Learning to predict citation-based impact measures,10.5555/3200334.3200341,2017-06-19,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.943,0.057
+W2740900805,Neural Citation Network for Context-Aware Citation Recommendation,10.1145/3077136.3080730,2017-08-07,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9973,0.0027
+W2751688341,Recommendation for Cross-Disciplinary Collaboration Based on Potential Research Field Discovery,10.1109/cbd.2017.67,2017-08-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9733,0.0266999999999999
+W2763807380,A collaborative approach for research paper recommender system,10.1371/journal.pone.0184516,2017-10-05,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9886,0.0113999999999999
+W2765320439,Research collaboration prediction and recommendation based on network embedding in co‐authorship networks,10.1002/pra2.2017.14505401182,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.999,0.001
+W2766056648,Academic Access Data Analysis for Literature Recommendation,10.1007/978-3-319-68699-8_4,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9952,0.0048
+W2766115035,Disciplinary assessment of scientific content by higher‐order citation mining,10.1002/pra2.2017.14505401042,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9954,0.0046
+W2768293258,MTAR: A recommendation algorithm for multi-type academic resources,10.1109/icmlc.2017.8107735,2017-07-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.986,0.014
+W2770022692,An Analysis of Citation Recommender Systems,10.1145/3110025.3110150,2017-07-31,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9964,0.0036
+W2770098434,Towards a Social Trust Based Measure of Scientific Productivity,10.1145/3110025.3110082,2017-07-31,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.953,0.047
+W2770804468,A Supervised Learning Method for Prediction Citation Count of Scientists in Citation Networks,10.1145/3110025.3110160,2017-07-31,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9836,0.0163999999999999
+W2787483775,"Academic Community Explorer (ACE) for Syntactic, Semantic and Pragmatic Document Analysis",10.1109/icdar.2017.51,2017-11-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9835,0.0164999999999999
+W3105854860,Quantifying and suppressing ranking bias in a large citation network,10.1016/j.joi.2017.05.014,2017-08-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9507,0.0493
+W3135952444,Representing a Content-based link Prediction Algorithm in Scientific Social Networks,10.7508/jist.2017.19.001,2017-10-01,2017,Tlate,2017,2003.0,2017.0,0.0,9.0,9.0,0.9819,0.0181
+W2589264714,The Structure and Citation Landscape of IEEE Transactions on Fuzzy Systems (1994–2015),10.1109/tfuzz.2017.2672732,2018-04-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9421,0.0578999999999999
+W2765431210,Academic paper recommender system using multilevel simultaneous citation networks,10.1016/j.dss.2017.10.011,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W2772486182,PAVE: Personalized Academic Venue recommendation Exploiting co-publication networks,10.1016/j.jnca.2017.12.004,2018-02-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9973,0.0027
+W2776421527,Query-Focused Personalized Citation Recommendation With Mutually Reinforced Ranking,10.1109/access.2017.2787179,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9986,0.0013999999999999
+W2777715678,Modeling of cross-disciplinary collaboration for potential field discovery and recommendation based on scholarly big data,10.1016/j.future.2017.12.038,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9805,0.0194999999999999
+W2783238014,How do ideas flow around SIGMM conferences?,10.1145/3178422.3178424,2018-01-09,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.969,0.031
+W2788725334,Camel,10.1145/3178876.3186152,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9894,0.0106
+W2789032889,Generative Adversarial Network Based Heterogeneous Bibliographic Network Representation for Personalized Citation Recommendation,10.1609/aaai.v32i1.12037,2018-04-26,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2789365706,CITEWERTs: A System Combining Cite-Worthiness with Citation Recommendation,10.1007/978-3-319-76941-7_82,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.998,0.002
+W2793544332,Link prediction for interdisciplinary collaboration via co-authorship network,10.1007/s13278-018-0501-6,2018-03-27,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9755,0.0244999999999999
+W2797995360,Heterogeneous Information Network Embedding based Personalized Query-Focused Astronomy Reference Paper Recommendation,10.2991/ijcis.11.1.44,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.999,0.001
+W2798621783,Cross-language Citation Recommendation via Hierarchical Representation Learning on Heterogeneous Graph,10.1145/3209978.3210032,2018-06-27,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2802966978,A Three-Layered Mutually Reinforced Model for Personalized Citation Recommendation,10.1109/tnnls.2018.2817245,2018-12-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9976,0.0023999999999999
+W2803389808,Detecting trends in academic research from a citation network using network representation learning,10.1371/journal.pone.0197260,2018-05-21,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9916,0.0083999999999999
+W2804452400,Global citation recommendation using knowledge graphs,10.3233/jifs-169493,2018-05-24,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9993,0.0007
+W2805128757,Ranking Scientific Papers and Venues in Heterogeneous Academic Networks by Mutual Reinforcement,10.1145/3197026.3197070,2018-05-23,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9965,0.0034999999999999
+W2806865696,Cross-language Citation Recommendation via Publication Content and Citation Representation Fusion,10.1145/3197026.3203898,2018-05-23,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W2807177649,Recommending Co-authorship via Network Embeddings and Feature Engineering,10.1145/3197026.3203911,2018-05-23,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9992,0.0008
+W2807563359,Citation Recommendation Using Distributed Representation of Discourse Facets in Scientific Articles,10.1145/3197026.3197059,2018-05-23,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9981,0.0019
+W2807639072,Editor matching for academic journals through rich semantic network development,10.1109/sieds.2018.8374753,2018-04-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9988,0.0011999999999999
+W2809435178,Context-aware Academic Collaborator Recommendation,10.1145/3219819.3220050,2018-07-19,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9983,0.0017
+W2859124246,Citation Function Classification Based on Ontologies and Convolutional Neural Networks,10.1007/978-3-319-95522-3_10,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9929,0.0070999999999999
+W2883199673,Research Paper Recommender Systems on Big Scholarly Data,10.1007/978-3-319-97289-3_20,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9975,0.0024999999999999
+W2886659220,Recommending authors and papers based on ACTTM community and bilayer citation network,10.1109/cc.2018.8424608,2018-07-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9933,0.0067
+W2887678204,Document- and Keyword-based Author Co-citation Analysis,10.2478/dim-2018-0009,2018-09-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9538,0.0462
+W2889465551,PePSI: Personalized Prediction of Scholars’ Impact in Heterogeneous Temporal Academic Networks,10.1109/access.2018.2863938,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9087,0.0913
+W2891115359,Query-oriented citation recommendation based on network correlation,10.3233/jifs-172039,2018-10-27,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9992,0.0008
+W2891399597,Weighted Clustering Coefficients Based Feature Extraction and Selection for Collaboration Relation Prediction,10.1007/978-981-13-2203-7_12,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9903,0.0097
+W2892511454,Using citation-context to reduce topic drifting on pure citation-based recommendation,10.1145/3240323.3240379,2018-09-27,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.999,0.001
+W2893471176,T-MPP: A Novel Topic-Driven Meta-path-Based Approach for Co-authorship Prediction in Large-Scale Content-Based Heterogeneous Bibliographic Network in Distributed Computing Framework by Spark,10.1007/978-3-030-00979-3_9,2018-09-28,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9978,0.0021999999999999
+W2895669450,A Novel Personalized Citation Recommendation Approach Based on GAN,10.1007/978-3-030-01851-1_26,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9989,0.0010999999999999
+W2895692483,A LSTM Based Model for Personalized Context-Aware Citation Recommendation,10.1109/access.2018.2872730,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9974,0.0026
+W2899173160,Identifying Prominent Authors from Scientific Collaboration Multiplex Social Networks,10.1007/978-981-13-2324-9_29,2018-11-03,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9902,0.0098
+W2904425367,Aggregating Author Profiles from Multiple Publisher Networks to Build Author Knowledge Graph,10.1109/smartworld.2018.00245,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9967,0.0032999999999999
+W2905297080,TNERec: Topic-Aware Network Embedding for Scientific Collaborator Recommendation,10.1109/smartworld.2018.00177,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.999,0.001
+W2905614987,Research collaboration model in academic social networks,10.1080/17517575.2018.1556812,2018-12-20,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9943,0.0057
+W2907916452,Knowledge Driven Paper Recommendation Using Heterogeneous Network Embedding Method,10.4236/jcc.2018.612016,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2908075458,Co-authorship Network Embedding and Recommending Collaborators via Network Embedding,10.1007/978-3-030-11027-7_4,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9979,0.0020999999999999
+W2914799454,Mining top-k Popular Datasets via a Deep Generative Model,10.1109/bigdata.2018.8621957,2018-12-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W2937871802,A Graph-based Recommendation Method for the Academic Community,10.1109/ccis.2018.8691158,2018-11-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9943,0.0057
+W2951074736,Visualizing Co-Authorship Social Networks and Collaboration Recommendations With CNARe,10.4018/978-1-5225-2814-2.ch011,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.984,0.016
+W2980072870,Study Link Prediction Algorithms on Collaboration Data,10.1109/cicn.2018.8864952,2018-08-01,2018,Tlate,2018,2003.0,2018.0,0.0,9.0,9.0,0.9939,0.0060999999999999
+W2905223067,Collaboration Network Analysis Based on Normalized Citation Count and Eigenvector Centrality,10.4018/ijrsda.2019010104,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9569,0.0431
+W2905586594,Bibliographic Network Representation Based Personalized Citation Recommendation,10.1109/access.2018.2885507,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9996,0.0003999999999999
+W2907230994,Scientific Paper Recommendation: A Survey,10.1109/access.2018.2890388,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9922,0.0078
+W2909129151,A Review on Personalized Academic Paper Recommendation,10.5539/cis.v12n1p33,2019-01-18,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.986,0.014
+W2910026207,Dual network embedding for representing research interests in the link prediction problem on co-authorship networks,10.7717/peerj-cs.172,2019-01-21,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9966,0.0033999999999999
+W2912817456,Link Prediction in Co-authorship Networks Using Scopus Data,10.1007/978-3-030-11680-4_10,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9971,0.0029
+W2915262604,Citation Recommendation as Edge Prediction in Heterogeneous Bibliographic Network: A Network Representation Approach,10.1109/access.2019.2899907,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W2918188868,A Hybrid Approach Toward Research Paper Recommendation Using Centrality Measures and Author Ranking,10.1109/access.2019.2900520,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9971,0.0029
+W2919994860,A serendipity-biased Deepwalk for collaborators recommendation,10.7717/peerj-cs.178,2019-03-04,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W2923988880,Personalised Reranking of Paper Recommendations Using Paper Content and User Behavior,10.1145/3312528,2019-03-16,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9958,0.0041999999999999
+W2924329464,Academic Venue Recommendations Based on Similarity Learning of an Extended Nearby Citation Network,10.1109/access.2019.2906106,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9992,0.0008
+W2924848780,A Hybrid Recommendation Model Based on Time Dimension for Academic Teams,10.1007/978-3-030-15127-0_62,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9727,0.0272999999999999
+W2926059331,Ranking scientific articles based on bibliometric networks with a weighting scheme,10.1016/j.joi.2019.03.013,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9771,0.0229
+W2943316512,A Case Study on A Miner Dataset: Identifying leading research through various Models,10.21817/indjcse/2019/v10i1/191002017,2019-04-30,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9521,0.0479
+W2944496317,"Analyzing research collaborations within the School of Mathematical Sciences, UKM using Graph Theory",10.1088/1742-6596/1212/1/012033,2019-04-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9803,0.0197
+W2946190525,A novel hybrid publication recommendation system using compound information,10.1007/s11280-019-00687-9,2019-05-17,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9944,0.0056
+W2948511598,Link Prediction Regression for Weighted Co-authorship Networks,10.1007/978-3-030-20518-8_55,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W2948864564,Attention-Based Personalized Encoder-Decoder Model for Local Citation Recommendation,10.1155/2019/1232581,2019-06-03,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9969,0.0030999999999999
+W2952059922,Personalized Scientific Paper Recommendation Based on Heterogeneous Graph Representation,10.1109/access.2019.2923293,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2952667294,Extended co-citation search: Graph-based document retrieval on a co-citation network containing citation context information,10.1016/j.ipm.2019.05.007,2019-11-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9891,0.0109
+W2954080034,Information Processing in Research Paper Recommender System Classes,10.4018/978-1-5225-8437-7.ch005,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9931,0.0069
+W2955196807,Link Definition Ameliorating Community Detection in Collaboration Networks,10.3389/fdata.2019.00022,2019-06-26,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9645,0.0354999999999999
+W2960306074,Exploring Scientists’ Research Behaviors Based on LDA,10.1007/978-3-030-22868-2_14,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9791,0.0209
+W2965416129,Higher School of Economics Co-Authorship Network Study,10.1109/cais.2019.8769556,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9743,0.0256999999999999
+W2966408329,Predicting Collaborations in Co-authorship Network,10.1109/smap.2019.8864887,2019-06-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9951,0.0049
+W2966899020,A Multiview Clustering Approach To Identify Out-of-Scope Submissions in Peer Review,10.1109/jcdl.2019.00086,2019-06-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9637,0.0363
+W2968578859,Analyzing growth potential of young researchers’ h-Index and co-author networks in biological science fields,10.1117/12.2521258,2019-03-22,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9169,0.0830999999999999
+W2969614207,Predicting Scientific Impact via Heterogeneous Academic Network Embedding,10.1007/978-3-030-29911-8_43,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9992,0.0008
+W2969704833,Attention-Based Deep Learning Model for Predicting Collaborations Between Different Research Affiliations,10.1109/access.2019.2936745,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9842,0.0158
+W2970710933,Collective intelligence value discovery based on citation of science article,10.1504/ijcse.2019.10023460,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9607,0.0393
+W2971122475,A Neural Citation Count Prediction Model based on Peer Review Text,10.18653/v1/d19-1497,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9693,0.0306999999999999
+W2971713442,A Unified Link Prediction Framework for Predicting Arbitrary Relations in Heterogeneous Academic Networks,10.1109/access.2019.2939172,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9993,0.0007
+W2972793871,Evaluation of Scholar’s Contribution to Team Based on Weighted Co-author Network,10.1007/978-981-15-0118-0_5,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9074,0.0926
+W2976209669,Feature-enriched author ranking in incomplete networks,10.1007/s41109-019-0182-8,2019-09-23,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9923,0.0077
+W2979436055,Document recommendation based on interests of co-authors for brain science,10.1007/s13755-019-0088-y,2019-11-04,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9968,0.0031999999999999
+W2981067452,Link prediction in paper citation network to construct paper correlation graph,10.1186/s13638-019-1561-7,2019-10-16,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.999,0.001
+W2981573248,A Hybrid Recommendation System in Co-authorship Networks,10.1109/idap.2019.8875989,2019-09-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W2982446255,Many-to-Many Collaborator Recommendation Based on Matching Markets Theory,10.1109/dasc/picom/cbdcom/cyberscitech.2019.00032,2019-08-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9887,0.0112999999999999
+W2983389028,Building a Conference Recommender System Based on SciGraph and WikiCFP,10.1007/978-3-030-33220-4_9,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9951,0.0049
+W2985096261,Author Set Identification via Quasi-Clique Discovery,10.1145/3357384.3357966,2019-11-03,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9966,0.0033999999999999
+W2995574516,API: An Index for Quantifying a Scholar’s Academic Potential,10.1109/access.2019.2958649,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9966,0.0033999999999999
+W2998766128,Citation Recommendation with a Content-Sensitive DeepWalk Based Approach,10.1109/icdmw.2019.00082,2019-11-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W2999040954,Supervised Link Prediction in Co-Authorship Networks Based on Research Performance and Similarity of Research Interests and Affiliations,10.1109/icmlc48188.2019.8949320,2019-07-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9949,0.0050999999999999
+W3003117292,Predicting Collaboration Relationships on Social Network,10.1109/ubmyk48245.2019.8965485,2019-11-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9895,0.0104999999999999
+W3003952093,Dataset Recommendation via Variational Graph Autoencoder,10.1109/icdm.2019.00011,2019-11-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,1.0,0.0
+W3004888342,Literature Recommendation Technology Based on User Characteristics and Semantic Computing,10.1109/iucc/dsci/smartcns.2019.00104,2019-10-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9853,0.0147
+W3006299741,Recommending Relevant Research Articles based on Citation Graph and Textual Information,10.1109/ispcc48220.2019.8988367,2019-10-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3007052840,RecCite: A Hybrid Approach to Recommend Potential Papers,10.1109/bigdata47090.2019.9006220,2019-12-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9952,0.0048
+W3007103258,Paper Recommendation Based on Citation Relation,10.1109/bigdata47090.2019.9006200,2019-12-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9963,0.0037
+W3013374655,Recommendation of Research Collaborator Based on Semantic Link Network,10.1109/skg49510.2019.00011,2019-09-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9955,0.0044999999999999
+W3102679464,Token-Curated Registry with Citation Graph,10.5195/ledger.2019.182,2019-12-13,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9991,0.0009
+W4231801152,Document Recommendation Based on Interests of Co-authors for Brain Science,10.1007/978-3-030-32962-4_11,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9871,0.0129
+W4254414927,Collective intelligence value discovery based on citation of science article,10.1504/ijcse.2019.101883,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,9.0,9.0,0.9607,0.0393
+W2980731290,CNAVER: A Content and Network-based Academic VEnue Recommender system,10.1016/j.knosys.2019.105092,2020-02-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9942,0.0058
+W2981132250,Attribute-Aware Graph Recurrent Networks for Scholarly Friend Recommendation Based on Internet of Scholars in Scholarly Big Data,10.1109/tii.2019.2947066,2020-04-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W2982667460,Attentive Stacked Denoising Autoencoder With Bi-LSTM for Personalized Context-Aware Citation Recommendation,10.1109/taslp.2019.2949925,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9951,0.0049
+W2989102295,A hybrid personalized scholarly venue recommender system integrating social network analysis and contextual similarity,10.1016/j.future.2019.11.017,2020-09-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9984,0.0016
+W2997059287,Leveraging Title-Abstract Attentive Semantics for Paper Recommendation,10.1609/aaai.v34i01.5335,2020-04-03,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9658,0.0342
+W2997896225,HeteroRWR: A Novel Algorithm for Top-&lt;i&gt;k&lt;/i&gt; Co-Author Recommendation with Fusion of Citation Networks,10.1587/transinf.2019edp7108,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9951,0.0049
+W3005098892,Effect of class imbalance in heterogeneous network embedding: An empirical study,10.1016/j.joi.2020.101009,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9963,0.0037
+W3006333391,Content-based Node2Vec for representation of papers in the scientific literature,10.1016/j.datak.2020.101794,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9981,0.0019
+W3009242205,"unarXive: a large scholarly data set with publications’ full-text, annotated in-text citations, and links to metadata",10.1007/s11192-020-03382-z,2020-03-02,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9981,0.0019
+W3009801530,Discovering knowledge combinations in multidimensional collaboration network: A method based on trust link prediction and knowledge similarity,10.1016/j.knosys.2020.105701,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9757,0.0242999999999999
+W3011086770,A Collaborative Approach Toward Scientific Paper Recommendation Using Citation Context,10.1109/access.2020.2980589,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9954,0.0046
+W3011643233,A multi-level fusion based decision support system for academic collaborator recommendation,10.1016/j.knosys.2020.105784,2020-06-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9953,0.0047
+W3015494591,Structured Citation Trend Prediction Using Graph Neural Networks,10.1109/icassp40776.2020.9054769,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W3019969889,Keywords-Driven and Popularity-Aware Paper Recommendation Based on Undirected Paper Citation Graph,10.1155/2020/2085638,2020-04-24,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9941,0.0059
+W3020269638,Citation Recommendations Considering Content and Structural Context Embedding,10.1109/bigcomp48618.2020.0-109,2020-02-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9988,0.0011999999999999
+W3021784390,Metapath-Guided Credit Allocation for Identifying Representative Works,10.1145/3366424.3382672,2020-04-20,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W3021829830,Fine-Grained Analysis of Bridging Social Capital with Triadic Analysis in a Co-author Network,10.1007/978-981-15-3338-9_14,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.976,0.024
+W3022238032,Personalized Citation Recommendation Using an Ensemble Model of DSSM and Bibliographic Information,10.1007/978-3-030-41099-5_10,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9992,0.0008
+W3022312705,"Predicting future influence of papers, researchers, and venues in a dynamic academic network",10.1016/j.joi.2020.101035,2020-05-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.965,0.035
+W3031353169,Deep memory network with Bi-LSTM for personalized context-aware citation recommendation,10.1016/j.neucom.2020.05.047,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9984,0.0016
+W3038111897,DocCit2Vec: Citation Recommendation via Embedding of Content and Structural Contexts,10.1109/access.2020.3004599,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3040265205,Adversarial Attacks on Content-Based Filtering Journal Recommender Systems,10.32604/cmc.2020.010739,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W3043016077,A context-aware citation recommendation model with BERT and graph convolutional networks,10.1007/s11192-020-03561-y,2020-07-13,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.996,0.004
+W3043355572,Book Borrowing Behaviour Driven Interdisciplinary Learning Interest Network Mining,10.1109/csei50228.2020.9142495,2020-06-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9664,0.0335999999999999
+W3044384472,Deep learning in citation recommendation models survey,10.1016/j.eswa.2020.113790,2020-12-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9996,0.0003999999999999
+W3046588732,ConvCN: A CNN-Based Citation Network Embedding Algorithm towards Citation Recommendation,10.1145/3383583.3398609,2020-08-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3046803055,Scientific Paper Recommendation Using Author’s Dual Role Citation Relationship,10.1007/978-3-030-46931-3_12,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9985,0.0014999999999999
+W3071768188,Link Prediction in Bibliographic Networks,10.1007/978-3-030-55814-7_28,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3083241648,S2RSCS: An Efficient Scientific Submission Recommendation System for Computer Science,10.1007/978-3-030-55789-8_17,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9926,0.0073999999999999
+W3089958828,GenPR: Generative PageRank Framework for Semi-supervised Learning on Citation Graphs,10.1007/978-3-030-59082-6_12,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3091120322,A Hybrid Paper Recommendation Method by Using Heterogeneous Graph and Metadata,10.1109/ijcnn48605.2020.9206733,2020-07-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9966,0.0033999999999999
+W3092009239,Navigation-based candidate expansion and pretrained language models for citation recommendation,10.1007/s11192-020-03718-9,2020-10-10,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9968,0.0031999999999999
+W3094572050,SVD-CNN: A Convolutional Neural Network Model with Orthogonal Constraints Based on SVD for Context-Aware Citation Recommendation,10.1155/2020/5343214,2020-10-22,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9962,0.0038
+W3095220389,Author Contributed Representation for Scholarly Network,10.1007/978-3-030-60259-8_41,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9972,0.0028
+W3098033069,Multi-task Peer-Review Score Prediction,10.18653/v1/2020.sdp-1.14,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9952,0.0048
+W3106777270,Attributed Collaboration Network Embedding for Academic Relationship Mining,10.1145/3409736,2020-11-24,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3116183272,An efficient approach for paper submission recommendation,10.1109/tencon50793.2020.9293909,2020-11-16,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9976,0.0023999999999999
+W3117974543,Scholarly Paper Recommendation via Related Path Analysis in Knowledge Graph,10.1109/icss50103.2020.00014,2020-08-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9989,0.0010999999999999
+W3123849929,Directed Graph-based Researcher Recommendation by Random Walk with Restart and Cosine Similarity,10.1109/scisisis50064.2020.9322700,2020-12-05,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9979,0.0020999999999999
+W3126524200,Academic journal recommendation for human neuroimaging studies via brain activation-based filtering,10.1109/bibm49941.2020.9313316,2020-12-16,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9859,0.0141
+W3127308880,Recommendation of Academic Papers based on Heterogeneous Information Networks,10.1109/aiccsa50499.2020.9316516,2020-11-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9994,0.0006
+W3134173509,Collaborator Recommendation Based on Dynamic Attribute Network Representation Learning,10.1109/besc51023.2020.9348323,2020-11-05,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W3160127659,Prediction of Category of Scientific Article by Graph Convolution,10.1109/iiai-aai50415.2020.00023,2020-09-01,2020,Tlate,2020,2003.0,2020.0,0.0,9.0,9.0,0.9988,0.0011999999999999
+W2398767370,Prominence Ranking in Graphs with Community Structure,10.1609/icwsm.v5i1.14186,2021-08-03,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9914,0.0086
+W2800937088,VOPRec: Vector Representation Learning of Papers with Text Information and Structural Identity for Recommendation,10.1109/tetc.2018.2830698,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W2802659538,Distributed Relationship Mining over Big Scholar Data,10.1109/tetc.2018.2829772,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9986,0.0013999999999999
+W2884319684,Academic Influence Aware and Multidimensional Network Analysis for Research Collaboration Navigation Based on Scholarly Big Data,10.1109/tetc.2018.2860051,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9788,0.0211999999999999
+W2892199954,"Multilevel Graph-Based Decision Making in Big Scholarly Data: An Approach to Identify Expert Reviewer, Finding Quality Impact Factor, Ranking Journals and Researchers",10.1109/tetc.2018.2869458,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9939,0.0060999999999999
+W2989847331,DICO: A Graph-DB Framework for Community Detection on Big Scholarly Data,10.1109/tetc.2019.2952765,2021-10-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W3043112328,To Your Surprise: Identifying Serendipitous Collaborators,10.1109/tbdata.2019.2921567,2021-07-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9924,0.0076
+W3087283978,A New Citation Recommendation Strategy Based on Term Functions in Related Studies Section,10.2478/jdis-2021-0022,2021-05-09,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.992,0.008
+W3121236087,Citation Recommendation with Random Walking,10.1007/978-3-030-66093-2_4,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9992,0.0008
+W3121945582,S2CFT: A New Approach for Paper Submission Recommendation,10.1007/978-3-030-67731-2_41,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W3124962741,Recommending scientific paper via heterogeneous knowledge embedding based attentive recurrent neural networks,10.1016/j.knosys.2021.106744,2021-03-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9971,0.0029
+W3127205262,A citation recommendation method based on context correlation,10.3233/ida-195041,2021-01-26,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W3129186574,Interinstitutional Research Team Formation Based on Bibliographic Network Embedding,10.1155/2021/6629520,2021-02-11,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9941,0.0059
+W3130575131,Content‐based and knowledge graph‐based paper recommendation: Exploring user preferences with the knowledge graphs for scientific paper recommendation,10.1002/cpe.6227,2021-02-15,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9993,0.0007
+W3130673365,Content-Enhanced Network Embedding for Academic Collaborator Recommendation,10.1155/2021/7035467,2021-02-25,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9941,0.0059
+W3131951639,Chronological citation recommendation with time preference,10.1007/s11192-021-03878-2,2021-02-14,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9989,0.0010999999999999
+W3134931243,A Classification Method for Academic Resources Based on a Graph Attention Network,10.3390/fi13030064,2021-03-04,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,1.0,0.0
+W3136812231,A content-sensitive citation representation approach for citation recommendation,10.1007/s12652-021-03153-5,2021-03-21,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9996,0.0003999999999999
+W3139266014,Global citation recommendation employing generative adversarial network,10.1016/j.eswa.2021.114888,2021-10-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W3152922902,HINTS: Citation Time Series Prediction for New Publications via Dynamic Heterogeneous Information Network Embedding,10.1145/3442381.3450107,2021-04-19,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9872,0.0128
+W3157917721,Global Citation Recommendation employing Multi-view Heterogeneous Network Embedding,10.1109/ciss50987.2021.9400311,2021-03-24,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W3158256174,Academic Paper Recommendation Method Combining Heterogeneous Network and Temporal Attributes,10.1007/978-981-16-2540-4_33,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9953,0.0047
+W3159336892,Academic Field and Future Influence Prediction for Scholar Profile Construction,10.1007/978-981-16-1964-9_24,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9983,0.0017
+W3159931869,Towards solution-oriented knowledge recommendation,10.1145/3460304.3460308,2021-03-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9956,0.0043999999999999
+W3160871093,Scoring the resourcefulness of researchers using bibliographic coupling patterns,10.1016/j.joi.2021.101168,2021-08-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9939,0.0060999999999999
+W3162745513,"Article-level classification of scientific publications: A comparison of deep learning, direct citation and bibliographic coupling",10.1371/journal.pone.0251493,2021-05-11,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9839,0.0161
+W3165613826,Prediction of new scientific collaborations through multiplex networks,10.1140/epjds/s13688-021-00282-x,2021-05-13,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9836,0.0163999999999999
+W3166765294,C-Rex: A Comprehensive System for Recommending In-Text Citations with Explanations,10.1145/3442442.3451366,2021-04-19,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9983,0.0017
+W3167132658,A Hybrid Personalized Scientific Paper Recommendation Approach Integrating Public Contextual Metadata,10.1109/access.2021.3086964,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9889,0.0110999999999999
+W3168839214,Scholar2vec: Vector Representation of Scholars for Lifetime Collaborator Prediction,10.1145/3442199,2021-04-21,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9968,0.0031999999999999
+W3170132730,Heterogeneous academic network embedding based multivariate random-walk model for predicting scientific impact,10.1007/s10489-021-02468-2,2021-06-05,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9967,0.0032999999999999
+W3170378157,Deep Learning meets Knowledge Graphs for Scholarly Data Classification,10.1145/3442442.3451361,2021-04-19,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9978,0.0021999999999999
+W3171727748,Paper Recommendation Based on Author-paper Interest and Graph Structure,10.1109/cscwd49262.2021.9437743,2021-05-05,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9996,0.0003999999999999
+W3173517142,Proximity‐aware research leadership recommendation in research collaboration via deep neural networks,10.1002/asi.24546,2021-06-28,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9945,0.0054999999999999
+W3174312634,Ranking Papers by their Short-Term Scientific Impact,10.1109/icde51399.2021.00190,2021-04-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.987,0.013
+W3175569474,Enhancing Scientific Papers Summarization with Citation Graph,10.1609/aaai.v35i14.17482,2021-05-18,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9851,0.0149
+W3175920872,Integrating Graph-Based Document Recommendation in Digital Libraries of Theses Collection,10.1007/978-3-030-79757-7_22,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W3185093206,Predicting the Global Impact of Authors from the Learning Analytics Community — A Case Study grounded in CNA,10.1109/cscs52396.2021.00078,2021-05-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9965,0.0034999999999999
+W3192439024,A Hybrid Approach for Paper Recommendation,10.1587/transinf.2020bdp0008,2021-08-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9973,0.0027
+W3193488692,A Research Collaborator Recommendation Model with Role and Directed Graph,10.3156/jsoft.33.3_686,2021-08-15,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9941,0.0059
+W3194076621,Co-authorship Prediction Based on Temporal Graph Attention,10.1007/978-3-030-85896-4_1,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W3196103614,Discovering the role model of authors by embedding research history,10.1177/01655515211034407,2021-08-11,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9971,0.0029
+W3196350734,An Effective Scholarly Search by Combining Inverted Indices and Structured Search With Citation Networks Analysis,10.1109/access.2021.3107939,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9976,0.0023999999999999
+W3200169037,Semantic Influence Score: Tracing Beautiful Minds Through Knowledge Diffusion and Derivative Works,10.1007/978-3-030-87101-7_11,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9942,0.0058
+W3200317469,Citation Recommendation Based on Community Merging and Time Effect,10.1007/978-981-16-5943-0_6,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9965,0.0034999999999999
+W3202036678,Citation Recommendation for Research Papers via Knowledge Graphs,10.1007/978-3-030-86324-1_20,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W3205330218,Measurement of Interdisciplinarity: Quantifying Distance‐Based Disparity Using Node2vec,10.1002/pra2.498,2021-10-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9889,0.0110999999999999
+W3206671553,NeuSub: A Neural Submodular Approach for Citation Recommendation,10.1109/access.2021.3120727,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9988,0.0011999999999999
+W3209579372,VPALG,10.1145/3459637.3482490,2021-10-26,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9985,0.0014999999999999
+W3211674378,Evaluating Scholarly Impact: Towards Content-Aware Bibliometrics,10.18653/v1/2021.emnlp-main.488,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9752,0.0248
+W3211980212,Further improvements on estimating the popularity of recently published papers,10.1162/qss_a_00165,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9942,0.0058
+W3215214493,Graph Neural Collaborative Topic Model for Citation Recommendation,10.1145/3473973,2021-11-17,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.999,0.001
+W3215452972,Detection of Potential Citation Clubs in Bibliographic Networks,10.1007/978-981-16-5348-3_56,2021-11-23,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9323,0.0676999999999999
+W3215915038,Interpretable Aspect-Aware Capsule Network for Peer Review Based Citation Count Prediction,10.1145/3466640,2021-11-24,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9914,0.0086
+W3216489786,Scientific Paper Recommender Systems: A Review,10.1007/978-3-030-92038-8_92,2021-11-25,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9875,0.0124999999999999
+W3217274797,Graph Embedding for Scholar Recommendation in Academic Social Networks,10.3389/fphy.2021.768006,2021-11-29,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W4200033321,Personalization of the collaborator recommendation system in multi‐layer scientific social networks: A case study of ResearchGate,10.1111/exsy.12932,2021-12-30,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.997,0.003
+W4205784171,CoBERT: Scientific Collaboration Prediction via Sequential Recommendation,10.1109/icdmw53433.2021.00013,2021-12-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.999,0.001
+W4205885563,Leveraging Knowledge Graph and Self-Attention with Residual Block for Paper Recommendation,10.1109/hpbdis53214.2021.9658455,2021-12-05,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9928,0.0071999999999999
+W4210803625,ISPREC: Integrated Scientific Paper Recommendation using heterogeneous information network,10.1109/ikt54664.2021.9686013,2021-12-14,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.998,0.002
+W4214498981,FF-PRec: A Feature Fusion-Based Paper Recommendation Method on Academic Big Data of Heterogeneous Network,10.1109/cisai54367.2021.00114,2021-09-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9991,0.0009
+W4225726556,Research on Project Cooperation Prediction based on Metapath2vec,10.1145/3503928.3503940,2021-11-12,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9976,0.0023999999999999
+W4230433081,Conference Ranking based on Academic Network Embedding and Bipartite cross voting,10.1016/j.procs.2021.04.151,2021-01-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9963,0.0037
+W4285327146,Cooperative Relationship Prediction between Scholars in Heterogeneous Academic Network,10.1109/hpcc-dss-smartcity-dependsys53884.2021.00356,2021-12-01,2021,Tlate,2021,2003.0,2021.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W3097918897,Collaborative Filtering With Network Representation Learning for Citation Recommendation,10.1109/tbdata.2020.3034976,2022-10-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9992,0.0008
+W3158456440,Group-Oriented Paper Recommendation With Probabilistic Matrix Factorization and Evidential Reasoning in Scientific Social Network,10.1109/tsmc.2021.3072426,2022-06-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9926,0.0073999999999999
+W3201602502,Citation recommendation using semantic representation of cited papers’ relations and content,10.1016/j.eswa.2021.115826,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9994,0.0006
+W3217006972,Local Citation Recommendation with Hierarchical-Attention Text Encoder and SciBERT-Based Reranking,10.1007/978-3-030-99736-6_19,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9969,0.0030999999999999
+W3217437816,Citation Network Applications in a Scientific Co-authorship Recommender System,10.1007/978-3-031-16500-9_24,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W4200595950,Heterogeneous dynamical academic network for learning scientific impact propagation,10.1016/j.knosys.2021.107839,2022-02-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9971,0.0029
+W4206027818,Publication classification prediction via citation attention fusion based on dynamic relations,10.1016/j.knosys.2021.108056,2022-03-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.947,0.053
+W4206478093,Combining Citation Network Information and Text Similarity for Research Article Recommender Systems,10.1109/access.2021.3137960,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.998,0.002
+W4210346896,Academic Collaborator Recommendation Based on Attributed Network Embedding,10.2478/jdis-2022-0005,2022-02-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9993,0.0007
+W4210369546,Deep learning based dual encoder retrieval model for citation recommendation,10.1016/j.techfore.2022.121545,2022-04-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9943,0.0057
+W4210849987,A scientific research topic trend prediction model based on multi‐LSTM and graph convolutional network,10.1002/int.22846,2022-02-09,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9461,0.0538999999999999
+W4210988752,Deep Graph Learning for Anomalous Citation Detection,10.1109/tnnls.2022.3145092,2022-06-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.998,0.002
+W4220780553,Assessing Network Representations for Identifying Interdisciplinarity,10.1145/3487553.3524653,2022-04-25,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9913,0.0087
+W4221129909,Dual Attention Model for Citation Recommendation with Analyses on Explainability of Attention Mechanisms and Qualitative Experiments,10.1162/coli_a_00438,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9972,0.0028
+W4224121201,Recommendation System for Research Studies Based on GCR,10.1109/mecon53876.2022.9751920,2022-03-10,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9902,0.0098
+W4224242992,GraphCite: Citation Intent Classification in Scientific Publications via Graph Embeddings,10.1145/3487553.3524657,2022-04-25,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9986,0.0013999999999999
+W4224244258,PSRMTE: Paper submission recommendation using mixtures of transformer,10.1016/j.eswa.2022.117096,2022-09-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.995,0.005
+W4226343674,Keywords-Driven Paper Recommendation Based on Mobile Edge Computing Environment Framework,10.1155/2022/3943419,2022-04-08,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9949,0.0050999999999999
+W4226445050,SciNoBo: A Hierarchical Multi-Label Classifier of Scientific Publications,10.1145/3487553.3524677,2022-04-25,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9929,0.0070999999999999
+W4280495856,Novel Recommendation-Based Approach for Multidisciplinary Development of Future Universities,10.3390/su14105881,2022-05-12,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9614,0.0385999999999999
+W4281608944,Mutually reinforced network embedding: An integrated approach to research paper recommendation,10.1016/j.eswa.2022.117616,2022-10-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9976,0.0023999999999999
+W4281628828,Pre-trained transformer-based citation context-aware citation network embeddings,10.1145/3529372.3533290,2022-06-20,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W4281655610,Recommending scientific datasets using author networks in ensemble methods,10.3233/ds-220056,2022-07-20,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W4281964506,Discovering Interdisciplinary Research Based on Neural Networks,10.3389/fbioe.2022.908733,2022-06-03,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9533,0.0466999999999999
+W4283381968,Quantifying the structural and temporal characteristics of negative links in signed citation networks,10.1016/j.ipm.2022.102996,2022-07-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9846,0.0153999999999999
+W4283798273,DisenCite: Graph-Based Disentangled Representation Learning for Context-Specific Citation Generation,10.1609/aaai.v36i10.21397,2022-06-28,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9202,0.0797999999999999
+W4285128056,Link Prediction in Paper Citation Network based on Deep Graph Convolutional Neural Network,10.1007/978-981-19-0898-9_67,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9994,0.0006
+W4285216898,Collaboration Prediction Based on Multilayer All-Author Tripartite Citation Networks: A Case Study of Gene Editing,10.2139/ssrn.4121285,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9963,0.0037
+W4285820222,Scientific Item Recommendation Using a Citation Network,10.1007/978-3-031-10986-7_38,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9982,0.0018
+W4285820457,Hypergraph-Based Academic Paper Recommendation,10.1007/978-3-031-10989-8_36,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.999,0.001
+W4286377331,Understanding Scholar Social Networks: Taking SCHOLAT as an Example,10.1007/978-981-19-4549-6_25,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9924,0.0076
+W4286454998,A Survey of Literature Analysis Methods Based on Representation Learning,10.1007/978-981-19-5096-4_19,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9994,0.0006
+W4286544467,Joint Embedding Multiple Feature and Rule for Paper Recommendation,10.1007/978-981-19-4549-6_5,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9986,0.0013999999999999
+W4288738895,Institutional collaboration recommendation: An expertise-based framework using NLP and network analysis,10.1016/j.eswa.2022.118317,2022-12-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9682,0.0318
+W4289131082,A Recommender for Research Collaborators Using Graph Neural Networks,10.3389/frai.2022.881704,2022-08-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4289533951,Subspace Embedding Based New Paper Recommendation,10.1109/icde53745.2022.00178,2022-05-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9906,0.0093999999999999
+W4289639924,Dataset of identified scholars mentioned in acknowledgement statements,10.1038/s41597-022-01585-y,2022-08-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9959,0.0040999999999999
+W4295037357,Research Concept Link Prediction via Graph Convolutional Network,10.1109/bigdia56350.2022.9874237,2022-08-24,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W4297094716,Link Prediction for Statistical Collaboration Networks Incorporating Institutes and Research Interests,10.1109/access.2022.3210129,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9875,0.0124999999999999
+W4297329988,"Towards efficient navigation in digital libraries: Leveraging popularity, semantics and communities to recommend scholarly articles",10.1016/j.joi.2022.101336,2022-11-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9972,0.0028
+W4298629920,SHARE: Designing multiple criteria-based personalized research paper recommendation system,10.1016/j.ins.2022.09.064,2022-12-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9914,0.0086
+W4306317406,Modeling Dynamic Heterogeneous Graph and Node Importance for Future Citation Prediction,10.1145/3511808.3557398,2022-10-17,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W4308449511,Link Prediction in Co-authorship Networks,10.25271/sjuoz.2022.10.4.1040,2022-11-07,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9808,0.0191999999999999
+W4312240048,Analysis of Link Prediction Methods in Weighted and Unweighted Citation Network,10.1109/csi54720.2022.9924105,2022-08-31,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9916,0.0083999999999999
+W4312342051,Integrating Title and Citation Context Semantics of Citing Paper via Weighted Attentions for Local Citation Recommendation,10.1109/ijcnn55064.2022.9892003,2022-07-18,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9941,0.0059
+W4312385844,Graph Neural Networks-Based Multilabel Classification of Citation Network,10.1007/978-3-031-21967-2_11,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4312525327,Research Papers Recommendation,10.1007/978-3-031-16500-9_22,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W4312589670,Newly-Published Paper Recommendation With a Joint Multi-Relational Model,10.1109/access.2022.3223679,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.995,0.005
+W4312590368,A Collaborators Recommendation Method Based on Multi-feature Fusion,10.1007/978-981-19-6142-7_19,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9982,0.0018
+W4312662031,Bibrecord-Based Literature Management with Interactive Latent Space Learning,10.1007/978-3-031-21756-2_13,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W4313016040,Link Prediction in Citation Networks: A Survey,10.1109/icicict54557.2022.9917780,2022-08-11,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9939,0.0060999999999999
+W4319779688,"The Quality Evaluation of Academic Papers in Carbon Capture, Utilization, and Storage",10.1109/mlcr57210.2022.00026,2022-10-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9726,0.0273999999999999
+W4360765140,Comparison between Inductive and Transductive Learning in a Real Citation Network using Graph Neural Networks,10.1109/asonam55673.2022.10068589,2022-11-10,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4377236606,A Hybrid Model Based on Pre-trained Language Model and Graph Neural Networks for Scientific Paper Recommendation,10.1109/mlbdbi58171.2022.00078,2022-10-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.999,0.001
+W4377236676,Research on Scholars’ Influence Based on Data Integration Under the Academic Big Data,10.1109/mlbdbi58171.2022.00058,2022-10-01,2022,Tlate,2022,2003.0,2022.0,0.0,9.0,9.0,0.9635,0.0364999999999999
+W3043178100,A survey of research hotspots and frontier trends of recommendation systems from the perspective of knowledge graph,10.1016/j.eswa.2020.113764,2021-03-01,2021,TODlate,2021,2003.0,2023.0,2.0,9.0,9.0,0.9988,0.0011999999999999
+W2899163623,Research Collaboration Analysis Using Text and Graph Features,10.1007/978-3-031-23804-8_33,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9891,0.0109
+W3205227354,RPT: Toward Transferable Model on Heterogeneous Researcher Data via Pre-Training,10.1109/tbdata.2022.3152386,2023-02-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9994,0.0006
+W4295066769,Identification of Potential Cooperation Relationships Among Scientists,10.1089/big.2021.0398,2023-04-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9943,0.0057
+W4313367797,HNERec: Scientific collaborator recommendation model based on heterogeneous network embedding,10.1016/j.ipm.2022.103253,2023-03-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9942,0.0058
+W4313485219,Quantifying knowledge from the perspective of information structurization,10.1371/journal.pone.0279314,2023-01-04,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9192,0.0807999999999999
+W4316038575,Measuring Academic Representative Papers Based on Graph Autoencoder Framework,10.3390/electronics12020398,2023-01-12,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9983,0.0017
+W4316372451,Hotspot Information Network and Domain Knowledge Graph Aggregation in Heterogeneous Network for Literature Recommendation,10.3390/app13021093,2023-01-13,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9991,0.0009
+W4322500842,Symmetry in Scientific Collaboration Networks: A Study Using Temporal Graph Data Science and Scientometrics,10.3390/sym15030601,2023-02-27,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9977,0.0022999999999999
+W4323342460,Cross-Domain Academic Paper Recommendation Method Using Master–Slave Knowledge Graphs,10.2139/ssrn.4379234,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9428,0.0572
+W4328030449,Scientific Documents Retrieval Based on Graph Convolutional Network and Hesitant Fuzzy Set,10.1109/access.2023.3259234,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9916,0.0083999999999999
+W4328120210,Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis,10.1002/asi.24748,2023-03-21,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.981,0.019
+W4361251287,Collaborator Recommendation Based on Multiple Information Graphs,10.1109/itnec56291.2023.10082304,2023-02-24,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9993,0.0007
+W4362470482,Research on the formation mechanism of research leadership relations: An exponential random graph model analysis approach,10.1016/j.joi.2023.101401,2023-05-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9882,0.0118
+W4363647427,CRM-SBKG: Effective Citation Recommendation by Siamese BERT and Knowledge Graph,10.1109/eebda56825.2023.10090832,2023-02-24,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W4375934361,Bibliometric Analysis on the Research Hotspots of Recommender Systems,10.1007/978-3-031-32299-0_1,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9695,0.0304999999999999
+W4376610880,On the role of network topology in German-Jewish recommendation letter networks in the early twentieth century,10.1007/s41109-023-00550-x,2023-05-15,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9881,0.0119
+W4376622338,Visualization Analysis on the Research Status and Trend of Recommendation System,10.1007/978-981-99-2443-1_23,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9259,0.0741
+W4379058366,A Systematic Review of Citation Recommendation Over the Past Two Decades,10.4018/ijswis.324071,2023-06-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9984,0.0016
+W4379185762,Impact-Oriented Contextual Scholar Profiling using Self-Citation Graphs,10.1145/3580305.3599845,2023-08-04,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9933,0.0067
+W4379283754,Scholarly recommendation systems: a literature survey,10.1007/s10115-023-01901-x,2023-06-04,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9952,0.0048
+W4380302422,A Hybrid Neural Network Based on Multi-feature Fusion for Paper Recommendation,10.1109/icaci58115.2023.10146171,2023-05-06,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9825,0.0174999999999999
+W4381301218,Graphlet-Based Measure to Assess Institutional Research Teams,10.1007/978-981-99-3300-6_15,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.991,0.009
+W4381995879,An author credit allocation method with improved distinguishability and robustness,10.2478/jdis-2023-0016,2023-06-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9726,0.0273999999999999
+W4382021120,A Data-Driven Approach to Interdisciplinary Collaborative Discovery and Recommendation,10.1088/1742-6596/2522/1/012009,2023-06-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W4382468081,Predicting the Future Popularity of Academic Publications Using Deep Learning by Considering It as Temporal Citation Networks,10.1109/access.2023.3290906,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9887,0.0112999999999999
+W4382519129,Citation Prediction via Influence Representation Using Temporal Graphs,10.1007/978-981-99-3925-1_14,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9992,0.0008
+W4383999522,A journal name semantic augmented multi-dimensional feature fusion model for scholarly journal recommendation,10.1016/j.ipm.2023.103460,2023-09-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.992,0.008
+W4384518321,A Field of Study-Centric Approach to Evaluating Paper Similarity,10.1109/icetci57876.2023.10176424,2023-05-26,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9973,0.0027
+W4384827181,Researcher Network Visualization Using Matrix Researcher2vec,10.20965/jaciii.2023.p0603,2023-07-20,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W4385289243,Revisiting Citation Prediction with Cluster-Aware Text-Enhanced Heterogeneous Graph Neural Networks,10.1109/icde55515.2023.00058,2023-04-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9991,0.0009
+W4385568269,Weakly Supervised Multi-Label Classification of Full-Text Scientific Papers,10.1145/3580305.3599544,2023-08-04,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9984,0.0016
+W4385654550,Citation Recommendation Based on Knowledge Graph and Multi-task Learning,10.1007/978-3-031-40289-0_31,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W4386400745,KSGAN: Knowledge-aware subgraph attention network for scholarly community recommendation,10.1016/j.is.2023.102282,2023-10-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4386485463,Detecting Pseudo-Manipulated Citations in Scientific Literature through Perturbations of the Citation Graph,10.3390/math11183820,2023-09-06,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9911,0.0089
+W4386552940,Research on Predicting the Impact of Venue Based on Academic Heterogeneous Network,10.1007/978-981-99-6222-8_16,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9948,0.0051999999999999
+W4386694561,"Analysing educational scientific collaboration through multilayer networks: patterns, impact and network generation model",10.1093/comnet/cnad033,2023-09-05,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9836,0.0163999999999999
+W4387150591,H2CGL: Modeling dynamics of citation network for impact prediction,10.1016/j.ipm.2023.103512,2023-11-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W4387191660,Link Prediction and Node Classification on Citation Network,10.1109/icsece58870.2023.10263374,2023-08-18,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9986,0.0013999999999999
+W4387225322,Introduction,10.1007/978-3-031-32696-7_1,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9877,0.0122999999999999
+W4387299761,CoCon: A Data Set on Combined Contextualized Research Artifact Use,10.1109/jcdl57899.2023.00016,2023-06-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9936,0.0063999999999999
+W4387431577,TCRec: A novel paper recommendation method based on ternary coauthor interaction,10.1016/j.knosys.2023.111065,2023-11-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9991,0.0009
+W4387734796,Paper Recommendation via Correlation Pattern Mining and Attention Mechanism,10.1155/2023/3311363,2023-10-18,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9939,0.0060999999999999
+W4387848871,Citation Intent Classification and Its Supporting Evidence Extraction for Citation Graph Construction,10.1145/3583780.3614808,2023-10-21,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9985,0.0014999999999999
+W4387860370,Investigating Academic Graph‐Based Factors behind Funding Success in National Institutes of Health,10.1002/pra2.833,2023-10-01,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9759,0.0241
+W4388039806,Exploiting Content-Based Filtering for Publication Venue Recommendations,10.1109/eecsi59885.2023.10295831,2023-09-20,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9964,0.0036
+W4388409031,Knowledge Graph-based Embedding for Connecting Scholars in Academic Social Networks,10.1109/dsaa60987.2023.10302507,2023-10-09,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4388937603,Network Analysis of Research Base Papers: Metrics and Potential use,10.1109/icccnt56998.2023.10307301,2023-07-06,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9556,0.0443999999999999
+W4388999443,Paper Recommendation with Multi-view Knowledge-Aware Attentive Network,10.1007/978-981-99-8141-0_1,2023-11-26,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4389075501,"PACMNET, V1, CoNEXT3, December 2023 Editorial",10.1145/3629130,2023-11-27,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9056,0.0944
+W4389681359,AHM: A Novel Model for Mining Academic Hot Spots Based on a Scientific Knowledge Graph,10.1007/978-981-99-8764-1_6,2023-12-14,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9752,0.0248
+W4393956823,HTGAT: A Heterogeneous Temporal Graph Attention Network for Scholars’ Impact Prediction,10.1145/3644523.3644594,2023-10-13,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.98,0.02
+W4394898226,Dynamic Feature Collaborative Variational Auto-Encoders for Academic Paper Recommendation,10.1145/3650400.3650671,2023-10-20,2023,Tlate,2023,2003.0,2023.0,0.0,9.0,9.0,0.9898,0.0101999999999999
+W4294069602,A Hypergraph Convolutional Neural Network for Node Classification of Citation Network Data,10.1109/icce-taiwan55306.2022.9868975,2022-07-06,2022,TODlate,2022,2003.0,2024.0,2.0,9.0,9.0,0.9974,0.0026
+W4283714128,Research Ideas Discovery via Hierarchical Negative Correlation,10.1109/tnnls.2022.3184498,2024-02-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9799,0.0201
+W4313437225,Paper Recommender System Using Big Data Tools,10.5772/intechopen.109136,2024-07-10,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9869,0.0131
+W4389509806,Enhancing local citation recommendation with recurrent highway networks and SciBERT-based embedding,10.1016/j.eswa.2023.122911,2024-06-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W4390579889,Similarity Metrics and Visualization of Scholars Based on Variational Graph Normalized Auto-Encoders,10.1007/978-981-99-9637-7_5,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9999,9.9999999999989e-05
+W4390584162,Human-in-the-loop latent space learning for biblio-record-based literature management,10.1007/s00799-023-00389-8,2024-01-04,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9986,0.0013999999999999
+W4390729431,Citation Recommendation Employing Proximity-Based Heterogeneous Network Embeddings,10.1007/978-3-031-47721-8_32,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W4390815178,Design and Implementation on Citation Network Link Prediction System Based on GAT,10.3233/faia231258,2024-01-12,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9846,0.0153999999999999
+W4390838295,Evolving Knowledge Graph Representation Learning with Multiple Attention Strategies for Citation Recommendation System,10.1145/3635273,2024-03-28,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9997,0.0002999999999999
+W4391221823,Correlation-aware Graph Data Augmentation with Implicit and Explicit Neighbors,10.1145/3638057,2024-02-27,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9998,0.0001999999999999
+W4391238845,An Analysis on Research Collaboration Between Mathematicians in Universiti Putra Malaysia,10.32802/asmscj.2023.1485,2024-01-19,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9235,0.0765
+W4391973680,ATEM: A Topic Evolution Model for the Detection of Emerging Topics in Scientific Archives,10.1007/978-3-031-53472-0_28,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9987,0.0012999999999999
+W4392646602,Spotting Suspicious Academic Citations Using Self-Learning Graph Transformers,10.3390/math12060814,2024-03-10,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9995,0.0004999999999999
+W4393619866,A Paper Citation Link Prediction Method Using Graph Attention Network,10.1007/978-981-97-1277-9_3,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9988,0.0011999999999999
+W4394926854,"An academic recommender system on large citation data based on clustering, graph modeling and deep learning",10.1007/s10115-024-02094-7,2024-04-18,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9937,0.0062999999999999
+W4396941398,Dynamic Heterogeneous Graph Learning: An Adaptive Research Academic Network,10.1109/access.2024.3401460,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9849,0.0151
+W4399054604,SSRES: A Student Academic Paper Social Recommendation Model Based on a Heterogeneous Graph Approach,10.3390/math12111667,2024-05-27,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9916,0.0083999999999999
+W4399485215,Exploring publication networks with a local cohesion-maximizing algorithm,10.1162/qss_a_00314,2024-06-10,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9609,0.0391
+W4399485951,Intelligent System for Research Article Recommendation: A Knowledge Graph-based Approach,10.1109/i2ct61223.2024.10544156,2024-04-05,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9983,0.0017
+W4399490040,Multi-Feature-Enhanced Academic Paper Recommendation Model with Knowledge Graph,10.3390/app14125022,2024-06-09,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9994,0.0006
+W4399848002,Enhancing research publication choices: A comparative study of journal recommender systems and their effectiveness,10.21833/ijaas.2024.05.024,2024-05-01,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9687,0.0312999999999999
+W4400872189,FutureCite: Predicting Research Articles’ Impact Using Machine Learning and Text and Graph Mining Techniques,10.3390/mca29040059,2024-07-21,2024,Tlate,2024,2003.0,2024.0,0.0,9.0,9.0,0.9956,0.0043999999999999

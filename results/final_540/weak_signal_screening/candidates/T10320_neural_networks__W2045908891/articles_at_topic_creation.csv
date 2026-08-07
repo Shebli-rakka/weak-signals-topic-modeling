@@ -1,15 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1490454746,Feature Discovery by Competitive Learning*,10.1207/s15516709cog0901_5,1985-01-01,1985,TOAfirst,1985,1990.0,1990.0,5.0,179.0,1752.0
-W2045908891,Feature discovery by competitive learning,10.1016/s0364-0213(85)80010-0,1985-03-01,1985,TOAfirst,1985,1990.0,1990.0,5.0,179.0,1752.0
-W2159110831,Competitive Learning: From Interactive Activation to Adaptive Resonance,10.1111/j.1551-6708.1987.tb00862.x,1987-01-03,1987,TOAfirst,1987,1990.0,1990.0,3.0,179.0,1752.0
-W4299511277,Competitive learning: From interactive activation to adaptive resonance,10.1016/s0364-0213(87)80025-3,1987-01-01,1987,TOAfirst,1987,1990.0,1990.0,3.0,179.0,1752.0
-W2177930949,Competitive Learning: From Interactive Activation to Adaptive Resonance,10.7551/mitpress/4934.003.0007,1988-04-21,1988,TOAfirst,1988,1990.0,1990.0,2.0,179.0,1752.0
-W2053362737,A Multiple-Map Model for Pattern Classification,10.1162/neco.1989.1.1.104,1989-03-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,179.0,
-W2021615457,Multiple descent cost competitive learning: batch and successive self-organization with excitatory and inhibitory connections,10.1109/ijcnn.1990.137730,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,
-W2030540725,An energy function for specialization,10.1016/0167-2789(90)90080-9,1990-06-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,
-W2032637018,Stochastic competitive learning,10.1109/ijcnn.1990.137718,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,1752.0
-W2052542541,Supervised and reinforced competitive learning,10.1109/ijcnn.1990.137626,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,1752.0
-W2059654767,Learning in competitively inhibited neural nets,10.1109/ijcnn.1990.137885,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,1752.0
-W2080959187,Competitive learning's global search property,10.1109/ijcnn.1990.137968,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,1752.0
-W2081142427,Competitive learning using competitive activation rules,10.1109/ijcnn.1990.137728,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,1752.0
-W276526517,MULTILAYER COOPERATIVE/COMPETITIVE NETWORKS,10.1016/b978-0-12-546090-3.50016-4,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,179.0,1752.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1490454746,Feature Discovery by Competitive Learning*,10.1207/s15516709cog0901_5,1985-01-01,1985,TOAfirst,1985,1990.0,1990.0,5.0,73.0,438.0,0.9991,0.0009
+W2045908891,Feature discovery by competitive learning,10.1016/s0364-0213(85)80010-0,1985-03-01,1985,TOAfirst,1985,1990.0,1990.0,5.0,73.0,438.0,0.9995,0.0004999999999999
+W2159110831,Competitive Learning: From Interactive Activation to Adaptive Resonance,10.1111/j.1551-6708.1987.tb00862.x,1987-01-03,1987,TOAfirst,1987,1990.0,1990.0,3.0,73.0,,0.9971,0.0029
+W4299511277,Competitive learning: From interactive activation to adaptive resonance,10.1016/s0364-0213(87)80025-3,1987-01-01,1987,TOAfirst,1987,1990.0,1990.0,3.0,73.0,,0.9811,0.0189
+W2177930949,Competitive Learning: From Interactive Activation to Adaptive Resonance,10.7551/mitpress/4934.003.0007,1988-04-21,1988,TOAfirst,1988,1990.0,1990.0,2.0,73.0,,0.9959,0.0040999999999999
+W1994490797,"Implementation of a Variable Cluster Self Organising Algorithm for High Speed Unsupervised Pattern Classification (Lost in {0,1} N space)",10.1117/12.969939,1990-02-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,,0.9842,0.0158
+W2021615457,Multiple descent cost competitive learning: batch and successive self-organization with excitatory and inhibitory connections,10.1109/ijcnn.1990.137730,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,,0.9997,0.0002999999999999
+W2032637018,Stochastic competitive learning,10.1109/ijcnn.1990.137718,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,438.0,0.9976,0.0023999999999999
+W2052542541,Supervised and reinforced competitive learning,10.1109/ijcnn.1990.137626,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,438.0,0.9973,0.0027
+W2059654767,Learning in competitively inhibited neural nets,10.1109/ijcnn.1990.137885,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,438.0,0.9997,0.0002999999999999
+W2080959187,Competitive learning's global search property,10.1109/ijcnn.1990.137968,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,438.0,0.9984,0.0016
+W2081142427,Competitive learning using competitive activation rules,10.1109/ijcnn.1990.137728,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,438.0,0.9968,0.0031999999999999
+W276526517,MULTILAYER COOPERATIVE/COMPETITIVE NETWORKS,10.1016/b978-0-12-546090-3.50016-4,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,73.0,,0.9888,0.0111999999999999

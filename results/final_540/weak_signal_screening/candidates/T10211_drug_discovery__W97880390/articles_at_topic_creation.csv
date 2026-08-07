@@ -1,17 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1797908681,Antimalarial activity of selected aromatic chelators.,10.1016/s0026-895x(25)13895-9,1980-09-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W1905901194,Host Defenses in Murine Malaria: Immunological Characteristics of a Protracted State of Immunity to Plasmodium yoelii,10.1128/iai.27.1.68-74.1980,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W1913474586,Host defenses in murine malaria: failure of vaccination with formolized blood parasites to protect athymic mice from Plasmodium berghei,10.1128/iai.29.2.827-830.1980,1980-08-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,919.0
-W1965312143,On the Nature of Early Mortality in Murine Malaria,10.2307/3280424,1980-12-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W2063165738,Ferriprotoporphyrin IX Fulfills the Criteria for Identification as the Chloroquine Receptor of Malaria Parasites.,10.1021/bi00549a600,1980-04-15,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W2135813701,Depressed malarial immunity in pregnant mice,10.1128/iai.28.2.630-632.1980,1980-05-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,935.0
-W97880390,Pathology of Malaria,10.1016/b978-0-12-426102-0.50008-7,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W1984709389,Plasmodium chabaudi: Genetics of resistance to chloroquine,10.1016/0014-4894(81)90101-6,1981-12-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2005702128,Imidazole and Polyene Activity Against Chloroquine-Resistant Plasmodium falciparum,10.1093/infdis/144.4.372,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2033044298,Inhibition of in Vitro Growth of Plasmodium falciparum by Immune Serum from Monkeys,10.1093/infdis/144.3.270,1981-09-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2035093748,Plasmodium lophurae: Protective immunogenicity of the histidine-rich protein?,10.1016/0014-4894(81)90085-0,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,923.0
-W2064317961,QUINIDINE IN FALCIPARUM MALARIA,10.1016/s0140-6736(81)91275-7,1981-11-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2078974652,Falciparum Malaria-Infected Erythrocytes Specifically Bind to Cultured Human Endothelial Cells,10.1126/science.7017935,1981-07-31,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2086797606,Plasmodium lophurae: Immunogenicity of a histidine-rich protein,10.1016/0014-4894(81)90084-9,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,923.0
-W2088172921,"The structures of minor congeners of detoxin complex, the selective antagonist of blasticidin S1",10.1007/bf01971757,1981-09-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2149526009,In vitro cultivation of malaria parasites,10.1016/s0196-4399(81)80013-x,1981-04-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1905901194,Host Defenses in Murine Malaria: Immunological Characteristics of a Protracted State of Immunity to Plasmodium yoelii,10.1128/iai.27.1.68-74.1980,1980-01-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,22.0,1004.0,0.9867,0.0132999999999999
+W1913474586,Host defenses in murine malaria: failure of vaccination with formolized blood parasites to protect athymic mice from Plasmodium berghei,10.1128/iai.29.2.827-830.1980,1980-08-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,22.0,1004.0,0.972,0.028
+W1965312143,On the Nature of Early Mortality in Murine Malaria,10.2307/3280424,1980-12-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,22.0,1004.0,0.9133,0.0867
+W97880390,Pathology of Malaria,10.1016/b978-0-12-426102-0.50008-7,1980-01-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,22.0,1004.0,0.9161,0.0838999999999999
+W2033044298,Inhibition of in Vitro Growth of Plasmodium falciparum by Immune Serum from Monkeys,10.1093/infdis/144.3.270,1981-09-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,22.0,1004.0,0.9605,0.0394999999999999
+W2035093748,Plasmodium lophurae: Protective immunogenicity of the histidine-rich protein?,10.1016/0014-4894(81)90085-0,1981-10-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,22.0,1004.0,0.9269,0.0731
+W2078974652,Falciparum Malaria-Infected Erythrocytes Specifically Bind to Cultured Human Endothelial Cells,10.1126/science.7017935,1981-07-31,1981,TOAfirst,1981,1982.0,1982.0,1.0,22.0,1004.0,0.9566,0.0433999999999999
+W2086797606,Plasmodium lophurae: Immunogenicity of a histidine-rich protein,10.1016/0014-4894(81)90084-9,1981-10-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,22.0,1004.0,0.9173,0.0827
+W1951475836,Biological and immunological properties of Coxiella burnetii vaccines in C57BL/10ScN endotoxin-nonresponder mice,10.1128/iai.35.3.1091-1102.1982,1982-03-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9646,0.0353999999999999
+W1964033856,Stage specific protein and nucleic acid synthesis during the asexual cycle of the rodent malaria Plasmodium chabaudi,10.1016/0166-6851(82)90004-4,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9832,0.0168
+W1977364656,Biosynthesis and processing of a Plasmodium falciparum schizont antigen recognized by immune serum and a monoclonal antibody.,10.1084/jem.156.5.1528,1982-11-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9834,0.0165999999999999
+W1981819685,Protection against plasmodiu chabaudi malaria I. — Vaccination of mice with merozoites and Freund's adjuvants,10.1016/0769-2625(82)90006-x,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9923,0.0077
+W2015849443,Identification of a schizont- and species-specific surface glycoprotein on erythrocytes infected with rodent malarias,10.1016/0166-6851(82)90005-6,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9259,0.0741
+W2024519327,The induction of tyrosine aminotransferase activity and its use as an indirect assay for endotoxin in mice infected with Plasmodium vinckei petteri,10.1016/0020-7519(82)90030-3,1982-08-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9714,0.0285999999999999
+W2071225497,Correlation between susceptibility to malaria and babesia parasites and to endotoxicity,10.1016/0035-9203(82)90003-7,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,22.0,1004.0,0.9432,0.0567999999999999

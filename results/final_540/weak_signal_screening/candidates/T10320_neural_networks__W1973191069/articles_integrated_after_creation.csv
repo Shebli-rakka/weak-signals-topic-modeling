@@ -1,12 +1,22 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1483315509,Classification in CPN using homogeneity based cluster re-arrangement,10.23919/ecc.2001.7076155,2001-09-01,2001,Tlate,2001,2000.0,2001.0,0.0,892.0,892.0
-W2172021860,Training Data Modeling Using Counter Propagation Networks for Improved Generalization Abilities,10.1109/cimca.2005.1631599,2006-05-25,2006,Tlate,2006,2000.0,2006.0,0.0,892.0,892.0
-W4247298124,An Adaptive Counter Propagation Network,10.1109/snpd.2007.372,2007-07-01,2007,Tlate,2007,2000.0,2007.0,0.0,892.0,892.0
-W1970075050,An adaptive counter propagation network based on soft competition,10.1016/j.patrec.2008.01.014,2008-05-01,2008,Tlate,2008,2000.0,2008.0,0.0,892.0,892.0
-W2164980844,Visualizing Support Vectors and topological data mapping for improved generalization capabilities,10.1109/ijcnn.2010.5596295,2010-07-01,2010,Tlate,2010,2000.0,2010.0,0.0,892.0,892.0
-W2101417638,Forward only counter propagation network for balance scale weight &amp;amp; distance classification task,10.1109/nabic.2011.6089615,2011-10-01,2011,Tlate,2011,2000.0,2011.0,0.0,892.0,892.0
-W2027220788,Topological Data Mapping for Improved Generalization Capabilities using Counter Propagation Networks,10.4304/jcp.7.11.2655-2662,2012-11-01,2012,Tlate,2012,2000.0,2012.0,0.0,892.0,892.0
-W2767898902,The Particularities of the Counter Propagation Neural Network Application in Pattern Recognition Tasks,10.1007/978-3-319-69137-4_42,2017-11-12,2017,Tlate,2017,2000.0,2017.0,0.0,892.0,892.0
-W3032623096,Study and Analysis of Data Analysis Systems (Reconstruction of a Learning Data from the Initial Data),10.1145/3386723.3387837,2020-03-31,2020,Tlate,2020,2000.0,2020.0,0.0,892.0,892.0
-W3125586897,Toward an Intelligent Hybrid System Based on Data Analysis and Preprocessing Method,10.1007/978-3-030-53440-0_6,2021-01-01,2021,Tlate,2021,2000.0,2021.0,0.0,892.0,892.0
-W4210703188,A Novel Strategy for Improving the Counter Propagation Artificial Neural Networks in Classification Tasks,10.24138/jcomss-2021-0121,2022-01-01,2022,Tlate,2022,2000.0,2022.0,0.0,892.0,892.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4232670376,Counterpropagation networks,10.1364/ao.26.004979,1987-12-01,1987,TOAlate,1987,1991.0,1992.0,5.0,112.0,1242.0,0.9986,0.0013999999999999
+W2134088379,Applications of counterpropagation networks,10.1016/0893-6080(88)90015-9,1988-01-01,1988,TOAlate,1988,1991.0,1996.0,8.0,112.0,1242.0,0.9998,0.0001999999999999
+W2032057856,A new method based on counterpropagation network algorithm for chemical pattern recognition,10.1016/s0003-2670(99)00099-9,1999-05-01,1999,Tlate,1999,1991.0,1999.0,0.0,112.0,1242.0,0.997,0.003
+W1979947413,Counterpropagation neural networks for fault detection and diagnosis,10.1016/0098-1354(95)00259-6,1997-10-01,1997,TODlate,1997,1989.0,2001.0,4.0,74.0,1242.0,0.998,0.002
+W2308816829,Training-Free Counter Propagation Neural Network for Pattern Recognition of Fabric Defects,10.1177/004051759706700603,1997-06-01,1997,TODlate,1997,1989.0,2001.0,4.0,74.0,1242.0,0.9771,0.0229
+W2108930303,Boundary region sensitive classification for the counter-propagation neural network,10.1109/ijcnn.2000.857819,2000-01-01,2000,TODlate,2000,1989.0,2001.0,1.0,74.0,1242.0,0.9979,0.0020999999999999
+W2617342252,Classification of Faults in Uncertain Regions Using Counter-Propagation Neural Network,10.1016/s1474-6670(17)37390-1,2000-06-01,2000,TODlate,2000,1989.0,2001.0,1.0,74.0,1242.0,0.9992,0.0008
+W2620217786,Improved Classification Algorithm for The Counter Propagation Network,10.1016/s1474-6670(17)36228-6,2000-09-01,2000,TODlate,2000,1989.0,2001.0,1.0,74.0,1242.0,0.9975,0.0024999999999999
+W1483315509,Classification in CPN using homogeneity based cluster re-arrangement,10.23919/ecc.2001.7076155,2001-09-01,2001,Tlate,2001,1989.0,2001.0,0.0,74.0,1242.0,0.9999,9.9999999999989e-05
+W2098079101,Counterpropagation neural networks for trademark recognition,10.1109/isspa.2001.950262,2002-11-13,2002,Tlate,2002,1989.0,2002.0,0.0,74.0,1242.0,0.9991,0.0009
+W1922432925,A local linear modeling paradigm with a modified counterpropagation network,10.1109/ijcnn.2003.1223266,2004-02-03,2004,Tlate,2004,1989.0,2004.0,0.0,74.0,1242.0,0.9991,0.0009
+W2172021860,Training Data Modeling Using Counter Propagation Networks for Improved Generalization Abilities,10.1109/cimca.2005.1631599,2006-05-25,2006,Tlate,2006,1991.0,2006.0,0.0,112.0,1242.0,0.9991,0.0009
+W4247298124,An Adaptive Counter Propagation Network,10.1109/snpd.2007.372,2007-07-01,2007,Tlate,2007,2006.0,2007.0,0.0,701.0,1242.0,0.9941,0.0059
+W1970075050,An adaptive counter propagation network based on soft competition,10.1016/j.patrec.2008.01.014,2008-05-01,2008,Tlate,2008,2004.0,2008.0,0.0,593.0,1242.0,0.9995,0.0004999999999999
+W2113269847,Application of Counter Propagation Network in Fault Diagnosis of Power Transformer,10.1109/aici.2009.188,2009-01-01,2009,Tlate,2009,2007.0,2009.0,0.0,778.0,1242.0,0.9891,0.0109
+W1964815901,Preprocessing of Samples in Modeling of Fetal Macrosomia with Counter Propagation Neural Network,10.1109/dcabes.2011.67,2011-10-01,2011,Tlate,2011,2006.0,2011.0,0.0,702.0,1242.0,0.9945,0.0054999999999999
+W2101417638,Forward only counter propagation network for balance scale weight &amp;amp; distance classification task,10.1109/nabic.2011.6089615,2011-10-01,2011,Tlate,2011,2006.0,2011.0,0.0,702.0,1242.0,0.9995,0.0004999999999999
+W2013325881,A forward only counter propagation network-based approach for contraceptive method choice classification task,10.1080/0952813x.2011.639091,2012-06-01,2012,Tlate,2012,2006.0,2012.0,0.0,702.0,1242.0,0.993,0.007
+W2027220788,Topological Data Mapping for Improved Generalization Capabilities using Counter Propagation Networks,10.4304/jcp.7.11.2655-2662,2012-11-01,2012,Tlate,2012,2006.0,2012.0,0.0,702.0,1242.0,0.9956,0.0043999999999999
+W2767898902,The Particularities of the Counter Propagation Neural Network Application in Pattern Recognition Tasks,10.1007/978-3-319-69137-4_42,2017-11-12,2017,Tlate,2017,2006.0,2017.0,0.0,702.0,1242.0,0.9997,0.0002999999999999
+W4210703188,A Novel Strategy for Improving the Counter Propagation Artificial Neural Networks in Classification Tasks,10.24138/jcomss-2021-0121,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,1242.0,1242.0,0.9968,0.0031999999999999

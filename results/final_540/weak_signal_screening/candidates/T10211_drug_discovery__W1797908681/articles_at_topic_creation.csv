@@ -1,17 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1797908681,Antimalarial activity of selected aromatic chelators.,10.1016/s0026-895x(25)13895-9,1980-09-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W1905901194,Host Defenses in Murine Malaria: Immunological Characteristics of a Protracted State of Immunity to Plasmodium yoelii,10.1128/iai.27.1.68-74.1980,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W1913474586,Host defenses in murine malaria: failure of vaccination with formolized blood parasites to protect athymic mice from Plasmodium berghei,10.1128/iai.29.2.827-830.1980,1980-08-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,919.0
-W1965312143,On the Nature of Early Mortality in Murine Malaria,10.2307/3280424,1980-12-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W2063165738,Ferriprotoporphyrin IX Fulfills the Criteria for Identification as the Chloroquine Receptor of Malaria Parasites.,10.1021/bi00549a600,1980-04-15,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W2135813701,Depressed malarial immunity in pregnant mice,10.1128/iai.28.2.630-632.1980,1980-05-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,935.0
-W97880390,Pathology of Malaria,10.1016/b978-0-12-426102-0.50008-7,1980-01-01,1980,TOAfirst,1980,1981.0,1981.0,1.0,10.0,
-W1984709389,Plasmodium chabaudi: Genetics of resistance to chloroquine,10.1016/0014-4894(81)90101-6,1981-12-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2005702128,Imidazole and Polyene Activity Against Chloroquine-Resistant Plasmodium falciparum,10.1093/infdis/144.4.372,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2033044298,Inhibition of in Vitro Growth of Plasmodium falciparum by Immune Serum from Monkeys,10.1093/infdis/144.3.270,1981-09-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2035093748,Plasmodium lophurae: Protective immunogenicity of the histidine-rich protein?,10.1016/0014-4894(81)90085-0,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,923.0
-W2064317961,QUINIDINE IN FALCIPARUM MALARIA,10.1016/s0140-6736(81)91275-7,1981-11-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2078974652,Falciparum Malaria-Infected Erythrocytes Specifically Bind to Cultured Human Endothelial Cells,10.1126/science.7017935,1981-07-31,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2086797606,Plasmodium lophurae: Immunogenicity of a histidine-rich protein,10.1016/0014-4894(81)90084-9,1981-10-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,923.0
-W2088172921,"The structures of minor congeners of detoxin complex, the selective antagonist of blasticidin S1",10.1007/bf01971757,1981-09-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
-W2149526009,In vitro cultivation of malaria parasites,10.1016/s0196-4399(81)80013-x,1981-04-01,1981,Tfirst,1981,1981.0,1981.0,0.0,10.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1797908681,Antimalarial activity of selected aromatic chelators.,10.1016/s0026-895x(25)13895-9,1980-09-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,23.0,,0.9726,0.0273999999999999
+W2063165738,Ferriprotoporphyrin IX Fulfills the Criteria for Identification as the Chloroquine Receptor of Malaria Parasites.,10.1021/bi00549a600,1980-04-15,1980,TOAfirst,1980,1982.0,1982.0,2.0,23.0,,0.9274,0.0726
+W2135813701,Depressed malarial immunity in pregnant mice,10.1128/iai.28.2.630-632.1980,1980-05-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,23.0,,0.9357,0.0643
+W1984709389,Plasmodium chabaudi: Genetics of resistance to chloroquine,10.1016/0014-4894(81)90101-6,1981-12-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,23.0,867.0,0.9146,0.0854
+W2005702128,Imidazole and Polyene Activity Against Chloroquine-Resistant Plasmodium falciparum,10.1093/infdis/144.4.372,1981-10-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,23.0,,0.9821,0.0179
+W2064317961,QUINIDINE IN FALCIPARUM MALARIA,10.1016/s0140-6736(81)91275-7,1981-11-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,23.0,728.0,0.9759,0.0241
+W2088172921,"The structures of minor congeners of detoxin complex, the selective antagonist of blasticidin S1",10.1007/bf01971757,1981-09-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,23.0,,0.9232,0.0767999999999999
+W2149526009,In vitro cultivation of malaria parasites,10.1016/s0196-4399(81)80013-x,1981-04-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,23.0,,0.971,0.029
+W2081891935,Activity of Ketoconazole and Its Deacyl Derivative Against Plasmodium falciparum and Candida Isolates,10.1128/aac.22.5.917,1982-11-01,1982,Tfirst,1982,1982.0,1982.0,0.0,23.0,652.0,0.9816,0.0183999999999999
+W2125179880,A comparative trial of Mefloquine and Fansidar in the treatment of falciparum malaria: failure of Fansidar,10.1016/0035-9203(82)90238-3,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,23.0,864.0,0.9265,0.0735
+W2256076735,Falciparum Malaria Acquired in the Area of the Thai-Khmer Border Resistant to Treatment with Fansidar® *,10.4269/ajtmh.1982.31.907,1982-09-01,1982,Tfirst,1982,1982.0,1982.0,0.0,23.0,,0.9175,0.0825

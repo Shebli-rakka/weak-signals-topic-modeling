@@ -1,9 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2073183218,Decision Feedback Algorithms based on Information Potential of Constant Modulus Errors,10.5762/kais.2012.13.5.2332,2012-05-31,2012,TOAfirst,2012,2021.0,2021.0,9.0,1530.0,1530.0
-W2516540761,A belief rule inference approach for controlling the system with uncertain parameters,10.1109/chicc.2016.7554804,2016-07-01,2016,TOAfirst,2016,2021.0,2021.0,5.0,1530.0,1530.0
-W2412525286,A modified belief rule based model for uncertain nonlinear systems identification,10.3233/ifs-162191,2017-05-23,2017,TOAfirst,2017,2021.0,2021.0,4.0,1530.0,1530.0
-W2978715231,Fitting Complex Nonlinear Function with Belief Rule Base,10.1007/978-981-13-9406-5_19,2019-10-02,2019,TOAfirst,2019,2021.0,2021.0,2.0,1530.0,1530.0
-W3100583336,Parallel multipopulation optimization for belief rule base learning,10.1016/j.ins.2020.09.035,2021-05-01,2021,Tfirst,2021,2021.0,2021.0,0.0,1530.0,1530.0
-W3188102071,Extended Belief Rule Base Parameter and Structure Optimization Based on Similarity Measure,10.1109/icaica52286.2021.9498019,2021-06-28,2021,Tfirst,2021,2021.0,2021.0,0.0,1530.0,1530.0
-W3191009100,Extended Belief Rule Base Parameter Optimization Based on Differential Evolution Algorithm,10.1109/icaica52286.2021.9498096,2021-06-28,2021,Tfirst,2021,2021.0,2021.0,0.0,1530.0,1530.0
-W3217621834,Investigation of Influence of Identification Precision on Modeling Accuracy in Belief Rule Base,10.1109/ccdc52312.2021.9602500,2021-05-22,2021,Tfirst,2021,2021.0,2021.0,0.0,1530.0,1530.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W117153691,Selecting Representative Prototypes for Prediction the Oxygen Activity in Electric Arc Furnace,10.1007/978-3-642-29350-4_64,2012-01-01,2012,TOAfirst,2012,2023.0,2023.0,11.0,1494.0,,0.995,0.005
+W1737414557,Uncertain Nonlinear System Modeling and Identification Using Belief Rule-Based Systems,10.1007/978-3-642-39515-4_19,2013-01-01,2013,TOAfirst,2013,2023.0,2023.0,10.0,1494.0,1494.0,0.9962,0.0038
+W2170515401,On the inference and approximation properties of belief rule based systems,10.1016/j.ins.2013.01.022,2013-06-01,2013,TOAfirst,2013,2023.0,2023.0,10.0,1494.0,1494.0,0.9853,0.0147
+W2516540761,A belief rule inference approach for controlling the system with uncertain parameters,10.1109/chicc.2016.7554804,2016-07-01,2016,TOAfirst,2016,2023.0,2023.0,7.0,1494.0,1494.0,0.9973,0.0027
+W2412525286,A modified belief rule based model for uncertain nonlinear systems identification,10.3233/ifs-162191,2017-05-23,2017,TOAfirst,2017,2023.0,2023.0,6.0,1494.0,1494.0,0.9944,0.0056
+W2596315779,Belief Rule Base Structure and Parameter Joint Optimization Under Disjunctive Assumption for Nonlinear Complex System Modeling,10.1109/tsmc.2017.2678607,2018-09-01,2018,TOAfirst,2018,2023.0,2023.0,5.0,1494.0,1494.0,0.9839,0.0161
+W3100583336,Parallel multipopulation optimization for belief rule base learning,10.1016/j.ins.2020.09.035,2021-05-01,2021,TOAfirst,2021,2023.0,2023.0,2.0,1494.0,1494.0,0.9841,0.0159
+W3188102071,Extended Belief Rule Base Parameter and Structure Optimization Based on Similarity Measure,10.1109/icaica52286.2021.9498019,2021-06-28,2021,TOAfirst,2021,2023.0,2023.0,2.0,1494.0,1494.0,0.9758,0.0242
+W3191009100,Extended Belief Rule Base Parameter Optimization Based on Differential Evolution Algorithm,10.1109/icaica52286.2021.9498096,2021-06-28,2021,TOAfirst,2021,2023.0,2023.0,2.0,1494.0,1494.0,0.966,0.034
+W3217621834,Investigation of Influence of Identification Precision on Modeling Accuracy in Belief Rule Base,10.1109/ccdc52312.2021.9602500,2021-05-22,2021,TOAfirst,2021,2023.0,2023.0,2.0,1494.0,1494.0,0.9617,0.0383
+W3199216395,Interpretability and accuracy trade-off in the modeling of belief rule-based systems,10.1016/j.knosys.2021.107491,2022-01-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,1494.0,1494.0,0.9881,0.0119
+W4306957103,BRN: A belief rule network model for the health evaluation of complex systems,10.1016/j.eswa.2022.119065,2023-03-01,2023,Tfirst,2023,2023.0,2023.0,0.0,1494.0,1494.0,0.9842,0.0158
+W4362015380,A New Prediction System Based on Self-Growth Belief Rule Base with Interpretability Constraints,10.32604/cmc.2023.037686,2023-01-01,2023,Tfirst,2023,2023.0,2023.0,0.0,1494.0,1494.0,0.9936,0.0063999999999999
+W4366692523,A new interval constructed belief rule base with rule reliability,10.1007/s11227-023-05284-2,2023-04-21,2023,Tfirst,2023,2023.0,2023.0,0.0,1494.0,1494.0,0.9556,0.0443999999999999

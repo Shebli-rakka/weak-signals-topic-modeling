@@ -1,16 +1,18 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2041004085,Piperine: Bioactivities and Structural Modifications,10.2174/1389557515666150101100509,2015-03-05,2015,Tfirst,2015,2015.0,2015.0,0.0,1770.0,1770.0
-W1965214007,Interactions of piperonyl butoxide and its analogue with CYP3A4,10.1016/j.copbio.2011.05.210,2011-09-01,2011,TODlate,2011,1986.0,2018.0,7.0,129.0,1770.0
-W2888214288,Role of Piperine as an Effective Bioenhancer in Drug Absorption,10.4172/2153-2435.1000591,2018-01-01,2018,Tlate,2018,1986.0,2018.0,0.0,129.0,1770.0
-W2922785880,Modification in the Natural Bioactive Molecule: Piperine; A Continuing Source for the Drug Development,10.2174/1573407215666190318125023,2020-10-02,2020,Tlate,2020,2015.0,2020.0,0.0,1770.0,1770.0
-W3030161197,Reassessing the Restorative Prospectives of the King of Spices Black Pepper,10.22270/jddt.v10i3.4111,2020-05-15,2020,Tlate,2020,2015.0,2020.0,0.0,1770.0,1770.0
-W3045136894,Propitious Profile of Peppery Piperine,10.2174/1874467213666200722152636,2021-08-01,2021,Tlate,2021,2015.0,2021.0,0.0,1770.0,1770.0
-W3120065994,"Antidepressant, anxiolytic, antipyretic, and thrombolytic profiling of methanol extract of the aerial part of Piper nigrum : In vivo, in vitro, and in silico approaches",10.1002/fsn3.2047,2021-01-05,2021,Tlate,2021,2015.0,2021.0,0.0,1770.0,1770.0
-W3135648427,Piperine's Potentials: a Study Carried out by Means of Scientific and Technological Prospection Techniques,10.21577/1984-6835.20200148,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,1770.0,1770.0
-W4313728970,Piperine: A Mini Review on its Pharmacological Profile and Synthetic Derivatives,10.23918/eajse.v8i3p308,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,1770.0,1770.0
-W4320025980,In vitro and in silico studies on the antioxidant and anti-inflammatory potential of Piperine extracted from Piper nigrum,10.25303/1801rjbt75083,2022-12-15,2022,Tlate,2022,2015.0,2022.0,0.0,1770.0,1770.0
-W4366548875,A Systematic Review of Piperine as a Bioavailability Enhancer,10.22270/jddt.v13i4.5781,2023-04-15,2023,Tlate,2023,2015.0,2023.0,0.0,1770.0,1770.0
-W4385358762,Hand-in-glove effect of Piperine in anti-cancer formulations,10.2174/2666862901666230727104158,2023-07-27,2023,Tlate,2023,2015.0,2023.0,0.0,1770.0,1770.0
-W4389442777,Evaluation of Bioenhancing Effect of Piperine and its Analogs on the Pharmacokinetics of Verapamil,10.25004/ijpsdr.2023.150305,2023-06-30,2023,Tlate,2023,2015.0,2023.0,0.0,1770.0,1770.0
-W4398756157,"Piperine-Hydroxybenzoate as Phytochemistry Antiosteoarthritis Combination: Structural, Solubility, and In Vivo Antiinflammatory Study",10.1016/j.heliyon.2024.e31548,2024-06-01,2024,Tlate,2024,2015.0,2024.0,0.0,1770.0,1770.0
-W4399997723,"Isolation, Chemical Modification and In vivo Pharmacological Screening of Piperine and its Derivatives",10.3329/dujps.v23i1.74087,2024-06-25,2024,Tlate,2024,2015.0,2024.0,0.0,1770.0,1770.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2041004085,Piperine: Bioactivities and Structural Modifications,10.2174/1389557515666150101100509,2015-03-05,2015,Tlate,2015,2002.0,2015.0,0.0,617.0,617.0,0.9325,0.0675
+W2888214288,Role of Piperine as an Effective Bioenhancer in Drug Absorption,10.4172/2153-2435.1000591,2018-01-01,2018,Tlate,2018,2002.0,2018.0,0.0,617.0,617.0,0.9751,0.0249
+W2766363047,Docking Studies of Piperine-Vitamin a Conjugate to Study the Increase in Bioavailability of Vitamin A,10.5958/0974-360x.2017.00386.9,2017-01-01,2017,TODlate,2017,2002.0,2020.0,3.0,617.0,617.0,0.9759,0.0241
+W2922785880,Modification in the Natural Bioactive Molecule: Piperine; A Continuing Source for the Drug Development,10.2174/1573407215666190318125023,2020-10-02,2020,Tlate,2020,2002.0,2020.0,0.0,617.0,617.0,0.9481,0.0518999999999999
+W3030161197,Reassessing the Restorative Prospectives of the King of Spices Black Pepper,10.22270/jddt.v10i3.4111,2020-05-15,2020,Tlate,2020,2002.0,2020.0,0.0,617.0,617.0,0.9163,0.0837
+W3091081597,Synthesis and Characterization of Herbal Nano-suspensions and Evaluation of their In-vivo Antihypertensive Potential with Especial Focus on Piperine,10.9734/jpri/2020/v32i2030772,2020-08-29,2020,Tlate,2020,2002.0,2020.0,0.0,617.0,617.0,0.9898,0.0101999999999999
+W3045136894,Propitious Profile of Peppery Piperine,10.2174/1874467213666200722152636,2021-08-01,2021,Tlate,2021,2002.0,2021.0,0.0,617.0,617.0,0.9595,0.0404999999999999
+W3120065994,"Antidepressant, anxiolytic, antipyretic, and thrombolytic profiling of methanol extract of the aerial part of Piper nigrum : In vivo, in vitro, and in silico approaches",10.1002/fsn3.2047,2021-01-05,2021,Tlate,2021,2002.0,2021.0,0.0,617.0,617.0,0.9941,0.0059
+W3135648427,Piperine's Potentials: a Study Carried out by Means of Scientific and Technological Prospection Techniques,10.21577/1984-6835.20200148,2021-01-01,2021,Tlate,2021,2002.0,2021.0,0.0,617.0,617.0,0.9602,0.0397999999999999
+W4313728970,Piperine: A Mini Review on its Pharmacological Profile and Synthetic Derivatives,10.23918/eajse.v8i3p308,2022-01-01,2022,Tlate,2022,2002.0,2022.0,0.0,617.0,617.0,0.9656,0.0343999999999999
+W4320025980,In vitro and in silico studies on the antioxidant and anti-inflammatory potential of Piperine extracted from Piper nigrum,10.25303/1801rjbt75083,2022-12-15,2022,Tlate,2022,2002.0,2022.0,0.0,617.0,617.0,0.9607,0.0393
+W3213882513,SwissADME predictions of pharmacokinetics and drug-likeness properties of small molecules present in Spirulina platensis,10.1088/1755-1315/890/1/012021,2021-10-01,2021,TODlate,2021,2002.0,2023.0,2.0,617.0,617.0,0.9438,0.0562
+W4366548875,A Systematic Review of Piperine as a Bioavailability Enhancer,10.22270/jddt.v13i4.5781,2023-04-15,2023,Tlate,2023,2002.0,2023.0,0.0,617.0,617.0,0.9878,0.0121999999999999
+W4385358762,Hand-in-glove effect of Piperine in anti-cancer formulations,10.2174/2666862901666230727104158,2023-07-27,2023,Tlate,2023,2002.0,2023.0,0.0,617.0,617.0,0.9395,0.0605
+W4389442777,Evaluation of Bioenhancing Effect of Piperine and its Analogs on the Pharmacokinetics of Verapamil,10.25004/ijpsdr.2023.150305,2023-06-30,2023,Tlate,2023,2002.0,2023.0,0.0,617.0,617.0,0.9829,0.0171
+W4398756157,"Piperine-Hydroxybenzoate as Phytochemistry Antiosteoarthritis Combination: Structural, Solubility, and In Vivo Antiinflammatory Study",10.1016/j.heliyon.2024.e31548,2024-06-01,2024,Tlate,2024,2002.0,2024.0,0.0,617.0,617.0,0.9923,0.0077
+W4399997723,"Isolation, Chemical Modification and In vivo Pharmacological Screening of Piperine and its Derivatives",10.3329/dujps.v23i1.74087,2024-06-25,2024,Tlate,2024,2002.0,2024.0,0.0,617.0,617.0,0.9619,0.0381

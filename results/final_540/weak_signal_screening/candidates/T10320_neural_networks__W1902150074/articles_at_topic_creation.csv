@@ -1,7 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1902150074,Neural net pruning-why and how,10.1109/icnn.1988.23864,1988-01-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,311.0,314.0
-W2013825190,Using Relevance to Reduce Network Size Automatically,10.1080/09540098908915626,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,311.0,314.0
-W2025713906,Pruning versus clipping in neural networks,10.1103/physreva.39.6600,1989-06-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,311.0,314.0
-W1482780108,An efficient hidden node reduction technique for multilayer perceptrons,10.1109/ijcnn.1991.170659,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,311.0,314.0
-W1992612094,IMPROVING GENERALIZATION OF NEURAL NETWORKS THROUGH PRUNING,10.1142/s0129065791000352,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,311.0,314.0
-W2053206171,"Structural simplification of a feed-forward, multilayer perceptron artificial neural network",10.1109/icassp.1991.150536,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,311.0,314.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1902150074,Neural net pruning-why and how,10.1109/icnn.1988.23864,1988-01-01,1988,TOAfirst,1988,1991.0,1991.0,3.0,192.0,,0.9998,0.0001999999999999
+W2013825190,Using Relevance to Reduce Network Size Automatically,10.1080/09540098908915626,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,192.0,2565.0,0.9009,0.0990999999999999
+W2025713906,Pruning versus clipping in neural networks,10.1103/physreva.39.6600,1989-06-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,192.0,2565.0,0.9994,0.0006
+W2097533491,A simple procedure for pruning back-propagation trained neural networks,10.1109/72.80236,1990-06-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,192.0,2565.0,0.9999,9.9999999999989e-05
+W1962900642,Experiments with the cascade-correlation algorithm,10.1109/ijcnn.1991.170752,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,192.0,,0.9998,0.0001999999999999
+W1992612094,IMPROVING GENERALIZATION OF NEURAL NETWORKS THROUGH PRUNING,10.1142/s0129065791000352,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,192.0,,0.999,0.001
+W2070665556,Creating artificial neural networks that generalize,10.1016/0893-6080(91)90033-2,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,192.0,,0.9999,9.9999999999989e-05

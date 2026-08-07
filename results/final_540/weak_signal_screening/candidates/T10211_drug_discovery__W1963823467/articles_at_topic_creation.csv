@@ -1,13 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2177956821,Stereology: Applications to Pharmacology,10.1146/annurev.pa.21.040181.003001,1981-04-01,1981,TOAfirst,1981,1989.0,1989.0,8.0,101.0,285.0
-W4238211942,"Stereopsychopharmacology: Past, present and future",10.1016/0278-5846(84)90108-8,1984-01-01,1984,TOAfirst,1984,1989.0,1989.0,5.0,101.0,285.0
-W1963823467,Stereochemical Considerations of the Actions of Some Psychotropic Drugs,10.1055/s-2007-1017370,1985-05-01,1985,TOAfirst,1985,1989.0,1989.0,4.0,101.0,285.0
-W2315834470,Optical resolution of drugs by cyclodextrin complexation.,10.1248/cpb.33.4606,1985-01-01,1985,TOAfirst,1985,1989.0,1989.0,4.0,101.0,285.0
-W1995387929,Stereoisomerism and drug action,10.1016/0165-6147(86)90353-6,1986-01-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,101.0,
-W1993475001,Chiral stationary phases and circular dichroism detection in high-performance liquid chromatography: Determination of stereochemical purity of drugs,10.1016/0731-7085(87)80020-1,1987-01-01,1987,TOAfirst,1987,1989.0,1989.0,2.0,101.0,1061.0
-W2156603427,A Quantitative Stereo‐Structure Activity Relationship Analysis of the Binding of Promiscuous Chiral Ligands to Different Receptors,10.1002/qsar.19870060204,1987-01-01,1987,TOAfirst,1987,1989.0,1989.0,2.0,101.0,
-W2092301571,Substrate and product stereoselectivity in monooxygenase-mediated drug activation and inactivation,10.1016/0006-2952(88)90757-5,1988-01-01,1988,TOAfirst,1988,1989.0,1989.0,1.0,101.0,285.0
-W2953083223,ChemInform Abstract: Extension of Chromatographically Derived Molecular Recognition Concepts to First‐Order Asymmetric Transformations.,10.1002/chin.198810083,1988-03-08,1988,TOAfirst,1988,1989.0,1989.0,1.0,101.0,
-W1986277940,Implications of chirality and geometric isomerism in some psychoactive drugs and their metabolites,10.1002/chir.530010204,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,101.0,285.0
-W1988863276,The Preparation and Stereoselectivity of [Cr(L- or D-ala)x(L-leu)3−x] and the Possibility of the Optical Resolution of DL-Alanine,10.1246/bcsj.62.3365,1989-10-01,1989,Tfirst,1989,1989.0,1989.0,0.0,101.0,
-W2045770236,The Possibility of the Optical Resolution of DL-Phenylalanine by [Cr(L-phe)2(NCS)(OH2)],10.1080/00945718908048118,1989-12-01,1989,Tfirst,1989,1989.0,1989.0,0.0,101.0,101.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2070271720,Absolute stereochemistries and conformations of clerodin and caryoptin. Why conflicting results in absolute stereochemistry based on CD and ORD spectra?,10.1016/s0040-4039(00)94159-5,1983-01-01,1983,TOAfirst,1983,1989.0,1989.0,6.0,67.0,67.0,0.9675,0.0324999999999999
+W4238211942,"Stereopsychopharmacology: Past, present and future",10.1016/0278-5846(84)90108-8,1984-01-01,1984,TOAfirst,1984,1989.0,1989.0,5.0,67.0,67.0,0.9797,0.0202999999999999
+W1963823467,Stereochemical Considerations of the Actions of Some Psychotropic Drugs,10.1055/s-2007-1017370,1985-05-01,1985,TOAfirst,1985,1989.0,1989.0,4.0,67.0,67.0,0.973,0.027
+W1995387929,Stereoisomerism and drug action,10.1016/0165-6147(86)90353-6,1986-01-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,67.0,67.0,0.9994,0.0006
+W2203481249,What do Stereoisomers of Antidepressant Drugs Indicate About the Topography of the Serotonin Uptake Area?,10.3109/08039488609096448,1986-01-01,1986,TOAfirst,1986,1989.0,1989.0,3.0,67.0,67.0,0.9375,0.0625
+W1993973422,Graphic Acquisition and Retrieval of Stereochemical Information,10.1111/j.1467-8659.1987.tb00559.x,1987-12-01,1987,TOAfirst,1987,1989.0,1989.0,2.0,67.0,,0.9299,0.0701
+W2051818255,Stereochemistry of cyclic hydrocarbons,10.1021/ed065p860,1988-10-01,1988,TOAfirst,1988,1989.0,1989.0,1.0,67.0,,0.9849,0.0151
+W2092301571,Substrate and product stereoselectivity in monooxygenase-mediated drug activation and inactivation,10.1016/0006-2952(88)90757-5,1988-01-01,1988,TOAfirst,1988,1989.0,1989.0,1.0,67.0,67.0,0.9971,0.0029
+W1980073044,A general criterion for molecular recognition: Implications for chiral interactions,10.1002/chir.530010113,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,67.0,,0.997,0.003
+W1986277940,Implications of chirality and geometric isomerism in some psychoactive drugs and their metabolites,10.1002/chir.530010204,1989-01-01,1989,Tfirst,1989,1989.0,1989.0,0.0,67.0,67.0,0.9865,0.0134999999999999

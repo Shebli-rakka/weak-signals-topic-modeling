@@ -1,0 +1,10 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W2763834249,Triangle counting in large networks: a review,10.1002/widm.1226,2017-10-06,2017,Tlate,2017,2013.0,2017.0,0.0,48.0,251.0
+W3036274254,Estimate the number of triangles in real-world graph streams,10.1088/1742-6596/1550/3/032125,2020-05-01,2020,Tlate,2020,2013.0,2020.0,0.0,48.0,251.0
+W3128963183,Fast and Scalable Triangle Counting in Graph Streams: The Hybrid Approach,10.1007/978-3-030-75075-6_9,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,251.0,251.0
+W3152595148,CoCoS: Fast and Accurate Distributed Triangle Counting in Graph Streams,10.1145/3441487,2021-04-21,2021,Tfirst,2021,2021.0,2021.0,0.0,251.0,251.0
+W3174447091,Sliding Window-based Approximate Triangle Counting over Streaming Graphs with Duplicate Edges,10.1145/3448016.3452800,2021-06-09,2021,Tfirst,2021,2021.0,2021.0,0.0,251.0,251.0
+W4210692648,BSR-TC: Adaptively Sampling for Accurate Triangle Counting over Evolving Graph Streams,10.1142/s021819402140012x,2021-12-01,2021,Tfirst,2021,2021.0,2021.0,0.0,251.0,251.0
+W4206034310,Distributed Triangle Approximately Counting Algorithms in Simple Graph Stream,10.1145/3494562,2022-01-08,2022,Tlate,2022,2021.0,2022.0,0.0,251.0,251.0
+W4315783713,Efficiently Counting Triangles for Hypergraph Streams by Reservoir-Based Sampling,10.1109/tkde.2023.3236335,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,251.0,251.0
+W4368232852,Balanced and Unbalanced Triangle Count in Signed Networks,10.1109/tkde.2023.3272657,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,251.0,251.0

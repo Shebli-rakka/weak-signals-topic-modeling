@@ -1,17 +1,20 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2111278964,The Semiempirical Quantum Mechanical Scoring Function for In Silico Drug Design,10.1002/cplu.201300199,2013-08-13,2013,Tlate,2013,2004.0,2013.0,0.0,355.0,1029.0
-W2558482515,Drug target interaction by KEM of Quantum Crystallography,10.1107/s2053273314090329,2014-08-05,2014,Tlate,2014,2004.0,2014.0,0.0,355.0,1029.0
-W2399472378,Prospects of Applying Enhanced Semi-Empirical QM Methods for 2101 Virtual Drug Design,10.2174/0929867323666160517120005,2016-08-05,2016,Tlate,2016,2015.0,2016.0,0.0,899.0,1029.0
-W2516617532,Explaining RANKL inhibition by OPG through quantum biochemistry computations and insights into peptide-design for the treatment of osteoporosis,10.1039/c6ra16712h,2016-01-01,2016,Tlate,2016,2015.0,2016.0,0.0,899.0,1029.0
-W2566907429,Q|R: quantum-based refinement,10.1107/s2059798316019847,2017-01-01,2017,Tfirst,2017,2017.0,2017.0,0.0,1029.0,1029.0
-W2752857142,Quantum mechanics implementation in drug-design workflows: does it really help?,10.2147/dddt.s126344,2017-08-01,2017,Tfirst,2017,2017.0,2017.0,0.0,1029.0,1029.0
-W2951029067,Rational design of novel fluorescent analogues of cholesterol: a “step-by-step” computational study,10.1039/c9cp01902b,2019-01-01,2019,TODlate,2019,2017.0,2020.0,1.0,1029.0,1029.0
-W3004557258,User-Friendly Quantum Mechanics: Applications for Drug Discovery,10.1007/978-1-0716-0282-9_15,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,1029.0,1029.0
-W3004701742,What Next for Quantum Mechanics in Structure-Based Drug Discovery?,10.1007/978-1-0716-0282-9_20,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,1029.0,1029.0
-W4283725556,"Computer-aided drug design, quantum-mechanical methods for biological problems",10.1016/j.sbi.2022.102417,2022-08-01,2022,Tlate,2022,2017.0,2022.0,0.0,1029.0,1029.0
-W4297282821,Benefits of hybrid QM/MM over traditional classical mechanics in pharmaceutical systems,10.1016/j.drudis.2022.103374,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,1029.0,1029.0
-W4360995315,Recent Advances in Quantum Computing for Drug Discovery and Development,10.1109/mnano.2023.3249499,2023-04-01,2023,Tlate,2023,2017.0,2023.0,0.0,1029.0,1029.0
-W3045352698,Applications of Quantum Chemistry in Pharmaceutical Process Development: Current State and Opportunities,10.1021/acs.oprd.0c00222,2020-07-23,2020,TODlate,2020,2017.0,2024.0,4.0,1029.0,1029.0
-W4384916009,Quantum Chemical and Informatics-Based Approaches for Probing Biomolecular Systems Toxicology,10.1016/b978-0-12-821978-2.00138-0,2024-01-01,2024,Tlate,2024,2017.0,2024.0,0.0,1029.0,1029.0
-W4396948110,Accelerating reliable multiscale quantum refinement of protein–drug systems enabled by machine learning,10.1038/s41467-024-48453-4,2024-05-16,2024,Tlate,2024,2017.0,2024.0,0.0,1029.0,1029.0
-W4399981220,Quantum mechanical-based strategies in drug discovery: Finding the pace to new challenges in drug design,10.1016/j.sbi.2024.102870,2024-08-01,2024,Tlate,2024,2017.0,2024.0,0.0,1029.0,1029.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2001351700,An introduction to quantum chemical methods applied to drug design,10.2741/e311,2011-01-01,2011,TODlate,2011,2010.0,2012.0,1.0,619.0,204.0,0.9975,0.0024999999999999
+W2008251667,Quantum Pharmacology for Infectious Diseases: A Molecular Connectivity Approach,10.2174/157340912801619102,2012-07-01,2012,Tlate,2012,2010.0,2012.0,0.0,619.0,204.0,0.9942,0.0058
+W2313839046,First-Principles Modeling of Biological Systems and Structure-Based Drug-Design,10.2174/1573409911309010003,2013-01-27,2013,Tlate,2013,2010.0,2013.0,0.0,619.0,204.0,0.9253,0.0746999999999999
+W2327868012,A Perspective on Quantum Mechanics Calculations in ADMET Predictions,10.2174/15680266113139990032,2013-06-01,2013,Tlate,2013,2010.0,2013.0,0.0,619.0,204.0,0.9997,0.0002999999999999
+W2558482515,Drug target interaction by KEM of Quantum Crystallography,10.1107/s2053273314090329,2014-08-05,2014,Tlate,2014,2010.0,2014.0,0.0,619.0,204.0,0.9979,0.0020999999999999
+W2516617532,Explaining RANKL inhibition by OPG through quantum biochemistry computations and insights into peptide-design for the treatment of osteoporosis,10.1039/c6ra16712h,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,204.0,204.0,0.9549,0.0451
+W2599059499,"Molecular Dynamics, Quantum Mechanics, and Combined Quantum Mechanics/Molecular Mechanics Methods for Drug Discovery and Development",10.1016/b978-0-12-409547-2.12344-3,2017-01-01,2017,Tlate,2017,1997.0,2017.0,0.0,204.0,204.0,0.9984,0.0016
+W2752857142,Quantum mechanics implementation in drug-design workflows: does it really help?,10.2147/dddt.s126344,2017-08-01,2017,Tlate,2017,1997.0,2017.0,0.0,204.0,204.0,0.9999,9.9999999999989e-05
+W2951029067,Rational design of novel fluorescent analogues of cholesterol: a “step-by-step” computational study,10.1039/c9cp01902b,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,204.0,204.0,0.9991,0.0009
+W2566907429,Q|R: quantum-based refinement,10.1107/s2059798316019847,2017-01-01,2017,TODlate,2017,1997.0,2020.0,3.0,204.0,204.0,0.9926,0.0073999999999999
+W3004557258,User-Friendly Quantum Mechanics: Applications for Drug Discovery,10.1007/978-1-0716-0282-9_15,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,204.0,204.0,1.0,0.0
+W3004701742,What Next for Quantum Mechanics in Structure-Based Drug Discovery?,10.1007/978-1-0716-0282-9_20,2020-01-01,2020,Tlate,2020,1997.0,2020.0,0.0,204.0,204.0,0.9999,9.9999999999989e-05
+W3045352698,Applications of Quantum Chemistry in Pharmaceutical Process Development: Current State and Opportunities,10.1021/acs.oprd.0c00222,2020-07-23,2020,Tlate,2020,1997.0,2020.0,0.0,204.0,204.0,0.9989,0.0010999999999999
+W4297282821,Benefits of hybrid QM/MM over traditional classical mechanics in pharmaceutical systems,10.1016/j.drudis.2022.103374,2023-01-01,2023,Tlate,2023,1997.0,2023.0,0.0,204.0,204.0,0.9991,0.0009
+W3203342939,Hybrid Quantum Mechanics/Molecular Mechanics (QM/MM) Simulation: A Tool for Structure-Based Drug Design and Discovery,10.2174/1389557521666211007115250,2022-05-01,2022,TODlate,2022,1997.0,2024.0,2.0,204.0,204.0,0.9993,0.0007
+W4317438437,Application of density functional theory (DFT) and response surface methodology (RSM) in drug discovery,10.1016/b978-0-323-90593-0.00004-6,2023-01-01,2023,TODlate,2023,1997.0,2024.0,1.0,204.0,204.0,0.9992,0.0008
+W4389508145,Quantum Chemistry in Drug Design: Density Function Theory (DFT) and Other Quantum Mechanics (QM)-related Approaches,10.2174/9789815179934123010010,2023-12-07,2023,TODlate,2023,1997.0,2024.0,1.0,204.0,204.0,0.9989,0.0010999999999999
+W4396674094,Novel in silico nano-drug design and delivery systems employing the density functional theory: a review,10.61873/fgxz4557,2024-05-05,2024,Tlate,2024,1997.0,2024.0,0.0,204.0,204.0,0.9987,0.0012999999999999
+W4399739181,"Drugs, Drug–Biomolecule Interactions, and Drugs Delivery Systems",10.1201/9781003441328-4,2024-06-17,2024,Tlate,2024,1997.0,2024.0,0.0,204.0,204.0,0.9602,0.0397999999999999

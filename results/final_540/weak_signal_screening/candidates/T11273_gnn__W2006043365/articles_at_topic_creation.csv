@@ -1,16 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W4238877407,Access Graphs.,10.5381/jot.2002.1.5.a1,2002-01-01,2002,TOAfirst,2002,2010.0,2010.0,8.0,19.0,
-W2006043365,Privacy Preserving Link Analysis on Dynamic Weighted Graph,10.1007/s10588-005-3941-2,2005-07-01,2005,TOAfirst,2005,2010.0,2010.0,5.0,19.0,19.0
-W2134330816,A Scheme of Certificate Authority for Ad Hoc Networks,10.1109/dexa.2007.90,2007-09-01,2007,TOAfirst,2007,2010.0,2010.0,3.0,19.0,255.0
-W1524005847,Cascade RSVM in Peer-to-Peer Networks,10.1007/978-3-540-87479-9_22,2008-08-13,2008,TOAfirst,2008,2010.0,2010.0,2.0,19.0,207.0
-W2029580371,Privacy-preserving link discovery,10.1145/1363686.1363895,2008-03-16,2008,TOAfirst,2008,2010.0,2010.0,2.0,19.0,19.0
-W2497525029,Privacy-Preserving Data Analysis on Graphs and Social Networks.,10.1201/9781420085877-31,2008-12-24,2008,TOAfirst,2008,2010.0,2010.0,2.0,19.0,19.0
-W144928601,Graph Generation with Prescribed Feature Constraints,10.1137/1.9781611972795.83,2009-04-30,2009,TOAfirst,2009,2010.0,2010.0,1.0,19.0,19.0
-W1985663003,Privacy-enhanced public view for social graphs,10.1145/1651437.1651445,2009-11-02,2009,TOAfirst,2009,2010.0,2010.0,1.0,19.0,19.0
-W2065122966,Link analysis for private weighted graphs,10.1145/1571941.1571983,2009-07-19,2009,TOAfirst,2009,2010.0,2010.0,1.0,19.0,19.0
-W2126914318,Preserving Privacy in Social Networks: A Structure-Aware Approach,10.1109/wi-iat.2009.108,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,19.0,19.0
-W101755722,Reconstructing randomized social networks,10.1137/1.9781611972801.5,2010-04-29,2010,Tfirst,2010,2010.0,2010.0,0.0,19.0,19.0
-W2011852186,Preserving Privacy in Social Networks against Homogeneity Attack,10.1109/itapp.2010.5566608,2010-08-01,2010,Tfirst,2010,2010.0,2010.0,0.0,19.0,19.0
-W2144143615,k-symmetry model for identity anonymization in social networks,10.1145/1739041.1739058,2010-03-22,2010,Tfirst,2010,2010.0,2010.0,0.0,19.0,19.0
-W2149545836,Differential privacy via wavelet transforms,10.1109/icde.2010.5447831,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,19.0,19.0
-W4301762203,Graph Data,10.1007/978-3-031-01834-3_5,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,19.0,19.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2006043365,Privacy Preserving Link Analysis on Dynamic Weighted Graph,10.1007/s10588-005-3941-2,2005-07-01,2005,TOAfirst,2005,2009.0,2009.0,4.0,20.0,17.0,0.9947,0.0052999999999999
+W2134330816,A Scheme of Certificate Authority for Ad Hoc Networks,10.1109/dexa.2007.90,2007-09-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,20.0,52.0,0.9934,0.0066
+W1524005847,Cascade RSVM in Peer-to-Peer Networks,10.1007/978-3-540-87479-9_22,2008-08-13,2008,TOAfirst,2008,2009.0,2009.0,1.0,20.0,133.0,0.9916,0.0083999999999999
+W2029580371,Privacy-preserving link discovery,10.1145/1363686.1363895,2008-03-16,2008,TOAfirst,2008,2009.0,2009.0,1.0,20.0,17.0,0.997,0.003
+W2095088658,On Signatures for Communication Graphs,10.1109/icde.2008.4497427,2008-04-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,20.0,,0.9989,0.0010999999999999
+W2497525029,Privacy-Preserving Data Analysis on Graphs and Social Networks.,10.1201/9781420085877-31,2008-12-24,2008,TOAfirst,2008,2009.0,2009.0,1.0,20.0,17.0,0.9988,0.0011999999999999
+W144928601,Graph Generation with Prescribed Feature Constraints,10.1137/1.9781611972795.83,2009-04-30,2009,Tfirst,2009,2009.0,2009.0,0.0,20.0,17.0,0.9961,0.0039
+W1985663003,Privacy-enhanced public view for social graphs,10.1145/1651437.1651445,2009-11-02,2009,Tfirst,2009,2009.0,2009.0,0.0,20.0,17.0,0.9945,0.0054999999999999
+W2065122966,Link analysis for private weighted graphs,10.1145/1571941.1571983,2009-07-19,2009,Tfirst,2009,2009.0,2009.0,0.0,20.0,17.0,0.9941,0.0059
+W2126914318,Preserving Privacy in Social Networks: A Structure-Aware Approach,10.1109/wi-iat.2009.108,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,20.0,17.0,0.9919,0.0080999999999999
+W2150442700,Multi-assignment clustering for Boolean data,10.1145/1553374.1553498,2009-06-14,2009,Tfirst,2009,2009.0,2009.0,0.0,20.0,17.0,0.9957,0.0042999999999999

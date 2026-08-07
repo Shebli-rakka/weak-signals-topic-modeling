@@ -1,14 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2972450182,FMNet: Multi-agent Cooperation by Communicating with Featured Message Network,10.1007/978-3-030-30487-4_48,2019-01-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,244.0,244.0
-W2997940961,Multi-Agent Actor-Critic with Hierarchical Graph Attention Network,10.1609/aaai.v34i05.6214,2020-04-03,2020,TOAfirst,2020,2021.0,2021.0,1.0,244.0,244.0
-W2998367975,Multi-Agent Game Abstraction via Graph Attention Neural Network,10.1609/aaai.v34i05.6211,2020-04-03,2020,TOAfirst,2020,2021.0,2021.0,1.0,244.0,244.0
-W3088335680,Towards Heterogeneous Multi-Agent Reinforcement Learning with Graph Neural Networks,10.5753/eniac.2020.12161,2020-10-20,2020,TOAfirst,2020,2021.0,2021.0,1.0,244.0,244.0
-W3090059281,Multi-Robot Cooperative Target Encirclement through Learning Distributed Transferable Policy,10.1109/ijcnn48605.2020.9207248,2020-07-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,244.0,244.0
-W3130631955,Graph Neural Networks for Decentralized Multi-Robot Path Planning,10.1109/iros45743.2020.9341668,2020-10-24,2020,TOAfirst,2020,2021.0,2021.0,1.0,244.0,244.0
-W3132069826,Scaling Up Multiagent Reinforcement Learning for Robotic Systems: Learn an Adaptive Sparse Communication Graph,10.1109/iros45743.2020.9341303,2020-10-24,2020,TOAfirst,2020,2021.0,2021.0,1.0,244.0,244.0
-W3163111257,Global-Localized Agent Graph Convolution for Multi-Agent Reinforcement Learning,10.1109/icassp39728.2021.9414993,2021-06-06,2021,Tfirst,2021,2021.0,2021.0,0.0,244.0,244.0
-W3166401044,Message-Aware Graph Attention Networks for Large-Scale Multi-Robot Path Planning,10.1109/lra.2021.3077863,2021-07-01,2021,Tfirst,2021,2021.0,2021.0,0.0,244.0,244.0
-W3192665569,Convexified Graph Neural Networks for Distributed Control in Robotic Swarms,10.24963/ijcai.2021/318,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,244.0,244.0
-W3205996514,ModGNN: Expert Policy Approximation in Multi-Agent Systems with a Modular Graph Neural Network Architecture,10.1109/icra48506.2021.9561386,2021-05-30,2021,Tfirst,2021,2021.0,2021.0,0.0,244.0,244.0
-W4200104699,Multi-agent Collaborative Learning with Relational Graph Reasoning in Adversarial Environments,10.1109/iros51168.2021.9636636,2021-09-27,2021,Tfirst,2021,2021.0,2021.0,0.0,244.0,244.0
-W4206560593,Learning to Coordinate via Multiple Graph Neural Networks,10.1007/978-3-030-92238-2_5,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,244.0,244.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2972450182,FMNet: Multi-agent Cooperation by Communicating with Featured Message Network,10.1007/978-3-030-30487-4_48,2019-01-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,243.0,243.0,0.9928,0.0071999999999999
+W2998367975,Multi-Agent Game Abstraction via Graph Attention Neural Network,10.1609/aaai.v34i05.6211,2020-04-03,2020,TOAfirst,2020,2021.0,2021.0,1.0,243.0,243.0,0.9215,0.0785
+W3163111257,Global-Localized Agent Graph Convolution for Multi-Agent Reinforcement Learning,10.1109/icassp39728.2021.9414993,2021-06-06,2021,Tfirst,2021,2021.0,2021.0,0.0,243.0,243.0,0.9956,0.0043999999999999
+W3166401044,Message-Aware Graph Attention Networks for Large-Scale Multi-Robot Path Planning,10.1109/lra.2021.3077863,2021-07-01,2021,Tfirst,2021,2021.0,2021.0,0.0,243.0,243.0,0.9997,0.0002999999999999
+W3192665569,Convexified Graph Neural Networks for Distributed Control in Robotic Swarms,10.24963/ijcai.2021/318,2021-08-01,2021,Tfirst,2021,2021.0,2021.0,0.0,243.0,243.0,0.993,0.007
+W3205996514,ModGNN: Expert Policy Approximation in Multi-Agent Systems with a Modular Graph Neural Network Architecture,10.1109/icra48506.2021.9561386,2021-05-30,2021,Tfirst,2021,2021.0,2021.0,0.0,243.0,243.0,1.0,0.0
+W4200104699,Multi-agent Collaborative Learning with Relational Graph Reasoning in Adversarial Environments,10.1109/iros51168.2021.9636636,2021-09-27,2021,Tfirst,2021,2021.0,2021.0,0.0,243.0,243.0,0.9923,0.0077
+W4206560593,Learning to Coordinate via Multiple Graph Neural Networks,10.1007/978-3-030-92238-2_5,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,243.0,243.0,0.9518,0.0482

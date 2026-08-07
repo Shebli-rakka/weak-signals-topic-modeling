@@ -1,78 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2011924898,Latent classes and group membership,10.1016/0378-8733(81)90015-0,1981-01-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,1.0,72.0
-W2093152516,A subgraph isomorphism algorithm using resolution,10.1016/0031-3203(81)90093-5,1981-01-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,1.0,30.0
-W2316054642,A Survey of Statistical Methods for Graph Analysis,10.2307/270740,1981-01-01,1981,TOAfirst,1981,2001.0,2001.0,20.0,1.0,222.0
-W2045527716,Subgraph error-correcting isomorphisms for syntactic pattern recognition,10.1109/tsmc.1983.6313029,1983-01-01,1983,TOAfirst,1983,2001.0,2001.0,18.0,1.0,30.0
-W1971105294,Entropy and Distance of Random Graphs with Application to Structural Pattern Recognition,10.1109/tpami.1985.4767707,1985-09-01,1985,TOAfirst,1985,2001.0,2001.0,16.0,1.0,
-W2033023857,Communication network in a multicenter trial,10.1016/0197-2456(86)90133-9,1986-09-01,1986,TOAfirst,1986,2001.0,2001.0,15.0,1.0,206.0
-W2114371657,A digraph equation for homomorphic images,10.1155/s0161171286000510,1986-01-01,1986,TOAfirst,1986,2001.0,2001.0,15.0,1.0,30.0
-W1601492989,Parallel garbage collection for graph machines,10.1007/3-540-18420-1_59,1987-01-01,1987,TOAfirst,1987,2001.0,2001.0,14.0,1.0,
-W2087284486,Distributed revision of composite beliefs,10.1016/0004-3702(87)90034-8,1987-10-01,1987,TOAfirst,1987,2001.0,2001.0,14.0,1.0,
-W1596369312,Fast algorithm for ring perception,10.1002/jcc.540090503,1988-07-01,1988,TOAfirst,1988,2001.0,2001.0,13.0,1.0,
-W1992552645,Computations in massively parallel networks based on the Boltzmann machine: A review,10.1016/0167-8191(89)90124-5,1989-01-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,1.0,
-W2060781734,Graph matching by stochastic optimisation applied to the implementation of multi layer perceptrons on transputer networks,10.1016/0167-8191(89)90013-6,1989-04-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,1.0,
-W2323805884,Managerial decision analysis,10.1016/0377-2217(89)90479-7,1989-01-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,1.0,7.0
-W2999831041,Successive approximation in parallel graph algorithms,10.1007/bfb0028985,1989-01-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,1.0,
-W1964626535,How connectionist models learn: The course of learning in connectionist networks,10.1017/s0140525x00079851,1990-09-01,1990,TOAfirst,1990,2001.0,2001.0,11.0,1.0,
-W2029053187,Algebraic transformations of objective functions,10.1016/0893-6080(90)90055-p,1990-01-01,1990,TOAfirst,1990,2001.0,2001.0,11.0,1.0,
-W2032945331,Adapting connectionist learning to Bayes networks,10.1016/0888-613x(90)90002-j,1990-07-01,1990,TOAfirst,1990,2001.0,2001.0,11.0,1.0,213.0
-W1983572867,Symmetric Neural Networks and Propositional Logic Satisfiability,10.1162/neco.1991.3.2.282,1991-06-01,1991,TOAfirst,1991,2001.0,2001.0,10.0,1.0,
-W54659213,A Study of Maximum Matching on Boltzmann Machines,10.1016/b978-0-444-89488-5.50030-0,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,1.0,
-W1544151521,Deriving a Minimal I-map of a Belief Network Relative to a Target Ordering of its Nodes**Supported in part by the National Science Foundation under grant SES-9106440.,10.1016/b978-1-4832-1451-1.50024-x,1993-01-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,1.0,48.0
-W1585433880,The Use of Fuzzy Set Classification for Pattern Recognition of the Polygraph,10.21236/ada279148,1993-12-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,1.0,
-W1699892442,The Classification of Structured Knowledge Objects,10.7152/acro.v4i1.12618,1993-10-25,1993,TOAfirst,1993,2001.0,2001.0,8.0,1.0,
-W2095867140,Incremental clustering of attributed graphs,10.1109/21.260671,1993-01-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,1.0,206.0
-W2134152592,SubGemini,10.1145/157485.164556,1993-01-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,1.0,
-W1587990862,Optimal Junction Trees,10.1016/b978-1-55860-332-5.50050-x,1994-01-01,1994,TOAfirst,1994,2001.0,2001.0,7.0,1.0,222.0
-W2090403472,&lt;title&gt;Formalism for integrating machine vision systems: hierarchical token grouping&lt;/title&gt;,10.1117/12.188725,1994-10-03,1994,TOAfirst,1994,2001.0,2001.0,7.0,1.0,171.0
-W261346656,Modeling and analysis of manufacturing systems,10.1016/0377-2217(94)90128-7,1994-10-01,1994,TOAfirst,1994,2001.0,2001.0,7.0,1.0,
-W1484259954,Chain graphs: Semantics and expressiveness,10.1007/3-540-60112-0_9,1995-01-01,1995,TOAfirst,1995,2001.0,2001.0,6.0,1.0,
-W1488211288,Efficient attributed graph matching and its application to image analysis,10.1007/3-540-60298-4_235,1995-01-01,1995,TOAfirst,1995,2001.0,2001.0,6.0,1.0,8.0
-W1512538053,A MRF Based Random Graph Modelling the Human Cortical Topography,10.1007/978-3-540-49197-2_20,1995-01-01,1995,TOAfirst,1995,2001.0,2001.0,6.0,1.0,
-W1515899375,Transputer network implementation of a parallel projection algorithm for conceptual graphs,10.1007/3-540-60161-9_40,1995-01-01,1995,TOAfirst,1995,2001.0,2001.0,6.0,1.0,
-W2124864978,A framework for ordering composite beliefs in belief networks,10.1109/21.364839,1995-01-01,1995,TOAfirst,1995,2001.0,2001.0,6.0,1.0,
-W150765272,Matching Graphs to Variables,10.1007/978-1-4757-3843-8_4,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,62.0
-W1534884691,Graph matching by relaxation technique,10.5281/zenodo.36235,1996-09-10,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,8.0
-W1677817168,Subgraph isomorphism detection in polynomial time on preprocessed model graphs,10.1007/3-540-60793-5_91,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,30.0
-W1774549437,Improved sampling with applications to dynamic graph algorithms,10.1007/3-540-61440-0_136,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,62.0
-W1974323561,"Delayed recognition, reactivation, and memory specificity in an operant task at 6 months",10.1016/s0163-6383(96)90549-4,1996-04-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,206.0
-W2006836707,A Lagrangian relaxation network for graph matching,10.1109/72.548165,1996-11-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,8.0
-W2010271929,Relational matching with mean field annealing,10.1109/icpr.1996.546849,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,8.0
-W2018765505,Collecting peer data and delineating peer networks in a complete network,10.1016/0378-8733(95)00280-4,1996-10-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,216.0
-W2106124775,Graph matching by graduated assignment,10.1109/cvpr.1996.517080,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,
-W2170859376,Gauging relational consistency and correcting structural errors,10.1109/cvpr.1996.517052,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,
-W263699781,"Computationally Tractable, Conceptually Plausible Classes of Link Matrices for the Inquery Inference Network",10.21236/ada445756,1996-09-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,1.0,164.0
-W2082155260,Structure of the high-order Boltzmann machine from independence maps,10.1109/72.641458,1997-11-01,1997,TOAfirst,1997,2001.0,2001.0,4.0,1.0,
-W2083216665,Recent Advances in Graph Matching,10.1142/s0218001497000081,1997-02-01,1997,TOAfirst,1997,2001.0,2001.0,4.0,1.0,
-W2287348139,Fast error-correcting graph isomorphism based on model precompilation,10.1007/3-540-63507-6_262,1997-01-01,1997,TOAfirst,1997,2001.0,2001.0,4.0,1.0,30.0
-W1580557560,Synthesis of function-described graphs,10.1007/bfb0033229,1998-01-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,
-W1887488684,Parallel Organization Algorithm for Graph Matching and Subgraph Isomorphism Detection,10.1007/3-540-49292-5_44,1998-01-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,
-W2009881509,Optimal encoding of graph homomorphism energy using fuzzy information aggregation operators,10.1016/s0031-3203(97)00067-8,1998-03-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,
-W2012459404,A graph distance metric based on the maximal common subgraph,10.1016/s0167-8655(97)00179-7,1998-03-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,7.0
-W2016868026,Error-Correcting Graph Isomorphism Using Decision Trees,10.1142/s0218001498000415,1998-09-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,30.0
-W2021560054,A new algorithm for subgraph optimal isomorphism,10.1016/s0031-3203(97)00041-1,1998-02-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,30.0
-W2122929441,A new algorithm for error-tolerant subgraph isomorphism detection,10.1109/34.682179,1998-05-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,30.0
-W4252591398,Temporally invariant junction tree for inference in dynamic bayesian network,10.1007/3-540-64575-6_64,1998-01-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,1.0,311.0
-W1996077475,Detection of abnormal change in dynamic networks,10.1109/idc.1999.754216,1999-01-01,1999,TOAfirst,1999,2001.0,2001.0,2.0,1.0,
-W2013363798,A decision tree approach to graph and subgraph isomorphism detection,10.1016/s0031-3203(98)90142-x,1999-12-01,1999,TOAfirst,1999,2001.0,2001.0,2.0,1.0,30.0
-W2162551958,Error correcting graph matching: on the influence of the underlying cost function,10.1109/34.790431,1999-01-01,1999,TOAfirst,1999,2001.0,2001.0,2.0,1.0,
-W1523137974,Graph Matching: Fast Candidate Elimination Using Machine Learning Techniques,10.1007/3-540-44522-6_25,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,1.0,
-W1572234608,A New Error-Correcting Distance for Attributed Relational Graph Problems,10.1007/3-540-44522-6_28,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,1.0,7.0
-W1596483676,Graph Matching and Similarity,10.1007/978-1-4615-4401-2_10,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,1.0,
-W2086190508,Determining the number of centroids for CMLP network,10.1016/s0893-6080(00)00021-6,2000-06-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,1.0,
-W2119993753,Accuracy or consequential validity: which is the better standard for job analysis data?,10.1002/1099-1379(200011)21:73.0.co;2-o,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,1.0,164.0
-W1495953172,Evaluation of Convex Optimization Techniques for the Weighted Graph-Matching Problem in Computer Vision,10.1007/3-540-45404-7_48,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,8.0
-W1564835021,The Effects of Disregarding Test Characteristics in Probabilistic Networks,10.1007/3-540-48229-6_27,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,164.0
-W1575611224,Fast Approximation Algorithms for Finding Node-Independent Paths in Networks,10.2139/ssrn.1831790,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,
-W2036868373,GRAPH-BASED HIERARCHICAL CONCEPTUAL CLUSTERING,10.1142/s0218213001000441,2001-03-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,206.0
-W2046509566,Graph distances using graph union,10.1016/s0167-8655(01)00022-8,2001-05-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,7.0
-W2071910845,A graph distance metric combining maximum common subgraph and minimum common supergraph,10.1016/s0167-8655(01)00017-4,2001-05-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,7.0
-W2087006267,Graph Matching using Adjacency Matrix Markov Chains,10.5244/c.15.40,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,
-W2096347908,A PCA approach for fast retrieval of structural patterns in attributed graphs,10.1109/3477.956043,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,8.0
-W2106441870,Video indexing and similarity retrieval by largest common subgraph detection using decision trees,10.1016/s0031-3203(00)00048-0,2001-05-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,
-W2122306963,Symbol recognition by error-tolerant subgraph matching between region adjacency graphs,10.1109/34.954603,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,30.0
-W2152132697,Structural graph matching using the EM algorithm and singular value decomposition,10.1109/34.954602,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,8.0
-W2496523396,13. Boltzmann Machines and Combinatorial Optimization,10.1137/1.9780898718539.ch13,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,213.0
-W2572831478,Current Issues in Critical Path Network Analysis,10.1007/978-1-4039-3769-8_12,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,164.0
-W4231690074,Network Calculus,10.1007/3-540-45318-0_1,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,
-W4252943641,Contributions of Jayme Luiz Szwarcfiter to graph theory and computer science,10.1590/s0104-65002001000200003,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,1.0,168.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1974323561,"Delayed recognition, reactivation, and memory specificity in an operant task at 6 months",10.1016/s0163-6383(96)90549-4,1996-04-01,1996,TOAfirst,1996,2023.0,2023.0,27.0,345.0,345.0,0.9816,0.0183999999999999
+W2290614918,Information Bottleneck with Local Consistency,10.1007/978-3-642-32695-0_27,2012-01-01,2012,TOAfirst,2012,2023.0,2023.0,11.0,345.0,345.0,0.9976,0.0023999999999999
+W2132775973,Ensemble Manifold Structured Low Rank Approximation for Data Representation,10.1109/icpr.2014.138,2014-08-01,2014,TOAfirst,2014,2023.0,2023.0,9.0,345.0,345.0,0.9945,0.0054999999999999
+W2536718406,Scalable Nearest Neighbor Sparse Graph Approximation by Exploiting Graph Structure,10.1109/tbdata.2016.2617883,2016-12-01,2016,TOAfirst,2016,2023.0,2023.0,7.0,345.0,345.0,0.9946,0.0053999999999999
+W2552833909,Adaptive edge weighting for graph-based learning algorithms,10.1007/s10994-016-5607-3,2016-11-18,2016,TOAfirst,2016,2023.0,2023.0,7.0,345.0,345.0,0.993,0.007
+W2576515220,Efficient locality weighted sparse representation for graph-based learning,10.1016/j.knosys.2017.01.019,2017-04-01,2017,TOAfirst,2017,2023.0,2023.0,6.0,345.0,345.0,0.9961,0.0039
+W2766485386,Graph-regularized CF with local coordinate for image representation,10.1016/j.jvcir.2017.10.005,2017-11-01,2017,TOAfirst,2017,2023.0,2023.0,6.0,345.0,345.0,0.9915,0.0084999999999999
+W2941202346,Capped $l_1$ -Norm Sparse Representation Method for Graph Clustering,10.1109/access.2019.2912773,2019-01-01,2019,TOAfirst,2019,2023.0,2023.0,4.0,345.0,345.0,0.9985,0.0014999999999999
+W4212769869,Scalable Graph Topology Learning via Spectral Densification,10.1145/3488560.3498480,2022-02-11,2022,TOAfirst,2022,2023.0,2023.0,1.0,345.0,345.0,0.9989,0.0010999999999999
+W4282945825,Maximum Entropy Approach to Massive Graph Spectrum Learning with Applications,10.3390/a15060209,2022-06-15,2022,TOAfirst,2022,2023.0,2023.0,1.0,345.0,345.0,0.9977,0.0022999999999999
+W4313171720,Adaptive Graph Representation for Clustering,10.1109/access.2022.3221150,2022-01-01,2022,TOAfirst,2022,2023.0,2023.0,1.0,345.0,345.0,0.9991,0.0009
+W3194814583,Intrinsic Graph Learning With Discrete Constrained Diffusion–Fusion,10.1109/tnnls.2021.3105678,2023-03-01,2023,Tfirst,2023,2023.0,2023.0,0.0,345.0,345.0,0.9867,0.0132999999999999

@@ -1,159 +1,84 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2083597780,Graph Theory Modeling for Diagnosing Presymptomatic Alzheimer's Disease,10.1126/scitranslmed.3007931,2013-11-06,2013,Tlate,2013,2012.0,2013.0,0.0,34.0,49.0
-W2146191976,Machine Learning and Social Network Analysis Applied to Alzheimer&amp;#39;s Disease Biomarkers,10.2174/1568026611313050008,2013-04-01,2013,Tlate,2013,2012.0,2013.0,0.0,34.0,49.0
-W4394269059,Graph-based Support Vector Classification (G-SVC) dataset and source code,10.6084/m9.figshare.1086317.v1,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,49.0,49.0
-W1480970168,Topological seizure origin detection in electroencephalographic signals,10.1109/isbi.2015.7163885,2015-04-01,2015,Tlate,2015,2014.0,2015.0,0.0,49.0,49.0
-W1500546180,Speeding-Up Model-Selection in Graphnet via Early-Stopping and Univariate Feature-Screening,10.1109/prni.2015.19,2015-06-01,2015,Tlate,2015,2014.0,2015.0,0.0,49.0,49.0
-W2229441104,Identifying HIV-induced subgraph patterns in brain networks with side information,10.1007/s40708-015-0023-1,2015-11-16,2015,Tlate,2015,2014.0,2015.0,0.0,49.0,49.0
-W2238109049,Developmental Reorganization of the Cognitive Network in Pediatric Epilepsy,10.1371/journal.pone.0141186,2015-10-27,2015,Tlate,2015,2014.0,2015.0,0.0,49.0,49.0
-W4394231241,fmri network templates,10.6084/m9.figshare.2059257.v1,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,49.0,49.0
-W4394333092,fmri network templates,10.6084/m9.figshare.2059257,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,49.0,49.0
-W2510530742,Multi-graph Clustering Based on Interior-Node Topology with Applications to Brain Networks,10.1007/978-3-319-46128-1_30,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,49.0,49.0
-W2526621634,Progressive Graph-Based Transductive Learning for Multi-modal Classification of Brain Disorder Disease,10.1007/978-3-319-46720-7_34,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,49.0,49.0
-W2572478720,An ant colony optimization algorithm for learning brain effective connectivity network from fMRI data,10.1109/bibm.2016.7822546,2016-12-01,2016,Tlate,2016,2014.0,2016.0,0.0,49.0,49.0
-W2591711955,Distance Metric Learning Using Graph Convolutional Networks: Application to Functional Brain Networks,10.1007/978-3-319-66182-7_54,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2604525417,Spectral Graph Convolutions for Population-Based Disease Prediction,10.1007/978-3-319-66179-7_21,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2612129378,Learning from Diffusion-Weighted Magnetic Resonance Images Using Graph Kernels,10.1007/978-3-319-58961-9_4,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2742812719,Structural Deep Brain Network Mining,10.1145/3097983.3097988,2017-08-04,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2765210887,[P3–391]: VOXEL‐BASED GRAPH THEORETICAL ANALYSIS OF FUNCTIONAL BRAIN NETWORKS IN PATIENTS WITH BEHAVIORAL VARIANT FRONTOTEMPORAL DEMENTIA,10.1016/j.jalz.2017.06.1607,2017-07-01,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2785953054,Graph representation for content-based fMRI activation map retrieval,10.1109/lsc.2017.8268160,2017-12-01,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2798529173,Sparse logistic regression for estimating time-varying functional connectivity networks: A simulation study,10.1109/iranianmvip.2017.8342351,2017-11-01,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W3029959936,Small-world networks analysis of leukoaraiosis: a rest-state functional MRI study,10.3760/cma.j.issn.1674-6554.2017.11.004,2017-11-20,2017,Tlate,2017,2014.0,2017.0,0.0,49.0,49.0
-W2605568719,"Dynamic graph metrics: Tutorial, toolbox, and tale",10.1016/j.neuroimage.2017.06.081,2018-10-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2779020697,Metric learning with spectral graph convolutions on brain connectivity networks,10.1016/j.neuroimage.2017.12.052,2018-04-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2799424124,Mixtures of Block Models for Brain Networks,10.1137/1.9781611975321.6,2018-05-07,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2805304354,Weighted group sparse functional connectivity modeling for Alzheimer's disease identification,10.1109/isbi.2018.8363634,2018-04-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2806489700,Disease prediction using graph convolutional networks: Application to Autism Spectrum Disorder and Alzheimer’s disease,10.1016/j.media.2018.06.001,2018-08-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2806772946,Integration of network topological features and graph Fourier transform for fMRI data analysis,10.1109/isbi.2018.8363530,2018-04-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2884720094,Structural Brain Network Mining Based on Core Theory,10.1109/dsc.2018.00031,2018-06-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2891790508,Graph Signal Processing of Human Brain Imaging Data,10.1109/icassp.2018.8461314,2018-04-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2896377019,Abstract TP145: Evolution of Language Network Plasticity Post Stroke Based on Graph Theory,10.1161/str.49.suppl_1.tp145,2018-01-22,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2897501097,De-noising and Feature Enhancement of fMRI Data Based on Naive Bayesian Link Prediction,10.1109/icivc.2018.8492845,2018-06-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2899955724,Transfer learning improves resting-state functional connectivity pattern analysis using convolutional neural networks,10.1093/gigascience/giy130,2018-11-05,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2904693133,Brain Network Analysis and Classification Based on Convolutional Neural Network,10.3389/fncom.2018.00095,2018-12-10,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2914872251,Learning Connectivity Patterns via Graph Kernels for fMRI-Based Depression Diagnostics,10.1109/icdmw.2018.00051,2018-11-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2990345894,Early Detection of Alzheimer's Disease using Graph Signal Processing on Neuroimaging Data,10.1109/eecs.2018.00062,2018-12-01,2018,Tlate,2018,2014.0,2018.0,0.0,49.0,49.0
-W2797390835,Common and individual structure of brain networks,10.1214/18-aoas1193,2019-03-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2946157752,Adaptive Graph Convolution Pooling for Brain Surface Analysis,10.1007/978-3-030-20351-1_7,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2965774812,GroupINN,10.1145/3292500.3330921,2019-07-25,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2978647781,Predicting Alzheimer’s Disease by Hierarchical Graph Convolution from Positron Emission Tomography Imaging,10.1109/bigdata47090.2019.9005971,2019-12-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2979713751,Constructing Multi-scale Connectome Atlas by Learning Graph Laplacian of Common Network,10.1007/978-3-030-32248-9_81,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2979847772,Graph Neural Network for Interpreting Task-fMRI Biomarkers,10.1007/978-3-030-32254-0_54,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2979869864,Hierarchical Adversarial Connectomic Domain Alignment for Target Brain Graph Prediction and Classification from a Source Graph,10.1007/978-3-030-32281-6_11,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W2991167352,Linear Graph Convolutional Model for Diagnosing Brain Disorders,10.1007/978-3-030-36683-4_65,2019-11-25,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W3006750212,Community-preserving Graph Convolutions for Structural and Functional Joint Embedding of Brain Networks,10.1109/bigdata47090.2019.9005586,2019-12-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W3024113054,Using Laplacian spectrum to analyse the comorbidities network of hemorrhagic stroke,10.1109/coginfocom47531.2019.9089931,2019-10-01,2019,Tlate,2019,2014.0,2019.0,0.0,49.0,49.0
-W3006763506,Classification of Mild Cognitive Impairment Based on a Combined High-Order Network and Graph Convolutional Network,10.1109/access.2020.2974997,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3016165136,Supervised Graph Representation Learning for Modeling the Relationship between Structural and Functional Brain Connectivity,10.1109/icassp40776.2020.9053711,2020-05-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3026341907,Graph Fourier transform of fMRI temporal signals based on an averaged structural connectome for the classification of neuroimaging,10.1016/j.artmed.2020.101870,2020-06-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3033865029,Quantile graphs for EEG-based diagnosis of Alzheimer’s disease,10.1371/journal.pone.0231169,2020-06-05,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3039011740,Understanding Graph Isomorphism Network for rs-fMRI Functional Connectivity Analysis,10.3389/fnins.2020.00630,2020-06-30,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3043718050,A new method to predict anomaly in brain network based on graph deep learning,10.1515/revneuro-2019-0108,2020-07-17,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3045017229,Constructing Connectome Atlas by Graph Laplacian Learning,10.1007/s12021-020-09482-8,2020-07-25,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3089428626,Attention-Guided Deep Graph Neural Network for Longitudinal Alzheimer’s Disease Analysis,10.1007/978-3-030-59728-3_38,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3091963679,Clustering-Based Deep Brain MultiGraph Integrator Network for Learning Connectional Brain Templates,10.1007/978-3-030-60365-6_11,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3092129332,Graph Matching Based Connectomic Biomarker with Learning for Brain Disorders,10.1007/978-3-030-60365-6_13,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3092246545,Supervised Multi-topology Network Cross-Diffusion for Population-Driven Brain Network Atlas Estimation,10.1007/978-3-030-59728-3_17,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3094165960,Population Graph-Based Multi-Model Ensemble Method for Diagnosing Autism Spectrum Disorder,10.3390/s20216001,2020-10-22,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3106496489,Node-Centric Graph Learning From Data for Brain State Identification,10.1109/tsipn.2020.2964230,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3112855608,Exploring Alzheimer’s Disease Network Using Social Network Analysis,10.1007/978-3-030-65621-8_14,2020-12-12,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3126790136,An Auxiliary System for Calculating Effective Connectivity from Co-Activation Network Data,10.1109/bibm49941.2020.9313342,2020-12-16,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3175946589,Abstract 19: Default Mode Network Alterations in Cerebral Amyloid Angiopathy: A Resting State FMRI Study,10.1161/str.51.suppl_1.19,2020-02-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W4251372064,Networks,10.1093/oso/9780197529003.003.0006,2020-07-01,2020,Tlate,2020,2014.0,2020.0,0.0,49.0,49.0
-W3097781544,Topology-guided cyclic brain connectivity generation using geometric deep learning,10.1016/j.jneumeth.2020.108988,2021-04-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3099526918,Brain graph synthesis by dual adversarial domain alignment and target graph prediction from a source graph,10.1016/j.media.2020.101902,2021-02-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3114259072,A Graph Signal Processing Framework for the Classification of Temporal Brain Data,10.23919/eusipco47968.2020.9287486,2021-01-24,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3118657947,Fast vertex-based graph convolutional neural network and its application to brain images,10.1016/j.neucom.2020.12.097,2021-04-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3123893801,Auto-Metric Graph Neural Network Based on a Meta-Learning Strategy for the Diagnosis of Alzheimer's Disease,10.1109/jbhi.2021.3053568,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3136233629,Network Embedding For Brain Connectivity,10.1109/isbi48211.2021.9433878,2021-04-13,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3147283946,Multi-source brain computing with systematic fusion for smart health,10.1016/j.inffus.2021.03.009,2021-11-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3157905146,A Novel Disease Prediction Method Based on Inductive Representation Learning,10.1109/icbda51983.2021.9403168,2021-03-05,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3176143525,Non-isomorphic Inter-modality Graph Alignment and Synthesis for Holistic Brain Mapping,10.1007/978-3-030-78191-0_16,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3183976470,Saliency mapping of RS-fMRI data in GCNs for sex and brain age prediction,10.1117/12.2594436,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3191246504,AMA-GCN: Adaptive Multi-layer Aggregation Graph Convolutional Network for Disease Prediction,10.24963/ijcai.2021/308,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3193915839,Graph-In-Graph Convolutional Networks For Brain Disease Diagnosis,10.1109/icip42928.2021.9506259,2021-09-19,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3196103513,Multi-Dimensional Enhanced Seizure Prediction Framework Based on Graph Convolutional Network,10.3389/fninf.2021.605729,2021-08-19,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3200065339,Structure-Function Mapping via Graph Neural Networks,10.1007/978-3-030-87586-2_14,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3204593638,Recurrent Multigraph Integrator Network for Predicting the Evolution of Population-Driven Brain Connectivity Templates,10.1007/978-3-030-87234-2_55,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3204748526,FLAT-Net: Longitudinal Brain Graph Evolution Prediction from a Few Training Representative Templates,10.1007/978-3-030-87602-9_25,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3204814083,Predicting Autism Spectrum Disorder from Brain Imaging Data by Graph Convolutional Network,10.1109/ijcnn52387.2021.9534393,2021-07-18,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3211728593,Predicting cognitive scores with graph neural networks through sample selection learning,10.1007/s11682-021-00585-7,2021-11-10,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W3214068966,Seizure detection from multi-channel EEG using entropy-based dynamic graph embedding,10.1016/j.artmed.2021.102201,2021-12-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W4210436579,Evaluating Different Graph Learning Techniques for Mental Task EEG Signal Classification,10.1109/indicon52576.2021.9691598,2021-12-19,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W4237116856,Cortical Surface-Informed Volumetric Spatial Smoothing of fMRI Data via Graph Signal Processing,10.1109/embc46164.2021.9629662,2021-11-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W4398753993,Replication Data for: Exploring the Isomers in Small Complex Networks through Language Control Network,10.7910/dvn/onrhxa,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,49.0,49.0
-W2989843231,Optimal Number of Clusters by Measuring Similarity Among Topographies for Spatio-Temporal ERP Analysis,10.1007/s10548-022-00903-2,2022-07-18,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W3178444448,Joint Embedding of Structural and Functional Brain Networks with Graph Neural Networks for Mental Illness Diagnosis,10.1109/embc48229.2022.9871118,2022-07-11,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4221145430,Deep reinforcement learning guided graph neural networks for brain network analysis,10.1016/j.neunet.2022.06.035,2022-10-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4224987873,Interpretable Graph Convolutional Network Of Multi-Modality Brain Imaging For Alzheimer’s Disease Diagnosis,10.1109/isbi52829.2022.9761449,2022-03-28,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4281489163,GATSMOTE: Improving Imbalanced Node Classification on Graphs via Attention and Homophily,10.3390/math10111799,2022-05-24,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4289171903,A dominant set-informed interpretable fuzzy system for automated diagnosis of dementia,10.3389/fnins.2022.867664,2022-08-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4293065291,"Decoding Task-Based fMRI Data with Graph Neural Networks, Considering Individual Differences",10.3390/brainsci12081094,2022-08-17,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4295747352,How Much to Aggregate: Learning Adaptive Node-Wise Scales on Graphs for Brain Networks,10.1007/978-3-031-16431-6_36,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4295934535,Multi-modal Hypergraph Diffusion Network with Dual Prior for Alzheimer Classification,10.1007/978-3-031-16437-8_69,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4296120740,Dual-Graph Learning Convolutional Networks for Interpretable Alzheimer’s Disease Diagnosis,10.1007/978-3-031-16452-1_39,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4296473233,Quantifying the Predictive Uncertainty of Regression GNN Models Under Target Domain Shifts,10.1007/978-3-031-16919-9_14,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4304080228,Explaining Dementia Using Graph Theory and Machine Learning,10.37906/isteamc.2022.4,2022-10-10,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4312419347,Deep Forest with Sparse Topological Feature Extraction and Hash Mapping for Brain Network Classification,10.1007/978-3-031-20862-1_12,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4312745925,Pruning Graph Convolutional Networks to Select Meaningful Graph Frequencies for FMRI Decoding,10.23919/eusipco55093.2022.9909966,2022-08-29,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4313177998,Data-driven Latent Graph Structure Learning for Diagnosis of Alzheimer’s Syndrome,10.1109/icpr56361.2022.9956713,2022-08-21,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4313525563,A Multi-Scale Multi-Hop Graph Convolution Network for Predicting Fluid Intelligence via Functional Connectivity,10.1109/bibm55620.2022.9995097,2022-12-06,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4313525695,BrainVGAE: End-to-End Graph Neural Networks for Noisy fMRI Dataset,10.1109/bibm55620.2022.9994963,2022-12-06,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4313555281,Personalized Network Modeling in Epilepsy,10.1017/9781108582285.005,2022-12-31,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4318148085,Comparing Shallow and Deep Graph Models for Brain Network Analysis,10.1109/bigdata55660.2022.10020640,2022-12-17,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4320024201,BrainMixup: Data Augmentation for GNN-based Functional Brain Network Analysis,10.1109/bigdata55660.2022.10020662,2022-12-17,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4320024280,Pre-train Graph Neural Networks for Brain Network Analysis (Extended Abstract),10.1109/bigdata55660.2022.10020314,2022-12-17,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4324118643,Graph Metrics Based Brain Hypergraph Learning in Schizophrenia Patients,10.1109/cac57257.2022.10055125,2022-11-25,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4394118470,File S5: from Temporal exponential random graph models of longitudinal brain networks after stroke,10.6084/m9.figshare.18855095,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4394380147,File_S1 from Temporal exponential random graph models of longitudinal brain networks after stroke,10.6084/m9.figshare.18855119,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4394422314,File S2: from Temporal exponential random graph models of longitudinal brain networks after stroke,10.6084/m9.figshare.18855086,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W4394510818,File S4: from Temporal exponential random graph models of longitudinal brain networks after stroke,10.6084/m9.figshare.18855104,2022-01-01,2022,Tlate,2022,2014.0,2022.0,0.0,49.0,49.0
-W3169752883,Graph Neural Networks in Network Neuroscience,10.1109/tpami.2022.3209686,2023-05-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4212927759,Are Nonimage Data Really Necessary for Disease Prediction With Graph Convolutional Networks?,10.1109/tcds.2022.3152791,2023-03-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4221149703,GATE: Graph CCA for Temporal Self-Supervised Learning for Label-Efficient fMRI Analysis,10.1109/tmi.2022.3201974,2023-02-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4319025240,"Detection of autism spectrum disorder using graph representation learning algorithms and deep neural network, based on fMRI signals",10.3389/fnsys.2022.904770,2023-02-02,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4319986948,BS-GAENets: Brain-Spatial Feature Learning Via a Graph Deep Autoencoder for Multi-modal Neuroimaging Analysis,10.1007/978-3-031-25477-2_14,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4321438757,Computer-aided diagnosis of schizophrenia based on node2vec and Transformer,10.1016/j.jneumeth.2023.109824,2023-04-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4365790678,Denoising fMRI Message on Population Graph for Multi-site Disease Prediction,10.1007/978-981-99-1645-0_55,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4378211531,Robust graph learning for classification,10.1016/j.sigpro.2023.109120,2023-10-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4378639191,Optimal transport based pyramid graph kernel for autism spectrum disorder diagnosis,10.1016/j.patcog.2023.109716,2023-11-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4380052386,Personalized Explanations for Early Diagnosis of Alzheimer’s Disease Using Explainable Graph Neural Networks with Population Graphs,10.3390/bioengineering10060701,2023-06-08,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4382242764,Graph neural networks for image‐guided disease diagnosis: A review,10.1002/ird3.20,2023-06-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4382896679,Brain Functional Network Generation Using Distribution-Regularized Adversarial Graph Autoencoder with Transformer for Dementia Diagnosis,10.32604/cmes.2023.028732,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4383423478,Deep learning with connectomes,10.1016/b978-0-323-85280-7.00013-0,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4384570199,Semi-Supervised Graph Learning for Brain Disease Identification,10.4236/jamp.2023.117119,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4385496892,Explainable and programmable hypergraph convolutional network for imaging genetics data fusion,10.1016/j.inffus.2023.101950,2023-12-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4386553329,Knowledge-Concept Diagnosis from fMRIs by Using a Space-Time Embedding Graph Convolutional Network,10.1007/978-981-99-6222-8_9,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4386597107,Dynamic Dual-Graph Fusion Convolutional Network for Alzheimer’s Disease Diagnosis,10.1109/icip49359.2023.10222732,2023-10-08,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4387211689,Convolving Directed Graph Edges via Hodge Laplacian for Brain Network Analysis,10.1007/978-3-031-43904-9_76,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4387430240,RepNet for Quantifying the Reproducibility of Graph Neural Networks in Multiview Brain Connectivity Biomarker Discovery,10.1007/978-3-031-46005-0_4,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4387430289,Imputing Brain Measurements Across Data Sets via Graph Neural Networks,10.1007/978-3-031-46005-0_15,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4387668596,The Combination of a Graph Neural Network Technique and Brain Imaging to Diagnose Neurological Disorders: A Review and Outlook,10.3390/brainsci13101462,2023-10-16,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4388280105,Data Fusion-based graph representation learning for brain disease recognition,10.1109/icbase59196.2023.10303136,2023-08-25,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4388674304,A Graph Machine Learning approach to Automatic Dementia Detection,10.1109/bhi58575.2023.10313453,2023-10-15,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4389542379,Developing a Dynamic Graph Network for Interpretable Analysis of Multi-Modal MRI Data in Parkinson’s Disease Diagnosis,10.1109/embc40787.2023.10340672,2023-07-24,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4390971258,Transformer and Snowball Graph Convolution Learning for Brain Functional Network Analysis,10.1109/bibm58861.2023.10385857,2023-12-05,2023,Tlate,2023,2014.0,2023.0,0.0,49.0,49.0
-W4220882290,Adversarial Learning Based Node-Edge Graph Attention Networks for Autism Spectrum Disorder Identification,10.1109/tnnls.2022.3154755,2024-06-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4377142636,Community Graph Convolution Neural Network for Alzheimer’s Disease Classification and Pathogenetic Factors Identification,10.1109/tnnls.2023.3269446,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4384161921,Mapping Multi-Modal Brain Connectome for Brain Disorder Diagnosis via Cross-Modal Mutual Learning,10.1109/tmi.2023.3294967,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4389610100,Utilizing Graph Signal-Processing-Based Spectrum to Classify Mental Tasks With Multichannel EEG Signals,10.1109/jsen.2023.3337519,2024-02-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4391451187,New Convolutional Neural Network and Graph Convolutional Network-Based Architecture for AI Applications in Alzheimer’s Disease and Dementia-Stage Classification,10.3390/ai5010017,2024-02-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4391908248,Learning site-invariant features of connectomes to harmonize complex network measures,10.1117/12.3009645,2024-04-02,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4392729268,Knowledge Distillation Guided Interpretable Brain Subgraph Neural Networks for Brain Disorder Exploration,10.1109/tnnls.2023.3341802,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4392787687,Convolutional neural network based data interpretable framework for Alzheimer’s treatment planning,10.1186/s42492-024-00154-x,2024-02-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4392904688,A Novel Multi-Atlas Fusion Model Based On Contrastive Learning For Functional Connectivity Graph Diagnosis,10.1109/icassp48485.2024.10446691,2024-04-14,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4392908978,Subtype-Specific Biomarkers of Alzheimer’s Disease from Anatomical and Functional Connectomes via Graph Neural Networks,10.1109/icassp48485.2024.10447054,2024-04-14,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4393285753,Transferability of Covariance Neural Networks,10.1109/jstsp.2024.3378887,2024-03-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4393302512,Analysis of Time-varying Brain Network Activity Using Functional Connectivity and Graph Theory during Memory Retrieval,10.14326/abe.13.123,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4394567184,Deep Convolutional Curvelet Transform- Based MRI Approach for Early Detection of ALZHEIMER' S Disease,10.55041/ijsrem30391,2024-04-08,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4395677876,Flexible parametrization of graph‐theoretical features from individual‐specific networks for prediction,10.1002/sim.10091,2024-04-25,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4399107553,MMGPL: Multimodal Medical Data Analysis with Graph Prompt Learning,10.1016/j.media.2024.103225,2024-10-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4399160231,Assessing the Interplay of Attributes in Dementia Prediction Through the Integration of Graph Embeddings and Unsupervised Learning,10.1007/978-3-031-61140-7_35,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4399370187,Connectome embedding in multidimensional graph spaces,10.1162/netn_a_00393,2024-06-04,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4399886852,SGAAE-AC: A Semi-Supervised Graph Attention Autoencoder for Electroencephalography (EEG) Age Clustering,10.3390/app14135392,2024-06-21,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4399887466,A spatiotemporal graph transformer approach for Alzheimer’s disease diagnosis with rs-fMRI,10.1016/j.compbiomed.2024.108762,2024-08-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4400188587,LCGNet: Local Sequential Feature Coupling Global Representation Learning for Functional Connectivity Network Analysis with fMRI,10.1109/tmi.2024.3421360,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4401023722,Graph Neural Networks for Brain Graph Learning: A Survey,10.24963/ijcai.2024/903,2024-08-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4401069948,ROI-Based Multimodal Neuroimaging Feature Fusion Method and Its Graph Neural Network Diagnostic Model,10.1109/access.2024.3435433,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4401244215,A novel graph neural network method for Alzheimer’s disease classification,10.1016/j.compbiomed.2024.108869,2024-09-01,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
-W4401569195,NiGSP: Graph Signal Processing on multimodal MRI data.,10.58530/2023/2392,2024-08-14,2024,Tlate,2024,2014.0,2024.0,0.0,49.0,49.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2076351226,Hardware computing for brain network analysis,10.1109/asqed.2010.5548242,2010-08-01,2010,Tlate,2010,2009.0,2010.0,0.0,17.0,52.0,0.9926,0.0073999999999999
+W2146032289,Statistically optimal graph partition method based on modularity,10.1109/isbi.2010.5490208,2010-01-01,2010,Tlate,2010,2009.0,2010.0,0.0,17.0,52.0,0.9791,0.0209
+W2153611860,Classifying Connectivity Graphs Using Graph and Vertex Attributes,10.1109/prni.2011.18,2011-05-01,2011,Tlate,2011,2009.0,2011.0,0.0,17.0,52.0,0.9911,0.0089
+W2009391352,A method based on the granger causality and graph kernels for discriminating resting state from attentional task,10.1109/icobe.2012.6178960,2012-02-01,2012,Tlate,2012,2009.0,2012.0,0.0,17.0,52.0,0.9919,0.0080999999999999
+W2012100714,A transfer learning approach for network modeling,10.1080/0740817x.2011.649390,2012-01-02,2012,Tlate,2012,2009.0,2012.0,0.0,17.0,52.0,0.9822,0.0178
+W1500546180,Speeding-Up Model-Selection in Graphnet via Early-Stopping and Univariate Feature-Screening,10.1109/prni.2015.19,2015-06-01,2015,Tfirst,2015,2015.0,2015.0,0.0,52.0,52.0,0.9929,0.0070999999999999
+W2238109049,Developmental Reorganization of the Cognitive Network in Pediatric Epilepsy,10.1371/journal.pone.0141186,2015-10-27,2015,Tfirst,2015,2015.0,2015.0,0.0,52.0,52.0,0.9757,0.0242999999999999
+W2572478720,An ant colony optimization algorithm for learning brain effective connectivity network from fMRI data,10.1109/bibm.2016.7822546,2016-12-01,2016,Tlate,2016,2015.0,2016.0,0.0,52.0,52.0,0.9924,0.0076
+W2962780696,Mapping Tractography Across Subjects,10.1007/978-3-319-45174-9_3,2016-01-01,2016,Tlate,2016,2015.0,2016.0,0.0,52.0,52.0,0.987,0.013
+W2591711955,Distance Metric Learning Using Graph Convolutional Networks: Application to Functional Brain Networks,10.1007/978-3-319-66182-7_54,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0,0.9673,0.0326999999999999
+W2612129378,Learning from Diffusion-Weighted Magnetic Resonance Images Using Graph Kernels,10.1007/978-3-319-58961-9_4,2017-01-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0,0.9977,0.0022999999999999
+W2742812719,Structural Deep Brain Network Mining,10.1145/3097983.3097988,2017-08-04,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0,0.9894,0.0106
+W2765210887,[P3–391]: VOXEL‐BASED GRAPH THEORETICAL ANALYSIS OF FUNCTIONAL BRAIN NETWORKS IN PATIENTS WITH BEHAVIORAL VARIANT FRONTOTEMPORAL DEMENTIA,10.1016/j.jalz.2017.06.1607,2017-07-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0,0.9456,0.0544
+W2785953054,Graph representation for content-based fMRI activation map retrieval,10.1109/lsc.2017.8268160,2017-12-01,2017,Tlate,2017,2015.0,2017.0,0.0,52.0,52.0,0.9865,0.0134999999999999
+W2779020697,Metric learning with spectral graph convolutions on brain connectivity networks,10.1016/j.neuroimage.2017.12.052,2018-04-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9928,0.0071999999999999
+W2799424124,Mixtures of Block Models for Brain Networks,10.1137/1.9781611975321.6,2018-05-07,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9928,0.0071999999999999
+W2805304354,Weighted group sparse functional connectivity modeling for Alzheimer's disease identification,10.1109/isbi.2018.8363634,2018-04-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9667,0.0332999999999999
+W2884720094,Structural Brain Network Mining Based on Core Theory,10.1109/dsc.2018.00031,2018-06-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9936,0.0063999999999999
+W2897501097,De-noising and Feature Enhancement of fMRI Data Based on Naive Bayesian Link Prediction,10.1109/icivc.2018.8492845,2018-06-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9934,0.0066
+W2899955724,Transfer learning improves resting-state functional connectivity pattern analysis using convolutional neural networks,10.1093/gigascience/giy130,2018-11-05,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9923,0.0077
+W2914038220,Graph Matching and Generalized Median Graph for Automatic Annotation of Cortical Sulci,10.1109/cistem.2018.8613579,2018-10-01,2018,Tlate,2018,2015.0,2018.0,0.0,52.0,52.0,0.9589,0.0411
+W2797390835,Common and individual structure of brain networks,10.1214/18-aoas1193,2019-03-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9914,0.0086
+W2890063848,Graph matching approach and generalized median graph for automatic labeling of cortical sulci with parallel and distributed algorithms,10.1016/j.cogsys.2018.08.008,2019-05-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9852,0.0148
+W2965774812,GroupINN,10.1145/3292500.3330921,2019-07-25,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.985,0.015
+W2979713751,Constructing Multi-scale Connectome Atlas by Learning Graph Laplacian of Common Network,10.1007/978-3-030-32248-9_81,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9924,0.0076
+W2979847772,Graph Neural Network for Interpreting Task-fMRI Biomarkers,10.1007/978-3-030-32254-0_54,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9836,0.0163999999999999
+W2979869864,Hierarchical Adversarial Connectomic Domain Alignment for Target Brain Graph Prediction and Classification from a Source Graph,10.1007/978-3-030-32281-6_11,2019-01-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9853,0.0147
+W3006750212,Community-preserving Graph Convolutions for Structural and Functional Joint Embedding of Brain Networks,10.1109/bigdata47090.2019.9005586,2019-12-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9962,0.0038
+W3024113054,Using Laplacian spectrum to analyse the comorbidities network of hemorrhagic stroke,10.1109/coginfocom47531.2019.9089931,2019-10-01,2019,Tlate,2019,2015.0,2019.0,0.0,52.0,52.0,0.9541,0.0459
+W3016165136,Supervised Graph Representation Learning for Modeling the Relationship between Structural and Functional Brain Connectivity,10.1109/icassp40776.2020.9053711,2020-05-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9928,0.0071999999999999
+W3039011740,Understanding Graph Isomorphism Network for rs-fMRI Functional Connectivity Analysis,10.3389/fnins.2020.00630,2020-06-30,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9911,0.0089
+W3043718050,A new method to predict anomaly in brain network based on graph deep learning,10.1515/revneuro-2019-0108,2020-07-17,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9866,0.0133999999999999
+W3045017229,Constructing Connectome Atlas by Graph Laplacian Learning,10.1007/s12021-020-09482-8,2020-07-25,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9997,0.0002999999999999
+W3091963679,Clustering-Based Deep Brain MultiGraph Integrator Network for Learning Connectional Brain Templates,10.1007/978-3-030-60365-6_11,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.992,0.008
+W3092129332,Graph Matching Based Connectomic Biomarker with Learning for Brain Disorders,10.1007/978-3-030-60365-6_13,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9923,0.0077
+W3092246545,Supervised Multi-topology Network Cross-Diffusion for Population-Driven Brain Network Atlas Estimation,10.1007/978-3-030-59728-3_17,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9763,0.0237
+W3094165960,Population Graph-Based Multi-Model Ensemble Method for Diagnosing Autism Spectrum Disorder,10.3390/s20216001,2020-10-22,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9735,0.0264999999999999
+W3106496489,Node-Centric Graph Learning From Data for Brain State Identification,10.1109/tsipn.2020.2964230,2020-01-01,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9974,0.0026
+W3126790136,An Auxiliary System for Calculating Effective Connectivity from Co-Activation Network Data,10.1109/bibm49941.2020.9313342,2020-12-16,2020,Tlate,2020,2015.0,2020.0,0.0,52.0,52.0,0.9466,0.0534
+W3136233629,Network Embedding For Brain Connectivity,10.1109/isbi48211.2021.9433878,2021-04-13,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9947,0.0052999999999999
+W3200065339,Structure-Function Mapping via Graph Neural Networks,10.1007/978-3-030-87586-2_14,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9988,0.0011999999999999
+W3203934085,StairwayGraphNet for Inter- and Intra-modality Multi-resolution Brain Graph Alignment and Synthesis,10.1007/978-3-030-87589-3_15,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9939,0.0060999999999999
+W3204593638,Recurrent Multigraph Integrator Network for Predicting the Evolution of Population-Driven Brain Connectivity Templates,10.1007/978-3-030-87234-2_55,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9842,0.0158
+W3204748526,FLAT-Net: Longitudinal Brain Graph Evolution Prediction from a Few Training Representative Templates,10.1007/978-3-030-87602-9_25,2021-01-01,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9914,0.0086
+W3204814083,Predicting Autism Spectrum Disorder from Brain Imaging Data by Graph Convolutional Network,10.1109/ijcnn52387.2021.9534393,2021-07-18,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9571,0.0429
+W3211728593,Predicting cognitive scores with graph neural networks through sample selection learning,10.1007/s11682-021-00585-7,2021-11-10,2021,Tlate,2021,2015.0,2021.0,0.0,52.0,52.0,0.9931,0.0069
+W4221145430,Deep reinforcement learning guided graph neural networks for brain network analysis,10.1016/j.neunet.2022.06.035,2022-10-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9956,0.0043999999999999
+W4226249601,A Novel Cutting Double k-Clique Spanning Tree Method for Coalition Detection from Brain Functional Networks,10.1007/978-981-19-2266-4_7,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.994,0.006
+W4281489163,GATSMOTE: Improving Imbalanced Node Classification on Graphs via Attention and Homophily,10.3390/math10111799,2022-05-24,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9937,0.0062999999999999
+W4293065291,"Decoding Task-Based fMRI Data with Graph Neural Networks, Considering Individual Differences",10.3390/brainsci12081094,2022-08-17,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9946,0.0053999999999999
+W4295747352,How Much to Aggregate: Learning Adaptive Node-Wise Scales on Graphs for Brain Networks,10.1007/978-3-031-16431-6_36,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9957,0.0042999999999999
+W4297808924,On The Relevance of Multi-Graph Matching for Sulcal Graphs,10.1109/icip46576.2022.9897185,2022-10-16,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9947,0.0052999999999999
+W4312419347,Deep Forest with Sparse Topological Feature Extraction and Hash Mapping for Brain Network Classification,10.1007/978-3-031-20862-1_12,2022-01-01,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9907,0.0092999999999999
+W4313525563,A Multi-Scale Multi-Hop Graph Convolution Network for Predicting Fluid Intelligence via Functional Connectivity,10.1109/bibm55620.2022.9995097,2022-12-06,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9836,0.0163999999999999
+W4313525695,BrainVGAE: End-to-End Graph Neural Networks for Noisy fMRI Dataset,10.1109/bibm55620.2022.9994963,2022-12-06,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9987,0.0012999999999999
+W4316252349,Regularizing Sparse and Imbalanced Communications for Voxel-based Brain Simulations on Supercomputers,10.1145/3545008.3545019,2022-08-29,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9852,0.0148
+W4318148085,Comparing Shallow and Deep Graph Models for Brain Network Analysis,10.1109/bigdata55660.2022.10020640,2022-12-17,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9977,0.0022999999999999
+W4320024280,Pre-train Graph Neural Networks for Brain Network Analysis (Extended Abstract),10.1109/bigdata55660.2022.10020314,2022-12-17,2022,Tlate,2022,2015.0,2022.0,0.0,52.0,52.0,0.9964,0.0036
+W3169752883,Graph Neural Networks in Network Neuroscience,10.1109/tpami.2022.3209686,2023-05-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9969,0.0030999999999999
+W4221149703,GATE: Graph CCA for Temporal Self-Supervised Learning for Label-Efficient fMRI Analysis,10.1109/tmi.2022.3201974,2023-02-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9855,0.0144999999999999
+W4307216589,Bisected graph matching improves automated pairing of bilaterally homologous neurons from connectomes,10.1162/netn_a_00287,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9955,0.0044999999999999
+W4319025240,"Detection of autism spectrum disorder using graph representation learning algorithms and deep neural network, based on fMRI signals",10.3389/fnsys.2022.904770,2023-02-02,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9825,0.0174999999999999
+W4319986948,BS-GAENets: Brain-Spatial Feature Learning Via a Graph Deep Autoencoder for Multi-modal Neuroimaging Analysis,10.1007/978-3-031-25477-2_14,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9916,0.0083999999999999
+W4321438757,Computer-aided diagnosis of schizophrenia based on node2vec and Transformer,10.1016/j.jneumeth.2023.109824,2023-04-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.993,0.007
+W4328135328,Population-wise labeling of sulcal graphs using multi-graph matching,10.1371/journal.pone.0293886,2023-11-09,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9907,0.0092999999999999
+W4365790678,Denoising fMRI Message on Population Graph for Multi-site Disease Prediction,10.1007/978-981-99-1645-0_55,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9863,0.0137
+W4378211531,Robust graph learning for classification,10.1016/j.sigpro.2023.109120,2023-10-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9777,0.0222999999999999
+W4378639191,Optimal transport based pyramid graph kernel for autism spectrum disorder diagnosis,10.1016/j.patcog.2023.109716,2023-11-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9903,0.0097
+W4379660227,Heterogeneous Graph Convolutional Neural Network via Hodge-Laplacian for Brain Functional Data,10.1007/978-3-031-34048-2_22,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9988,0.0011999999999999
+W4384570199,Semi-Supervised Graph Learning for Brain Disease Identification,10.4236/jamp.2023.117119,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9808,0.0191999999999999
+W4387211689,Convolving Directed Graph Edges via Hodge Laplacian for Brain Network Analysis,10.1007/978-3-031-43904-9_76,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9893,0.0107
+W4387430226,Template-Based Federated Multiview Domain Alignment for Predicting Heterogeneous Brain Graph Evolution Trajectories from Baseline,10.1007/978-3-031-46005-0_2,2023-01-01,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9855,0.0144999999999999
+W4388280105,Data Fusion-based graph representation learning for brain disease recognition,10.1109/icbase59196.2023.10303136,2023-08-25,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9988,0.0011999999999999
+W4390971258,Transformer and Snowball Graph Convolution Learning for Brain Functional Network Analysis,10.1109/bibm58861.2023.10385857,2023-12-05,2023,Tlate,2023,2015.0,2023.0,0.0,52.0,52.0,0.9847,0.0152999999999999
+W4220882290,Adversarial Learning Based Node-Edge Graph Attention Networks for Autism Spectrum Disorder Identification,10.1109/tnnls.2022.3154755,2024-06-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9813,0.0187
+W4391908248,Learning site-invariant features of connectomes to harmonize complex network measures,10.1117/12.3009645,2024-04-02,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9698,0.0302
+W4391945607,Federated Multimodal and Multiresolution Graph Integration for Connectional Brain Template Learning,10.1007/978-3-031-53767-7_2,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9995,0.0004999999999999
+W4392729268,Knowledge Distillation Guided Interpretable Brain Subgraph Neural Networks for Brain Disorder Exploration,10.1109/tnnls.2023.3341802,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9817,0.0182999999999999
+W4392904688,A Novel Multi-Atlas Fusion Model Based On Contrastive Learning For Functional Connectivity Graph Diagnosis,10.1109/icassp48485.2024.10446691,2024-04-14,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9534,0.0465999999999999
+W4393285753,Transferability of Covariance Neural Networks,10.1109/jstsp.2024.3378887,2024-03-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9973,0.0027
+W4395677876,Flexible parametrization of graph‐theoretical features from individual‐specific networks for prediction,10.1002/sim.10091,2024-04-25,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9959,0.0040999999999999
+W4400188587,LCGNet: Local Sequential Feature Coupling Global Representation Learning for Functional Connectivity Network Analysis with fMRI,10.1109/tmi.2024.3421360,2024-01-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.9655,0.0344999999999999
+W4401023722,Graph Neural Networks for Brain Graph Learning: A Survey,10.24963/ijcai.2024/903,2024-08-01,2024,Tlate,2024,2015.0,2024.0,0.0,52.0,52.0,0.987,0.013

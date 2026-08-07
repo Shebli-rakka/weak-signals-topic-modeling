@@ -1,14 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W4231726431,Measurement of Linear Dependence and Feedback Between Multiple Time Series,10.2307/2287238,1982-06-01,1982,TOAfirst,1982,2003.0,2003.0,21.0,607.0,
-W2122309280,A time‐series analysis method based on the directed transinformation,10.1002/ecja.4400670602,1984-01-01,1984,TOAfirst,1984,2003.0,2003.0,19.0,607.0,693.0
-W253524449,Development of Statistical Methods Using Predictive Inference and Entropy.,10.21236/ada185459,1986-03-01,1986,TOAfirst,1986,2003.0,2003.0,17.0,607.0,
-W1980123206,Measures of mutual and causal dependence between two time series (Corresp.),10.1109/tit.1987.1057325,1987-07-01,1987,TOAfirst,1987,2003.0,2003.0,16.0,607.0,
-W1535159989,Forecasting with dynamic regression models,10.1016/0169-2070(92)90081-j,1992-12-01,1992,TOAfirst,1992,2003.0,2003.0,11.0,607.0,1666.0
-W2131843647,USING THE MUTUAL INFORMATION COEFFICIENT TO IDENTIFY LAGS IN NONLINEAR MODELS,10.1111/j.1467-9892.1994.tb00200.x,1994-07-01,1994,TOAfirst,1994,2003.0,2003.0,9.0,607.0,
-W2991332992,Causal analysis and statistical inference on possibly non-stationary time series,10.1017/cbo9781139051996.001,1997-02-20,1997,TOAfirst,1997,2003.0,2003.0,6.0,607.0,
-W4256315738,Fully Modified Vector Autoregressive Inference in Partially Nonstationary Models,10.2307/2670128,1998-06-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,607.0,
-W2021981219,Graphical interaction models for multivariate time series 1,10.1007/s001840000055,2000-08-03,2000,TOAfirst,2000,2003.0,2003.0,3.0,607.0,
-W2752377966,Granger causality graphs for multivariate time series,10.11588/heidok.00020749,2001-06-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,607.0,693.0
-W2127059148,Dependency derivation in industrial process data,10.1109/icdm.2001.989575,2002-11-14,2002,TOAfirst,2002,2003.0,2003.0,1.0,607.0,
-W2106956245,Analysis of plant-wide disturbances using conditional entropy,10.1109/cca.2002.1038683,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,607.0,1666.0
-W4388322865,Conditional association in time series,10.1093/oso/9780198510550.003.0013,2003-05-01,2003,Tfirst,2003,2003.0,2003.0,0.0,607.0,693.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4231726431,Measurement of Linear Dependence and Feedback Between Multiple Time Series,10.2307/2287238,1982-06-01,1982,TOAfirst,1982,2003.0,2003.0,21.0,582.0,,0.946,0.054
+W2122309280,A time‐series analysis method based on the directed transinformation,10.1002/ecja.4400670602,1984-01-01,1984,TOAfirst,1984,2003.0,2003.0,19.0,582.0,95.0,0.9828,0.0171999999999999
+W253524449,Development of Statistical Methods Using Predictive Inference and Entropy.,10.21236/ada185459,1986-03-01,1986,TOAfirst,1986,2003.0,2003.0,17.0,582.0,,0.9313,0.0686999999999999
+W1540224478,Adaptive Time Series Analysis Using Predictive Inference and Entropy.,10.21236/ada191858,1987-12-01,1987,TOAfirst,1987,2003.0,2003.0,16.0,582.0,,0.9582,0.0417999999999999
+W1980123206,Measures of mutual and causal dependence between two time series (Corresp.),10.1109/tit.1987.1057325,1987-07-01,1987,TOAfirst,1987,2003.0,2003.0,16.0,582.0,95.0,0.9673,0.0326999999999999
+W2131843647,USING THE MUTUAL INFORMATION COEFFICIENT TO IDENTIFY LAGS IN NONLINEAR MODELS,10.1111/j.1467-9892.1994.tb00200.x,1994-07-01,1994,TOAfirst,1994,2003.0,2003.0,9.0,582.0,,0.9824,0.0175999999999999
+W2991332992,Causal analysis and statistical inference on possibly non-stationary time series,10.1017/cbo9781139051996.001,1997-02-20,1997,TOAfirst,1997,2003.0,2003.0,6.0,582.0,,0.9464,0.0535999999999999
+W1975602500,Detecting and evaluating intrinsic nonlinearity present in the mutual dependence between two variables,10.1016/s0167-2789(00)00159-7,2000-12-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,582.0,,0.9861,0.0139
+W2021981219,Graphical interaction models for multivariate time series 1,10.1007/s001840000055,2000-08-03,2000,TOAfirst,2000,2003.0,2003.0,3.0,582.0,95.0,0.9578,0.0422
+W2128539894,Conditional entropy and randomness in financial time series,10.1088/1469-7688/1/4/302,2001-04-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,582.0,1343.0,0.9551,0.0449
+W2752377966,Granger causality graphs for multivariate time series,10.11588/heidok.00020749,2001-06-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,582.0,95.0,0.9615,0.0384999999999999
+W2040150032,SECOND-ORDER MOMENTS AND MUTUAL INFORMATION IN THE ANALYSIS OF TIME SERIES,10.1142/9781860949531_0006,2002-11-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,582.0,,0.9601,0.0399
+W2127059148,Dependency derivation in industrial process data,10.1109/icdm.2001.989575,2002-11-14,2002,TOAfirst,2002,2003.0,2003.0,1.0,582.0,,0.9853,0.0147

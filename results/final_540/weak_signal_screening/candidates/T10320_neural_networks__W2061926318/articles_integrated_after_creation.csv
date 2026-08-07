@@ -1,1 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1800137349,Sliding Mode Algorithm for Online Learning in Analog Multilayer Feedforward Neural Networks,10.1007/3-540-44989-2_127,2003-01-01,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9889,0.0110999999999999
+W2099558321,Sliding mode backpropagation: control theory applied to neural network learning,10.1109/ijcnn.1999.832646,2003-01-22,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9997,0.0002999999999999
+W2110967409,Control of generalization with a bi-objective sliding mode control algorithm,10.1109/sbrn.2002.1181432,2003-06-26,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9986,0.0013999999999999
+W2164572720,Training neural networks with a multi-objective sliding mode control algorithm,10.1016/s0925-2312(02)00697-5,2003-04-01,2003,Tlate,2003,2002.0,2003.0,0.0,934.0,934.0,0.9985,0.0014999999999999
+W1543699452,Variable structure systems approach for on-line learning in multilayer artificial neural networks,10.1109/iecon.2003.1280724,2004-07-08,2004,Tlate,2004,2002.0,2004.0,0.0,934.0,934.0,0.9982,0.0018
+W2167733904,A sliding mode strategy for adaptive learning in multilayer feedforward neural networks with a scalar output,10.1109/icsmc.2003.1244647,2004-04-23,2004,Tlate,2004,2002.0,2004.0,0.0,934.0,934.0,0.9985,0.0014999999999999
+W2068453882,Convergence analysis of sliding mode trajectories in multi-objective neural networks learning,10.1016/j.neunet.2012.04.006,2012-09-01,2012,Tlate,2012,2002.0,2012.0,0.0,934.0,934.0,0.9999,9.9999999999989e-05

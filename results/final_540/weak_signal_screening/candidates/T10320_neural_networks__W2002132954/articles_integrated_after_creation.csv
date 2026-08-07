@@ -1,1 +1,71 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1980726309,Simulated annealing type algorithms for multivariate optimization,10.1007/bf01759052,1991-06-01,1991,Tlate,1991,1990.0,1991.0,0.0,88.0,271.0,0.9953,0.0047
+W2036269489,A combined multistart-annealing algorithm for continuous global optimization,10.1016/0898-1221(91)90171-y,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,88.0,271.0,0.9965,0.0034999999999999
+W2056674749,Simulated annealing process in general state space,10.2307/1427681,1991-12-01,1991,Tlate,1991,1990.0,1991.0,0.0,88.0,271.0,0.9727,0.0272999999999999
+W2143168600,Alternative simulation annealing processes for global optimization in neural networks,10.1109/ijcnn.1991.155568,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,88.0,271.0,0.9994,0.0006
+W4235103129,Physical computation,10.1002/cpe.4330030609,1991-12-01,1991,Tlate,1991,1990.0,1991.0,0.0,88.0,271.0,0.9681,0.0319
+W4241275264,Simulated annealing process in general state space,10.1017/s0001867800023995,1991-12-01,1991,Tlate,1991,1990.0,1991.0,0.0,88.0,271.0,0.9729,0.0271
+W2129885681,Optimal histogram partitioning using a simulated annealing technique,10.1016/0167-8655(92)90093-f,1992-08-01,1992,Tlate,1992,1990.0,1992.0,0.0,88.0,271.0,0.9917,0.0082999999999999
+W2170834452,Genetic Algorithms and Very Fast Simulated Reannealing: A comparison,10.1016/0895-7177(92)90108-w,1992-11-01,1992,Tlate,1992,1990.0,1992.0,0.0,88.0,271.0,0.9968,0.0031999999999999
+W2078159323,&lt;title&gt;Fast stochastic global optimization&lt;/title&gt;,10.1117/12.162050,1993-10-29,1993,Tlate,1993,1990.0,1993.0,0.0,88.0,271.0,0.989,0.011
+W2509129269,Critical Temperature and its Control in Neural-Net Type Algorithm for Discrete Quadratic Optimization Problem,10.1541/ieejeiss1987.113.6_417,1993-01-01,1993,Tlate,1993,1990.0,1993.0,0.0,88.0,271.0,0.9998,0.0001999999999999
+W2024747177,Parallel Speed-Up of Monte Carlo Methods for Global Optimization,10.1006/jcom.1994.1003,1994-03-01,1994,Tlate,1994,1990.0,1994.0,0.0,88.0,271.0,0.9938,0.0061999999999999
+W1983671523,Adaptive stochastic optimization using multiprocessors,10.1016/0096-3003(94)00186-8,1995-10-01,1995,Tlate,1995,1990.0,1995.0,0.0,88.0,271.0,0.9836,0.0163999999999999
+W2053074348,Acceptance-probability-controlled simulated annealing: A method for modeling the optical constants of solids,10.1103/physreve.52.6862,1995-12-01,1995,Tlate,1995,1990.0,1995.0,0.0,88.0,271.0,0.9436,0.0564
+W1995337268,Adaptation and linear-response theory,10.1103/physreve.54.4394,1996-10-01,1996,Tlate,1996,1990.0,1996.0,0.0,88.0,271.0,0.9895,0.0104999999999999
+W2017522861,On a randomized version of exhaustive local search,10.1080/15326349608807391,1996-01-01,1996,Tlate,1996,1990.0,1996.0,0.0,88.0,271.0,0.9985,0.0014999999999999
+W2135745088,Generalized deterministic annealing,10.1109/72.501726,1996-05-01,1996,Tlate,1996,1990.0,1996.0,0.0,88.0,271.0,0.9924,0.0076
+W2145672247,Generalized simulated annealing,10.1016/s0378-4371(96)00271-3,1996-11-01,1996,Tlate,1996,1990.0,1996.0,0.0,88.0,271.0,0.918,0.0819999999999999
+W1986850014,A hybrid of simplex method and simulated annealing,10.1016/s0169-7439(97)00071-3,1997-12-01,1997,Tlate,1997,1990.0,1997.0,0.0,88.0,271.0,0.9762,0.0238
+W2081613859,Simulated-annealing-based genetic algorithm for modeling the optical constants of solids,10.1364/ao.36.007097,1997-10-01,1997,Tlate,1997,1990.0,1997.0,0.0,88.0,271.0,0.9786,0.0213999999999999
+W2159902196,Dynamic weighting in Monte Carlo and optimization,10.1073/pnas.94.26.14220,1997-12-23,1997,Tlate,1997,1990.0,1997.0,0.0,88.0,271.0,0.9787,0.0212999999999999
+W2246346796,Complexity Analysis Integrating Pure Adaptive Search (PAS) and Pure Random Search (PRS),10.1007/978-1-4757-2600-8_11,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,88.0,271.0,0.9644,0.0355999999999999
+W2043446110,Algorithm for multiple minima search,10.1103/physreve.57.r2535,1998-03-01,1998,Tlate,1998,1996.0,1998.0,0.0,242.0,271.0,0.9944,0.0056
+W2059580373,The energy transformation method for the Metropolis algorithm compared with Simulated Annealing,10.1007/s004400050145,1998-01-01,1998,Tlate,1998,1996.0,1998.0,0.0,242.0,271.0,0.9957,0.0042999999999999
+W1996688253,Optimization of neural networks: A comparative analysis of the genetic algorithm and simulated annealing,10.1016/s0377-2217(98)00114-3,1999-05-01,1999,Tlate,1999,1996.0,1999.0,0.0,242.0,271.0,0.9999,9.9999999999989e-05
+W2517295181,A Temperature Estimation Method for Simulated Annealing Using Neural Networks,10.1541/ieejeiss1987.119.4_517,1999-01-01,1999,Tlate,1999,1996.0,1999.0,0.0,242.0,271.0,0.9952,0.0048
+W2021094039,An adaptive simulated annealing algorithm,10.1016/s0304-4149(01)00082-5,2001-07-01,2001,Tlate,2001,1996.0,2001.0,0.0,242.0,271.0,0.9987,0.0012999999999999
+W2090990578,Restarting search algorithms with applications to simulated annealing,10.1239/aap/999187906,2001-03-01,2001,Tlate,2001,1996.0,2001.0,0.0,242.0,271.0,0.9913,0.0087
+W4251119286,Restarting search algorithms with applications to simulated annealing,10.1017/s0001867800010727,2001-03-01,2001,Tlate,2001,1996.0,2001.0,0.0,242.0,271.0,0.9915,0.0084999999999999
+W1491847273,A new approach for improving the convergence performance of global optimization problems,10.1109/iscas.1995.519886,2002-11-19,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9998,0.0001999999999999
+W1588113273,Implementation of Stochastic Adaptive Search with Hit-and-Run as a Generator,10.1007/978-1-4757-5362-2_8,2002-01-01,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9623,0.0376999999999999
+W1833002563,New simulated annealing algorithms,10.1109/iscas.1997.621454,2002-11-22,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.995,0.005
+W1930327411,s-way parallel finite time Gibbs classification,10.1109/nebc.2001.924726,2002-11-13,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9816,0.0183999999999999
+W1974532781,Optimizing method using frequency annealing: Escape from a local minimum by approximate descent estimation of a low‐pass filter using neighbor data,10.1002/ecjc.1111,2002-03-26,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9929,0.0070999999999999
+W2096667948,A principled approach to annealing in optimisation networks,10.1109/anziis.1996.573883,2002-12-23,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9994,0.0006
+W2161251633,Nonparametric cooling schedules in simulated annealing using the normal score transformation,10.1109/icsmc.1991.169752,2002-12-09,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9224,0.0776
+W2169922080,Simulated annealing hardware tool,10.1109/icesd.1994.302283,2002-12-17,2002,Tlate,2002,1997.0,2002.0,0.0,271.0,271.0,0.9959,0.0040999999999999
+W1591904266,Tree annealing for constrained optimization,10.1109/ssst.2002.1027078,2003-06-25,2003,Tlate,2003,1997.0,2003.0,0.0,271.0,271.0,0.9898,0.0101999999999999
+W208736622,Annealing Adaptive Search,10.1007/978-1-4419-9182-9_4,2003-01-01,2003,Tlate,2003,1997.0,2003.0,0.0,271.0,271.0,0.9568,0.0432
+W2018443567,Analysis and parameter selection for an Adaptive Random Search algorithm,10.1109/cdc.2004.1429654,2004-01-01,2004,Tlate,2004,1997.0,2004.0,0.0,271.0,271.0,0.9233,0.0766999999999999
+W2319309199,Discrete Random Search Method ^|^ldquo;RasID-D^|^rdquo; for Optimization Problems,10.2299/jsp.8.351,2004-01-01,2004,Tlate,2004,1997.0,2004.0,0.0,271.0,271.0,0.9983,0.0017
+W2127413623,Improved Simulated Annealing Technique,10.1109/icsmc.1988.754369,2005-08-24,2005,Tlate,2005,1997.0,2005.0,0.0,271.0,271.0,0.9963,0.0037
+W2132345329,Analysis and parameter selection for an adaptive random search algorithm,10.1016/j.matcom.2004.10.002,2005-04-01,2005,Tlate,2005,1997.0,2005.0,0.0,271.0,271.0,0.9511,0.0489
+W2136354447,Stochastic comparison algorithm for discrete optimization with estimation,10.1109/cdc.1992.371616,2005-08-24,2005,Tlate,2005,1997.0,2005.0,0.0,271.0,271.0,0.9776,0.0223999999999999
+W1554764640,Towards a novel optimisation algorithm with simultaneous knowledge acquisition for distributed computing environments,10.1016/s1570-7946(06)80067-2,2006-01-01,2006,Tlate,2006,1997.0,2006.0,0.0,271.0,271.0,0.996,0.004
+W2156860687,Frozen-State Hierarchical Annealing,10.1007/11867586_4,2006-01-01,2006,Tlate,2006,1997.0,2006.0,0.0,271.0,271.0,0.9929,0.0070999999999999
+W4239554732,Simulated Annealing,10.1007/0-387-33416-5_2,2006-01-01,2006,Tlate,2006,1997.0,2006.0,0.0,271.0,271.0,0.9992,0.0008
+W1528901776,Practical Considerations for Simulated Annealing Implementation,10.5772/5560,2008-09-01,2008,Tlate,2008,1997.0,2008.0,0.0,271.0,271.0,0.9985,0.0014999999999999
+W1965526205,Determining the significance and relative importance of parameters of a simulated quenching algorithm using statistical tools,10.1007/s10489-011-0324-x,2011-11-04,2011,Tlate,2011,1997.0,2011.0,0.0,271.0,271.0,0.9936,0.0063999999999999
+W2051122422,Parallel implementation of simulated annealing to reproduce multiple-point statistics,10.1016/j.cageo.2010.10.015,2011-08-01,2011,Tlate,2011,1997.0,2011.0,0.0,271.0,271.0,0.9749,0.0251
+W1578226088,Adaptive Simulated Annealing,10.1007/978-3-642-27479-4_4,2012-01-01,2012,Tlate,2012,1997.0,2012.0,0.0,271.0,271.0,0.9854,0.0145999999999999
+W2095084097,The optimal model reduction method for spatially distributed system based on simulated annealing algorithm,10.1109/csip.2012.6308794,2012-08-01,2012,Tlate,2012,1997.0,2012.0,0.0,271.0,271.0,0.9637,0.0363
+W3141650139,An information guided framework for simulated annealing,10.1109/acc.2012.6315527,2012-06-01,2012,Tlate,2012,1997.0,2012.0,0.0,271.0,271.0,0.9455,0.0544999999999999
+W1997833926,Use of Simulated Annealing for Adaptive Control System,10.4018/ijeoe.2013070103,2013-07-01,2013,Tlate,2013,1997.0,2013.0,0.0,271.0,271.0,0.9765,0.0234999999999999
+W85531952,Theory and Applications of Hybrid Simulated Annealing,10.1007/978-3-642-30504-7_16,2013-01-01,2013,Tlate,2013,1997.0,2013.0,0.0,271.0,271.0,0.9995,0.0004999999999999
+W2116626386,Simulated Stochastic Approximation Annealing for Global Optimization With a Square-Root Cooling Schedule,10.1080/01621459.2013.872993,2014-04-03,2014,Tlate,2014,1997.0,2014.0,0.0,271.0,271.0,0.999,0.001
+W566978758,An Improved Simulated Annealing Algorithm for the Optimization of Mathematical Functions,10.1007/978-3-319-17747-2_20,2015-01-01,2015,Tlate,2015,1997.0,2015.0,0.0,271.0,271.0,0.9725,0.0274999999999999
+W2025552590,A Simple Monte Carlo optimizer based on Adaptive Coordinate Sampling,10.1109/tla.2014.6749543,2014-03-01,2014,TODlate,2014,1997.0,2016.0,2.0,271.0,271.0,0.9448,0.0552
+W2072970838,An Adaptive Random Search for Unconstrained Global Optimization,10.13053/cys-18-2-2014-030,2014-06-30,2014,TODlate,2014,1997.0,2016.0,2.0,271.0,271.0,0.9888,0.0111999999999999
+W4232086995,An Adaptive Random Search for Unconstrained Global Optimization,10.13053/cys-18-1-2014-030,2014-06-30,2014,TODlate,2014,1997.0,2016.0,2.0,271.0,271.0,0.9733,0.0266999999999999
+W4256288475,An Adaptive Random Search for Unconstrained Global Optimization,10.13053/cys-18-2-1419,2014-06-30,2014,TODlate,2014,1997.0,2016.0,2.0,271.0,271.0,0.9733,0.0266999999999999
+W2228333201,Ensemble UCT Needs High Exploitation,10.5220/0005711603700376,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,271.0,271.0,0.9911,0.0089
+W2469235615,Controlling of Local search Methods’ Parameters in Memetic Algorithms Using the Principles of Simulated Annealing,10.1016/j.proeng.2016.01.176,2016-01-01,2016,Tlate,2016,1997.0,2016.0,0.0,271.0,271.0,0.9553,0.0446999999999999
+W2793102027,Discrete optimization via gradient-based adaptive stochastic search methods,10.1080/24725854.2018.1448489,2018-03-13,2018,Tlate,2018,1997.0,2018.0,0.0,271.0,271.0,0.9894,0.0106
+W2917681175,A Self Controlled Simulated Annealing Algorithm using Hidden Markov Model State Classification,10.1016/j.procs.2019.01.024,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,271.0,271.0,0.9908,0.0091999999999999
+W2922313566,Annealing by Increasing Resampling in the Unified View of Simulated Annealing,10.5220/0007380701730180,2019-01-01,2019,Tlate,2019,1997.0,2019.0,0.0,271.0,271.0,0.9817,0.0182999999999999
+W3121860561,Stochastic Optimization Algorithms for Data Processing in Experimental Self-heating Process,10.1007/978-3-030-66717-7_55,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,271.0,271.0,0.9813,0.0187
+W3159173892,ITSO: a novel inverse transform sampling-based optimization algorithm for stochastic search,10.1007/s00477-021-02025-w,2021-04-26,2021,Tlate,2021,1997.0,2021.0,0.0,271.0,271.0,0.9987,0.0012999999999999
+W4230601159,Simulated Annealing,10.1016/b978-0-12-821986-7.00012-3,2021-01-01,2021,Tlate,2021,1997.0,2021.0,0.0,271.0,271.0,0.9588,0.0412
+W4395066016,Generating Gradients in the Energy Landscape Using Rectified Linear Type Cost Functions for Efficiently Solving 0/1 Matrix Factorization in Simulated Annealing,10.7566/jpsj.93.044002,2024-04-15,2024,Tlate,2024,1997.0,2024.0,0.0,271.0,271.0,0.9975,0.0024999999999999
+W4398198513,Runtime Configurable Approximate Computing System for Simulated Annealing Algorithm,10.1109/cstic61820.2024.10532084,2024-03-17,2024,Tlate,2024,1997.0,2024.0,0.0,271.0,271.0,0.9051,0.0948999999999999

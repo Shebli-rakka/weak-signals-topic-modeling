@@ -1,0 +1,15 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1529777854,Docking of cyclohexanol-derivatives into the active site of liver alcohol dehydrogenase. Using computer graphics and energy minimization.,10.1016/s0021-9258(17)36274-9,1985-12-01,1985,TOAfirst,1985,1992.0,1992.0,7.0,102.0,,0.9891,0.0109
+W2055577518,Docking flexible ligands to macromolecular receptors by molecular shape,10.1021/jm00161a004,1986-11-01,1986,TOAfirst,1986,1992.0,1992.0,6.0,102.0,731.0,0.9991,0.0009
+W1978878503,TOM: a FRODO subpackage for protein-ligand fitting with interactive energy minimization,10.1016/0263-7855(87)80024-3,1987-12-01,1987,TOAfirst,1987,1992.0,1992.0,5.0,102.0,731.0,0.9991,0.0009
+W2061823522,A new approach to the problem of docking two molecules: The ellipsoid algorithm,10.1002/bip.360260602,1987-06-01,1987,TOAfirst,1987,1992.0,1992.0,5.0,102.0,,0.9986,0.0013999999999999
+W2496278985,Second-Generation Computer-Assisted Inhibitor Design Method,10.1021/bk-1989-0413.ch004,1989-11-14,1989,TOAfirst,1989,1992.0,1992.0,3.0,102.0,731.0,0.9993,0.0007
+W2502973725,"Interfacing Statistics, Quantum Chemistry, and Molecular Modeling",10.1021/bk-1989-0413.ch003,1989-11-14,1989,TOAfirst,1989,1992.0,1992.0,3.0,102.0,,0.9927,0.0072999999999999
+W2086190596,DOCKing ligands into receptors: The test case of α-chymotrypsin,10.1016/0898-5529(90)90169-9,1990-01-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,102.0,,0.9982,0.0018
+W2951959642,Molecular Dynamics Calculation for the Complexes of a Macrotricyclic Receptor with Organic Substrates,10.1246/bcsj.63.3566,1990-12-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,102.0,,0.9821,0.0179
+W1974977468,“Soft docking”: Matching of molecular surface cubes,10.1016/0022-2836(91)90859-5,1991-05-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,102.0,,0.9999,9.9999999999989e-05
+W2059038634,Solution of a Fab (26-10)/digoxin complex by generalized molecular replacement,10.1107/s0108767390011795,1991-05-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,102.0,731.0,0.9803,0.0197
+W1990806874,Docking by least-squares fitting of molecular surface patterns,10.1016/0022-2836(92)90405-9,1992-06-01,1992,Tfirst,1992,1992.0,1992.0,0.0,102.0,,0.9941,0.0059
+W2063908367,Molecular docking using shape descriptors,10.1002/jcc.540130311,1992-04-01,1992,Tfirst,1992,1992.0,1992.0,0.0,102.0,731.0,0.9999,9.9999999999989e-05
+W2163910647,Conformational analysis of flexible ligands in macromolecular receptor sites,10.1002/jcc.540130608,1992-07-01,1992,Tfirst,1992,1992.0,1992.0,0.0,102.0,731.0,0.9978,0.0021999999999999
+W2171234651,Automated docking with grid‐based energy evaluation,10.1002/jcc.540130412,1992-05-01,1992,Tfirst,1992,1992.0,1992.0,0.0,102.0,731.0,0.9999,9.9999999999989e-05

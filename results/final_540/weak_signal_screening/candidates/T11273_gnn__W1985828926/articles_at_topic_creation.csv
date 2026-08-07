@@ -1,16 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2021325937,SCARAB,10.1145/2213836.2213856,2012-05-20,2012,TOAfirst,2012,2022.0,2022.0,10.0,219.0,219.0
-W104377239,Label and Distance-Constraint Reachability Queries in Uncertain Graphs,10.1007/978-3-319-05810-8_13,2014-01-01,2014,TOAfirst,2014,2022.0,2022.0,8.0,219.0,219.0
-W1985828926,A hierarchical model for label constraint reachability computation,10.1016/j.neucom.2015.04.003,2015-08-01,2015,TOAfirst,2015,2022.0,2022.0,7.0,219.0,219.0
-W2430930981,Distributed Set Reachability,10.1145/2882903.2915226,2016-06-14,2016,TOAfirst,2016,2022.0,2022.0,6.0,219.0,219.0
-W2585705267,Fast reachability query computation on big attributed graphs,10.1109/bigdata.2016.7840997,2016-12-01,2016,TOAfirst,2016,2022.0,2022.0,6.0,219.0,219.0
-W2760846285,Workload prediction and balance for distributed reachability processing for large‐scale attribute graphs,10.1002/cpe.4344,2017-10-10,2017,TOAfirst,2017,2022.0,2022.0,5.0,219.0,219.0
-W2899323331,Bounded Paths for LCR Queries in Labeled Weighted Directed Graphs,10.1007/978-981-13-1810-8_13,2018-01-01,2018,TOAfirst,2018,2022.0,2022.0,4.0,219.0,219.0
-W3032698302,Efficiently Answering Span-Reachability Queries in Large Temporal Graphs,10.1109/icde48307.2020.00104,2020-04-01,2020,TOAfirst,2020,2022.0,2022.0,2.0,219.0,219.0
-W3084237117,Scalable distributed reachability query processing in multi-labeled networks,10.1016/j.datak.2020.101854,2020-11-01,2020,TOAfirst,2020,2022.0,2022.0,2.0,219.0,219.0
-W3146271154,DBL: Efficient Reachability Queries on Dynamic Graphs,10.1007/978-3-030-73197-7_52,2021-01-01,2021,TOAfirst,2021,2022.0,2022.0,1.0,219.0,219.0
-W3043926787,Reachability Queries with Label and Substructure Constraints on Knowledge Graphs,10.1109/tkde.2022.3161375,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,219.0,219.0
-W4200092434,An Efficient Index-Based Approach to Distributed Set Reachability on Small-World Graphs,10.1109/tpds.2021.3139111,2022-10-01,2022,Tfirst,2022,2022.0,2022.0,0.0,219.0,219.0
-W4213358515,Efficient Reachability Query with Extreme Labeling Filter,10.1145/3488560.3498446,2022-02-11,2022,Tfirst,2022,2022.0,2022.0,0.0,219.0,219.0
-W4289533793,Distributed Set Label-Constrained Reachability Queries over Billion-Scale Graphs,10.1109/icde53745.2022.00193,2022-05-01,2022,Tfirst,2022,2022.0,2022.0,0.0,219.0,219.0
-W4306317316,Efficiently Answering Minimum Reachable Label Set Queries in Edge-Labeled Graphs,10.1145/3511808.3557593,2022-10-17,2022,Tfirst,2022,2022.0,2022.0,0.0,219.0,219.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2021325937,SCARAB,10.1145/2213836.2213856,2012-05-20,2012,TOAfirst,2012,2022.0,2022.0,10.0,303.0,303.0,0.9993,0.0007
+W1985828926,A hierarchical model for label constraint reachability computation,10.1016/j.neucom.2015.04.003,2015-08-01,2015,TOAfirst,2015,2022.0,2022.0,7.0,303.0,303.0,0.9924,0.0076
+W2430930981,Distributed Set Reachability,10.1145/2882903.2915226,2016-06-14,2016,TOAfirst,2016,2022.0,2022.0,6.0,303.0,303.0,0.9966,0.0033999999999999
+W2899323331,Bounded Paths for LCR Queries in Labeled Weighted Directed Graphs,10.1007/978-981-13-1810-8_13,2018-01-01,2018,TOAfirst,2018,2022.0,2022.0,4.0,303.0,303.0,0.9875,0.0124999999999999
+W3032698302,Efficiently Answering Span-Reachability Queries in Large Temporal Graphs,10.1109/icde48307.2020.00104,2020-04-01,2020,TOAfirst,2020,2022.0,2022.0,2.0,303.0,303.0,0.9977,0.0022999999999999
+W3084237117,Scalable distributed reachability query processing in multi-labeled networks,10.1016/j.datak.2020.101854,2020-11-01,2020,TOAfirst,2020,2022.0,2022.0,2.0,303.0,303.0,0.9921,0.0079
+W3146271154,DBL: Efficient Reachability Queries on Dynamic Graphs,10.1007/978-3-030-73197-7_52,2021-01-01,2021,TOAfirst,2021,2022.0,2022.0,1.0,303.0,303.0,0.9969,0.0030999999999999
+W3158000648,AORM: Fast Incremental Arbitrary-Order Reachability Matrix Computation for Massive Graphs,10.1109/access.2021.3077888,2021-01-01,2021,TOAfirst,2021,2022.0,2022.0,1.0,303.0,303.0,0.9999,9.9999999999989e-05
+W3043926787,Reachability Queries with Label and Substructure Constraints on Knowledge Graphs,10.1109/tkde.2022.3161375,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.9977,0.0022999999999999
+W4200092434,An Efficient Index-Based Approach to Distributed Set Reachability on Small-World Graphs,10.1109/tpds.2021.3139111,2022-10-01,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.9939,0.0060999999999999
+W4213358515,Efficient Reachability Query with Extreme Labeling Filter,10.1145/3488560.3498446,2022-02-11,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.9927,0.0072999999999999
+W4221101132,Sparsity-Aware Reachability Computation for Massive Graphs,10.1109/bigcomp54360.2022.00038,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.9986,0.0013999999999999
+W4289533793,Distributed Set Label-Constrained Reachability Queries over Billion-Scale Graphs,10.1109/icde53745.2022.00193,2022-05-01,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.9931,0.0069
+W4289534027,Fast Reachability Queries Answering based on RCN Reduction (Extended abstract),10.1109/icde53745.2022.00148,2022-05-01,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.9912,0.0088
+W4306317316,Efficiently Answering Minimum Reachable Label Set Queries in Edge-Labeled Graphs,10.1145/3511808.3557593,2022-10-17,2022,Tfirst,2022,2022.0,2022.0,0.0,303.0,303.0,0.992,0.008

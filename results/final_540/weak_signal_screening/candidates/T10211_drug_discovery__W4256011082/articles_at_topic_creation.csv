@@ -1,7 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W4256011082,Structure-Activity Relationships for Xenobiotic Transport Substrates and Inhibitory Ligands of P-Glycoprotein,10.2307/3433698,1997-08-01,1997,TOAfirst,1997,2004.0,2004.0,7.0,564.0,1700.0
-W2106415622,Application of Three-Dimensional Quantitative Structure-Activity Relationships of P-Glycoprotein Inhibitors and Substrates,10.1124/mol.61.5.974,2002-05-01,2002,TOAfirst,2002,2004.0,2004.0,2.0,564.0,
-W1976867680,Classification Analysis of P-Glycoprotein Substrate Specificity,10.1080/10611860310001648248,2003-08-01,2003,TOAfirst,2003,2004.0,2004.0,1.0,564.0,1700.0
-W2058052390,Structure-activity relationship: analyses of p-glycoprotein substrates and inhibitors,10.1046/j.1365-2710.2003.00487.x,2003-06-01,2003,TOAfirst,2003,2004.0,2004.0,1.0,564.0,
-W2050372475,Predicting P-glycoprotein substrates by a quantitative structure–activity relationship model,10.1002/jps.20035,2004-04-01,2004,Tfirst,2004,2004.0,2004.0,0.0,564.0,1700.0
-W2124608293,Prediction of P-Glycoprotein Substrates by a Support Vector Machine Approach,10.1021/ci049971e,2004-05-08,2004,Tfirst,2004,2004.0,2004.0,0.0,564.0,1700.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1972691129,Information theory analysis of the relationship between primary sequence structure and ligand recognition among a class of facilitated transporters,10.1006/jtbi.1995.0090,1995-05-01,1995,TOAfirst,1995,2003.0,2003.0,8.0,264.0,,0.9986,0.0013999999999999
+W2139353173,Quantitative Structure-Activity Relationship of Multidrug Resistance Reversal Agents,10.1124/mol.52.2.323,1997-08-01,1997,TOAfirst,1997,2003.0,2003.0,6.0,264.0,,0.9987,0.0012999999999999
+W4256011082,Structure-Activity Relationships for Xenobiotic Transport Substrates and Inhibitory Ligands of P-Glycoprotein,10.2307/3433698,1997-08-01,1997,TOAfirst,1997,2003.0,2003.0,6.0,264.0,264.0,0.992,0.008
+W1900827940,Ligand Specificity of the Genetic Variants of Human α1-Acid Glycoprotein: Generation of a Three-Dimensional Quantitative Structure-Activity Relationship Model for Drug Binding to the A Variant,10.1124/mol.54.1.129,1998-07-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,264.0,,0.9996,0.0003999999999999
+W2495333936,Building a Hypothesis for Nucleotide Transport Inhibitors,10.1021/bk-1999-0719.ch010,1999-07-07,1999,TOAfirst,1999,2003.0,2003.0,4.0,264.0,,0.9767,0.0232999999999999
+W2064676317,Classification of Multidrug-Resistance Reversal Agents Using Structure-Based Descriptors and Linear Discriminant Analysis,10.1021/jm000244u,2000-10-12,2000,TOAfirst,2000,2003.0,2003.0,3.0,264.0,,0.9993,0.0007
+W2755672666,Rapid homology modelling of membrane transport proteins and receptors,10.1042/bst029a124a,2001-10-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,264.0,,0.9734,0.0265999999999999
+W2106415622,Application of Three-Dimensional Quantitative Structure-Activity Relationships of P-Glycoprotein Inhibitors and Substrates,10.1124/mol.61.5.974,2002-05-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,264.0,264.0,0.9891,0.0109
+W1976867680,Classification Analysis of P-Glycoprotein Substrate Specificity,10.1080/10611860310001648248,2003-08-01,2003,Tfirst,2003,2003.0,2003.0,0.0,264.0,264.0,0.9953,0.0047
+W2046872272,Effects of a series of dihydroanthracene derivatives on drug efflux in multidrug resistant cancer cells,10.1016/s0223-5234(03)00018-7,2003-03-01,2003,Tfirst,2003,2003.0,2003.0,0.0,264.0,,0.9976,0.0023999999999999
+W2058052390,Structure-activity relationship: analyses of p-glycoprotein substrates and inhibitors,10.1046/j.1365-2710.2003.00487.x,2003-06-01,2003,Tfirst,2003,2003.0,2003.0,0.0,264.0,264.0,0.9941,0.0059

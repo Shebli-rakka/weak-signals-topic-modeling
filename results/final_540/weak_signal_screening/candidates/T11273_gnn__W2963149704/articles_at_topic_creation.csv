@@ -1,12 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2963149704,Embedding Uncertain Knowledge Graphs,10.1609/aaai.v33i01.33013363,2019-07-17,2019,TOAfirst,2019,2021.0,2021.0,2.0,234.0,234.0
-W2984693682,Embedding Learning with Triple Trustiness on Noisy Knowledge Graph,10.3390/e21111083,2019-11-06,2019,TOAfirst,2019,2021.0,2021.0,2.0,234.0,234.0
-W3007853093,Uncertain Ontology-Aware Knowledge Graph Embeddings,10.1007/978-981-15-3412-6_13,2020-01-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,234.0,234.0
-W3129778459,Uncertain Ontology Embeddings,10.1109/pic50277.2020.9350794,2020-12-18,2020,TOAfirst,2020,2021.0,2021.0,1.0,234.0,234.0
-W3133580210,Fast Confidence Prediction of Uncertainty based on Knowledge Graph Embedding,10.1145/3446132.3446186,2020-12-24,2020,TOAfirst,2020,2021.0,2021.0,1.0,234.0,234.0
-W3115640131,SUKE: Embedding Model for Prediction in Uncertain Knowledge Graph,10.1109/access.2020.3047086,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,234.0,234.0
-W3149813942,Gaussian Metric Learning for Few-Shot Uncertain Knowledge Graph Completion,10.1007/978-3-030-73194-6_18,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,234.0,234.0
-W3155038476,Uncertain Knowledge Graph Embedding: a Natural and Effective Approach,10.1088/1742-6596/1824/1/012002,2021-03-01,2021,Tfirst,2021,2021.0,2021.0,0.0,234.0,234.0
-W3167617922,Probabilistic Box Embeddings for Uncertain Knowledge Graph Reasoning,10.18653/v1/2021.naacl-main.68,2021-01-01,2021,Tfirst,2021,2021.0,2021.0,0.0,234.0,234.0
-W3174250841,DSKRL: A dissimilarity-support-aware knowledge representation learning framework on noisy knowledge graph,10.1016/j.neucom.2021.02.099,2021-10-01,2021,Tfirst,2021,2021.0,2021.0,0.0,234.0,234.0
-W3176984847,PASSLEAF: A Pool-bAsed Semi-Supervised LEArning Framework for Uncertain Knowledge Graph Embedding,10.1609/aaai.v35i5.16522,2021-05-18,2021,Tfirst,2021,2021.0,2021.0,0.0,234.0,234.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2907313822,Confidence-Aware Negative Sampling Method for Noisy Knowledge Graph Embedding,10.1109/icbk.2018.00013,2018-11-01,2018,TOAfirst,2018,2020.0,2020.0,2.0,359.0,451.0,0.9999,9.9999999999989e-05
+W2964262329,Does William Shakespeare REALLY Write Hamlet? Knowledge Representation Learning With Confidence,10.1609/aaai.v32i1.11924,2018-04-26,2018,TOAfirst,2018,2020.0,2020.0,2.0,359.0,451.0,0.9865,0.0134999999999999
+W2963149704,Embedding Uncertain Knowledge Graphs,10.1609/aaai.v33i01.33013363,2019-07-17,2019,TOAfirst,2019,2020.0,2020.0,1.0,359.0,451.0,0.9998,0.0001999999999999
+W2984693682,Embedding Learning with Triple Trustiness on Noisy Knowledge Graph,10.3390/e21111083,2019-11-06,2019,TOAfirst,2019,2020.0,2020.0,1.0,359.0,451.0,0.9999,9.9999999999989e-05
+W3007853093,Uncertain Ontology-Aware Knowledge Graph Embeddings,10.1007/978-981-15-3412-6_13,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,359.0,451.0,1.0,0.0
+W3129778459,Uncertain Ontology Embeddings,10.1109/pic50277.2020.9350794,2020-12-18,2020,Tfirst,2020,2020.0,2020.0,0.0,359.0,451.0,0.9997,0.0002999999999999
+W3133580210,Fast Confidence Prediction of Uncertainty based on Knowledge Graph Embedding,10.1145/3446132.3446186,2020-12-24,2020,Tfirst,2020,2020.0,2020.0,0.0,359.0,451.0,0.9996,0.0003999999999999

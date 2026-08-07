@@ -1,7 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2033103205,Cumulative negative transfer during successive training: analysis of a second sequential learning problem,10.1109/ijcnn.1989.118508,1989-01-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,563.0,351.0
-W1604972047,Counting With Artificial Neural Networks: An Experiment,10.1016/b978-0-444-89488-5.50103-2,1992-01-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,563.0,
-W1994030281,Negative transfer problem in neural networks,10.1117/12.140103,1992-07-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,563.0,351.0
-W2115599650,Semi-distributed Representations and Catastrophic Forgetting in Connectionist Networks,10.1080/09540099208946624,1992-01-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,563.0,351.0
-W2005705675,ON THE RELATION BETWEEN CATASTROPHIC INTERFERENCE AND GENERALIZATION IN CONNECTIONIST NETWORKS,10.1142/s0218339094000192,1994-09-01,1994,TOAfirst,1994,1995.0,1995.0,1.0,563.0,351.0
-W2116522068,"Catastrophic Forgetting, Rehearsal and Pseudorehearsal",10.1080/09540099550039318,1995-06-01,1995,Tfirst,1995,1995.0,1995.0,0.0,563.0,351.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2115599650,Semi-distributed Representations and Catastrophic Forgetting in Connectionist Networks,10.1080/09540099208946624,1992-01-01,1992,TOAfirst,1992,2002.0,2002.0,10.0,531.0,539.0,0.9936,0.0063999999999999
+W2005705675,ON THE RELATION BETWEEN CATASTROPHIC INTERFERENCE AND GENERALIZATION IN CONNECTIONIST NETWORKS,10.1142/s0218339094000192,1994-09-01,1994,TOAfirst,1994,2002.0,2002.0,8.0,531.0,539.0,0.9536,0.0464
+W2116522068,"Catastrophic Forgetting, Rehearsal and Pseudorehearsal",10.1080/09540099550039318,1995-06-01,1995,TOAfirst,1995,2002.0,2002.0,7.0,531.0,539.0,0.9805,0.0194999999999999
+W435593358,Inward relearning: A step towards long-term memory,10.1007/3-540-61510-5_149,1996-01-01,1996,TOAfirst,1996,2002.0,2002.0,6.0,531.0,,0.9919,0.0080999999999999
+W113579815,Local Learning Algorithms for Sequential Tasks in Neural Networks,10.20965/jaciii.1998.p0221,1998-12-20,1998,TOAfirst,1998,2002.0,2002.0,4.0,531.0,539.0,0.9995,0.0004999999999999
+W2052089281,Catastrophic forgetting in simple networks: an analysis of the pseudorehearsal solution,10.1088/0954-898x_10_3_302,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,531.0,539.0,0.9909,0.0090999999999999
+W2060277733,Catastrophic forgetting in connectionist networks,10.1016/s1364-6613(99)01294-2,1999-04-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,531.0,539.0,0.9955,0.0044999999999999
+W4252768795,Catastrophic forgetting in simple networks: an analysis of the pseudorehearsal solution,10.1088/0954-898x/10/3/302,1999-08-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,531.0,539.0,0.996,0.004
+W1828300757,Interference and discrimination in trained networks by the backpropagation algorithm,10.1109/annes.1993.323082,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,531.0,539.0,0.9216,0.0784
+W2110048843,Using Noise to Compute Error Surfaces in Connectionist Networks: A Novel Means of Reducing Catastrophic Forgetting,10.1162/08997660260028700,2002-07-01,2002,Tfirst,2002,2002.0,2002.0,0.0,531.0,539.0,0.9987,0.0012999999999999
+W2150595230,Catastrophic forgetting in neural networks: the role of rehearsal mechanisms,10.1109/annes.1993.323080,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,531.0,539.0,0.9916,0.0083999999999999
+W2162377113,Maintaining stability during new learning in neural networks,10.1109/icsmc.1997.633048,2002-11-23,2002,Tfirst,2002,2002.0,2002.0,0.0,531.0,539.0,0.9992,0.0008

@@ -1,15 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2084805042,A cognitive system for astronomical image interpretation,10.1016/0167-8655(90)90087-i,1990-07-01,1990,TOAfirst,1990,1994.0,1994.0,4.0,196.0,196.0
-W1976814674,An algorithm for the relative scaling of spectra,10.1086/133039,1992-08-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,196.0,196.0
-W1984269783,"Reexamining the beat Cepheid TU CAS - No second overtone, no mode switching",10.1086/116270,1992-08-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,196.0,196.0
-W2029912483,Morphological Classification of galaxies by Artificial Neural Networks,10.1093/mnras/259.1.8p,1992-11-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,196.0,196.0
-W1976212787,Multidimensional statistical analysis using artificial neural networks - Astronomical applications,10.1086/116758,1993-10-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,196.0,196.0
-W4243930623,Detectability of Bulge stars,10.1017/s0074180900123344,1993-01-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,196.0,196.0
-W2012069157,Signal detection amid noise with known statistics,10.1086/174154,1994-05-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W2050018623,Statistical methods in astronomy based on artificial neural network techniques,10.1016/0083-6656(94)90035-3,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W2068229931,The use of a hybrid neural system for the classification of stars,10.1016/0083-6656(94)90041-8,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W2079890144,Approaches to automated morphological classification of galaxies,10.1016/0083-6656(94)90036-1,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W2095156088,How tracer objects can improve competitive learning algorithms in astronomy,10.1016/0083-6656(94)90043-4,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W2414355245,Astronomical classification of the Hipparcos input catalogue,10.1007/978-3-642-51175-2_77,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W3105040729,Artificial neural networks as non-linear extensions of statistical methods in astronomy,10.1016/0083-6656(94)90034-5,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
-W3138137152,Faint Object Classification Using Artificial Neural Networks,10.1017/s0074180900047409,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,196.0,196.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2084805042,A cognitive system for astronomical image interpretation,10.1016/0167-8655(90)90087-i,1990-07-01,1990,TOAfirst,1990,1994.0,1994.0,4.0,170.0,170.0,0.9212,0.0787999999999999
+W2029912483,Morphological Classification of galaxies by Artificial Neural Networks,10.1093/mnras/259.1.8p,1992-11-01,1992,TOAfirst,1992,1994.0,1994.0,2.0,170.0,170.0,0.972,0.028
+W1976212787,Multidimensional statistical analysis using artificial neural networks - Astronomical applications,10.1086/116758,1993-10-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,170.0,170.0,0.9302,0.0697999999999999
+W4243930623,Detectability of Bulge stars,10.1017/s0074180900123344,1993-01-01,1993,TOAfirst,1993,1994.0,1994.0,1.0,170.0,170.0,0.9568,0.0432
+W2050018623,Statistical methods in astronomy based on artificial neural network techniques,10.1016/0083-6656(94)90035-3,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.9974,0.0026
+W2068229931,The use of a hybrid neural system for the classification of stars,10.1016/0083-6656(94)90041-8,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.9835,0.0164999999999999
+W2079890144,Approaches to automated morphological classification of galaxies,10.1016/0083-6656(94)90036-1,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.9713,0.0286999999999999
+W2095156088,How tracer objects can improve competitive learning algorithms in astronomy,10.1016/0083-6656(94)90043-4,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.986,0.014
+W2414355245,Astronomical classification of the Hipparcos input catalogue,10.1007/978-3-642-51175-2_77,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.9703,0.0296999999999999
+W3105040729,Artificial neural networks as non-linear extensions of statistical methods in astronomy,10.1016/0083-6656(94)90034-5,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.9962,0.0038
+W3138137152,Faint Object Classification Using Artificial Neural Networks,10.1017/s0074180900047409,1994-01-01,1994,Tfirst,1994,1994.0,1994.0,0.0,170.0,170.0,0.9309,0.0691

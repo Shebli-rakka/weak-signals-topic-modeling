@@ -3,13 +3,13 @@
   "candidate_id": "T10211_drug_discovery__W2332576267",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 20
+      "Tlate": 15
     },
-    "articles_at_topic_creation": 7,
-    "articles_in_same_final_topic": 24,
-    "articles_integrated_after_creation": 20,
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 21,
+    "articles_integrated_after_creation": 15,
     "creation_taxonomy_counts": {
-      "TOAfirst": 4,
+      "TOAfirst": 10,
       "Tfirst": 3
     }
   },
@@ -22,23 +22,23 @@
   "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 532,
-    "hdbscan_min_cluster_size": 5,
-    "hdbscan_min_samples": 5,
+    "config_id": 533,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d20_align0p5_mcs5",
+    "setting_id": "d20_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs5/document_trajectories.parquet",
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 1981,
-    "TI": 1987.0,
-    "TT": 1987.0,
-    "final_global_topic_id": 2948.0,
-    "global_topic_id_at_TI": 137.0,
-    "integration_delay_years": 6.0,
+    "TI": 1989.0,
+    "TT": 1989.0,
+    "final_global_topic_id": 926.0,
+    "global_topic_id_at_TI": 82.0,
+    "integration_delay_years": 8.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Protection against Hyperthermic Cell Killing of Mouse Mammary Adenocarcinoma Cells in Vitro by N,N-Dimethylformamide",

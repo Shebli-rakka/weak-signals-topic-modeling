@@ -1,10 +1,26 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2130729954,Using Wikipedia to alleviate data sparsity issues in Recommender Systems,10.1109/smap.2010.5706870,2010-12-01,2010,TOAfirst,2010,2019.0,2019.0,9.0,302.0,
-W2510906045,Personalized Recommendations using Knowledge Graphs,10.1145/2959100.2959131,2016-09-07,2016,TOAfirst,2016,2019.0,2019.0,3.0,302.0,
-W2884153028,Collaborative Filtering Recommendation Algorithm Based on Knowledge Graph,10.1155/2018/9617410,2018-07-31,2018,TOAfirst,2018,2019.0,2019.0,1.0,302.0,302.0
-W2883722483,KB4Rec: A Data Set for Linking Knowledge Bases with Recommender Systems,10.1162/dint_a_00008,2019-05-01,2019,Tfirst,2019,2019.0,2019.0,0.0,302.0,454.0
-W2949687195,AKUPM,10.1145/3292500.3330705,2019-07-25,2019,Tfirst,2019,2019.0,2019.0,0.0,302.0,454.0
-W2952221186,Top-N Collaborative Filtering Recommendation Algorithm Based on Knowledge Graph Embedding,10.1007/978-3-030-21451-7_11,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,302.0,
-W2970594938,A Knowledge Graph Based Framework for Web API Recommendation,10.1109/services.2019.00039,2019-07-01,2019,Tfirst,2019,2019.0,2019.0,0.0,302.0,454.0
-W2997202305,A Survey of Recommendation Algorithms Based on Knowledge Graph Embedding,10.1109/csei47661.2019.8938875,2019-08-01,2019,Tfirst,2019,2019.0,2019.0,0.0,302.0,454.0
-W3013955148,Constructing Movie Domain Knowledge Graph Based on LOD,10.1109/ubi-media.2019.00019,2019-08-01,2019,Tfirst,2019,2019.0,2019.0,0.0,302.0,302.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1558049259,Feature Interaction Detection in Active Networks,10.1007/3-540-36199-5_19,2002-01-01,2002,TOAfirst,2002,2019.0,2019.0,17.0,114.0,114.0,0.93,0.0699999999999999
+W2510906045,Personalized Recommendations using Knowledge Graphs,10.1145/2959100.2959131,2016-09-07,2016,TOAfirst,2016,2019.0,2019.0,3.0,114.0,114.0,0.9993,0.0007
+W2806222045,Transfer Learning for Item Recommendations and Knowledge Graph Completion in Item Related Domains via a Co-Factorization Model,10.1007/978-3-319-93417-4_32,2018-01-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,114.0,114.0,0.9997,0.0002999999999999
+W2893775232,Recurrent knowledge graph embedding for effective recommendation,10.1145/3240323.3240361,2018-09-27,2018,TOAfirst,2018,2019.0,2019.0,1.0,114.0,114.0,0.9997,0.0002999999999999
+W2907257340,Decision-Behavior Based Online Shopping,10.1109/icarcv.2018.8581336,2018-11-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,114.0,114.0,0.9935,0.0064999999999999
+W2944669286,Leveraging Knowledge Graphs of Movies and Their Content for Web-Scale Analysis,10.1109/sitis.2018.00098,2018-11-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,114.0,,0.9987,0.0012999999999999
+W2912351665,Multi-Task Feature Learning for Knowledge Graph Enhanced Recommendation,10.1145/3308558.3313411,2019-05-13,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9992,0.0008
+W2923964967,Exploring High-Order User Preference on the Knowledge Graph for Recommender Systems,10.1145/3312738,2019-03-16,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9991,0.0009
+W2938689394,An Information Feature Extraction and Rapid Updating Scheme for Knowledge Centric Networking,10.1109/iccnc.2019.8685571,2019-02-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9732,0.0268
+W2946077143,DUSKG: A fine-grained knowledge graph for effective personalized service recommendation,10.1016/j.future.2019.05.045,2019-11-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9928,0.0071999999999999
+W2946327583,Exact-K Recommendation via Maximal Clique Optimization,10.1145/3292500.3330832,2019-07-25,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9918,0.0081999999999999
+W2963194783,Explainable Sequential Recommendation using Knowledge Graphs,10.1145/3338188.3338208,2019-06-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9981,0.0019
+W2963911286,Knowledge-aware Graph Neural Networks with Label Smoothness Regularization for Recommender Systems,10.1145/3292500.3330836,2019-07-25,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9998,0.0001999999999999
+W2964131719,An Interpretable Recommendations Approach Based on User Preferences and Knowledge Graph,10.1007/978-3-030-26354-6_33,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9985,0.0014999999999999
+W2966349618,Explainable Reasoning over Knowledge Graphs for Recommendation,10.1609/aaai.v33i01.33015329,2019-07-17,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9971,0.0029
+W2969357646,Jointing Knowledge Graph and Neural Network for Top-N Recommendation,10.1007/978-3-030-29908-8_15,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9989,0.0010999999999999
+W2969620631,A Better Understanding of the Interaction Between Users and Items by Knowledge Graph Learning for Temporal Recommendation,10.1007/978-3-030-29908-8_11,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9995,0.0004999999999999
+W2969717833,A Neural User Preference Modeling Framework for Recommendation Based on Knowledge Graph,10.1007/978-3-030-29908-8_14,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,,0.9984,0.0016
+W2969729633,PRTIRG: A Knowledge Graph for People-Readable Threat Intelligence Recommendation,10.1007/978-3-030-29551-6_5,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9998,0.0001999999999999
+W2982019227,Explainable Interaction-driven User Modeling over Knowledge Graph for Sequential Recommendation,10.1145/3343031.3350893,2019-10-15,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9978,0.0021999999999999
+W2987721400,RecKGC: Integrating Recommendation with Knowledge Graph Completion,10.1007/978-3-030-35231-8_18,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9997,0.0002999999999999
+W2994717084,An end-to-end neighborhood-based interaction model for knowledge-enhanced recommendation,10.1145/3326937.3341257,2019-08-05,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9986,0.0013999999999999
+W3005691956,SARC: Split-and-Recombine Networks for Knowledge-Based Recommendation,10.1109/ictai.2019.00096,2019-11-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9997,0.0002999999999999
+W3015889244,Joint Knowledge Graph and User Preference for Explainable Recommendation,10.1109/iccc47050.2019.9064099,2019-12-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9943,0.0057
+W3017100184,Knowledge-Aware Graph Collaborative Filtering for Recommender Systems,10.1109/msn48538.2019.00016,2019-12-01,2019,Tfirst,2019,2019.0,2019.0,0.0,114.0,114.0,0.9986,0.0013999999999999

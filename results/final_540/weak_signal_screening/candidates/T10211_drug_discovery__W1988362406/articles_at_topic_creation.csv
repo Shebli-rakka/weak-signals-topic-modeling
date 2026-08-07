@@ -1,11 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2050863516,The nonelectrolyte permeability of planar lipid bilayer membranes.,10.1085/jgp.75.4.427,1980-04-01,1980,TOAfirst,1980,1998.0,1998.0,18.0,225.0,225.0
-W2019228673,Conformational an anai vsis of phorbol esters at a simulated membrane/water interface,10.1016/0301-4622(83)80016-7,1983-06-01,1983,TOAfirst,1983,1998.0,1998.0,15.0,225.0,
-W1988362406,Uses of molecular volume in biochemical pharmacology,10.1016/0006-2952(85)90519-2,1985-07-01,1985,TOAfirst,1985,1998.0,1998.0,13.0,225.0,263.0
-W1581200378,Estimating human oral fraction dose absorbed: a correlation using rat intestinal membrane permeability for passive and carrier-mediated compounds.,10.1023/a:1015927004752,1988-01-01,1988,TOAfirst,1988,1998.0,1998.0,10.0,225.0,
-W1997139022,A Monte Carlo model of fd and Pf1 coat proteins in lipid membranes,10.1016/s0006-3495(95)80007-x,1995-10-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,225.0,
-W1978908068,The QSAR and Modelling Society,10.1016/0031-6865(96)00008-8,1996-07-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,225.0,
-W2151681059,Estimation of Caco‐2 Cell Permeability using Calculated Molecular Descriptors,10.1002/qsar.19960150604,1996-01-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,225.0,225.0
-W2060917067,Correlation of Human Jejunal Permeability (in Vivo) of Drugs with Experimentally and Theoretically Derived Parameters. A Multivariate Data Analysis Approach,10.1021/jm9810102,1998-11-07,1998,Tfirst,1998,1998.0,1998.0,0.0,225.0,225.0
-W2101325513,Theoretical Calculation and Prediction of Brain–Blood Partitioning of Organic Solutes Using MolSurf Parametrization and PLS Statistics,10.1021/js970439y,1998-08-01,1998,Tfirst,1998,1998.0,1998.0,0.0,225.0,
-W2953244927,ChemInform Abstract: Prediction of Human Intestinal Absorption of Drug Compounds from Molecular Structure.,10.1002/chin.199845282,1998-11-10,1998,Tfirst,1998,1998.0,1998.0,0.0,225.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1988362406,Uses of molecular volume in biochemical pharmacology,10.1016/0006-2952(85)90519-2,1985-07-01,1985,TOAfirst,1985,2000.0,2000.0,15.0,240.0,,0.9812,0.0188
+W2949823141,ChemInform Abstract: Prediction of the Brain—Blood Distribution of a Large Set of Drugs from Structurally Derived Descriptors Using Partial Least‐Squares (PLS) Modeling.,10.1002/chin.199928280,1999-07-13,1999,TOAfirst,1999,2000.0,2000.0,1.0,240.0,,0.9994,0.0006
+W1992229282,VolSurf: a new tool for the pharmacokinetic optimization of lead compounds,10.1016/s0928-0987(00)00162-7,2000-10-01,2000,Tfirst,2000,2000.0,2000.0,0.0,240.0,766.0,0.9999,9.9999999999989e-05
+W2065457701,Predicting Blood−Brain Barrier Permeation from Three-Dimensional Molecular Structure,10.1021/jm990968+,2000-05-16,2000,Tfirst,2000,2000.0,2000.0,0.0,240.0,766.0,0.9999,9.9999999999989e-05
+W2082201854,High-Throughput Prediction of Blood−Brain Partitioning: A Thermodynamic Approach,10.1021/ci000043z,2000-11-05,2000,Tfirst,2000,2000.0,2000.0,0.0,240.0,,0.998,0.002
+W2110784408,"AIT-082, a cognitive enhancer, is transported into brain by a nonsaturable influx mechanism and out of brain by a saturable efflux mechanism.",10.1016/s0022-3565(24)39302-4,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,240.0,1312.0,0.9865,0.0134999999999999

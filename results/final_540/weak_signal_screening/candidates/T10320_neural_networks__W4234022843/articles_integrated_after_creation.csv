@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W4230014508,Interval Methods in Knowledge Representation,10.1142/s021848851997002x,2019-02-01,2019,Tlate,2019,2018.0,2019.0,0.0,1348.0,1348.0
-W4247473084,Interval Methods in Knowledge Representation,10.1142/s0218488519970067,2019-10-01,2019,Tlate,2019,2018.0,2019.0,0.0,1348.0,1348.0
-W4247921906,Interval Methods in Knowledge Representation,10.1142/s0218488519970031,2019-04-01,2019,Tlate,2019,2018.0,2019.0,0.0,1348.0,1348.0
-W4250645732,Interval Methods in Knowledge Representation,10.1142/s0218488519970043,2019-05-29,2019,Tlate,2019,2018.0,2019.0,0.0,1348.0,1348.0
-W4253971451,Interval Methods in Knowledge Representation,10.1142/s0218488519970055,2019-07-23,2019,Tlate,2019,2018.0,2019.0,0.0,1348.0,1348.0
-W4313332192,Interval Methods in Knowledge Representation,10.1142/s0218488522970066,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,1348.0,1348.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4230014508,Interval Methods in Knowledge Representation,10.1142/s021848851997002x,2019-02-01,2019,Tlate,2019,2018.0,2019.0,0.0,1283.0,1283.0,0.9851,0.0149
+W4247473084,Interval Methods in Knowledge Representation,10.1142/s0218488519970067,2019-10-01,2019,Tlate,2019,2018.0,2019.0,0.0,1283.0,1283.0,0.9851,0.0149
+W4247921906,Interval Methods in Knowledge Representation,10.1142/s0218488519970031,2019-04-01,2019,Tlate,2019,2018.0,2019.0,0.0,1283.0,1283.0,0.9851,0.0149
+W4250645732,Interval Methods in Knowledge Representation,10.1142/s0218488519970043,2019-05-29,2019,Tlate,2019,2018.0,2019.0,0.0,1283.0,1283.0,0.9851,0.0149
+W4253971451,Interval Methods in Knowledge Representation,10.1142/s0218488519970055,2019-07-23,2019,Tlate,2019,2018.0,2019.0,0.0,1283.0,1283.0,0.9851,0.0149
+W4313332192,Interval Methods in Knowledge Representation,10.1142/s0218488522970066,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,1283.0,1283.0,0.982,0.018

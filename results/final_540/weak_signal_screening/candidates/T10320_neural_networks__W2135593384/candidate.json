@@ -3,14 +3,14 @@
   "candidate_id": "T10320_neural_networks__W2135593384",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 16,
-      "Tlate": 212
+      "TODlate": 4,
+      "Tlate": 188
     },
-    "articles_at_topic_creation": 13,
-    "articles_in_same_final_topic": 233,
-    "articles_integrated_after_creation": 228,
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 198,
+    "articles_integrated_after_creation": 192,
     "creation_taxonomy_counts": {
-      "TOAfirst": 10,
+      "TOAfirst": 9,
       "Tfirst": 3
     }
   },
@@ -19,27 +19,27 @@
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
   "max_toafirst_votes": 9,
-  "max_toalate_votes": 2,
-  "n_supporting_settings": 8,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 5,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 169,
+    "config_id": 177,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs10",
+    "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1982,
-    "TI": 1983.0,
-    "TT": 1983.0,
-    "final_global_topic_id": 141.0,
-    "global_topic_id_at_TI": 25.0,
-    "integration_delay_years": 1.0,
+    "TI": 1984.0,
+    "TT": 1984.0,
+    "final_global_topic_id": 126.0,
+    "global_topic_id_at_TI": 24.0,
+    "integration_delay_years": 2.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Measurement correlation for multiple sensor tracking in a dense target environment",

@@ -1,16 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2050015174,Development of Herbal Medicinals,10.1080/j157v01n02_06,2001-01-01,2001,TOAfirst,2001,2011.0,2011.0,10.0,633.0,1060.0
-W4244973145,Book review,10.1016/s1090-0233(03)00075-3,2004-01-01,2004,TOAfirst,2004,2011.0,2011.0,7.0,633.0,1060.0
-W2080082430,The Challenges of Chemical Stability Testing of Herbal Extracts in Finished Products Using State-of-the-Art Analytical Methodologies,10.2174/1573412054022734,2005-06-01,2005,TOAfirst,2005,2011.0,2011.0,6.0,633.0,1060.0
-W3081608957,An approach to standardize Arjunarishta: a well known ayurvedic formulation using UV and Colorimetric method,10.55522/jmpas.v1i1.0001,2005-04-08,2005,TOAfirst,2005,2011.0,2011.0,6.0,633.0,1060.0
-W1582016528,Ethnopharmacology and Drug Development,10.1002/9780470514634.ch4,2007-09-28,2007,TOAfirst,2007,2011.0,2011.0,4.0,633.0,
-W2003871645,Fuzzy Rule Based Systems in Classification of Terminalia Chebula Fruits of Complementary and Alternative Medicine,10.2202/1553-3840.1033,2007-04-15,2007,TOAfirst,2007,2011.0,2011.0,4.0,633.0,
-W2013991287,Ayurvedic drug discovery,10.1517/17460441.2.12.1631,2007-11-26,2007,TOAfirst,2007,2011.0,2011.0,4.0,633.0,1412.0
-W1759594114,Malaysia,10.1016/b978-0-12-373593-5.00096-3,2009-01-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,633.0,1060.0
-W2161506582,Quality and safety of Chinese herbal medicines guided by a systems biology perspective,10.1016/j.jep.2009.07.040,2009-10-01,2009,TOAfirst,2009,2011.0,2011.0,2.0,633.0,1060.0
-W2051699865,Data harmonization: Comparative study of four poison centres using INTOX data management system software,10.1016/j.toxlet.2010.03.196,2010-07-01,2010,TOAfirst,2010,2011.0,2011.0,1.0,633.0,
-W1531750680,Drug Discovery and Ayurveda: Win-Win Relationship Between Contemporary and Ancient Sciences,10.5772/29319,2011-12-16,2011,Tfirst,2011,2011.0,2011.0,0.0,633.0,
-W2005561349,Symposium on safety and risk-assessment approaches for materials of herbal origin: Managing editor′s remarks,10.4103/0971-6580.85880,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,633.0,1060.0
-W2080277126,"Accuracy, precision, and reliability of chemical measurements in natural products research",10.1016/j.fitote.2010.09.011,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,633.0,
-W2320455338,Research on relationship between tissue quantitative distribution of 3H-achyranthes bidentata ecdysterone and channel-tropism of herbal drugs in mice,10.4268/cjcmm20112124,2011-11-01,2011,Tfirst,2011,2011.0,2011.0,0.0,633.0,
-W2330953665,NMR-Based Metabolomics for Authentication and Differentiation of Medicinal Plants,10.1055/s-0031-1273592,2011-03-01,2011,Tfirst,2011,2011.0,2011.0,0.0,633.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2050015174,Development of Herbal Medicinals,10.1080/j157v01n02_06,2001-01-01,2001,TOAfirst,2001,2013.0,2013.0,12.0,735.0,,0.9862,0.0138
+W4244973145,Book review,10.1016/s1090-0233(03)00075-3,2004-01-01,2004,TOAfirst,2004,2013.0,2013.0,9.0,735.0,735.0,0.9494,0.0505999999999999
+W2080082430,The Challenges of Chemical Stability Testing of Herbal Extracts in Finished Products Using State-of-the-Art Analytical Methodologies,10.2174/1573412054022734,2005-06-01,2005,TOAfirst,2005,2013.0,2013.0,8.0,735.0,,0.921,0.0789999999999999
+W2003871645,Fuzzy Rule Based Systems in Classification of Terminalia Chebula Fruits of Complementary and Alternative Medicine,10.2202/1553-3840.1033,2007-04-15,2007,TOAfirst,2007,2013.0,2013.0,6.0,735.0,,0.9482,0.0517999999999999
+W2080277126,"Accuracy, precision, and reliability of chemical measurements in natural products research",10.1016/j.fitote.2010.09.011,2011-01-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,735.0,,0.9844,0.0155999999999999
+W2320455338,Research on relationship between tissue quantitative distribution of 3H-achyranthes bidentata ecdysterone and channel-tropism of herbal drugs in mice,10.4268/cjcmm20112124,2011-11-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,735.0,,0.9059,0.0940999999999999
+W2330953665,NMR-Based Metabolomics for Authentication and Differentiation of Medicinal Plants,10.1055/s-0031-1273592,2011-03-01,2011,TOAfirst,2011,2013.0,2013.0,2.0,735.0,735.0,0.9158,0.0842
+W2146316602,Standardization of traditionally designed neutraceutical,10.3329/icpj.v1i9.11621,2012-08-04,2012,TOAfirst,2012,2013.0,2013.0,1.0,735.0,1280.0,0.9199,0.0800999999999999
+W2169250034,Application of design of experiments and design space methodology for the HPLC-UV separation optimization of aporphine alkaloids from leaves of Spirospermum penduliflorum Thouars,10.1016/j.jpba.2011.12.028,2012-03-01,2012,TOAfirst,2012,2013.0,2013.0,1.0,735.0,735.0,0.9911,0.0089
+W2376891639,Hypothesis and establishment of 2-dimensional molecular marking method inidentification of Chinese material medica,10.4268/cjcmm20120809,2012-04-15,2012,TOAfirst,2012,2013.0,2013.0,1.0,735.0,735.0,0.9634,0.0365999999999999
+W1532712939,Quality comparision of Flos Lonicerae Japonicae by several dissimilarity methods.,10.3978/j.issn.2305-5839.2013.01.02,2013-04-01,2013,Tfirst,2013,2013.0,2013.0,0.0,735.0,735.0,0.9508,0.0492
+W1534587460,A Modern Approach to the Authentication and Quality Assessment of Thyme Using UV Spectroscopy and Chemometric Analysis,10.1002/pca.2426,2013-03-10,2013,Tfirst,2013,2013.0,2013.0,0.0,735.0,,0.9936,0.0063999999999999

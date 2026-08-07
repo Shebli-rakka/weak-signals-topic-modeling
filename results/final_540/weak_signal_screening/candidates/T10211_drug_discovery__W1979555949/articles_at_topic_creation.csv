@@ -1,13 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2089272591,Factorial Designs in Pharmaceutical Stability Studies,10.1002/jps.2600720410,1983-04-01,1983,TOAfirst,1983,1995.0,1995.0,12.0,158.0,
-W2315428726,Mathematical optimization of formulation of indomethacin/polyvinylpolypyrrolidone/methyl cellulose solid dispersions by the sequential unconstrained minimization technique.,10.1248/cpb.33.292,1985-01-01,1985,TOAfirst,1985,1995.0,1995.0,10.0,158.0,
-W2040131513,What can lattices do for experimental designs?,10.1016/0165-4896(86)90028-4,1986-06-01,1986,TOAfirst,1986,1995.0,1995.0,9.0,158.0,
-W1979555949,Optimization and validation of manufacturing processes,10.3109/03639048909043663,1989-01-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,158.0,58.0
-W1980223527,Graphical and computer‐aided approaches to plan experiments,10.1002/qre.4680050205,1989-04-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,158.0,
-W3156010920,The M-Space Theory of Tolerances,10.1115/detc1990-0027,1990-09-16,1990,TOAfirst,1990,1995.0,1995.0,5.0,158.0,1423.0
-W621059944,Interaction Graphs: Graphical Aids for Planning Experiments,10.1080/00224065.1990.11979200,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,158.0,
-W2112200597,Optimization of Tablet Formulations Containing,10.3109/03639049109057301,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,158.0,
-W2145447578,Pharmaceutical formulation optimization using sas™,10.3109/03639049109043836,1991-01-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,158.0,
-W2056425357,ChemInform Abstract: Quality Assurance in Process Development,10.1002/chin.199237343,1992-09-15,1992,TOAfirst,1992,1995.0,1995.0,3.0,158.0,58.0
-W1997082714,A sensitivity based approach for flexibility analysis and design of linear process systems,10.1016/0098-1354(94)00118-9,1995-12-01,1995,Tfirst,1995,1995.0,1995.0,0.0,158.0,1423.0
-W4252613134,A sensitivity based approach for flexibility analysis and design of linear process systems,10.1016/0098-1354(94)00118-8,1995-12-01,1995,Tfirst,1995,1995.0,1995.0,0.0,158.0,1423.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2315428726,Mathematical optimization of formulation of indomethacin/polyvinylpolypyrrolidone/methyl cellulose solid dispersions by the sequential unconstrained minimization technique.,10.1248/cpb.33.292,1985-01-01,1985,TOAfirst,1985,1990.0,1990.0,5.0,190.0,,0.9897,0.0102999999999999
+W2040131513,What can lattices do for experimental designs?,10.1016/0165-4896(86)90028-4,1986-06-01,1986,TOAfirst,1986,1990.0,1990.0,4.0,190.0,,0.9868,0.0131999999999999
+W1979555949,Optimization and validation of manufacturing processes,10.3109/03639048909043663,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,190.0,688.0,0.9457,0.0543
+W1980223527,Graphical and computer‐aided approaches to plan experiments,10.1002/qre.4680050205,1989-04-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,190.0,,0.9432,0.0567999999999999
+W3156010920,The M-Space Theory of Tolerances,10.1115/detc1990-0027,1990-09-16,1990,Tfirst,1990,1990.0,1990.0,0.0,190.0,1479.0,0.9914,0.0086
+W621059944,Interaction Graphs: Graphical Aids for Planning Experiments,10.1080/00224065.1990.11979200,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,190.0,,0.9094,0.0906

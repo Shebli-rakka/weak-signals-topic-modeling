@@ -1,10 +1,6 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2051113375,High-speed manipulation of information representations. i. normalization and mobile canonicalization,10.1016/s0097-8485(97)00062-4,1998-06-01,1998,TOAfirst,1998,2004.0,2004.0,6.0,365.0,
-W2157216467,High-Speed Management of the National Compound Registry,10.1021/ci9700844,1998-06-30,1998,TOAfirst,1998,2004.0,2004.0,6.0,365.0,365.0
-W2114861248,SMILES Extensions for Pattern Matching and Molecular Transformations: Applications in Chemoinformatics,10.1021/ci990422w,1999-08-28,1999,TOAfirst,1999,2004.0,2004.0,5.0,365.0,365.0
-W1978639115,"Modular Chemical Descriptor Language (MCDL): Composition, Connectivity, and Supplementary Modules",10.1021/ci000108y,2001-10-30,2001,TOAfirst,2001,2004.0,2004.0,3.0,365.0,365.0
-W1986623141,XyMJava System for World Wide Web Communication of Organic Chemical Structures,10.2751/jcac.3.37,2002-01-01,2002,TOAfirst,2002,2004.0,2004.0,2.0,365.0,365.0
-W2169669006,Chemical structure representation for information exchange,10.1108/14684520210432431,2002-06-01,2002,TOAfirst,2002,2004.0,2004.0,2.0,365.0,365.0
-W2010907522,MOLGEN-CID A Canonizer for Molecules and Graphs Accessible through the Internet,10.1021/ci030404l,2004-01-09,2004,Tfirst,2004,2004.0,2004.0,0.0,365.0,365.0
-W2041934509,AN EMPIRICAL STUDY OF THE UNIVERSAL CHEMICAL KEY ALGORITHM FOR ASSIGNING UNIQUE KEYS TO CHEMICAL COMPOUNDS,10.1142/s021972000400051x,2004-03-01,2004,Tfirst,2004,2004.0,2004.0,0.0,365.0,365.0
-W649634063,Handbook of chemoinformatics: from data to knowledge in 4 volumes,10.5860/choice.41-5918,2004-06-01,2004,Tfirst,2004,2004.0,2004.0,0.0,365.0,365.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1561961292,SmilogP: A Program for a Fast Evaluation of Theoretical Log P from the Smiles Code of a Molecule,10.1002/qsar.19940130107,1994-01-01,1994,TOAfirst,1994,2008.0,2008.0,14.0,934.0,2515.0,0.9991,0.0009
+W2114861248,SMILES Extensions for Pattern Matching and Molecular Transformations: Applications in Chemoinformatics,10.1021/ci990422w,1999-08-28,1999,TOAfirst,1999,2008.0,2008.0,9.0,934.0,2515.0,0.9796,0.0203999999999999
+W2010907522,MOLGEN-CID A Canonizer for Molecules and Graphs Accessible through the Internet,10.1021/ci030404l,2004-01-09,2004,TOAfirst,2004,2008.0,2008.0,4.0,934.0,2515.0,0.9988,0.0011999999999999
+W2008381136,"LINGO, an Efficient Holographic Text Based Method To Calculate Biophysical Properties and Intermolecular Similarities",10.1021/ci0496797,2005-02-15,2005,TOAfirst,2005,2008.0,2008.0,3.0,934.0,2515.0,1.0,0.0
+W2036638351,Parsers for SMILES and SMARTS,10.1186/1752-153x-2-s1-p40,2008-03-01,2008,Tfirst,2008,2008.0,2008.0,0.0,934.0,2515.0,0.9742,0.0258

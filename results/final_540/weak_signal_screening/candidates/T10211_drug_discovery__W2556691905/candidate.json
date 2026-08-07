@@ -1,0 +1,49 @@
+{
+  "TA": "2007",
+  "candidate_id": "T10211_drug_discovery__W2556691905",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "Tlate": 101
+    },
+    "articles_at_topic_creation": 14,
+    "articles_in_same_final_topic": 115,
+    "articles_integrated_after_creation": 101,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 10,
+      "Tfirst": 4
+    }
+  },
+  "date": "2007-11-16",
+  "doi": "10.1182/blood.v110.11.2729.2729",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 1,
+  "n_supporting_settings": 4,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 525,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d5_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
+  },
+  "reference_temporal_information": {
+    "TA": 2007,
+    "TI": 2011.0,
+    "TT": 2011.0,
+    "final_global_topic_id": 629.0,
+    "global_topic_id_at_TI": 629.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "ThaDD-V Treatment for Patients with Relapsed/Refractory Multiple Myeloma: A Feasibility/Activity Study.",
+  "topic_label": "Drug Discovery",
+  "topic_slug": "T10211_drug_discovery",
+  "work_id": "W2556691905",
+  "year": 2007
+}

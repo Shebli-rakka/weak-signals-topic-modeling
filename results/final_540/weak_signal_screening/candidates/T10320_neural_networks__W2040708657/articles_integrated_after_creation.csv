@@ -1,1 +1,127 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1484126626,On using backpropagation for prediction: an empirical study,10.1109/ijcnn.1991.170574,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,74.0,631.0,0.9953,0.0047
+W2134358271,Neural Nets: An Approach to the Forecasting of Time Series,10.1177/089443939100900104,1991-04-01,1991,Tlate,1991,1986.0,1991.0,0.0,74.0,631.0,0.9987,0.0012999999999999
+W2136650112,Forecasting multivariate time-series: Confidence intervals and comparison of performances of feed-forward neural network and statespace models,10.1109/ijcnn.1991.155562,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,74.0,631.0,0.9613,0.0386999999999999
+W2050099778,Feedforward Neural Nets as Models for Time Series Forecasting,10.1287/ijoc.5.4.374,1993-11-01,1993,Tlate,1993,1984.0,1993.0,0.0,61.0,631.0,0.9928,0.0071999999999999
+W2012390030,Using Neural Nets in Modelling Vector Time Series,10.1108/03684929410074986,1994-12-01,1994,Tlate,1994,1993.0,1994.0,0.0,438.0,631.0,0.9991,0.0009
+W2039976986,TIME SERIES AND TURNING POINT FORECASTS: A COMPARISON OF ASSOCIATIVE MEMORIES AND BAYESIAN ECONOMETRIC TECHNIQUES APPLIED TO LESAGE'S DATA*,10.1111/j.1467-9787.1994.tb00852.x,1994-02-01,1994,Tlate,1994,1993.0,1994.0,0.0,438.0,631.0,0.982,0.018
+W2068501324,Time series forecasting using neural networks,10.1145/190271.190290,1994-08-01,1994,Tlate,1994,1993.0,1994.0,0.0,438.0,631.0,0.9992,0.0008
+W3004332271,Time series forecasting using neural networks,10.1145/190468.190290,1994-08-01,1994,Tlate,1994,1993.0,1994.0,0.0,438.0,631.0,0.9993,0.0007
+W1769966578,On the Use of Quasi-Newton-Based Training of a Feedforward Neural Network for Time Series Forecasting,10.3233/ifs-1995-3404,1995-01-01,1995,Tfirst,1995,1995.0,1995.0,0.0,550.0,631.0,0.9984,0.0016
+W2088897322,Back propagation in time‐series forecasting,10.1002/for.3980140405,1995-07-01,1995,Tfirst,1995,1995.0,1995.0,0.0,550.0,631.0,0.9992,0.0008
+W1982348007,Neural Network Models for Time Series Forecasts,10.1287/mnsc.42.7.1082,1996-07-01,1996,Tlate,1996,1995.0,1996.0,0.0,550.0,631.0,0.99,0.01
+W2050652295,Non-traditional methods of forecasting,10.1016/0377-2217(96)00006-9,1996-08-01,1996,Tlate,1996,1995.0,1996.0,0.0,550.0,631.0,0.9263,0.0736999999999999
+W2163828179,Forecast combining with neural networks,10.1002/(sici)1099-131x(199601)15:13.0.co;2-2,1996-01-01,1996,Tlate,1996,1995.0,1996.0,0.0,550.0,631.0,0.9862,0.0138
+W2998372516,Neural Network Models for Time Series Forecasts,10.5555/2904830.2904840,1996-07-01,1996,Tlate,1996,1995.0,1996.0,0.0,550.0,631.0,0.917,0.0829999999999999
+W1547362350,A Simple Strategy to Prune Neural Networks with an Application to Economic Time Series,10.1016/s1474-6670(17)40497-6,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,764.0,631.0,0.9995,0.0004999999999999
+W2074402328,Judgmental adjustment in time series forecasting using neural networks,10.1016/s0167-9236(97)00050-x,1998-02-01,1998,Tfirst,1998,1998.0,1998.0,0.0,764.0,631.0,0.9925,0.0074999999999999
+W2145856394,Time Series Forecasting with Neural Networks: A Comparative Study Using the Air Line Data,10.1111/1467-9876.00109,1998-06-01,1998,Tfirst,1998,1998.0,1998.0,0.0,764.0,631.0,0.9869,0.0131
+W1983175601,"Neural, Novel &amp; Hybrid Algorithms for Time Series Prediction",10.2307/2669719,1999-03-01,1999,Tfirst,1999,1999.0,1999.0,0.0,899.0,631.0,0.9511,0.0489
+W2019448510,Neural network forecast combining with interaction effects,10.1016/s0016-0032(98)00018-0,1999-03-01,1999,Tfirst,1999,1999.0,1999.0,0.0,899.0,631.0,0.9376,0.0624
+W1981407057,Automatic neural network modeling for univariate time series,10.1016/s0169-2070(00)00072-8,2000-10-01,2000,Tlate,2000,1998.0,2000.0,0.0,763.0,631.0,0.9982,0.0018
+W1965384785,Stochastic Neural Networks With Applications to Nonlinear Time Series,10.1198/016214501753208636,2001-09-01,2001,Tlate,2001,1998.0,2001.0,0.0,763.0,631.0,0.9978,0.0021999999999999
+W1969681270,"Insights into neural-network forecasting of time series corresponding to ARMA(p,q) structures",10.1016/s0305-0483(01)00022-6,2001-06-01,2001,Tlate,2001,1998.0,2001.0,0.0,763.0,631.0,0.9995,0.0004999999999999
+W2003436252,An investigation of neural networks for linear time-series forecasting,10.1016/s0305-0548(00)00033-2,2001-10-01,2001,Tlate,2001,1998.0,2001.0,0.0,763.0,631.0,0.9966,0.0033999999999999
+W2108537597,A simulation study of artificial neural networks for nonlinear time-series forecasting,10.1016/s0305-0548(99)00123-9,2001-04-01,2001,Tlate,2001,1998.0,2001.0,0.0,763.0,631.0,0.9958,0.0041999999999999
+W1486048400,Forecasting Time Series Combining Machine Learning and Box-Jenkins Time Series,10.1007/3-540-36131-6_50,2002-01-01,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.9992,0.0008
+W1486318536,A neural network based time series forecasting system,10.1109/icnn.1995.487836,2002-11-19,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.999,0.001
+W1512371237,The correlation as cost function in neural networks,10.1109/icnn.1994.374741,2002-12-17,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.9952,0.0048
+W1876383895,Using neural nets to predict several sequential and subsequent future values from time series data,10.1109/aiaws.1991.236577,2002-12-10,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.9992,0.0008
+W2014592501,Data mining of time series using stacked generalizers,10.1016/s0925-2312(00)00364-7,2002-03-01,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.9974,0.0026
+W2031858034,FINDING UNDERLYING FACTORS IN TIMESERIES,10.1080/01969720290040614,2002-06-01,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.9978,0.0021999999999999
+W2111535809,Forecasting time series using logical combinations of neural-based networks,10.1109/icsmc.2000.886563,2002-11-08,2002,Tlate,2002,1998.0,2002.0,0.0,763.0,631.0,0.9915,0.0084999999999999
+W1870202797,A novel neural learning algorithm for multilayer perceptrons,10.1109/ijcnn.1999.832630,2003-01-22,2003,Tlate,2003,1999.0,2003.0,0.0,899.0,631.0,0.9993,0.0007
+W2051728197,Time-series analysis with neural networks and ARIMA-neural network hybrids,10.1080/0952813031000116488,2003-01-01,2003,Tlate,2003,1999.0,2003.0,0.0,899.0,631.0,0.9954,0.0046
+W2079065492,Forecasting and recombining time-series components by using neural networks,10.1057/palgrave.jors.2601523,2003-03-01,2003,Tlate,2003,1999.0,2003.0,0.0,899.0,631.0,0.9811,0.0189
+W2117014758,Time series forecasting using a hybrid ARIMA and neural network model,10.1016/s0925-2312(01)00702-0,2003-01-01,2003,Tlate,2003,1999.0,2003.0,0.0,899.0,631.0,0.99,0.01
+W2142376054,An empirical investigation of bias and variance in time series forecasting: modeling considerations and error evaluation,10.1109/tnn.2003.810601,2003-05-01,2003,Tlate,2003,1999.0,2003.0,0.0,899.0,631.0,0.9994,0.0006
+W2124619398,‘Simple’ neural networks for forecasting,10.1016/j.omega.2003.09.011,2004-04-01,2004,Tlate,2004,1999.0,2004.0,0.0,899.0,631.0,0.9875,0.0124999999999999
+W1574841753,Correlation Dimension and the Quality of Forecasts Given by a Neural Network,10.1007/11494645_41,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.9973,0.0027
+W1996605950,A dynamic artificial neural network model for forecasting time series events,10.1016/j.ijforecast.2004.10.008,2005-04-01,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.999,0.001
+W2090216516,The accuracy of a procedural approach to specifying feedforward neural networks for forecasting,10.1016/j.cor.2004.02.006,2005-08-01,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.9956,0.0043999999999999
+W2098738063,Forecasting nonlinear time series with feed-forward neural networks: a case study of Canadian lynx data,10.1002/for.940,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.9949,0.0050999999999999
+W2130943839,Prediction of the CATS benchmark using a business forecasting approach to multilayer perceptron modelling,10.1109/ijcnn.2004.1381096,2005-02-28,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.98,0.02
+W2145161087,A review of some main improved models for neural network forecasting on time series,10.1109/ivs.2005.1505214,2005-01-01,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.9955,0.0044999999999999
+W3005035227,Time-series forecasting using flexible neural tree model,10.5555/1103354.1711542,2005-08-11,2005,Tlate,2005,1998.0,2005.0,0.0,763.0,631.0,0.9642,0.0358
+W1491114570,Automated heuristic growing of neural networks for nonlinear time series models,10.1109/ijcnn.2005.1555850,2006-01-05,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9979,0.0020999999999999
+W1537619229,Statistical Characterization and Optimization of Artificial Neural Networks in Time Series Forecasting: The One-Period Forecast Case,10.13053/cys-10-1-1133,2006-12-31,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9586,0.0413999999999999
+W1981647594,Comparing Gaussian Processes and Artificial Neural Networks for Forecasting,10.2991/jcis.2006.7,2006-01-01,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9874,0.0125999999999999
+W2034098634,Seasonal time series forecasting: a comparative study of arima and ann models,10.4314/ajst.v5i2.15330,2006-05-17,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9965,0.0034999999999999
+W2063632211,Model combination in neural-based forecasting,10.1016/j.ejor.2005.06.057,2006-09-01,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.997,0.003
+W2143322324,Hybrid model with dynamic architecture for forecasting time series,10.1109/ijcnn.2006.247391,2006-01-01,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9992,0.0008
+W2154196568,Data partition and variable selection for time series prediction using wrappers,10.1109/ijcnn.2006.247129,2006-01-01,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9985,0.0014999999999999
+W2159105531,Non-Linear Modelling Time Series from ARIMA Fitting,10.1109/cimca.2005.1631617,2006-05-25,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9968,0.0031999999999999
+W4231642742,Data partition and variable selection for time series prediction using wrappers,10.1109/ijcnn.2006.1716758,2006-10-30,2006,Tlate,2006,1998.0,2006.0,0.0,784.0,631.0,0.9932,0.0068
+W2104708299,Influence of data dimensionality on the quality of forecasts given by a multilayer perceptron,10.1016/j.tcs.2006.10.014,2007-02-01,2007,Tfirst,2007,2007.0,2007.0,0.0,2151.0,631.0,0.9989,0.0010999999999999
+W2981621291,ِِِThe Comparison of Adaptive Filtering and Back Propagation Neural Networks in Time Series,10.33899/tanra.2007.161682,2007-12-01,2007,Tlate,2007,1998.0,2007.0,0.0,760.0,631.0,0.9669,0.0331
+W1973401848,Machine Learning Tools to Time Series Forecasting,10.1109/micai.2007.42,2007-11-01,2007,TODlate,2007,1998.0,2008.0,1.0,764.0,631.0,0.99,0.01
+W2082332823,Forecasting Seasonal Time Series with Neural Networks: A Sensitivity Analysis of Architecture Parameters,10.1109/ijcnn.2007.4371282,2007-08-01,2007,TODlate,2007,1998.0,2008.0,1.0,764.0,631.0,0.9979,0.0020999999999999
+W1598394540,Neural Network Research Progress and Applications in Forecast,10.1007/978-3-540-87734-9_89,2008-08-31,2008,Tlate,2008,1998.0,2008.0,0.0,764.0,631.0,0.9953,0.0047
+W2086662281,Sensitivity Analysis Applied to Artificial Neural Networks for Forecasting Time Series,10.1027/1614-2241.4.2.80,2008-01-01,2008,Tlate,2008,1998.0,2008.0,0.0,764.0,631.0,0.9969,0.0030999999999999
+W2158089540,Prior training with jittered series for time series forecasting,10.1109/ieem.2008.4738222,2008-12-01,2008,Tlate,2008,1998.0,2008.0,0.0,764.0,631.0,0.9962,0.0038
+W1997085373,Time series forecasting using multilayer neural network constructed by a Monte-Carlo based algorithm,10.1109/sws.2009.5271810,2009-08-01,2009,Tlate,2009,2007.0,2009.0,0.0,2163.0,631.0,0.9996,0.0003999999999999
+W1997745928,A forecasting and allocation model for vaccine resource demand,10.1504/ijbsr.2009.024861,2009-01-01,2009,Tlate,2009,2007.0,2009.0,0.0,2163.0,631.0,0.9628,0.0372
+W2068773846,Forecasting nonlinear time series with a hybrid methodology,10.1016/j.aml.2009.02.006,2009-09-01,2009,Tlate,2009,1994.0,2009.0,0.0,501.0,631.0,0.9927,0.0072999999999999
+W2117931180,Time Series Prediction with Multilayer Perceptron (MLP): A New Generalized Error Based Approach,10.1007/978-3-642-03040-6_5,2009-01-01,2009,Tlate,2009,1998.0,2009.0,0.0,760.0,631.0,0.9999,9.9999999999989e-05
+W2157767517,GA-SVM Based Framework for Time Series Forecasting,10.1109/icnc.2009.292,2009-01-01,2009,Tlate,2009,1998.0,2009.0,0.0,760.0,631.0,0.9954,0.0046
+W2166009263,Application of Neural Network Ensemble in NonlinearTime-Serials Forecasts,10.1109/icicta.2009.19,2009-01-01,2009,Tlate,2009,1998.0,2009.0,0.0,760.0,631.0,0.99,0.01
+W1510346387,ZAMAN SERİLERİ TAHMİNİNDE ARIMA-MLP MELEZ MODELİ,10.16951/iibd.28566,2010-08-12,2010,Tlate,2010,1998.0,2010.0,0.0,764.0,631.0,0.9413,0.0586999999999999
+W2099665014,Neural expert weighing,10.1109/ijcnn.2010.5596879,2010-07-01,2010,Tlate,2010,1998.0,2010.0,0.0,764.0,631.0,0.9749,0.0251
+W2125329221,Time series forecasting using cascade correlation networks,10.15446/ing.investig.v30n1.15226,2010-01-01,2010,Tlate,2010,1998.0,2010.0,0.0,764.0,631.0,0.9987,0.0012999999999999
+W2131534673,Feature selection for time series prediction – A combined filter and wrapper approach for neural networks,10.1016/j.neucom.2010.01.017,2010-06-01,2010,Tlate,2010,1998.0,2010.0,0.0,764.0,631.0,0.9958,0.0041999999999999
+W2059804518,A novel hybridization of artificial neural networks and ARIMA models for time series forecasting,10.1016/j.asoc.2010.10.015,2011-03-01,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9957,0.0042999999999999
+W2084782227,A new architecture selection method based on tabu search for artificial neural networks,10.1016/j.eswa.2010.08.114,2011-04-01,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9988,0.0011999999999999
+W2126736344,Forecasting with Universal Approximators and a Learning Algorithm,10.2202/1941-1928.1084,2011-01-25,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9836,0.0163999999999999
+W2479462319,A Weighted Window Approach to Neural Network Time Series Forecasting,10.4018/978-1-59140-176-6.ch013,2011-05-24,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9287,0.0713
+W2481648081,Methods for Multi-Step Time Series Forecasting Neural Networks,10.4018/978-1-59140-176-6.ch012,2011-05-24,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9317,0.0683
+W2504915667,A Combined ARIMA and Neural Network Approach for Time Series Forecasting,10.4018/978-1-59140-176-6.ch011,2011-05-24,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9022,0.0978
+W4255615344,A Weighted Window Approach to Neural Network Time Series Forecasting,10.4018/9781591401766.ch013,2011-01-18,2011,Tlate,2011,2004.0,2011.0,0.0,1691.0,631.0,0.9193,0.0807
+W1552725931,Forecasting With Nonlinear Time Series Models,10.1093/oxfordhb/9780195398649.013.0004,2012-09-18,2012,Tfirst,2012,2012.0,2012.0,0.0,2862.0,631.0,0.9742,0.0258
+W1975230757,An Statistical Research on Feed Forward Neural Networks for Forecasting Time Series,10.5923/j.ajis.20120203.02,2012-05-09,2012,Tlate,2012,1993.0,2012.0,0.0,438.0,631.0,0.9983,0.0017
+W2143005275,Time Series Analysis and Forcast Based on Active Learning Artificial Neural Network,10.1109/kam.2009.303,2009-01-01,2009,TODlate,2009,2002.0,2013.0,4.0,1337.0,631.0,0.9827,0.0172999999999999
+W2116054037,Combination of time series forecasts using neural network,10.1109/iceei.2011.6021770,2011-07-01,2011,TODlate,2011,2002.0,2013.0,2.0,1337.0,631.0,0.9864,0.0135999999999999
+W1975547340,Autocorrelation and partial autocorrelation functions to improve neural networks models on univariate time series forecasting,10.1109/ijcnn.2012.6252470,2012-06-01,2012,TODlate,2012,2002.0,2013.0,1.0,1337.0,631.0,0.9967,0.0032999999999999
+W2007555083,A modified adaptive retraining procedure for data forecasting,10.1109/neurel.2012.6419995,2012-09-01,2012,TODlate,2012,2002.0,2013.0,1.0,1337.0,631.0,0.9563,0.0436999999999999
+W2042439744,Sparsely connected neural network-based time series forecasting,10.1016/j.ins.2012.01.011,2012-06-01,2012,TODlate,2012,2002.0,2013.0,1.0,1337.0,631.0,0.999,0.001
+W2543091292,A time series prediction model using constructive neural network,10.1109/cis.2013.6782172,2012-08-01,2012,TODlate,2012,2002.0,2013.0,1.0,1337.0,631.0,0.9985,0.0014999999999999
+W2007295947,Optimization of the weights and asymmetric activation function family of neural network for time series forecasting,10.1016/j.eswa.2013.05.053,2013-11-01,2013,Tlate,2013,2002.0,2013.0,0.0,1337.0,631.0,0.9988,0.0011999999999999
+W2069035017,An assessment of ten-fold and Monte Carlo cross validations for time series forecasting,10.1109/iceee.2013.6676075,2013-09-01,2013,Tlate,2013,2002.0,2013.0,0.0,1337.0,631.0,0.9771,0.0229
+W166885790,Time Series Prediction Based on Averaging Values via Neural Networks,10.1007/978-3-319-07401-6_25,2014-01-01,2014,Tlate,2014,2001.0,2014.0,0.0,1049.0,631.0,0.9967,0.0032999999999999
+W1969765329,PSO-MISMO Modeling Strategy for MultiStep-Ahead Time Series Prediction,10.1109/tcyb.2013.2265084,2014-05-01,2014,Tlate,2014,2001.0,2014.0,0.0,1049.0,631.0,0.9989,0.0010999999999999
+W2007821492,A distributed PSO-ARIMA-SVR hybrid system for time series forecasting,10.1109/smc.2014.6974534,2014-10-01,2014,Tlate,2014,2001.0,2014.0,0.0,1049.0,631.0,0.994,0.006
+W2064489229,Forecast combining using a generalized single multiplicative neuron,10.1109/tla.2014.6868874,2014-06-01,2014,Tlate,2014,2001.0,2014.0,0.0,1049.0,631.0,0.9829,0.0171
+W1545179579,Seasonal time-series model using particle swarm optimization for broadband data payload prediction,10.1109/icoict.2015.7231436,2015-05-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9826,0.0173999999999999
+W1643663407,Are neural networks able to forecast nonlinear time series with moving average components?,10.1109/tla.2015.7273790,2015-07-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.992,0.008
+W1817977465,Time Series Forecasting Based on Cloud Process Neural Network,10.1080/18756891.2015.1099905,2015-01-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9955,0.0044999999999999
+W2228761797,Book Loan Quantity Prediction Using Time Series Data Mining,10.2991/icectt-15.2015.86,2015-01-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9252,0.0747999999999999
+W2241096199,"Fast, finite, accurate and optimal WASD neuronet versus slow, infinite, inaccurate and rough BP neuronet illustrated via russia population prediction",10.1109/icicip.2015.7388158,2015-11-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9909,0.0090999999999999
+W2246188080,Near future prediction of European population through Chebyshev-activation WASD neuronet,10.1109/icicip.2015.7388157,2015-11-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9901,0.0099
+W2293441947,A comparison between SARIMA models and Feed Forward Neural Network Ensemble Models for Time Series Data,10.13053/rcs-92-1-1,2015-12-31,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9989,0.0010999999999999
+W2402723501,Generalized Regression Neural Network for Forecasting Time Series with Multiple Seasonal Cycles,10.1007/978-3-319-11310-4_73,2015-01-01,2015,Tfirst,2015,2015.0,2015.0,0.0,3221.0,631.0,0.9859,0.0141
+W2577277901,Artificial Neural Network and Monte Carlo Simulation in a Hybrid Method for Time Series Forecasting with Generation of L-Scenarios,10.1109/uic-atc-scalcom-cbdcom-iop-smartworld.2016.0110,2016-07-01,2016,Tlate,2016,2007.0,2016.0,0.0,2148.0,631.0,0.9942,0.0058
+W2585832308,Structural Combination of Neural Network Models,10.1109/icdmw.2016.0064,2016-12-01,2016,Tlate,2016,2007.0,2016.0,0.0,2148.0,631.0,0.996,0.004
+W2588918531,An ensemble of single multiplicative neuron models for probabilistic prediction,10.1109/ssci.2016.7849975,2016-12-01,2016,Tlate,2016,2007.0,2016.0,0.0,2148.0,631.0,0.9972,0.0028
+W2726756416,A New Methodology for Neural Network Training Ensures Error Reduction in Time Series Forecasting,10.3844/jcssp.2017.211.217,2017-07-01,2017,Tlate,2017,1998.0,2017.0,0.0,773.0,631.0,0.995,0.005
+W2768611092,Neural Network Data Preprocessing: Is It Necessary For Time Series Forecasting?,10.20990/kilisiibfakademik.329247,2017-11-27,2017,Tlate,2017,1998.0,2017.0,0.0,773.0,631.0,0.9867,0.0132999999999999
+W2796601240,Optimal Forecast Combination Based on Neural Networks for Time Series Forecasting,10.1016/j.asoc.2018.02.004,2018-05-01,2018,Tlate,2018,1999.0,2018.0,0.0,916.0,631.0,0.9971,0.0029
+W2888671600,Self Rising Tri Layers MLP for Time Series Forecasting,10.1007/978-3-319-99447-5_50,2018-01-01,2018,Tlate,2018,1999.0,2018.0,0.0,916.0,631.0,0.9954,0.0046
+W2897388414,Italy Population Prediction in Next Two Decades Based on WASD Neuronet,10.23919/chicc.2018.8483034,2018-07-01,2018,Tlate,2018,1999.0,2018.0,0.0,916.0,631.0,0.9752,0.0248
+W2897738539,Predicting the Future with Artificial Neural Network,10.1016/j.procs.2018.10.300,2018-01-01,2018,Tlate,2018,1999.0,2018.0,0.0,916.0,631.0,0.9978,0.0021999999999999
+W3008199164,Time Series Forecasting using a hybrid Jaya-FLANN model,10.1109/icrieece44171.2018.9008916,2018-07-01,2018,Tlate,2018,1999.0,2018.0,0.0,916.0,631.0,0.9958,0.0041999999999999
+W2968898205,Generalization in fully-connected neural networks for time series forecasting,10.1016/j.jocs.2019.07.007,2019-09-01,2019,Tlate,2019,2002.0,2019.0,0.0,1199.0,631.0,0.9996,0.0003999999999999
+W2989339790,Time Series Modelling with Neural Networks,10.1007/978-3-030-25827-6_8,2019-01-01,2019,Tlate,2019,2002.0,2019.0,0.0,1199.0,631.0,0.997,0.003
+W2942201786,Metacognitive Octonion-Valued Neural Networks as They Relate to Time Series Analysis,10.1109/tnnls.2019.2905643,2020-02-01,2020,Tlate,2020,2010.0,2020.0,0.0,2559.0,631.0,0.9993,0.0007
+W2990400015,Encountered Problems of Time Series with Neural Networks: Models and Architectures,10.5772/intechopen.88901,2020-03-04,2020,Tlate,2020,2010.0,2020.0,0.0,2559.0,631.0,0.9932,0.0068
+W3015048666,Comparative Analysis of Neural Networking and Regression Models for Time Series Forecasting,10.1134/s1054661820010137,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,2559.0,631.0,0.9729,0.0271
+W3045598528,Prediction of hierarchical time series using structured regularization and its application to artificial neural networks,10.1371/journal.pone.0242099,2020-11-12,2020,Tlate,2020,2010.0,2020.0,0.0,2559.0,631.0,0.9989,0.0010999999999999
+W3086450477,Specification and Construction of the Perceptron Multicapa Model,10.4018/978-1-7998-3351-2.ch007,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,2559.0,631.0,0.9985,0.0014999999999999
+W3090748543,An Approach to the Selection of a Time Series Analysis Method Using a Neural Network,10.1007/978-3-030-58799-4_50,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,2559.0,631.0,0.9792,0.0208
+W3195787404,A comparison of learning algorithms for seasonal time series forecasting using NARX model,10.28919/10.28919/jmcs/6469,2021-08-19,2021,Tlate,2021,2014.0,2021.0,0.0,3105.0,631.0,0.9805,0.0194999999999999
+W3215118110,TIME SERIES FORECASTING USING ARTIFICIAL NEURAL NETWORK WITH EXTENDED ADAPTIVE LEARNING,10.33564/ijeast.2021.v06i04.031,2021-08-01,2021,Tlate,2021,2014.0,2021.0,0.0,3105.0,631.0,0.9935,0.0064999999999999
+W4210896798,Implementation of Particle Swarm Optimization (PSO) to Improve Neural Network Performance in Univariate Time Series Prediction,10.22219/kinetik.v6i4.1330,2021-11-30,2021,Tlate,2021,2014.0,2021.0,0.0,3105.0,631.0,0.9814,0.0185999999999999
+W4308081923,Synthesis of a Two Cascade Neural Network for Time Series Forecasting,10.1109/saic57818.2022.9922991,2022-10-04,2022,Tlate,2022,2017.0,2022.0,0.0,3514.0,631.0,0.9041,0.0958999999999999
+W4315631456,Forecasting of symmetric α−stable autoregressive models by time series approach supported by artificial neural networks,10.1016/j.cam.2022.115051,2023-06-01,2023,Tlate,2023,2017.0,2023.0,0.0,3514.0,631.0,0.992,0.008
+W4385991069,Data augmentation in economic time series: Behavior and improvements in predictions,10.3934/math.20231251,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,3514.0,631.0,0.9975,0.0024999999999999
+W4386947036,Etemadi reliability-based multi-layer perceptrons for classification and forecasting,10.1016/j.ins.2023.119716,2023-12-01,2023,Tlate,2023,2017.0,2023.0,0.0,3514.0,631.0,0.9979,0.0020999999999999
+W4386569785,Comparison of neural network NARX and NARMAX models for multi-step prediction using simulated and experimental data,10.1016/j.eswa.2023.121437,2024-03-01,2024,Tlate,2024,1996.0,2024.0,0.0,627.0,631.0,0.9991,0.0009
+W4388090189,Probabilistic study of Induced Ordered Linear Fusion Operators for time series forecasting,10.1016/j.inffus.2023.102093,2024-03-01,2024,Tlate,2024,1996.0,2024.0,0.0,627.0,631.0,0.9755,0.0244999999999999

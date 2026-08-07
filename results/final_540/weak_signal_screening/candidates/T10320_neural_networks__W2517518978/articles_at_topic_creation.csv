@@ -1,15 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2330013211,On Evolution of Holon Network by Using Autonomous Decentralized Adaptation Method,10.9746/sicetr1965.31.908,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,276.0,276.0
-W2516589327,Higher Order Derivatives Calculation Method of Universal Learning Network,10.1541/ieejeiss1987.115.12_1499,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,276.0,276.0
-W2514394963,Stability Theory of Universal Learning Network,10.1541/ieejeiss1987.116.8_973,1996-01-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,276.0,276.0
-W2517518978,Universal Learning Network Theory,10.1541/ieejeiss1987.116.7_794,1996-01-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,276.0,276.0
-W2726224075,On Emergent Evolution of Holon Networks Using an Autonomous Decentralized Method,10.1016/s1474-6670(17)58334-2,1996-06-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,276.0,276.0
-W3155366409,Chaos Control on Universal Learning Network,10.9746/sicetr1965.32.844,1996-01-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,276.0,276.0
-W1968974700,Robust Control for System Parameter Perturbation Using Second Order Derivatives of Universal Learning Network,10.9746/sicetr1965.33.289,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W2240886287,Dynamical Complex System. Nonlinear Dynamical System Robust Control for Changes of System Initial Values Using Second Order Derivative of Universal Learning Network.,10.1541/ieejias.117.289,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W2313078274,Universal Learning Network-Based Fuzzy System and Its Application to Non-Linear Control System,10.9746/sicetr1965.33.930,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W2510203208,Chaos Control on Multi-Branch Universal Learning Network,10.1541/ieejeiss1987.117.3_262,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W2510613919,Automaton Learning Network Theory,10.1541/ieejeiss1987.117.8_1069,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W2511138614,Dynamical Complex System. Multi-Objective Nonlinear Control System by Fuzzy Weighting Factor Method based on Universal Learning Network.,10.1541/ieejias.117.298,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W2618836948,Generalization Ability of Modeling Dynamic Systems Using Universal Learning Network,10.1016/s1474-6670(17)43003-5,1997-07-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
-W411215913,Modeling Nonlinear Dynamic Systems Using Universal Learning Network with Filtering Mechanism,10.1541/ieejeiss1987.117.9_1259,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,276.0,276.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2330013211,On Evolution of Holon Network by Using Autonomous Decentralized Adaptation Method,10.9746/sicetr1965.31.908,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,603.0,,0.9713,0.0286999999999999
+W2516589327,Higher Order Derivatives Calculation Method of Universal Learning Network,10.1541/ieejeiss1987.115.12_1499,1995-01-01,1995,TOAfirst,1995,1997.0,1997.0,2.0,603.0,976.0,0.9979,0.0020999999999999
+W2514394963,Stability Theory of Universal Learning Network,10.1541/ieejeiss1987.116.8_973,1996-01-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,603.0,738.0,0.9958,0.0041999999999999
+W2517518978,Universal Learning Network Theory,10.1541/ieejeiss1987.116.7_794,1996-01-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,603.0,976.0,0.9993,0.0007
+W2726224075,On Emergent Evolution of Holon Networks Using an Autonomous Decentralized Method,10.1016/s1474-6670(17)58334-2,1996-06-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,603.0,,0.9684,0.0315999999999999
+W3155366409,Chaos Control on Universal Learning Network,10.9746/sicetr1965.32.844,1996-01-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,603.0,976.0,0.9995,0.0004999999999999
+W1968974700,Robust Control for System Parameter Perturbation Using Second Order Derivatives of Universal Learning Network,10.9746/sicetr1965.33.289,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,738.0,0.9902,0.0098
+W2240886287,Dynamical Complex System. Nonlinear Dynamical System Robust Control for Changes of System Initial Values Using Second Order Derivative of Universal Learning Network.,10.1541/ieejias.117.289,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,738.0,0.9986,0.0013999999999999
+W2313078274,Universal Learning Network-Based Fuzzy System and Its Application to Non-Linear Control System,10.9746/sicetr1965.33.930,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,,0.988,0.012
+W2510203208,Chaos Control on Multi-Branch Universal Learning Network,10.1541/ieejeiss1987.117.3_262,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,976.0,0.9996,0.0003999999999999
+W2510613919,Automaton Learning Network Theory,10.1541/ieejeiss1987.117.8_1069,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,976.0,0.9949,0.0050999999999999
+W2511138614,Dynamical Complex System. Multi-Objective Nonlinear Control System by Fuzzy Weighting Factor Method based on Universal Learning Network.,10.1541/ieejias.117.298,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,,0.9481,0.0518999999999999
+W2618836948,Generalization Ability of Modeling Dynamic Systems Using Universal Learning Network,10.1016/s1474-6670(17)43003-5,1997-07-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,976.0,0.9922,0.0078
+W411215913,Modeling Nonlinear Dynamic Systems Using Universal Learning Network with Filtering Mechanism,10.1541/ieejeiss1987.117.9_1259,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,603.0,976.0,0.9966,0.0033999999999999

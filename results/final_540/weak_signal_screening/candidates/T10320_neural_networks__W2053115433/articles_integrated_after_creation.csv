@@ -1,16 +1,19 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1984620294,&lt;title&gt;Image processing based on supervised learning in neural networks&lt;/title&gt;,10.1117/12.50444,1991-11-01,1991,Tlate,1991,1983.0,1991.0,0.0,48.0,2552.0
-W2543596330,The Training Of An Artificial Neural Network For A Detection Task In Medical Images,10.1109/iembs.1991.684514,2005-08-24,2005,TODlate,2005,1997.0,2011.0,6.0,682.0,2552.0
-W2027135575,Applying the improved fuzzy cellular neural network IFCNN to white blood cell detection,10.1016/j.neucom.2006.07.012,2007-03-01,2007,TODlate,2007,2002.0,2011.0,4.0,1065.0,2552.0
-W2096591989,Intelligent Image Identification to Human Cells,10.1109/icicse.2009.40,2009-12-01,2009,TODlate,2009,2002.0,2011.0,2.0,1065.0,2552.0
-W2142166796,Cellular neural network based algorithms in the early detection of hand osteoarthritis,10.1109/fuzzy.2009.5276883,2009-08-01,2009,TODlate,2009,2002.0,2011.0,2.0,1065.0,2552.0
-W2059716707,Osteophyte detection for hand osteoarthritis identification in x-ray images using CNNs,10.1109/iembs.2011.6091530,2011-08-01,2011,Tlate,2011,2002.0,2011.0,0.0,1065.0,2552.0
-W1965997090,Advanced fuzzy cellular neural network: Application to CT liver images,10.1016/j.artmed.2006.08.001,2007-01-01,2007,TODlate,2007,2002.0,2012.0,5.0,1065.0,2552.0
-W1994053023,Microscopic Image Segementing and Classification with RBF Neural Network,10.1109/isise.2012.78,2012-12-01,2012,Tlate,2012,2002.0,2012.0,0.0,1065.0,2552.0
-W2065434711,Cellular neural networks assisted automatic detection of elements in microscopic medical images. A preliminary study,10.1109/isetc.2014.7010801,2014-11-01,2014,Tlate,2014,2002.0,2014.0,0.0,1065.0,2552.0
-W2114379455,Image-Based Quantitative Analysis of Gold Immunochromatographic Strip via Cellular Neural Network Approach,10.1109/tmi.2014.2305394,2014-05-01,2014,Tlate,2014,2002.0,2014.0,0.0,1065.0,2552.0
-W2756592657,A new imaged-based quantitative reader for the gold immunochromatographic assay,10.1016/j.ijleo.2017.09.109,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,1341.0,2552.0
-W2145674611,Modeling of glaucoma induced changes in the retina and neural net assisted diagnosis,10.1109/nnsp.1994.366017,2002-12-17,2002,TOAlate,2002,2003.0,2019.0,17.0,1341.0,2552.0
-W1726102865,CNN-based algorithm for drusen identification,10.1109/iscas.2006.1693051,2006-09-22,2006,TODlate,2006,2003.0,2019.0,13.0,1341.0,2552.0
-W4394360520,Trained neural network models,10.6084/m9.figshare.8312183,2019-01-01,2019,TODlate,2019,2013.0,2023.0,4.0,2552.0,2552.0
-W4394358803,NETRA Dataset,10.6084/m9.figshare.22817144,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,2552.0,2552.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2074202898,Pattern recognition techniques in analyzing the effect of thiourea on brain neurosecretory cells,10.1016/0167-8655(90)90115-i,1990-06-01,1990,Tlate,1990,1985.0,1990.0,0.0,71.0,2919.0,0.9593,0.0406999999999999
+W1549704679,Recognition and Counting Method of Biological Cells on Microcarrier Using Image Processing Based on Expert System. 3rd Report. Recognition of Overlapping Nonuniform Cells by Neural Network.,10.1299/kikaic.57.3847,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,246.0,2919.0,0.991,0.009
+W2069125771,SEGMENTATION OF OVARIAN ULTRASOUND IMAGES USING CELLULAR NEURAL NETWORKS,10.1142/s0218001404003368,2004-06-01,2004,TODlate,2004,2000.0,2007.0,3.0,779.0,2919.0,0.9669,0.0331
+W2106082682,GA based optimisation of a multi-agent soft computing model for segmentation and classification of unstained mammalian cell images,10.1109/cec.2003.1299804,2004-07-09,2004,TODlate,2004,2000.0,2007.0,3.0,779.0,2919.0,0.961,0.039
+W2109476919,Optimising the performance of soft computing agents for classification of unstained mammalian cell images,10.1109/cimsa.2003.1227221,2004-03-22,2004,TODlate,2004,2000.0,2007.0,3.0,779.0,2919.0,0.966,0.034
+W1762195919,Segmentation of Ovarian Ultrasound Images Using Cellular Neural Networks Trained by Support Vector Machines,10.1007/11893011_66,2006-01-01,2006,TODlate,2006,2000.0,2007.0,1.0,779.0,2919.0,0.969,0.031
+W2058222205,Segmentation of Ovarian Ultrasound Images Using Single Template Cellular Neural Networks Trained with Support Vector Machines,10.1109/cbms.2007.97,2007-06-01,2007,Tlate,2007,2000.0,2007.0,0.0,779.0,2919.0,0.9541,0.0459
+W2609092322,Automatic cell colony counting by region-growing approach,10.1393/ncc/i2007-10273-3,2007-01-01,2007,TODlate,2007,2006.0,2011.0,4.0,1684.0,2919.0,0.9973,0.0027
+W2607394018,A New Automatic System of Cell Colony Counting,10.5281/zenodo.1081347,2008-03-24,2008,TODlate,2008,2006.0,2011.0,3.0,1684.0,2919.0,0.9905,0.0094999999999999
+W2059716707,Osteophyte detection for hand osteoarthritis identification in x-ray images using CNNs,10.1109/iembs.2011.6091530,2011-08-01,2011,Tlate,2011,2002.0,2011.0,0.0,950.0,2919.0,0.996,0.004
+W1994053023,Microscopic Image Segementing and Classification with RBF Neural Network,10.1109/isise.2012.78,2012-12-01,2012,Tlate,2012,2002.0,2012.0,0.0,950.0,2919.0,0.9806,0.0193999999999999
+W2027135575,Applying the improved fuzzy cellular neural network IFCNN to white blood cell detection,10.1016/j.neucom.2006.07.012,2007-03-01,2007,TODlate,2007,2002.0,2013.0,6.0,950.0,2919.0,0.9939,0.0060999999999999
+W2052440156,Reaction-diffusion cellular nonlinear networks for feature enhancement in dermatoscopic images,10.1109/iseee.2013.6674314,2013-10-01,2013,Tlate,2013,2006.0,2013.0,0.0,1685.0,2919.0,0.9866,0.0133999999999999
+W2114379455,Image-Based Quantitative Analysis of Gold Immunochromatographic Strip via Cellular Neural Network Approach,10.1109/tmi.2014.2305394,2014-05-01,2014,Tlate,2014,2010.0,2014.0,0.0,2173.0,2919.0,0.9848,0.0151999999999999
+W2548283510,Human blastocyst segmentation using neural network,10.1109/ccece.2016.7726763,2016-05-01,2016,Tlate,2016,2010.0,2016.0,0.0,2173.0,2919.0,0.9835,0.0164999999999999
+W2756592657,A new imaged-based quantitative reader for the gold immunochromatographic assay,10.1016/j.ijleo.2017.09.109,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,2173.0,2919.0,0.9953,0.0047
+W2963079169,Improvement effect of improved particle algorithm on BP neural network cell detection model,10.3233/jifs-179211,2019-11-22,2019,Tlate,2019,2010.0,2019.0,0.0,2173.0,2919.0,0.9255,0.0745
+W4401518531,A neural cell automated analysis system based on pathological specimens in a gerbil brain ischemia model,10.1590/acb394224,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,2919.0,2919.0,0.9765,0.0234999999999999

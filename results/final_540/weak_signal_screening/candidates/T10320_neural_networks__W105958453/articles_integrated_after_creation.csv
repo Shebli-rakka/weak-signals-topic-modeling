@@ -1,1 +1,81 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1542602301,On the Quantification of Dynamics in Reservoir Computing,10.1007/978-3-642-04274-4_101,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,612.0,247.0,0.9911,0.0089
+W2041645455,Pruning and regularization in reservoir computing,10.1016/j.neucom.2008.12.020,2009-03-01,2009,Tlate,2009,2004.0,2009.0,0.0,612.0,247.0,0.9957,0.0042999999999999
+W2042487101,FREEMAN'S K MODELS AS RESERVOIR COMPUTING ARCHITECTURES,10.1142/s179300570900126x,2009-03-01,2009,Tlate,2009,2004.0,2009.0,0.0,612.0,247.0,0.9945,0.0054999999999999
+W2116374140,Benchmarking reservoir computing on time-independent classification tasks,10.1109/ijcnn.2009.5178920,2009-06-01,2009,Tlate,2009,2004.0,2009.0,0.0,612.0,247.0,0.993,0.007
+W2126600032,"Reservoir Size, Spectral Radius and Connectivity in Static Classification Problems",10.1007/978-3-642-04274-4_104,2009-01-01,2009,Tlate,2009,2004.0,2009.0,0.0,612.0,247.0,0.9801,0.0199
+W2147839301,Reservoir optimization in recurrent neural networks using properties of Kronecker product,10.1093/jigpal/jzp044,2009-09-03,2009,Tlate,2009,2004.0,2009.0,0.0,612.0,247.0,0.9965,0.0034999999999999
+W2098709769,Recurrence Enhances the Spatial Encoding of Static Inputs in Reservoir Networks,10.1007/978-3-642-15822-3_19,2010-01-01,2010,Tlate,2010,2004.0,2010.0,0.0,612.0,247.0,0.9923,0.0077
+W1573183986,Reservoir Computing with Output Feedback,10.1007/s13218-012-0187-2,2012-04-06,2012,Tfirst,2012,2012.0,2012.0,0.0,1010.0,247.0,0.9993,0.0007
+W1574797039,Information Theoretic Self-organised Adaptation in Reservoirs for Temporal Memory Tasks,10.1007/978-3-642-32909-8_4,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,1010.0,247.0,0.9885,0.0114999999999999
+W1832805458,Self-organized Reservoirs and Their Hierarchies,10.1007/978-3-642-33269-2_74,2012-01-01,2012,Tfirst,2012,2012.0,2012.0,0.0,1010.0,247.0,0.991,0.009
+W2134396573,Regularization and stability in reservoir networks with output feedback,10.1016/j.neucom.2012.01.032,2012-08-01,2012,Tfirst,2012,2012.0,2012.0,0.0,1010.0,247.0,0.9821,0.0179
+W2916295673,Finding Optimal Random Boolean Networks for Reservoir Computing,10.1162/978-0-262-31050-5-ch035,2012-07-02,2012,Tfirst,2012,2012.0,2012.0,0.0,1010.0,247.0,0.9903,0.0097
+W2088860100,Initializing reservoirs with exhibitory and inhibitory signals using unsupervised learning techniques,10.1145/2542050.2542087,2013-01-01,2013,Tlate,2013,2012.0,2013.0,0.0,1010.0,247.0,0.9823,0.0177
+W2102029578,Movement Prediction using Reservoir Computing,10.5120/11862-7646,2013-05-17,2013,Tlate,2013,2012.0,2013.0,0.0,1010.0,247.0,0.9849,0.0151
+W2135955443,Reservoir Computing: Size and Connectivity Optimization using the &amp;quot;Worm Algorithm&amp;quot;,10.5120/11830-7532,2013-05-17,2013,Tlate,2013,2012.0,2013.0,0.0,1010.0,247.0,0.9745,0.0254999999999999
+W2256462527,Nonlinear Memory Capacity of Parallel Time-Delay Reservoir Computers in the Processing of Multidimensional Signals,10.1162/neco_a_00845,2016-07-01,2016,Tlate,2016,1996.0,2016.0,0.0,247.0,247.0,0.9506,0.0494
+W2883733869,Reservoir Computing with Computational Matter,10.1007/978-3-319-65826-1_14,2018-01-01,2018,Tlate,2018,1996.0,2018.0,0.0,247.0,247.0,0.9932,0.0068
+W2902613830,Reservoir Computing with Untrained Convolutional Neural Networks for Image Recognition,10.1109/icpr.2018.8545471,2018-08-01,2018,Tlate,2018,1996.0,2018.0,0.0,247.0,247.0,0.9819,0.0181
+W2945334950,The Role of Structure and Complexity on Reservoir Computing Quality,10.1007/978-3-030-19311-9_6,2019-01-01,2019,Tlate,2019,1996.0,2019.0,0.0,247.0,247.0,0.9598,0.0402
+W2982612860,Model-free prediction of spatiotemporal dynamical systems with recurrent neural networks: Role of network spectral radius,10.1103/physrevresearch.1.033056,2019-10-29,2019,Tlate,2019,1996.0,2019.0,0.0,247.0,247.0,0.9918,0.0081999999999999
+W1646015841,Digital Implementation of a Single Dynamical Node Reservoir Computer,10.1109/tcsii.2015.2458071,2015-10-01,2015,TODlate,2015,2004.0,2020.0,5.0,612.0,247.0,0.9736,0.0263999999999999
+W2963819248,Reservoir Computing Universality With Stochastic Inputs,10.1109/tnnls.2019.2899649,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,612.0,247.0,0.9977,0.0022999999999999
+W3003246529,Reservoir computing model of two-dimensional turbulent convection,10.1103/physrevfluids.5.113506,2020-11-19,2020,Tlate,2020,2004.0,2020.0,0.0,612.0,247.0,0.9782,0.0218
+W3016548847,Reservoir computing with inertial manifold,10.1109/icaiic48513.2020.9065204,2020-02-01,2020,Tlate,2020,2004.0,2020.0,0.0,612.0,247.0,0.9952,0.0048
+W2095141405,Low-cost hardware implementation of Reservoir Computers,10.1109/patmos.2014.6951899,2014-09-01,2014,TODlate,2014,1996.0,2021.0,7.0,247.0,247.0,0.9752,0.0248
+W2903773117,Efficient parallel implementation of reservoir computing systems,10.1007/s00521-018-3912-4,2018-12-06,2018,TODlate,2018,1996.0,2021.0,3.0,247.0,247.0,0.9932,0.0068
+W2963003308,Echo state networks are universal,10.1016/j.neunet.2018.08.025,2018-12-01,2018,TODlate,2018,1996.0,2021.0,3.0,247.0,247.0,0.9984,0.0016
+W3000085358,"Keynote Speech: Information processing hardware, physical reservoir computing and complex-valued neural networks",10.1109/imfedk48381.2019.8950700,2019-11-01,2019,TODlate,2019,1996.0,2021.0,2.0,247.0,247.0,0.989,0.011
+W3015405175,EvoDynamic: A Framework for the Evolution of Generally Represented Dynamical Systems and Its Application to Criticality,10.1007/978-3-030-43722-0_9,2020-01-01,2020,TODlate,2020,1996.0,2021.0,1.0,247.0,247.0,0.9838,0.0161999999999999
+W3026908024,A Hardware-Oriented Echo State Network and its FPGA Implementation,10.2991/jrnal.k.200512.012,2020-01-01,2020,TODlate,2020,1996.0,2021.0,1.0,247.0,247.0,0.9987,0.0012999999999999
+W3091051169,Low-Cost Reservoir Computing using Cellular Automata and Random Forests,10.1109/iscas45731.2020.9180742,2020-10-01,2020,TODlate,2020,1996.0,2021.0,1.0,247.0,247.0,0.9832,0.0168
+W3095538437,Nonlinear Time-Series Prediction Using a Single MEMS Reservoir,10.1115/detc2020-22671,2020-08-17,2020,TODlate,2020,1996.0,2021.0,1.0,247.0,247.0,0.9878,0.0121999999999999
+W3158098679,Sparsely connected asynchronous reservoir computing network,10.1360/ssi-2019-0183,2021-04-12,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9719,0.0281
+W3162737220,Leaky Integrator Dynamical Systems and Reachable Sets,10.1109/icassp39728.2021.9413667,2021-06-06,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9905,0.0094999999999999
+W3182654091,Automatic exploration of the property space of reservoirs,10.1145/3449726.3459426,2021-07-07,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9619,0.0381
+W3192570742,Hierarchical architectures in reservoir computing systems,10.1088/2634-4386/ac1b75,2021-08-25,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9818,0.0181999999999999
+W3199865141,Phase Transition Adaptation,10.1109/ijcnn52387.2021.9534006,2021-07-18,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9749,0.0251
+W3205055509,Reservoir Computing by Discretizing ODEs,10.14428/esann/2021.es2021-101,2021-01-01,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9871,0.0129
+W3206285068,Reservoir Computing Using Networks of CMOS Logic Gates,10.1145/3477145.3477163,2021-07-27,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9714,0.0285999999999999
+W4206061946,Generalised Synchronisation for Continuous Time Reservoir Computers,10.2139/ssrn.3987856,2021-01-01,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9896,0.0103999999999999
+W4214664980,Ability to generate output series for Hysteresis Reservoir Computing,10.1109/isocc53507.2021.9614006,2021-10-06,2021,Tlate,2021,1996.0,2021.0,0.0,247.0,247.0,0.9859,0.0141
+W4210322694,Online Algorithms for Polynomial Regression on Physical Reservoir Computers with Noisy Measurements,10.1109/cdc45484.2021.9683633,2021-12-14,2021,TODlate,2021,1996.0,2022.0,1.0,247.0,247.0,0.9721,0.0279
+W3134875254,Input-to-State Representation in Linear Reservoirs Dynamics,10.1109/tnnls.2021.3059389,2022-09-01,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9907,0.0092999999999999
+W3164740676,Discrete-Time Signatures and Randomness in Reservoir Computing,10.1109/tnnls.2021.3076777,2022-11-01,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.99,0.01
+W4206477614,Connecting reservoir computing with statistical forecasting and deep neural networks,10.1038/s41467-021-27715-5,2022-01-11,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9823,0.0177
+W4206478118,Architectural richness in deep reservoir computing,10.1007/s00521-021-06760-7,2022-01-15,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9911,0.0089
+W4220941040,Universal Criticality in Reservoir Computing Using Asynchronous,10.25088/complexsystems.31.1.103,2022-03-15,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9876,0.0123999999999999
+W4223624634,A tighter generalization bound for reservoir computing,10.1063/5.0082258,2022-04-01,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9913,0.0087
+W4281381787,Chip-Firing Reservoir Computing,10.1145/3523089.3523102,2022-02-25,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9974,0.0026
+W4283755062,A 1-Msps 500-Node FORCE Learning Accelerator for Reservoir Computing,10.2299/jsp.26.103,2022-07-01,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9896,0.0103999999999999
+W4292336553,Hardware-Friendly Delayed-Feedback Reservoir for Multivariate Time-Series Classification,10.1109/tcad.2022.3197488,2022-11-01,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.957,0.043
+W4313011521,"Generalised Synchronisations, Embeddings, and Approximations for Continuous Time Reservoir Computers",10.2139/ssrn.4253422,2022-01-01,2022,Tlate,2022,1996.0,2022.0,0.0,247.0,247.0,0.9886,0.0113999999999999
+W1905230301,Real-Time Reservoir Computing Network-Based Systems for Detection Tasks on Visual Contents,10.1109/cicsyn.2015.35,2015-06-01,2015,TODlate,2015,1996.0,2023.0,8.0,247.0,247.0,0.9969,0.0030999999999999
+W3004319431,Reservoir Computing Using Asynchronous Cellular Automata,10.9746/sicetr.56.8,2020-01-01,2020,TODlate,2020,1996.0,2023.0,3.0,247.0,247.0,0.9951,0.0049
+W3033702205,A unified information perceptron using deep reservoir computing,10.1016/j.compeleceng.2020.106705,2020-07-01,2020,TODlate,2020,1996.0,2023.0,3.0,247.0,247.0,0.9807,0.0192999999999999
+W3207651754,Non-instantaneous Information Transfer in Physical Reservoir Computing,10.1007/978-3-030-87993-8_11,2021-01-01,2021,TODlate,2021,1996.0,2023.0,2.0,247.0,247.0,0.9427,0.0573
+W3217427912,Analysis of time series classification of a multi-layer reservoir neural network based on asynchronous cellular automaton neurons with transmission delays,10.1109/cnna49188.2021.9610744,2021-09-29,2021,TODlate,2021,1996.0,2023.0,2.0,247.0,247.0,0.9979,0.0020999999999999
+W4292230848,Error bound characterization for reservoir computing-based OFDM symbol detection,10.1109/icc45855.2022.9839095,2022-05-16,2022,TODlate,2022,1996.0,2023.0,1.0,247.0,247.0,0.9976,0.0023999999999999
+W4308097062,Learning to Compute with Sound in Nonlinear Disordered Cavities,10.1109/metamaterials54993.2022.9920861,2022-09-12,2022,TODlate,2022,1996.0,2023.0,1.0,247.0,247.0,0.9868,0.0131999999999999
+W4317396761,Reservoir Computing for Solving Ordinary Differential Equations,10.1142/s0218213023500306,2023-02-01,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.9654,0.0345999999999999
+W4360846493,Quantum reservoir computing in finite dimensions,10.1103/physreve.107.035306,2023-03-24,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.996,0.004
+W4362637008,Transport in reservoir computing,10.1016/j.physd.2023.133744,2023-07-01,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.993,0.007
+W4384339060,Analogue and Physical Reservoir Computing Using Water Waves: Applications in Power Engineering and Beyond,10.3390/en16145366,2023-07-14,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.971,0.029
+W4386574781,Modular DFR: Digital Delayed Feedback Reservoir Model for Enhancing Design Flexibility,10.1145/3609105,2023-09-09,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.9699,0.0301
+W4387666869,Bridging the Gap Between Reservoirs and Neural Networks,10.1007/978-981-99-5072-0_12,2023-10-17,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.995,0.005
+W4389101728,Forecasting Task Optimization for A New Architecture of MEMS Reservoir Computing Using Stiffness Modulation,10.1109/sensors56945.2023.10325012,2023-10-29,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.9792,0.0208
+W4389953842,The Possibility of Creating a Comfortable Environment using Reservoir Computing,10.12792/icisip2023.040,2023-01-01,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.9203,0.0797
+W4391455264,LUTNet-RC: Look-Up Tables Networks for Reservoir Computing on an FPGA,10.1109/icfpt59805.2023.00024,2023-12-12,2023,Tlate,2023,1996.0,2023.0,0.0,247.0,247.0,0.9755,0.0244999999999999
+W2886959252,Realizing Green Symbol Detection via Reservoir Computing: An Energy-Efficiency Perspective,10.1109/icc.2018.8422425,2018-05-01,2018,TODlate,2018,1996.0,2024.0,6.0,247.0,247.0,0.9916,0.0083999999999999
+W2980580020,FPGA-Based Echo-State Networks,10.1007/978-3-030-26036-1_10,2019-01-01,2019,TODlate,2019,1996.0,2024.0,5.0,247.0,247.0,0.9828,0.0171999999999999
+W2997842110,Deep Reservoir Computing Meets 5G MIMO-OFDM Systems in Symbol Detection,10.1609/aaai.v34i01.5481,2020-04-03,2020,TODlate,2020,1996.0,2024.0,4.0,247.0,247.0,0.9932,0.0068
+W3211805279,Multi-Modeshape Reservoir Computing Using a Continuous MEMS Microbeam,10.1115/detc2021-71659,2021-08-17,2021,TODlate,2021,1996.0,2024.0,3.0,247.0,247.0,0.9871,0.0129
+W4385864412,Nonessentiality of Reservoir’s Fading Memory for Universality of Reservoir Computing,10.1109/tnnls.2023.3298013,2024-01-01,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9843,0.0157
+W4386585541,Reservoir-based 1D convolution: low-training-cost AI,10.1587/transfun.2023eal2050,2024-06-01,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9968,0.0031999999999999
+W4390222631,Implementation of rock-paper-scissors judgment systems with a Ag2S reservoir,10.35848/1347-4065/ad18cf,2024-01-23,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9708,0.0292
+W4390817923,Learning reservoir dynamics with temporal self-modulation,10.1038/s42005-023-01500-w,2024-01-12,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9829,0.0171
+W4391069949,A stochastic optimization technique for hyperparameter tuning in reservoir computing,10.1016/j.neucom.2024.127262,2024-03-01,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9877,0.0122999999999999
+W4393360881,Integrated architecture of ITCAM and reservoir computing for time series data,10.1587/nolta.15.354,2024-01-01,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9633,0.0366999999999999
+W4394564314,Investigating Biologically Plausible Neural Networks for Reservoir Computing Solutions,10.1109/access.2024.3385339,2024-01-01,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9885,0.0114999999999999
+W4400292412,Hardware Implementation of Next Generation Reservoir Computing with RRAM‐Based Hybrid Digital‐Analog System,10.1002/aisy.202400098,2024-07-03,2024,Tlate,2024,1996.0,2024.0,0.0,247.0,247.0,0.9738,0.0262

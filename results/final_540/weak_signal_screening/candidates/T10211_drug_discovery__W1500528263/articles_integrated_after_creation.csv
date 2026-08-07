@@ -1,45 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2949618076,Bayesian Model Based Clustering Analysis: Application to a Molecular Dynamics Trajectory of the HIC‐1 Integrase Catalytic Core.,10.1002/chin.200641214,2006-09-20,2006,Tlate,2006,2004.0,2006.0,0.0,788.0,2015.0
-W2156924285,Molecular Dynamics Simulations of Proteins and Peptides: From Folding to Drug Design,10.2174/138920308783955234,2008-04-01,2008,Tlate,2008,2004.0,2008.0,0.0,788.0,2015.0
-W3174377181,Design Implications for an Ensemble‐based View of Proteins,10.1096/fasebj.22.1_supplement.407.2,2008-03-01,2008,Tlate,2008,2002.0,2008.0,0.0,667.0,2015.0
-W1970094326,"Assessing Energetic Contributions to Binding from a Disordered Region in a Protein−Protein Interaction,",10.1021/bi1008968,2010-10-11,2010,Tlate,2010,2004.0,2010.0,0.0,788.0,2015.0
-W2033080474,Instantaneous Normal Modes as an Unforced Reaction Coordinate for Protein Conformational Transitions,10.1016/j.bpj.2010.01.044,2010-05-01,2010,Tlate,2010,2004.0,2010.0,0.0,788.0,2015.0
-W2043782614,Network models for molecular kinetics and their initial applications to human health,10.1038/cr.2010.57,2010-04-27,2010,Tlate,2010,2004.0,2010.0,0.0,788.0,2015.0
-W1968296962,Quantum clustering and network analysis of MD simulation trajectories to probe the conformational ensembles of protein–ligand interactions,10.1039/c1mb05038a,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,788.0,2015.0
-W2330989754,Free-Energy Landscapes of Protein Domain Movements upon Ligand Binding,10.1021/jp111902t,2011-05-24,2011,Tlate,2011,2004.0,2011.0,0.0,788.0,2015.0
-W2032654082,Conformational selection or induced fit for Brinker and DNA recognition,10.1039/c0cp00701c,2011-01-01,2011,TODlate,2011,2005.0,2012.0,1.0,824.0,2015.0
-W2316089164,Protein Folding and Ligand-Enzyme Binding from Bias-Exchange Metadynamics Simulations,10.2174/1877946811202010079,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,788.0,2015.0
-W2325485462,Functional Dynamics of Proteins Elucidated by Statistical Analysis of Simulation Data,10.2174/1877946811202040443,2012-09-01,2012,Tlate,2012,2005.0,2012.0,0.0,824.0,2015.0
-W4233267928,Functional Dynamics of Proteins Elucidated by Statistical Analysis of Simulation Data,10.2174/1877947611202040443,2012-09-01,2012,Tlate,2012,2005.0,2012.0,0.0,824.0,2015.0
-W2176575843,An Overview and Practical Guide to Building Markov State Models,10.1007/978-94-007-7606-7_2,2014-01-01,2014,Tlate,2014,2005.0,2014.0,0.0,824.0,2015.0
-W2135856306,"Dynamics, flexibility and ligand-induced conformational changes in biological macromolecules: a computational approach",10.4155/fmc.11.159,2011-12-01,2011,TODlate,2011,2002.0,2015.0,4.0,667.0,2015.0
-W2328046800,Physics and Chemistry Based Computational Approach to Conformational Change of Biomolecules,10.1272/manms.9.202,2013-01-01,2013,TODlate,2013,2002.0,2015.0,2.0,667.0,2015.0
-W2094330399,"Detection and characterization of nonspecific, sparsely populated binding modes in the early stages of complexation",10.1002/jcc.23883,2015-03-18,2015,Tlate,2015,2002.0,2015.0,0.0,667.0,2015.0
-W2308046630,Understanding Protein Folding Yields Important Insights into Protein Conformational Change: New Insights into Kinases and GPCRs,10.1096/fasebj.29.1_supplement.356.1,2015-04-01,2015,Tlate,2015,2002.0,2015.0,0.0,667.0,2015.0
-W2429008616,Toward an Enhanced Sampling Molecular Dynamics Method for Studying Ligand-Induced Conformational Changes in Proteins,10.1021/acs.jpcb.5b07816,2015-11-04,2015,Tlate,2015,2002.0,2015.0,0.0,667.0,2015.0
-W2291197537,Revealing the Mechanism for Conformational Changes from Structurally Rich Ensembles,10.1016/j.bpj.2015.11.358,2016-02-01,2016,Tfirst,2016,2016.0,2016.0,0.0,2008.0,2015.0
-W2412471540,Effect of Clustering Algorithm on Establishing Markov State Model for Molecular Dynamics Simulations,10.1021/acs.jcim.6b00181,2016-06-08,2016,Tlate,2016,2002.0,2016.0,0.0,667.0,2015.0
-W2054286068,Extracting Kinetic Models from Single Molecule Experiments by Direct Inference,10.1016/j.bpj.2011.11.3251,2012-01-01,2012,TODlate,2012,2010.0,2017.0,5.0,1294.0,2015.0
-W96999970,Estimation and Validation of Markov Models,10.1007/978-94-007-7606-7_4,2014-01-01,2014,TODlate,2014,2010.0,2017.0,3.0,1294.0,2015.0
-W2760982347,Constructing Markov State Models to elucidate the functional conformational changes of complex biomolecules,10.1002/wcms.1343,2017-10-06,2017,Tlate,2017,2010.0,2017.0,0.0,1294.0,2015.0
-W2767578351,Self-Avoiding Conformational Sampling Based on Histories of Past Conformational Searches,10.1021/acs.jcim.7b00573,2017-11-16,2017,Tlate,2017,2010.0,2017.0,0.0,1294.0,2015.0
-W2783073729,Markov State Models: From an Art to a Science,10.1021/jacs.7b12191,2018-02-02,2018,Tlate,2018,2010.0,2018.0,0.0,1294.0,2015.0
-W2789438936,A probabilistic network model for structural transitions in biomolecules,10.1002/prot.25490,2018-03-24,2018,Tlate,2018,2010.0,2018.0,0.0,1294.0,2015.0
-W2810494635,Predicting Pathways between Distant Configurations for Biomolecules,10.1021/acs.jctc.8b00370,2018-07-02,2018,Tlate,2018,2010.0,2018.0,0.0,1294.0,2015.0
-W2890208798,Protein Conformational Transitions from All-Atom Adaptively Biased Path Optimization,10.1021/acs.jctc.8b00147,2018-09-17,2018,Tlate,2018,2010.0,2018.0,0.0,1294.0,2015.0
-W2890337673,Selection rules on initial structures in parallel cascade selection molecular dynamics affect conformational sampling efficiency,10.1016/j.jmgm.2018.08.014,2018-10-01,2018,Tlate,2018,2010.0,2018.0,0.0,1294.0,2015.0
-W2958122143,Dynamic graphical models of molecular kinetics,10.1073/pnas.1901692116,2019-07-08,2019,Tlate,2019,2010.0,2019.0,0.0,1294.0,2015.0
-W2996308816,Large-Scale Biomolecular Conformational Transitions Explored by a Combined Elastic Network Model and Enhanced Sampling Molecular Dynamics,10.1021/acs.jpclett.9b03399,2019-12-21,2019,Tlate,2019,2010.0,2019.0,0.0,1294.0,2015.0
-W3000308243,pPerturb: A Server for Predicting Long-Distance Energetic Couplings and Mutation-Induced Stability Changes in Proteins via Perturbations,10.1021/acsomega.9b03371,2020-01-09,2020,Tlate,2020,2016.0,2020.0,0.0,2015.0,2015.0
-W3005186073,Automatic Partition of Protein Molecular Dynamics using Coupled Hidden Markov-Ising Models,10.1016/j.bpj.2019.11.904,2020-02-01,2020,Tlate,2020,2016.0,2020.0,0.0,2015.0,2015.0
-W3043595563,Understanding the Impacts of Conformational Dynamics on the Regulation of Protein–Protein Association by a Multiscale Simulation Method,10.1021/acs.jctc.0c00439,2020-07-15,2020,Tlate,2020,2016.0,2020.0,0.0,2015.0,2015.0
-W3083778208,Sapphire-Based Clustering,10.1021/acs.jctc.0c00604,2020-09-09,2020,Tlate,2020,2016.0,2020.0,0.0,2015.0,2015.0
-W3216084429,Accurate Description of Protein–Protein Recognition and Protein Aggregation with the Implicit-Solvent-Based PACSAB Protein Model,10.3390/polym13234172,2021-11-29,2021,Tlate,2021,2016.0,2021.0,0.0,2015.0,2015.0
-W2409199570,Flexible Backbone Sampling Methods to Model and Design Protein Alternative Conformations,10.1016/b978-0-12-394292-0.00004-7,2013-01-01,2013,TOAlate,2013,2016.0,2023.0,10.0,2015.0,2015.0
-W3006884662,Modulation of Toroidal Proteins Dynamics in Favor of Functional Mechanisms upon Ligand Binding,10.1016/j.bpj.2020.01.046,2020-04-01,2020,TODlate,2020,2016.0,2023.0,3.0,2015.0,2015.0
-W3167602394,"Macromolecular crowding effects on electrostatic binding affinity: Fundamental insights from theoretical, idealized models",10.1063/5.0042082,2021-06-10,2021,TODlate,2021,2016.0,2023.0,2.0,2015.0,2015.0
-W4385948818,Nonmonotonic Modulation of the Protein–Ligand Recognition Event by Inert Crowders,10.1021/acs.jpcb.3c03946,2023-08-17,2023,Tlate,2023,2016.0,2023.0,0.0,2015.0,2015.0
-W4393551964,Supplementary data for: Tackling hysteresis in conformational sampling --- how to be forgetful with MEMENTO,10.5281/zenodo.7567883,2023-01-25,2023,Tlate,2023,2016.0,2023.0,0.0,2015.0,2015.0
-W4393885831,Supplementary data for: Tackling hysteresis in conformational sampling --- how to be forgetful with MEMENTO,10.5281/zenodo.7567882,2023-04-21,2023,Tlate,2023,2016.0,2023.0,0.0,2015.0,2015.0
-W3119087029,A kinetic ensemble of the Alzheimer’s Aβ peptide,10.1038/s43588-020-00003-w,2021-01-14,2021,TODlate,2021,2016.0,2024.0,3.0,2015.0,2015.0
-W4400225082,Constrained hidden Markov models reveal further Hsp90 protein states,10.1088/1367-2630/ad5def,2024-07-01,2024,Tlate,2024,2016.0,2024.0,0.0,2015.0,2015.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2755903007,NAOMInova: Interactive Geometric Analysis of Noncovalent Interactions in Macromolecular Structures,10.1021/acs.jcim.7b00291,2017-09-11,2017,TOAlate,2017,2022.0,2023.0,6.0,2257.0,2257.0,0.964,0.036
+W4385563362,The NCIWEB Server: A Novel Implementation of the Noncovalent Interactions Index for Biomolecular Systems,10.1021/acs.jcim.3c00271,2023-08-04,2023,Tlate,2023,2022.0,2023.0,0.0,2257.0,2257.0,0.9993,0.0007
+W2755181646,The BioFragment Database (BFDb): An open-data platform for computational chemistry analysis of noncovalent interactions,10.1063/1.5001028,2017-09-11,2017,TOAlate,2017,2022.0,2024.0,7.0,2257.0,2257.0,0.9992,0.0008
+W3188536111,Ensemble epistasis: thermodynamic origins of nonadditivity between mutations,10.1093/genetics/iyab105,2021-07-13,2021,TOAlate,2021,2022.0,2024.0,3.0,2257.0,2257.0,0.9952,0.0048
+W4400275597,Are Protein Conformational Ensembles in Agreement with Experimental Data? A Geometrical Interpretation of the Problem,10.1021/acs.jcim.4c00582,2024-07-03,2024,Tlate,2024,2022.0,2024.0,0.0,2257.0,2257.0,0.9962,0.0038
+W4393378069,Multilevel superposition for deciphering the conformational variability of protein ensembles,10.1093/bib/bbae137,2024-03-27,2024,TODlate,2024,2022.0,2025.0,1.0,2257.0,2257.0,0.9982,0.0018

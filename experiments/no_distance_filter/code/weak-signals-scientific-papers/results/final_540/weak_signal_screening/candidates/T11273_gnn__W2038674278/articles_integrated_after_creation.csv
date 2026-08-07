@@ -1,0 +1,107 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+W1557395006,An Algorithm to Discover the k-Clique Cover in Networks,10.1007/978-3-642-04686-5_30,2009-01-01,2009,Tlate,2009,2008.0,2009.0,0.0,15.0,15.0
+W2046270811,"A scalable, parallel algorithm for maximal clique enumeration",10.1016/j.jpdc.2009.01.003,2009-04-01,2009,Tlate,2009,2008.0,2009.0,0.0,15.0,15.0
+W2131804386,A Distributed Algorithm to Enumerate All Maximal Cliques in MapReduce,10.1109/fcst.2009.30,2009-12-01,2009,Tlate,2009,2008.0,2009.0,0.0,15.0,15.0
+W2070593017,Finding maximal cliques in massive networks by H*-graph,10.1145/1807167.1807217,2010-06-06,2010,Tlate,2010,2008.0,2010.0,0.0,15.0,15.0
+W1998341696,Finding maximal cliques in massive networks,10.1145/2043652.2043654,2011-12-01,2011,Tlate,2011,2008.0,2011.0,0.0,15.0,15.0
+W2107567557,Dense Subgroup Identifying in Social Network,10.1109/asonam.2011.62,2011-07-01,2011,Tlate,2011,2008.0,2011.0,0.0,15.0,15.0
+W2170283779,A parallel computing model for large-graph mining with MapReduce,10.1109/icnc.2011.6022061,2011-07-01,2011,Tlate,2011,2008.0,2011.0,0.0,15.0,15.0
+W2571329707,Listing All Maximal Cliques in Large Sparse Real-World Graphs,10.1007/978-3-642-20662-7_31,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,15.0,15.0
+W2765568314,"The Maximum Clique Enumeration Problem: Algorithms, Applications and Implementations",10.1007/978-3-642-21260-4_30,2011-01-01,2011,Tlate,2011,2008.0,2011.0,0.0,15.0,15.0
+W1963605141,Fast algorithms for maximal clique enumeration with limited memory,10.1145/2339530.2339724,2012-08-12,2012,Tlate,2012,2008.0,2012.0,0.0,15.0,15.0
+W1975976975,"The maximum clique enumeration problem: algorithms, applications, and implementations",10.1186/1471-2105-13-s10-s5,2012-06-01,2012,Tlate,2012,2008.0,2012.0,0.0,15.0,15.0
+W1970267553,Parallel $(k)$-Clique Community Detection on Large-Scale Networks,10.1109/tpds.2012.229,2013-08-01,2013,Tlate,2013,2008.0,2013.0,0.0,15.0,15.0
+W2117144696,As Strong as the Weakest Link:Mining Diverse Cliques in Weighted Graphs,10.1007/978-3-642-40988-2_34,2013-01-01,2013,Tlate,2013,2008.0,2013.0,0.0,15.0,15.0
+W1968537206,pbitMCE: A bit-based approach for maximal clique enumeration on multicore processors,10.1109/padsw.2014.7097844,2014-12-01,2014,Tlate,2014,2008.0,2014.0,0.0,15.0,15.0
+W2034600790,Maximal clique enumeration for large graphs on hadoop framework,10.1145/2567634.2567640,2014-02-16,2014,Tlate,2014,2008.0,2014.0,0.0,15.0,15.0
+W2046813095,Distributed Maximal Clique Computation,10.1109/bigdata.congress.2014.31,2014-06-01,2014,Tlate,2014,2008.0,2014.0,0.0,15.0,15.0
+W1594951361,Fast Algorithms for the Maximum Clique Problem on Massive Graphs with Applications to Overlapping Community Detection,10.1080/15427951.2014.986778,2015-05-13,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W1823437338,Parallel Maximum Clique Algorithms with Applications to Network Analysis,10.1137/14100018x,2015-01-01,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W2054560566,Scalable Large Near-Clique Detection in Large-Scale Networks via Sampling,10.1145/2783258.2783385,2015-08-10,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W2123479816,Mining maximal cliques from a large graph using MapReduce: Tackling highly uneven subproblem sizes,10.1016/j.jpdc.2014.08.011,2015-05-01,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W2245576938,Improved Ant Colony Algorithm for Finding the Maximum Clique in Social Network,10.1109/cscloud.2015.31,2015-11-01,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W2294493572,Finding Maximal Quasi-cliques Containing a Target Vertex in a Graph,10.5220/0005498400050015,2015-01-01,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W3121254182,CLIQUE COMMUNITIES IN SOCIAL NETWORKS,10.1142/9789814696357_0019,2015-10-30,2015,Tlate,2015,2008.0,2015.0,0.0,15.0,15.0
+W2291787827,Improved hidden clique detection by optimal linear fusion of multiple adjacency matrices,10.1109/acssc.2015.7421399,2015-11-01,2015,TODlate,2015,2008.0,2016.0,1.0,15.0,15.0
+W2398397658,Finding All Maximal Cliques in Very Large Social Networks,10.5441/002/edbt.2016.18,2016-01-01,2016,Tlate,2016,2008.0,2016.0,0.0,15.0,15.0
+W2494091421,Parallelizing Maximal Clique Enumeration Over Graph Data,10.1007/978-3-319-32049-6_16,2016-01-01,2016,Tlate,2016,2008.0,2016.0,0.0,15.0,15.0
+W2586960418,Efficient Maximal Clique Enumeration Over Graph Data,10.1007/s41019-017-0033-5,2016-12-01,2016,Tlate,2016,2008.0,2016.0,0.0,15.0,15.0
+W1994471836,Percolation Computation in Complex Networks,10.1109/asonam.2012.54,2012-08-01,2012,TOAlate,2012,2014.0,2017.0,5.0,60.0,15.0
+W2579912193,An enhanced bitstring encoding for exact maximum clique search in sparse graphs,10.1080/10556788.2017.1281924,2017-01-30,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2606045276,CCCG: Clique Conversion Ratio Driven Clustering of Graphs,10.1007/978-3-319-57529-2_59,2017-01-01,2017,Tlate,2017,2014.0,2017.0,0.0,60.0,15.0
+W2610610869,Frequency-driven tabu search for the maximum s-plex problem,10.1016/j.cor.2017.05.005,2017-10-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2613283881,Detecting Bases of Maximal Cliques in a Graph,10.1007/978-981-10-5041-1_64,2017-01-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2613359133,Approaches for finding cohesive subgroups in large‐scale social networks via maximum k‐plex detection,10.1002/net.21745,2017-05-12,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2614971541,Mining Maximal Cliques on Dynamic Graphs Efficiently by Local Strategies,10.1109/icde.2017.53,2017-04-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2616489904,A linear time algorithm for maximal clique enumeration in large sparse graphs,10.1016/j.ipl.2017.05.005,2017-09-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2740538933,Cardinality Encodings for Graph Optimization Problems,10.24963/ijcai.2017/91,2017-08-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2750598393,Finding the maximum clique in massive graphs,10.14778/3137628.3137660,2017-08-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2752865722,Developing an Efficient Clique-Based Algorithm for Community Detection in Large Graphs,10.1007/978-3-319-64861-3_18,2017-08-31,2017,Tlate,2017,2014.0,2017.0,0.0,60.0,15.0
+W2780870264,Maximal clique enumeration with data-parallel primitives,10.1109/ldav.2017.8231847,2017-10-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2896759423,A Fast Algorithm for Enumerating Maximal Cliques in Large Scale Network,10.1109/indicon.2017.8488050,2017-12-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2963760377,Assessing the Computational Complexity of Multi-layer Subgraph Detection,10.1007/978-3-319-57586-5_12,2017-01-01,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W4295332481,A Fast Algorithm to Compute Maximum &lt;i&gt;k&lt;/i&gt;-Plexes in Social Network Analysis,10.1609/aaai.v31i1.10655,2017-02-12,2017,Tlate,2017,2008.0,2017.0,0.0,15.0,15.0
+W2188594820,The Hierarchical Structure and Bridging Member of k-Clique Community,10.14257/ijdta.2014.7.3.18,2014-06-30,2014,TODlate,2014,2008.0,2018.0,4.0,15.0,15.0
+W2417072673,k-Cliques mining in dynamic social networks based on triadic formal concept analysis,10.1016/j.neucom.2015.10.141,2016-10-01,2016,TODlate,2016,2008.0,2018.0,2.0,15.0,15.0
+W2809323004,D2K,10.1145/3219819.3220093,2018-07-19,2018,Tlate,2018,2008.0,2018.0,0.0,15.0,15.0
+W2893858558,Implementation of a maximum clique search procedure on CUDA,10.1007/s10732-018-9393-x,2018-09-24,2018,Tlate,2018,2008.0,2018.0,0.0,15.0,15.0
+W2895491102,Solving the Maximal Clique Problem on Compressed Graphs,10.1007/978-3-030-01851-1_5,2018-01-01,2018,Tlate,2018,2008.0,2018.0,0.0,15.0,15.0
+W2901984886,"Detecting (k,r)-Clique Communities from Social Networks",10.1007/978-981-13-1328-8_75,2018-11-29,2018,Tlate,2018,2008.0,2018.0,0.0,15.0,15.0
+W2916274160,Maximal Labelled-Clique and Click-Biclique Problems for Networked Community Detection,10.1109/glocom.2018.8647563,2018-12-01,2018,Tlate,2018,2008.0,2018.0,0.0,15.0,15.0
+W2964107726,MST in O(1) Rounds of Congested Clique,10.1137/1.9781611975031.167,2018-01-01,2018,Tlate,2018,2008.0,2018.0,0.0,15.0,15.0
+W2853587728,Counting cliques in parallel without a cluster: Engineering a fork/join algorithm for shared-memory platforms,10.1016/j.ins.2018.07.018,2019-09-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2897305385,A new decomposition technique for maximal clique enumeration for sparse graphs,10.1016/j.tcs.2018.10.014,2019-05-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2904922632,Fine-Grained Search Space Classification for Hard Enumeration Variants of Subset Problems,10.1609/aaai.v33i01.33012314,2019-07-17,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2941562644,Fast Maximal Clique Enumeration for Real-World Graphs,10.1007/978-3-030-18576-3_38,2019-01-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2946862025,A memory efficient maximal clique enumeration method for sparse graphs with a parallel implementation,10.1016/j.parco.2019.05.005,2019-09-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2963996605,Incremental maintenance of maximal cliques in a dynamic graph,10.1007/s00778-019-00540-5,2019-04-12,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2969728202,Efficient Distributed k-clique Mining for Large Networks Using MapReduce,10.1109/tkde.2019.2936027,2019-01-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2970804129,Vertex Selection Heuristics in Branch-and-Bound Algorithms for the Maximum k-Plex Problem,10.1142/s0218213019500155,2019-08-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2980195258,Using Maximum Weighted Cliques in the Detection of Sub-communities’ Behaviors in OSNs,10.1007/978-3-030-32523-7_38,2019-10-10,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2983707286,Finding a Maximum Clique in Dense Graphs via χ2 Statistics,10.1145/3357384.3358126,2019-11-03,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W3118640416,The Analysis of Sub-Communities Behavior in Social Networks,10.15864/ajse.1103,2019-06-01,2019,Tlate,2019,2008.0,2019.0,0.0,15.0,15.0
+W2964114347,On the maximum small-world subgraph problem,10.1016/j.ejor.2019.07.042,2020-02-01,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3005197571,Diversified top-k maximal clique detection in Social Internet of Things,10.1016/j.future.2020.02.023,2020-06-01,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3046517623,Parallelizing Maximal Clique Enumeration on Modern Manycore Processors,10.1109/ipdpsw50202.2020.00047,2020-05-01,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3084947387,Manycore clique enumeration with fast set intersections,10.14778/3407790.3407853,2020-08-01,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3085905777,Finding large diverse communities on networks,10.14778/3407790.3407846,2020-08-01,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3138571248,Testing a Heuristic Algorithm for Finding a Maximum Clique on DIMACS and Facebook Graphs,10.37394/23203.2020.15.11,2020-03-31,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3176204427,Finding Pseudo-Cliques with Core Nodes Based on Formal Concept Analysis,10.1109/csci51800.2020.00058,2020-12-01,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W3198466686,Isolation concepts applied to temporal clique enumeration,10.1017/nws.2020.38,2020-10-16,2020,Tlate,2020,2008.0,2020.0,0.0,15.0,15.0
+W2282623040,CLIQUE COMMUNITIES IN SOCIAL NETWORKS,10.1142/9789814407724_0020,2012-10-08,2012,TODlate,2012,2008.0,2021.0,9.0,15.0,15.0
+W3007436284,Parallel Clique Counting and Peeling Algorithms,10.1137/1.9781611976830.13,2021-01-01,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3087053539,Compact structure for sparse undirected graphs based on a clique graph partition,10.1016/j.ins.2020.09.010,2021-01-01,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3136926519,Accelerating the Bron-Kerbosch Algorithm for Maximal Clique Enumeration Using GPUs,10.1109/tpds.2021.3067053,2021-09-01,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3156065822,Efficient Reductions and a Fast Algorithm of Maximum Weighted Independent Set,10.1145/3442381.3450130,2021-04-19,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3156116725,Mining Largest Maximal Quasi-Cliques,10.1145/3446637,2021-04-15,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3159553305,A meta-algorithm for finding large k-plexes,10.1007/s10115-021-01570-8,2021-05-01,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3160461940,Incrementally Finding the Vertices Absent from the Maximum Independent Sets,10.1007/978-3-030-75762-5_34,2021-01-01,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3164483843,Discovering the maximum k-clique on social networks using bat optimization algorithm,10.1186/s40649-021-00087-y,2021-02-02,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3185437794,Learning Heuristics for the Maximum Clique Enumeration Problem Using Higher-Order Graph Structures,10.1109/siu53274.2021.9477866,2021-06-09,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3197484625,GraphMineSuite,10.14778/3476249.3476252,2021-07-01,2021,Tlate,2021,2008.0,2021.0,0.0,15.0,15.0
+W3204485789,On fast enumeration of maximal cliques in large graphs,10.1016/j.eswa.2021.115915,2022-01-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W3210994262,"Finding a Concise, Precise, and Exhaustive Set of Near Bi-Cliques in Dynamic Graphs",10.1145/3488560.3498390,2022-02-11,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4224326468,Lightning Fast and Space Efficient k-clique Counting,10.1145/3485447.3512167,2022-04-25,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4229364000,Rough maximal cliques enumeration in incomplete graphs based on partially-known concept learning,10.1016/j.neucom.2021.08.160,2022-07-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4231112007,Maximal clique enumeration problem on graphs: status and challenges,10.1360/ssi-2021-0155,2022-04-14,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4281767268,Fast Maximal Clique Enumeration on Uncertain Graphs: A Pivot-based Approach,10.1145/3514221.3526143,2022-06-10,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4282981834,Parallel K-clique counting on GPUs,10.1145/3524059.3532382,2022-06-28,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4288855015,A local dense decision-making method for solving the maximum clique problem in large-scale undirected graphs,10.1016/j.compeleceng.2022.108220,2022-09-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4289533829,Efficient $k-\text{clique}$ Listing with Set Intersection Speedup,10.1109/icde53745.2022.00192,2022-05-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4289534018,Colorful h-star Core Decomposition,10.1109/icde53745.2022.00239,2022-05-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4289866503,Maximal Directed Quasi -Clique Mining,10.1109/icde53745.2022.00188,2022-05-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4289866563,Querying Maximum Quasi-independent Set by Pay-and-Recycle,10.1109/icde53745.2022.00069,2022-05-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W4313049505,Efficient maximum k -plex computation over large sparse graphs,10.14778/3565816.3565817,2022-10-01,2022,Tlate,2022,2008.0,2022.0,0.0,15.0,15.0
+W2997922658,Learning fine-grained search space pruning and heuristics for combinatorial optimization,10.1007/s10732-023-09512-z,2023-05-08,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4313429660,A Spectral Algorithm for Finding Maximum Cliques in Dense Random Intersection Graphs,10.1007/978-3-031-23101-8_2,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4319944882,Learning Heuristics for the Maximum Clique Enumeration Problem Using Low Dimensional Representations,10.1007/978-3-031-26303-3_21,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4380433246,Scaling Up k-Clique Densest Subgraph Detection,10.1145/3588923,2023-05-26,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4385270374,"Neighborhood Skyline on Graphs: Concepts, Algorithms and Applications",10.1109/icde55515.2023.00051,2023-04-01,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4385585397,Maximum Clique Enumeration on the GPU,10.1109/ipdpsw59300.2023.00047,2023-05-01,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4385768098,Uncovering the Largest Community in Social Networks at Scale,10.24963/ijcai.2023/250,2023-08-01,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4388164817,Clique-TF-IDF: A New Partitioning Framework Based on Dense Substructures,10.1007/978-3-031-47546-7_27,2023-01-01,2023,Tlate,2023,2008.0,2023.0,0.0,15.0,15.0
+W4393147803,"Optimal Quasi-clique: Hardness, Equivalence with Densest-k-Subgraph, and Quasi-partitioned Community Mining",10.1609/aaai.v38i8.28705,2024-03-24,2024,Tlate,2024,2008.0,2024.0,0.0,15.0,15.0
+W4396757548,A Similarity-based Approach for Efficient Large Quasi-clique Detection,10.1145/3589334.3645374,2024-05-13,2024,Tlate,2024,2008.0,2024.0,0.0,15.0,15.0
+W4399174484,A Counting-based Approach for Efficient k-Clique Densest Subgraph Discovery,10.1145/3654922,2024-05-29,2024,Tlate,2024,2008.0,2024.0,0.0,15.0,15.0
+W4399282313,Differentiating Set Intersections in Maximal Clique Enumeration by Function and Subproblem Size,10.1145/3650200.3656607,2024-05-30,2024,Tlate,2024,2008.0,2024.0,0.0,15.0,15.0
+W4399371108,Faster maximal clique enumeration in large real-world link streams,10.7155/jgaa.v28i1.2932,2024-01-01,2024,Tlate,2024,2008.0,2024.0,0.0,15.0,15.0

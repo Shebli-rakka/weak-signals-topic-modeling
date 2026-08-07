@@ -3,43 +3,42 @@
   "candidate_id": "T10320_neural_networks__W1529155465",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TOAlate": 3,
-      "TODlate": 11,
-      "Tlate": 97
+      "Tfirst": 2,
+      "Tlate": 2
     },
-    "articles_at_topic_creation": 6,
-    "articles_in_same_final_topic": 116,
-    "articles_integrated_after_creation": 111,
+    "articles_at_topic_creation": 8,
+    "articles_in_same_final_topic": 7,
+    "articles_integrated_after_creation": 4,
     "creation_taxonomy_counts": {
       "TOAfirst": 2,
-      "Tfirst": 4
+      "Tfirst": 6
     }
   },
   "date": "1988-07-24",
   "doi": "10.21236/ada219114",
-  "max_agreement_ratio": 0.8888888888888888,
-  "max_toa_votes": 8,
-  "max_toafirst_votes": 8,
-  "max_toalate_votes": 1,
-  "n_supporting_settings": 8,
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 9,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 10,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 168,
+    "config_id": 176,
     "hdbscan_min_cluster_size": 5,
     "hdbscan_min_samples": 5,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs5",
+    "setting_id": "d30_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1988,
     "TI": 1989.0,
     "TT": 1989.0,
-    "final_global_topic_id": 1588.0,
-    "global_topic_id_at_TI": 178.0,
+    "final_global_topic_id": 397.0,
+    "global_topic_id_at_TI": 160.0,
     "integration_delay_years": 1.0,
     "taxonomy_case": "TOAfirst"
   },

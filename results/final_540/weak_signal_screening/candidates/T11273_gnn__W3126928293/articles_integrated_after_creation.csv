@@ -1,0 +1,167 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W3168925038,Graph Barlow Twins: A self-supervised representation learning framework for graphs,10.1016/j.knosys.2022.109631,2022-11-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9994,0.0006
+W3185645213,Group Contrastive Self-Supervised Learning on Graphs,10.1109/tpami.2022.3177295,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9991,0.0009
+W3196436997,Negative sampling strategies for contrastive self-supervised learning of graph representations,10.1016/j.sigpro.2021.108310,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9996,0.0003999999999999
+W3199755688,AutoGCL: Automated Graph Contrastive Learning via Learnable View Generators,10.1609/aaai.v36i8.20871,2022-06-28,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9994,0.0006
+W4212805283,CCGL: Contrastive Cascade Graph Learning,10.1109/tkde.2022.3151829,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4213045933,Bringing Your Own View,10.1145/3488560.3498416,2022-02-11,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4221023051,SimGRACE: A Simple Framework for Graph Contrastive Learning without Data Augmentation,10.1145/3485447.3512156,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4221139060,Adversarial Graph Contrastive Learning with Information Regularization,10.1145/3485447.3512183,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4224311348,Dual Space Graph Contrastive Learning,10.1145/3485447.3512211,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4224324140,Augmentations in Graph Contrastive Learning: Current Methodological Flaws &amp; Towards Better Practices,10.1145/3485447.3512200,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9989,0.0010999999999999
+W4225287123,Graph Fine-Grained Contrastive Representation Learning,10.1109/icassp43922.2022.9746085,2022-05-23,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4283796272,Simple Unsupervised Graph Representation Learning,10.1609/aaai.v36i7.20748,2022-06-28,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9937,0.0062999999999999
+W4283817487,SAIL: Self-Augmented Graph Contrastive Learning,10.1609/aaai.v36i8.20875,2022-06-28,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9988,0.0011999999999999
+W4285601729,Bootstrapping Informative Graph Augmentation via A Meta Learning Approach,10.24963/ijcai.2022/416,2022-07-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.991,0.009
+W4285601971,Proximity Enhanced Graph Neural Networks with Channel Contrast,10.24963/ijcai.2022/340,2022-07-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4285606143,Rethinking the Promotion Brought by Contrastive Learning to Semi-Supervised Node Classification,10.24963/ijcai.2022/395,2022-07-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9978,0.0021999999999999
+W4285606903,RoSA: A Robust Self-Aligned Framework for Node-Node Graph Contrastive Learning,10.24963/ijcai.2022/527,2022-07-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9994,0.0006
+W4290874851,M-Mix,10.1145/3534678.3539248,2022-08-14,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9985,0.0014999999999999
+W4290878031,COSTA,10.1145/3534678.3539425,2022-08-14,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4292423649,X-GOAL,10.1145/3511808.3557490,2022-10-17,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,1.0,0.0
+W4292939076,Self-supervised graph representation learning via positive mining,10.1016/j.ins.2022.08.063,2022-09-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9611,0.0389
+W4293254877,Relational Self-Supervised Learning on Graphs,10.1145/3511808.3557428,2022-10-17,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4293261826,JGCL: Joint Self-Supervised and Supervised Graph Contrastive Learning,10.1145/3487553.3524722,2022-04-25,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4294791358,Weight-Aware Graph Contrastive Learning,10.1007/978-3-031-15931-2_59,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9937,0.0062999999999999
+W4297180791,Negative samples selecting strategy for graph contrastive learning,10.1016/j.ins.2022.09.024,2022-10-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9994,0.0006
+W4308494401,Adaptive Multi-layer Contrastive Graph Neural Networks,10.1007/s11063-022-11064-5,2022-11-03,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,1.0,0.0
+W4312513550,Node Representation Learning in Graph via Node-to-Neighbourhood Mutual Information Maximization,10.1109/cvpr52688.2022.01612,2022-06-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4312544884,Generative Subgraph Contrast for Self-Supervised Graph Representation Learning,10.1007/978-3-031-20056-4_6,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4312613347,Towards Powerful Graph Contrastive Learning without Negative Examples,10.1109/ijcnn55064.2022.9892636,2022-07-18,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9996,0.0003999999999999
+W4312878849,HCL: Improving Graph Representation with Hierarchical Contrastive Learning,10.1007/978-3-031-19433-7_7,2022-01-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4318148339,Predictive Masking for Semi-Supervised Graph Contrastive Learning,10.1109/bigdata55660.2022.10020970,2022-12-17,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9994,0.0006
+W4318823295,Unifying Graph Contrastive Learning with Flexible Contextual Scopes,10.1109/icdm54844.2022.00090,2022-11-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4366310139,Contrastive Graph Convolutional Networks with Degree-specific Augmentation,10.1109/ictai56018.2022.00094,2022-10-01,2022,Tlate,2022,2021.0,2022.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W3163779489,Learning graph representation by aggregating subgraphs via mutual information maximization,10.1016/j.neucom.2023.126392,2023-09-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,1.0,0.0
+W4308732418,Ada-MIP: Adaptive Self-supervised Graph Representation Learning via Mutual Information and Proximity Optimization,10.1145/3568165,2023-04-07,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4309719954,SMGCL: Semi-supervised Multi-view Graph Contrastive Learning,10.1016/j.knosys.2022.110120,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4310012576,Unsupervised graph-level representation learning with hierarchical contrasts,10.1016/j.neunet.2022.11.019,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9996,0.0003999999999999
+W4311544236,AdaNS: Adaptive negative sampling for unsupervised graph representation learning,10.1016/j.patcog.2022.109266,2023-04-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4315650918,Correction to: Meso-Scale Electrodynamic Coupling of the Earth Magnetosphere-Ionosphere System,10.1007/s11214-022-00947-7,2023-01-11,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9685,0.0314999999999999
+W4317987615,Graph Representation Learning With Adaptive Metric,10.1109/tnse.2023.3239661,2023-07-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,1.0,0.0
+W4318617616,Graph Contrastive Learning with Implicity Augmentations,10.2139/ssrn.4331194,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9185,0.0815
+W4320828694,Generating Counterfactual Hard Negative Samples for Graph Contrastive Learning,10.1145/3543507.3583499,2023-04-30,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9994,0.0006
+W4321206894,Dual-channel graph contrastive learning for self-supervised graph-level representation learning,10.1016/j.patcog.2023.109448,2023-07-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9988,0.0011999999999999
+W4321460685,Cluster-aware multiplex InfoMax for unsupervised graph representation learning,10.1016/j.neucom.2023.02.036,2023-05-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4321480027,Self-Supervised Graph Structure Refinement for Graph Neural Networks,10.1145/3539597.3570455,2023-02-27,2023,Tfirst,2023,2023.0,2023.0,0.0,663.0,441.0,1.0,0.0
+W4322503868,SimGRL: a simple self-supervised graph representation learning framework via triplets,10.1007/s40747-023-00997-6,2023-02-27,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4322766222,Graph representation learning via redundancy reduction,10.1016/j.neucom.2023.02.062,2023-05-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4327791897,Cross-Scale Contrastive Triplet Networks for Graph Representation Learning,10.2139/ssrn.4391362,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4328031094,Towards Generalizable Graph Contrastive Learning: An Information Theory Perspective,10.2139/ssrn.4383370,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9874,0.0125999999999999
+W4362632778,Graph contrastive learning with implicit augmentations,10.1016/j.neunet.2023.04.001,2023-06-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4365398184,Adversarial Hard Negative Generation for Complementary Graph Contrastive Learning,10.1137/1.9781611977653.ch19,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9953,0.0047
+W4365802897,MPGCL: Multi-perspective Graph Contrastive Learning,10.1007/978-3-031-30675-4_25,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4366127937,Graph Contrastive Learning with Intrinsic Augmentations,10.1007/978-981-99-1549-1_27,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9996,0.0003999999999999
+W4367047131,Self-Supervised Teaching and Learning of Representations on Graphs,10.1145/3543507.3583441,2023-04-30,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,1.0,0.0
+W4367047175,Graph Self-supervised Learning with Augmentation-aware Contrastive Learning,10.1145/3543507.3583246,2023-04-30,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9986,0.0013999999999999
+W4367147048,Multiplex Graph Representation Learning Via Dual Correlation Reduction,10.1109/tkde.2023.3268069,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9946,0.0053999999999999
+W4367359660,Progressive Hard Negative Masking: From Global Uniformity to Local Tolerance,10.1109/tkde.2023.3269795,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9938,0.0061999999999999
+W4372266025,Graph Contrastive Learning with Learnable Graph Augmentation,10.1109/icassp49357.2023.10095511,2023-06-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9991,0.0009
+W4375868812,Select The Best: Enhancing Graph Representation with Adaptive Negative Sample Selection,10.1109/icassp49357.2023.10095586,2023-06-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9991,0.0009
+W4377133995,Triplet teaching graph contrastive networks with self-evolving adaptive augmentation,10.1016/j.patcog.2023.109687,2023-10-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4378531039,A Graph Contrastive Learning Framework with Adaptive Augmentation and Encoding for Unaligned Views,10.1007/978-3-031-33377-4_8,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4378531111,Multi-Augmentation Contrastive Learning as Multi-Objective Optimization for Graph Neural Networks,10.1007/978-3-031-33377-4_38,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.999,0.001
+W4378676928,Robust Hypergraph-Augmented Graph Contrastive Learning for Graph Self-Supervised Learning,10.1145/3590003.3590053,2023-03-17,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.999,0.001
+W4379644927,Cross-view graph contrastive learning with hypergraph,10.1016/j.inffus.2023.101867,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4381786121,Towards Effective and Robust Graph Contrastive Learning with Graph Autoencoding,10.1109/tkde.2023.3288280,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9916,0.0083999999999999
+W4382202568,Graph Component Contrastive Learning for Concept Relatedness Estimation,10.1609/aaai.v37i11.26568,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9797,0.0202999999999999
+W4382203390,Neighbor Contrastive Learning on Learnable Graph Augmentation,10.1609/aaai.v37i8.26168,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9628,0.0372
+W4382239090,Attribute and Structure Preserving Graph Contrastive Learning,10.1609/aaai.v37i6.25858,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9991,0.0009
+W4382239158,Eliciting Structural and Semantic Global Knowledge in Unsupervised Graph Contrastive Learning,10.1609/aaai.v37i6.25898,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9953,0.0047
+W4382239296,Wiener Graph Deconvolutional Network Improves Graph Self-Supervised Learning,10.1609/aaai.v37i6.25870,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9877,0.0122999999999999
+W4382239590,MA-GCL: Model Augmentation Tricks for Graph Contrastive Learning,10.1609/aaai.v37i4.25547,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9946,0.0053999999999999
+W4382317733,ImGCL: Revisiting Graph Contrastive Learning on Imbalanced Node Classification,10.1609/aaai.v37i9.26319,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9861,0.0139
+W4382318032,Spectral Feature Augmentation for Graph Contrastive Learning and Beyond,10.1609/aaai.v37i9.26336,2023-06-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9773,0.0227
+W4382655160,GCL: Contrastive learning instead of graph convolution for node classification,10.1016/j.neucom.2023.126491,2023-09-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4383369021,ConCur: Self-supervised graph representation based on contrastive learning with curriculum negative sampling,10.1016/j.neucom.2023.126525,2023-09-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4385283685,Fast Unsupervised Graph Embedding via Graph Zoom Learning,10.1109/icde55515.2023.00196,2023-04-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9996,0.0003999999999999
+W4385567636,HomoGCL: Rethinking Homophily in Graph Contrastive Learning,10.1145/3580305.3599380,2023-08-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9977,0.0022999999999999
+W4385568031,Contrastive Cross-scale Graph Knowledge Synergy,10.1145/3580305.3599286,2023-08-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4385568070,"BatchSampler: Sampling Mini-Batches for Contrastive Learning in Vision, Language, and Graphs",10.1145/3580305.3599263,2023-08-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9937,0.0062999999999999
+W4385568076,Graph Contrastive Learning with Generative Adversarial Network,10.1145/3580305.3599370,2023-08-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4385568127,B 2 -Sampling: Fusing Balanced and Biased Sampling for Graph Contrastive Learning,10.1145/3580305.3599262,2023-08-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4385654064,Local-Global Fusion Augmented Graph Contrastive Learning Based on Generative Models,10.1007/978-3-031-40292-0_6,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4385654332,Graph Contrastive Learning Method with Sample Disparity Constraint and Feature Structure Graph for Node Classification,10.1007/978-3-031-40292-0_24,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4385768079,Multi-View Robust Graph Representation Learning for Graph Classification,10.24963/ijcai.2023/449,2023-08-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9991,0.0009
+W4385768196,Multi-Scale Subgraph Contrastive Learning,10.24963/ijcai.2023/246,2023-08-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9917,0.0082999999999999
+W4386134438,Self-supervised contrastive graph representation with node and graph augmentation,10.1016/j.neunet.2023.08.039,2023-10-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.99,0.01
+W4386160517,Graph Information Interaction on Feature and Structure via Cross-modal Contrastive Learning,10.1109/icme55011.2023.00187,2023-07-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9925,0.0074999999999999
+W4386203060,Adversarial Cluster-Level and Global-Level Graph Contrastive Learning for node representation,10.1016/j.knosys.2023.110935,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4386516977,Hyperbolic distance guided multi-positive graph contrastive learning,10.1145/3587716.3587746,2023-02-17,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4386711666,Self-supervised Graph-level Representation Learning with Adversarial Contrastive Learning,10.1145/3624018,2023-11-14,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4386804477,Hierarchical Graph Contrastive Learning,10.1007/978-3-031-43415-0_41,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4386905445,Semantics-preserved Graph Siamese Representation Learning,10.1016/j.ipm.2023.103505,2023-11-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4386932102,Multi-Granularity Contrastive Learning for Graph with Hierarchical Pooling,10.1007/978-3-031-44216-2_41,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4387171493,Structure-Aware Group Discrimination with Adaptive-View Graph Encoder: A Fast Graph Contrastive Learning Framework,10.3233/faia230624,2023-09-28,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4387846328,Contrastive Representation Learning Based on Multiple Node-centered Subgraphs,10.1145/3583780.3614825,2023-10-21,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4387846796,Graph Contrastive Learning with Graph Info-Min,10.1145/3583780.3615162,2023-10-21,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4387969660,Entropy Neural Estimation for Graph Contrastive Learning,10.1145/3581783.3612047,2023-10-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4387969747,Exploring Universal Principles for Graph Contrastive Learning: A Statistical Perspective,10.1145/3581783.3612229,2023-10-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9991,0.0009
+W4387969932,Self-Contrastive Graph Diffusion Network,10.1145/3581783.3611815,2023-10-26,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.992,0.008
+W4388073263,Asymmetric Graph Contrastive Learning,10.3390/math11214505,2023-10-31,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4388341333,LAGCL: Towards Stable and Automated Graph Contrastive Learning,10.1007/978-3-031-46671-7_17,2023-01-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4388551805,MuHca: Mixup Heterogeneous Graphs for Contrastive Learning with Data Augmentation,10.1007/978-981-99-7019-3_35,2023-11-10,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9949,0.0050999999999999
+W4389010834,Contrastive Learning Augmented Graph Auto-Encoder,10.1007/978-981-99-8145-8_22,2023-11-27,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4389315374,Contrastive Node Representation Learning in Graph via Mutual Channel Distillation,10.1109/prai59366.2023.10332051,2023-08-18,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4390245831,Local structure-aware graph contrastive representation learning,10.1016/j.neunet.2023.12.037,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4391092926,Contrastive Multi-view Learning for Graph Stucture Learning,10.1109/bigdata59044.2023.10386961,2023-12-15,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9862,0.0138
+W4391093219,ID-MixGCL: Identity Mixup for Graph Contrastive Learning,10.1109/bigdata59044.2023.10386700,2023-12-15,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9956,0.0043999999999999
+W4391528757,Graph Self-Contrast Representation Learning,10.1109/icdm58522.2023.00012,2023-12-01,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9972,0.0028
+W4391583896,DropMix: Better Graph Contrastive Learning with Harder Negative Samples,10.1109/icdmw60847.2023.00145,2023-12-04,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9993,0.0007
+W4394898073,Enhancing Graph Contrastive Learning via Correlation Reduction,10.1145/3650400.3650465,2023-10-20,2023,Tlate,2023,2021.0,2023.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4282913028,CLEAR: Cluster-Enhanced Contrast for Self-Supervised Graph Representation Learning,10.1109/tnnls.2022.3177775,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9991,0.0009
+W4308770253,Toward Graph Self-Supervised Learning With Contrastive Adjusted Zooming,10.1109/tnnls.2022.3216630,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9974,0.0026
+W4315630824,Coarse-to-Fine Contrastive Learning on Graphs,10.1109/tnnls.2022.3228556,2024-04-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9991,0.0009
+W4319069017,GRLC: Graph Representation Learning With Constraints,10.1109/tnnls.2022.3230979,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9918,0.0081999999999999
+W4377235428,Multi-Scale Self-Supervised Graph Contrastive Learning With Injective Node Augmentation,10.1109/tkde.2023.3278463,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9937,0.0062999999999999
+W4379409434,Graph Contrastive Learning With Adaptive Proximity-Based Graph Augmentation,10.1109/tnnls.2023.3278183,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9982,0.0018
+W4384161790,Boosting Graph Contrastive Learning via Adaptive Sampling,10.1109/tnnls.2023.3291358,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9983,0.0017
+W4385819812,Iterative Graph Self-Distillation,10.1109/tkde.2023.3303885,2024-03-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4387539085,Contextual features online prediction for self-supervised graph representation,10.1016/j.eswa.2023.122075,2024-03-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4387682329,Rethinking Graph Contrastive Learning: An Efficient Single-View Approach via Instance Discrimination,10.1109/tmm.2023.3313267,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9988,0.0011999999999999
+W4388485826,Label-guided graph contrastive learning for semi-supervised node classification,10.1016/j.eswa.2023.122385,2024-04-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4388914562,Features based adaptive augmentation for graph contrastive learning,10.1016/j.dsp.2023.104312,2024-02-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4389110088,Breaking the curse of dimensional collapse in graph contrastive learning: A whitening perspective,10.1016/j.ins.2023.119952,2024-02-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9926,0.0073999999999999
+W4389317860,Multiple Views to Free Graph Augmentations,10.1109/tcss.2023.3332044,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9734,0.0265999999999999
+W4389328404,Improving Augmentation Consistency for Graph Contrastive Learning,10.1016/j.patcog.2023.110182,2024-04-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9994,0.0006
+W4389355282,Perturbation-augmented Graph Convolutional Networks: A Graph Contrastive Learning architecture for effective node classification tasks,10.1016/j.engappai.2023.107616,2024-03-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4389670546,Adaptive negative representations for graph contrastive learning,10.1016/j.aiopen.2023.10.005,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4389767486,Multi-level graph contrastive learning,10.1016/j.neucom.2023.127101,2024-02-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.999,0.001
+W4390134900,ArieL : Adversarial Graph Contrastive Learning,10.1145/3638054,2024-02-12,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4390317709,NNC-GCN: Neighbours-to-Neighbours Contrastive Graph Convolutional Network for Semi-Supervised Classification,10.1145/3638780,2024-02-13,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9991,0.0009
+W4390534539,Accurate graph classification via two-staged contrastive curriculum learning,10.1371/journal.pone.0296171,2024-01-03,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4390738999,Unbiased and augmentation-free self-supervised graph representation learning,10.1016/j.patcog.2024.110274,2024-05-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9994,0.0006
+W4391066676,Towards generalizable Graph Contrastive Learning: An information theory perspective,10.1016/j.neunet.2024.106125,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4391235284,Self-Supervised Node Representation Learning via Node-to-Neighbourhood Alignment,10.1109/tpami.2024.3358541,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9985,0.0014999999999999
+W4391568866,Mixed Graph Contrastive Network for Semi-Supervised Node Classification,10.1145/3641549,2024-02-05,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4391682422,Generation-based Multi-view Contrast for Self-supervised Graph Representation Learning,10.1145/3645095,2024-03-26,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9994,0.0006
+W4392112483,Self-restrained contrastive enhanced network for graph structure learning,10.1016/j.eswa.2024.123520,2024-02-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4392189910,A Good View for Graph Contrastive Learning,10.3390/e26030208,2024-02-27,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4392367472,Rethinking and Simplifying Bootstrapped Graph Latents,10.1145/3616855.3635842,2024-03-04,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9996,0.0003999999999999
+W4392384737,Towards Alignment-Uniformity Aware Representation in Graph Contrastive Learning,10.1145/3616855.3635789,2024-03-04,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9972,0.0028
+W4392973748,Line graph contrastive learning for node classification,10.1016/j.jksuci.2024.102011,2024-04-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4393098119,Graph contrastive learning with consistency regularization,10.1016/j.patrec.2024.03.014,2024-05-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4393147769,ReGCL: Rethinking Message Passing in Graph Contrastive Learning,10.1609/aaai.v38i8.28698,2024-03-24,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9978,0.0021999999999999
+W4393147792,Graph Contrastive Invariant Learning from the Causal Perspective,10.1609/aaai.v38i8.28738,2024-03-24,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9596,0.0403999999999999
+W4393160201,Hierarchical Topology Isomorphism Expertise Embedded Graph Contrastive Learning,10.1609/aaai.v38i12.29255,2024-03-24,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9154,0.0846
+W4394801122,GSGSL: Gravity-driven self-supervised graph structure learning,10.1016/j.ipm.2024.103744,2024-07-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9985,0.0014999999999999
+W4394859408,Supervised contrastive learning for graph representation enhancement,10.1016/j.neucom.2024.127710,2024-07-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4396723060,Graph Contrastive Learning with Cohesive Subgraph Awareness,10.1145/3589334.3645470,2024-05-13,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9998,0.0001999999999999
+W4396735913,Graph Contrastive Learning Reimagined: Exploring Universality,10.1145/3589334.3645480,2024-05-13,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4396753645,CC-GNN: A clustering contrastive learning network for graph semi-supervised learning,10.1109/access.2024.3398356,2024-01-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4396757572,Towards Expansive and Adaptive Hard Negative Mining: Graph Contrastive Learning via Subspace Preserving,10.1145/3589334.3645327,2024-05-13,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4396759417,Graph Contrastive Learning via Interventional View Generation,10.1145/3589334.3645687,2024-05-13,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9982,0.0018
+W4398140520,A Negative Sample-Free Graph Contrastive Learning Algorithm,10.3390/math12101581,2024-05-18,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9921,0.0079
+W4398174551,TP-GCL: graph contrastive learning from the tensor perspective,10.3389/fnbot.2024.1381084,2024-05-21,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4399066931,When decoupled GCN meets group discrimination: A special graph contrastive learning framework,10.1016/j.neucom.2024.127952,2024-09-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.999,0.001
+W4399115404,Negative as Positive: Enhancing Out-of-distribution Generalization for Graph Contrastive Learning,10.1145/3626772.3657927,2024-07-10,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9995,0.0004999999999999
+W4399245911,Co-Augmentation of Structure and Feature for Boosting Graph Contrastive Learning,10.1016/j.ins.2024.120792,2024-08-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9994,0.0006
+W4399359477,Relationship updating network with contrastive learning,10.1016/j.physa.2024.129874,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9977,0.0022999999999999
+W4399558022,Graph contrastive multi-view learning: A pre-training framework for graph classification,10.1016/j.knosys.2024.112112,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,1.0,0.0
+W4399916560,Curriculum-guided dynamic division strategy for graph contrastive learning,10.1016/j.knosys.2024.112163,2024-06-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9989,0.0010999999999999
+W4400520293,DPGCL: Dual pass filtering based graph contrastive learning,10.1016/j.neunet.2024.106517,2024-11-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9999,9.9999999999989e-05
+W4400609888,MDGCL: Graph Contrastive Learning Framework with Multiple Graph Diffusion Methods,10.1007/s11063-024-11672-3,2024-07-13,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9987,0.0012999999999999
+W4400884431,Learning from Feature and Global Topologies: Adaptive Multi-View Parallel Graph Contrastive Learning,10.3390/math12142277,2024-07-21,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9997,0.0002999999999999
+W4401024049,Contrastive General Graph Matching with Adaptive Augmentation Sampling,10.24963/ijcai.2024/412,2024-08-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9929,0.0070999999999999
+W4401024222,HeterGCL: Graph Contrastive Learning Framework on Heterophilic Graph,10.24963/ijcai.2024/265,2024-08-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9934,0.0066
+W4401269549,Towards a rigorous analysis of mutual information in contrastive learning,10.1016/j.neunet.2024.106584,2024-11-01,2024,Tlate,2024,2021.0,2024.0,0.0,441.0,441.0,0.9254,0.0746

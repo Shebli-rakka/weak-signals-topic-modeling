@@ -1,5 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2039225975,(Sub)structure searches in databases containing generic chemical structure representations,10.1108/eb024334,1990-02-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,370.0,
-W2068048683,The PHARMSEARCH database,10.1021/ci00001a009,1991-02-01,1991,TOAfirst,1991,1995.0,1995.0,4.0,370.0,370.0
-W2950470024,ChemInform Abstract: Structure Searches in Patent Literature: A Comparison Study Between IDC GREMAS and Derwent Chemical Code.,10.1002/chin.199134268,1991-08-27,1991,TOAfirst,1991,1995.0,1995.0,4.0,370.0,370.0
-W2950291624,ChemInform Abstract: Computer Storage and Retrieval of Generic Chemical Structures in Patents. Part 17. Evaluation of the Refined Search.,10.1002/chin.199545277,1995-11-07,1995,Tfirst,1995,1995.0,1995.0,0.0,370.0,370.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2064476903,Towards simplified access to chemical structure information in the patent literature,10.1177/016555158300600102,1983-01-01,1983,TOAfirst,1983,1997.0,1997.0,14.0,381.0,381.0,0.9971,0.0029
+W2039225975,(Sub)structure searches in databases containing generic chemical structure representations,10.1108/eb024334,1990-02-01,1990,TOAfirst,1990,1997.0,1997.0,7.0,381.0,,0.9949,0.0050999999999999
+W2068048683,The PHARMSEARCH database,10.1021/ci00001a009,1991-02-01,1991,TOAfirst,1991,1997.0,1997.0,6.0,381.0,381.0,0.9854,0.0145999999999999
+W2950470024,ChemInform Abstract: Structure Searches in Patent Literature: A Comparison Study Between IDC GREMAS and Derwent Chemical Code.,10.1002/chin.199134268,1991-08-27,1991,TOAfirst,1991,1997.0,1997.0,6.0,381.0,381.0,0.9798,0.0201999999999999
+W2950291624,ChemInform Abstract: Computer Storage and Retrieval of Generic Chemical Structures in Patents. Part 17. Evaluation of the Refined Search.,10.1002/chin.199545277,1995-11-07,1995,TOAfirst,1995,1997.0,1997.0,2.0,381.0,381.0,0.9813,0.0187
+W2132868819,Are Markush structures matters of chemistry and law or just figments of the imagination?,10.1016/0172-2190(95)00053-4,1996-03-01,1996,TOAfirst,1996,1997.0,1997.0,1.0,381.0,381.0,0.9077,0.0923
+W1996171036,Techniques for Generating Descriptive Fingerprints in Combinatorial Libraries,10.1021/ci960091c,1997-01-01,1997,Tfirst,1997,1997.0,1997.0,0.0,381.0,381.0,0.999,0.001

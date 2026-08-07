@@ -1,7 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W4232670376,Counterpropagation networks,10.1364/ao.26.004979,1987-12-01,1987,TOAfirst,1987,2000.0,2000.0,13.0,892.0,892.0
-W2134088379,Applications of counterpropagation networks,10.1016/0893-6080(88)90015-9,1988-01-01,1988,TOAfirst,1988,2000.0,2000.0,12.0,892.0,892.0
-W1973191069,Counter propagation network: an interpretation,10.1109/ijcnn.1989.118352,1989-01-01,1989,TOAfirst,1989,2000.0,2000.0,11.0,892.0,892.0
-W2108930303,Boundary region sensitive classification for the counter-propagation neural network,10.1109/ijcnn.2000.857819,2000-01-01,2000,Tfirst,2000,2000.0,2000.0,0.0,892.0,892.0
-W2617342252,Classification of Faults in Uncertain Regions Using Counter-Propagation Neural Network,10.1016/s1474-6670(17)37390-1,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,892.0,892.0
-W2620217786,Improved Classification Algorithm for The Counter Propagation Network,10.1016/s1474-6670(17)36228-6,2000-09-01,2000,Tfirst,2000,2000.0,2000.0,0.0,892.0,892.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W4232670376,Counterpropagation networks,10.1364/ao.26.004979,1987-12-01,1987,TOAfirst,1987,1998.0,1998.0,11.0,259.0,259.0,0.9986,0.0013999999999999
+W2130811076,Back and counter propagation aberrations,10.1109/icnn.1988.23881,1988-01-01,1988,TOAfirst,1988,1998.0,1998.0,10.0,259.0,259.0,0.9935,0.0064999999999999
+W1973191069,Counter propagation network: an interpretation,10.1109/ijcnn.1989.118352,1989-01-01,1989,TOAfirst,1989,1998.0,1998.0,9.0,259.0,259.0,0.9405,0.0595
+W1968324866,Classification of Cm i energy levels using counterpropagation neural networks,10.1103/physreva.41.2457,1990-03-01,1990,TOAfirst,1990,1998.0,1998.0,8.0,259.0,259.0,0.9684,0.0315999999999999
+W1981423206,Detection of Ischemie episodes using the Counterpropagation neural network,10.1109/iembs.1992.5761094,1992-10-01,1992,TOAfirst,1992,1998.0,1998.0,6.0,259.0,259.0,0.9892,0.0108
+W2024899140,Cognitive-map-based decision analysis based on NPN logics,10.1016/0165-0114(94)00265-9,1995-04-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,259.0,259.0,0.9893,0.0107
+W2031603416,Counterpropagation Neural Networks in Structural Engineering,10.1061/(asce)0733-9445(1995)121:8(1205),1995-08-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,259.0,259.0,0.9987,0.0012999999999999
+W1979947413,Counterpropagation neural networks for fault detection and diagnosis,10.1016/0098-1354(95)00259-6,1997-10-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,259.0,259.0,0.998,0.002
+W2308816829,Training-Free Counter Propagation Neural Network for Pattern Recognition of Fabric Defects,10.1177/004051759706700603,1997-06-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,259.0,259.0,0.9771,0.0229
+W2064286400,Image Fusion with Conditional Probability Networks for Monitoring the Salinization of Farmland,10.1006/dspr.1998.0320,1998-10-01,1998,Tfirst,1998,1998.0,1998.0,0.0,259.0,259.0,0.9516,0.0484
+W2571945778,Comparative Study of Backpropagation and Improved Counterpropagation Neural Nets in Structural Analysis and Optimization,10.1177/026635119801300401,1998-12-01,1998,Tfirst,1998,1998.0,1998.0,0.0,259.0,259.0,0.9936,0.0063999999999999

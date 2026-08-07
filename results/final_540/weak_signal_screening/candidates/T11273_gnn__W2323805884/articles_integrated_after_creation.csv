@@ -1,26 +1,146 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2171574854,Bayesian graph edit distance,10.1109/iciap.1999.797761,2003-01-20,2003,Tlate,2003,2000.0,2003.0,0.0,6.0,61.0
-W3142451776,Edit distance from graph spectra,10.1109/iccv.2003.1238347,2003-01-01,2003,Tlate,2003,2000.0,2003.0,0.0,6.0,61.0
-W90018616,An Error-Tolerant Approximate Matching Algorithm for Attributed Planar Graphs and Its Application to Fingerprint Classification,10.1007/978-3-540-27868-9_18,2004-01-01,2004,Tfirst,2004,2004.0,2004.0,0.0,13.0,61.0
-W1597213869,Fast Suboptimal Algorithms for the Computation of Graph Edit Distance,10.1007/11815921_17,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,6.0,61.0
-W2072573705,A binary linear programming formulation of the graph edit distance,10.1109/tpami.2006.152,2006-08-01,2006,Tlate,2006,2000.0,2006.0,0.0,6.0,61.0
-W1485714115,Bipartite Graph Matching for Computing the Edit Distance of Graphs,10.1007/978-3-540-72903-7_1,2007-08-20,2007,Tlate,2007,2000.0,2007.0,0.0,6.0,61.0
-W1605556478,Speeding Up Graph Edit Distance Computation through Fast Bipartite Matching,10.1007/978-3-642-20844-7_11,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,13.0,61.0
-W83683671,Approximate Graph Edit Distance Guided by Bipartite Matching of Bags of Walks,10.1007/978-3-662-44415-3_8,2014-01-01,2014,Tlate,2014,2012.0,2014.0,0.0,73.0,61.0
-W1487185794,Greedy Graph Edit Distance,10.1007/978-3-319-21024-7_1,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W2100937287,Speeding up Fast Bipartite Graph Matching Through a New Cost Matrix,10.1142/s021800141550010x,2015-02-27,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W2125471521,Suboptimal Graph Edit Distance Based on Sorted Local Assignments,10.1007/978-3-319-20248-8_13,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W2408708578,On the Influence of Node Centralities on Graph Edit Distance for Graph Classification,10.1007/978-3-319-18224-7_23,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W2487305562,Computation of graph edit distance: Reasoning about optimality and speed-up,10.1016/j.imavis.2015.06.005,2015-08-01,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W2499624803,GRAPH EDIT DISTANCE — NOVEL APPROXIMATION ALGORITHMS,10.1142/9789814656535_0015,2015-12-10,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W805740673,Improving Hausdorff Edit Distance Using Structural Node Context,10.1007/978-3-319-18224-7_15,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W977182947,Improving bipartite graph matching by assessing the assignment confidence,10.1016/j.patrec.2015.07.010,2015-11-01,2015,Tlate,2015,2004.0,2015.0,0.0,13.0,61.0
-W2546993768,Approximating Graph Edit Distance Using GNCCP,10.1007/978-3-319-49055-7_44,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,169.0,61.0
-W2471065468,Improved quadratic time approximation of graph edit distance by combining Hausdorff matching and greedy assignment,10.1016/j.patrec.2016.06.014,2017-02-01,2017,Tlate,2017,2004.0,2017.0,0.0,13.0,61.0
-W2760819195,Graph edit distance contest: Results and future challenges,10.1016/j.patrec.2017.10.007,2017-12-01,2017,Tlate,2017,2004.0,2017.0,0.0,13.0,61.0
-W4289681602,Ring Based Approximation of Graph Edit Distance,10.1007/978-3-319-97785-0_28,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,270.0,61.0
-W3003404388,Computing Optimal Assignments in Linear Time for Approximate Graph Matching,10.1109/icdm.2019.00045,2019-11-01,2019,Tfirst,2019,2019.0,2019.0,0.0,349.0,61.0
-W2473115824,Approximate Graph Edit Distance in Quadratic Time,10.1109/tcbb.2015.2478463,2020-03-01,2020,Tlate,2020,2018.0,2020.0,0.0,254.0,61.0
-W2795209943,Fast linear sum assignment with error-correction and no cost constraints,10.1016/j.patrec.2018.03.032,2020-06-01,2020,Tlate,2020,2018.0,2020.0,0.0,254.0,61.0
-W3126943220,Upper Bounding Graph Edit Distance Based on Rings and Machine Learning,10.1142/s0218001421510083,2021-04-07,2021,Tlate,2021,2018.0,2021.0,0.0,254.0,61.0
-W3177683916,The Power of D-hops in Matching Power-Law Graphs,10.1145/3460094,2021-06-01,2021,Tlate,2021,2018.0,2021.0,0.0,254.0,61.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2170859376,Gauging relational consistency and correcting structural errors,10.1109/cvpr.1996.517052,1996-01-01,1996,Tlate,1996,1991.0,1996.0,0.0,1.0,657.0,0.9882,0.0118
+W2012459404,A graph distance metric based on the maximal common subgraph,10.1016/s0167-8655(97)00179-7,1998-03-01,1998,Tlate,1998,1991.0,1998.0,0.0,1.0,657.0,0.9938,0.0061999999999999
+W1572234608,A New Error-Correcting Distance for Attributed Relational Graph Problems,10.1007/3-540-44522-6_28,2000-01-01,2000,Tlate,2000,1991.0,2000.0,0.0,1.0,657.0,0.9939,0.0060999999999999
+W1679685030,"String Edit Distance, Random Walks and Graph Matching",10.1007/3-540-70659-3_10,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,7.0,657.0,0.9954,0.0046
+W1826401485,Efficient relational matching with local edit distance,10.1109/icpr.1998.712053,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,7.0,657.0,0.9985,0.0014999999999999
+W1561049729,Graph Matching Using Spectral Seriation and String Edit Distance,10.1007/3-540-45028-9_14,2003-01-01,2003,Tlate,2003,1991.0,2003.0,0.0,1.0,657.0,0.9897,0.0102999999999999
+W1565768210,Self-Organizing Graph Edit Distance,10.1007/3-540-45028-9_8,2003-01-01,2003,Tlate,2003,1991.0,2003.0,0.0,1.0,657.0,0.994,0.006
+W2042498858,Computing approximate tree edit distance using relaxation labeling,10.1016/s0167-8655(02)00255-6,2003-05-01,2003,Tlate,2003,1991.0,2003.0,0.0,1.0,657.0,0.9868,0.0131999999999999
+W2171574854,Bayesian graph edit distance,10.1109/iciap.1999.797761,2003-01-20,2003,Tlate,2003,1991.0,2003.0,0.0,1.0,657.0,0.9983,0.0017
+W3142451776,Edit distance from graph spectra,10.1109/iccv.2003.1238347,2003-01-01,2003,Tlate,2003,1991.0,2003.0,0.0,1.0,657.0,0.9901,0.0099
+W1580984557,Rooted Maximum Agreement Supertrees,10.1007/978-3-540-24698-5_53,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9874,0.0125999999999999
+W2002284196,Four metrics for efficiently comparing attributed trees,10.1109/icpr.2004.397,2004-08-23,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9965,0.0034999999999999
+W2036013481,METRICS FOR ATTRIBUTED GRAPHS BASED ON THE MAXIMAL SIMILARITY COMMON SUBGRAPH,10.1142/s0218001404003216,2004-05-01,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9975,0.0024999999999999
+W2055677390,A probabilistic approach to learning costs for graph edit distance,10.1109/icpr.2004.86,2004-08-23,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9953,0.0047
+W4236682707,A probabilistic approach to learning costs for graph edit distance,10.1109/icpr.2004.1334548,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9958,0.0041999999999999
+W4254078676,Four metrics for efficiently comparing attributed trees,10.1109/icpr.2004.1334263,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9884,0.0116
+W90018616,An Error-Tolerant Approximate Matching Algorithm for Attributed Planar Graphs and Its Application to Fingerprint Classification,10.1007/978-3-540-27868-9_18,2004-01-01,2004,Tlate,2004,1991.0,2004.0,0.0,1.0,657.0,0.9972,0.0028
+W2133148894,Polynomial-time metrics for attributed trees,10.1109/tpami.2005.146,2005-07-01,2005,Tlate,2005,1991.0,2005.0,0.0,1.0,657.0,0.9907,0.0092999999999999
+W2158614393,Graph edit distance from spectral seriation,10.1109/tpami.2005.56,2005-03-01,2005,Tlate,2005,1991.0,2005.0,0.0,1.0,657.0,0.9944,0.0056
+W2159277216,Self-Organizing Maps for Learning the Edit Costs in Graph Matching,10.1109/tsmcb.2005.846635,2005-06-01,2005,Tlate,2005,1991.0,2005.0,0.0,1.0,657.0,0.9851,0.0149
+W1597213869,Fast Suboptimal Algorithms for the Computation of Graph Edit Distance,10.1007/11815921_17,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,1.0,657.0,0.9991,0.0009
+W1978393004,String Kernels for Matching Seriated Graphs,10.1109/icpr.2006.1081,2006-01-01,2006,Tlate,2006,1991.0,2006.0,0.0,1.0,657.0,0.9984,0.0016
+W2072573705,A binary linear programming formulation of the graph edit distance,10.1109/tpami.2006.152,2006-08-01,2006,Tlate,2006,1991.0,2006.0,0.0,1.0,657.0,0.9912,0.0088
+W1485714115,Bipartite Graph Matching for Computing the Edit Distance of Graphs,10.1007/978-3-540-72903-7_1,2007-08-20,2007,Tlate,2007,1991.0,2007.0,0.0,1.0,657.0,0.9981,0.0019
+W1839955272,A Quadratic Programming Approach to the Graph Edit Distance Problem,10.1007/978-3-540-72903-7_9,2007-08-20,2007,Tlate,2007,1991.0,2007.0,0.0,1.0,657.0,0.9964,0.0036
+W1983203670,Automatic learning of cost functions for graph edit distance,10.1016/j.ins.2006.02.013,2007-01-01,2007,Tlate,2007,1991.0,2007.0,0.0,1.0,657.0,0.9967,0.0032999999999999
+W2017915341,Graph Edit Distance for Active Graph Matching in Content Based Retrieval Applications,10.2174/1874061800701010001,2007-12-26,2007,Tlate,2007,1991.0,2007.0,0.0,1.0,657.0,0.995,0.005
+W2328063739,An HMM-based cost function free algorithm for graph edit distance,10.1049/cp:20080324,2008-01-01,2008,Tlate,2008,2004.0,2008.0,0.0,12.0,657.0,0.9846,0.0153999999999999
+W2170607286,Approximate graph edit distance computation by means of bipartite graph matching,10.1016/j.imavis.2008.04.004,2009-06-01,2009,Tlate,2009,2004.0,2009.0,0.0,12.0,657.0,0.9931,0.0069
+W1556382839,Automatic Learning of Edit Costs Based on Interactive and Adaptive Graph Recognition,10.1007/978-3-642-20844-7_16,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,12.0,657.0,0.9981,0.0019
+W1605556478,Speeding Up Graph Edit Distance Computation through Fast Bipartite Matching,10.1007/978-3-642-20844-7_11,2011-01-01,2011,Tlate,2011,2004.0,2011.0,0.0,12.0,657.0,0.9958,0.0041999999999999
+W2165172871,Learning Markov graphs up to edit distance,10.1109/isit.2012.6284018,2012-07-01,2012,Tlate,2012,2004.0,2012.0,0.0,12.0,657.0,0.9963,0.0037
+W2277758200,On the Comparison of Structured Data,10.1007/978-3-642-33275-3_59,2012-01-01,2012,Tlate,2012,2004.0,2012.0,0.0,12.0,657.0,0.9964,0.0036
+W2016089213,Coloring based approach for matching unrooted and/or unordered trees,10.1016/j.patrec.2013.01.017,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,55.0,657.0,0.9958,0.0041999999999999
+W2113413788,Measuring Similarity between Graphs Based on the Levenshtein Distance,10.12785/amis/071l24,2013-02-01,2013,Tlate,2013,2010.0,2013.0,0.0,55.0,657.0,0.9954,0.0046
+W74055483,A Novel Software Toolkit for Graph Edit Distance Computation,10.1007/978-3-642-38221-5_15,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,55.0,657.0,0.99,0.01
+W174775884,Computing Upper and Lower Bounds of Graph Edit Distance in Cubic Time,10.1007/978-3-319-11656-3_12,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.994,0.006
+W200549053,Improving Approximate Graph Edit Distance Using Genetic Algorithms,10.1007/978-3-662-44415-3_7,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9959,0.0040999999999999
+W2027805278,Fast computation of Bipartite graph matching,10.1016/j.patrec.2014.04.015,2014-08-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9947,0.0052999999999999
+W2051734097,Improving Graph Edit Distance Approximation by Centrality Measures,10.1109/icpr.2014.670,2014-08-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.995,0.005
+W2147065285,Iterative Bipartite Graph Edit Distance Approximation,10.1109/das.2014.16,2014-04-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9981,0.0019
+W2235825999,A Hausdorff Heuristic for Efficient Computation of Graph Edit Distance,10.1007/978-3-662-44415-3_9,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9943,0.0057
+W610209764,Edit Distance Computed by Fast Bipartite Graph Matching,10.1007/978-3-662-44415-3_26,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9924,0.0076
+W77017403,Combining Bipartite Graph Matching and Beam Search for Graph Edit Distance Approximation,10.1007/978-3-319-11656-3_11,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9979,0.0020999999999999
+W83683671,Approximate Graph Edit Distance Guided by Bipartite Matching of Bags of Walks,10.1007/978-3-662-44415-3_8,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,55.0,657.0,0.9896,0.0103999999999999
+W1487185794,Greedy Graph Edit Distance,10.1007/978-3-319-21024-7_1,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9976,0.0023999999999999
+W1911005089,Approximation of Graph Edit Distance in Quadratic Time,10.1007/978-3-319-18224-7_1,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.99,0.01
+W1958509325,Learning Heuristics to Reduce the Overestimation of Bipartite Graph Edit Distance Approximation,10.1007/978-3-319-21024-7_2,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9987,0.0012999999999999
+W1996551363,Approximation of graph edit distance based on Hausdorff matching,10.1016/j.patcog.2014.07.015,2015-02-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9974,0.0026
+W2027340372,Improving bipartite graph edit distance approximation using various search strategies,10.1016/j.patcog.2014.11.002,2015-04-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9914,0.0086
+W2040080630,Estimating Graph Edit Distance Using Lower and Upper Bounds of Bipartite Approximations,10.1142/s0218001415500111,2015-02-27,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9981,0.0019
+W2051786535,Learning graph-matching edit-costs based on the optimality of the oracle's node correspondences,10.1016/j.patrec.2015.01.009,2015-04-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9992,0.0008
+W2100937287,Speeding up Fast Bipartite Graph Matching Through a New Cost Matrix,10.1142/s021800141550010x,2015-02-27,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9966,0.0033999999999999
+W2108217106,Revisiting Volgenant-Jonker for Approximating Graph Edit Distance,10.1007/978-3-319-18224-7_10,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9929,0.0070999999999999
+W2125471521,Suboptimal Graph Edit Distance Based on Sorted Local Assignments,10.1007/978-3-319-20248-8_13,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.994,0.006
+W2148061929,A First Step Towards Exact Graph Edit Distance Using Bipartite Graph Matching,10.1007/978-3-319-18224-7_8,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9948,0.0051999999999999
+W2211203390,A Graph Database Repository and Performance Evaluation Metrics for Graph Edit Distance,10.1007/978-3-319-18224-7_14,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9902,0.0098
+W2272349616,Ground Truth Correspondence Between Nodes to Learn Graph-Matching Edit-Costs,10.1007/978-3-319-23192-1_10,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.997,0.003
+W2345549417,Graph Edit Distance: Moving from global to local structure to solve the graph-matching problem,10.1016/j.patrec.2015.08.003,2015-11-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9973,0.0027
+W2408708578,On the Influence of Node Centralities on Graph Edit Distance for Graph Classification,10.1007/978-3-319-18224-7_23,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9983,0.0017
+W2409017582,Bipartite Graph Edit Distance,10.1007/978-3-319-27252-8_3,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9918,0.0081999999999999
+W2414044088,Speeding Up Bipartite Graph Edit Distance,10.1007/978-3-319-27252-8_6,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9954,0.0046
+W2415645296,Improving the Distance Accuracy of Bipartite Graph Edit Distance,10.1007/978-3-319-27252-8_4,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9982,0.0018
+W2415975962,Learning Exact Graph Edit Distance,10.1007/978-3-319-27252-8_5,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9988,0.0011999999999999
+W2487305562,Computation of graph edit distance: Reasoning about optimality and speed-up,10.1016/j.imavis.2015.06.005,2015-08-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9983,0.0017
+W2499624803,GRAPH EDIT DISTANCE — NOVEL APPROXIMATION ALGORITHMS,10.1142/9789814656535_0015,2015-12-10,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9928,0.0071999999999999
+W2506039404,Structural Pattern Recognition with Graph Edit Distance,10.1007/978-3-319-27252-8,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9018,0.0981999999999999
+W4232042635,Conclusions and Future Work,10.1007/978-3-319-27252-8_7,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9895,0.0104999999999999
+W805740673,Improving Hausdorff Edit Distance Using Structural Node Context,10.1007/978-3-319-18224-7_15,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.998,0.002
+W826976758,Approximate Graph Edit Distance Computation Combining Bipartite Matching and Exact Neighborhood Substructure Distance,10.1007/978-3-319-18224-7_19,2015-01-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9902,0.0098
+W977182947,Improving bipartite graph matching by assessing the assignment confidence,10.1016/j.patrec.2015.07.010,2015-11-01,2015,Tlate,2015,2004.0,2015.0,0.0,12.0,657.0,0.9973,0.0027
+W1827785748,Predicting the correctness of node assignments in bipartite graph matching,10.1016/j.patrec.2015.10.007,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,55.0,657.0,0.996,0.004
+W2515917277,Approximation of Graph Edit Distance by Means of a Utility Matrix,10.1007/978-3-319-46182-3_16,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,55.0,657.0,0.997,0.003
+W2546993768,Approximating Graph Edit Distance Using GNCCP,10.1007/978-3-319-49055-7_44,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,55.0,657.0,0.9941,0.0059
+W2548245049,Graph Edit Distance or Graph Edit Pseudo-Distance?,10.1007/978-3-319-49055-7_47,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,55.0,657.0,0.9907,0.0092999999999999
+W2548595052,On the Relevance of Local Neighbourhoods for Greedy Graph Edit Distance,10.1007/978-3-319-49055-7_11,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,55.0,657.0,0.9968,0.0031999999999999
+W2549003491,Exact Graph Edit Distance Computation Using a Binary Linear Program,10.1007/978-3-319-49055-7_43,2016-01-01,2016,Tlate,2016,2010.0,2016.0,0.0,55.0,657.0,0.9823,0.0177
+W2521740803,BFST_ED: A Novel Upper Bound Computation Framework for the Graph Edit Distance,10.1007/978-3-319-46759-7_1,2016-01-01,2016,TODlate,2016,2010.0,2017.0,1.0,55.0,657.0,0.9895,0.0104999999999999
+W2471065468,Improved quadratic time approximation of graph edit distance by combining Hausdorff matching and greedy assignment,10.1016/j.patrec.2016.06.014,2017-02-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.997,0.003
+W2518426412,Optimising the Volgenant–Jonker algorithm for approximating graph edit distance,10.1016/j.patrec.2016.07.024,2017-02-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9917,0.0082999999999999
+W2528808155,Graph edit distance as a quadratic assignment problem,10.1016/j.patrec.2016.10.001,2017-02-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9947,0.0052999999999999
+W2537102245,A generalization of the most common subgraph distance and its application to graph editing,10.1016/j.patrec.2016.09.008,2017-02-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9969,0.0030999999999999
+W2604513294,A comparative analysis of new graph distance measures and graph edit distance,10.1016/j.ins.2017.03.036,2017-09-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9961,0.0039
+W2613296560,Exact Computation of Graph Edit Distance for Uniform and Non-uniform Metric Edit Costs,10.1007/978-3-319-58961-9_19,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.996,0.004
+W2613423459,Improved Graph Edit Distance Approximation with Simulated Annealing,10.1007/978-3-319-58961-9_20,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9947,0.0052999999999999
+W2613634969,A Survey on Applications of Bipartite Graph Edit Distance,10.1007/978-3-319-58961-9_22,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9922,0.0078
+W2614953416,Correcting and Speeding-Up Bounds for Non-Uniform Graph Edit Distance,10.1109/icde.2017.57,2017-04-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9951,0.0049
+W2624871005,Improved Methods for Computing Distances Between Unordered Trees Using Integer Programming,10.1007/978-3-319-71147-8_4,2017-01-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9725,0.0274999999999999
+W2740161549,New binary linear programming formulation to compute the graph edit distance,10.1016/j.patcog.2017.07.029,2017-12-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9905,0.0094999999999999
+W2760819195,Graph edit distance contest: Results and future challenges,10.1016/j.patrec.2017.10.007,2017-12-01,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9943,0.0057
+W2767428544,On the Impact of Using Utilities Rather than Costs for Graph Matching,10.1007/s11063-017-9739-7,2017-11-09,2017,Tlate,2017,2010.0,2017.0,0.0,55.0,657.0,0.9978,0.0021999999999999
+W2032338144,Comparing stars,10.14778/1687627.1687631,2009-08-01,2009,TOAlate,2009,2010.0,2018.0,9.0,55.0,657.0,0.9951,0.0049
+W2765142082,A parallel graph edit distance algorithm,10.1016/j.eswa.2017.10.043,2018-03-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9917,0.0082999999999999
+W2767626527,Improved Lower Bounds for Graph Edit Distance,10.1109/tkde.2017.2772243,2018-03-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9983,0.0017
+W2789319383,A novel hierarchical-based framework for upper bound computation of graph edit distance,10.1016/j.patcog.2018.03.019,2018-08-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9946,0.0053999999999999
+W2885738321,Approximating GED Using a Stochastic Generator and Multistart IPFP,10.1007/978-3-319-97785-0_44,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9983,0.0017
+W2886712898,Learning the Sub-optimal Graph Edit Distance Edit Costs Based on an Embedded Model,10.1007/978-3-319-97785-0_27,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9978,0.0021999999999999
+W2888396972,Embedding the node-to-node mappings to learn the Graph edit distance parameters,10.1016/j.patrec.2018.08.026,2018-09-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9987,0.0012999999999999
+W2899568612,A Descriptive Tolerance Nearness Measure for Performing Graph Comparison,10.3233/fi-2018-1746,2018-11-03,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9958,0.0041999999999999
+W2902884702,Graph Edit Distance Testing through Synthetic Graphs Generation,10.1109/icpr.2018.8546841,2018-08-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9875,0.0124999999999999
+W4289681602,Ring Based Approximation of Graph Edit Distance,10.1007/978-3-319-97785-0_28,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,55.0,657.0,0.9981,0.0019
+W2897440725,An efficient algorithm for graph edit distance computation,10.1016/j.knosys.2018.10.002,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.993,0.007
+W2899323967,A novel edge-centric approach for graph edit similarity computation,10.1016/j.is.2018.10.003,2019-02-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9907,0.0092999999999999
+W2913425760,Graph edit distance: Restrictions to be a metric,10.1016/j.patcog.2019.01.043,2019-06-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9709,0.0291
+W2939854115,Matching UML class models using graph edit distance,10.1016/j.eswa.2019.04.008,2019-09-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9962,0.0038
+W2943298726,Learning edit cost estimation models for graph edit distance,10.1016/j.patrec.2019.05.001,2019-07-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9934,0.0066
+W2948055213,On-Line Learning the Edit Costs Based on an Embedded Model,10.1007/978-3-030-20081-7_12,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9964,0.0036
+W2948332980,GEDLIB: A C++ Library for Graph Edit Distance Computation,10.1007/978-3-030-20081-7_2,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9978,0.0021999999999999
+W2948376481,Learning the Graph Edit Costs: What Do We Want to Optimise?,10.1007/978-3-030-20081-7_3,2019-01-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9979,0.0020999999999999
+W2953786954,Efficient Parallel Computing of Graph Edit Distance,10.1109/icdew.2019.000-7,2019-04-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9898,0.0101999999999999
+W2989179987,Computing the Interleaving Distance is NP-Hard,10.1007/s10208-019-09442-y,2019-11-11,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9751,0.0249
+W2995987590,Phoneme Boundary Analysis Using Graphs,10.1109/tencon.2019.8929673,2019-10-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9907,0.0092999999999999
+W3003404388,Computing Optimal Assignments in Linear Time for Approximate Graph Matching,10.1109/icdm.2019.00045,2019-11-01,2019,Tlate,2019,2017.0,2019.0,0.0,202.0,657.0,0.9939,0.0060999999999999
+W2473115824,Approximate Graph Edit Distance in Quadratic Time,10.1109/tcbb.2015.2478463,2020-03-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9947,0.0052999999999999
+W2795209943,Fast linear sum assignment with error-correction and no cost constraints,10.1016/j.patrec.2018.03.032,2020-06-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9964,0.0036
+W2795603651,Graph edit distance: Accuracy of local branching from an application point of view,10.1016/j.patrec.2018.03.033,2020-06-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9918,0.0081999999999999
+W2800371351,Efficient k-nearest neighbors search in graph space,10.1016/j.patrec.2018.05.001,2020-06-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9936,0.0063999999999999
+W2801835932,On the exact computation of the graph edit distance,10.1016/j.patrec.2018.05.002,2020-06-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9936,0.0063999999999999
+W2953659968,Improved local search for graph edit distance,10.1016/j.patrec.2019.10.028,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9923,0.0077
+W3037363393,The Reeb Graph Edit Distance is Universal,10.1007/s10208-020-09488-3,2020-12-29,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9862,0.0138
+W3040891042,"A general model to define the substitution, insertion and deletion graph edit costs based on an embedded space",10.1016/j.patrec.2020.07.010,2020-10-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9931,0.0069
+W3085534486,Convex graph invariant relaxations for graph edit distance,10.1007/s10107-020-01564-4,2020-09-16,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9886,0.0113999999999999
+W3088401603,HGED: A Hybrid Search Algorithm for Efficient Parallel Graph Edit Distance Computation,10.1109/access.2020.3026648,2020-01-01,2020,Tfirst,2020,2020.0,2020.0,0.0,420.0,657.0,0.9964,0.0036
+W3115594053,The Reeb Graph Edit Distance Is Universal,10.4230/lipics.socg.2020.15,2020-01-01,2020,Tlate,2020,2017.0,2020.0,0.0,227.0,657.0,0.9897,0.0102999999999999
+W3126943220,Upper Bounding Graph Edit Distance Based on Rings and Machine Learning,10.1142/s0218001421510083,2021-04-07,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9959,0.0040999999999999
+W3135732561,On the unification of the graph edit distance and graph matching problems,10.1016/j.patrec.2021.02.014,2021-05-01,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9929,0.0070999999999999
+W3138807764,On-line learning the graph edit distance costs,10.1016/j.patrec.2021.02.019,2021-06-01,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.995,0.005
+W3148585919,A Metric Learning Approach to Graph Edit Costs for Regression,10.1007/978-3-030-73973-7_23,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9991,0.0009
+W3195892102,Determining the Hausdorff Distance Between Trees in Polynomial Time,10.46298/dmtcs.6952,2021-08-19,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9927,0.0072999999999999
+W3198533403,Redefining the Graph Edit Distance,10.1007/s42979-021-00792-5,2021-08-31,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9967,0.0032999999999999
+W3199485196,Efficient approximate approach for graph edit distance problem,10.1016/j.patrec.2021.08.027,2021-11-01,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9924,0.0076
+W3210494877,The Minimum Edit Arborescence Problem and Its Use in Compressing Graph Collections,10.1007/978-3-030-89657-7_25,2021-01-01,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9967,0.0032999999999999
+W4205743660,Research on the Optimal Methods for Graph Edit Distance,10.1145/3503047.3503062,2021-11-26,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9938,0.0061999999999999
+W4206260317,Binary Diffing as a Network Alignment Problem via Belief Propagation,10.1109/ase51524.2021.9678782,2021-11-01,2021,Tlate,2021,2017.0,2021.0,0.0,202.0,657.0,0.9848,0.0151999999999999
+W4220743156,Enumerating dissimilar minimum cost perfect and error-correcting bipartite matchings for robust data matching,10.1016/j.ins.2022.03.017,2022-06-01,2022,Tlate,2022,2017.0,2022.0,0.0,227.0,657.0,0.9898,0.0101999999999999
+W4226093346,Approximate Bipartite Graph Matching by Modifying Cost Matrix,10.1007/978-981-16-8546-0_34,2022-01-01,2022,Tlate,2022,2017.0,2022.0,0.0,227.0,657.0,0.9969,0.0030999999999999
+W4288493532,Classification and Recognition of Bilingual Text Using Graph Edit Distance Based Degree of Similarity,10.17485/ijst/v15i27.2405,2022-07-20,2022,Tlate,2022,2017.0,2022.0,0.0,227.0,657.0,0.9959,0.0040999999999999
+W4292387624,Speeding up Graph Matching by Means of Systematic Graph Reductions Using Centrality Measures,10.1109/icprs54038.2022.9854062,2022-06-07,2022,Tlate,2022,2017.0,2022.0,0.0,227.0,657.0,0.997,0.003
+W4306353556,A Study on the Stability of Graph Edit Distance Heuristics,10.3390/electronics11203312,2022-10-14,2022,Tlate,2022,2017.0,2022.0,0.0,227.0,657.0,0.9981,0.0019
+W4312815943,Graph Edit Distance Compacted Search Tree,10.1007/978-3-031-17849-8_14,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,641.0,657.0,0.9912,0.0088
+W4313343376,Graph Similarity Using Tree Edit Distance,10.1007/978-3-031-23028-8_24,2022-01-01,2022,Tfirst,2022,2022.0,2022.0,0.0,641.0,657.0,0.9924,0.0076
+W4308487050,Efficient parallel branch-and-bound approaches for exact graph edit distance problem,10.1016/j.parco.2022.102984,2022-12-01,2022,TODlate,2022,2017.0,2023.0,1.0,202.0,657.0,0.9955,0.0044999999999999
+W4323364730,Efficient graph edit distance computation using isomorphic vertices,10.1016/j.patrec.2023.03.002,2023-04-01,2023,Tlate,2023,2017.0,2023.0,0.0,202.0,657.0,0.9916,0.0083999999999999
+W4386082976,Experimental Comparison of Graph Edit Distance Computation Methods,10.1109/mdm58254.2023.00056,2023-07-01,2023,Tlate,2023,2017.0,2023.0,0.0,202.0,657.0,0.9982,0.0018
+W4392051119,Measuring Similarity Between ETL Processes Using Graph Edit Distance,10.4467/20838476si.23.001.19323,2023-01-01,2023,Tlate,2023,2017.0,2023.0,0.0,202.0,657.0,0.9954,0.0046

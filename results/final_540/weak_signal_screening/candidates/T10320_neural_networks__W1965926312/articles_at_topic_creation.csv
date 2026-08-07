@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1965926312,Circuit implementation of K-winner machine,10.1049/el:19990820,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,1487.0,397.0
-W2170485492,The K-Winner Machine model,10.1109/ijcnn.2000.857822,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,1487.0,397.0
-W2143131943,Empirical measure of multiclass generalization performance: the K-winner machine case,10.1109/72.963791,2001-01-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,1487.0,
-W2156392572,K-winner machines for pattern classification,10.1109/72.914531,2001-03-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,1487.0,397.0
-W1873735333,Performance characterization of K-winner machines,10.1109/ijcnn.2001.939536,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,1487.0,397.0
-W1975978435,Measuring the generalization capabilities of arbitrary classifiers,10.1117/12.487484,2003-08-07,2003,Tfirst,2003,2003.0,2003.0,0.0,1487.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1965926312,Circuit implementation of K-winner machine,10.1049/el:19990820,1999-01-01,1999,TOAfirst,1999,2004.0,2004.0,5.0,1156.0,1156.0,0.99,0.01
+W2170485492,The K-Winner Machine model,10.1109/ijcnn.2000.857822,2000-01-01,2000,TOAfirst,2000,2004.0,2004.0,4.0,1156.0,1156.0,0.9994,0.0006
+W2143131943,Empirical measure of multiclass generalization performance: the K-winner machine case,10.1109/72.963791,2001-01-01,2001,TOAfirst,2001,2004.0,2004.0,3.0,1156.0,1156.0,0.9993,0.0007
+W2156392572,K-winner machines for pattern classification,10.1109/72.914531,2001-03-01,2001,TOAfirst,2001,2004.0,2004.0,3.0,1156.0,1156.0,0.9986,0.0013999999999999
+W1873735333,Performance characterization of K-winner machines,10.1109/ijcnn.2001.939536,2002-11-13,2002,TOAfirst,2002,2004.0,2004.0,2.0,1156.0,1156.0,0.9994,0.0006
+W2077137523,Using K-Winner Machines for domain analysis,10.1016/j.neucom.2004.05.003,2004-12-01,2004,Tfirst,2004,2004.0,2004.0,0.0,1156.0,1156.0,0.9991,0.0009

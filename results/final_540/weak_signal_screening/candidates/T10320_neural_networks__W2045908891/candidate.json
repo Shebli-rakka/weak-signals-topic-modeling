@@ -3,43 +3,42 @@
   "candidate_id": "T10320_neural_networks__W2045908891",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 2,
-      "Tfirst": 1,
-      "Tlate": 34
+      "TODlate": 1,
+      "Tlate": 33
     },
-    "articles_at_topic_creation": 14,
-    "articles_in_same_final_topic": 48,
-    "articles_integrated_after_creation": 37,
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 41,
+    "articles_integrated_after_creation": 34,
     "creation_taxonomy_counts": {
-      "TOAfirst": 6,
+      "TOAfirst": 5,
       "Tfirst": 8
     }
   },
   "date": "1985-03-01",
   "doi": "10.1016/s0364-0213(85)80010-0",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
-  "max_toafirst_votes": 6,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 8,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 5,
+  "n_supporting_settings": 3,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 108,
-    "hdbscan_min_cluster_size": 5,
-    "hdbscan_min_samples": 5,
+    "config_id": 113,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
     "model_slug": "bge_m3",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs5",
+    "setting_id": "d20_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/bge_m3/d10_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/runs/T10320_neural_networks/bge_m3/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 1985,
     "TI": 1990.0,
     "TT": 1990.0,
-    "final_global_topic_id": 1752.0,
-    "global_topic_id_at_TI": 179.0,
+    "final_global_topic_id": 438.0,
+    "global_topic_id_at_TI": 73.0,
     "integration_delay_years": 5.0,
     "taxonomy_case": "TOAfirst"
   },

@@ -1,7 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2052190572,A comparison of EEL electroplax and snake venom acetylcholinesterase,10.1016/0742-8413(84)90072-0,1984-01-01,1984,TOAfirst,1984,1990.0,1990.0,6.0,209.0,668.0
-W4323903710,"Sequence Homology between Phospholipase and its Inhibitor in Snake Venom. The Primary Structure of the Inhibitor of Vipoxin from the Venom of the Bulgarian Viper (Vipera ammodytes ammodytes,Serpentes)",10.1515/bchm2.1984.365.2.885,1984-01-01,1984,TOAfirst,1984,1990.0,1990.0,6.0,209.0,1086.0
-W1982876033,Partial purification of acetylcholinesterase from the venom of the shore pit viper (Trimeresurus purpureomaculatus),10.1016/0041-0101(88)90190-0,1988-01-01,1988,TOAfirst,1988,1990.0,1990.0,2.0,209.0,668.0
-W2085464007,Two subtypes of acetylcholinesterase isoenzymes distinguishable by Angusticeps-type toxin F7,10.1016/0742-8413(89)90054-6,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,209.0,668.0
-W2028618125,"Preliminary X-ray analysis of crystals of fasciculin 1, a potent acetylcholinesterase inhibitor from green mamba venom",10.1016/s0022-2836(05)80313-4,1990-11-01,1990,Tfirst,1990,1990.0,1990.0,0.0,209.0,668.0
-W2216871698,CardiotoxinV4II fromNaja mossambica mossambica,10.1016/0022-2836(90)90161-e,1990-07-01,1990,Tfirst,1990,1990.0,1990.0,0.0,209.0,1086.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2006790653,"Secondary structure prediction of sauvagine, a novel biologically active polypeptide from a frog",10.1111/j.1399-3011.1982.tb02666.x,1982-08-01,1982,TOAfirst,1982,1990.0,1990.0,8.0,187.0,273.0,0.9981,0.0019
+W2052190572,A comparison of EEL electroplax and snake venom acetylcholinesterase,10.1016/0742-8413(84)90072-0,1984-01-01,1984,TOAfirst,1984,1990.0,1990.0,6.0,187.0,1389.0,0.985,0.015
+W4323903710,"Sequence Homology between Phospholipase and its Inhibitor in Snake Venom. The Primary Structure of the Inhibitor of Vipoxin from the Venom of the Bulgarian Viper (Vipera ammodytes ammodytes,Serpentes)",10.1515/bchm2.1984.365.2.885,1984-01-01,1984,TOAfirst,1984,1990.0,1990.0,6.0,187.0,273.0,0.9394,0.0605999999999999
+W1982876033,Partial purification of acetylcholinesterase from the venom of the shore pit viper (Trimeresurus purpureomaculatus),10.1016/0041-0101(88)90190-0,1988-01-01,1988,TOAfirst,1988,1990.0,1990.0,2.0,187.0,1389.0,0.9958,0.0041999999999999
+W2085464007,Two subtypes of acetylcholinesterase isoenzymes distinguishable by Angusticeps-type toxin F7,10.1016/0742-8413(89)90054-6,1989-01-01,1989,TOAfirst,1989,1990.0,1990.0,1.0,187.0,1389.0,0.9963,0.0037
+W2028618125,"Preliminary X-ray analysis of crystals of fasciculin 1, a potent acetylcholinesterase inhibitor from green mamba venom",10.1016/s0022-2836(05)80313-4,1990-11-01,1990,Tfirst,1990,1990.0,1990.0,0.0,187.0,1389.0,0.9945,0.0054999999999999
+W2216871698,CardiotoxinV4II fromNaja mossambica mossambica,10.1016/0022-2836(90)90161-e,1990-07-01,1990,Tfirst,1990,1990.0,1990.0,0.0,187.0,273.0,0.9966,0.0033999999999999

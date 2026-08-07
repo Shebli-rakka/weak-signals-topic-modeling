@@ -1,170 +1,187 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2015009958,Granger-causality in multiple time series,10.1016/0304-4076(81)90024-5,1981-11-01,1981,TOAlate,1981,2003.0,2004.0,23.0,607.0,693.0
-W2532116066,Surrogate-based test for Granger causality,10.1109/nnsp.2003.1318079,2003-01-01,2003,TODlate,2003,2003.0,2004.0,1.0,607.0,693.0
-W2091492183,Radial basis function approach to nonlinear Granger causality of time series,10.1103/physreve.70.056221,2004-11-23,2004,Tlate,2004,2003.0,2004.0,0.0,607.0,693.0
-W2130535167,Analyzing multiple nonlinear time series with extended Granger causality,10.1016/j.physleta.2004.02.032,2004-04-01,2004,Tlate,2004,2003.0,2004.0,0.0,607.0,693.0
-W3121401980,Impact of systematic sampling on causality in the presence of unit roots,10.1016/s0165-1765(04)00042-4,2004-07-01,2004,Tlate,2004,2003.0,2004.0,0.0,607.0,693.0
-W2031020177,Nonlinear parametric model for Granger causality of time series,10.1103/physreve.73.066216,2006-06-20,2006,Tlate,2006,2003.0,2006.0,0.0,607.0,693.0
-W2009297994,On some problems encountered in inference of causality from time series,10.1117/12.724603,2007-06-07,2007,Tlate,2007,2003.0,2007.0,0.0,607.0,693.0
-W2097064800,On causality I: Sampling and noise,10.1109/cdc.2007.4434049,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,607.0,693.0
-W2114674469,An Adaptive Directed Transfer Function Approach for Detecting Dynamic Causal Interactions,10.1109/iembs.2007.4353451,2007-08-01,2007,Tlate,2007,2003.0,2007.0,0.0,607.0,693.0
-W2154674952,Mitigating the effects of measurement noise on Granger causality,10.1103/physreve.75.031123,2007-03-29,2007,Tlate,2007,2003.0,2007.0,0.0,607.0,693.0
-W1584037400,Assessing Nonlinear Granger Causality from Multivariate Time Series,10.1007/978-3-540-87481-2_29,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,607.0,693.0
-W1984802131,Further analysis of spurious causality,10.1016/j.matcom.2008.04.011,2008-12-01,2008,Tlate,2008,2003.0,2008.0,0.0,607.0,693.0
-W2002270729,Correntropy based Granger causality,10.1109/icassp.2008.4518432,2008-03-01,2008,Tlate,2008,2003.0,2008.0,0.0,607.0,693.0
-W2096023955,Kernel Method for Nonlinear Granger Causality,10.1103/physrevlett.100.144103,2008-04-11,2008,Tlate,2008,2003.0,2008.0,0.0,607.0,693.0
-W2123993001,Kernel-Granger causality and the analysis of dynamical networks,10.1103/physreve.77.056215,2008-05-27,2008,Tlate,2008,2003.0,2008.0,0.0,607.0,693.0
-W2017774009,A high dimensional Directed information estimation using data-dependent partitioning,10.1109/ssp.2009.5278504,2009-08-01,2009,Tlate,2009,2003.0,2009.0,0.0,607.0,693.0
-W2057422141,Causality quantification and its applications,10.1145/1557019.1557106,2009-06-28,2009,Tlate,2009,2003.0,2009.0,0.0,607.0,693.0
-W2167996818,Inferring Causal Relations from Multivariate Time Series: A Fast Method for Large-Scale Gene Expression Data,10.1109/bibe.2009.8,2009-06-01,2009,Tlate,2009,2003.0,2009.0,0.0,607.0,693.0
-W2018409168,A general statistical framework for assessing Granger causality,10.1109/icassp.2010.5495775,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,607.0,693.0
-W2075416517,Detecting nonlinear causal interactions between dynamical systems by non-uniform embedding of multiple time series,10.1109/iembs.2010.5626127,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,607.0,693.0
-W2097683067,An experimental comparison of linear non-Gaussian causal discovery methods and their variants,10.1109/ijcnn.2010.5596737,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,607.0,693.0
-W2101567517,Investigating Causal Relations by Econometric Models and Cross-Spectral Methods,10.1017/cbo9780511753978.002,2010-07-02,2010,Tlate,2010,2003.0,2010.0,0.0,607.0,693.0
-W2148584298,A Test of Granger Non-causality Based on Nonparametric Conditional Independence,10.1109/icpr.2010.642,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,607.0,693.0
-W1982782238,Kernel canonical-correlation Granger causality for multiple time series,10.1103/physreve.83.041921,2011-04-25,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W1998580668,Invariance of statistical causality under convergence,10.1016/j.spl.2011.04.021,2011-09-01,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W2026689830,More discussions for granger causality and new causality measures,10.1007/s11571-011-9175-8,2011-09-27,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W2035792466,Evidence for existence of real causality in the case of zero Granger causality,10.1109/icist.2011.5765095,2011-03-01,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W2090764388,Information-based detection of nonlinear Granger causality in multivariate processes via a nonuniform embedding technique,10.1103/physreve.83.051112,2011-05-11,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W2116247963,Time-lagged Directed Information,10.1109/icassp.2011.5947195,2011-05-01,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W2119626869,Extracting Information on Flow Direction in Multivariate Time Series,10.1109/lsp.2011.2109712,2011-04-01,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W88434430,A logic for causal inference in time series with discrete and continuous variables,10.5591/978-1-57735-516-8/ijcai11-163,2011-07-16,2011,Tlate,2011,2003.0,2011.0,0.0,607.0,693.0
-W2044996091,Kernelizing Geweke's measures of granger causality,10.1109/mlsp.2012.6349710,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,607.0,693.0
-W2084008199,The Relation between Granger Causality and Directed Information Theory: A Review,10.3390/e15010113,2012-12-28,2012,Tlate,2012,2003.0,2012.0,0.0,607.0,693.0
-W2267737582,Do We Search on What We Tweet or Tweet on What We Search?,10.2139/ssrn.2175316,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,607.0,693.0
-W2316666842,Statistical and causal learning,10.3389/conf.fncom.2012.55.00038,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,607.0,693.0
-W68376499,Alleviating the Influence of Weak Data Asymmetries on Granger-Causal Analyses,10.1007/978-3-642-28551-6_4,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,607.0,693.0
-W193727790,An Entropy Based Method for Causal Discovery in Linear Acyclic Model,10.1007/978-3-642-42042-9_32,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,607.0,693.0
-W2000543765,Exploring Effective Connectivity by a Granger Causality Approach with Embedded Dimension Reduction,10.1515/bmt-2013-4172,2013-01-07,2013,Tlate,2013,2003.0,2013.0,0.0,607.0,693.0
-W2072901870,Directed Interaction Tests for Time-Series Analysis Based on VAR Model,10.1109/ihmsc.2013.197,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,607.0,693.0
-W2152112426,Simulation Study of Direct Causality Measures in Multivariate Time Series,10.3390/e15072635,2013-07-04,2013,Tlate,2013,2003.0,2013.0,0.0,607.0,693.0
-W429844427,Detecting information flow direction in multivariate linear and nonlinear models,10.1016/j.sigpro.2012.05.018,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,607.0,693.0
-W599474041,Non-parametric analysis of Granger causality using local measures of divergence,10.12988/ams.2013.35275,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,607.0,693.0
-W2036363967,From correlation to causation networks: a simple approximate learning algorithm and its application to high-dimensional plant gene expression data,10.1186/1752-0509-1-37,2007-08-06,2007,TODlate,2007,2003.0,2014.0,7.0,607.0,693.0
-W2077975924,Inner Composition Alignment for Inferring Directed Networks from Short Time Series,10.1103/physrevlett.107.054101,2011-07-26,2011,TODlate,2011,2003.0,2014.0,3.0,607.0,693.0
-W145199497,Online Nonlinear Granger Causality Detection by Quantized Kernel Least Mean Square,10.1007/978-3-319-12640-1_9,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W1491376,Comparison of Resampling Techniques for the Non-causality Hypothesis,10.1007/978-1-4939-2104-1_41,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W1999117724,Transfer Entropy Expressions for a Class of Non-Gaussian Distributions,10.3390/e16031743,2014-03-24,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W2008532021,Effect of measurement noise on Granger causality,10.1103/physreve.90.062127,2014-12-18,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W2047673811,Convergent cross-mapping and pairwise asymmetric inference,10.1103/physreve.90.062903,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W2053559248,Operator-valued kernel-based vector autoregressive models for network inference,10.1007/s10994-014-5479-3,2014-12-17,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W2081160287,A Nonlinear Generalization of Spectral Granger Causality,10.1109/tbme.2014.2300636,2014-06-01,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W2287490834,Causfinder: An R package for Systemwise Analysis of Conditional and Partial Granger Causalities,10.5281/zenodo.35599,2014-10-31,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W2327489679,Correntropy-based partial directed coherence for testing multivariate Granger causality in nonlinear processes,10.1103/physreve.89.062144,2014-06-30,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W36452903,A Nonparametric Causality Test: Detection of Direct Causal Effects in Multivariate Systems Using Corrected Partial Transfer Entropy,10.1007/978-1-4939-0569-0_18,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,607.0,693.0
-W1010359952,A review of the Granger-causality fallacy,10.46298/jpe.10676,2015-05-20,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W1494601557,Neural networks with non-uniform embedding and explicit validation phase to assess Granger causality,10.1016/j.neunet.2015.08.003,2015-11-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W1642922161,Directed generalized measure of association: A data driven approach towards causal inference,10.1109/ijcnn.2015.7280814,2015-07-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W1752598806,Distinguishing time-delayed causal interactions using convergent cross mapping,10.1038/srep14750,2015-10-05,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2050523241,Granger causality for state-space models,10.1103/physreve.91.040101,2015-04-23,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2204807122,Towards a new viewpoint on causality for time series,10.1051/proc/201549004,2015-02-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2212061331,"Synergy, redundancy and unnormalized Granger causality",10.1109/embc.2015.7319280,2015-08-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2290074981,Causal graph inference,10.1109/acssc.2015.7421333,2015-11-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2339100608,Nonparametric estimation of information causality between analog narrowband signals,10.1109/iswcs.2015.7454361,2015-08-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2478216288,Modelling Multivariate Time Series: Vector Autoregressions and Granger Causality,10.1057/9781137525338_7,2015-01-01,2015,Tlate,2015,2003.0,2015.0,0.0,607.0,693.0
-W2198349019,Choosing the optimal model parameters for Granger causality in application to time series with main timescale,10.1016/j.chaos.2015.10.027,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,607.0,693.0
-W2259071027,Validity of Time Reversal for Testing Granger Causality,10.1109/tsp.2016.2531628,2016-06-01,2016,Tlate,2016,2003.0,2016.0,0.0,607.0,693.0
-W2344105166,Inference of biological networks using Bi-directional Random Forest Granger causality,10.1186/s40064-016-2156-y,2016-04-26,2016,Tlate,2016,2003.0,2016.0,0.0,607.0,693.0
-W2401848731,Exploring the Big Data Using a Rigorous and Quantitative Causality Analysis,10.4236/jcc.2016.45008,2016-01-01,2016,Tlate,2016,2003.0,2016.0,0.0,607.0,693.0
-W2547968189,Testing for causality in reconstructed state spaces by an optimized mixed prediction method,10.1103/physreve.94.052203,2016-11-03,2016,Tlate,2016,2003.0,2016.0,0.0,607.0,693.0
-W2582262705,Identifying nonlinear 1-step causal influences in presence of latent variables,10.1109/isit.2017.8006747,2017-06-01,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2622723429,Directed information graphs for the Granger causality of multivariate time series,10.1016/j.physa.2017.05.035,2017-11-01,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2736071467,First-order causal process for causal modelling with instantaneous and cross-temporal relations,10.1109/ijcnn.2017.7965879,2017-05-01,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2761997784,Non-Causality Due to Included Variables,10.3390/econometrics5040046,2017-10-15,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2766540141,Transfer Information Energy: A Quantitative Causality Indicator Between Time Series,10.1007/978-3-319-68612-7_58,2017-01-01,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2798524245,"Non-parametric learning to infer wireless relays, routes and traffic patterns from time series of spectrum activity",10.1109/acssc.2017.8335484,2017-10-01,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2963653981,"An Introduction to the NMPC-Graph as General Schema for Causal Modeling of Nonlinear, Multivariate, Dynamic, and Recursive Systems with Focus on Time-Series Prediction",10.1007/978-3-319-56994-9_57,2017-08-20,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W4239338802,A Better Understanding of Granger Causality Analysis: A Big Data Environment,10.2139/ssrn.2914997,2017-01-01,2017,Tlate,2017,2004.0,2017.0,0.0,693.0,693.0
-W2792006532,Low-dimensional approximation searching strategy for transfer entropy from non-uniform embedding,10.1371/journal.pone.0194382,2018-03-16,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2800593390,Causal Inference on Event Sequences,10.1137/1.9781611975321.7,2018-05-07,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2836119222,Reply to Barnett et al.: Regarding interpretation of Granger causality analyses,10.1073/pnas.1807099115,2018-07-10,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2884343086,"Causality, dynamical systems and the arrow of time",10.1063/1.5019944,2018-07-01,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2885305518,Elements of causal inference: foundations and learning algorithms,10.1080/00949655.2018.1505197,2018-08-02,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2901469638,A Wiener Causality Defined by Relative Entropy,10.1007/978-3-030-04179-3_11,2018-01-01,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2911710287,Exploring Granger causality in dynamical systems modeling and performance monitoring,10.1109/cdc.2018.8619530,2018-12-01,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2914361957,Learning Correlations and Causalities Through an Inductive Bootstrapping Process,10.1109/ssci.2018.8628932,2018-11-01,2018,Tlate,2018,2004.0,2018.0,0.0,693.0,693.0
-W2908536301,Granger-causality inference in the presence of gaps: An equidistant missing-data problem for non-synchronous recorded time series data,10.1016/j.physa.2019.01.002,2019-06-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2927990046,Granger Causality for Heterogeneous Processes,10.1007/978-3-030-16142-2_36,2019-01-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2964009472,Влияние шума наблюдений на эффект ложной связи между осцилляторами при оценивании по временным рядам,10.21883/pjtf.2019.16.48146.17829,2019-01-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2964724823,Causal Discovery with Cascade Nonlinear Additive Noise Model,10.24963/ijcai.2019/223,2019-08-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2970845743,A New Causal Direction Reasoning Method for Decision Making on Noisy Data,10.1109/ivs.2019.8813898,2019-06-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2978109980,Reconstructing directional causal networks with random forest: Causality meeting machine learning,10.1063/1.5120778,2019-09-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2980456794,Modified Granger Causality in Selected Neighborhoods,10.1007/978-3-030-26036-1_3,2019-01-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W3010663201,Granger Causality of Gaussian Signals from Quantized Measurements,10.1109/cdc40024.2019.9030255,2019-12-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W3023257217,Conditional Distribution Variability Measures for Causality Detection,10.1007/978-3-030-21810-2_12,2019-01-01,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W3102775179,Detecting Causality in Multivariate Time Series via Non-Uniform Embedding,10.3390/e21121233,2019-12-16,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W3103239630,Kernel Methods for Nonlinear Connectivity Detection,10.3390/e21060610,2019-06-20,2019,Tlate,2019,2004.0,2019.0,0.0,693.0,693.0
-W2897771072,Detecting the Direction of Information Flow in Instantaneous Relations Between Variables,10.1109/tcst.2018.2873549,2020-03-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W2980578704,A novel Granger causality method based on HSIC-Lasso for revealing nonlinear relationship between multivariate time series,10.1016/j.physa.2019.123245,2020-03-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W2995861928,Granger causality-based information fusion applied to electrical measurements from power transformers,10.1016/j.inffus.2019.12.005,2020-05-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3022703566,ITGH: Information-Theoretic Granger Causal Inference on Heterogeneous Data,10.1007/978-3-030-47436-2_56,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3028082678,On the Potential of Time Delay Neural Networks to Detect Indirect Coupling between Time Series,10.3390/e22050584,2020-05-21,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3033702084,Detecting causality from time series in a machine learning framework,10.1063/5.0007670,2020-06-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3041932333,Understanding changes in environmental time series with time-frequency causality analysis,10.5194/egusphere-egu2020-18727,2020-03-23,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3047695914,Implementation of two causal methods based on predictions in reconstructed state spaces,10.1103/physreve.102.022203,2020-08-07,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3085538212,Granger causality in the frequency domain: derivation and applications,10.1590/1806-9126-rbef-2020-0007,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3089442425,Granger Causality Analysis based on Neural Networks Architectures for bivariate cases,10.1109/ijcnn48605.2020.9206977,2020-07-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3090096171,Understanding causation via correlations and linear response theory,10.1103/physrevresearch.2.043436,2020-12-29,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3092070673,NlinTS: An R Package For Causality Detection in Time Series,10.32614/rj-2020-016,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3096211428,Reconstructing regime-dependent causal relationships from observational time series,10.1063/5.0020538,2020-11-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3100028127,cuPC: CUDA-Based Parallel PC Algorithm for Causal Structure Learning on GPU,10.1109/tpds.2019.2939126,2020-03-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3121729878,Granger Causality Detection in High-Dimensional Systems Using Feedforward Neural Networks,10.2139/ssrn.3543687,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3128400697,Inductive Granger Causal Modeling for Multivariate Time Series,10.1109/icdm50108.2020.00111,2020-11-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3167696343,A Test of Sufficient Condition for Infinite-Step Granger Noncausality in Infinite Order Vector Autoregressive Process,10.2139/ssrn.3630340,2020-01-01,2020,Tlate,2020,2004.0,2020.0,0.0,693.0,693.0
-W3097111334,Local Granger causality,10.1103/physreve.103.l020102,2021-02-11,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3106184765,Granger causality detection in high-dimensional systems using feedforward neural networks,10.1016/j.ijforecast.2020.10.004,2021-04-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3119399706,Parallel ensemble methods for causal direction inference,10.1016/j.jpdc.2020.12.012,2021-04-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3133585998,Granger-causal testing for irregularly sampled time series with application to nitrogen signalling in Arabidopsis,10.1093/bioinformatics/btab126,2021-03-08,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3133777397,Neural Granger Causality,10.1109/tpami.2021.3065601,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3134749654,Detecting direct causality in multivariate time series: A comparative study,10.1016/j.cnsns.2021.105797,2021-08-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3138243216,Spectral Ranking of Causal Influence in Complex Systems,10.3390/e23030369,2021-03-20,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3148222858,Granger Causality on forward and Reversed Time Series,10.3390/e23040409,2021-03-30,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3168917749,Dynamic Functional Principal Components for Testing Causality,10.3390/signals2020022,2021-06-08,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3181623745,Frequency Domain Repercussions of Instantaneous Granger Causality,10.3390/e23081037,2021-08-12,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3183834977,Granger Causality of Gaussian Signals from Binary or Non-uniformly Quantized Measurements,10.1016/j.ifacol.2021.06.129,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3188231634,NetCausality: A time-delayed neural network tool for causality detection and analysis,10.1016/j.softx.2021.100773,2021-07-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3188528620,Shadow-Mapping for Unsupervised Neural Causal Discovery,10.1109/cvprw53098.2021.00190,2021-06-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3196603788,Causal Inference Using Linear Time-Varying Filters with Additive Noise,10.1109/isit45174.2021.9517962,2021-07-12,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3215251791,Different-region Balance Method for Exploring Varying Causal Relations Between Time Series,10.11999/jeit200756,2021-08-10,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W4205682548,Causal structure learning of nonlinear additive noise model based on streaming feature,10.1109/icdmw53433.2021.00066,2021-12-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W4210840550,Causal discovery of cascaded data based on adversarial variational method,10.1109/iaecst54258.2021.9695725,2021-12-10,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W4287185363,Granger Causality: A Review and Recent Advances,10.48550/arxiv.2105.02675,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W4393802187,Causal coupling inference from multivariate time series based on ordinal partition transition networks - Microelectrode array recording.,10.5281/zenodo.4892672,2021-06-02,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W4394053510,Causal coupling inference from multivariate time series based on ordinal partition transition networks - Microelectrode array recording.,10.5281/zenodo.4892673,2021-06-02,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W4394561805,Granger causality in the frequency domain: derivation and applications,10.6084/m9.figshare.14326417,2021-01-01,2021,Tlate,2021,2004.0,2021.0,0.0,693.0,693.0
-W3217360279,Granger Causality: A Review and Recent Advances,10.1146/annurev-statistics-040120-010930,2022-03-07,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4200126261,A new method of nonlinear causality detection: Reservoir computing Granger causality,10.1016/j.chaos.2021.111675,2022-01-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4207060003,Additive Noise Model Structure Learning Based on Spatial Coordinates,10.1088/1742-6596/2171/1/012077,2022-01-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4210263173,A two-stage causality method for time series prediction based on feature selection and momentary conditional independence,10.1016/j.physa.2022.126970,2022-06-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4210764489,Granger causality test with nonlinear neural-network-based methods: Python package and simulation study,10.1016/j.cmpb.2022.106669,2022-04-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4226027578,Deep recurrent modelling of Granger causality with latent confounding,10.1016/j.eswa.2022.118036,2022-11-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4285725602,Root cause diagnosis in multivariate time series based on modified temporal convolution and multi-head self-attention,10.1016/j.jprocont.2022.06.014,2022-09-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4303045033,Detecting the relationships among multivariate time series using reduced auto-regressive modeling,10.3389/fnetp.2022.943239,2022-10-07,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4307134912,Adaptation of Partial Mutual Information from Mixed Embedding to Discrete-Valued Time Series,10.3390/e24111505,2022-10-22,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4312578993,A Causality Network Construction Method for High Dimensional Time Series Big Data,10.1109/dsit55514.2022.9943983,2022-07-22,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4313349437,FIGCI: Flow-Based Information-Geometric Causal Inference,10.1007/978-3-031-20500-2_43,2022-01-01,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4318185114,Detection of Unobserved Common Cause in Discrete Data Based on the MDL Principle,10.1109/bigdata55660.2022.10020351,2022-12-17,2022,Tlate,2022,2004.0,2022.0,0.0,693.0,693.0
-W4320913757,Granger causality using Jacobian in neural networks,10.1063/5.0106666,2023-02-01,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4324283721,Improving Transfer Entropy and Partial Transfer Entropy for Relative Detection of Effective Connectivity Strength between Time Series,10.2139/ssrn.4388493,2023-01-01,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4367179666,Directional coupling detection through cross-distance vectors,10.1103/physreve.107.044220,2023-04-27,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4377101092,Estimation of correlation matrices from limited time series data using machine learning,10.1016/j.jocs.2023.102053,2023-07-01,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4380763449,On Causal Discovery With Convergent Cross Mapping,10.1109/tsp.2023.3286529,2023-01-01,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4384666871,Comparison of Bootstrap Methods for Estimating Causality in Linear Dynamic Systems: A Review,10.3390/e25071070,2023-07-17,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4388496318,Data Imputation with Adversarial Neural Networks for Causal Discovery from Subsampled Time Series,10.1007/978-3-031-47640-2_4,2023-11-09,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4390467545,Neural Causal Information Extractor for Unobserved Causes,10.3390/e26010046,2023-12-31,2023,Tlate,2023,2004.0,2023.0,0.0,693.0,693.0
-W4387542285,Augmenting Granger Causality through continuous ordinal patterns,10.1016/j.cnsns.2023.107606,2024-01-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4389262696,Causal relationship analysis of high-dimensional time series based on quantile factor model,10.1016/j.knosys.2023.111263,2024-01-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4390291934,Causal inference of multivariate time series in complex industrial systems,10.1016/j.aei.2023.102320,2024-01-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4390660007,Additive Noise Model Structure learning Based on Spatial Coordinates,10.1109/tai.2024.3351102,2024-01-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4391844301,LeCaSiM: Learning Causal Structure via Inverse of M-Matrices with Adjustable Coefficients,10.1007/s11063-024-11436-z,2024-02-15,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4392903553,Estimating Directed Spectral Information Flow between Multi-Resolution Time Series,10.1109/icassp48485.2024.10446801,2024-04-14,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4392918319,The reconstruction of equivalent underlying model based on direct causality for multivariate time series,10.7717/peerj-cs.1922,2024-03-18,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4393106844,Comparing How Python and R Estimate Granger-Causality in the Frequency Domain,10.1007/978-3-031-53717-2_20,2024-01-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4393161038,TNPAR: Topological Neural Poisson Auto-Regressive Model for Learning Granger Causal Structure from Event Sequences,10.1609/aaai.v38i18.30033,2024-03-24,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4396231731,Construction of time series causal network based on partial rank correlation,10.1016/j.knosys.2024.111865,2024-04-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4396611711,Hidden Variable Discovery Based on Regression and Entropy,10.3390/math12091375,2024-04-30,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4399794188,Learning Flexible Time-windowed Granger Causality Integrating Heterogeneous Interventional Time Series Data,10.1145/3637528.3672023,2024-08-24,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4399869031,The Asymptotic Behavior of Conditional Granger Causality with Respect to Sampling Interval,10.4208/csiam-tls.so-2024-0003,2024-06-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4399916242,Causal Discovery for Topology Reconstruction in Industrial Chemical Processes,10.1021/acs.iecr.4c01155,2024-06-22,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
-W4401359882,A multi-head attention neural network with non-linear correlation approach for time series causal discovery,10.1016/j.asoc.2024.112062,2024-08-01,2024,Tlate,2024,2004.0,2024.0,0.0,693.0,693.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2015009958,Granger-causality in multiple time series,10.1016/0304-4076(81)90024-5,1981-11-01,1981,TOAlate,1981,2003.0,2004.0,23.0,582.0,95.0,0.9678,0.0322
+W2532116066,Surrogate-based test for Granger causality,10.1109/nnsp.2003.1318079,2003-01-01,2003,TODlate,2003,2003.0,2004.0,1.0,582.0,95.0,0.9956,0.0043999999999999
+W2089405052,PREDICTABILITY IMPROVEMENT AS AN ASYMMETRICAL MEASURE OF INTERDEPENDENCE IN BIVARIATE TIME SERIES,10.1142/s0218127404009314,2004-02-01,2004,Tlate,2004,2003.0,2004.0,0.0,582.0,95.0,0.9811,0.0189
+W2091492183,Radial basis function approach to nonlinear Granger causality of time series,10.1103/physreve.70.056221,2004-11-23,2004,Tlate,2004,2003.0,2004.0,0.0,582.0,95.0,0.9619,0.0381
+W2130535167,Analyzing multiple nonlinear time series with extended Granger causality,10.1016/j.physleta.2004.02.032,2004-04-01,2004,Tlate,2004,2003.0,2004.0,0.0,582.0,95.0,0.9883,0.0117
+W3121401980,Impact of systematic sampling on causality in the presence of unit roots,10.1016/s0165-1765(04)00042-4,2004-07-01,2004,Tlate,2004,2003.0,2004.0,0.0,582.0,95.0,0.9062,0.0938
+W1673463776,The Innovation Approach to the Identification of Nonlinear Causal Models in Time Series Analysis,10.1007/978-1-4612-2962-9_11,2004-01-01,2004,TODlate,2004,2003.0,2006.0,2.0,582.0,95.0,0.9989,0.0010999999999999
+W2031020177,Nonlinear parametric model for Granger causality of time series,10.1103/physreve.73.066216,2006-06-20,2006,Tlate,2006,2003.0,2006.0,0.0,582.0,95.0,0.9683,0.0316999999999999
+W2009297994,On some problems encountered in inference of causality from time series,10.1117/12.724603,2007-06-07,2007,Tlate,2007,2003.0,2007.0,0.0,582.0,95.0,0.9707,0.0292999999999999
+W2027607571,Partial Mutual Information for Coupling Analysis of Multivariate Time Series,10.1103/physrevlett.99.204101,2007-11-14,2007,Tlate,2007,2003.0,2007.0,0.0,582.0,95.0,0.9743,0.0256999999999999
+W2036363967,From correlation to causation networks: a simple approximate learning algorithm and its application to high-dimensional plant gene expression data,10.1186/1752-0509-1-37,2007-08-06,2007,Tlate,2007,2003.0,2007.0,0.0,582.0,95.0,0.9831,0.0169
+W2097064800,On causality I: Sampling and noise,10.1109/cdc.2007.4434049,2007-01-01,2007,Tlate,2007,2003.0,2007.0,0.0,582.0,95.0,0.9993,0.0007
+W2114674469,An Adaptive Directed Transfer Function Approach for Detecting Dynamic Causal Interactions,10.1109/iembs.2007.4353451,2007-08-01,2007,Tlate,2007,2003.0,2007.0,0.0,582.0,95.0,0.9867,0.0132999999999999
+W2154674952,Mitigating the effects of measurement noise on Granger causality,10.1103/physreve.75.031123,2007-03-29,2007,Tlate,2007,2003.0,2007.0,0.0,582.0,95.0,0.99,0.01
+W2024472792,Causality detection based on information-theoretic approaches in time series analysis,10.1016/j.physrep.2006.12.004,2007-03-01,2007,TODlate,2007,1990.0,2008.0,1.0,95.0,95.0,0.9966,0.0033999999999999
+W148394422,Learning Markov Network Structure using Few Independence Tests,10.1137/1.9781611972788.62,2008-04-24,2008,Tlate,2008,1990.0,2008.0,0.0,95.0,95.0,0.9657,0.0343
+W1584037400,Assessing Nonlinear Granger Causality from Multivariate Time Series,10.1007/978-3-540-87481-2_29,2008-01-01,2008,Tlate,2008,1990.0,2008.0,0.0,95.0,95.0,0.9894,0.0106
+W1984802131,Further analysis of spurious causality,10.1016/j.matcom.2008.04.011,2008-12-01,2008,Tlate,2008,1990.0,2008.0,0.0,95.0,95.0,0.9333,0.0666999999999999
+W2002270729,Correntropy based Granger causality,10.1109/icassp.2008.4518432,2008-03-01,2008,Tlate,2008,1990.0,2008.0,0.0,95.0,95.0,0.9967,0.0032999999999999
+W2096023955,Kernel Method for Nonlinear Granger Causality,10.1103/physrevlett.100.144103,2008-04-11,2008,Tlate,2008,1990.0,2008.0,0.0,95.0,95.0,0.9744,0.0255999999999999
+W2123993001,Kernel-Granger causality and the analysis of dynamical networks,10.1103/physreve.77.056215,2008-05-27,2008,Tlate,2008,1990.0,2008.0,0.0,95.0,95.0,0.9788,0.0211999999999999
+W2017774009,A high dimensional Directed information estimation using data-dependent partitioning,10.1109/ssp.2009.5278504,2009-08-01,2009,Tlate,2009,1990.0,2009.0,0.0,95.0,95.0,0.9981,0.0019
+W2057422141,Causality quantification and its applications,10.1145/1557019.1557106,2009-06-28,2009,Tlate,2009,1990.0,2009.0,0.0,95.0,95.0,0.9836,0.0163999999999999
+W2167996818,Inferring Causal Relations from Multivariate Time Series: A Fast Method for Large-Scale Gene Expression Data,10.1109/bibe.2009.8,2009-06-01,2009,Tlate,2009,1990.0,2009.0,0.0,95.0,95.0,0.9828,0.0171999999999999
+W2018409168,A general statistical framework for assessing Granger causality,10.1109/icassp.2010.5495775,2010-01-01,2010,Tlate,2010,1990.0,2010.0,0.0,95.0,95.0,0.9747,0.0252999999999999
+W2075416517,Detecting nonlinear causal interactions between dynamical systems by non-uniform embedding of multiple time series,10.1109/iembs.2010.5626127,2010-08-01,2010,Tlate,2010,1990.0,2010.0,0.0,95.0,95.0,0.9905,0.0094999999999999
+W2097683067,An experimental comparison of linear non-Gaussian causal discovery methods and their variants,10.1109/ijcnn.2010.5596737,2010-07-01,2010,Tlate,2010,1990.0,2010.0,0.0,95.0,95.0,0.9882,0.0118
+W2148584298,A Test of Granger Non-causality Based on Nonparametric Conditional Independence,10.1109/icpr.2010.642,2010-08-01,2010,Tlate,2010,1990.0,2010.0,0.0,95.0,95.0,0.9794,0.0205999999999999
+W1982782238,Kernel canonical-correlation Granger causality for multiple time series,10.1103/physreve.83.041921,2011-04-25,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9446,0.0554
+W1998580668,Invariance of statistical causality under convergence,10.1016/j.spl.2011.04.021,2011-09-01,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9745,0.0254999999999999
+W2004046080,Semiparametric detection of nonlinear causal coupling using partial directed coherence,10.1109/iembs.2011.6091466,2011-08-01,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9852,0.0148
+W2026689830,More discussions for granger causality and new causality measures,10.1007/s11571-011-9175-8,2011-09-27,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9982,0.0018
+W2035792466,Evidence for existence of real causality in the case of zero Granger causality,10.1109/icist.2011.5765095,2011-03-01,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.995,0.005
+W2075324382,Analyzing relationships among ARMA processes based on non-Gaussianity of external influences,10.1016/j.neucom.2011.02.008,2011-06-01,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9921,0.0079
+W2077975924,Inner Composition Alignment for Inferring Directed Networks from Short Time Series,10.1103/physrevlett.107.054101,2011-07-26,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9952,0.0048
+W2078559783,Momentary information transfer as a coupling measure of time series,10.1103/physreve.83.051122,2011-05-19,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9783,0.0217
+W2090764388,Information-based detection of nonlinear Granger causality in multivariate processes via a nonuniform embedding technique,10.1103/physreve.83.051112,2011-05-11,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9808,0.0191999999999999
+W2116247963,Time-lagged Directed Information,10.1109/icassp.2011.5947195,2011-05-01,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9961,0.0039
+W2119626869,Extracting Information on Flow Direction in Multivariate Time Series,10.1109/lsp.2011.2109712,2011-04-01,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9532,0.0467999999999999
+W2126135255,The autodependogram: a graphical device to investigate serial dependences,10.1111/j.1467-9892.2011.00754.x,2011-08-16,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9572,0.0427999999999999
+W88434430,A logic for causal inference in time series with discrete and continuous variables,10.5591/978-1-57735-516-8/ijcai11-163,2011-07-16,2011,Tlate,2011,1990.0,2011.0,0.0,95.0,95.0,0.9411,0.0588999999999999
+W2044996091,Kernelizing Geweke's measures of granger causality,10.1109/mlsp.2012.6349710,2012-09-01,2012,Tlate,2012,1990.0,2012.0,0.0,95.0,95.0,0.9896,0.0103999999999999
+W2084008199,The Relation between Granger Causality and Directed Information Theory: A Review,10.3390/e15010113,2012-12-28,2012,Tlate,2012,1990.0,2012.0,0.0,95.0,95.0,0.9781,0.0219
+W2267737582,Do We Search on What We Tweet or Tweet on What We Search?,10.2139/ssrn.2175316,2012-01-01,2012,Tlate,2012,1990.0,2012.0,0.0,95.0,95.0,0.9218,0.0782
+W2316666842,Statistical and causal learning,10.3389/conf.fncom.2012.55.00038,2012-01-01,2012,Tlate,2012,1990.0,2012.0,0.0,95.0,95.0,0.9872,0.0128
+W68376499,Alleviating the Influence of Weak Data Asymmetries on Granger-Causal Analyses,10.1007/978-3-642-28551-6_4,2012-01-01,2012,Tlate,2012,1990.0,2012.0,0.0,95.0,95.0,0.9928,0.0071999999999999
+W193727790,An Entropy Based Method for Causal Discovery in Linear Acyclic Model,10.1007/978-3-642-42042-9_32,2013-01-01,2013,Tlate,2013,1990.0,2013.0,0.0,95.0,95.0,0.9442,0.0557999999999999
+W2000543765,Exploring Effective Connectivity by a Granger Causality Approach with Embedded Dimension Reduction,10.1515/bmt-2013-4172,2013-01-07,2013,Tlate,2013,1990.0,2013.0,0.0,95.0,95.0,0.9848,0.0151999999999999
+W2152112426,Simulation Study of Direct Causality Measures in Multivariate Time Series,10.3390/e15072635,2013-07-04,2013,Tlate,2013,1990.0,2013.0,0.0,95.0,95.0,0.97,0.03
+W429844427,Detecting information flow direction in multivariate linear and nonlinear models,10.1016/j.sigpro.2012.05.018,2013-01-01,2013,Tlate,2013,1990.0,2013.0,0.0,95.0,95.0,0.9846,0.0153999999999999
+W599474041,Non-parametric analysis of Granger causality using local measures of divergence,10.12988/ams.2013.35275,2013-01-01,2013,Tlate,2013,1990.0,2013.0,0.0,95.0,95.0,0.9863,0.0137
+W145199497,Online Nonlinear Granger Causality Detection by Quantized Kernel Least Mean Square,10.1007/978-3-319-12640-1_9,2014-01-01,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9975,0.0024999999999999
+W1491376,Comparison of Resampling Techniques for the Non-causality Hypothesis,10.1007/978-1-4939-2104-1_41,2014-01-01,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9696,0.0303999999999999
+W1999117724,Transfer Entropy Expressions for a Class of Non-Gaussian Distributions,10.3390/e16031743,2014-03-24,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9337,0.0663
+W2008532021,Effect of measurement noise on Granger causality,10.1103/physreve.90.062127,2014-12-18,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9963,0.0037
+W2047673811,Convergent cross-mapping and pairwise asymmetric inference,10.1103/physreve.90.062903,2014-12-01,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9866,0.0133999999999999
+W2053559248,Operator-valued kernel-based vector autoregressive models for network inference,10.1007/s10994-014-5479-3,2014-12-17,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.992,0.008
+W2081160287,A Nonlinear Generalization of Spectral Granger Causality,10.1109/tbme.2014.2300636,2014-06-01,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9925,0.0074999999999999
+W2287490834,Causfinder: An R package for Systemwise Analysis of Conditional and Partial Granger Causalities,10.5281/zenodo.35599,2014-10-31,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9105,0.0895
+W2327489679,Correntropy-based partial directed coherence for testing multivariate Granger causality in nonlinear processes,10.1103/physreve.89.062144,2014-06-30,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9967,0.0032999999999999
+W36452903,A Nonparametric Causality Test: Detection of Direct Causal Effects in Multivariate Systems Using Corrected Partial Transfer Entropy,10.1007/978-1-4939-0569-0_18,2014-01-01,2014,Tlate,2014,1990.0,2014.0,0.0,95.0,95.0,0.9229,0.0770999999999999
+W1010359952,A review of the Granger-causality fallacy,10.46298/jpe.10676,2015-05-20,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.94,0.06
+W1494601557,Neural networks with non-uniform embedding and explicit validation phase to assess Granger causality,10.1016/j.neunet.2015.08.003,2015-11-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9886,0.0113999999999999
+W1642922161,Directed generalized measure of association: A data driven approach towards causal inference,10.1109/ijcnn.2015.7280814,2015-07-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9772,0.0228
+W1752598806,Distinguishing time-delayed causal interactions using convergent cross mapping,10.1038/srep14750,2015-10-05,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9788,0.0211999999999999
+W2050523241,Granger causality for state-space models,10.1103/physreve.91.040101,2015-04-23,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9915,0.0084999999999999
+W2204807122,Towards a new viewpoint on causality for time series,10.1051/proc/201549004,2015-02-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9844,0.0155999999999999
+W2212061331,"Synergy, redundancy and unnormalized Granger causality",10.1109/embc.2015.7319280,2015-08-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9482,0.0517999999999999
+W2290074981,Causal graph inference,10.1109/acssc.2015.7421333,2015-11-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.989,0.011
+W2339100608,Nonparametric estimation of information causality between analog narrowband signals,10.1109/iswcs.2015.7454361,2015-08-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9978,0.0021999999999999
+W2478216288,Modelling Multivariate Time Series: Vector Autoregressions and Granger Causality,10.1057/9781137525338_7,2015-01-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9251,0.0748999999999999
+W2962871751,Estimation of connectivity measures in gappy time series,10.1016/j.physa.2015.05.032,2015-10-01,2015,Tlate,2015,1990.0,2015.0,0.0,95.0,95.0,0.9871,0.0129
+W2198349019,Choosing the optimal model parameters for Granger causality in application to time series with main timescale,10.1016/j.chaos.2015.10.027,2016-01-01,2016,Tlate,2016,1990.0,2016.0,0.0,95.0,95.0,0.9853,0.0147
+W2259071027,Validity of Time Reversal for Testing Granger Causality,10.1109/tsp.2016.2531628,2016-06-01,2016,Tlate,2016,1990.0,2016.0,0.0,95.0,95.0,0.9924,0.0076
+W2344105166,Inference of biological networks using Bi-directional Random Forest Granger causality,10.1186/s40064-016-2156-y,2016-04-26,2016,Tlate,2016,1990.0,2016.0,0.0,95.0,95.0,0.9892,0.0108
+W2401848731,Exploring the Big Data Using a Rigorous and Quantitative Causality Analysis,10.4236/jcc.2016.45008,2016-01-01,2016,Tlate,2016,1990.0,2016.0,0.0,95.0,95.0,0.9074,0.0926
+W2547968189,Testing for causality in reconstructed state spaces by an optimized mixed prediction method,10.1103/physreve.94.052203,2016-11-03,2016,Tlate,2016,1990.0,2016.0,0.0,95.0,95.0,0.9821,0.0179
+W2582262705,Identifying nonlinear 1-step causal influences in presence of latent variables,10.1109/isit.2017.8006747,2017-06-01,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.9843,0.0157
+W2622723429,Directed information graphs for the Granger causality of multivariate time series,10.1016/j.physa.2017.05.035,2017-11-01,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.993,0.007
+W2736071467,First-order causal process for causal modelling with instantaneous and cross-temporal relations,10.1109/ijcnn.2017.7965879,2017-05-01,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.9889,0.0110999999999999
+W2761997784,Non-Causality Due to Included Variables,10.3390/econometrics5040046,2017-10-15,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.9268,0.0732
+W2766540141,Transfer Information Energy: A Quantitative Causality Indicator Between Time Series,10.1007/978-3-319-68612-7_58,2017-01-01,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.9909,0.0090999999999999
+W2798524245,"Non-parametric learning to infer wireless relays, routes and traffic patterns from time series of spectrum activity",10.1109/acssc.2017.8335484,2017-10-01,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.9815,0.0184999999999999
+W2963653981,"An Introduction to the NMPC-Graph as General Schema for Causal Modeling of Nonlinear, Multivariate, Dynamic, and Recursive Systems with Focus on Time-Series Prediction",10.1007/978-3-319-56994-9_57,2017-08-20,2017,Tlate,2017,1990.0,2017.0,0.0,95.0,95.0,0.9925,0.0074999999999999
+W2792006532,Low-dimensional approximation searching strategy for transfer entropy from non-uniform embedding,10.1371/journal.pone.0194382,2018-03-16,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.986,0.014
+W2800593390,Causal Inference on Event Sequences,10.1137/1.9781611975321.7,2018-05-07,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9941,0.0059
+W2801382631,Transfer Information Energy: A Quantitative Indicator of Information Transfer between Time Series,10.3390/e20050323,2018-04-27,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9911,0.0089
+W2836119222,Reply to Barnett et al.: Regarding interpretation of Granger causality analyses,10.1073/pnas.1807099115,2018-07-10,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9832,0.0168
+W2884343086,"Causality, dynamical systems and the arrow of time",10.1063/1.5019944,2018-07-01,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9702,0.0298
+W2885305518,Elements of causal inference: foundations and learning algorithms,10.1080/00949655.2018.1505197,2018-08-02,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9086,0.0914
+W2887559432,Parameters determination of Convergent Cross Mapping for causal analysis of chemical variables,10.1016/b978-0-444-64241-7.50385-2,2018-01-01,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9658,0.0342
+W2901469638,A Wiener Causality Defined by Relative Entropy,10.1007/978-3-030-04179-3_11,2018-01-01,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9772,0.0228
+W2911710287,Exploring Granger causality in dynamical systems modeling and performance monitoring,10.1109/cdc.2018.8619530,2018-12-01,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9432,0.0567999999999999
+W2914361957,Learning Correlations and Causalities Through an Inductive Bootstrapping Process,10.1109/ssci.2018.8628932,2018-11-01,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9853,0.0147
+W2919730780,Explorations of Temporal Causality Using Partial Coherence,10.1109/acssc.2018.8645359,2018-10-01,2018,Tlate,2018,1990.0,2018.0,0.0,95.0,95.0,0.9922,0.0078
+W2908536301,Granger-causality inference in the presence of gaps: An equidistant missing-data problem for non-synchronous recorded time series data,10.1016/j.physa.2019.01.002,2019-06-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9379,0.0621
+W2927990046,Granger Causality for Heterogeneous Processes,10.1007/978-3-030-16142-2_36,2019-01-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9816,0.0183999999999999
+W2944459146,Power Allocation in 5G Wireless Communication,10.1109/access.2019.2915099,2019-01-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9612,0.0387999999999999
+W2955282559,RTransferEntropy — Quantifying information flow between different time series using effective transfer entropy,10.1016/j.softx.2019.100265,2019-07-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9393,0.0606999999999999
+W2964724823,Causal Discovery with Cascade Nonlinear Additive Noise Model,10.24963/ijcai.2019/223,2019-08-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9159,0.0840999999999999
+W2970845743,A New Causal Direction Reasoning Method for Decision Making on Noisy Data,10.1109/ivs.2019.8813898,2019-06-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9994,0.0006
+W2978109980,Reconstructing directional causal networks with random forest: Causality meeting machine learning,10.1063/1.5120778,2019-09-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9734,0.0265999999999999
+W2979351409,Inference on local causality and tests of non-causality in time series,10.1214/19-ejs1623,2019-01-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9344,0.0655999999999999
+W2980456794,Modified Granger Causality in Selected Neighborhoods,10.1007/978-3-030-26036-1_3,2019-01-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9783,0.0217
+W3010663201,Granger Causality of Gaussian Signals from Quantized Measurements,10.1109/cdc40024.2019.9030255,2019-12-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9883,0.0117
+W3023257217,Conditional Distribution Variability Measures for Causality Detection,10.1007/978-3-030-21810-2_12,2019-01-01,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9868,0.0131999999999999
+W3102775179,Detecting Causality in Multivariate Time Series via Non-Uniform Embedding,10.3390/e21121233,2019-12-16,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9926,0.0073999999999999
+W3103239630,Kernel Methods for Nonlinear Connectivity Detection,10.3390/e21060610,2019-06-20,2019,Tlate,2019,1990.0,2019.0,0.0,95.0,95.0,0.9979,0.0020999999999999
+W2897771072,Detecting the Direction of Information Flow in Instantaneous Relations Between Variables,10.1109/tcst.2018.2873549,2020-03-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9574,0.0425999999999999
+W2963016035,Innovation Representation of Stochastic Processes With Application to Causal Inference,10.1109/tit.2019.2927530,2020-02-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.978,0.022
+W2980578704,A novel Granger causality method based on HSIC-Lasso for revealing nonlinear relationship between multivariate time series,10.1016/j.physa.2019.123245,2020-03-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.973,0.027
+W2995861928,Granger causality-based information fusion applied to electrical measurements from power transformers,10.1016/j.inffus.2019.12.005,2020-05-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.999,0.001
+W3015330006,Estimation of Post-Nonlinear Causal Models Using Autoencoding Structure,10.1109/icassp40776.2020.9053468,2020-05-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9846,0.0153999999999999
+W3022703566,ITGH: Information-Theoretic Granger Causal Inference on Heterogeneous Data,10.1007/978-3-030-47436-2_56,2020-01-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9847,0.0152999999999999
+W3028082678,On the Potential of Time Delay Neural Networks to Detect Indirect Coupling between Time Series,10.3390/e22050584,2020-05-21,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9937,0.0062999999999999
+W3033702084,Detecting causality from time series in a machine learning framework,10.1063/5.0007670,2020-06-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9807,0.0192999999999999
+W3047695914,Implementation of two causal methods based on predictions in reconstructed state spaces,10.1103/physreve.102.022203,2020-08-07,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9788,0.0211999999999999
+W3085538212,Granger causality in the frequency domain: derivation and applications,10.1590/1806-9126-rbef-2020-0007,2020-01-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9912,0.0088
+W3089442425,Granger Causality Analysis based on Neural Networks Architectures for bivariate cases,10.1109/ijcnn48605.2020.9206977,2020-07-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9994,0.0006
+W3092070673,NlinTS: An R Package For Causality Detection in Time Series,10.32614/rj-2020-016,2020-01-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9876,0.0123999999999999
+W3096211428,Reconstructing regime-dependent causal relationships from observational time series,10.1063/5.0020538,2020-11-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9595,0.0404999999999999
+W3100028127,cuPC: CUDA-Based Parallel PC Algorithm for Causal Structure Learning on GPU,10.1109/tpds.2019.2939126,2020-03-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9592,0.0407999999999999
+W3121729878,Granger Causality Detection in High-Dimensional Systems Using Feedforward Neural Networks,10.2139/ssrn.3543687,2020-01-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9624,0.0375999999999999
+W3128400697,Inductive Granger Causal Modeling for Multivariate Time Series,10.1109/icdm50108.2020.00111,2020-11-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9975,0.0024999999999999
+W3167696343,A Test of Sufficient Condition for Infinite-Step Granger Noncausality in Infinite Order Vector Autoregressive Process,10.2139/ssrn.3630340,2020-01-01,2020,Tlate,2020,1990.0,2020.0,0.0,95.0,95.0,0.9112,0.0887999999999999
+W3097111334,Local Granger causality,10.1103/physreve.103.l020102,2021-02-11,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9851,0.0149
+W3106184765,Granger causality detection in high-dimensional systems using feedforward neural networks,10.1016/j.ijforecast.2020.10.004,2021-04-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9888,0.0111999999999999
+W3119399706,Parallel ensemble methods for causal direction inference,10.1016/j.jpdc.2020.12.012,2021-04-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9881,0.0119
+W3133585998,Granger-causal testing for irregularly sampled time series with application to nitrogen signalling in Arabidopsis,10.1093/bioinformatics/btab126,2021-03-08,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.973,0.027
+W3133777397,Neural Granger Causality,10.1109/tpami.2021.3065601,2021-01-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9809,0.0191
+W3134749654,Detecting direct causality in multivariate time series: A comparative study,10.1016/j.cnsns.2021.105797,2021-08-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9901,0.0099
+W3138243216,Spectral Ranking of Causal Influence in Complex Systems,10.3390/e23030369,2021-03-20,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9791,0.0209
+W3148222858,Granger Causality on forward and Reversed Time Series,10.3390/e23040409,2021-03-30,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9382,0.0617999999999999
+W3161108654,An Order-Independent Algorithm for Learning Chain Graphs,10.32473/flairs.v34i1.128365,2021-04-18,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9769,0.0231
+W3168917749,Dynamic Functional Principal Components for Testing Causality,10.3390/signals2020022,2021-06-08,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9748,0.0252
+W3181623745,Frequency Domain Repercussions of Instantaneous Granger Causality,10.3390/e23081037,2021-08-12,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9699,0.0301
+W3183834977,Granger Causality of Gaussian Signals from Binary or Non-uniformly Quantized Measurements,10.1016/j.ifacol.2021.06.129,2021-01-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9961,0.0039
+W3188231634,NetCausality: A time-delayed neural network tool for causality detection and analysis,10.1016/j.softx.2021.100773,2021-07-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9979,0.0020999999999999
+W3188528620,Shadow-Mapping for Unsupervised Neural Causal Discovery,10.1109/cvprw53098.2021.00190,2021-06-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9916,0.0083999999999999
+W3196603788,Causal Inference Using Linear Time-Varying Filters with Additive Noise,10.1109/isit45174.2021.9517962,2021-07-12,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9848,0.0151999999999999
+W3204280993,An Approach to Reduce the Number of Conditional Independence Tests in the PC Algorithm,10.1007/978-3-030-87626-5_21,2021-01-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9801,0.0199
+W3215251791,Different-region Balance Method for Exploring Varying Causal Relations Between Time Series,10.11999/jeit200756,2021-08-10,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9357,0.0643
+W4205682548,Causal structure learning of nonlinear additive noise model based on streaming feature,10.1109/icdmw53433.2021.00066,2021-12-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9081,0.0918999999999999
+W4210840550,Causal discovery of cascaded data based on adversarial variational method,10.1109/iaecst54258.2021.9695725,2021-12-10,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9859,0.0141
+W4287185363,Granger Causality: A Review and Recent Advances,10.48550/arxiv.2105.02675,2021-01-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9821,0.0179
+W4393802187,Causal coupling inference from multivariate time series based on ordinal partition transition networks - Microelectrode array recording.,10.5281/zenodo.4892672,2021-06-02,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9757,0.0242999999999999
+W4394053510,Causal coupling inference from multivariate time series based on ordinal partition transition networks - Microelectrode array recording.,10.5281/zenodo.4892673,2021-06-02,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9757,0.0242999999999999
+W4394561805,Granger causality in the frequency domain: derivation and applications,10.6084/m9.figshare.14326417,2021-01-01,2021,Tlate,2021,1990.0,2021.0,0.0,95.0,95.0,0.9737,0.0262999999999999
+W3217360279,Granger Causality: A Review and Recent Advances,10.1146/annurev-statistics-040120-010930,2022-03-07,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9885,0.0114999999999999
+W4200126261,A new method of nonlinear causality detection: Reservoir computing Granger causality,10.1016/j.chaos.2021.111675,2022-01-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9795,0.0204999999999999
+W4210263173,A two-stage causality method for time series prediction based on feature selection and momentary conditional independence,10.1016/j.physa.2022.126970,2022-06-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9949,0.0050999999999999
+W4210764489,Granger causality test with nonlinear neural-network-based methods: Python package and simulation study,10.1016/j.cmpb.2022.106669,2022-04-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9739,0.0261
+W4226027578,Deep recurrent modelling of Granger causality with latent confounding,10.1016/j.eswa.2022.118036,2022-11-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9868,0.0131999999999999
+W4285725602,Root cause diagnosis in multivariate time series based on modified temporal convolution and multi-head self-attention,10.1016/j.jprocont.2022.06.014,2022-09-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9654,0.0345999999999999
+W4295989401,Nonparametric identification of Kronecker networks,10.1016/j.automatica.2022.110518,2022-11-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9886,0.0113999999999999
+W4303045033,Detecting the relationships among multivariate time series using reduced auto-regressive modeling,10.3389/fnetp.2022.943239,2022-10-07,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.99,0.01
+W4307134912,Adaptation of Partial Mutual Information from Mixed Embedding to Discrete-Valued Time Series,10.3390/e24111505,2022-10-22,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9392,0.0607999999999999
+W4312578993,A Causality Network Construction Method for High Dimensional Time Series Big Data,10.1109/dsit55514.2022.9943983,2022-07-22,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9507,0.0493
+W4313349437,FIGCI: Flow-Based Information-Geometric Causal Inference,10.1007/978-3-031-20500-2_43,2022-01-01,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9725,0.0274999999999999
+W4318185114,Detection of Unobserved Common Cause in Discrete Data Based on the MDL Principle,10.1109/bigdata55660.2022.10020351,2022-12-17,2022,Tlate,2022,1990.0,2022.0,0.0,95.0,95.0,0.9604,0.0395999999999999
+W4313532077,Statistical Inference of Lead-Lag Between Asynchronous Time Series from P-Values of Transfer Entropy at Various Timescales,10.1007/978-3-031-21127-0_42,2023-01-01,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9567,0.0433
+W4320913757,Granger causality using Jacobian in neural networks,10.1063/5.0106666,2023-02-01,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9911,0.0089
+W4324283721,Improving Transfer Entropy and Partial Transfer Entropy for Relative Detection of Effective Connectivity Strength between Time Series,10.2139/ssrn.4388493,2023-01-01,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9705,0.0294999999999999
+W4367179666,Directional coupling detection through cross-distance vectors,10.1103/physreve.107.044220,2023-04-27,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9894,0.0106
+W4377101092,Estimation of correlation matrices from limited time series data using machine learning,10.1016/j.jocs.2023.102053,2023-07-01,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9926,0.0073999999999999
+W4380763449,On Causal Discovery With Convergent Cross Mapping,10.1109/tsp.2023.3286529,2023-01-01,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9818,0.0181999999999999
+W4382936390,A Difference Between an Optimal Parameter Set for a Statistical Inferring of Directionality of Coupling for Stochastic and Chaotic Deterministic Systems Based on Information Theory,10.23919/measurement59122.2023.10164466,2023-05-29,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.986,0.014
+W4384666871,Comparison of Bootstrap Methods for Estimating Causality in Linear Dynamic Systems: A Review,10.3390/e25071070,2023-07-17,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9628,0.0372
+W4388280018,GWO-KGC: A Novel Time Series Causal Analysis Scheme,10.1109/safeprocess58597.2023.10295719,2023-09-22,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9773,0.0227
+W4388496318,Data Imputation with Adversarial Neural Networks for Causal Discovery from Subsampled Time Series,10.1007/978-3-031-47640-2_4,2023-11-09,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9486,0.0514
+W4390467545,Neural Causal Information Extractor for Unobserved Causes,10.3390/e26010046,2023-12-31,2023,Tlate,2023,1990.0,2023.0,0.0,95.0,95.0,0.9674,0.0325999999999999
+W4387542285,Augmenting Granger Causality through continuous ordinal patterns,10.1016/j.cnsns.2023.107606,2024-01-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9938,0.0061999999999999
+W4389262696,Causal relationship analysis of high-dimensional time series based on quantile factor model,10.1016/j.knosys.2023.111263,2024-01-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9121,0.0878999999999999
+W4390291934,Causal inference of multivariate time series in complex industrial systems,10.1016/j.aei.2023.102320,2024-01-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9805,0.0194999999999999
+W4390660007,Additive Noise Model Structure learning Based on Spatial Coordinates,10.1109/tai.2024.3351102,2024-01-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9754,0.0245999999999999
+W4390905504,Analysis of Large Market Data Using Neural Networks: A Causal Approach,10.1109/jsait.2024.3351549,2024-01-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9852,0.0148
+W4391844301,LeCaSiM: Learning Causal Structure via Inverse of M-Matrices with Adjustable Coefficients,10.1007/s11063-024-11436-z,2024-02-15,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9874,0.0125999999999999
+W4392903553,Estimating Directed Spectral Information Flow between Multi-Resolution Time Series,10.1109/icassp48485.2024.10446801,2024-04-14,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9499,0.0501
+W4392918319,The reconstruction of equivalent underlying model based on direct causality for multivariate time series,10.7717/peerj-cs.1922,2024-03-18,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9655,0.0344999999999999
+W4393106844,Comparing How Python and R Estimate Granger-Causality in the Frequency Domain,10.1007/978-3-031-53717-2_20,2024-01-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9952,0.0048
+W4393160467,Learning the Causal Structure of Networked Dynamical Systems under Latent Nodes and Structured Noise,10.1609/aaai.v38i13.29406,2024-03-24,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9641,0.0359
+W4396231731,Construction of time series causal network based on partial rank correlation,10.1016/j.knosys.2024.111865,2024-04-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9585,0.0414999999999999
+W4399794188,Learning Flexible Time-windowed Granger Causality Integrating Heterogeneous Interventional Time Series Data,10.1145/3637528.3672023,2024-08-24,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9938,0.0061999999999999
+W4399869031,The Asymptotic Behavior of Conditional Granger Causality with Respect to Sampling Interval,10.4208/csiam-tls.so-2024-0003,2024-06-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9843,0.0157
+W4399916242,Causal Discovery for Topology Reconstruction in Industrial Chemical Processes,10.1021/acs.iecr.4c01155,2024-06-22,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9397,0.0603
+W4401359882,A multi-head attention neural network with non-linear correlation approach for time series causal discovery,10.1016/j.asoc.2024.112062,2024-08-01,2024,Tlate,2024,1990.0,2024.0,0.0,95.0,95.0,0.9954,0.0046

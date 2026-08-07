@@ -1,8 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2004855064,Initial findings in the computer-aided diagnosis of cerebral tumours using CT scan results,10.1259/0007-1285-54-647-948,1981-11-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,47.0,3237.0
-W2053115433,Tissue section analysis: Feature selection and image processing,10.1016/0031-3203(81)90029-7,1981-01-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,47.0,3229.0
-W2084201739,A fast interval processor,10.1016/0031-3203(81)90079-0,1981-01-01,1981,TOAfirst,1981,1983.0,1983.0,2.0,47.0,
-W1974228156,"&lt;title&gt;Metaphase Finding Using A Fast Interval Processer, Metafip&lt;/title&gt;",10.1117/12.934664,1982-11-01,1982,TOAfirst,1982,1983.0,1983.0,1.0,47.0,
-W4361804721,Alternative k-nearest neighbour rules in supervised pattern recognition,10.1016/s0003-2670(01)95359-0,1982-01-01,1982,TOAfirst,1982,1983.0,1983.0,1.0,47.0,
-W2013525799,Algorithms for finding most unsymmetrical chromosome images,10.1016/0025-5564(83)90088-3,1983-10-01,1983,Tfirst,1983,1983.0,1983.0,0.0,47.0,512.0
-W2052396854,Measurement and valuation of a fuzzy mathematical model for medical diagnosis,10.1016/s0165-0114(83)80117-1,1983-01-01,1983,Tfirst,1983,1983.0,1983.0,0.0,47.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1973620627,"The Logical Processing of Digital Signals, by S. L. Hurst",10.1118/1.594801,1980-05-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,29.0,,0.9323,0.0676999999999999
+W2046878044,Syntactic Approach to ECG Rhythm Analysis,10.1109/tbme.1980.326650,1980-07-01,1980,TOAfirst,1980,1982.0,1982.0,2.0,29.0,,0.9488,0.0512
+W2004855064,Initial findings in the computer-aided diagnosis of cerebral tumours using CT scan results,10.1259/0007-1285-54-647-948,1981-11-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,29.0,3295.0,0.9771,0.0229
+W2051101463,Syntactic filtering of ECG waveforms,10.1016/0010-4809(81)90033-1,1981-04-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,29.0,,0.9583,0.0416999999999999
+W2053115433,Tissue section analysis: Feature selection and image processing,10.1016/0031-3203(81)90029-7,1981-01-01,1981,TOAfirst,1981,1982.0,1982.0,1.0,29.0,,0.9869,0.0131
+W1973309256,Possible sources of new information in the magnetocardiogram,10.1016/0022-5193(82)90350-2,1982-04-01,1982,Tfirst,1982,1982.0,1982.0,0.0,29.0,3291.0,0.9196,0.0804
+W2003584793,Rule-Based Learning for More Accurate ECG Analysis,10.1109/tpami.1982.4767268,1982-07-01,1982,Tfirst,1982,1982.0,1982.0,0.0,29.0,,0.946,0.054
+W2021124322,Feature Extraction by System Identification,10.1109/tsmc.1982.4308774,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,29.0,,0.9927,0.0072999999999999
+W2090515690,An algorithm for the detection of peaks in biological signals,10.1016/0010-468x(82)90030-7,1982-06-01,1982,Tfirst,1982,1982.0,1982.0,0.0,29.0,1551.0,0.9772,0.0228
+W63840592,Digital Processing of Biological Signals,10.1016/s1474-6670(17)63422-0,1982-01-01,1982,Tfirst,1982,1982.0,1982.0,0.0,29.0,1551.0,0.9855,0.0144999999999999

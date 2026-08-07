@@ -1,16 +1,16 @@
 {
   "aggregation": "mean silhouette over alignment thresholds and HDBSCAN min_cluster_size for each dataset/model/UMAP dimension",
   "canonical_source_path": "results/final_540/source_data/topic_modeling_configurations_540.csv",
-  "canonical_source_sha256": "cd14d46c46aa02c755400e27d91eea9cc67df00af05e4acf648a51928c478789",
+  "canonical_source_sha256": "7370a9f41ee6b492144fbacbb136c9421ce413eca9c88d9b247e08b54bd5643b",
   "canonical_source_sha256_semantics": "SHA-256 of the exact canonical 540-row scientific source CSV consumed by the builder.",
-  "code_source_commit": "b3b9d9f97ad1c93dd624827ec1c782a4361fcc2e",
+  "code_source_commit": "6628bae28a94973d587b8751edb45555638df414",
   "code_source_commit_semantics": "Full Git commit containing the committed builder and validator code used for generation. Generated artifacts may be committed in a later commit.",
   "color_map": "cividis",
   "data_output_dir": "results/final_540/figure_data/silhouette_heatmaps",
   "generating_scripts": [
     "scripts/figures/generate_silhouette_heatmaps.py"
   ],
-  "generation_time_utc": "2026-08-07T10:22:15.578300+00:00",
+  "generation_time_utc": "2026-08-04T13:46:47.070511+00:00",
   "input_file": "results/final_540/source_data/topic_modeling_configurations_540.csv",
   "model_column": "model_slug",
   "output_file_inventory": [
@@ -59,6 +59,7 @@
       30
     ]
   },
+  "path_portability_resynchronization": "Canonical source SHA-256 resynchronized after path-only portability normalization; scientific configuration columns are unchanged.",
   "pdf_output_dir": "results/final_540/figures/silhouette_heatmaps/pdf",
   "png_output_dir": "results/final_540/figures/silhouette_heatmaps/png",
   "provenance_schema_version": 2,

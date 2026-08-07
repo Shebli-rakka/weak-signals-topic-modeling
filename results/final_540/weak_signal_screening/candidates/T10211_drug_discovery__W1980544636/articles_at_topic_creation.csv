@@ -1,14 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2073296825,Dendritic macromolecules: synthesis of starburst dendrimers,10.1021/ma00163a029,1986-09-01,1986,TOAfirst,1986,1998.0,1998.0,12.0,224.0,1317.0
-W2091635783,"Synthesis of four generations of monodisperse aryl ester dendrimers based on 1,3,5-benzenetricarboxylic acid",10.1021/ma00038a019,1992-06-01,1992,TOAfirst,1992,1998.0,1998.0,6.0,224.0,
-W2035932256,Molecular weight distributions of imperfect dendrimers,10.1021/ma00067a014,1993-07-01,1993,TOAfirst,1993,1998.0,1998.0,5.0,224.0,
-W2330546954,Chemistry of Dendritic Molecules Holds Growing Allure for Researchers,10.1021/cen-v071n005.p028,1993-02-01,1993,TOAfirst,1993,1998.0,1998.0,5.0,224.0,
-W2054113176,Molecular topology. 25. Hyper-Wiener index of dendrimers,10.1021/ci00028a009,1995-11-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,224.0,1317.0
-W1980544636,"Polymerization of styrenes carrying dendrons of the first, second and third generation",10.1002/marc.1996.030170804,1996-08-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,224.0,
-W2480303850,Chemists Explore Potential Of Dendritic Macromolecules As Functional Materials,10.1021/cen-v074n023.p030,1996-06-03,1996,TOAfirst,1996,1998.0,1998.0,2.0,224.0,1317.0
-W1977084376,"Advances in Dendritic Macromolecules, Vol. 3 Edited by George R. Newkome (University of South Florida). JAI Press: Greenwich, CT, 1996. xii + 201 pp. $109.50. ISBN 0-7623-0069-8.",10.1021/ja975586c,1997-11-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,224.0,1317.0
-W2043838199,ChemInform Abstract: Functional Dendrimers: Artificial Models for Proteins and Enzymes,10.1002/chin.199721273,1997-05-20,1997,TOAfirst,1997,1998.0,1998.0,1.0,224.0,
-W2045841421,Dendritic Macromolecules at Interfaces,10.1002/(sici)1521-4095(199802)10:33.0.co;2-e,1998-02-01,1998,Tfirst,1998,1998.0,1998.0,0.0,224.0,1317.0
-W2060243212,Positional and compositional heterogeneity of partially modified poly(propyleneimine) dendrimers,10.1002/(sici)1521-3935(19980801)199:83.0.co;2-y,1998-08-01,1998,Tfirst,1998,1998.0,1998.0,0.0,224.0,224.0
-W2950828434,ChemInform Abstract: The Synthesis and Properties of Novel Functional Dendritic Molecules,10.1002/chin.199840297,1998-10-06,1998,Tfirst,1998,1998.0,1998.0,0.0,224.0,1317.0
-W4235351137,Positional and compositional heterogeneity of partially modified poly(propyleneimine) dendrimers,10.1002/(sici)1521-3935(19980801)199:83.3.co;2-p,1998-08-01,1998,Tfirst,1998,1998.0,1998.0,0.0,224.0,224.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2073296825,Dendritic macromolecules: synthesis of starburst dendrimers,10.1021/ma00163a029,1986-09-01,1986,TOAfirst,1986,1998.0,1998.0,12.0,210.0,,0.9543,0.0456999999999999
+W2091635783,"Synthesis of four generations of monodisperse aryl ester dendrimers based on 1,3,5-benzenetricarboxylic acid",10.1021/ma00038a019,1992-06-01,1992,TOAfirst,1992,1998.0,1998.0,6.0,210.0,210.0,0.9387,0.0613
+W2035932256,Molecular weight distributions of imperfect dendrimers,10.1021/ma00067a014,1993-07-01,1993,TOAfirst,1993,1998.0,1998.0,5.0,210.0,,0.9839,0.0161
+W2054113176,Molecular topology. 25. Hyper-Wiener index of dendrimers,10.1021/ci00028a009,1995-11-01,1995,TOAfirst,1995,1998.0,1998.0,3.0,210.0,210.0,0.9874,0.0125999999999999
+W1980544636,"Polymerization of styrenes carrying dendrons of the first, second and third generation",10.1002/marc.1996.030170804,1996-08-01,1996,TOAfirst,1996,1998.0,1998.0,2.0,210.0,1216.0,0.9711,0.0289
+W2480303850,Chemists Explore Potential Of Dendritic Macromolecules As Functional Materials,10.1021/cen-v074n023.p030,1996-06-03,1996,TOAfirst,1996,1998.0,1998.0,2.0,210.0,210.0,0.9057,0.0943
+W1977084376,"Advances in Dendritic Macromolecules, Vol. 3 Edited by George R. Newkome (University of South Florida). JAI Press: Greenwich, CT, 1996. xii + 201 pp. $109.50. ISBN 0-7623-0069-8.",10.1021/ja975586c,1997-11-01,1997,TOAfirst,1997,1998.0,1998.0,1.0,210.0,,0.9779,0.0221
+W2043838199,ChemInform Abstract: Functional Dendrimers: Artificial Models for Proteins and Enzymes,10.1002/chin.199721273,1997-05-20,1997,TOAfirst,1997,1998.0,1998.0,1.0,210.0,210.0,0.9981,0.0019
+W2045841421,Dendritic Macromolecules at Interfaces,10.1002/(sici)1521-4095(199802)10:33.0.co;2-e,1998-02-01,1998,Tfirst,1998,1998.0,1998.0,0.0,210.0,,0.9681,0.0319
+W2060243212,Positional and compositional heterogeneity of partially modified poly(propyleneimine) dendrimers,10.1002/(sici)1521-3935(19980801)199:83.0.co;2-y,1998-08-01,1998,Tfirst,1998,1998.0,1998.0,0.0,210.0,210.0,0.965,0.035
+W2950828434,ChemInform Abstract: The Synthesis and Properties of Novel Functional Dendritic Molecules,10.1002/chin.199840297,1998-10-06,1998,Tfirst,1998,1998.0,1998.0,0.0,210.0,210.0,0.9755,0.0244999999999999
+W4235351137,Positional and compositional heterogeneity of partially modified poly(propyleneimine) dendrimers,10.1002/(sici)1521-3935(19980801)199:83.3.co;2-p,1998-08-01,1998,Tfirst,1998,1998.0,1998.0,0.0,210.0,210.0,0.965,0.035

@@ -1,7 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2018687024,Crystals with fivefold symmetry,10.1016/0304-3991(85)90016-6,1985-01-01,1985,TOAfirst,1985,1997.0,1997.0,12.0,329.0,695.0
-W4388367498,High throughput screening – considerations for enzyme assays,10.1093/oso/9780199638208.003.0011,1992-08-27,1992,TOAfirst,1992,1997.0,1997.0,5.0,329.0,695.0
-W2006641674,Reactive compounds and in vitro false positives in HTS,10.1016/s1359-6446(97)01083-0,1997-09-01,1997,Tfirst,1997,1997.0,1997.0,0.0,329.0,695.0
-W2046851195,Development of an automated high-throughput screening system: a case history,10.1016/s1359-6446(97)01082-9,1997-09-01,1997,Tfirst,1997,1997.0,1997.0,0.0,329.0,695.0
-W2083750996,High-Content Screening: A New Approach to Easing Key Bottlenecks in the Drug Discovery Process,10.1177/108705719700200410,1997-06-01,1997,Tfirst,1997,1997.0,1997.0,0.0,329.0,695.0
-W2124910405,Design of Signal Windows in High Throughput Screening Assays for Drug Discovery,10.1177/108705719700200306,1997-04-01,1997,Tfirst,1997,1997.0,1997.0,0.0,329.0,695.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2068329598,Zur Diastereoisomerie natürlicher und synthetischer α-Bisabolole/On the Diastereoisomerism of Natural and Synthetic α-Bisabolols,10.1515/znb-1981-0124,1981-01-01,1981,TOAfirst,1981,1994.0,1994.0,13.0,299.0,1418.0,0.9653,0.0346999999999999
+W2949851053,ChemInform Abstract: A CONSIDERATION FOR STRUCTURE‐TASTE CORRELATIONS OF PERILLARTINES USING PATTERN‐RECOGNITION TECHNIQUES,10.1002/chin.198309345,1983-03-01,1983,TOAfirst,1983,1994.0,1994.0,11.0,299.0,540.0,0.9427,0.0573
+W2018687024,Crystals with fivefold symmetry,10.1016/0304-3991(85)90016-6,1985-01-01,1985,TOAfirst,1985,1994.0,1994.0,9.0,299.0,1418.0,0.9888,0.0111999999999999
+W185125696,Naturally Occurring Perylenequinones,10.1007/978-3-7091-8906-1_1,1987-01-01,1987,TOAfirst,1987,1994.0,1994.0,7.0,299.0,,0.9698,0.0302
+W4246726718,"EMIL, a System for Computer-Aided Structure Transformation of Bioactive Compounds",10.1021/bk-1994-0551.ch028,1993-12-20,1993,TOAfirst,1993,1994.0,1994.0,1.0,299.0,1418.0,0.9864,0.0135999999999999
+W2949164596,ChemInform Abstract: Modern Trends in the Investigation of Flavour Components,10.1002/chin.199413324,1994-03-29,1994,Tfirst,1994,1994.0,1994.0,0.0,299.0,540.0,0.9881,0.0119

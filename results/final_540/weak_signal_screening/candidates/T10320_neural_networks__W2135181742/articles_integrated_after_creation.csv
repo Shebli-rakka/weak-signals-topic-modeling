@@ -1,1 +1,778 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1487148666,Comparing different neural network architectures for classifying handwritten digits,10.1109/ijcnn.1989.118570,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W1966337447,Gram-Schmidt orthogonalization neural nets for OCR,10.1109/ijcnn.1989.118632,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9991,0.0009
+W1969879703,An application of SVM: alphanumeric character recognition,10.1109/ijcnn.1989.118320,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9465,0.0534999999999999
+W1975751796,Hand written letter recognition with neural networks,10.1109/ijcnn.1989.118463,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9424,0.0575999999999999
+W1983079638,Neural Network Applications In Hand-Written Symbol Understanding,10.1117/12.960286,1989-03-27,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9879,0.0121
+W1999741831,Handwritten numeral recognition by multilayered neural network with improved learning algorithm,10.1109/ijcnn.1989.118708,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.998,0.002
+W2036405227,A comparison of feedforward and self-organizing approaches to the font orientation problems,10.1109/ijcnn.1989.118713,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9963,0.0037
+W2041533215,A comparison of a nearest neighbor classifier and a neural network for numeric handprint character recognition,10.1109/ijcnn.1989.118568,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9596,0.0403999999999999
+W2063083635,Universal learning machine and application to english type‐letter recognition,10.1002/ecjc.4430720207,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9847,0.0152999999999999
+W2075700196,Neural models of cursive script handwriting,10.1109/ijcnn.1989.118295,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2077657709,Stochastic vector machine: a multi-layered network with learning ability,10.1109/ijcnn.1989.118534,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9821,0.0179
+W2081154479,Analysis of non-Gaussian data using a neural network,10.1109/ijcnn.1989.118318,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9892,0.0108
+W2141504882,Handwritten digit recognition: applications of neural network chips and automatic learning,10.1109/35.41400,1989-11-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9984,0.0016
+W2147800946,Backpropagation Applied to Handwritten Zip Code Recognition,10.1162/neco.1989.1.4.541,1989-12-01,1989,Tlate,1989,1988.0,1989.0,0.0,54.0,555.0,0.9854,0.0145999999999999
+W1964945122,Iterative improvement of a Gaussian classifier,10.1016/0893-6080(90)90026-h,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W1981783296,Classification of large set of handwritten characters using modified back propagation model,10.1109/ijcnn.1990.137849,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2002730082,A generalized knowledge-based system for the recognition of unconstrained handwritten numerals,10.1109/21.105083,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9835,0.0164999999999999
+W2028413627,Sigma-pi implementation of a nearest neighbor classifier,10.1109/ijcnn.1990.137645,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2042615187,A study of a divided learning method,10.1109/ijcnn.1990.137814,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9381,0.0618999999999999
+W2046450072,Construction of a large‐scale neural network: Simulation of handwritten Japanese character recognition on NCUBE,10.1002/cpe.4330020202,1990-06-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W2056923877,Sigma-pi implementation of a Gaussian classifier,10.1109/ijcnn.1990.137938,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2133577140,A comparative study of neural network algorithms applied to optical character recognition,10.1145/98894.99119,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2136424353,Hierarchically structured neural networks for printed Hangul character recognition,10.1109/ijcnn.1990.137580,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9935,0.0064999999999999
+W2509420154,Recognition Capability of Alphanumeric Characters by Distributed Method,10.1541/ieejeiss1987.110.3_156,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9982,0.0018
+W4236959802,Script Recognition with Hierarchical Feature Maps,10.1080/09540099008915664,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,54.0,555.0,0.9971,0.0029
+W1554903110,Receptive field neural network with shift tolerant capability for Kanji character recognition,10.1109/ijcnn.1991.170611,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9331,0.0668999999999999
+W1588837195,A learning scheme of neural networks which improves accuracy and speed of convergence using redundant and diversified network structures,10.1109/ijcnn.1991.170584,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W161547848,Bayesian and neural network pattern recognition: a theoretical connection and empirical results with handwritten characters,10.1016/b978-0-444-88740-5.50011-6,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W1800715229,Pattern extraction and recognition for noisy images using the three-layered BP model,10.1109/ijcnn.1991.170414,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.997,0.003
+W1860663414,Handwritten numeral recognition based on hierarchically self-organizing learning networks,10.1109/ijcnn.1991.170579,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W1948145923,Augmented multi-layer perceptron for rotation- and scale-invariant hand-written numeral recognition,10.1109/ijcnn.1991.170381,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.994,0.006
+W1972396472,Transformations and distortions tolerant recognition of numerals using neural networks,10.1145/327164.327311,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W1978626680,Back-propagation algorithm which varies the number of hidden units,10.1016/0893-6080(91)90032-z,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2003515868,A comparative study with feedforward pdp models for alphanumeric character recognition,10.1002/scj.4690221011,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9518,0.0482
+W2008643147,A shunting multilayer perceptron network for confusing/composite pattern recognition,10.1016/0031-3203(91)90124-n,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.998,0.002
+W2041460909,"Handwritten Digit Recognition Using K Nearest-Neighbor, Radial-Basis Function, and Backpropagation Neural Networks",10.1162/neco.1991.3.3.440,1991-09-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9979,0.0020999999999999
+W2057619148,Design of a neural network character recognizer for a touch terminal,10.1016/0031-3203(91)90081-f,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9991,0.0009
+W2069129787,&lt;title&gt;Handwritten zip code recognition using an optical radial basis function classifier&lt;/title&gt;,10.1117/12.44963,1991-08-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W2070925340,&lt;title&gt;New decision tree algorithm for handwritten numerals recognition using topological features&lt;/title&gt;,10.1117/12.25329,1991-02-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9745,0.0254999999999999
+W2087439539,Iterative improvement of a nearest neighbor classifier,10.1016/0893-6080(91)90048-a,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9992,0.0008
+W2088644079,&lt;title&gt;Optical correlation filters to locate destination address blocks in OCR&lt;/title&gt;,10.1117/12.25336,1991-02-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9013,0.0987
+W2099241160,Analysis of perceptron training algorithms and applications to hand-written character recognition,10.1109/icassp.1991.150839,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2118043142,An Overview of Neural OCR Networks,10.1080/07399019108964980,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2123914640,A fuzzy neuron and its application to a hand-written character recognition system,10.1109/iscas.1991.176626,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9952,0.0048
+W2128853952,Pre-segmented handwritten digit recognition using neural networks,10.1109/ijcnn.1991.155499,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.975,0.025
+W2137447210,Fuzzy feature extraction using a class of neural network,10.1109/ijcnn.1991.170360,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9909,0.0090999999999999
+W2145041267,Automatic rule generation for machine printed character recognition using multiple neural networks,10.1109/icsyse.1991.161148,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9929,0.0070999999999999
+W2334726730,Input layer optimization of neural networks by sensitivity analysis and its application to recognition of numerals.,10.1541/ieejias.111.36,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9948,0.0051999999999999
+W244785784,A NOVEL CHARACTER RECOGNITION SYSTEM USING A CONTEXTUAL FEEDBACK CONNECTIONIST MODULE TO ENHANCE SYSTEM PERFORMANCE,10.1016/b978-0-444-89178-5.50027-0,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9828,0.0171999999999999
+W28915491,The Impact of the Learning–Set Size in Handwritten–Digit Recognition,10.1016/b978-0-444-89178-5.50165-2,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9992,0.0008
+W34685517,NN AND HEURISTIC APPROACH TO CHARACTER RECOGNITION,10.1016/b978-0-444-89178-5.50028-2,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9924,0.0076
+W75016236,Handwritten Character Recognition Using Feature Extraction and Neural Networks,10.21236/ada238294,1991-02-12,1991,Tlate,1991,1988.0,1991.0,0.0,54.0,555.0,0.9331,0.0668999999999999
+W122319784,Comparative Study of Neural Networks and Non Parametric Statistical Methods for Off-Line Handwritten Character Recognition,10.1016/b978-0-444-89488-5.50167-6,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9951,0.0049
+W1964178937,&lt;title&gt;Character recognition using a multistage neural network&lt;/title&gt;,10.1117/12.138308,1992-09-16,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.997,0.003
+W1965015807,Recognition of letters in lateral printed strings using a three‐layered BP model with feedback connections,10.1002/scj.4690231208,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9838,0.0161999999999999
+W1970120464,Increasing classification accuracy using multiple-neural-network schemes,10.1117/12.140001,1992-09-16,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W1971564628,Karhunen Lo&amp;#232;ve feature extraction for neural handwritten character recognition,10.1117/12.139992,1992-09-16,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9941,0.0059
+W2006582727,Handwritten digit recognition using neural networks,10.1117/12.135109,1992-03-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9994,0.0006
+W2006910115,&lt;title&gt;Handwritten character recognition using the hybrid learning rule&lt;/title&gt;,10.1117/12.130847,1992-12-16,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9983,0.0017
+W2009130390,Character recognition: Qualitative reasoning and neural networks,10.1016/0895-7177(92)90010-i,1992-02-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9938,0.0061999999999999
+W2015578660,Comparison of neural network classifiers for optical character recognition,10.1117/12.130287,1992-08-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9914,0.0086
+W2018314305,Recognition of large-set printed Hangul (Korean script) by two-stage backpropagation neural classifier,10.1016/0031-3203(92)90147-b,1992-11-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9905,0.0094999999999999
+W2019844571,Character recognition using a fast neural-net classifier,10.1016/0167-8655(92)90034-w,1992-05-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9965,0.0034999999999999
+W2030917387,&lt;title&gt;One view of the methodology in handwriting character recognition&lt;/title&gt;,10.1117/12.130285,1992-08-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9694,0.0305999999999999
+W2047029283,&lt;title&gt;Training feed-forward neural networks using conjugate gradients&lt;/title&gt;,10.1117/12.130286,1992-08-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9818,0.0181999999999999
+W2056763477,Local Learning Algorithms,10.1162/neco.1992.4.6.888,1992-11-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9999,9.9999999999989e-05
+W2064881994,&lt;title&gt;Character recognition using min-max classifiers designed via an LMS algorithm&lt;/title&gt;,10.1117/12.131482,1992-11-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9974,0.0026
+W2068616004,&lt;title&gt;Syntactic neural network for character recognition&lt;/title&gt;,10.1117/12.130289,1992-08-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9963,0.0037
+W2090045245,A two-stage classification scheme with backpropagation neural network classifiers,10.1016/0167-8655(92)90027-w,1992-05-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9993,0.0007
+W2093079878,&lt;title&gt;Pattern recognition by cooperating neural networks&lt;/title&gt;,10.1117/12.130850,1992-12-16,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9826,0.0173999999999999
+W2140942328,Handwritten digit recognition by neural networks with single-layer training,10.1109/72.165597,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2143786659,Historical review of OCR research and development,10.1109/5.156468,1992-07-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9717,0.0282999999999999
+W2145254997,A neural network with a mechanism for detecting and zooming,10.1080/00207219208925681,1992-09-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9259,0.0741
+W2587996760,Neural Network Methods Applied to Character Recognition,10.1177/089443939201000204,1992-07-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9992,0.0008
+W2676398459,Training feed forward neural networks using conjugate gradients,10.6028/nist.ir.4776,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9884,0.0116
+W2747013650,Karhunen Loeve feature extraction for neural handwritten character recognition,10.6028/nist.ir.4824,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9961,0.0039
+W4233451626,Reject mechanisms for massively parallel neural network character recognition systems,10.6028/nist.ir.4863,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9704,0.0295999999999999
+W7202115,Optical Character Recognition and Cooperating Neural Networks techniques,10.1016/b978-0-444-89488-5.50163-9,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,54.0,555.0,0.9928,0.0071999999999999
+W1542858593,Feed forward network for vehicle license character recognition,10.1007/3-540-56798-4_214,1993-01-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9964,0.0036
+W1991254011,"Using stroke- or character-based self-organizing maps in the recognition of on-line, connected cursive script",10.1016/0031-3203(93)90171-r,1993-03-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9963,0.0037
+W2008919392,&lt;title&gt;Identification and correction of rejection and substitution errors in optical character recognition systems&lt;/title&gt;,10.1117/12.143616,1993-04-14,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9772,0.0228
+W2009823511,Recognition experiments of cursive dynamic handwriting with self-organizing networks,10.1016/0031-3203(93)90172-s,1993-03-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2051990994,&lt;title&gt;Effectiveness of feature and classifier algorithms in character recognition systems&lt;/title&gt;,10.1117/12.143627,1993-04-14,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2055239957,Improved handwritten character recognition using second-order information from training set,10.1049/el:19930873,1993-01-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9469,0.0531
+W2066292884,Enhanced reliability of multilayer perceptron networks through controlled pattern rejection,10.1049/el:19930179,1993-01-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9524,0.0475999999999999
+W2078886421,On-line character recognition using handwriting modelling,10.1016/0031-3203(93)90001-d,1993-07-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9951,0.0049
+W2093431814,Stroke-based handwritten Chinese character recognition using neural networks,10.1016/0167-8655(93)90066-m,1993-10-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2102388077,Improving Rejection Performance on Handwritten Digits by Training with “Rubbish”,10.1162/neco.1993.5.3.367,1993-05-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9914,0.0086
+W2111752948,The Polynomial Method Augmented by Supervised Training for Hand-Printed Character Recognition,10.1007/978-3-7091-7533-0_16,1993-01-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9068,0.0931999999999999
+W2132904398,Connectionist architectural learning for high performance character and speech recognition,10.1109/icassp.1993.319196,1993-01-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9916,0.0083999999999999
+W2166501286,BOOSTING PERFORMANCE IN NEURAL NETWORKS,10.1142/s0218001493000352,1993-08-01,1993,Tlate,1993,1988.0,1993.0,0.0,54.0,555.0,0.9738,0.0262
+W1493572960,A new training rule for optical recognition of binary character images by spatial correlation,10.1109/icnn.1994.374870,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9636,0.0363999999999999
+W1606712669,NNORC-a neural network for the optical character recognition,10.1109/icnn.1994.374864,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2056555012,Pattern recognition with fuzzy neural network,10.1016/0165-6074(94)90073-6,1994-12-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9834,0.0165999999999999
+W2060459696,Co-operative classifiers for high quality handprinted character recognition,10.1016/0956-5663(94)80056-1,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9915,0.0084999999999999
+W2077841391,&lt;title&gt;Disambiguation and spelling correction for a neural network based character recognition system&lt;/title&gt;,10.1117/12.171120,1994-03-23,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9426,0.0574
+W2078520693,Performance comparisons of classification techniques for multi-font character recognition,10.1006/ijhc.1994.1018,1994-03-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W2088191121,"Neo-statistical methods of recognition: Neural network, hidden Markov model, and their hybridization",10.1016/0920-5489(94)90013-2,1994-07-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9926,0.0073999999999999
+W2089339088,ID number recognition of X-ray films by a neural network,10.1016/0169-2607(94)90179-1,1994-05-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.973,0.027
+W2094621737,A Bayesian neural network for separating similar complex handwritten Chinese characters,10.1016/0167-8655(94)90089-2,1994-04-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9943,0.0057
+W2149914169,A fuzzy neural network and its application to pattern recognition,10.1109/91.298447,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9969,0.0030999999999999
+W4241105266,Geometric moment invariance in character recognition using artificial neural networks (ANN),10.1080/00207169408804347,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,54.0,555.0,0.9972,0.0028
+W1008404730,Character recognition and its Announcing using artificial Neural Networks,10.1080/03772063.1995.11437271,1995-09-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W1494558337,Analysis and application of the store neural model in recognizing handwritted symbols,10.1007/3-540-59497-3_270,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9983,0.0017
+W1496177307,On-line handwritten character recognition by a hybrid method based on neural networks and pattern matching,10.1007/3-540-59497-3_269,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9584,0.0415999999999999
+W1507060500,Recognition of handwritten characters using Instance-Based Learning Algorithms,10.1007/3-540-60609-2_39,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9946,0.0053999999999999
+W1573100869,An arabic OCR using neural network classifiers,10.1007/3-540-60697-1_149,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9649,0.0351
+W1816104419,Hierarchical Binary Vector Quantisation Classifiers for Handwritten Character Recognition,10.1007/978-3-642-79980-8_50,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9992,0.0008
+W1964400336,Handwritten numeral recognition using a small number of fuzzy rules with optimized defuzzification parameters,10.1016/0893-6080(94)00109-y,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9905,0.0094999999999999
+W1981018975,Character Recognition Digit Recognition Pattern Recognition Spatiotemporal Neural Networks Modular Networks Segmentation Problem,10.1080/09540099509696192,1995-09-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W2001360593,&lt;title&gt;Systematic bias in OCR experiments&lt;/title&gt;,10.1117/12.205822,1995-03-30,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9145,0.0855
+W2004233874,Recognizing Handwritten Digit Strings Using Modular Spatio-temporal Connectionist Networks,10.1080/09540099550039237,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W2005415828,COMPARISON OF MULTILAYER NEURAL NETWORK AND NEAREST NEIGHBOR CLASSIFIERS FOR HANDWRITTEN DIGIT RECOGNITION,10.1142/s0129065795000275,1995-12-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9845,0.0154999999999999
+W2051320331,Multilayer cluster neural network for totally unconstrained handwritten numeral recognition,10.1016/0893-6080(95)00020-z,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.98,0.02
+W2052303591,Application of linear weight neural networks to recognition of hand print characters,10.1049/cp:19950544,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9461,0.0538999999999999
+W2059000359,&lt;title&gt;Handwriting recognition using a reduced character method and neural nets&lt;/title&gt;,10.1117/12.205260,1995-03-28,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9848,0.0151999999999999
+W2066002465,Handwritten numeral recognition using self-organizing maps and fuzzy rules,10.1016/0031-3203(94)00085-z,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9979,0.0020999999999999
+W2091093761,THE COMBINATION OF MULTIPLE CLASSIFIERS BY A NEURAL NETWORK APPROACH,10.1142/s0218001495000547,1995-06-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9294,0.0706
+W2110620140,"Adaptive, optical, radial basis function neural network for handwritten digit recognition",10.1364/ao.34.007545,1995-11-10,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9969,0.0030999999999999
+W2160643689,Comparison of crisp and fuzzy character neural networks in handwritten word recognition,10.1109/91.413223,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9802,0.0198
+W2162760893,A search technique for pattern recognition using relative distances,10.1109/34.406658,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.974,0.026
+W2166560119,"Towards an art based mathematical editor, that uses on-line handwritten symbol recognition",10.1016/0031-3203(94)00160-n,1995-06-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.999,0.001
+W2169413195,A method for improving classification reliability of multilayer perceptrons,10.1109/72.410358,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2463996478,Recognition System of Hand-written Figures by Using Neural Networks and Genetic Algorithm,10.1007/978-0-387-34879-7_66,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W2803622068,A Structural Learning Algorithm for Neural Networks and Handwritten Zipcode Recognition,10.5687/sss.1995.137,1995-05-05,1995,Tlate,1995,1988.0,1995.0,0.0,54.0,555.0,0.9224,0.0776
+W1490517307,A neural lexical post-processor for improved neural predictive word recognition,10.1007/3-540-61510-5_100,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W1579209770,Optimal neural networks combination for handwritten character recognition,10.5281/zenodo.36048,1996-09-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9994,0.0006
+W1974289792,Novel neural architectures for recognition of handwritten characters,10.1049/ic:19960925,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9962,0.0038
+W1995999174,Constructive and robust combination of perceptrons,10.1109/icpr.1996.547260,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2000711743,Binary decision clustering for neural-network-based optical character recognition,10.1016/0031-3203(95)00105-0,1996-03-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2001625033,Foreground-background segmentation of optical character recognition labels by a single-layer recurrent neural network,10.1117/12.231969,1996-04-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9948,0.0051999999999999
+W2032235127,Recognition of unconstrained handwritten numerals by doubly self-organizing neural network,10.1109/icpr.1996.547602,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2038735598,A neurocomputing framework: From methodologies to application,10.1016/0925-2312(95)00089-5,1996-10-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9992,0.0008
+W2058652897,Multiresolution recognition of unconstrained handwritten numerals with wavelet transform and multilayer cluster neural network,10.1016/s0031-3203(96)00053-2,1996-12-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9832,0.0168
+W2071769325,&lt;title&gt;Hybrid pattern-recognition scheme&lt;/title&gt;,10.1117/12.243249,1996-06-14,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9976,0.0023999999999999
+W2074679450,ID3-derived fuzzy rules and optimized defuzzification for handwritten numeral recognition,10.1109/91.481842,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9957,0.0042999999999999
+W2080626144,Handwritten digit recognition using combined ID3-derived fuzzy rules and Markov chains,10.1016/0031-3203(96)00040-4,1996-11-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9956,0.0043999999999999
+W2083106660,&lt;title&gt;Character extraction from documents using wavelet maxima&lt;/title&gt;,10.1117/12.255222,1996-10-23,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.959,0.041
+W2110424630,Unconstrained handwritten numeral recognition based on radial basis competitive and cooperative networks with spatio-temporal feature representation,10.1109/72.485680,1996-03-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9894,0.0106
+W2121758955,Off-line recognition of totally unconstrained handwritten numerals using multilayer cluster neural network,10.1109/34.506416,1996-06-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9903,0.0097
+W2129409860,Supervised feedforward fuzzy artificial neural network for handwritten alphanumeric character recognition,10.1049/el:19961206,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9994,0.0006
+W2153792307,Automatic feature generation for handwritten digit recognition,10.1109/34.546262,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.994,0.006
+W2320375622,Recognition of Handwritten Mechanical Drawing by Neural Network. 1st Report. Recognition Efficiency of NN for Line Extraction.,10.1299/kikaic.62.2492,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9965,0.0034999999999999
+W2498111005,A hybrid feature extraction framework for handwritten numeric fields recognition,10.1109/icpr.1996.547604,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9914,0.0086
+W28400393,Application of a Neural Network for multifont Farsi character recognition using fuzzified Pseudo - Zernike moments,10.1016/b978-044482587-2/50080-x,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9918,0.0081999999999999
+W582474476,A Practical Neural Network for Handwritten Character Recognition Based on dynamics-Based Active Learning and Self-Organization of Feedback,10.1541/ieejeiss1987.116.8_943,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,54.0,555.0,0.9991,0.0009
+W1506688512,Automatic recognition of printed arabic text using neural network classifier,10.1007/3-540-63508-4_175,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9654,0.0345999999999999
+W1509491927,A novel pair-wise recognition scheme for handwritten characters in the framework of a multi-expert configuration,10.1007/3-540-63508-4_176,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9951,0.0049
+W1526253400,Off-line cursive word recognition with a hybrid neural-HMM system,10.1007/3-540-63791-5_19,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9966,0.0033999999999999
+W1547579917,Evaluation and application of recognition confidence in OCR,10.1007/3-540-63930-6_117,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9776,0.0223999999999999
+W1668942349,A spatio-temporal perceptron for on-line handwritten character recognition,10.1007/bfb0020175,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9985,0.0014999999999999
+W1963658102,An Evolutionary Approach to the Use of Neural Networks in the Segmentation of Handwritten Numerals,10.1142/s0218001497000317,1997-08-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9787,0.0212999999999999
+W1971488099,A hierarchical neural network architecture for handwritten numeral recognition,10.1016/s0031-3203(96)00069-6,1997-02-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9976,0.0023999999999999
+W1988216481,Optical Chinese character recognition using probabilistic neural networks,10.1016/s0031-3203(96)00166-5,1997-08-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9891,0.0109
+W2002318997,&lt;title&gt;Efficient feature extraction method applied to the OCR of Persian digits&lt;/title&gt;,10.1117/12.279552,1997-08-15,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9918,0.0081999999999999
+W2002823973,Character recognition using Fourier descriptors and a new form of dynamic semisupervised neural network,10.1016/s0026-2692(96)00062-6,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9984,0.0016
+W2005631003,A hierarchical approach to fuzzy possibilistic-reasoning for recognising chinese characters,10.1080/00207169708804572,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9399,0.0601
+W2008611751,Exploiting second order information to design a novel multiple expert decision combination platform for pattern classification,10.1049/el:19970350,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2020546328,Recognition of Handwritten Worded Amounts on Checks Using Symbolic and Neural Classifiers,10.1142/s0218001497000329,1997-08-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9671,0.0329
+W2044220142,Generalised approach to the recognition of structurally similar handwritten characters using multiple expert classifiers,10.1049/ip-vis:19970987,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9973,0.0027
+W2063015651,Multiresolution locally expanded HONN for handwritten numeral recognition,10.1016/s0167-8655(97)00126-8,1997-10-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9942,0.0058
+W2063378873,Recognition of Typewritten Arabic Characters Using Backpropagation Neural Networks,10.1016/s1319-1578(97)80001-8,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9984,0.0016
+W2064496497,Beatrix: A self-learning system for off-line recognition of handwritten texts,10.1016/s0167-8655(97)00039-1,1997-06-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9961,0.0039
+W2074399158,&lt;title&gt;Mixed neural-traditional classifier for character recognition&lt;/title&gt;,10.1117/12.266360,1997-02-07,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.958,0.042
+W2084443416,A genetic algorithm approach to Chinese handwriting normalization,10.1109/3477.650059,1997-12-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9685,0.0314999999999999
+W2100816322,Neural-network classifiers for recognizing totally unconstrained handwritten numerals,10.1109/72.554190,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.999,0.001
+W2100858361,Improved hand-written character recognition thanks to a new geometric distortion method,10.1049/cp:19970909,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9126,0.0874
+W2101474723,A genetic sparse distributed memory approach to the application of handwritten character recognition,10.1016/s0031-3203(97)00017-4,1997-12-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.996,0.004
+W2110905024,Estimation of prior probabilities for numeral recognition,10.1016/s0167-8655(96)00122-5,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9839,0.0161
+W2131204291,Hybrid fuzzy-neural systems in handwritten word recognition,10.1109/91.649901,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9903,0.0097
+W2160325336,Coding and comparison of DAG's as a novel neural structure with applications to on-line handwriting recognition,10.1109/78.650096,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.995,0.005
+W50294890,A Mlp-Based Digit And Uppercase Characters Recognition System,10.1007/978-1-4471-0951-8_20,1997-01-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9925,0.0074999999999999
+W74598688,Comparison of Fuzzy ARTMAP and MLP Neural Networks for Hand-Written Character Recognition,10.1016/s1474-6670(17)41344-9,1997-09-01,1997,Tlate,1997,1988.0,1997.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W1503863547,Comparison of Adaptive Strategies for On-Line Character Recognition,10.1007/978-1-4471-1599-1_34,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9772,0.0228
+W1967258163,A comparative study for character recognition using neural networks,10.1080/00207169808804735,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9877,0.0122999999999999
+W1990535420,&lt;title&gt;Recognition of handwritten Chinese characters by self-growing probabilistic decision-based neural networks&lt;/title&gt;,10.1117/12.311079,1998-06-18,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9786,0.0213999999999999
+W1998817314,Neural nets for real time analysis of cursive writing,10.1016/s0141-9382(98)00040-7,1998-10-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2002696855,Rule Specialization in Networks of Fuzzy Basis Functions,10.1080/10798587.1998.10750723,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2003644806,&lt;title&gt;Novel design of neural networks for handwritten Chinese character recognition&lt;/title&gt;,10.1117/12.323271,1998-10-02,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9798,0.0201999999999999
+W2016632680,Segmentation of touching characters using an MLP,10.1016/s0167-8655(98)00048-8,1998-06-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9615,0.0384999999999999
+W2017243694,Optical character recognition using a memory matrix generated from singular value decomposition,10.1117/1.601781,1998-09-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9617,0.0383
+W2020584062,Experimental study of a novel neuro-fuzzy system for on-line handwritten UNIPEN digit recognition,10.1016/s0167-8655(97)00178-5,1998-03-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9979,0.0020999999999999
+W2025739561,Applying Adaptive Logic Networks to character recognition,10.1016/s0167-8655(98)00020-8,1998-04-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9993,0.0007
+W2053799845,Multiple novelty input neural networks for unconstrained handwritten numeral recognition,10.1049/el:19980769,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9994,0.0006
+W2057573938,Adaptive confidence transform based classifier combination for Chinese character recognition,10.1016/s0167-8655(98)00072-5,1998-08-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9908,0.0091999999999999
+W2084709467,A three-dimensional neural network model for unconstrained handwritten numeral recognition: a new approach,10.1016/s0031-3203(97)00075-7,1998-03-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2085727462,&lt;title&gt;Different approach to designing neural networks for similar handwritten Chinese character recognition&lt;/title&gt;,10.1117/12.326723,1998-10-13,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.985,0.015
+W2088928920,Neural networks for language identification: a comparative study,10.1016/s0306-4573(98)00008-9,1998-07-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9925,0.0074999999999999
+W2112796928,Gradient-based learning applied to document recognition,10.1109/5.726791,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.995,0.005
+W2113399799,A connectionist expert system model for conflict resolution in unconstrained handwritten numeral recognition,10.1016/s0167-8655(97)00170-0,1998-02-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2118284956,Emergent componential coding of a handwritten image database by neural self-organisation,10.1088/0954-898x_9_4_003,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9953,0.0047
+W2153455616,Neural network-based systems for handprint OCR applications,10.1109/83.704304,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9912,0.0088
+W2166986405,Pattern fusion in feature recognition neural networks for handwritten character recognition,10.1109/3477.704300,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9994,0.0006
+W2494551994,Automatic neural generalized font identification,10.1007/978-1-4471-1599-1_116,1998-01-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9991,0.0009
+W4239013601,Emergent componential coding of a handwritten image database by neural self-organisation,10.1088/0954-898x/9/4/003,1998-11-01,1998,Tlate,1998,1988.0,1998.0,0.0,54.0,555.0,0.9939,0.0060999999999999
+W1497651458,A new method for invariant hand-written digit recognition using neural networks,10.1049/cp:19990364,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9198,0.0802
+W1985435090,&lt;title&gt;Handprinted character recognition based on complex stroke structures&lt;/title&gt;,10.1117/12.373501,1999-12-22,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9947,0.0052999999999999
+W2000067573,Handwritten numeral recognition using neural networks: improving the accuracy by discriminative training,10.1109/icdar.1999.791773,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W2015489952,Recognition of English and Arabic numerals using a dynamic number of hidden neurons,10.1109/icdar.1999.791768,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W2017485688,Cursive character detection using incremental learning,10.1109/icdar.1999.791911,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9993,0.0007
+W2020835759,A method of BP network learning by expanding the distribution of category,10.1002/(sici)1520-684x(19991115)30:123.0.co;2-0,1999-11-15,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9491,0.0508999999999999
+W2027687340,Pattern recognition with neural networks combined by genetic algorithm,10.1016/s0165-0114(98)00232-2,1999-04-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9957,0.0042999999999999
+W2030875991,Neural versus syntactic recognition of handwritten numerals,10.1109/icdar.1999.791767,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2048307847,Neural based handwritten character recognition,10.1109/icdar.1999.791769,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9939,0.0060999999999999
+W2073910102,Prototype learning algorithms for nearest neighbor classifier with application to handwritten character recognition,10.1109/icdar.1999.791803,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9954,0.0046
+W2081954547,Handwritten character recognition using low resolutions,10.1016/s0952-1976(98)00062-1,1999-04-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9985,0.0014999999999999
+W2091106740,Handwritten numeral recognition by means of evolutionary algorithms,10.1109/icdar.1999.791910,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9963,0.0037
+W2096827211,Analysis of class separation and combination of class-dependent features for handwriting recognition,10.1109/34.799913,1999-01-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9968,0.0031999999999999
+W2129169401,Integrated segmentation and recognition of handwritten numerals with cascade neural network,10.1109/5326.760572,1999-05-01,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.9889,0.0110999999999999
+W320108701,An Evolutionary Algorithm for Optimizing Handwritten Numeral Templates Represented by Rational B-Spline Surfaces,10.20965/jaciii.1999.p0462,1999-12-20,1999,Tlate,1999,1988.0,1999.0,0.0,54.0,555.0,0.976,0.024
+W113215095,Handwritten Digit Recognition Using Soft Computing Tools,10.1007/978-3-7908-1858-1_19,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9929,0.0070999999999999
+W1595802987,Integration MBHMM and Neural Network for Totally Unconstrained Handwritten Numerals Recognition,10.1007/3-540-40063-x_54,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9902,0.0098
+W1990081875,Combining DEKF algorithm and trace rule for fast on-line invariance extraction and recognition,10.1016/s0167-8655(00)00013-1,2000-06-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2011864101,Unconstrained word-based approach for off-line script recognition using density-based random-vector functional-link net,10.1016/s0925-2312(99)00149-6,2000-03-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9971,0.0029
+W2012563861,Moving window classifier: approach to off-line image recognition,10.1049/el:20000494,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9344,0.0655999999999999
+W2021856897,Functional Components of Variation in Handwriting,10.1080/01621459.2000.10473894,2000-03-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9484,0.0515999999999999
+W2043246190,A hybrid method for unconstrained handwritten numeral recognition by combining structural and neural “gas” classifiers,10.1016/s0167-8655(00)00029-5,2000-06-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9942,0.0058
+W2103880345,Model generation and cooperation in on-line omni-writer handwriting recognition,10.1109/ific.2000.859899,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9976,0.0023999999999999
+W2163089569,Potential improvement of classifier accuracy by using fuzzy measures,10.1109/91.890327,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9992,0.0008
+W2315629135,Generalization in ANN—Some Empirical Results for Handwritten Numeral Recognition,10.1080/03772063.2000.11416185,2000-09-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W2766979451,An approach to pattern recognition of multifont printed alphabet using conceptual graph theory and neural networks,10.15760/etd.5807,2000-01-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9613,0.0386999999999999
+W3085685174,Comparison of performance of ward systems' neural networks applied to a multifont recognition problem,10.5555/1852563.1852598,2000-03-01,2000,Tlate,2000,1988.0,2000.0,0.0,54.0,555.0,0.9356,0.0644
+W1487093563,Application of adaptive committee classifiers in on-line character recognition,10.1007/3-540-44732-6_28,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9974,0.0026
+W1526024034,Mirror Image Learning for Handwritten Numeral Recognition,10.1007/3-540-44596-x_20,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9021,0.0978999999999999
+W1967256443,Bootstrapping for efficient handwritten digit recognition,10.1016/s0031-3203(00)00043-1,2001-05-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W1970030459,The application of the neural network on Morse code recognition for users with physical impairments,10.1243/0954411011535920,2001-03-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9855,0.0144999999999999
+W1990618915,Text analysis using local energy,10.1016/s0031-3203(00)00155-2,2001-12-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9704,0.0295999999999999
+W2025358808,On-Line Character Analysis and Recognition With Fuzzy Neural Networks,10.1080/10798587.2000.10642814,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9924,0.0076
+W2114224941,A multiexpert framework for character recognition: a novel application of Clifford networks,10.1109/72.896799,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W1479774251,Self organizing fuzzy neural network: an application to character recognition,10.1109/iconip.2002.1201974,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9931,0.0069
+W1480721942,Handwritten numeral recognition using a sequential classifier,10.1109/isit.1997.613127,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.994,0.006
+W1482921611,Multi-modular architecture based on convolutional neural networks for online handwritten character recognition,10.1109/iconip.2002.1201933,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9859,0.0141
+W1484497486,Simplifying hand written digit recognition using a genetic algorithm,10.5281/zenodo.37803,2002-09-03,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9964,0.0036
+W1485519691,Improving generalization performance in character recognition,10.1109/nnsp.1991.239522,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W1486928134,A new approach to neural networks for character recognition,10.1109/icnn.1994.374388,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W1490837160,A new fuzzy geometric representation for online isolated character recognition,10.1109/icpr.1998.711891,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9946,0.0053999999999999
+W1492873858,Handwritten digits recognition with neural networks and fuzzy logic,10.1109/icnn.1995.487361,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9941,0.0059
+W1494886299,Revealing the hidden Markov recognizer,10.1109/icdar.1997.620563,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9893,0.0107
+W1497424843,Handwritten digit feature extraction and classification using neural networks,10.1109/ccece.1993.332229,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.996,0.004
+W1499065112,Relative Karhunen-Loeve transform method for pattern recognition,10.1109/icpr.1998.711866,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9952,0.0048
+W1505785027,A neural network approach to handprint character recognition,10.1109/cmpcon.1991.128851,2002-12-10,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9984,0.0016
+W1509968531,An Arabic character recognition system using neural network,10.1109/nnsp.1996.548364,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9918,0.0081999999999999
+W1510288046,A hybrid approach to unconstrained handwritten numerals recognition,10.1109/icsigp.1996.566543,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9962,0.0038
+W1513791152,MCBP neural network formation for efficient recognition of tire sorting code by image processing,10.1109/apcas.1996.569329,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9919,0.0080999999999999
+W1524966647,Character recognition by neural networks with single-layer training and rejection mechanism,10.1109/iscas.1994.409592,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9981,0.0019
+W1533929815,Improving Pattern Recognition Using Several Feature Vectors,10.1007/3-540-46016-0_30,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.999,0.001
+W1543144530,Two simple cooperating neural systems for efficient handwritten digit recognition,10.1109/icnn.1995.489017,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W1545113677,Noise immunization of a neural fuzzy intelligent recognition system by the use of feature and rule extraction technique,10.1109/afss.1996.583560,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W1550006144,Injection of human knowledge into the rejection criterion of a neural network classifier,10.1109/nafips.2001.944303,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9915,0.0084999999999999
+W1551515981,Adaptive Classifier Construction: An Approach to Handwritten Digit Recognition,10.1007/3-540-45813-1_77,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9521,0.0479
+W1553281788,A practical neural network for handwritten character recognition built by dynamics-based active learning and self-organization of feedback mechanism,10.1109/icnn.1995.487277,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9844,0.0155999999999999
+W1553593879,Optical character recognition: a technology driver for neural networks,10.1109/iscas.1990.112502,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.999,0.001
+W1557460481,Off-line Chinese handwriting recognition using multi-stage neural network architecture,10.1109/icnn.1995.487276,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9955,0.0044999999999999
+W1561137260,Pattern theory for character recognition,10.1109/icnn.1994.374939,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9992,0.0008
+W1561225699,Isolated off-line handwritten name recognition using fuzzy self generating neural trees,10.1109/anziis.1994.396945,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9973,0.0027
+W1570412446,Stochastic Supervised Learning Algorithms with Local and Adaptive Learning Rate for Recognising Hand-Written Characters,10.1007/3-540-46084-5_101,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W1571413592,Handwritten character recognition using steerable filters and neural networks,10.1109/iscas.1998.694486,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.985,0.015
+W1575087302,Fuzzy hyperline segment neural network for rotation invariant handwritten character recognition,10.1109/ijcnn.2001.938841,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9962,0.0038
+W1585007910,Recognizing pale letters and color letters with multi-layered neural networks,10.1109/icnn.1994.374515,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9958,0.0041999999999999
+W1589656438,Chinese character recognition by the auto recognition system,10.1109/icnn.1995.487706,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9935,0.0064999999999999
+W1591316278,Application of neural networks in name card classification,10.1109/anziis.1994.396940,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9906,0.0093999999999999
+W1592301290,A hybrid method for recognizing handwritten numbers,10.1109/icnn.1994.374952,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9945,0.0054999999999999
+W1592881822,A learning algorithm for improving generalization ability of multi layered neural network for pattern recognition problem,10.1109/icnn.1994.374275,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W1595559026,Dynamics-based active learning for handwritten character recognition,10.1109/icnn.1994.374687,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9991,0.0009
+W1598694955,Efficient single layer handwritten digit recognition through an optimizing algorithm,10.1109/iconip.2002.1201937,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W1598812936,Recognition of handwritten connected numerals based on dual cooperative neural network,10.1109/icnn.1995.487278,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9993,0.0007
+W1662902230,Using class separation for feature analysis and combination of class-dependent features,10.1109/icpr.1998.711178,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W1667580023,Alopex neural networks for manual alphabet recognition,10.1109/iembs.1994.415347,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W1713126480,Inverse recall neural network model and feedback pattern recognition,10.1109/icnn.1993.298590,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9826,0.0173999999999999
+W1757231607,Recognition enhancement by linear tournament verification,10.1109/icdar.1993.395667,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9296,0.0704
+W1766151705,Multi-lingual character recognition using artificial neural networks,10.1109/secon.1996.510102,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W1806868888,A neural network for handwritten pattern recognition,10.1109/melcon.1996.551307,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9927,0.0072999999999999
+W1830789362,Printed Japanese character recognition based on multiple modified LVQ neural network,10.1109/icdar.1993.395738,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W1839970123,Robust handwritten word recognition with fuzzy sets,10.1109/isuma.1995.527693,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9895,0.0104999999999999
+W1844685709,Character recognition using neural based feature extractor and classifier,10.1109/iscas.1993.394258,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9981,0.0019
+W1851917556,A proposed fuzzy logic hardware implementation for character recognition,10.1109/wescon.1993.488493,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9097,0.0903
+W1860362214,A fault tolerant Chinese bank check recognition system based on SOM neural networks,10.1109/icnn.1997.614705,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9957,0.0042999999999999
+W1863709870,Experiments with Kohonen's learning vector quantization in handwritten character recognition systems,10.1109/mwscas.1994.519365,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W1864990666,Handwritten numeral recognition based on multiple feature extractors,10.1109/icdar.1993.395757,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9761,0.0239
+W1868604765,Improved handwritten digit recognition system based on fuzzy rules and prototypes created by Euclidean distance,10.1109/icsmc.2000.884406,2002-11-07,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9962,0.0038
+W1875141382,The dynamic supervised forward-propagation neural network for handwritten character recognition using Fourier descriptors and incremental training,10.1109/icecs.1996.584619,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W1879732439,A hybrid fuzzy feature extraction framework for handwritten numeric fields recognition,10.1109/fuzzy.1996.552684,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9966,0.0033999999999999
+W1901403611,On interpretation of graffiti commands for eBooks using a neural network and an improved genetic algorithm,10.1109/fuzz.2001.1008937,2002-11-14,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W1907216463,Thai printed character recognition by combining inductive logic programming with backpropagation neural network,10.1109/apccas.1998.743876,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9964,0.0036
+W1909921811,Tree-based state clustering using self-organizing principles for large vocabulary on-line handwriting recognition,10.1109/icpr.1998.711943,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9693,0.0306999999999999
+W1910513906,Neural network based feature space generation for multiple databases of handwritten numerals,10.1109/icpr.1998.711158,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9931,0.0069
+W1912771075,On structural adaptability of neural networks in character recognition,10.1109/icsigp.1996.571151,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W1921008175,Applied some new features in off-line recognition of totally unconstrained handwritten numerals using neural network,10.1109/icips.1997.672807,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.983,0.017
+W1939248178,Classification of printed characters using multi-layer feedforward neural networks,10.1109/mwscas.1991.251994,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9983,0.0017
+W1941128035,Structure of neural networks for industrial character reader,10.1109/iecon.1993.339362,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W1947578326,Neocognitron based handwriting recognition system performance tuning using genetic algorithm,10.1109/icsmc.1998.727509,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9898,0.0101999999999999
+W1955072894,An artificial neural network approach to handwriting recognition,10.1109/kes.1997.616872,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W1958326397,Winner-take-all neural network for visual handwritten character recognition,10.1109/nrsc.1996.551115,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9991,0.0009
+W2003461835,A numeral character recognition using the PCA mixture model,10.1016/s0167-8655(01)00093-9,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9888,0.0111999999999999
+W2004194352,Learning handwriting by evolution: a conceptual framework for performance evaluation and tuning,10.1016/s0031-3203(01)00091-7,2002-05-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9941,0.0059
+W2024742583,METASYNTHETIC APPROACH FOR HANDWRITTEN CHINESE CHARACTER RECOGNITION,10.1142/s0219622002000488,2002-12-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9869,0.0131
+W2052877194,Numerical recognition of unconstrained handwriting,10.1109/icassp.2002.5745470,2002-05-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9905,0.0094999999999999
+W2081252031,Two-tier architecture for unconstrained handwritten character recognition,10.1007/bf02703297,2002-10-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9958,0.0041999999999999
+W2083843839,A HYBRID SCHEME FOR HANDPRINTED NUMERAL RECOGNITION BASED ON A SELF-ORGANIZING NETWORK AND MLP ClASSIFIERS,10.1142/s0218001402002027,2002-11-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9914,0.0086
+W2088251275,Morse code recognition system with fuzzy algorithm for disabled persons,10.1080/03091900210156904,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9872,0.0128
+W2092405628,Local learning framework for handwritten character recognition,10.1016/s0952-1976(02)00024-6,2002-04-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9975,0.0024999999999999
+W2096049549,A scaly artificial neural network architecture for isolated word recognition using the British Telecommunications English alphabet database,10.1109/icnn.1993.298803,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2096764317,Genetic selection of non-linear product terms in the inputs to a linear classifier for handwritten digit recognition,10.1109/icsmc.2001.972906,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W2097307899,A hierarchical interaction architecture for pattern recognition,10.1109/ijcnn.1991.155468,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9671,0.0329
+W2097627919,Character recognition by double backpropagation neural network,10.1109/tencon.1997.647343,2002-11-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2098337113,"Performance evaluation of a ""parallel collision control"" unsupervised neural network",10.1109/mwscas.1994.519369,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2098907144,A neural network based expert system model for conflict resolution,10.1109/anziis.1996.573942,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9992,0.0008
+W2099550572,Adaptive image restoration of text images that contain touching or broken characters,10.1109/icdar.1995.602018,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9882,0.0118
+W2099867646,Handwritten character recognition by extended loop neural networks,10.1109/sipnn.1994.344871,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W2100474337,A two-stage approach for pattern recognition problems of large scale,10.1109/icosp.2000.893387,2002-11-08,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9969,0.0030999999999999
+W2101215352,Probabilistic model for segmentation based word recognition with lexicon,10.1109/icdar.2001.953776,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9663,0.0336999999999999
+W2101706260,Recognizing handwritten digits using hierarchical products of experts,10.1109/34.982899,2002-01-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W2102051043,Performance comparison of several feature selection methods based on node pruning in handwritten character recognition,10.1109/icdar.1997.619805,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9964,0.0036
+W2102699067,A neural network based classifier for handwritten Chinese character recognition,10.1109/icpr.2000.906136,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9787,0.0212999999999999
+W2102922221,High-order statistically derived combinations of geometric features for handprinted character recognition,10.1109/icdar.1993.395708,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.996,0.004
+W2104698839,Application of artificial neural network model for optical character recognition,10.1109/icsmc.1997.635312,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W2105495128,Translation and scale invariant recognition of handwritten Tamil characters using a hierarchical neural network,10.1109/iscas.1993.394257,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9896,0.0103999999999999
+W2106399812,Off-line recognition of totally unconstrained handwritten numerals using multilayer cluster neural network,10.1109/icpr.1994.576997,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9921,0.0079
+W2106606153,Neural network application to container number recognition,10.1109/cmpsac.1990.139350,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9966,0.0033999999999999
+W2107191060,Analytical decision boundary feature extraction for neural networks for the recognition of unconstrained handwritten digits,10.1109/icsmc.2000.884409,2002-11-07,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W2108080700,Methods for enhancing neural network handwritten character recognition,10.1109/ijcnn.1991.155265,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2108309758,A hybrid handwritten digits recognition system based on neural networks and fuzzy logic,10.1109/icsmc.1996.569810,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2108793230,Accuracy improvement of handwritten numeral recognition by mirror image learning,10.1109/icdar.2001.953810,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9861,0.0139
+W2109308801,Classification of handwritten digits and Japanese Kanji,10.1109/ijcnn.1991.155157,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9875,0.0124999999999999
+W2109442348,A new integration scheme with multilayer perceptron networks for handwritten Chinese character recognition,10.1109/icpr.2000.906234,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9669,0.0331
+W2110279552,Recurrent and feedforward backpropagation for time independent pattern recognition,10.1109/ijcnn.1991.155401,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9999,9.9999999999989e-05
+W2110452885,Experiments with various neural architectures for handwritten character recognition,10.1109/mwscas.1994.519303,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2112071793,Two-stage recognition of freight train ID number under outdoor environment,10.1109/icdar.1995.602067,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9806,0.0193999999999999
+W2113273471,A document image analysis system on parallel processors,10.1109/hipc.1997.634542,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W2114335942,Optimizing the recognition rates of unconstrained handwritten numerals using biorthogonal spline wavelets,10.1109/icpr.2000.906060,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9815,0.0184999999999999
+W2114528597,Distorted handwritten Kanji character pattern recognition by a learning algorithm minimizing output variation,10.1109/ijcnn.1991.155158,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9951,0.0049
+W2114581619,A genetic algorithm for on-line cursive handwriting recognition,10.1109/icpr.1994.577002,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9669,0.0331
+W2114835164,Hand written digit recognition using BKS combination of neural network classifiers,10.1109/iai.1994.336676,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9985,0.0014999999999999
+W2115575843,A hybrid classifier for recognizing handwritten numerals,10.1109/icdar.1997.619857,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2115584346,A comparison of neural network and nearest-neighbor classifiers of handwritten lower-case letters,10.1109/icnn.1993.298798,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W2115614758,A fully-neural solution for online handwritten character recognition,10.1109/ijcnn.1998.682255,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9954,0.0046
+W2116881180,Combining multiple representations and classifiers for pen-based handwritten digit recognition,10.1109/icdar.1997.620583,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9962,0.0038
+W2119652125,Competitive and hybrid neuro-fuzzy models for supervised classification,10.1109/icnn.1997.611722,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W2120110953,Using fuzzy filters as feature detectors,10.1109/fuzzy.1994.343752,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9957,0.0042999999999999
+W2120592763,Multiple neural net architectures for character recognition,10.1109/cmpcon.1991.128854,2002-12-10,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2121807025,Multilayer perceptron and uppercase handwritten characters recognition,10.1109/icdar.1993.395583,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2123413871,Equip a Gaussian-vector-field feature extracting mechanism to an MLP for optical character recognition,10.1109/icsmc.1995.538123,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9938,0.0061999999999999
+W2123837361,A method of combining multiple classifiers-a neural network approach,10.1109/icpr.1994.576986,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9872,0.0128
+W2124103492,On features used for handwritten character recognition in a neural network environment,10.1109/tai.1993.633968,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9992,0.0008
+W2126678567,Chinese character recognition with neural nets classifier,10.1109/icassp.1990.115954,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9705,0.0294999999999999
+W2128485720,Interpolation/decimation scheme applied to size normalization of character images,10.1109/icpr.2000.906140,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W2130093111,Handwritten numeral recognition using MFNN based multiexpert combination strategy,10.1109/icdar.1997.620542,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9971,0.0029
+W2131115343,Recognition of handwritten digits using structural information,10.1109/icnn.1997.613997,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9918,0.0081999999999999
+W2131247702,Incremental character recognition with feature attribution,10.1109/icdar.1995.602031,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2131668840,Cut classification for segmentation,10.1109/icdar.1993.395672,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9729,0.0271
+W2131836320,An optical character recognition using artificial neural network,10.1109/icsmc.1996.565506,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9943,0.0057
+W2134586063,Writer-adaptation for on-line handwritten character recognition,10.1109/icdar.1993.395752,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9981,0.0019
+W2137024946,CLF networks with dynamic attention phase,10.1109/icnn.1996.549009,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2137675424,Design and implementation of optimized nearest neighbor classifiers for handwritten digit recognition,10.1109/icdar.1993.395793,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W2139040635,Feedback pattern recognition by inverse recall neural network model,10.1109/icdar.1993.395737,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9885,0.0114999999999999
+W2139805522,Handwritten Hindi character recognition using multilayer perceptron and radial basis function neural networks,10.1109/icnn.1995.489003,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9927,0.0072999999999999
+W2140194582,Neuro-fuzzy techniques in the recognition of written Arabic characters,10.1109/nafips.1996.534719,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.99,0.01
+W2140779196,Evaluation of character recognition systems,10.1109/nnsp.1993.471839,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9943,0.0057
+W2140804765,Fast discrete HMM algorithm for online handwriting recognition,10.1109/icpr.2000.902975,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W2141022732,Classification of handwritten alphanumeric characters: a fuzzy neural approach,10.1109/hipc.1996.565794,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W2141527631,Design of an elliptical neural network with application to degraded character classification,10.1109/icnn.1993.298791,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W2142336095,Large scale pattern recognition system using hierarchical neural network and false-alarming nodes,10.1109/tai.1997.632256,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9947,0.0052999999999999
+W2143019897,A multi-moment pattern recognition method based on neural networks,10.1109/icosp.2000.893423,2002-11-08,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9564,0.0435999999999999
+W2143597014,Combining statistical pattern recognition approach with neural networks for recognition of large-set categories,10.1109/icnn.1997.614004,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9974,0.0026
+W2143796731,Hybrid optimization of feedforward neural networks for handwritten character recognition,10.1109/icassp.1997.599578,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2144168281,A feature-based neural wavelet optical character recognition system,10.1109/naecon.1995.522002,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9927,0.0072999999999999
+W2145893403,Transformation of optimized prototypes for handwritten digit recognition,10.1109/icassp.1994.389578,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9993,0.0007
+W2146208729,Vector quantization for recognition of hand written numerals,10.1109/acssc.1993.342335,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2147380911,Using neural nets to recognize handwritten/printed characters,10.1109/cmpeur.1991.257435,2002-12-10,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9836,0.0163999999999999
+W2148330775,Two-dimensional extension of nonlinear normalization method using line density for character recognition,10.1109/icdar.1997.620551,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9556,0.0443999999999999
+W2148699884,Automatic recognition of magnetic cheque characters with hidden Markov models,10.1109/comsig.1993.365866,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.95,0.05
+W2150524641,A neuro-fuzzy approach to recognize Arabic handwritten characters,10.1109/icnn.1997.613998,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9937,0.0062999999999999
+W2153101525,Handwritten numeral recognition using autoassociative neural networks,10.1109/icpr.1998.711106,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.996,0.004
+W2153135341,The evaluation of feature extraction criteria applied to neural network classifiers,10.1109/icdar.1995.599002,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.999,0.001
+W2153383974,Recognition of unconstrained handwritten numerals using biorthogonal spline wavelets,10.1109/sibgra.2000.895826,2002-11-07,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9761,0.0239
+W2154217226,Adaptive combination of classifiers and its application to handwritten Chinese character recognition,10.1109/icpr.2000.906079,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9881,0.0119
+W2156430109,LSSM based Korean character recognition and colored neural nets,10.1109/isic.1990.128477,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2156836148,Off-line unconstrained handwritten word recognition,10.1109/anziis.1996.573933,2002-12-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9939,0.0060999999999999
+W2156874604,Hand written zip code recognition by back propagation neural network,10.1109/secon.1991.147854,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9959,0.0040999999999999
+W2157419201,Experiments with various recurrent neural network architectures for handwritten character recognition,10.1109/tai.1994.346444,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2157878931,Comparison of feed-forward neural net algorithms in application to character recognition,10.1109/tencon.2001.949573,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9972,0.0028
+W2158093110,Off-line handwriting recognition from forms,10.1109/icsmc.1995.538203,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9901,0.0099
+W2159184471,Connectionist network for feature extraction and classification of English alphabetic characters,10.1109/icnn.1993.298796,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9953,0.0047
+W2163837869,A neural network structure for feature extraction and recognition of handwritten digits,10.1109/ciccas.1991.184343,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9951,0.0049
+W2164887902,OCR readability study and algorithms for testing partially damaged characters,10.1109/isimp.2001.925417,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9878,0.0121999999999999
+W2165668746,Automatic processing of information on cheques,10.1109/icsmc.1995.538133,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9351,0.0648999999999999
+W2166124106,Visual entity identification: a neural network approach,10.1109/ijcnn.1991.155501,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9282,0.0717999999999999
+W2166136278,Classification systems based on neural networks,10.1109/cnna.1998.685324,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9992,0.0008
+W2166455334,Neural recognition of cursive handwriting,10.1109/ijcnn.1991.155564,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9787,0.0212999999999999
+W2166485053,An ARTMAP based hybrid neural network for shift invariant Chinese character recognition,10.1109/icnn.1993.298795,2002-12-30,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9714,0.0285999999999999
+W2166713742,A new type of recurrent neural network for handwritten character recognition,10.1109/icdar.1995.598939,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2166717983,Algorithm and architecture for feature extraction in image recognition,10.1109/ssst.1994.287835,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2166964884,Improving the classification accuracy of the scanning n-tuple method,10.1109/icpr.2000.906254,2002-11-11,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9964,0.0036
+W2167303165,An efficient digital architecture for character recognition,10.1109/camp.1995.521031,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.999,0.001
+W2167542155,Unstructured to structured error correction using neural nets,10.1109/sipnn.1994.344872,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9539,0.0461
+W2168121417,Evaluation of codes and primitives: recognition of unconstrained handwritten numerals,10.1109/icdar.1995.598953,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9451,0.0548999999999999
+W2168137864,Theoretical and experimental analysis of a two-stage system for classification,10.1109/tpami.2002.1017617,2002-07-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9993,0.0007
+W2168269132,Neural versus difference equation modeling for 2D pattern recognition problems,10.1109/icsmc.2000.884430,2002-11-08,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9994,0.0006
+W2172018238,Improvements on handwritten digit recognition by genetic selection of neural network topology and by augmented training,10.1109/icsmc.1997.638199,2002-11-23,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.999,0.001
+W2172241083,A comparison of multi-layer neural networks and optimized nearest neighbor classifiers for handwritten digit recognition,10.1109/sipnn.1994.344904,2002-12-17,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.999,0.001
+W2219347726,Handwritten character recognition with the Athena model,10.1109/secon.1990.117930,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9955,0.0044999999999999
+W2293151183,Parallelizing OCR,10.1109/pccc.1991.113790,2002-12-10,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9939,0.0060999999999999
+W2334314990,Evolutionary Computation for the Recognition of On-Line Cursive Handwriting,10.1080/03772063.2002.11416300,2002-09-01,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9963,0.0037
+W2540111348,Location of address labels on postal parcels using neural networks based on multifeatures,10.1109/iecon.1991.239122,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9922,0.0078
+W2546331971,Genetic selection of multilayer neural networks for handwritten digit recognition to aid the blind,10.1109/iembs.1996.652742,2002-12-24,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9975,0.0024999999999999
+W4240717211,Handwritten digit recognition using combination of neural network classifiers,10.1109/iai.1998.666880,2002-11-27,2002,Tlate,2002,1988.0,2002.0,0.0,54.0,555.0,0.9955,0.0044999999999999
+W2133675764,Selecting features with genetic algorithm in handwritten digit recognition,10.1109/icec.1995.489180,2002-11-19,2002,TODlate,2002,1988.0,2003.0,1.0,54.0,555.0,0.9962,0.0038
+W1492494207,Handwritten alphabet and digit character recognition using feature extracting neural network and modified self-organizing map,10.1109/ijcnn.1992.227336,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9965,0.0034999999999999
+W1507075659,A self-organizing network with fuzzy hyperellipsoidal classifying and its application in handwritten numeral recognition,10.1109/ijcnn.1999.833537,2003-01-22,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9823,0.0177
+W1507079231,Neural network recognition of magnetic ink code line using magnetically sensed time variant signal,10.1109/comsig.1992.274274,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9718,0.0282
+W1511131730,Recurrent genetic programming,10.1109/icsmc.2002.1173238,2003-08-27,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9985,0.0014999999999999
+W1518463038,Printed Chinese character recognition via the cooperative block neural networks,10.1109/isie.1992.279580,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9992,0.0008
+W1557474846,On the improvement of accuracy of recognition of handwritten numerals,10.1109/tencon.1989.176959,2003-01-13,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9723,0.0276999999999999
+W1577709642,On recognition of Bengali numerals with backpropagation learning,10.1109/icsmc.1992.271795,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9992,0.0008
+W1592100202,Rejection strategies and confidence measures for a k-NN classifier in an OCR task,10.1109/icpr.2002.1044806,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9954,0.0046
+W1599536853,Integration of a structural features-based preclassifier and a man-machine interactive classifier for a fast multi-stroke character recognition,10.1109/icpr.1992.202164,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9858,0.0141999999999999
+W1636847758,Feedforward neural network for handwritten character recognition,10.1109/iscas.1992.230648,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9963,0.0037
+W1639050107,A fuzzy neural network for Vietnamese character recognition,10.1109/icip.1999.821697,2003-01-20,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9756,0.0243999999999999
+W1764301737,TAF neural network for handwritten digits recognition,10.1109/ijcnn.1999.833538,2003-01-22,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W1784738216,Handwritten numeral recognition based on hierarchically self-organizing learning networks with spatio-temporal pattern representation,10.1109/cvpr.1992.223276,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9984,0.0016
+W1835668221,Automatic extraction of strokes by quadratic neural nets,10.1109/ijcnn.1992.287153,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W1856668104,A modular neural system for handwritten alphabet recognition using invariant moment-based features,10.1109/icsyse.1992.236883,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W1885493754,Combining multiple HONG networks for recognizing unconstrained handwritten numerals,10.1109/ijcnn.1999.833551,2003-01-22,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W1894248549,A neural network that uses a Hebbian/backpropagation hybrid learning rule,10.1109/ijcnn.1992.227091,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9994,0.0006
+W1896936606,Recent developments in artificial neural network based character recognition: a performance study,10.1109/secon.1988.194934,2003-01-06,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W1903238672,Analogic preprocessing and segmentation algorithms for off-line handwriting recognition,10.1109/cnna.2002.1035077,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9964,0.0036
+W1939402530,A voting principle of multiple features for Chinese character recognition system using neural network classifiers,10.1109/icsmc.1999.816667,2003-01-20,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9966,0.0033999999999999
+W1962258807,Handwritten digit recognition based on prototypes created by Euclidean distance,10.1109/iciis.1999.810283,2003-01-20,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9954,0.0046
+W2018196670,&lt;title&gt;Binary Vector Dissimilarity Measures for Handwriting Identification&lt;/title&gt;,10.1117/12.473347,2003-01-20,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.933,0.0669999999999999
+W2053351055,Urdu character recognition using next-generation optical networks,10.1364/fio.2003.mt55,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9508,0.0492
+W2094507474,Improvement on the Digit Recognition Technique of Backpropagation Neural Networks,10.9746/sicetr1965.39.394,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9974,0.0026
+W2095594609,A Neural Network Model for Pattern Recognition,10.1007/978-3-540-45226-3_111,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9991,0.0009
+W2096766299,Evaluation on selection criteria of multiple numeral recognizers with the fixed number of recognizers,10.1109/icpr.2002.1047931,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9943,0.0057
+W2100072796,On-line recognition of handwritten Arabic characters using a Kohonen neural network,10.1109/iwfhr.2002.1030958,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9941,0.0059
+W2101463362,"Comparative performance measures of fuzzy ARTMAP, learned vector quantization, and back propagation for handwritten character recognition",10.1109/ijcnn.1992.287090,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9968,0.0031999999999999
+W2104402648,Improving character recognition rate by a multi-net neural classifier,10.1109/icpr.1992.201852,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2104987794,Graffiti commands interpretation for eBooks using a self-structured neural network and genetic algorithm,10.1109/ijcnn.2002.1007533,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.996,0.004
+W2106450013,A septon feature scheme in handwritten digit recognition,10.1109/ijcnn.1992.227107,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9894,0.0106
+W2108929716,Handwritten digits recognition system via OCON neural network by pruning selective update,10.1109/icpr.1992.201862,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2113797777,Learning quadratic discriminant function for handwritten character classification,10.1109/icpr.2002.1047396,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9963,0.0037
+W2118336530,Cooperation of GBP and LVQ networks for optical character recognition,10.1109/ijcnn.1992.227093,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9992,0.0008
+W2119366261,An unsupervised learning algorithm for character recognition,10.1109/ijcnn.1992.227212,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9993,0.0007
+W2122784437,ISBN recognition using a modified probabilistic neural network (PNN),10.1109/icpr.1992.201807,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9957,0.0042999999999999
+W2123318571,Comparative study on mirror image learning (MIL) and GLVQ,10.1109/icpr.2002.1048285,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9895,0.0104999999999999
+W2123987096,The DSFPN: a new neural network and circuit simulation for optical character recognition,10.1109/tsp.2003.819009,2003-12-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9964,0.0036
+W2126127791,Cursive script online character recognition with a recurrent neural network model,10.1109/ijcnn.1992.227068,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2126518159,Robust recognition of handwritten numerals based on dual cooperative network,10.1109/ijcnn.1992.227060,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9984,0.0016
+W2131719815,Bit plane decomposition and the scanning n-tuple classifier,10.1109/iwfhr.2002.1030910,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9895,0.0104999999999999
+W2133280312,Discriminative Training of the Scanning N-Tuple Classifier,10.1007/3-540-44868-3_29,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9942,0.0058
+W2138555509,On interpretation of graffiti digits and commands for eBooks: neural fuzzy network and genetic algorithm approach,10.1109/fuzz.2002.1005031,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9899,0.0100999999999999
+W2144820198,Differentiation between alphabetic and numeric data using NN ensembles,10.1109/icpr.2002.1047395,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9879,0.0121
+W2145026923,Hidden control neural network and HMM hybrid approach for on-line cursive handwriting recognition,10.1109/icnnsp.2003.1279255,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9869,0.0131
+W2147573489,Complementary aspects of topological maps and time delay neural networks for character recognition,10.1109/ijcnn.1992.227304,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9996,0.0003999999999999
+W2148158745,Handwritten alpha-numeric recognition by a self-growing neural network 'CombNET-II',10.1109/ijcnn.1992.227337,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9946,0.0053999999999999
+W2155445543,An application of feature selection to handwritten character recognition,10.1109/icpr.1992.201835,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9808,0.0191999999999999
+W2156904990,Class-confidence critic combining,10.1109/iwfhr.2002.1030909,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9944,0.0056
+W2159901481,Computer aided cleaning of large databases for character recognition,10.1109/icpr.1992.201784,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9907,0.0092999999999999
+W2163598808,Simplifying OCR neural networks with oracle learning,10.1109/scima.2003.1215923,2003-12-22,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9974,0.0026
+W2164076345,Dynamically connected neural network for character recognition,10.1109/ijcnn.1992.227097,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2167399768,Recognition of printed sequential plural patterns using the 3-layered BP model with feedback connections,10.1109/ijcnn.1992.227061,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9984,0.0016
+W2170960849,Towards the on-line recognition of Arabic characters,10.1109/ijcnn.2002.1007809,2003-06-25,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.995,0.005
+W24629895,Recognition of Meter Values,10.1007/978-3-540-45169-3_7,2003-01-01,2003,Tlate,2003,1988.0,2003.0,0.0,54.0,555.0,0.9308,0.0692
+W1505703478,Feature Maps for Non-supervised Classification of Low-Uniform Patterns of Handwritten Letters,10.1007/978-3-540-30463-0_25,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9474,0.0525999999999999
+W1552178497,Improving Image Processing Systems by Artificial Neural Networks,10.1007/978-3-540-24642-8_4,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9743,0.0256999999999999
+W1562474373,Incremental support vector machines for handwritten arabic character recognition,10.1109/ictta.2004.1307839,2004-11-13,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9942,0.0058
+W1564888950,Structures of Covariance Matrix in Handwritten Character Recognition,10.1007/978-3-540-27868-9_79,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9857,0.0142999999999999
+W1600547571,Comparison of SVM and ANN performance for handwritten character classification,10.1109/siu.2004.1338604,2004-11-08,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.993,0.007
+W1607139308,Modified Kohonen learning network and application in Chinese character recognition,10.1109/tencon.2004.1414550,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9797,0.0202999999999999
+W1677378707,Linear dimension reduction methods in character recognition systems,10.1109/siu.2004.1338603,2004-11-08,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9991,0.0009
+W1936922812,Permutative coding technique for handwritten digit recognition system,10.1109/ijcnn.2003.1223743,2004-03-22,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9839,0.0161
+W2011621427,An efficient three-stage classifier for handwritten digit recognition,10.1109/icpr.2004.157,2004-08-23,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2014175618,A multiple-classifier system for recognition of printed mathematical symbols,10.1109/icpr.2004.59,2004-08-23,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9908,0.0091999999999999
+W2100552475,Neuro-classification for handwritten Arabic text,10.1109/aiccsa.2003.1227539,2004-02-03,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9275,0.0725
+W2101684525,Chinese character recognition algorithms for intelligent transport systems,10.1109/icnsc.2004.1297048,2004-06-10,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9948,0.0051999999999999
+W2126489384,Digit and Command Interpretation for Electronic Book Using Neural Network and Genetic Algorithm,10.1109/tsmcb.2004.834432,2004-12-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W2134969019,Discriminative Learning Quadratic Discriminant Function for Handwriting Recognition,10.1109/tnn.2004.824263,2004-03-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9951,0.0049
+W2143902773,Training Multilayer Perceptron with Multiple Classifier Systems,10.1007/978-3-540-28647-9_147,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9991,0.0009
+W2144702034,Feature extraction for neural-fuzzy inference system,10.1109/ijcnn.2003.1223702,2004-03-22,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2150281031,TDNN with masked inputs,10.1109/icics.2003.1292607,2004-07-08,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2156338280,Combinative neural-network-based classifiers for optical handwritten character and letter recognition,10.1109/ijcnn.2003.1223757,2004-03-23,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W2169304450,Support Vector Machines for Handwritten Numerical String Recognition,10.1109/iwfhr.2004.99,2004-12-23,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9971,0.0029
+W4231763146,An efficient three-stage classifier for handwritten digit recognition,10.1109/icpr.2004.1333822,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9972,0.0028
+W4234646916,Two-stage classification system combining model-based and discriminative approaches,10.1109/icpr.2004.1334030,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,54.0,555.0,0.9902,0.0098
+W1489412554,Applying logic neural networks to hand-written character recognition tasks,10.1109/tai.1996.560461,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9964,0.0036
+W1501769067,A New Hybrid Methodology for Intelligent Chinese Character Recognition,10.1109/ichis.2004.8,2005-03-31,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9958,0.0041999999999999
+W1513282361,Novel dynamic structure neural network for optical character recognition,10.1109/isspit.2004.1433793,2005-06-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9897,0.0102999999999999
+W1534868937,Noisy Digit Classification with Multiple Specialist,10.1007/11551188_66,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9822,0.0178
+W1579887668,Some Remarks on the Application of Artificial Neural Networks to Optical Character Recognition,10.1007/11499305_54,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9738,0.0262
+W1606169953,Hand Written Character Feature Extraction Using Non-Linear Feedforward Neural Networks,10.6688/jise.2005.21.2.10,2005-03-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9965,0.0034999999999999
+W1966929599,Training neural networks with heterogeneous data,10.1016/j.neunet.2005.06.011,2005-07-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2020353183,Combination of the assembly neural network with a perceptron for recognition of handwritten digits arranged in numeral strings,10.1016/j.patcog.2004.09.001,2005-03-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9946,0.0053999999999999
+W2064618670,&lt;title&gt;Sequential neural network combination for degraded machine-printed character recognition&lt;/title&gt;,10.1117/12.587162,2005-01-17,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9803,0.0197
+W2099192249,Selective function learning neural network which unifies conflicting results of multiple methods for distorted handprinted Kanji pattern recognition,10.1109/ijcnn.1993.716798,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9976,0.0023999999999999
+W2103596317,Support vector machines in handwritten digits classification,10.1109/isda.2005.87,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9946,0.0053999999999999
+W2105673398,A hybrid n-tuple neuro-fuzzy classifier for handwritten numerals recognition,10.1109/ijcnn.2004.1380999,2005-01-31,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2112370972,Mirror image learning for autoassociative neural networks,10.1109/icdar.2003.1227773,2005-04-12,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.999,0.001
+W2121185138,Distance Transform Approximation with a Multilayer Perceptron for 2D Image Recognition,10.1109/coniel.2005.37,2005-08-03,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2130264522,Benefit of multiclassifier systems for Arabic handwritten words recognition,10.1109/icdar.2005.57,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9964,0.0036
+W2133993443,Recognition Mechanism of a Neural Network for Character Recognition,10.1109/iembs.2005.1615998,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9994,0.0006
+W2139193992,Moment Invariant Features used as Inputs to a NeuraI Network to Recognise Numerals,10.1109/tencon.1991.729630,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9821,0.0179
+W2144532828,Handwritten digit recognition using combined neural networks,10.1109/ijcnn.1993.716797,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9943,0.0057
+W2151517528,Linear Versus Nonlinear Neural Modeling for 2-D Pattern Recognition,10.1109/tsmca.2005.851268,2005-11-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2151725554,Generalized phase planes for feature extraction,10.1109/icassp.1982.1171694,2005-03-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9157,0.0843
+W2157565995,Recognition of handwritten numeric characters using neural networks designed on approximate reasoning architecture,10.1109/ijcnn.1993.714153,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9852,0.0148
+W2158547681,Classification of handwritten digits using evolving fuzzy neural network,10.1109/icarcv.2004.1469054,2005-07-27,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9993,0.0007
+W2167592503,SEJONG-NET with analysis-by-synthesis,10.1109/ijcnn.1993.714156,2005-08-24,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9763,0.0237
+W2170241622,Fuzzy algorithm for contextual character recognition,10.1109/fuzzy.2004.1375445,2005-02-22,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W229961886,Online Handwritten Character Recognition Using an Optical Backpropagation Neural Networks,10.28945/2932,2005-01-01,2005,Tlate,2005,1988.0,2005.0,0.0,54.0,555.0,0.9969,0.0030999999999999
+W1526449216,Recognition of English Calling Card by Using Multiresolution Images and Enhanced ART1-Based RBF Neural Networks,10.1007/11760023_44,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9644,0.0355999999999999
+W1543285933,Handwritten Digit Recognition Using Low Rank Approximation Based Competitive Neural Network,10.1007/11760023_42,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9969,0.0030999999999999
+W1590726596,Neuro-Fuzzy approach in the recognition of Arabic Characters,10.1109/ictta.2006.1684630,2006-10-24,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9644,0.0355999999999999
+W1600698673,Cut Digits Classification with k-NN Multi-specialist,10.1007/11669487_44,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9918,0.0081999999999999
+W1668429463,Toward a generalization of neuro-symbolic recognition: An application to arabic words,10.3233/kes-2006-10503,2006-11-08,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9809,0.0191
+W1967009489,&lt;title&gt;Comparative evaluation of different classifiers for robust distorted-character recognition&lt;/title&gt;,10.1117/12.643156,2006-01-15,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9914,0.0086
+W2003180120,Identifying Handwritten Text in Mixed Documents,10.1109/icpr.2006.676,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9934,0.0066
+W2008011230,A View-Based T¿eplitz-Matrix-Supported System for Word Recognition without Segmentation,10.1109/isda.2006.253784,2006-10-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9772,0.0228
+W2033523535,Unconstrained Handwritten Digit Recognition: Experimentation on MNIST Database,10.1142/9789812772381_0022,2006-12-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.96,0.04
+W2050582443,INSIGHT OF FUZZY NEURAL SYSTEMS IN THE APPLICATION OF HANDWRITTEN DIGITS CLASSIFICATION,10.1142/s0219467806002410,2006-10-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W2096628731,Hidden Unit Reduction of Artificial Neural Network on English Capital Letter Recognition,10.1109/iccis.2006.252332,2006-06-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9922,0.0078
+W2097813095,Training with heterogeneous data,10.1109/ijcnn.2005.1555811,2006-01-05,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9995,0.0004999999999999
+W2104045096,A Hybrid Recognition Scheme Based on Partially Labeled SOM and MLP,10.1109/icpr.2006.85,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9971,0.0029
+W2108097912,Hopfield-multilayer-perceptron serial combination for accurate degraded printed character recognition,10.1117/1.2345056,2006-08-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9954,0.0046
+W2112220173,Type-2 Fuzzy Markov Random Fields to Handwritten Character Recognition,10.1109/icpr.2006.1139,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9928,0.0071999999999999
+W2123718506,A New Clustering Method for Improving Plasticity and Stability in Handwritten Character Recognition Systems,10.1109/icpr.2006.114,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9927,0.0072999999999999
+W2124666815,An Integrative Neural Network with Feedback Control for Classification,10.1109/ijcnn.2006.246617,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2130631851,Processing of two-dimensional data with use of two-rate Kohonen's neural networks,10.1109/ccece.2005.1557133,2006-01-05,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9926,0.0073999999999999
+W2143890423,A Variable Node-to-Node-Link Neural Network and Its Application to Hand-Written Recognition,10.1109/ijcnn.2006.246784,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9964,0.0036
+W2149421588,A New Recognition Method for the Handwritten Manchu Character Unit,10.1109/icmlc.2006.258471,2006-01-01,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9789,0.0211
+W2542154365,Handwritten Numeral Recognition Based on DCT Coefficients and Neural Network,10.1109/icnnb.2005.1614601,2006-04-28,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.988,0.012
+W4239031597,An Integrative Neural Network with Feedback Control for Classification,10.1109/ijcnn.2006.1716290,2006-10-30,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W4243410080,A Variable Node-to-Node-Link Neural Network and Its Application to Hand-Written Recognition,10.1109/ijcnn.2006.1716195,2006-10-30,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9917,0.0082999999999999
+W4243786506,Fourier fuzzy neural network for clustering of objects based on the gross shape and its application to handwritten character recognition,10.1109/ijcnn.2005.1556173,2006-01-05,2006,Tlate,2006,1988.0,2006.0,0.0,54.0,555.0,0.9898,0.0101999999999999
+W1970370506,Handwritten Character Recognition using Perceptual Fuzzy-Zoning and Class Modular Neural Networks,10.1109/iit.2007.4430497,2007-11-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9869,0.0131
+W1996709837,"Rotation, scale and translation invariant handwritten Devanagari numeral character recognition using general fuzzy neural network",10.1016/j.patcog.2006.12.018,2007-07-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9846,0.0153999999999999
+W2039924823,Hierarchical Behavior-Knowledge Space for Highly Reliable Handwritten Numeral Recognition,10.1093/ietisy/e90-d.8.1279,2007-08-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9946,0.0053999999999999
+W2047287996,Multiple Classifiers for Unconstrained Offline Handwritten Numeral Recognition,10.1109/iccima.2007.69,2007-12-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9836,0.0163999999999999
+W2059175078,Hybrid Mathematical Symbol Recognition Using Support Vector Machines,10.1109/icdar.2007.4377037,2007-09-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9907,0.0092999999999999
+W2067415752,Modified Word Recognition System--New Performance,10.1109/cisim.2007.49,2007-06-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W2093381882,A progressive learning method for symbols recognition,10.1145/1244002.1244145,2007-03-11,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9963,0.0037
+W2098944385,A Multi-layer ADaptive FUnction Neural Network (MADFUNN) for Letter Image Recognition,10.1109/ijcnn.2007.4371406,2007-08-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W2132367268,Character Recognition Based on Neural Network and Dempster-Shafer Theory,10.1109/ictai.2007.163,2007-10-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9864,0.0135999999999999
+W2141471393,An OCR System for Printed Kannada Text Using Two - Stage Multi-network Classification Approach Employing Wavelet Features,10.1109/iccima.2007.191,2007-12-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9853,0.0147
+W2172993910,A New Pattern for Handwritten Persian/Arabic Digit Recognition,10.5281/zenodo.1083765,2007-03-27,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9956,0.0043999999999999
+W4239099694,An Off Line Cursive Script Recognition System Using Fourier -Wavelet Features,10.1109/iccima.2007.287,2007-12-01,2007,Tlate,2007,1988.0,2007.0,0.0,54.0,555.0,0.9883,0.0117
+W1628915614,Recognition of Handwritten Arabic words using a neuro-fuzzy network,10.1063/1.2952988,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9966,0.0033999999999999
+W1636369640,Optimization of MLP/BP for character recognition using a modified alopex algorithm,10.3233/kes-2007-11602,2008-01-18,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9958,0.0041999999999999
+W2003474290,Type-2 Fuzzy Markov Random Fields and Their Application to Handwritten Chinese Character Recognition,10.1109/tfuzz.2007.905916,2008-06-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.995,0.005
+W2092835476,A modal learning adaptive function neural network applied to handwritten digit recognition,10.1016/j.ins.2008.05.011,2008-10-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2101554692,Incremental learning for feature extraction filter mask used in similar pattern classification,10.1109/ijcnn.2008.4633838,2008-06-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9991,0.0009
+W2105462474,New technique in the use of tangent vectors for a robust handwritten digit recognition,10.1109/aiccsa.2008.4493642,2008-03-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9964,0.0036
+W2117384681,An approach to numeral recognition based on improved LDA and Bhattacharyya distance,10.1109/isccsp.2008.4537240,2008-03-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9972,0.0028
+W2121140981,Self-Generation ART-1 Neural Network with Gradient-Descent Method Aid for Latin Alphabet Recognition,10.3844/jcssp.2008.631.637,2008-08-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W2130451799,Handwritten-Word Spotting Using Biologically Inspired Features,10.1109/tpami.2008.144,2008-11-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9941,0.0059
+W2132043281,Handwritten Character Recognition Using Gray-scale Based State-Space Parameters and Class Modular NN,10.1109/icscn.2008.4447222,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9956,0.0043999999999999
+W2139606646,Offline Jawi handwritten recognizer using hybrid artificial neural networks and dynamic programming,10.1109/itsim.2008.4631722,2008-01-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9949,0.0050999999999999
+W2152017992,Effect of Hidden Layer Neurons on the Classification of Optical Character Recognition Typed Arabic Numerals,10.3844/jcssp.2008.578.584,2008-07-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9989,0.0010999999999999
+W2160492023,Arabic Script Documents Language Identifications Using Fuzzy ART,10.1109/ams.2008.47,2008-05-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9982,0.0018
+W2161174309,A novel classifier for handwritten numeral recognition,10.1109/icassp.2008.4517861,2008-03-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9924,0.0076
+W2167213776,An improved two-layer SOM classifier for handwritten numeral recognition,10.1109/cit.2008.4594703,2008-07-01,2008,Tlate,2008,1988.0,2008.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W117460851,Behaviour-Based Clustering of Neural Networks,10.4018/978-1-59904-849-9.ch036,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9911,0.0089
+W1495318078,Writer Identification Using Super Paramagnetic Clustering and Spatio Temporal Neural Network,10.1007/978-3-642-10268-4_79,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9945,0.0054999999999999
+W1497426613,Wavelet-Based Feature Extraction for Handwritten Numerals,10.1007/978-3-642-04146-4_41,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9922,0.0078
+W1570170802,Temporal Signal Processing by Feedback SOM: An Application to On-line Character Recognition Task,10.1007/978-3-642-10684-2_97,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9997,0.0002999999999999
+W1659082185,Optimal Document Archiving and Fast Information Retrieval,10.5281/zenodo.1083121,2009-03-23,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.993,0.007
+W2025973479,VC++ Programming Implementation of Profile Processing for BMP Image File Extraction,10.5539/mas.v3n5p217,2009-04-18,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9467,0.0533
+W2080458183,Krawtchouk moment feature extraction for neural Arabic handwritten words recognition,10.1109/mmcs.2009.5256656,2009-04-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9952,0.0048
+W2097432052,Using Single-Layer neural network for recognition of isolated handwritten Persian digits,10.1109/icics.2009.5397666,2009-12-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9895,0.0104999999999999
+W2101052255,Arabic Handwriting Recognition Using Restored Stroke Chronology,10.1109/icdar.2009.262,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9858,0.0141999999999999
+W2107986351,A Character Recognition Algorithm Adapt to a Specific Kind of Water Meter,10.1109/csie.2009.883,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9958,0.0041999999999999
+W2109253036,Recognition of the numbers of numerical civilian instrumentations based on bp neural network,10.1109/icima.2009.5156571,2009-05-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9706,0.0293999999999999
+W2111885992,Feature Selection Using Recursive Feature Elimination for Handwritten Digit Recognition,10.1109/iih-msp.2009.145,2009-09-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9967,0.0032999999999999
+W2114486835,Position Invariant Optical Character Recognition through Symmetry Features,10.1109/act.2009.84,2009-12-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9849,0.0151
+W2121352436,Bangla Hand Written digit recognition using supervised locally linear embedding algorithm and Support Vector Machine,10.1109/iccit.2009.5407269,2009-12-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9981,0.0019
+W2125855899,Machine-Printed Traditional Mongolian Characters Recognition Using BP Neural Networks,10.1109/cise.2009.5364627,2009-12-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9711,0.0289
+W2130650159,Apply the combination of multiple classifiers with the SGNG algorithm for Thai printed character recognition,10.1109/snlp.2009.5340944,2009-10-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9942,0.0058
+W2144065393,Bi-lingual Handwritten Character and Numeral Recognition using Multi-Dimensional Recurrent Neural Networks (MDRNN),10.5281/zenodo.1082397,2009-04-22,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2168974398,Classification of Handwritten Characters by their Symmetry Features,10.1109/act.2009.85,2009-12-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9987,0.0012999999999999
+W2171281555,Hypergeometric Laguerre moment for handwritten digit recognition,10.1109/mmcs.2009.5256653,2009-04-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.9833,0.0167
+W2244369652,English Letters Recognition Based on Bayesian Regularization Neural Network,10.1007/978-3-642-01216-7_37,2009-01-01,2009,Tlate,2009,1988.0,2009.0,0.0,54.0,555.0,0.994,0.006
+W1508353229,Tamil Script Recognition System Using Hierarchical Multilayered Neural Network,10.2139/ssrn.2335281,2010-01-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9978,0.0021999999999999
+W2001619870,A Handwriting Numeral Character Recognition System,10.1109/icmult.2010.5631304,2010-10-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9925,0.0074999999999999
+W2012298741,The application of Local Linear Neuro Fuzzy model in recognition of online Persian isolated characters,10.1109/icacte.2010.5579433,2010-08-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9498,0.0502
+W2024716208,Research of Artificial Neural Networks Abilities in Printed Words Recognition,10.2478/v10143-010-0053-3,2010-01-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9513,0.0486999999999999
+W2038171260,Performance evaluation of MLP and RBF feed forward neural network for the recognition of off-line handwritten characters,10.1117/12.853479,2010-02-26,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9363,0.0636999999999999
+W2072926673,Noise removal from binarized text images,10.1109/iccae.2010.5451814,2010-02-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9232,0.0767999999999999
+W2102398585,A New Neural Network Structure: Node-to-Node-Link Neural Network,10.4236/jilsa.2010.21001,2010-01-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9938,0.0061999999999999
+W2128563328,Recognition of Huffman Codewords with a Genetic-Neural Hybrid System,10.1007/978-3-642-16773-7_24,2010-01-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9911,0.0089
+W2152709263,A hierarchical GMDH-based polynomial neural network for handwritten numeral recognition using topological features,10.1109/ijcnn.2010.5596758,2010-07-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.987,0.013
+W2154571969,Support Vector Machine for Handwritten Devanagari Numeral Recognition,10.5120/1293-1769,2010-10-10,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9913,0.0087
+W2159368551,Recognition of Isolated Handwritten Characters of Gurumukhi Script using Neocognitron,10.5120/1503-2021,2010-11-10,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9988,0.0011999999999999
+W2185024895,Feature Extraction (Image Compression) of Printed Gujarati and Amharic Letters Using Discrete Wavelet Transform,10.18090/samriddhi.v1i1.1572,2010-06-25,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9931,0.0069
+W2403920697,OCR Recognition System Using Feed Forward and Back Propagation Neural Network,10.2139/ssrn.2335945,2010-01-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9775,0.0224999999999999
+W2541670390,Noise removal from printed text and handwriting images using coordinate logic filters,10.1109/iccaie.2010.5735067,2010-12-01,2010,Tlate,2010,1988.0,2010.0,0.0,54.0,555.0,0.9944,0.0056
+W2084136177,Model selection for the LS-SVM. Application to handwriting recognition,10.1016/j.patcog.2008.10.023,2009-12-01,2009,TODlate,2009,1988.0,2011.0,2.0,54.0,555.0,0.9742,0.0258
+W1543638314,A Comparison Study for a Neural Network Based Embedded Appliance,10.3233/978-1-60750-692-8-152,2011-08-15,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9842,0.0158
+W1963791773,MQDF Retrained on Selected Sample Set,10.1587/transinf.e94.d.1933,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9773,0.0227
+W1991031400,Performance optimization of neural networks in handwritten digit recognition using Intelligent Fuzzy C-Means clustering,10.1109/iccke.2011.6413342,2011-10-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.997,0.003
+W1997587690,Performance evaluation of feed-forward neural network with soft computing techniques for hand written English alphabets,10.1016/j.asoc.2010.02.015,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9998,0.0001999999999999
+W2005381757,Confusion matrices for improving performance of feature pattern classifier systems,10.1145/2001858.2001959,2011-07-12,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9982,0.0018
+W2051493317,Handwritten Word Recognition by Multiple Classifiers: A Divide-and-Conquer Approach,10.5958/j.0975-8070.2.1.002,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9886,0.0113999999999999
+W2055076403,Handwritten Nepali character recognition based on wavelet packet transform and artificial immune system,10.1109/csss.2011.5972089,2011-06-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9922,0.0078
+W2063138822,Recognition of the Arabic handwritten letters by the neural networks,10.1504/ijris.2011.043546,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9285,0.0715
+W2074925883,A SVM based off-line handwritten digit recognizer,10.1109/icsmc.2011.6083734,2011-10-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9981,0.0019
+W2083464249,RBF neural networks for handwriting process modelling,10.1109/socpar.2011.6089274,2011-10-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.985,0.015
+W2085807461,On-line Malayalam handwritten character recognition using wavelet transform and SFAM,10.1109/icectech.2011.5941558,2011-04-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9918,0.0081999999999999
+W2090536092,A handwritten Bangla numeral recognition scheme based on expanded two-layer SOM,10.1504/ijista.2011.039020,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9981,0.0019
+W2105373837,Farsi Handwritten Recognition Using Combining Neural Networks Based on Stacked Generalization,10.15676/ijeei.2011.3.2.2,2011-06-30,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9882,0.0118
+W2115007686,Handwritten Digit Recognition Based on Principal Component Analysis and Support Vector Machines,10.1007/978-3-642-23321-0_93,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W2138788015,Perceptron Learning of Modified Quadratic Discriminant Function,10.1109/icdar.2011.204,2011-09-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2147265090,Radial Basis Function For Handwritten Devanagari Numeral Recognition,10.14569/ijacsa.2011.020521,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9966,0.0033999999999999
+W2163563037,Hybrid Neural Networks for Pattern Recognition,10.6109/ijice.2011.9.6.637,2011-12-31,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9242,0.0757999999999999
+W2286174529,A Hybrid Learning Algorithm for Handwriting Recognition,10.1007/978-3-642-19403-0_39,2011-01-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9992,0.0008
+W2535793010,Efficient recognition of Odiya numerals using low complexity neural classifier,10.1109/iceas.2011.6147094,2011-12-01,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9874,0.0125999999999999
+W3104707293,Neural Networks for Handwritten English Alphabet Recognition,10.5120/2449-2824,2011-04-30,2011,Tlate,2011,1988.0,2011.0,0.0,54.0,555.0,0.9906,0.0093999999999999
+W131863403,"Estimation, Learning, and Adaptation: Systems That Improve with Use",10.1007/978-3-642-34166-3_1,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9761,0.0239
+W1974699260,New hybrid Arabic handwriting recognizer,10.1109/setit.2012.6481935,2012-03-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9863,0.0137
+W1985106928,Nonlinear Normalization of Input Patterns to Handwritten Character Variability in Handwriting Recognition Neural Network,10.1109/icbeb.2012.284,2012-05-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9944,0.0056
+W1997702161,A classifier for Bangla handwritten numeral recognition,10.1016/j.eswa.2011.07.092,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9936,0.0063999999999999
+W1998039221,Application of 13-point feature of skeleton to neural networks-based character recognition,10.1109/iccisci.2012.6297287,2012-06-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9917,0.0082999999999999
+W2007841513,A Neuro-beta-Elliptic Model for Handwriting Generation Movements,10.1109/icfhr.2012.161,2012-09-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9848,0.0151999999999999
+W2028502861,Unconstrained Handwritten Malayalam Character Recognition using Wavelet Transform and Support vector Machine Classifier,10.1016/j.proeng.2012.01.904,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9893,0.0107
+W2031404122,Removal of noise patterns in handwritten images using expectation maximization and fuzzy inference systems,10.1016/j.patcog.2012.05.013,2012-12-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9956,0.0043999999999999
+W2034221229,An algorithm development for handwritten character recognition by personal handwriting identity analysis [PHIA],10.1109/kst.2012.6287732,2012-07-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9986,0.0013999999999999
+W2039149286,Artificial Neural Network Based Optical Character Recognition,10.5121/sipij.2012.3506,2012-10-31,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.983,0.017
+W2059770154,Fast Feature Selection for Handwritten Digit Recognition,10.1109/icfhr.2012.203,2012-09-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9975,0.0024999999999999
+W2069305269,Arabic handwriting recognition using Gabor wavelet transform and SVM,10.1109/icosp.2012.6492007,2012-10-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9895,0.0104999999999999
+W2079758110,Hand Written Character Recognition Using Artificial Neural Network,10.5923/j.ac.20110101.03,2012-08-31,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9977,0.0022999999999999
+W2091578431,NEURAL NETWORKS AND HAUSDORFF DISTANCE APPLIED TO NUMBER RECOGNITION IN ELECTRICAL METERS,10.1080/08839514.2012.731344,2012-11-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.997,0.003
+W2127472764,BengalI Optical Character Recognition using self organizing map,10.1109/iciev.2012.6317479,2012-05-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9928,0.0071999999999999
+W2146354059,Handwritten Character Recognition with Artificial Neural Networks,10.1007/978-3-642-28765-7_64,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9956,0.0043999999999999
+W2187974674,COMPARISON OF SVM AND FUZZY CLASSIFIER FOR AN INDIAN SCRIPT,10.21917/ijsc.2012.0041,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9898,0.0101999999999999
+W2245986514,Handwritten Character Recognition by Using Neural-Network and Euclidean Distance Metric,10.2139/ssrn.1118755,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9849,0.0151
+W2332819051,Offline Character Recognition System Using Artificial Neural Network,10.7763/ijmlc.2012.v2.165,2012-01-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9915,0.0084999999999999
+W2541289693,Handwritten digits recognition approach research based on distance &amp; Kernel PCA,10.1109/icaci.2012.6463256,2012-10-01,2012,Tlate,2012,1988.0,2012.0,0.0,54.0,555.0,0.9941,0.0059
+W183434254,Classification of Kannada Numerals Using Multi-layer Neural Network,10.1007/978-81-322-0740-5_116,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9825,0.0174999999999999
+W192373336,Integrated Segmentation-Recognition Strategy,10.1007/978-3-642-31812-2_3,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.998,0.002
+W1979880556,Hybrid evolutionary techniques in feed forward neural network with distributed error for classification of handwritten Hindi ‘SWARS’,10.1080/09540091.2013.869556,2013-12-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9939,0.0060999999999999
+W1983288716,Study on the influence of noise in the printed character recognition system,10.1109/atee.2013.6563517,2013-05-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9987,0.0012999999999999
+W1997616545,Performance evaluation of multilayer feed forward neural network for handwritten English Vowels Characters,10.1109/iciscon.2013.6524179,2013-03-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9997,0.0002999999999999
+W2000233253,Character recognition in neural networks using back propagation method,10.1109/iadcc.2013.6514294,2013-02-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9909,0.0090999999999999
+W2005694463,NGFICA Based Digitization of Historic Inscription Images,10.1155/2013/735857,2013-05-08,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9937,0.0062999999999999
+W2009727078,Persian handwritten numeral recognition using Complex Neural Network and non-linear feature extraction,10.1109/pria.2013.6528447,2013-03-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9992,0.0008
+W2022541817,Analysis on the Parameter of Back Propagation Algorithm with Three Weight Adjustment Structure for Hand Written Digit Recognition,10.1109/icsssm.2013.6602610,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9987,0.0012999999999999
+W2027852482,Design and analysis of LRTB feature based classifier applied to handwritten Devnagari characters: A neural network approach,10.1109/icacci.2013.6637153,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9775,0.0224999999999999
+W2028236303,Handwritten Character Recognition Using Histograms of Oriented Gradient Features in Deep Learning of Artificial Neural Network,10.1109/icitcs.2013.6717840,2013-12-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9909,0.0090999999999999
+W2032594441,The Application of optical character recognition for mobile device via artificial neural networks with negative correlation learning algorithm,10.1109/icecco.2013.6718268,2013-11-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9522,0.0477999999999999
+W2055861611,Dynamic learning algorithm of multi-layer perceptrons for letter recognition,10.1109/ijcnn.2013.6706896,2013-08-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9991,0.0009
+W2064324603,Use an efficient neural network to improve the Arabic handwriting recognition,10.1109/icsipa.2013.6708016,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9969,0.0030999999999999
+W2070012274,An ICA Based Approach for Complex Color Scene Text Binarization,10.1109/acpr.2013.16,2013-11-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9886,0.0113999999999999
+W2087080227,Tuning Recurrent Neural Networks for Recognizing Handwritten Arabic Words,10.4236/jsea.2013.610064,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9983,0.0017
+W2136435181,Improved Neural Based Writer Adaptation for On-Line Recognition Systems,10.1109/smc.2013.204,2013-10-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9983,0.0017
+W2143043760,Enhancement of inscription images,10.1109/ncc.2013.6488017,2013-02-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9948,0.0051999999999999
+W2167650557,Printed Gujarati Script OCR using Hopfield Neural Network,10.5120/11905-7982,2013-05-17,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9972,0.0028
+W2326819820,Recognition of Numerals Using Neural Network,10.9790/2834-0646267,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,555.0,555.0,0.9744,0.0255999999999999
+W103815317,Performance Comparison of Single-Layer Perceptron and FLANN-Based Structure for Isolated Digit Recognition,10.1007/978-81-322-2012-1_25,2014-08-26,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9988,0.0011999999999999
+W154233870,An Axiomatic Fuzzy Set Theory Based Feature Selection Methodology for Handwritten Numeral Recognition,10.1007/978-3-319-03107-1_16,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9743,0.0256999999999999
+W1798001947,Reconocimiento óptico de números escritos a mano usando funciones de base radial y sistema memético diferencial,10.14483/2322939x.8016,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.989,0.011
+W1978165928,Image vector classification algorithm for hand-writing verification,10.1109/icacci.2014.6968564,2014-09-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.989,0.011
+W1997084290,Handwritten character recognition using generalized radial basis function Extreme Learning Machine with centers selection,10.1109/apsipa.2014.7041773,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9668,0.0332
+W2004192742,CSM neural network for degraded printed character optical recognition,10.1016/j.jvcir.2014.04.002,2014-07-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9903,0.0097
+W2004696829,A New Dataset Size Reduction Approach for PCA-Based Classification in OCR Application,10.1155/2014/537428,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9823,0.0177
+W2032791460,Handwritten objects recognition using Regularized Logistic Regression and feedforward Neural Networks,10.1109/gscit.2014.6970115,2014-06-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.998,0.002
+W2043530422,Comparison the training methods of neural network for English and Thai character recognition,10.1109/apsipa.2014.7041795,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9903,0.0097
+W2056801178,ATM - Awesome Translation Machine,10.1109/icdh.2014.50,2014-11-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9951,0.0049
+W2082288216,Khmer character recognition using artificial neural network,10.1109/apsipa.2014.7041824,2014-12-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.987,0.013
+W2088542152,Gujrati Character Recognition Using Adaptive Neuro Fuzzy Classifier,10.1109/icesc.2014.79,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9979,0.0020999999999999
+W2094141137,A Comparison of Neural Classifiers for Graffiti Recognition,10.4236/jilsa.2014.62008,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9982,0.0018
+W2100192104,A parsimonious oscillatory model of handwriting,10.1007/s00422-014-0600-z,2014-04-10,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9739,0.0261
+W2143836833,A Comparative Study between the K-Nearest Neighbors and the Multi-Layer Perceptron for Cursive Handwritten Arabic Numerals Recognition,10.5120/19140-0117,2014-12-18,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9932,0.0068
+W2239093571,Arabic Text Recognition Based on Neuro-Genetic Feature Selection Approach,10.1007/978-3-319-13461-1_1,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9927,0.0072999999999999
+W2286287042,A Serial Combination of Neural Network for Arabic OCR,10.1007/978-3-319-07998-1_34,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9956,0.0043999999999999
+W2572503528,HANDWRITING IDENTIFICATION USING ANFIS,10.24297/jssr.v3i2.3234,2014-03-28,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9041,0.0958999999999999
+W2735719422,HANDWRITTEN SCRIPT AND WORD RECOGNITION – A VIEW-BASED APPROACH,10.47839/ijc.5.3.413,2014-08-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9613,0.0386999999999999
+W3133545820,A NEW HYBRID SYSTEM FOR RECOGNITION OF HANDWRITTEN-SCRIPT,10.47839/ijc.3.1.253,2014-08-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9786,0.0213999999999999
+W599962843,Application of Multidimensional Data Visualization in Creation of Pattern Recognition Systems,10.1007/978-3-319-02309-0_48,2014-01-01,2014,Tlate,2014,2003.0,2014.0,0.0,555.0,555.0,0.9611,0.0389
+W1487428565,New local adaptive thresholding and dynamic self-organizing feature map techniques for handwritten character recognizer,10.1109/iccpct.2015.7159293,2015-03-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9972,0.0028
+W1752391184,Rule-Base Parameter Optimization for a Multi-Stroke Fuzzy-Based Character Recognizer,10.2991/ifsa-eusflat-15.2015.188,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9912,0.0088
+W1994725194,Hindi character recognition using RBF neural network and directional group feature extraction technique,10.1109/ccip.2015.7100726,2015-03-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.993,0.007
+W2043661642,Recognition of damaged letters based on mathematical fuzzy logic analysis,10.1016/j.jal.2014.11.003,2015-06-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9796,0.0203999999999999
+W2076311399,Writing in the Air Using Kinect and Growing Neural Gas Network,10.11113/jt.v72.3949,2015-01-11,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9877,0.0122999999999999
+W2139881793,Recognition confidence analysis of handwritten Chinese character with CNN,10.1109/icdar.2015.7333726,2015-08-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9747,0.0252999999999999
+W2183425201,High Accuracy Arabic Handwritten Characters Recognition Using Error Back Propagation Artificial Neural Networks,10.14569/ijacsa.2015.060221,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9871,0.0129
+W2189869436,Automatic Pattern Recognition with Wavelet Neural Network,10.1145/2832987.2833011,2015-09-24,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9988,0.0011999999999999
+W2241834791,Text recognition from image using artificial neural network and genetic algorithm,10.1109/icgciot.2015.7380725,2015-10-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9843,0.0157
+W2323784537,Hand-written Numeral Recognition Based on Probabilistic Neural Network,10.2991/iccmcee-15.2015.121,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.9961,0.0039
+W386620838,Input Transformation and Output Combination for Improved Handwritten Digit Recognition,10.1007/978-3-319-09903-3_21,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,1119.0,555.0,0.996,0.004
+W2256593565,Ensemble Neural Network in Classifying Handwritten Arabic Numerals,10.4236/jilsa.2016.81001,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.99,0.01
+W2283860743,New Approach of Features Extraction for Numeral Recognition,10.1142/s0218001416500142,2016-05-09,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9819,0.0181
+W2469760150,Artificial Neural Networks and Fuzzy Logic for Recognizing Alphabet Characters and Mathematical Symbols,10.1007/978-3-319-41264-1_1,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9866,0.0133999999999999
+W2474199164,Deep Convolutional Neural Network Classifier for Handwritten Devanagari Character Recognition,10.1007/978-81-322-2752-6_54,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9949,0.0050999999999999
+W2487856599,Printed Hindi Characters Recognition Using Neural Network,10.1007/978-981-10-0448-3_55,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9932,0.0068
+W2490103025,An efficient local receptive field feature extractor for handwriting recognition,10.1109/iccomm.2016.7528274,2016-06-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9984,0.0016
+W2556430174,Deep Random Vector Functional Link Network for handwritten character recognition,10.1109/ijcnn.2016.7727666,2016-07-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9928,0.0071999999999999
+W2562602185,Classification of Numbers Using Neural Networks,10.1007/978-1-4842-2250-8_9,2016-12-29,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9925,0.0074999999999999
+W2564919583,Clustered class-dependant training method for digit recognition classifiers,10.1109/indel.2016.7797785,2016-11-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9985,0.0014999999999999
+W2567206946,Design and implementation of a robust system for recognizing alphabets using artifical neural network,10.1109/icrito.2016.7785026,2016-09-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9827,0.0172999999999999
+W2578820368,A Spiking Motor-Model for Online Handwriting Movements Generation,10.1109/icfhr.2016.0094,2016-10-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9968,0.0031999999999999
+W2588003806,Vectorized code implementation of Logistic Regression and Artificial Neural Networks to recognize handwritten digit,10.1109/icpeices.2016.7853346,2016-07-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9933,0.0067
+W2594976553,Classification of noisy English alphabets using neural network,10.1109/ngct.2016.7877502,2016-10-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9871,0.0129
+W2599067965,An efficient morlet function based adaptive method for faster backpropagation for handwritten character recognition,10.1109/icaca.2016.7887938,2016-10-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9986,0.0013999999999999
+W2728450881,A Modified Back Propagation Algorithm for Assyrian Optical Character Recognition Based on Moments,10.30684/etj.34.2b.8,2016-02-01,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9051,0.0948999999999999
+W4237228613,Introduction,10.1007/978-3-319-50252-6_1,2016-12-24,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9429,0.0571
+W4252149481,Summary and Future Research,10.1007/978-3-319-50252-6_10,2016-12-24,2016,Tlate,2016,2014.0,2016.0,0.0,1119.0,555.0,0.9486,0.0514
+W2594456843,Analysis of Multiple Hidden Layer vs. Accuracy in Performance using Back Propagation Neural Network,10.17485/ijst/2017/v10i4/110899,2017-01-24,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9955,0.0044999999999999
+W2604539232,New Mechanisms to Enhance the Performances of Arabic Text Recognition System,10.4018/978-1-5225-2229-4.ch038,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.996,0.004
+W2614728593,SVM Kernel Configuration and Optimization for the Handwritten Digit Recognition,10.1007/978-3-319-59105-6_8,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9742,0.0258
+W2619035554,Five-Layered Neural Fuzzy Closed-Loop Hybrid Control System with Compound Bayesian Decision-Making Process for Classification Cum Identification of Mixed Connective Conjunct Consonants and Numerals,10.1007/978-981-10-3770-2_58,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.963,0.037
+W2735423195,OCR-Mirror Image Reflection Approach: Document Back Side Character Recognition by Using Neural Fuzzy Hybrid System,10.1109/iacc.2017.0153,2017-01-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9573,0.0426999999999999
+W2744373723,Comparison of autoencoder and Principal Component Analysis followed by neural network for e-learning using handwritten recognition,10.1109/lisat.2017.8001963,2017-05-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9975,0.0024999999999999
+W2753175900,PERFORMANCE EVALUATION OF MLP AND RBF CLASSIFIERS FOR HANDWRITTEN CHARACTER RECOGNITION USING HYBRID FEATURES,10.26483/ijarcs.v8i7.4539,2017-08-20,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9458,0.0542
+W2755067181,On-Line Arabic Characters Recognition Using Enhanced Time Delay Neural Networks,10.15866/irecap.v7i4.13204,2017-08-31,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9884,0.0116
+W2770746559,Recognition of Noisy Numbers Using Neural Network,10.1007/978-981-10-5699-4_13,2017-11-25,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9798,0.0201999999999999
+W2771340606,Contractive autoencoder and SVM for recognition of handwritten Devanagari numerals,10.1109/icisim.2017.8122142,2017-10-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9923,0.0077
+W2771675948,Regularization and its effects on generalization for character recognition,10.1109/iceice.2017.8191849,2017-04-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9362,0.0637999999999999
+W2774265877,An improved algorithm for recognizing mathematical equations by using machine learning approach and hybrid feature extraction technique,10.1109/iceice.2017.8191926,2017-04-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9816,0.0183999999999999
+W2775543769,Handwritten digits recognition using PCA of histogram of oriented gradient,10.1109/pacrim.2017.8121906,2017-08-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9971,0.0029
+W2785706953,Bangla handwritten digit classification and recognition using SVM algorithm with HOG features,10.1109/eict.2017.8275203,2017-12-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9946,0.0053999999999999
+W2787646528,GMU: A Novel RNN Neuron and Its Application to Handwriting Recognition,10.1109/icdar.2017.176,2017-11-01,2017,Tlate,2017,2003.0,2017.0,0.0,555.0,555.0,0.9925,0.0074999999999999
+W2122342900,Image Segmentation and Recognition,10.1201/9780429492525-15,2018-10-14,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9941,0.0059
+W2795430527,Extreme learning machine for handwritten Indic script identification in multiscript documents,10.1117/1.jei.27.5.051214,2018-04-02,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9416,0.0584
+W2797335770,Feature Selection Using Histogram-Based Multi-objective GA for Handwritten Devanagari Numeral Recognition,10.1007/978-981-10-7566-7_46,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9735,0.0264999999999999
+W2804204933,Histogram of Oriented Gradients-Based Digit Classification Using Naive Bayesian Classifier,10.1007/978-981-10-7871-2_28,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9934,0.0066
+W2822751712,An Optimization of Neural Network Hyper-Parameter to Increase Its Performance,10.4236/iim.2018.104008,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9834,0.0165999999999999
+W2889933176,New Segmentation Method for Analytical Recognition of Arabic Handwriting Using a Neural-Markovian Method,10.18052/www.scipress.com/ijet.14.14,2018-09-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9914,0.0086
+W2903126221,Handwritten Digits Classification with Generalized Classifier Neural Network,10.1109/asyu.2018.8553999,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9957,0.0042999999999999
+W2903434478,A Deep CNN Model for Student Learning Pedagogy Detection Data Collection Using OCR,10.1109/icbslp.2018.8554701,2018-09-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9778,0.0221999999999999
+W2920744711,Comparison of Machine Learning Algorithms for Raw Handwritten Digits Recognition,10.1109/acssc.2018.8645138,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9962,0.0038
+W2927036534,Handwritten Digit Recognition using Adaptive Neuro-Fuzzy System and Ranked Features,10.1109/gucon.2018.8675013,2018-09-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9981,0.0019
+W2951007121,Application of Natured-Inspired Technique to Odia Handwritten Numeral Recognition,10.4018/978-1-5225-2857-9.ch019,2018-01-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9936,0.0063999999999999
+W2953925849,Real-Time Multi Oriented Ancient Script Recognition using Single Layer Hierarchical Graph Neuron (SLHGN),10.1109/icast1.2018.8751604,2018-10-01,2018,Tlate,2018,2003.0,2018.0,0.0,555.0,555.0,0.9987,0.0012999999999999
+W2942320478,OCR System for Automating Answer Script Marks using Auto Resonance Network,10.1109/iccsp.2019.8698095,2019-04-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9918,0.0081999999999999
+W2946042489,Selection Issues of Kernel Function and Its Parameters of Hard Margin Support Vector Machine in a Real-World Handwriting Device,10.1007/978-981-13-3648-5_12,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9814,0.0185999999999999
+W2951809052,Fuzzy Classifier with Convolution for Classification of Handwritten Digits,10.1007/978-3-030-21920-8_65,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9924,0.0076
+W2961695582,A Simple Conceptor Model for Hand-written-digit Recognition,10.1109/isass.2019.8757783,2019-05-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9994,0.0006
+W3011074142,A novel fuzzy convolutional neural network for recognition of handwritten Marathi numerals,10.1504/ijhpcn.2019.10027712,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9332,0.0667999999999999
+W3017043834,Kannada-Mnist Classification Using Skip CNN,10.1109/iccwamtip47768.2019.9067521,2019-12-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9946,0.0053999999999999
+W3033144651,Ford Improved Shorthand Alphabet Recognition Based on Multi-Layer Perceptron in Neural Networks Using Java,10.1109/icd47981.2019.9105724,2019-11-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9889,0.0110999999999999
+W4235375794,A novel fuzzy convolutional neural network for recognition of handwritten Marathi numerals,10.1504/ijhpcn.2019.106094,2019-01-01,2019,Tlate,2019,2003.0,2019.0,0.0,555.0,555.0,0.9332,0.0667999999999999
+W1502374828,KNOWLEDGE-BASED INTELLIGENT TECHNIQUES in CHARACTER RECOGNITION,10.1201/9781003069379,2020-12-17,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9637,0.0363
+W3021097069,Learning Interpretable Hidden State Structures for Handwritten Numeral Recognition,10.1109/cine48825.2020.234394,2020-02-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9991,0.0009
+W3023527758,An Improved AdaBoost Algorithm for Handwriting Digits Recognition,10.1007/978-981-15-3863-6_25,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9986,0.0013999999999999
+W3033114542,Handwritten Tibetan Character recognition based on ELM using modified HOG features,10.1109/calcon49167.2020.9106541,2020-02-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9959,0.0040999999999999
+W3039112632,Recognition of Printed Odia Characters and Digits using Optimized Self-Organizing Map Network,10.1109/iccsea49143.2020.9132915,2020-03-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9781,0.0219
+W3044915980,Feedforward Back Propagation Neural Network (FFBPNN) Based Approach for the Identification of Handwritten Math Equations,10.1007/978-3-030-51859-2_69,2020-07-24,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.982,0.018
+W3082524298,Handwritten Digit Recognition: Hyperparameters-Based Analysis,10.3390/app10175988,2020-08-29,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9988,0.0011999999999999
+W3091071747,Multi-threaded Multilayer Neural Network for Character Recognition,10.1007/978-981-15-5859-7_56,2020-10-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9936,0.0063999999999999
+W3091975894,Arabic Offline Character Recognition Model Using Non-dominated Rank Sorting Genetic Algorithm,10.1007/978-3-030-58669-0_20,2020-09-20,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9745,0.0254999999999999
+W3092171196,Combined Convolutional and Perceptron Neural Networks for Handwritten Digits Recognition,10.1109/dspa48919.2020.9213301,2020-03-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9961,0.0039
+W3108339833,Pattern Separation Network Based on the Hippocampus Activity for Handwritten Recognition,10.1109/access.2020.3040298,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9922,0.0078
+W3109513203,Handwriting Prediction Considering Inter-Class Bifurcation Structures,10.1109/icfhr2020.2020.00029,2020-09-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9902,0.0098
+W3119891751,Text-Based Handwritten Recognition Through an Image Using Recurrent Neural Network,10.1007/978-981-15-8354-4_47,2020-12-16,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9971,0.0029
+W3120913757,Improvement of the performance of optical handwritten digit recognition by incorporating cross-domain autoencoder-based image to image translation technique,10.1504/ijkesdp.2020.10034783,2020-01-01,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9404,0.0595999999999999
+W3124397191,Implementing RNN with Non-Randomized GA for the Storage of Static Image Patterns,10.15676/ijeei.2020.12.4.16,2020-12-31,2020,Tlate,2020,2003.0,2020.0,0.0,555.0,555.0,0.9946,0.0053999999999999
+W3162523285,Phone numbers classificationwith feed-forward neural networks,10.33897/fujeas.v1i2.340,2021-03-22,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9636,0.0363999999999999
+W3190086306,Increasing Accuracy and Interpretability of High-Dimensional Rules for Learning Classifier System,10.1109/cec45853.2021.9504733,2021-06-28,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9508,0.0492
+W3191715978,Genetic Dropout: An Application to Handwritten Indic Script Classification,10.1007/978-981-16-4435-1_1,2021-08-03,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9971,0.0029
+W3200204317,Optical Character Recognition using Backpropagation Neural Network for Handwritten Digit Characters,10.1109/icsecs52883.2021.00037,2021-08-01,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9935,0.0064999999999999
+W3211642178,Use an Efficient Neural Network to Improve the Arabic Handwriting Recognition,10.46300/91016.2021.8.5,2021-11-13,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9976,0.0023999999999999
+W3214926248,Digit recognition using decimal coding and artificial neural network,10.48129/kjs.v49i1.9556,2021-12-02,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9757,0.0242999999999999
+W4200212814,Feed-Forward Neural Network for Graphical Symbol Recognition in Additive Noise Environment,10.1109/bdkcse53180.2021.9627289,2021-10-28,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9983,0.0017
+W4206060796,A New Structure Of Handwritten Number Recognition : ––Based on MNIST,10.1109/ispds54097.2021.00025,2021-08-01,2021,Tlate,2021,2003.0,2021.0,0.0,555.0,555.0,0.9857,0.0142999999999999
+W4206198664,Top interpretable neural network for handwriting identification,10.1111/1556-4029.14978,2022-01-10,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9733,0.0266999999999999
+W4214555049,Recognition of Alphanumeric Patterns Using Backpropagation Algorithm for Design and Implementation With ANN,10.4018/ijsppc.295086,2022-02-25,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9951,0.0049
+W4226250891,Optimization of Deep Learning Neural Network by Analysis of Cross-Validated Metrics with and Without Data Augmentation,10.1007/978-3-031-03877-8_22,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9975,0.0024999999999999
+W4226492475,The Dual-Fuzzy Convolutional Neural Network to Deal With Handwritten Image Recognition,10.1109/tfuzz.2022.3170657,2022-12-01,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9772,0.0228
+W4285170892,Vector Learning: Digit Recognition by Learning the Abstract Idea of Curves,10.1007/978-3-031-07012-9_2,2022-01-01,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9928,0.0071999999999999
+W4294732829,A neural network with competitive layers for character recognition,10.5565/rev/elcvia.1392,2022-06-28,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9961,0.0039
+W4296474191,Modified Support Vector Machine using Giza Pyramids Construction Algorithm,10.1145/3543712.3543741,2022-05-12,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9854,0.0145999999999999
+W4297121251,Study on the OCR of the Devanagari script using CNN,10.22214/ijraset.2022.46874,2022-09-30,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9334,0.0665999999999999
+W4318603295,Feature reduction for simplified handwritten digit classification model,10.1109/ssci51031.2022.10022258,2022-12-04,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9955,0.0044999999999999
+W4321510767,Arabic handwritten digit classification without gradients: Pseudoinverse Learners,10.1109/jac-ecc56395.2022.10043938,2022-12-19,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9804,0.0195999999999999
+W4375833255,HANDWRITTEN DIGITS CLASSIFICATION BASED ON DISCRETE WAVELET TRANSFORM AND SPIKE NEURAL NETWORK,10.47832/minarcongress6-48,2022-10-25,2022,Tlate,2022,2003.0,2022.0,0.0,555.0,555.0,0.9871,0.0129
+W4385991984,Shared-Operation Hypercomplex Networks for Handwritten Text Recognition,10.1007/978-3-031-41685-9_13,2023-01-01,2023,Tlate,2023,2003.0,2023.0,0.0,555.0,555.0,0.9935,0.0064999999999999
+W4389575546,COMPARATIVE PERFORMANCE ANALYSIS BETWEEN K-NEAREST NEIGHBORS AND FEED-FORWARD NEURAL NETWORKS IN CLASSIFYING DIMENSIONALITYREDUCED IMAGE DATA OF HAND-WRITTEN DIGITS.,10.36106/ijsr/9722495,2023-11-01,2023,Tlate,2023,2003.0,2023.0,0.0,555.0,555.0,0.9588,0.0412
+W4390781327,Comparison of kNN Classifier and Simple Neural Network in Handwritten Digit Recognition Using MNIST Database,10.1007/978-3-031-48981-5_21,2024-01-01,2024,Tlate,2024,2003.0,2024.0,0.0,555.0,555.0,0.9917,0.0082999999999999
+W4398149793,GLOBAL THRESHOLDING IMPLEMENTATION FOR NOISE HANDLING IN DIGITAL IMAGE RECOGNITION,10.26623/transformatika.v21i2.8713,2024-01-30,2024,Tlate,2024,2003.0,2024.0,0.0,555.0,555.0,0.9463,0.0536999999999999
+W4399054725,Revolutionizing Automated Cheque Processing: How Advanced Machine Learning Surpasses Traditional Methods,10.17148/ijarcce.2024.13570,2024-05-20,2024,Tlate,2024,2003.0,2024.0,0.0,555.0,555.0,0.997,0.003

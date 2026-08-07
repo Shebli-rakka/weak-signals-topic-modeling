@@ -1,9 +1,20 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2146456494,Temporal recommendation on graphs via long- and short-term preference fusion,10.1145/1835804.1835896,2010-07-25,2010,TOAfirst,2010,2016.0,2016.0,6.0,156.0,
-W1526625166,Collaborative Filtering by Analyzing Dynamic User Interests Modeled by Taxonomy,10.1007/978-3-642-35176-1_23,2012-01-01,2012,TOAfirst,2012,2016.0,2016.0,4.0,156.0,
-W2316918570,Collaborative Filtering by Analyzing Dynamic User Interests Modeled by Taxonomy,10.1527/tjsai.28.457,2013-01-01,2013,TOAfirst,2013,2016.0,2016.0,3.0,156.0,
-W97768967,Multilevel Preconditioners for Temporal-Difference Learning Methods Related to Recommendation Engines,10.1007/978-3-642-30316-6_8,2013-01-01,2013,TOAfirst,2013,2016.0,2016.0,3.0,156.0,
-W2186948502,Modelling item sequences by overlapped Markov embeddings,10.1109/wocc.2015.7346196,2015-10-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,156.0,290.0
-W2209694002,Task-based recommendation on a web-scale,10.1109/bigdata.2015.7363829,2015-10-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,156.0,
-W2470553320,Recurrent neural network based recommendation for time heterogeneous feedback,10.1016/j.knosys.2016.06.028,2016-10-01,2016,Tfirst,2016,2016.0,2016.0,0.0,156.0,
-W2964296635,Fusing Similarity Models with Markov Chains for Sparse Sequential Recommendation,10.1109/icdm.2016.0030,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,156.0,290.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2146456494,Temporal recommendation on graphs via long- and short-term preference fusion,10.1145/1835804.1835896,2010-07-25,2010,TOAfirst,2010,2017.0,2017.0,7.0,92.0,236.0,0.9887,0.0112999999999999
+W1526625166,Collaborative Filtering by Analyzing Dynamic User Interests Modeled by Taxonomy,10.1007/978-3-642-35176-1_23,2012-01-01,2012,TOAfirst,2012,2017.0,2017.0,5.0,92.0,,0.9946,0.0053999999999999
+W1976681019,Information graph model and application to online advertising,10.1145/2512875.2512878,2013-11-01,2013,TOAfirst,2013,2017.0,2017.0,4.0,92.0,141.0,0.9934,0.0066
+W2316918570,Collaborative Filtering by Analyzing Dynamic User Interests Modeled by Taxonomy,10.1527/tjsai.28.457,2013-01-01,2013,TOAfirst,2013,2017.0,2017.0,4.0,92.0,,0.9705,0.0294999999999999
+W2023986041,Browser-oriented universal cross-site recommendation and explanation based on user browsing logs,10.1145/2645710.2653367,2014-10-06,2014,TOAfirst,2014,2017.0,2017.0,3.0,92.0,,0.9939,0.0060999999999999
+W2186948502,Modelling item sequences by overlapped Markov embeddings,10.1109/wocc.2015.7346196,2015-10-01,2015,TOAfirst,2015,2017.0,2017.0,2.0,92.0,92.0,0.9852,0.0148
+W2209694002,Task-based recommendation on a web-scale,10.1109/bigdata.2015.7363829,2015-10-01,2015,TOAfirst,2015,2017.0,2017.0,2.0,92.0,,0.987,0.013
+W2470553320,Recurrent neural network based recommendation for time heterogeneous feedback,10.1016/j.knosys.2016.06.028,2016-10-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,92.0,,0.9809,0.0191
+W2524673005,Ad Recommendation for Sponsored Search Engine via Composite Long-Short Term Memory,10.1145/2964284.2967254,2016-10-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,92.0,141.0,0.9954,0.0046
+W2964296635,Fusing Similarity Models with Markov Chains for Sparse Sequential Recommendation,10.1109/icdm.2016.0030,2016-12-01,2016,TOAfirst,2016,2017.0,2017.0,1.0,92.0,92.0,0.9715,0.0284999999999999
+W2591776232,Session-Based Recommendations Using Item Embedding,10.1145/3025171.3025197,2017-03-07,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,141.0,0.9875,0.0124999999999999
+W2739805805,What to Do Next: Modeling User Behaviors by Time-LSTM,10.24963/ijcai.2017/504,2017-08-01,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,92.0,0.9961,0.0039
+W2742322672,Local Algorithm for User Action Prediction Towards Display Ads,10.1145/3097983.3098089,2017-08-13,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,141.0,0.967,0.033
+W2766988981,A Unified Personalized Video Recommendation via Dynamic Recurrent Neural Networks,10.1145/3123266.3123433,2017-10-19,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,394.0,0.9826,0.0173999999999999
+W2767308222,A Recommendation Approach Based on Latent Factors Prediction of Recurrent Neural Network,10.1007/978-981-10-7179-9_34,2017-01-01,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,,0.9604,0.0395999999999999
+W2767818391,Collaborative Sequence Prediction for Sequential Recommender,10.1145/3132847.3133079,2017-11-06,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,,0.9705,0.0294999999999999
+W2771259226,Sequential Heterogeneous Attribute Embedding for Item Recommendation,10.1109/icdmw.2017.107,2017-11-01,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,92.0,0.9904,0.0096
+W2773560000,BiCycle: Item Recommendation with Life Cycles,10.1109/icdm.2017.39,2017-11-01,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,,0.9772,0.0228
+W2963895127,Interacting Attention-gated Recurrent Networks for Recommendation,10.1145/3132847.3133005,2017-11-06,2017,Tfirst,2017,2017.0,2017.0,0.0,92.0,92.0,0.9934,0.0066

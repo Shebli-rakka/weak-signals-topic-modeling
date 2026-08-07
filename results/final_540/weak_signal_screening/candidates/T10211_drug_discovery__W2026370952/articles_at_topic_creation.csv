@@ -1,6 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2026370952,Unraveling hot spots in binding interfaces: progress and challenges,10.1016/s0959-440x(02)00283-x,2002-02-01,2002,TOAfirst,2002,2006.0,2006.0,4.0,869.0,
-W1999390565,Computational Alanine Scanning of Protein-Protein Interfaces,10.1126/stke.2192004pl2,2004-02-10,2004,TOAfirst,2004,2006.0,2006.0,2.0,869.0,
-W2159291387,Small‐world network approach to identify key residues in protein–protein interaction,10.1002/prot.20348,2004-12-22,2004,TOAfirst,2004,2006.0,2006.0,2.0,869.0,
-W2043538886,Identification of hot spot residues at protein-protein interface,10.6026/97320630001121,2006-03-24,2006,Tfirst,2006,2006.0,2006.0,0.0,869.0,3332.0
-W2157892451,Predicting protein interaction sites: binding hot-spots in protein–protein and protein–ligand interfaces,10.1093/bioinformatics/btl079,2006-03-07,2006,Tfirst,2006,2006.0,2006.0,0.0,869.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2048902851,The resonant recognition model (RRM) predicts amino acid residues in highly conserved regions of the hormone prolactin (PRL),10.1016/s0301-4622(00)00109-5,2000-04-01,2000,TOAfirst,2000,2009.0,2009.0,9.0,415.0,415.0,0.9841,0.0159
+W2026370952,Unraveling hot spots in binding interfaces: progress and challenges,10.1016/s0959-440x(02)00283-x,2002-02-01,2002,TOAfirst,2002,2009.0,2009.0,7.0,415.0,415.0,0.9991,0.0009
+W1999390565,Computational Alanine Scanning of Protein-Protein Interfaces,10.1126/stke.2192004pl2,2004-02-10,2004,TOAfirst,2004,2009.0,2009.0,5.0,415.0,415.0,0.9985,0.0014999999999999
+W2159291387,Small‐world network approach to identify key residues in protein–protein interaction,10.1002/prot.20348,2004-12-22,2004,TOAfirst,2004,2009.0,2009.0,5.0,415.0,415.0,0.9971,0.0029
+W2043538886,Identification of hot spot residues at protein-protein interface,10.6026/97320630001121,2006-03-24,2006,TOAfirst,2006,2009.0,2009.0,3.0,415.0,415.0,0.9972,0.0028
+W2157649293,A novel approach to detect hot-spots in large-scale multivariate data,10.1186/1471-2105-8-331,2007-09-11,2007,TOAfirst,2007,2009.0,2009.0,2.0,415.0,415.0,0.9535,0.0464999999999999
+W2127495252,KFC Server: interactive forecasting of protein interaction hot spots,10.1093/nar/gkn346,2008-05-19,2008,TOAfirst,2008,2009.0,2009.0,1.0,415.0,415.0,0.997,0.003
+W2033893117,A feature-based approach to modeling protein–protein interaction hot spots,10.1093/nar/gkp132,2009-03-09,2009,Tfirst,2009,2009.0,2009.0,0.0,415.0,415.0,0.9979,0.0020999999999999
+W2118187294,Prediction of binding hot spot residues by using structural and evolutionary parameters,10.1590/s1415-47572009000300029,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,415.0,415.0,0.9959,0.0040999999999999
+W2131816626,Propensity vectors of low‐ASA residue pairs in the distinction of protein interactions,10.1002/prot.22583,2009-09-18,2009,Tfirst,2009,2009.0,2009.0,0.0,415.0,415.0,0.9995,0.0004999999999999
+W2141624700,Identification of computational hot spots in protein interfaces: combining solvent accessibility and inter-residue potentials improves the accuracy,10.1093/bioinformatics/btp240,2009-04-08,2009,Tfirst,2009,2009.0,2009.0,0.0,415.0,415.0,0.9998,0.0001999999999999
+W2162402626,Prediction of hot spot residues at protein-protein interfaces by combining machine learning and energy-based methods,10.1186/1471-2105-10-365,2009-10-30,2009,Tfirst,2009,2009.0,2009.0,0.0,415.0,415.0,0.9994,0.0006

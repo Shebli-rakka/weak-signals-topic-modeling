@@ -1,340 +1,307 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2697547754,Updating of Daily Load Prediction in Power Systems Using AR-Models,10.1016/s1474-6670(17)59802-x,1986-05-01,1986,Tlate,1986,1983.0,1986.0,0.0,28.0,1307.0
-W2121844625,The Time Series Approach to Short Term Load Forecasting,10.1109/tpwrs.1987.4335210,1987-01-01,1987,Tlate,1987,1983.0,1987.0,0.0,28.0,1307.0
-W2169548144,Analysis and evaluation of five short-term load forecasting techniques,10.1109/59.41700,1989-01-01,1989,Tlate,1989,1983.0,1989.0,0.0,28.0,1307.0
-W2037121449,Formulation and analysis of a rule-based short-term load forecasting algorithm,10.1109/5.53400,1990-05-01,1990,Tfirst,1990,1990.0,1990.0,0.0,97.0,1307.0
-W2507602853,One-day-ahead Load Forecasting via Self-organization of Model,10.1541/ieejeiss1987.110.5_349,1990-01-01,1990,Tfirst,1990,1990.0,1990.0,0.0,97.0,1307.0
-W2035622873,Short term load forecasting using an adaptive neural network,10.1016/0142-0615(91)90021-m,1991-08-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2048661279,Design of artificial neural networks for short-term load forecasting. Part 2: Multilayer feedforward networks for peak load and valley load forecasting,10.1049/ip-c.1991.0052,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2126152171,Design of artificial neural networks for short-term load forecasting. Part 1: Self-organising feature maps for day type identification,10.1049/ip-c.1991.0051,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2138077706,An adaptive training algorithm for layered perceptron type neural networks,10.1109/ijcnn.1991.155557,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2150789422,An adaptively trained neural network,10.1109/72.97910,1991-05-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2151157509,Adaptively trained neural networks and their application to electric load forecasting,10.1109/iscas.1991.176564,1991-01-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2158442843,Electric load forecasting using an artificial neural network,10.1109/59.76685,1991-05-01,1991,Tlate,1991,1990.0,1991.0,0.0,97.0,1307.0
-W2008404566,Advancement in the application of neural networks for short-term load forecasting,10.1109/59.141711,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,97.0,1307.0
-W2116048577,Short-term load forecasting using an artificial neural network,10.1109/59.141695,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,97.0,1307.0
-W2146507030,Short term load forecasting using a multilayer neural network with an adaptive learning algorithm,10.1109/59.141697,1992-01-01,1992,Tlate,1992,1990.0,1992.0,0.0,97.0,1307.0
-W2007990100,Load forecasting by ANN,10.1109/67.222735,1993-07-01,1993,Tlate,1993,1990.0,1993.0,0.0,97.0,1307.0
-W1532828117,Next day peak load forecasting using an artificial neural network with modified backpropagation learning algorithm,10.1109/icnn.1994.374809,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,97.0,1307.0
-W1543020291,Implementation of an adaptive neural network short-term electric load forecasting system in the energy control center,10.1109/icnn.1994.374803,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,97.0,1307.0
-W1967301099,A neural network short-term load forecaster,10.1016/0378-7796(94)90037-x,1994-01-01,1994,Tlate,1994,1990.0,1994.0,0.0,97.0,1307.0
-W2076818488,Short-term load forecasting by a neural network and a refined genetic algorithm,10.1016/0378-7796(94)90074-4,1994-12-01,1994,Tlate,1994,1990.0,1994.0,0.0,97.0,1307.0
-W2086610038,&lt;title&gt;Neural network learning algorithms for electric load forecasting&lt;/title&gt;,10.1117/12.170001,1994-03-02,1994,Tlate,1994,1990.0,1994.0,0.0,97.0,1307.0
-W2128241054,A specification of neural network applications in the load forecasting problem,10.1109/87.294341,1994-06-01,1994,Tlate,1994,1990.0,1994.0,0.0,97.0,1307.0
-W1998107417,Practical experiences with an adaptive neural network short-term load forecasting system,10.1109/59.373948,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W2007269527,Comparative study for load forecasting using artificial neural networks “ANN” and a statistical package,10.1049/cp:19951275,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W2015887327,Neural network based substation short term load forecasting,10.1080/02533839.1995.9677697,1995-04-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W2031348978,Adaptive online load forecasting via time series modeling,10.1016/0378-7796(94)00918-t,1995-03-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W2075899207,Application of radial basis function neural network model for short-term load forecasting,10.1049/ip-gtd:19951602,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W2088683217,Daily electric load forecasting using artificial neural network,10.1002/eej.4391150606,1995-10-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W2511720079,Daily Peak Load Forecasting Using an Artificial Neural Network and Its Improving Method of Reducing the Forecasting Errors,10.1541/ieejpes1990.115.11_1304,1995-01-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W390563190,Automatic Integrated System Load Forecasting Using Mutual Information and Neural Networks,10.1016/s1474-6670(17)44806-3,1995-12-01,1995,Tlate,1995,1990.0,1995.0,0.0,101.0,1307.0
-W1871690019,A multiresponse structural connectionist model for short term electrical load forecasting,10.5075/epfl-thesis-1546,1996-01-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W1977167389,Forecasting daily peak load by a deterministic prediction method employing Gram‐Schmidt orthonormalization,10.1002/eej.4391160107,1996-01-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W2013744516,Nonlinear autoregressive integrated neural network model for short-term load forecasting,10.1049/ip-gtd:19960600,1996-01-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W2027633940,Daily peak electric load forecasting using an artificial neural network and an improvement method for reducing the forecasting errors,10.1002/eej.4391160503,1996-01-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W2039844267,Intelligent methods for load forecasting,10.1049/cp:19960760,1996-01-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W2081123435,Genetic-based multilayered perception for Taiwan power system short-term load forecasting,10.1016/s0378-7796(96)01065-6,1996-07-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W2095606512,Effect of probabilistic inputs on neural network-based electric load forecasting,10.1109/72.548183,1996-11-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W2328412464,The application of artificial neural network to distribution substation load forecasting and temperature sensitivity analysis,10.1080/02533839.1996.9677777,1996-03-01,1996,Tlate,1996,1990.0,1996.0,0.0,101.0,1307.0
-W1511632816,Short-term peak load forecasting: Statistical methods versus Artificial Neural Networks,10.1007/bfb0032594,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W1531202870,Different model types for short-term forecasting of characteristic load points,10.1007/bfb0020285,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W1973550990,&lt;title&gt;Parametric analysis of parameters for electrical-load forecasting using artificial neural networks&lt;/title&gt;,10.1117/12.271544,1997-04-04,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W1978756458,Application of artificial neural networks to historical data analysis for short‐term electric load forecasting,10.1002/etep.4450070108,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2018126208,Combining a neural network and a rule-based expert system for short-term load forecasting,10.1016/s0360-8352(97)00009-0,1997-09-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2047299224,Implementing a weighted least squares procedure in training a neural network to solve the short-term load forecasting problem,10.1109/59.627877,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2053569741,Combining a neural network with a rule-based expert system approach for short-term power load forecasting in Taiwan,10.1016/s0957-4174(97)00048-1,1997-11-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2063959367,Neuro-short-term load forecast of the power system in Kuwait,10.1016/s0307-904x(96)00165-5,1997-04-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2093462031,Short-term load forecasting using threshold autoregressive models,10.1049/ip-gtd:19971144,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2140979436,Cascaded artificial neural networks for short-term load forecasting,10.1109/59.627852,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2141638588,Building a 'quasi optimal' neural network to solve the short-term load forecasting problem,10.1109/59.627838,1997-01-01,1997,Tlate,1997,1990.0,1997.0,0.0,101.0,1307.0
-W2016657420,Short-term electrical load forecasting using a fuzzy ARTMAP neural network,10.1117/12.304804,1998-03-25,1998,Tlate,1998,1994.0,1998.0,0.0,206.0,1307.0
-W2024034280,An architectural framework for the construction of hybrid intelligent forecasting systems: application for electricity demand prediction,10.1016/s0952-1976(98)00013-x,1998-08-01,1998,Tlate,1998,1994.0,1998.0,0.0,206.0,1307.0
-W2059861202,Neural data mining and modelling for electric load prediction,10.1049/ic:19980646,1998-01-01,1998,Tlate,1998,1994.0,1998.0,0.0,206.0,1307.0
-W2080878870,Evolving artificial neural networks for short term load forecasting,10.1016/s0925-2312(98)00074-5,1998-12-01,1998,Tlate,1998,1994.0,1998.0,0.0,206.0,1307.0
-W2082526353,Egyptian Unified Grid hourly load forecasting using artificial neural network,10.1016/s0142-0615(97)00052-5,1998-10-01,1998,Tlate,1998,1994.0,1998.0,0.0,206.0,1307.0
-W42563619,Einsatz künstlicher neuronaler Netze bei der kurzfristigen Lastprognose,10.18419/opus-1478,1998-01-01,1998,Tlate,1998,1994.0,1998.0,0.0,206.0,1307.0
-W1482522651,Application of the RAN algorithm to the problem of short term load forecasting,10.23919/ecc.1999.7099627,1999-08-01,1999,Tlate,1999,1994.0,1999.0,0.0,206.0,1307.0
-W1606714974,Daily load curve clustering and prediction by neural model tool box for power systems with non-stochastic load components,10.23919/ecc.1999.7100082,1999-08-01,1999,Tlate,1999,1994.0,1999.0,0.0,206.0,1307.0
-W1607390073,A functional-link-neural network for short-term electric load forecasting,10.3233/ifs-1999-016,1999-08-01,1999,Tlate,1999,1994.0,1999.0,0.0,206.0,1307.0
-W2024686102,A study of advanced learning algorithms for short-term load forecasting,10.1016/s0952-1976(98)00064-5,1999-04-01,1999,Tlate,1999,1994.0,1999.0,0.0,206.0,1307.0
-W2111713536,Experience with FNN models for medium term power demand predictions,10.1109/59.761878,1999-05-01,1999,Tlate,1999,1994.0,1999.0,0.0,206.0,1307.0
-W2158161939,Short term load forecasting using a self-supervised adaptive neural network,10.1109/59.761912,1999-05-01,1999,Tlate,1999,1994.0,1999.0,0.0,206.0,1307.0
-W1747957194,Comparison of advanced learning algorithms for short-term load forecasting,10.3233/ifs-2000-108,2000-08-01,2000,Tlate,2000,1990.0,2000.0,0.0,97.0,1307.0
-W2087697225,An advanced evolutionary algorithm for load forecasting with the Kalman filter,10.1049/cp:20000379,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,97.0,1307.0
-W2104504458,Confidence intervals for neural network based short-term load forecasting,10.1109/59.898089,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,97.0,1307.0
-W2127908519,Uncertainty of the short-term electrical load forecasting in utilities,10.1109/ijcnn.2000.859402,2000-01-01,2000,Tlate,2000,1990.0,2000.0,0.0,97.0,1307.0
-W2147096235,Next Day Peak Load Forecasting Using Neural Network With Adaptive Learning Algorithm Based On Similarity,10.1080/073135600268081,2000-07-01,2000,Tlate,2000,1990.0,2000.0,0.0,97.0,1307.0
-W2146079439,A hierarchical neural model in short-term load forecasting,10.1109/ijcnn.2000.859403,2000-01-01,2000,TODlate,2000,1994.0,2001.0,1.0,206.0,1307.0
-W2030136708,A Self-Selecting Neural Network for Short-Term Load Forecasting,10.1080/153250001300003386,2001-02-01,2001,Tlate,2001,1994.0,2001.0,0.0,206.0,1307.0
-W2151767444,Neural networks for short-term load forecasting: a review and evaluation,10.1109/59.910780,2001-01-01,2001,Tlate,2001,1994.0,2001.0,0.0,206.0,1307.0
-W2513368208,Short-term Load Forecasting with Fuzzy Optimal Regression Tree,10.1541/ieejpes1990.121.12_1849,2001-01-01,2001,Tlate,2001,1994.0,2001.0,0.0,206.0,1307.0
-W1489010197,A Linear Genetic Programming Approach for Modelling Electricity Demand Prediction in Victoria,10.1007/978-3-7908-1782-9_28,2002-01-01,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1517243424,A decomposition approach to forecasting electric power system commercial load using an artificial neural network,10.1109/icnn.1994.375040,2002-12-17,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1527201587,Peak load forecasting using analyzable structured neural network,10.1109/pesw.2001.916875,2002-11-13,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1551427921,Another look at forecast accuracy of neural networks,10.1109/ann.1993.264316,2002-12-31,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1563017840,"Automation, with neural network based techniques, of short-term load forecasting at the Belgian national control centre",10.1109/ann.1993.264350,2002-12-30,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1565179170,Conceptual approach to the application of neural network for short-term load forecasting,10.1109/iscas.1990.112627,2002-12-04,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1584532783,Enhancing the performances of a basic neural network tool for short-term forecasting of Italian electric load,10.1109/melcon.1996.551348,2002-12-24,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1667589000,Power load forecasting by neural network with a new learning process for considering overtraining problem,10.1109/empd.1998.705545,2002-11-27,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1690319996,Artificial neural network for forecasting daily loads of a Canadian electric utility,10.1109/ann.1993.264330,2002-12-31,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1825962613,An artificial neural network for short term load forecasting,10.1109/wescan.1995.493958,2002-11-19,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1880913825,Temporal difference method for multi-step prediction: application to power load forecasting,10.1109/ann.1991.213495,2002-12-09,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1881070830,Forecasting abnormal load conditions with neural networks,10.1109/ann.1993.264346,2002-12-31,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1903197095,An adaptively trainable neural network algorithm and its application to electric load forecasting,10.1109/ann.1991.213488,2002-12-09,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1911833445,Artificial neural network of locally active units with cause-oriented parameter modification,10.1109/fuzzy.1995.410001,2002-11-19,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1920612757,Two-hour-ahead load forecasting using neural network,10.1109/icpst.2000.897177,2002-11-11,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1923627034,The influence of meteorological parameters on Italian electric hourly load: the selection of variables of the ANN training set for short term load forecasting,10.1109/melcon.1996.551223,2002-12-24,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1924628022,Forecasting peak loads with neural networks,10.1109/secon.1994.324334,2002-12-17,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W1925912378,Optimal regression tree based rule discovery for short-term load forecasting,10.1109/pesw.2001.916878,2002-11-13,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2040786650,Global model for short-term load forecasting using artificial neural networks,10.1049/ip-gtd:20020224,2002-01-01,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2090671003,Implementation of an intelligent digital switchboard system,10.1016/s0952-1976(02)00074-x,2002-09-01,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2096401329,The local power demand estimation based on artificial neural network technique,10.1109/melcon.1998.699376,2002-11-27,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2099145072,Short term electric load forecasting using an adaptively trained layered perceptron,10.1109/ann.1991.213487,2002-12-09,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2102604180,Short-term power load forecasting based on autocorrelation function optimization,10.1109/mwscas.1994.519085,2002-12-17,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2103066546,Real-time load forecasting by artificial neural networks,10.1109/pess.2000.867636,2002-11-07,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2106534141,Short-term load forecasting techniques using ANN,10.1109/cca.2001.973856,2002-11-13,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2111606817,Short-term power load forecasting by neural network with stochastic back-propagation learning algorithm,10.1109/pesw.2000.847623,2002-11-07,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2120538766,Short term load forecasting using genetic algorithm and neural networks,10.1109/empd.1998.702749,2002-11-27,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2123792095,A review of ANN-based short-term load forecasting models,10.1109/ssst.1995.390613,2002-11-19,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2125064888,Artificial neural network based electric peak load forecasting,10.1109/secon.1991.147742,2002-12-09,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2128615360,Neural network design for short-term load forecasting,10.1109/drpt.2000.855725,2002-11-07,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2135612602,Artificial neural network based short term load forecasting,10.1109/tencon.1998.798287,2002-11-27,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2138234718,An adaptive power system load forecasting scheme using a genetic algorithm embedded neural network,10.1109/imtc.1998.679790,2002-11-27,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2143125414,Egyptian Unified Grid hourly load forecasting using artificial neural network,10.1109/ccece.1995.528151,2002-11-19,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2145179201,Alleviating ‘overfitting’ via genetically-regularised neural network,10.1049/el:20020592,2002-01-01,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2152871434,Next day peak load forecasting using a multilayer neural network with an additional learning,10.1109/ann.1993.264349,2002-12-31,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2155437399,Short term load forecasting of Iran national power system using artificial neural network,10.1109/ptc.2001.964937,2002-11-13,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2155540422,Artificial neural networks in short term load forecasting,10.1109/cca.1995.555704,2002-11-19,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2155574666,Regularization of neural networks for improved load forecasting in power system,10.1109/icecs.2001.957443,2002-11-13,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2158494372,Practical application of object oriented techniques to designing neural networks for short-term electric load forecasting,10.1109/empd.1998.702746,2002-11-27,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2159026431,Short-term electric load forecasting using neural network models,10.1109/mwscas.1996.593237,2002-12-24,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2166764101,Next day's peak load forecasting using an artificial neural network,10.1109/ann.1993.264333,2002-12-30,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2168034189,Power load forecasting using neural canonical correlates,10.1109/icpr.2000.906110,2002-11-11,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2169111081,Short-term load forecasting by artificial neural networks using individual and collective data of preceding years,10.1109/ann.1993.264283,2002-12-31,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2540805674,Development of an intelligent long-term electric load forecasting system,10.1109/isap.1996.501084,2002-12-23,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2545095530,Electric load forecasting using structure variable neural networks,10.1109/tencon.1993.320656,2002-12-30,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W3144668397,Artificial Neural Network-Based Peak Load Forecasting Using Conjugate Gradient Methods,10.1109/mper.2002.4312410,2002-07-01,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W3145309726,Neural Network Load Forecasting with Weather Ensemble Predictions,10.1109/mper.2002.4312413,2002-07-01,2002,Tlate,2002,1994.0,2002.0,0.0,213.0,1307.0
-W2149438377,NeuroDem-a neural network based short term demand forecaster,10.1109/ptc.2001.964736,2002-11-13,2002,TODlate,2002,1994.0,2003.0,1.0,213.0,1307.0
-W1859799753,A neural network architecture for load forecasting,10.1109/ijcnn.1992.226948,2003-01-02,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2025036777,"Electric load forecasting for northern Vietnam, using an artificial neural network",10.1111/1468-0076.t01-1-00058,2003-06-01,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2102996312,Short-term daily load forecasting in an intelligent home with GA-based neural network,10.1109/ijcnn.2002.1005611,2003-06-25,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2103414879,Data mining for short-term load forecasting,10.1109/pesw.2002.985075,2003-06-25,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2111758595,A novel GA-based neural network for short-term load forecasting,10.1109/ijcnn.2002.1007585,2003-06-25,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2120747018,Phase-space based short-term load forecasting for deregulated electric power industry,10.1109/ijcnn.1999.836210,2003-01-22,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2145758940,Real-Coded GA for Parameter Optimization in Short-Term Load Forecasting,10.1007/3-540-44869-1_53,2003-01-01,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2150138875,Artificial neural network short-term electrical load forecasting techniques,10.1109/tencon.1999.818707,2003-01-20,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2162418533,Use of ANNs for short-term load forecasting,10.1109/ccece.1999.808193,2003-01-20,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2170445236,A specification of neural network applications in the load forecasting problem,10.1109/cca.1992.269810,2003-01-02,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2324488273,Market-share load forecast for generating plant: a data mining approach,10.1049/cp:20030594,2003-01-01,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2488721824,Short-Term Load Forecasting For Energy Markets,10.1007/978-3-7908-1902-1_123,2003-01-01,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2540829045,A novel approach to long term load forecasting where functional relations and impact relations coexist,10.1109/ptc.1999.826469,2003-01-20,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2543163165,Substation short term load forecasting using neural network with genetic algorithm,10.1109/tencon.2002.1182682,2003-10-08,2003,Tlate,2003,1994.0,2003.0,0.0,213.0,1307.0
-W2065985168,Soft computing based techniques for short-term load forecasting,10.1016/s0165-0114(01)00076-8,2002-06-01,2002,TODlate,2002,1994.0,2004.0,2.0,213.0,1307.0
-W2110230565,A data mining method for short‐term load forecasting in power systems,10.1002/eej.1150,2002-02-22,2002,TODlate,2002,1994.0,2004.0,2.0,213.0,1307.0
-W1945417673,Evaluation of cosine radial basis function neural networks on electric power load forecasting,10.1109/ijcnn.2003.1223732,2004-03-23,2004,Tlate,2004,1994.0,2004.0,0.0,213.0,1307.0
-W2123054851,An adaptive BP-network approach to short term load forecasting,10.1109/drpt.2004.1338035,2004-12-28,2004,Tlate,2004,1994.0,2004.0,0.0,213.0,1307.0
-W2127282537,Short-term electric load forecasting using an artificial neural network: case of Northern Vietnam,10.1002/er.980,2004-04-01,2004,Tlate,2004,1994.0,2004.0,0.0,213.0,1307.0
-W2177841694,Feature Extraction of One-step Ahead Daily Maximum Load with Regression Tree,10.1541/ieejpes.124.381,2004-01-01,2004,Tlate,2004,1994.0,2004.0,0.0,213.0,1307.0
-W1495379181,Next day peak load forecasting using an artificial neural network,10.1109/ijcnn.1993.717057,2005-08-24,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W1971223430,Short term load forecasting of Iran national power system using artificial neural network generation two,10.1109/ptc.2005.4524536,2005-06-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W1990166396,Electric load forecasting using a fuzzy ART&amp;ARTMAP neural network,10.1016/j.asoc.2004.07.003,2005-01-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2003467015,Electric load analysis using an artificial neural network,10.1002/er.1054,2005-01-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2059447477,Short term and medium term power distribution load forecasting by neural networks,10.1016/j.enconman.2004.07.005,2005-06-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2099553256,Integrated genetic algorithm/tabu search and neural fuzzy networks for short-term load forecasting,10.1109/pes.2004.1373008,2005-04-12,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2113527675,Similar day selecting based neural network model and its application in short-term load forecasting,10.1109/icmlc.2005.1527779,2005-01-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2124207829,Load Forecasting Using Artificial Neural Network,10.1109/tencon.1991.712548,2005-08-24,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2128231097,Developing annual load duration curve using an intelligent technique,10.1109/psce.2004.1397567,2005-04-19,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2154300140,Some Aspects Concerning Mid Term Monthly Load Forecasting Using ANN,10.1109/eurcon.2005.1629908,2005-01-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W2536579414,A Novel Approach for Electrical Load Forecasting Using Distributed Sensor Networks,10.1109/icisip.2005.1619434,2005-01-01,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W4390011588,Forecasting the Daily Peak Load Using Artificial Neural Networks,10.30684/etj.24.10a.5,2005-10-25,2005,Tlate,2005,1994.0,2005.0,0.0,206.0,1307.0
-W1495593810,Knowledge enhanced connectionist models for short-term electric load forecasting,10.1109/ann.1993.264314,2002-12-31,2002,TOAlate,2002,2003.0,2006.0,4.0,534.0,1307.0
-W1840083794,Atmospheric pressure applied to a neural network based short term load forecasting,10.1109/sbrn.2000.889752,2002-11-08,2002,TOAlate,2002,2003.0,2006.0,4.0,534.0,1307.0
-W1495575571,A New Approach to Load Forecasting: Using Semi-parametric Method and Neural Networks,10.1007/11893257_107,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1534316855,Short term load forecasting for Iran National Power System and its regions using multi layer perceptron and fuzzy inference systems,10.1109/ijcnn.2005.1556316,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1570245381,A hierarchical hybrid neural model with time integrators in long-term peak-load forecasting,10.1109/ijcnn.2005.1556396,2006-01-05,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1604238549,PRONÓSTICO DE CARGA A CORTO PLAZO UTILIZANDO REDES NEURONALES ARTIFICIALES,10.22517/23447214.6259,2006-01-12,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1858897164,Development of a Hybrid Intelligent System for Electrical Load Forecasting,10.1007/11874850_27,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1984504793,Artificial Neural Networks Applied To Short Term Load Diagram Prediction,10.1109/neurel.2006.341217,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1985776722,A New Short Term Load Forecasting Using Multilayer Perceptron,10.1109/icinfa.2006.374131,2006-12-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W1985847210,A Novel Model for Short Term Load Forecasting of Iran Power Network by Using Kohonen Neural Networks,10.1109/isie.2006.295831,2006-07-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2031638483,Power Signal Forecasting by Neural Model with Different Layer Structures,10.1109/tencon.2006.343877,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2034371950,Grid Computing for Power and Automation Systems Implementations,10.1109/upec.2006.367773,2006-09-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2050268043,Short-term load forecast using trend information and process reconstruction,10.1002/er.1187,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2053781649,A Neural Network Based Short Term Electric Load Forecasting in Ontario Canada,10.1109/cimca.2006.17,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2069889024,Medium term system load forecasting with a dynamic artificial neural network model,10.1016/j.epsr.2005.06.010,2006-03-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2107779924,Long-Term Load Forecast Using Decision Tree Method,10.1109/psce.2006.296529,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2115510183,Mutual Information and Non-fixed ANNs for Daily Peak Load Forecasting,10.1109/psce.2006.296526,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2145950836,Short-Term Load Forecasting Using System-Type Neural Network Architecture,10.1109/ijcnn.2006.247140,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2161602588,Peak Load Forecasting Using Hierarchical Clustering and RPROP Neural Network,10.1109/psce.2006.296528,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2177973767,Risk Quantification for ANN Based Short-Term Load Forecasting,10.1541/ieejpes.126.29,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2532814073,ANN-Based Risk Assessment for Short-Term Load Forecasting,10.1109/isap.2005.1599305,2006-03-21,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2535611289,Short Term Load Forecasting Using a Hybrid Neural Network,10.1109/pecon.2006.346632,2006-11-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2537273288,Complexity Control of Neural Models for Load Forecasting,10.1109/isap.2005.1599247,2006-03-21,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2541917694,Weekdays Load Forecasting in Mexico Using Artif1cial Neural Networks,10.1109/tdcla.2006.311619,2006-01-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W3002077572,Developing Annual Load Duration Curve Using an Intelligent Technique,10.33899/rengj.2006.45324,2006-09-28,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W4254686082,Short-Term Load Forecasting Using System-Type Neural Network Architecture,10.1109/ijcnn.2006.1716450,2006-10-30,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W84467594,Medium Term Electric Load Forecasting Using TLFN Neural Networks,10.15837/ijccc.2006.2.2282,2006-04-01,2006,Tlate,2006,2003.0,2006.0,0.0,534.0,1307.0
-W2123535552,Medium-term load forecasting with artificial neural network models,10.1049/cp:20010930,2001-01-01,2001,TODlate,2001,1994.0,2007.0,6.0,206.0,1307.0
-W2138246535,Short term load forecasting with radial basis function network,10.1109/ptc.2001.964939,2002-11-13,2002,TODlate,2002,1994.0,2007.0,5.0,206.0,1307.0
-W2022150664,A load curve based fuzzy modeling technique for short-term load forecasting,10.1016/s0165-0114(02)00211-7,2003-04-01,2003,TODlate,2003,1994.0,2007.0,4.0,206.0,1307.0
-W2108826826,A novel genetic-algorithm-based neural network for short-term load forecasting,10.1109/tie.2003.814869,2003-08-01,2003,TODlate,2003,1994.0,2007.0,4.0,206.0,1307.0
-W2128159432,Short-term electric load forecasting based on a neural fuzzy network,10.1109/tie.2003.819572,2003-12-01,2003,TODlate,2003,1994.0,2007.0,4.0,206.0,1307.0
-W1965936338,Electric load forecasting: evaluating the novel hierarchical neuro-fuzzy BSP model,10.1016/s0142-0615(03)00060-7,2004-02-01,2004,TODlate,2004,1994.0,2007.0,3.0,206.0,1307.0
-W2048824863,Short-term electric power load forecasting based on cosine radial basis function neural networks: An experimental evaluation,10.1002/int.20084,2005-01-01,2005,TODlate,2005,1994.0,2007.0,2.0,206.0,1307.0
-W1531955739,Using Genetic Algorithm to Develop a Neural-Network-Based Load Forecasting,10.1007/978-3-540-74695-9_76,2007-01-01,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W1855574235,Neural Systems for Short-Term Forecasting of Electric Power Load,10.1007/978-3-540-71629-7_16,2007-07-03,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W1968341031,Graphical Modeling for Selecting Input Variables of Short-term Load Forecasting,10.1109/pct.2007.4538466,2007-07-01,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W1980752846,Mutual Information Based Input Selection in Neuro-Fuzzy Modeling for Short Term Load Forecasting of Iran National Power System,10.1109/icca.2007.4376854,2007-05-01,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W2108574421,Power Load Forecast Model of Genetic Neural Network Based on Tabu Search,10.1109/iciea.2007.4318741,2007-05-01,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W2127091868,Approach to Daily Load Forecast of VSNN Based on Data Mining,10.1109/iciea.2007.4318432,2007-05-01,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W2144660204,Long-term load forecasting via a hierarchical neural model with time integrators,10.1016/j.epsr.2006.03.014,2007-03-01,2007,Tlate,2007,1994.0,2007.0,0.0,206.0,1307.0
-W1516007323,A New Approach for Next Day Load Forecasting Integrating Artificial Neural Network Model with Weighted Frequency Bin Blocks,10.1007/978-3-540-69162-4_73,2008-07-31,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W1970636934,Using adaptive network based fuzzy inference system to forecast regional electricity loads,10.1016/j.enconman.2007.06.015,2008-02-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W1975527143,On the application of artificial neural network in analyzing and studying daily loads of Jordan power system plant,10.2298/csis0801127n,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2018915553,Short-Term Load Forecasting Using Generalized Regression and Probabilistic Neural Networks in the Electricity Market,10.1016/j.tej.2008.09.016,2008-11-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2076715100,Dynamical prediction and pattern mapping in short-term load forecasting,10.1016/j.ijepes.2007.11.001,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2097362161,ANN-based short-term load forecasting in Bogot&amp;#x00E1;,10.1109/tdc-la.2008.4641825,2008-08-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2101876412,Feedforward neural network with a specialized architecture for estimation of the temperature influence on the electric load,10.1109/is.2008.4670444,2008-09-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2108985470,Learning Cooperation in Collaborative Grid Environments to Improve Cover Load Balancing Delivery,10.1109/wiiat.2008.38,2008-12-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2138599115,A variable structure neural network model for mid-term load forecasting of Iran national power system,10.1109/ijcnn.2008.4634158,2008-06-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2142220748,Risk quantification for ANN based short‐term load forecasting,10.1002/eej.20464,2008-10-17,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2142551538,Short-Term Load Forecasting Based on Improved Gene Expression Programming,10.1109/iccsc.2008.163,2008-05-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2152055312,Grouping model application on artificial neural networks for short-term load forecasting,10.1109/wcica.2008.4592799,2008-01-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2155480061,Load forecasting with Neural Networks for Antioquia-Choco region.,10.1109/tdc-la.2008.4641765,2008-08-01,2008,Tlate,2008,2003.0,2008.0,0.0,534.0,1307.0
-W2033923462,An ARMA Cooperate with Artificial Neural Network Approach in Short-Term Load Forecasting,10.1109/icnc.2009.253,2009-01-01,2009,Tlate,2009,2003.0,2009.0,0.0,534.0,1307.0
-W2117818052,One day ahead load forecasting for electricity market of Iran by ANN,10.1109/powereng.2009.4915144,2009-03-01,2009,Tlate,2009,2003.0,2009.0,0.0,534.0,1307.0
-W2146779068,Accelerating Multi-layer Perceptron based short term demand forecasting using Graphics Processing Units,10.1109/td-asia.2009.5356813,2009-10-01,2009,Tlate,2009,2003.0,2009.0,0.0,534.0,1307.0
-W2156343763,Load forecasting via manifold regularization,10.1109/psce.2009.4840016,2009-03-01,2009,Tlate,2009,2003.0,2009.0,0.0,534.0,1307.0
-W1508644021,Improving the Performance of the Truncated Fourier Series Least Squares (TFSLS)Power System Load Model Using an Artificial Neural Network Paradigm,10.1007/978-3-642-15381-5_45,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W1985839083,A Clustering based Genetic Fuzzy expert system for electrical energy demand prediction,10.1109/iccae.2010.5451228,2010-02-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2020988684,A modified genetic algorithm for developing dynamic neural network model and its Application in Daily Short-Term Load Forecasting,10.1109/icacte.2010.5579768,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2029994158,Short term load forecasting: A dynamic neural network based genetic algorithm optimization,10.1109/epepemc.2010.5606508,2010-09-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2032161118,Short-Term Load Forecasting using Dynamic Neural Networks,10.1109/appeec.2010.5448644,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2052545842,Non-stationary Signal Forecasting by Neural Network with Modified Neurons,10.1109/icmtma.2010.173,2010-03-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2066769385,Comparison of Artificial Intelligence Based Techniques for Short Term Load Forecasting,10.1109/bife.2010.12,2010-08-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2076855907,A RBF network for short &amp;#x2014; Term Load forecast on microgrid,10.1109/icmlc.2010.5580712,2010-07-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2117628797,Short Term Load Forecasting Using Probabilistic Neural Network Based Algorithm,10.1109/cicn.2010.36,2010-11-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2125637597,A Combination of Pruning Algorithm and Parallel Networks Structure to Increase the Generalization of Neural Networks Used for Short-Term Load Forecasting of Iran Power System,10.1109/appeec.2010.5448648,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2171596618,The maximum power demand forecasting with fuzzy theory,10.1109/3ca.2010.5533319,2010-05-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W2532474388,Forecasting Turkey's short term hourly load with artificial neural networks,10.1049/cp.2010.0341,2010-01-01,2010,Tlate,2010,2003.0,2010.0,0.0,534.0,1307.0
-W1775436012,Power load forecasting using extended normalised radial basis function networks,10.3233/jcm-2011-0389,2011-09-07,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W1972427747,Short-term daily peak load forecasting using fast learning neural network,10.1109/isda.2011.6121762,2011-11-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2009464186,Multinodal Load Forecasting in Power Electric Systems Using a Neural Network with Radial Basis Function,10.4028/www.scientific.net/amr.217-218.39,2011-03-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2032778082,Preprocessing data for short-term load forecasting with a general regression neural network and a moving average filter,10.1109/ptc.2011.6019428,2011-06-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2047250275,Short-Term Load Forecasting using Dynamic Neural Networks,10.1541/ieejpes.131.181,2011-01-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2047581400,An efficient approach for electric load forecasting using distributed ART (adaptive resonance theory) &amp; HS-ARTMAP (Hyper-spherical ARTMAP network) neural network,10.1016/j.energy.2010.11.005,2011-02-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2097495681,The hybrid model based on Hilbert-Huang Transform and neural networks for forecasting of short-term operation conditions of power system,10.1109/ptc.2011.6019155,2011-06-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2123826399,Analysis of Long Term Load Forecasting using Ann Technology,10.15373/2249555x/june2014/58,2011-10-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2141754715,Short-Term Multinodal Load Forecasting Using a Modified General Regression Neural Network,10.1109/tpwrd.2011.2166566,2011-10-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W2143891273,Short-term multinodal load forecasting in distribution systems using general regression neural networks,10.1109/ptc.2011.6019432,2011-06-01,2011,Tlate,2011,1994.0,2011.0,0.0,206.0,1307.0
-W1973952674,Generalized Locally Weighted GMDH for Short Term Load Forecasting,10.1109/tsmcc.2011.2109378,2012-05-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W1987143237,Neural network integrated with regression methods to forecast electrical load,10.1049/cp.2012.0105,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W2015974617,ANN application for the next day peak electricity load prediction,10.1109/neurel.2012.6420024,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W2054509547,Forecasting short term electric load based on stationary output of artificial neural network considering sequential process of feature extraction methods,10.1109/peoco.2012.6230913,2012-06-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W2063920937,"Application of NARX based FFNN, SVR and ANN Fitting models for long term industrial load forecasting and their comparison",10.1109/isie.2012.6237191,2012-05-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W2065933045,Selection of Hidden Layer Neurons and Best Training Method for FFNN in Application of Long Term Load Forecasting,10.2478/v10187-012-0023-9,2012-05-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W2067493648,One week hourly electricity load forecasting using Neuro-Fuzzy and Seasonal ARIMA models,10.3182/20120902-4-fr-2032.00019,2012-01-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W2094626574,Assessing the relevance of load profiling information in electrical load forecasting based on neural network models,10.1016/j.ijepes.2012.02.008,2012-09-01,2012,Tlate,2012,2003.0,2012.0,0.0,534.0,1307.0
-W1988908564,Daily Electric Load Forecasting Based on RBF Neural Network Models,10.5391/ijfis.2013.13.1.39,2013-03-30,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W1989040250,A joint of adaptive predictors for electric load forecasting,10.1109/iwssip.2013.6623447,2013-07-01,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W1993263428,A new fuzzy-based feature selection and hybrid TLA–ANN modelling for short-term load forecasting,10.1080/0952813x.2013.782350,2013-12-01,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W2000977257,A comparison of neural network backpropagation algorithms for electricity load forecasting,10.1109/iwies.2013.6698556,2013-11-01,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W2033746008,INTELLIGENT SELF-DEVELOPING AND SELF-ADAPTIVE ELECTRIC LOAD FORECASTER BASED ON TYPE-2 FUZZY BAYESIAN YING-YANG LEARNING ALGORITHM,10.1080/08839514.2013.835234,2013-10-21,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W2083757957,Training sample dimensions impact on artificial neural network optimal structure,10.1109/eeeic.2013.6549608,2013-05-01,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W2107634461,Short-term electric load forecasting using data mining technique,10.1109/isco.2013.6481140,2013-01-01,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W2132812834,Host Load Prediction in Computational Grid Environment,10.5120/13427-1120,2013-09-18,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W2320026558,A Turnkey Solution for A VSTLF Model Using Artificial Neural Networks and Microcontrollers,10.9790/3021-03924349,2013-09-01,2013,Tlate,2013,2003.0,2013.0,0.0,534.0,1307.0
-W1591640099,A hybrid model for daily peak load power forecasting based on SAMBA and neural network,10.3233/ifs-131049,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W187171011,Daily Nigerian peak load forecasting using artificial neural network with seasonal indices,10.4314/njt.v33i1.15,2014-02-12,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W1996219445,An investigation into using neuro-evolution of Augmenting Topologies (NEAT) for short term load forecasting (STFL),10.1109/upec.2014.6934819,2014-09-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W1996634326,Electricity load forecasting based on a mixed statistical-neural-computational intelligence approach,10.1109/neurel.2014.7011461,2014-11-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W2003743814,Multilayer Perceptron architecture optimization for peak load estimation,10.1109/neurel.2014.7011462,2014-11-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W2004539170,Residential Power Load Forecasting,10.1016/j.procs.2014.03.056,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W2066692910,Daily Load Forecasting Based on RBF-ARX Model,10.4028/www.scientific.net/amm.623.48,2014-08-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W2323256195,Short term electrical load forecasting using back propagation neural networks,10.1109/naps.2014.6965453,2014-09-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W2334627281,A Study of a Next Day Electric Load Curve Forecasting Method and its Accuracy Improvement,10.1541/ieejpes.134.9,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W2536921129,Analysis and comparison of various methods available for load forecasting: An overview,10.1109/cipech.2014.7019112,2014-11-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W3005306132,A hybrid artificial-based model for accurate short term electric load prediction,10.5555/2699159.2699193,2014-11-01,2014,Tlate,2014,2007.0,2014.0,0.0,770.0,1307.0
-W1518012322,Short-term load cross-forecasting using pattern-based neural models,10.1109/epe.2015.7161178,2015-05-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W1522614484,Domestic load forecasting using neural network and its use for missing data analysis,10.1109/atee.2015.7133866,2015-05-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W1536110416,Efficient prediction of short term load using Chebyshev functional link artificial neural network,10.1109/iciiecs.2015.7193048,2015-03-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W1895638005,ANN backpropagation power consumption forecasting,10.1109/eurocon.2015.7313774,2015-09-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2013744559,Distributed HS-ARTMAP and its forecasting model for electricity load,10.1016/j.asoc.2015.03.037,2015-07-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2027026439,Short-term Power Demand Forecasting using the Differential Polynomial Neural Network,10.1080/18756891.2015.1001952,2015-01-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2114714511,Short-term load forecasting using mixed lazy learning method,10.3906/elk-1301-134,2015-01-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2188714433,Improved Neural Networks with Random Weights for Short-Term Load Forecasting,10.1371/journal.pone.0143175,2015-12-02,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2286207464,"A hybrid ""k-means, VSS LMS"" learning method for RBF network in short-term load forecasting",10.1109/eleco.2015.7394463,2015-11-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2338117734,Short Term Load Forecasting in Electric Power Systems with Artificial Neural Networks,10.1007/978-3-319-15765-8_2,2015-01-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2547469151,Next day electric load forecasting using Artificial Neural Networks,10.1109/hnicem.2015.7393166,2015-12-01,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W4300576896,Comparative Study of Short Term Load Forecasting Using Multilayer Feed Forward Neural Network With Back Propagation Learning and Radial Basis Functional Neural Network,10.18090/samriddhi.v7i1.3307,2015-06-25,2015,Tlate,2015,1990.0,2015.0,0.0,97.0,1307.0
-W2345122339,Short-term power load forecasting with ordinary differential equation substitutions of polynomial networks,10.1016/j.epsr.2016.04.003,2016-08-01,2016,Tlate,2016,2004.0,2016.0,0.0,638.0,1307.0
-W2409478628,A Neural Approach to Electricity Demand Forecasting,10.1007/978-3-319-28495-8_12,2016-01-01,2016,Tlate,2016,2004.0,2016.0,0.0,638.0,1307.0
-W2529399032,Evolutionary short term load forecasting based on ANN: A comparison with the most well-known algorithms,10.1109/iraniancee.2016.7585504,2016-05-01,2016,Tlate,2016,2004.0,2016.0,0.0,638.0,1307.0
-W2609410131,Hybrid Input Data Selection Technique for Neural Network Based Load Forecast Model,10.24081/nijesr.2016.1.0014,2016-12-30,2016,Tlate,2016,2004.0,2016.0,0.0,638.0,1307.0
-W57396989,Neural Network Based Short-Term Electric Load Forecasting with Confidence Intervals,10.21528/cbrn1999-002,2016-03-17,2016,Tlate,2016,2004.0,2016.0,0.0,638.0,1307.0
-W2607686132,Electric load forecasting by using dynamic neural network,10.1016/j.ijhydene.2017.03.101,2017-07-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2738204435,Electrical Load Forecasting using GFF Neural Network-A Sensitivity Analysis Perspective,10.17485/ijst/2017/v10i25/112807,2017-02-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2766836415,Hourly load forecasting of power system over Northeastern Thailand using artificial neural network,10.1109/ieecon.2017.8075729,2017-03-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2771601186,A hybrid method for short-term electricity consumption prediction,10.1109/iecon.2017.8217295,2017-10-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2783619280,Multiresolution process neural network and its learning algorithm,10.1109/icsai.2017.8248356,2017-11-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2784005192,Short term load forecasting as a base core of smart grid integrated intelligent energy management system,10.1109/mees.2017.8248886,2017-11-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2784137601,On the performance of artificial neural network with sine-cosine algorithm in forecasting electricity load demand,10.1109/icecta.2017.8252039,2017-11-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2784231961,24-Hour Load Forecasting Algorithm Using Artificial Neural Network in Summer Weekdays,10.5207/jieie.2017.31.12.113,2017-12-31,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2792561278,"Short-term load forecasting of 415V, 11kV and 33kV electrical systems using MLP network",10.1109/icoras.2017.8308081,2017-11-01,2017,Tlate,2017,1999.0,2017.0,0.0,341.0,1307.0
-W2796849503,An Application of Radial Basis Function Neural Network for Short Term Load Forecasting Solution,10.1166/asl.2018.12973,2018-10-01,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2802553468,Estimation Load Forecasting Based on the Intelligent Systems,10.29194/njes21020285,2018-04-22,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2810285557,Multinodal load forecasting for distribution systems using a fuzzy-artmap neural network,10.1016/j.asoc.2018.06.039,2018-10-01,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2810759094,Short-Term Load Forecasting Using Genetic Algorithm,10.1007/978-981-10-8055-5_76,2018-07-04,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2892965516,A Hybrid Model Based on Symbolic Regression and Neural Networks for Electricity Load Forecasting,10.1109/eem.2018.8469901,2018-06-01,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2893259238,Exploring Dynamic Factor Graphs for Forecasting Building Electrical Load,10.1109/spin.2018.8474048,2018-02-01,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2902025189,Short Term Load Forecasting by Adaptive Neural Network,10.1088/1757-899x/449/1/012028,2018-11-29,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2904308980,Analysis of Short-Term Load Forecasting Using Artificial Neural Network Algorithm According to Normalization and Selection of Input Data on Weekdays,10.1109/appeec.2018.8566293,2018-10-01,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2904530125,Short Term Electric Load Forecasting of Kathmandu Valley of Nepal using Artificial Neural Network,10.3126/kjem.v1i1.22022,2018-12-14,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2944154966,"A Short-Term Load Forecasting of 33kV, 11kV and 415V Electrical Systems using HMLP Network",10.1109/smartnets.2018.8707383,2018-11-01,2018,Tlate,2018,2011.0,2018.0,0.0,973.0,1307.0
-W2743306721,A state-of-the-art review of artificial intelligence techniques for short-term electric load forecasting,10.1109/iyce.2017.8003734,2017-06-01,2017,TODlate,2017,1999.0,2019.0,2.0,341.0,1307.0
-W2793017755,Multi-step ahead forecasting in electrical power system using a hybrid forecasting system,10.1016/j.renene.2018.01.113,2018-07-01,2018,TODlate,2018,1999.0,2019.0,1.0,341.0,1307.0
-W2918953981,"Performance Analysis of Artificial Neural Networks Training Algorithms and Activation Functions in Day-Ahead Base, Intermediate, and Peak Load Forecasting",10.1007/978-3-030-12385-7_23,2019-02-02,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2920525763,Neural network with genetic algorithm for forecasting short-term electricity load demand,10.1504/ijetp.2019.10019649,2019-01-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2943702527,Prediction the data consumption for power demands by elman neural network,10.11591/ijece.v9i5.pp4003-4009,2019-10-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2954482555,Next-Hour Electrical Load Forecasting using an Artificial Neural Network: Applicability in the Philippines,10.30534/ijatcse/2019/77832019,2019-06-25,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2966954412,Short term load forecast by using Locally Linear Embedding manifold learning and a hybrid RBF-Fuzzy network,10.29252/jsdp.16.1.41,2019-05-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2982462986,Daily Peak Load Forecast Using Artificial Neural Network,10.11591/ijece.v9i4.pp2256-2263,2019-08-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2983713480,Short-Term Load Forecasting Using Hourly Temperature Sensitivity on Summer Weekdays,10.5370/kiee.2019.68.9.1045,2019-09-30,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2984190132,Short-Term Multinodal Load Forecasting Using a Fuzzy-ARTMAP Neural Network,10.1109/isgt-la.2019.8895486,2019-09-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2994816140,Short-Term Load Forecasting using Artificial Neural Networks and Multiple Linear Regression,10.1109/powerafrica.2019.8928857,2019-08-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2998736909,Teaching–Learning-Based Functional Link Artificial Neural Network for Short-Term Electrical Load Forecasting,10.1007/978-981-15-0633-8_42,2019-12-20,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W3006488856,ERBFNN Based Electricity Load and Price Forecasting,10.1109/fit47737.2019.00044,2019-12-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W3012060916,Effectiveness of GA on Short Term Load Forecasting,10.1109/icit48102.2019.00011,2019-12-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W3195694215,Short-Term Load Forecasting by Artificial Intelligent Technologies,10.3390/books978-3-03897-583-0,2019-01-28,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W4231742986,Neural network with genetic algorithm for forecasting short-term electricity load demand,10.1504/ijetp.2019.098957,2019-01-01,2019,Tlate,2019,1999.0,2019.0,0.0,341.0,1307.0
-W2984385215,A new formulation of multinodal short-term load forecasting based on adaptive resonance theory with reverse training,10.1016/j.epsr.2019.106096,2020-02-01,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W2999088795,Long-Term Load Forecasting Approach Using Dynamic Feed-Forward Back-Propagation Artificial Neural Network,10.1007/978-3-030-34050-6_11,2020-01-01,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3004483470,GA-ANN hybrid approach for load forecasting,10.1080/09720510.2020.1714155,2020-01-02,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3011592978,Application of Neural Networks to Power Systems for Electrical Load Forecasting,10.30732/rjet.20190802007,2020-01-27,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3013645199,Short Term Electricity Load Forecasting Through Machine Learning,10.1007/978-3-030-44289-7_40,2020-01-01,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3014932041,Medium term load demand forecast of Kano zone using neural network algorithms,10.12928/telkomnika.v18i4.14032,2020-08-01,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3045325249,Short Term Load Forecasting Using Artificial Neural Network & Time Series Methods,10.31873/ijeas.7.04.08,2020-04-30,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3106525249,Investigation of Weather Impact on Electric Load Power Forecasting based on Cascade Forward Neural Network Technique,10.1109/iccca49541.2020.9250777,2020-10-30,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W4253575337,Neural Nework-Based Time Series Methods for Load Forecasting,10.35940/ijrte.a2942.059120,2020-05-30,2020,Tlate,2020,2011.0,2020.0,0.0,973.0,1307.0
-W3176732697,Application of Elman and NCA to uncover most informative parameter for load forecasting,10.1109/ecti-con51831.2021.9454932,2021-05-19,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W3185083282,A New Regression Model for Short Term Load Forecasting.(Dept.E),10.21608/bfemu.2021.185481,2021-07-26,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W3187242807,A method for forecasting alpine area load based on artificial neural network model,10.1088/1742-6596/1994/1/012019,2021-08-01,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W3199970109,Hour-Ahead Electric Load Forecasting Using Artificial Neural Networks,10.1007/978-981-16-1781-2_73,2021-09-10,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W3216995131,Artificial Neural Network Modelling for Short Term Load Forecasting,10.1109/ict-pep53949.2021.9601105,2021-09-29,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W4200430433,Comparison of Regression and Neural Network Model for Short Term Load Forecasting: A Case Study,10.3390/engproc2021012029,2021-12-24,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W4214574353,Short-term Load Forecasting Method Based on Artificial Intelligence Highway Neural Network,10.1109/ei252483.2021.9713655,2021-10-22,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W4236272540,Long-Term Power Load Forecasting via Sine Neural Network Using Multiple Functions Decomposition Method,10.1109/cac53003.2021.9728371,2021-10-22,2021,Tlate,2021,2020.0,2021.0,0.0,1399.0,1307.0
-W4205116984,An Overview of Electrical Load Classification and Prediction Methods,10.1007/978-981-16-3945-6_7,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,1399.0,1307.0
-W4205474888,Performance analysis of artificial neural network models for hour-ahead electric load forecasting,10.1016/j.procs.2021.12.113,2022-01-01,2022,Tlate,2022,2020.0,2022.0,0.0,1399.0,1307.0
-W4283387707,Short-term power system hourly load forecasting using artificial neural networks,10.37798/2017661-4107,2022-06-23,2022,Tlate,2022,2020.0,2022.0,0.0,1399.0,1307.0
-W4309603435,Short Term Load Forecasting under extensive Power Outages using Domestic Energy Meter Load Profile; A case study,10.36909/jer.icepe.19559,2022-11-16,2022,Tlate,2022,2020.0,2022.0,0.0,1399.0,1307.0
-W4313646203,Short-Term Load Forecasting Based on Spiking Neural P Systems,10.3390/app13020792,2023-01-06,2023,Tlate,2023,2007.0,2023.0,0.0,771.0,1307.0
-W4386858898,Medium-Term Load Forecasting Model Using Radial Basis Function Algorithm,10.1109/cosite60233.2023.10249673,2023-08-02,2023,Tlate,2023,2007.0,2023.0,0.0,771.0,1307.0
-W4392174433,Short-Term Load Forecasting Using Nonlinear Dynamic Time Series Autoregressive with Feedback for AZADI Control-Station Erbil-Iraq,10.33103/uot.ijccce.23.4.3,2023-12-31,2023,Tlate,2023,2007.0,2023.0,0.0,771.0,1307.0
-W4396766267,Adaptive Persistent Load Prediction Framework,10.1109/ei259745.2023.10512497,2023-12-15,2023,Tlate,2023,2007.0,2023.0,0.0,771.0,1307.0
-W4391234540,Multi-layered perceptron network for short-term load forecasting,10.1088/1742-6596/2689/1/012005,2024-01-01,2024,Tlate,2024,2007.0,2024.0,0.0,771.0,1307.0
-W4393223716,Complex-valued neural network for short-term load forecasting of Yogyakarta hybrid renewable power plant,10.1063/5.0192080,2024-01-01,2024,Tlate,2024,2007.0,2024.0,0.0,771.0,1307.0
-W4396857050,Investigating the influence of clustering techniques and parameters on a hybrid PSO-driven ANFIS model for electricity prediction,10.1007/s42452-024-05922-1,2024-05-13,2024,Tlate,2024,2007.0,2024.0,0.0,771.0,1307.0
-W4400624475,Load Forecasting using ANN,10.55041/ijsrem36484,2024-07-14,2024,Tlate,2024,2007.0,2024.0,0.0,771.0,1307.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2121844625,The Time Series Approach to Short Term Load Forecasting,10.1109/tpwrs.1987.4335210,1987-01-01,1987,Tlate,1987,1986.0,1987.0,0.0,37.0,196.0,0.9566,0.0433999999999999
+W2119282819,Bus load modelling and forecasting,10.1109/59.192915,1988-05-01,1988,Tlate,1988,1986.0,1988.0,0.0,37.0,196.0,0.9414,0.0585999999999999
+W2169548144,Analysis and evaluation of five short-term load forecasting techniques,10.1109/59.41700,1989-01-01,1989,Tlate,1989,1986.0,1989.0,0.0,37.0,196.0,0.9885,0.0114999999999999
+W3216524591,An integrated load forecasting-load management simulator: its design and performance,10.1109/59.32476,1989-01-01,1989,Tlate,1989,1986.0,1989.0,0.0,37.0,196.0,0.9273,0.0726999999999999
+W2037121449,Formulation and analysis of a rule-based short-term load forecasting algorithm,10.1109/5.53400,1990-05-01,1990,Tlate,1990,1986.0,1990.0,0.0,37.0,196.0,0.9844,0.0155999999999999
+W2507602853,One-day-ahead Load Forecasting via Self-organization of Model,10.1541/ieejeiss1987.110.5_349,1990-01-01,1990,Tlate,1990,1986.0,1990.0,0.0,37.0,196.0,0.9725,0.0274999999999999
+W1652972482,A novel approach to electrical load forecasting based on a neural network,10.1109/ijcnn.1991.170555,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,37.0,196.0,0.9997,0.0002999999999999
+W2035622873,Short term load forecasting using an adaptive neural network,10.1016/0142-0615(91)90021-m,1991-08-01,1991,Tlate,1991,1986.0,1991.0,0.0,37.0,196.0,0.9984,0.0016
+W2048661279,Design of artificial neural networks for short-term load forecasting. Part 2: Multilayer feedforward networks for peak load and valley load forecasting,10.1049/ip-c.1991.0052,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,37.0,196.0,0.9861,0.0139
+W2126152171,Design of artificial neural networks for short-term load forecasting. Part 1: Self-organising feature maps for day type identification,10.1049/ip-c.1991.0051,1991-01-01,1991,Tlate,1991,1986.0,1991.0,0.0,37.0,196.0,0.9993,0.0007
+W2008404566,Advancement in the application of neural networks for short-term load forecasting,10.1109/59.141711,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,37.0,196.0,0.9958,0.0041999999999999
+W2116048577,Short-term load forecasting using an artificial neural network,10.1109/59.141695,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,37.0,196.0,0.9969,0.0030999999999999
+W2146507030,Short term load forecasting using a multilayer neural network with an adaptive learning algorithm,10.1109/59.141697,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,37.0,196.0,0.9997,0.0002999999999999
+W2513366339,A Method for One-day-through Seven-day-ahead Electrical Load Forecasting with Automatic Sample Selection,10.1541/ieejpes1990.112.12_1077,1992-01-01,1992,Tlate,1992,1986.0,1992.0,0.0,37.0,196.0,0.957,0.043
+W2007990100,Load forecasting by ANN,10.1109/67.222735,1993-07-01,1993,Tlate,1993,1986.0,1993.0,0.0,37.0,196.0,0.9973,0.0027
+W2083836843,An adaptive neural network approach to one-week ahead load forecasting,10.1109/59.260877,1993-01-01,1993,Tlate,1993,1986.0,1993.0,0.0,37.0,196.0,0.9884,0.0116
+W2137226404,Unsupervised/supervised learning concept for 24-hour load forecasting,10.1049/ip-c.1993.0046,1993-01-01,1993,Tlate,1993,1986.0,1993.0,0.0,37.0,196.0,0.9969,0.0030999999999999
+W1532828117,Next day peak load forecasting using an artificial neural network with modified backpropagation learning algorithm,10.1109/icnn.1994.374809,1994-01-01,1994,Tlate,1994,1986.0,1994.0,0.0,37.0,196.0,0.9987,0.0012999999999999
+W1543020291,Implementation of an adaptive neural network short-term electric load forecasting system in the energy control center,10.1109/icnn.1994.374803,1994-01-01,1994,Tlate,1994,1986.0,1994.0,0.0,37.0,196.0,0.9909,0.0090999999999999
+W1967301099,A neural network short-term load forecaster,10.1016/0378-7796(94)90037-x,1994-01-01,1994,Tlate,1994,1986.0,1994.0,0.0,37.0,196.0,0.9995,0.0004999999999999
+W2086610038,&lt;title&gt;Neural network learning algorithms for electric load forecasting&lt;/title&gt;,10.1117/12.170001,1994-03-02,1994,Tlate,1994,1986.0,1994.0,0.0,37.0,196.0,0.973,0.027
+W2128241054,A specification of neural network applications in the load forecasting problem,10.1109/87.294341,1994-06-01,1994,Tlate,1994,1986.0,1994.0,0.0,37.0,196.0,0.9995,0.0004999999999999
+W1998107417,Practical experiences with an adaptive neural network short-term load forecasting system,10.1109/59.373948,1995-01-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9921,0.0079
+W2007269527,Comparative study for load forecasting using artificial neural networks “ANN” and a statistical package,10.1049/cp:19951275,1995-01-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9694,0.0305999999999999
+W2015887327,Neural network based substation short term load forecasting,10.1080/02533839.1995.9677697,1995-04-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.993,0.007
+W2031348978,Adaptive online load forecasting via time series modeling,10.1016/0378-7796(94)00918-t,1995-03-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9923,0.0077
+W2067783016,One-day- through seven-day-ahead electrical load forecasting in consideration of uncertainties of weather information,10.1002/eej.4391150803,1995-12-15,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9821,0.0179
+W2085630529,Power-demand forecasting using a neural network with an adaptive learning algorithm,10.1049/ip-gtd:19952245,1995-01-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9971,0.0029
+W2088683217,Daily electric load forecasting using artificial neural network,10.1002/eej.4391150606,1995-10-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9979,0.0020999999999999
+W390563190,Automatic Integrated System Load Forecasting Using Mutual Information and Neural Networks,10.1016/s1474-6670(17)44806-3,1995-12-01,1995,Tlate,1995,1986.0,1995.0,0.0,37.0,196.0,0.9987,0.0012999999999999
+W2013744516,Nonlinear autoregressive integrated neural network model for short-term load forecasting,10.1049/ip-gtd:19960600,1996-01-01,1996,Tlate,1996,1986.0,1996.0,0.0,37.0,196.0,0.999,0.001
+W2027633940,Daily peak electric load forecasting using an artificial neural network and an improvement method for reducing the forecasting errors,10.1002/eej.4391160503,1996-01-01,1996,Tlate,1996,1986.0,1996.0,0.0,37.0,196.0,0.9983,0.0017
+W2105220391,Heterogeneous artificial neural network for short term electrical load forecasting,10.1109/59.486124,1996-01-01,1996,Tlate,1996,1986.0,1996.0,0.0,37.0,196.0,0.9992,0.0008
+W2328412464,The application of artificial neural network to distribution substation load forecasting and temperature sensitivity analysis,10.1080/02533839.1996.9677777,1996-03-01,1996,Tlate,1996,1986.0,1996.0,0.0,37.0,196.0,0.991,0.009
+W1511632816,Short-term peak load forecasting: Statistical methods versus Artificial Neural Networks,10.1007/bfb0032594,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.997,0.003
+W1517619854,Short-term load forecasting based on correlation dimension estimation and neural nets,10.1007/bfb0020289,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9929,0.0070999999999999
+W1531202870,Different model types for short-term forecasting of characteristic load points,10.1007/bfb0020285,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9584,0.0415999999999999
+W1973550990,&lt;title&gt;Parametric analysis of parameters for electrical-load forecasting using artificial neural networks&lt;/title&gt;,10.1117/12.271544,1997-04-04,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9909,0.0090999999999999
+W1978756458,Application of artificial neural networks to historical data analysis for short‐term electric load forecasting,10.1002/etep.4450070108,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9986,0.0013999999999999
+W2047299224,Implementing a weighted least squares procedure in training a neural network to solve the short-term load forecasting problem,10.1109/59.627877,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9898,0.0101999999999999
+W2053569741,Combining a neural network with a rule-based expert system approach for short-term power load forecasting in Taiwan,10.1016/s0957-4174(97)00048-1,1997-11-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9991,0.0009
+W2063959367,Neuro-short-term load forecast of the power system in Kuwait,10.1016/s0307-904x(96)00165-5,1997-04-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9944,0.0056
+W2093462031,Short-term load forecasting using threshold autoregressive models,10.1049/ip-gtd:19971144,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9846,0.0153999999999999
+W2140979436,Cascaded artificial neural networks for short-term load forecasting,10.1109/59.627852,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9967,0.0032999999999999
+W2141638588,Building a 'quasi optimal' neural network to solve the short-term load forecasting problem,10.1109/59.627838,1997-01-01,1997,Tlate,1997,1986.0,1997.0,0.0,37.0,196.0,0.9959,0.0040999999999999
+W2016657420,Short-term electrical load forecasting using a fuzzy ARTMAP neural network,10.1117/12.304804,1998-03-25,1998,Tlate,1998,1986.0,1998.0,0.0,37.0,196.0,0.9985,0.0014999999999999
+W2059861202,Neural data mining and modelling for electric load prediction,10.1049/ic:19980646,1998-01-01,1998,Tlate,1998,1986.0,1998.0,0.0,37.0,196.0,0.9977,0.0022999999999999
+W2082526353,Egyptian Unified Grid hourly load forecasting using artificial neural network,10.1016/s0142-0615(97)00052-5,1998-10-01,1998,Tlate,1998,1986.0,1998.0,0.0,37.0,196.0,0.9852,0.0148
+W2137108644,Input variable selection for ANN-based short-term load forecasting,10.1109/59.736244,1998-01-01,1998,Tlate,1998,1986.0,1998.0,0.0,37.0,196.0,0.9913,0.0087
+W1482522651,Application of the RAN algorithm to the problem of short term load forecasting,10.23919/ecc.1999.7099627,1999-08-01,1999,Tlate,1999,1986.0,1999.0,0.0,37.0,196.0,0.9991,0.0009
+W1607390073,A functional-link-neural network for short-term electric load forecasting,10.3233/ifs-1999-016,1999-08-01,1999,Tlate,1999,1986.0,1999.0,0.0,37.0,196.0,0.9984,0.0016
+W2111713536,Experience with FNN models for medium term power demand predictions,10.1109/59.761878,1999-05-01,1999,Tlate,1999,1986.0,1999.0,0.0,37.0,196.0,0.9983,0.0017
+W2158161939,Short term load forecasting using a self-supervised adaptive neural network,10.1109/59.761912,1999-05-01,1999,Tlate,1999,1986.0,1999.0,0.0,37.0,196.0,0.9968,0.0031999999999999
+W1747957194,Comparison of advanced learning algorithms for short-term load forecasting,10.3233/ifs-2000-108,2000-08-01,2000,Tlate,2000,1986.0,2000.0,0.0,37.0,196.0,0.9887,0.0112999999999999
+W2104504458,Confidence intervals for neural network based short-term load forecasting,10.1109/59.898089,2000-01-01,2000,Tlate,2000,1986.0,2000.0,0.0,37.0,196.0,0.9986,0.0013999999999999
+W2127908519,Uncertainty of the short-term electrical load forecasting in utilities,10.1109/ijcnn.2000.859402,2000-01-01,2000,Tlate,2000,1986.0,2000.0,0.0,37.0,196.0,0.9964,0.0036
+W2146079439,A hierarchical neural model in short-term load forecasting,10.1109/ijcnn.2000.859403,2000-01-01,2000,Tlate,2000,1986.0,2000.0,0.0,37.0,196.0,0.9722,0.0278
+W2030136708,A Self-Selecting Neural Network for Short-Term Load Forecasting,10.1080/153250001300003386,2001-02-01,2001,Tlate,2001,1986.0,2001.0,0.0,37.0,196.0,0.9232,0.0767999999999999
+W2151767444,Neural networks for short-term load forecasting: a review and evaluation,10.1109/59.910780,2001-01-01,2001,Tlate,2001,1986.0,2001.0,0.0,37.0,196.0,0.9934,0.0066
+W105089623,INPUT VARIABLE SELECTION FOR FORECASTING MODELS,10.3182/20020721-6-es-1901.00730,2002-01-01,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9922,0.0078
+W1495593810,Knowledge enhanced connectionist models for short-term electric load forecasting,10.1109/ann.1993.264314,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.999,0.001
+W1517243424,A decomposition approach to forecasting electric power system commercial load using an artificial neural network,10.1109/icnn.1994.375040,2002-12-17,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9938,0.0061999999999999
+W1527201587,Peak load forecasting using analyzable structured neural network,10.1109/pesw.2001.916875,2002-11-13,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9914,0.0086
+W1551427921,Another look at forecast accuracy of neural networks,10.1109/ann.1993.264316,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.994,0.006
+W1554901970,Load curve shaping using neural networks,10.1109/ann.1993.264332,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9959,0.0040999999999999
+W1563017840,"Automation, with neural network based techniques, of short-term load forecasting at the Belgian national control centre",10.1109/ann.1993.264350,2002-12-30,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9855,0.0144999999999999
+W1565179170,Conceptual approach to the application of neural network for short-term load forecasting,10.1109/iscas.1990.112627,2002-12-04,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9959,0.0040999999999999
+W1574898547,Training data sensitivity problem of artificial neural network-based power system load forecasting,10.1109/ssst.1994.287797,2002-12-17,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9948,0.0051999999999999
+W1584532783,Enhancing the performances of a basic neural network tool for short-term forecasting of Italian electric load,10.1109/melcon.1996.551348,2002-12-24,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9739,0.0261
+W1690319996,Artificial neural network for forecasting daily loads of a Canadian electric utility,10.1109/ann.1993.264330,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9816,0.0183999999999999
+W1825962613,An artificial neural network for short term load forecasting,10.1109/wescan.1995.493958,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.99,0.01
+W1838806648,Electric load forecasting using a structured self-growing neural network model 'CombNET-II',10.1109/ann.1993.264347,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9908,0.0091999999999999
+W1840083794,Atmospheric pressure applied to a neural network based short term load forecasting,10.1109/sbrn.2000.889752,2002-11-08,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9407,0.0593
+W1847670773,Short term forecasting using neural network approach,10.1109/ann.1991.213489,2002-12-09,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9974,0.0026
+W1856252359,An adaptive neural network approach in load forecasting in a power system,10.1109/ann.1991.213490,2002-12-09,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9979,0.0020999999999999
+W1880913825,Temporal difference method for multi-step prediction: application to power load forecasting,10.1109/ann.1991.213495,2002-12-09,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9975,0.0024999999999999
+W1881070830,Forecasting abnormal load conditions with neural networks,10.1109/ann.1993.264346,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9896,0.0103999999999999
+W1905700025,Identification of static distribution load parameters using general regression neural networks,10.1109/mwscas.1993.343245,2002-12-30,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9981,0.0019
+W1906470114,Artificial neural network based hourly load forecasting for decentralized load management,10.1109/empd.1995.500701,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9943,0.0057
+W1911833445,Artificial neural network of locally active units with cause-oriented parameter modification,10.1109/fuzzy.1995.410001,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9826,0.0173999999999999
+W1920612757,Two-hour-ahead load forecasting using neural network,10.1109/icpst.2000.897177,2002-11-11,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.981,0.019
+W1923627034,The influence of meteorological parameters on Italian electric hourly load: the selection of variables of the ANN training set for short term load forecasting,10.1109/melcon.1996.551223,2002-12-24,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9911,0.0089
+W1924628022,Forecasting peak loads with neural networks,10.1109/secon.1994.324334,2002-12-17,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9853,0.0147
+W2040189821,Regularisation of neural networks for improved load forecasting in the power system,10.1049/ip-gtd:20020194,2002-01-01,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9983,0.0017
+W2040786650,Global model for short-term load forecasting using artificial neural networks,10.1049/ip-gtd:20020224,2002-01-01,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9882,0.0118
+W2050170892,A new artificial intelligent peak power load forecaster based on non-fixed neural networks,10.1016/s0142-0615(01)00026-6,2002-03-01,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9953,0.0047
+W2058791286,Up to year 2020 load forecasting using neural nets,10.1016/s0142-0615(01)00086-2,2002-11-01,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9899,0.0100999999999999
+W2096401329,The local power demand estimation based on artificial neural network technique,10.1109/melcon.1998.699376,2002-11-27,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9947,0.0052999999999999
+W2099145072,Short term electric load forecasting using an adaptively trained layered perceptron,10.1109/ann.1991.213487,2002-12-09,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9947,0.0052999999999999
+W2102604180,Short-term power load forecasting based on autocorrelation function optimization,10.1109/mwscas.1994.519085,2002-12-17,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.989,0.011
+W2103066546,Real-time load forecasting by artificial neural networks,10.1109/pess.2000.867636,2002-11-07,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9854,0.0145999999999999
+W2111606817,Short-term power load forecasting by neural network with stochastic back-propagation learning algorithm,10.1109/pesw.2000.847623,2002-11-07,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9952,0.0048
+W2123792095,A review of ANN-based short-term load forecasting models,10.1109/ssst.1995.390613,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9975,0.0024999999999999
+W2125064888,Artificial neural network based electric peak load forecasting,10.1109/secon.1991.147742,2002-12-09,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9995,0.0004999999999999
+W2135612602,Artificial neural network based short term load forecasting,10.1109/tencon.1998.798287,2002-11-27,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.999,0.001
+W2138246535,Short term load forecasting with radial basis function network,10.1109/ptc.2001.964939,2002-11-13,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9979,0.0020999999999999
+W2143125414,Egyptian Unified Grid hourly load forecasting using artificial neural network,10.1109/ccece.1995.528151,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9736,0.0263999999999999
+W2149438377,NeuroDem-a neural network based short term demand forecaster,10.1109/ptc.2001.964736,2002-11-13,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9919,0.0080999999999999
+W2152871434,Next day peak load forecasting using a multilayer neural network with an additional learning,10.1109/ann.1993.264349,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9979,0.0020999999999999
+W2155540422,Artificial neural networks in short term load forecasting,10.1109/cca.1995.555704,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9544,0.0455999999999999
+W2155574666,Regularization of neural networks for improved load forecasting in power system,10.1109/icecs.2001.957443,2002-11-13,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9994,0.0006
+W2158494372,Practical application of object oriented techniques to designing neural networks for short-term electric load forecasting,10.1109/empd.1998.702746,2002-11-27,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9966,0.0033999999999999
+W2159026431,Short-term electric load forecasting using neural network models,10.1109/mwscas.1996.593237,2002-12-24,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9566,0.0433999999999999
+W2166764101,Next day's peak load forecasting using an artificial neural network,10.1109/ann.1993.264333,2002-12-30,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9992,0.0008
+W2168034189,Power load forecasting using neural canonical correlates,10.1109/icpr.2000.906110,2002-11-11,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9987,0.0012999999999999
+W2169111081,Short-term load forecasting by artificial neural networks using individual and collective data of preceding years,10.1109/ann.1993.264283,2002-12-31,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9908,0.0091999999999999
+W2545095530,Electric load forecasting using structure variable neural networks,10.1109/tencon.1993.320656,2002-12-30,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9983,0.0017
+W3144668397,Artificial Neural Network-Based Peak Load Forecasting Using Conjugate Gradient Methods,10.1109/mper.2002.4312410,2002-07-01,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.946,0.054
+W4255362688,Heterogeneous artificial neural network for short term electrical load forecasting,10.1109/pica.1995.515201,2002-11-19,2002,Tlate,2002,1986.0,2002.0,0.0,37.0,196.0,0.9992,0.0008
+W1976514586,Artificial neural networks as applied to long-term demand forecasting,10.1016/s0954-1810(98)00018-1,1999-04-01,1999,TODlate,1999,1995.0,2003.0,4.0,196.0,196.0,0.9941,0.0059
+W1487008820,Bayesian neural networks for electric load forecasting,10.1109/iconip.1999.844023,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9978,0.0021999999999999
+W1531606642,Electric load forecast for developing countries,10.1109/melecon.2002.1014623,2003-06-25,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9689,0.0311
+W1859799753,A neural network architecture for load forecasting,10.1109/ijcnn.1992.226948,2003-01-02,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9996,0.0003999999999999
+W2025036777,"Electric load forecasting for northern Vietnam, using an artificial neural network",10.1111/1468-0076.t01-1-00058,2003-06-01,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9938,0.0061999999999999
+W2120747018,Phase-space based short-term load forecasting for deregulated electric power industry,10.1109/ijcnn.1999.836210,2003-01-22,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9959,0.0040999999999999
+W2135827766,Regional load forecasting in Taiwan––applications of artificial neural networks,10.1016/s0196-8904(02)00225-x,2003-07-01,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9906,0.0093999999999999
+W2150138875,Artificial neural network short-term electrical load forecasting techniques,10.1109/tencon.1999.818707,2003-01-20,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9863,0.0137
+W2150200952,Application of a rule-based technique to weekly load forecast,10.1109/secon.1989.132399,2003-01-13,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9451,0.0548999999999999
+W2162418533,Use of ANNs for short-term load forecasting,10.1109/ccece.1999.808193,2003-01-20,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9991,0.0009
+W2170445236,A specification of neural network applications in the load forecasting problem,10.1109/cca.1992.269810,2003-01-02,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9986,0.0013999999999999
+W2488721824,Short-Term Load Forecasting For Energy Markets,10.1007/978-3-7908-1902-1_123,2003-01-01,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9187,0.0813
+W2540829045,A novel approach to long term load forecasting where functional relations and impact relations coexist,10.1109/ptc.1999.826469,2003-01-20,2003,Tlate,2003,1995.0,2003.0,0.0,196.0,196.0,0.9327,0.0673
+W1945417673,Evaluation of cosine radial basis function neural networks on electric power load forecasting,10.1109/ijcnn.2003.1223732,2004-03-23,2004,Tlate,2004,1995.0,2004.0,0.0,196.0,196.0,0.9992,0.0008
+W2127282537,Short-term electric load forecasting using an artificial neural network: case of Northern Vietnam,10.1002/er.980,2004-04-01,2004,Tlate,2004,1995.0,2004.0,0.0,196.0,196.0,0.9956,0.0043999999999999
+W1495379181,Next day peak load forecasting using an artificial neural network,10.1109/ijcnn.1993.717057,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9952,0.0048
+W1971223430,Short term load forecasting of Iran national power system using artificial neural network generation two,10.1109/ptc.2005.4524536,2005-06-01,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9975,0.0024999999999999
+W2003467015,Electric load analysis using an artificial neural network,10.1002/er.1054,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9934,0.0066
+W2048824863,Short-term electric power load forecasting based on cosine radial basis function neural networks: An experimental evaluation,10.1002/int.20084,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9995,0.0004999999999999
+W2059447477,Short term and medium term power distribution load forecasting by neural networks,10.1016/j.enconman.2004.07.005,2005-06-01,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9933,0.0067
+W2113527675,Similar day selecting based neural network model and its application in short-term load forecasting,10.1109/icmlc.2005.1527779,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9952,0.0048
+W2123789295,Short-term load forecasting using neural network with principal component analysis,10.1109/icmlc.2004.1380362,2005-02-22,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.992,0.008
+W2124207829,Load Forecasting Using Artificial Neural Network,10.1109/tencon.1991.712548,2005-08-24,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9865,0.0134999999999999
+W2128231097,Developing annual load duration curve using an intelligent technique,10.1109/psce.2004.1397567,2005-04-19,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9973,0.0027
+W2536579414,A Novel Approach for Electrical Load Forecasting Using Distributed Sensor Networks,10.1109/icisip.2005.1619434,2005-01-01,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9919,0.0080999999999999
+W4390011588,Forecasting the Daily Peak Load Using Artificial Neural Networks,10.30684/etj.24.10a.5,2005-10-25,2005,Tlate,2005,1995.0,2005.0,0.0,196.0,196.0,0.9482,0.0517999999999999
+W1540444376,Artificial Neural Networks Applied to Long-Term Electricity Demand Forecasting,10.1109/ichis.2004.27,2005-03-31,2005,TODlate,2005,2005.0,2006.0,1.0,693.0,196.0,0.9687,0.0312999999999999
+W1495575571,A New Approach to Load Forecasting: Using Semi-parametric Method and Neural Networks,10.1007/11893257_107,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9953,0.0047
+W1570245381,A hierarchical hybrid neural model with time integrators in long-term peak-load forecasting,10.1109/ijcnn.2005.1556396,2006-01-05,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9971,0.0029
+W1570695877,A Hybrid Neural Model in Long-Term Electrical Load Forecasting,10.1007/11840930_75,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9973,0.0027
+W1604238549,PRONÓSTICO DE CARGA A CORTO PLAZO UTILIZANDO REDES NEURONALES ARTIFICIALES,10.22517/23447214.6259,2006-01-12,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9714,0.0285999999999999
+W1608666167,Blind source separation for improved load forecasting in the power system,10.1109/ecctd.2005.1523060,2006-10-11,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.995,0.005
+W1978877613,Power Signal Predictions by Several Neural Models,10.2991/jcis.2006.284,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9861,0.0139
+W1984504793,Artificial Neural Networks Applied To Short Term Load Diagram Prediction,10.1109/neurel.2006.341217,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9944,0.0056
+W1985776722,A New Short Term Load Forecasting Using Multilayer Perceptron,10.1109/icinfa.2006.374131,2006-12-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9941,0.0059
+W1985847210,A Novel Model for Short Term Load Forecasting of Iran Power Network by Using Kohonen Neural Networks,10.1109/isie.2006.295831,2006-07-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9957,0.0042999999999999
+W2031155980,Short-term ANN load forecasting from limited data using generalization learning strategies,10.1016/j.neucom.2005.12.131,2006-12-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9979,0.0020999999999999
+W2031638483,Power Signal Forecasting by Neural Model with Different Layer Structures,10.1109/tencon.2006.343877,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9976,0.0023999999999999
+W2034371950,Grid Computing for Power and Automation Systems Implementations,10.1109/upec.2006.367773,2006-09-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9605,0.0394999999999999
+W2050268043,Short-term load forecast using trend information and process reconstruction,10.1002/er.1187,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9802,0.0198
+W2051592850,Application of Preconditioned RBFN to Temperature Forecasting for Short-term Load Forecasting,10.1109/tencon.2006.344005,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9924,0.0076
+W2053781649,A Neural Network Based Short Term Electric Load Forecasting in Ontario Canada,10.1109/cimca.2006.17,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9903,0.0097
+W2115510183,Mutual Information and Non-fixed ANNs for Daily Peak Load Forecasting,10.1109/psce.2006.296526,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9969,0.0030999999999999
+W2161602588,Peak Load Forecasting Using Hierarchical Clustering and RPROP Neural Network,10.1109/psce.2006.296528,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9976,0.0023999999999999
+W2177973767,Risk Quantification for ANN Based Short-Term Load Forecasting,10.1541/ieejpes.126.29,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9938,0.0061999999999999
+W2532814073,ANN-Based Risk Assessment for Short-Term Load Forecasting,10.1109/isap.2005.1599305,2006-03-21,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9899,0.0100999999999999
+W2535611289,Short Term Load Forecasting Using a Hybrid Neural Network,10.1109/pecon.2006.346632,2006-11-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9958,0.0041999999999999
+W2537273288,Complexity Control of Neural Models for Load Forecasting,10.1109/isap.2005.1599247,2006-03-21,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9991,0.0009
+W2541917694,Weekdays Load Forecasting in Mexico Using Artif1cial Neural Networks,10.1109/tdcla.2006.311619,2006-01-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9651,0.0349
+W3002077572,Developing Annual Load Duration Curve Using an Intelligent Technique,10.33899/rengj.2006.45324,2006-09-28,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9957,0.0042999999999999
+W4236053051,Grid Computing Solutions for Artificial Neural Network-based Electricity Market Forecasts,10.1109/ijcnn.2006.1716706,2006-10-30,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9539,0.0461
+W4254686082,Short-Term Load Forecasting Using System-Type Neural Network Architecture,10.1109/ijcnn.2006.1716450,2006-10-30,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9882,0.0118
+W84467594,Medium Term Electric Load Forecasting Using TLFN Neural Networks,10.15837/ijccc.2006.2.2282,2006-04-01,2006,Tlate,2006,1995.0,2006.0,0.0,196.0,196.0,0.9936,0.0063999999999999
+W1855574235,Neural Systems for Short-Term Forecasting of Electric Power Load,10.1007/978-3-540-71629-7_16,2007-07-03,2007,Tlate,2007,1995.0,2007.0,0.0,196.0,196.0,0.9678,0.0322
+W1968341031,Graphical Modeling for Selecting Input Variables of Short-term Load Forecasting,10.1109/pct.2007.4538466,2007-07-01,2007,Tlate,2007,1995.0,2007.0,0.0,196.0,196.0,0.9965,0.0034999999999999
+W2099737664,Effective model for next day load curve forecasting based upon combination of perceptron and kohonen ANNs applied to iran power network,10.1109/intlec.2007.4448780,2007-01-01,2007,Tlate,2007,1995.0,2007.0,0.0,196.0,196.0,0.9966,0.0033999999999999
+W2127091868,Approach to Daily Load Forecast of VSNN Based on Data Mining,10.1109/iciea.2007.4318432,2007-05-01,2007,Tlate,2007,1995.0,2007.0,0.0,196.0,196.0,0.9851,0.0149
+W2144660204,Long-term load forecasting via a hierarchical neural model with time integrators,10.1016/j.epsr.2006.03.014,2007-03-01,2007,Tlate,2007,1995.0,2007.0,0.0,196.0,196.0,0.9964,0.0036
+W2548899052,Long-Term Load Forecasting Using System Type Neural Network Architecture,10.1109/isap.2007.4441659,2007-11-01,2007,Tlate,2007,1995.0,2007.0,0.0,196.0,196.0,0.9924,0.0076
+W1858897164,Development of a Hybrid Intelligent System for Electrical Load Forecasting,10.1007/11874850_27,2006-01-01,2006,TODlate,2006,1986.0,2008.0,2.0,37.0,196.0,0.9733,0.0266999999999999
+W1516007323,A New Approach for Next Day Load Forecasting Integrating Artificial Neural Network Model with Weighted Frequency Bin Blocks,10.1007/978-3-540-69162-4_73,2008-07-31,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.988,0.012
+W1975527143,On the application of artificial neural network in analyzing and studying daily loads of Jordan power system plant,10.2298/csis0801127n,2008-01-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9894,0.0106
+W2018915553,Short-Term Load Forecasting Using Generalized Regression and Probabilistic Neural Networks in the Electricity Market,10.1016/j.tej.2008.09.016,2008-11-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9591,0.0409
+W2076715100,Dynamical prediction and pattern mapping in short-term load forecasting,10.1016/j.ijepes.2007.11.001,2008-01-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9753,0.0247
+W2076769467,Bayesian neural network approach to short time load forecasting,10.1016/j.enconman.2007.09.009,2008-05-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9984,0.0016
+W2097362161,ANN-based short-term load forecasting in Bogot&amp;#x00E1;,10.1109/tdc-la.2008.4641825,2008-08-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.991,0.009
+W2101876412,Feedforward neural network with a specialized architecture for estimation of the temperature influence on the electric load,10.1109/is.2008.4670444,2008-09-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9931,0.0069
+W2108985470,Learning Cooperation in Collaborative Grid Environments to Improve Cover Load Balancing Delivery,10.1109/wiiat.2008.38,2008-12-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9722,0.0278
+W2138599115,A variable structure neural network model for mid-term load forecasting of Iran national power system,10.1109/ijcnn.2008.4634158,2008-06-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9948,0.0051999999999999
+W2142220748,Risk quantification for ANN based short‐term load forecasting,10.1002/eej.20464,2008-10-17,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9955,0.0044999999999999
+W2152055312,Grouping model application on artificial neural networks for short-term load forecasting,10.1109/wcica.2008.4592799,2008-01-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.991,0.009
+W2155480061,Load forecasting with Neural Networks for Antioquia-Choco region.,10.1109/tdc-la.2008.4641765,2008-08-01,2008,Tlate,2008,1995.0,2008.0,0.0,196.0,196.0,0.9425,0.0574999999999999
+W1543337390,Short Term Load Forecasting (STLF) Using Artificial Neural Network Based Multiple Lags of Time Series,10.1007/978-3-642-03040-6_54,2009-01-01,2009,Tlate,2009,1995.0,2009.0,0.0,196.0,196.0,0.9962,0.0038
+W1997713395,Evolving RBF Predictive Models to Forecast the Portuguese Electricity Consumption,10.3182/20090921-3-tr-3005.00073,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,871.0,196.0,0.9856,0.0143999999999999
+W2033923462,An ARMA Cooperate with Artificial Neural Network Approach in Short-Term Load Forecasting,10.1109/icnc.2009.253,2009-01-01,2009,Tlate,2009,1995.0,2009.0,0.0,196.0,196.0,0.9825,0.0174999999999999
+W2110372111,Load forecasting based on neural networks and load profiling,10.1109/ptc.2009.5281832,2009-06-01,2009,Tlate,2009,1995.0,2009.0,0.0,196.0,196.0,0.9843,0.0157
+W2117818052,One day ahead load forecasting for electricity market of Iran by ANN,10.1109/powereng.2009.4915144,2009-03-01,2009,Tlate,2009,1995.0,2009.0,0.0,196.0,196.0,0.9905,0.0094999999999999
+W2129481162,Short Term Power Load Forecasting by Using Neural Models,10.1109/icicic.2009.330,2009-12-01,2009,Tlate,2009,1995.0,2009.0,0.0,196.0,196.0,0.9857,0.0142999999999999
+W2153697211,Short term load forecasting by ANN,10.1109/hima.2009.4937823,2009-03-01,2009,Tlate,2009,1995.0,2009.0,0.0,196.0,196.0,0.9888,0.0111999999999999
+W1974611595,Short-term load forecasting based on Bayesian neural networks learned by Hybrid Monte Carlo method,10.1109/icmlc.2010.5580844,2010-07-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9923,0.0077
+W1984288816,Research on power load forecasting based on combined model of Markov and BP neural networks,10.1109/wcica.2010.5554042,2010-07-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9805,0.0194999999999999
+W2027327378,Artificial neural network for load forecasting in smart grid,10.1109/icmlc.2010.5580713,2010-07-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9849,0.0151
+W2032161118,Short-Term Load Forecasting using Dynamic Neural Networks,10.1109/appeec.2010.5448644,2010-01-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9968,0.0031999999999999
+W2052545842,Non-stationary Signal Forecasting by Neural Network with Modified Neurons,10.1109/icmtma.2010.173,2010-03-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9922,0.0078
+W2076855907,A RBF network for short &amp;#x2014; Term Load forecast on microgrid,10.1109/icmlc.2010.5580712,2010-07-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9987,0.0012999999999999
+W2086999410,Comparing forecasting performances between multilayer feedforward neural network and recurrent neural network in Malaysia’s load,10.1080/09720502.2010.10700685,2010-04-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9844,0.0155999999999999
+W2117628797,Short Term Load Forecasting Using Probabilistic Neural Network Based Algorithm,10.1109/cicn.2010.36,2010-11-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9978,0.0021999999999999
+W2125637597,A Combination of Pruning Algorithm and Parallel Networks Structure to Increase the Generalization of Neural Networks Used for Short-Term Load Forecasting of Iran Power System,10.1109/appeec.2010.5448648,2010-01-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9927,0.0072999999999999
+W2532474388,Forecasting Turkey's short term hourly load with artificial neural networks,10.1049/cp.2010.0341,2010-01-01,2010,Tlate,2010,1995.0,2010.0,0.0,196.0,196.0,0.9601,0.0399
+W1775436012,Power load forecasting using extended normalised radial basis function networks,10.3233/jcm-2011-0389,2011-09-07,2011,Tlate,2011,1995.0,2011.0,0.0,196.0,196.0,0.9952,0.0048
+W2009464186,Multinodal Load Forecasting in Power Electric Systems Using a Neural Network with Radial Basis Function,10.4028/www.scientific.net/amr.217-218.39,2011-03-01,2011,Tlate,2011,1995.0,2011.0,0.0,196.0,196.0,0.9989,0.0010999999999999
+W2032778082,Preprocessing data for short-term load forecasting with a general regression neural network and a moving average filter,10.1109/ptc.2011.6019428,2011-06-01,2011,Tlate,2011,1995.0,2011.0,0.0,196.0,196.0,0.9839,0.0161
+W2047250275,Short-Term Load Forecasting using Dynamic Neural Networks,10.1541/ieejpes.131.181,2011-01-01,2011,Tlate,2011,1995.0,2011.0,0.0,196.0,196.0,0.9953,0.0047
+W2123826399,Analysis of Long Term Load Forecasting using Ann Technology,10.15373/2249555x/june2014/58,2011-10-01,2011,Tlate,2011,1995.0,2011.0,0.0,196.0,196.0,0.9772,0.0228
+W2141754715,Short-Term Multinodal Load Forecasting Using a Modified General Regression Neural Network,10.1109/tpwrd.2011.2166566,2011-10-01,2011,Tlate,2011,1995.0,2011.0,0.0,196.0,196.0,0.9828,0.0171999999999999
+W1534316855,Short term load forecasting for Iran National Power System and its regions using multi layer perceptron and fuzzy inference systems,10.1109/ijcnn.2005.1556316,2006-01-05,2006,TODlate,2006,2005.0,2012.0,6.0,694.0,196.0,0.9988,0.0011999999999999
+W1909454269,A Novel Electric Load Demand Forecaster Using Taguchi’s Method and Artificial Neural Network,10.2174/978160805126711201010180,2012-04-24,2012,Tlate,2012,1995.0,2012.0,0.0,196.0,196.0,0.9434,0.0565999999999999
+W2015974617,ANN application for the next day peak electricity load prediction,10.1109/neurel.2012.6420024,2012-09-01,2012,Tlate,2012,1995.0,2012.0,0.0,196.0,196.0,0.9953,0.0047
+W2054509547,Forecasting short term electric load based on stationary output of artificial neural network considering sequential process of feature extraction methods,10.1109/peoco.2012.6230913,2012-06-01,2012,Tlate,2012,1995.0,2012.0,0.0,196.0,196.0,0.9896,0.0103999999999999
+W2063920937,"Application of NARX based FFNN, SVR and ANN Fitting models for long term industrial load forecasting and their comparison",10.1109/isie.2012.6237191,2012-05-01,2012,Tlate,2012,1995.0,2012.0,0.0,196.0,196.0,0.9924,0.0076
+W2065933045,Selection of Hidden Layer Neurons and Best Training Method for FFNN in Application of Long Term Load Forecasting,10.2478/v10187-012-0023-9,2012-05-01,2012,Tlate,2012,1995.0,2012.0,0.0,196.0,196.0,0.9886,0.0113999999999999
+W2094626574,Assessing the relevance of load profiling information in electrical load forecasting based on neural network models,10.1016/j.ijepes.2012.02.008,2012-09-01,2012,Tlate,2012,1995.0,2012.0,0.0,196.0,196.0,0.984,0.016
+W1988908564,Daily Electric Load Forecasting Based on RBF Neural Network Models,10.5391/ijfis.2013.13.1.39,2013-03-30,2013,Tlate,2013,1995.0,2013.0,0.0,196.0,196.0,0.9899,0.0100999999999999
+W2000977257,A comparison of neural network backpropagation algorithms for electricity load forecasting,10.1109/iwies.2013.6698556,2013-11-01,2013,Tlate,2013,1995.0,2013.0,0.0,196.0,196.0,0.9984,0.0016
+W2083757957,Training sample dimensions impact on artificial neural network optimal structure,10.1109/eeeic.2013.6549608,2013-05-01,2013,Tlate,2013,1995.0,2013.0,0.0,196.0,196.0,0.9528,0.0472
+W2141789512,Short-Term Load Forecasting for Microgrids Based on Artificial Neural Networks,10.3390/en6031385,2013-03-05,2013,Tlate,2013,1995.0,2013.0,0.0,196.0,196.0,0.9961,0.0039
+W1591640099,A hybrid model for daily peak load power forecasting based on SAMBA and neural network,10.3233/ifs-131049,2014-01-01,2014,Tlate,2014,1995.0,2014.0,0.0,196.0,196.0,0.9939,0.0060999999999999
+W187171011,Daily Nigerian peak load forecasting using artificial neural network with seasonal indices,10.4314/njt.v33i1.15,2014-02-12,2014,Tlate,2014,1995.0,2014.0,0.0,196.0,196.0,0.9118,0.0881999999999999
+W2314141273,An Exploratory Analysis on Half-Hourly Electricity Load Patterns Leading to Higher Performances in Neural Network Predictions,10.5121/ijaia.2014.5303,2014-05-31,2014,Tlate,2014,1995.0,2014.0,0.0,196.0,196.0,0.9896,0.0103999999999999
+W2323256195,Short term electrical load forecasting using back propagation neural networks,10.1109/naps.2014.6965453,2014-09-01,2014,Tlate,2014,1995.0,2014.0,0.0,196.0,196.0,0.9943,0.0057
+W2334627281,A Study of a Next Day Electric Load Curve Forecasting Method and its Accuracy Improvement,10.1541/ieejpes.134.9,2014-01-01,2014,Tlate,2014,1995.0,2014.0,0.0,196.0,196.0,0.9828,0.0171999999999999
+W3005306132,A hybrid artificial-based model for accurate short term electric load prediction,10.5555/2699159.2699193,2014-11-01,2014,Tlate,2014,1995.0,2014.0,0.0,196.0,196.0,0.9704,0.0295999999999999
+W2101755156,Towards online operation of a RBF neural network model to forecast the Portuguese electricity consumption,10.1109/wisp.2011.6051697,2011-09-01,2011,TODlate,2011,1996.0,2015.0,4.0,242.0,196.0,0.9939,0.0060999999999999
+W1987143237,Neural network integrated with regression methods to forecast electrical load,10.1049/cp.2012.0105,2012-01-01,2012,TODlate,2012,1996.0,2015.0,3.0,242.0,196.0,0.9928,0.0071999999999999
+W1522614484,Domestic load forecasting using neural network and its use for missing data analysis,10.1109/atee.2015.7133866,2015-05-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9881,0.0119
+W1536110416,Efficient prediction of short term load using Chebyshev functional link artificial neural network,10.1109/iciiecs.2015.7193048,2015-03-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.998,0.002
+W1895638005,ANN backpropagation power consumption forecasting,10.1109/eurocon.2015.7313774,2015-09-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9898,0.0101999999999999
+W2027026439,Short-term Power Demand Forecasting using the Differential Polynomial Neural Network,10.1080/18756891.2015.1001952,2015-01-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.994,0.006
+W2114714511,Short-term load forecasting using mixed lazy learning method,10.3906/elk-1301-134,2015-01-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9942,0.0058
+W2188714433,Improved Neural Networks with Random Weights for Short-Term Load Forecasting,10.1371/journal.pone.0143175,2015-12-02,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9984,0.0016
+W2338117734,Short Term Load Forecasting in Electric Power Systems with Artificial Neural Networks,10.1007/978-3-319-15765-8_2,2015-01-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9947,0.0052999999999999
+W2547469151,Next day electric load forecasting using Artificial Neural Networks,10.1109/hnicem.2015.7393166,2015-12-01,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9782,0.0218
+W4300576896,Comparative Study of Short Term Load Forecasting Using Multilayer Feed Forward Neural Network With Back Propagation Learning and Radial Basis Functional Neural Network,10.18090/samriddhi.v7i1.3307,2015-06-25,2015,Tlate,2015,1995.0,2015.0,0.0,196.0,196.0,0.9601,0.0399
+W2536921129,Analysis and comparison of various methods available for load forecasting: An overview,10.1109/cipech.2014.7019112,2014-11-01,2014,TODlate,2014,1995.0,2016.0,2.0,196.0,196.0,0.9892,0.0108
+W2345122339,Short-term power load forecasting with ordinary differential equation substitutions of polynomial networks,10.1016/j.epsr.2016.04.003,2016-08-01,2016,Tlate,2016,1995.0,2016.0,0.0,196.0,196.0,0.9955,0.0044999999999999
+W2409478628,A Neural Approach to Electricity Demand Forecasting,10.1007/978-3-319-28495-8_12,2016-01-01,2016,Tlate,2016,1995.0,2016.0,0.0,196.0,196.0,0.9896,0.0103999999999999
+W2512630627,Short Term Load Forecasting Using ANN and Multiple Linear Regression,10.1109/cict.2016.44,2016-02-01,2016,Tlate,2016,1995.0,2016.0,0.0,196.0,196.0,0.996,0.004
+W2515078008,Neural networks for pattern-based short-term load forecasting: A comparative study,10.1016/j.neucom.2016.04.021,2016-09-01,2016,Tlate,2016,1995.0,2016.0,0.0,196.0,196.0,0.9965,0.0034999999999999
+W2071209415,Long-term load forecasting by a collaborative fuzzy-neural approach,10.1016/j.ijepes.2012.05.072,2012-12-01,2012,TODlate,2012,1995.0,2017.0,5.0,196.0,196.0,0.9966,0.0033999999999999
+W57396989,Neural Network Based Short-Term Electric Load Forecasting with Confidence Intervals,10.21528/cbrn1999-002,2016-03-17,2016,TODlate,2016,1995.0,2017.0,1.0,196.0,196.0,0.9983,0.0017
+W2607686132,Electric load forecasting by using dynamic neural network,10.1016/j.ijhydene.2017.03.101,2017-07-01,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.997,0.003
+W2738204435,Electrical Load Forecasting using GFF Neural Network-A Sensitivity Analysis Perspective,10.17485/ijst/2017/v10i25/112807,2017-02-01,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9876,0.0123999999999999
+W2738404992,Power Consumption Short Term Forecast Using Signal Auto Regressive Method,10.5958/2277-1581.2017.00036.5,2017-01-01,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9421,0.0578999999999999
+W2744529371,Online single-factor measured active nodal load forecasting in an electric power system,10.1117/12.2280887,2017-08-07,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9887,0.0112999999999999
+W2766836415,Hourly load forecasting of power system over Northeastern Thailand using artificial neural network,10.1109/ieecon.2017.8075729,2017-03-01,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9895,0.0104999999999999
+W2771601186,A hybrid method for short-term electricity consumption prediction,10.1109/iecon.2017.8217295,2017-10-01,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9913,0.0087
+W2783619280,Multiresolution process neural network and its learning algorithm,10.1109/icsai.2017.8248356,2017-11-01,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9936,0.0063999999999999
+W2784231961,24-Hour Load Forecasting Algorithm Using Artificial Neural Network in Summer Weekdays,10.5207/jieie.2017.31.12.113,2017-12-31,2017,Tlate,2017,1995.0,2017.0,0.0,196.0,196.0,0.9314,0.0686
+W2791718148,A novel Monte Carlo based neural network model for electricity load forecasting,10.1504/ijhpcn.2018.10011508,2018-01-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9957,0.0042999999999999
+W2796849503,An Application of Radial Basis Function Neural Network for Short Term Load Forecasting Solution,10.1166/asl.2018.12973,2018-10-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9903,0.0097
+W2890362952,Short-Term Load Forecasting Based on Elastic Net Improved GMDH and Difference Degree Weighting Optimization,10.3390/app8091603,2018-09-10,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9925,0.0074999999999999
+W2892965516,A Hybrid Model Based on Symbolic Regression and Neural Networks for Electricity Load Forecasting,10.1109/eem.2018.8469901,2018-06-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9981,0.0019
+W2893259238,Exploring Dynamic Factor Graphs for Forecasting Building Electrical Load,10.1109/spin.2018.8474048,2018-02-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9961,0.0039
+W2896295970,Load and electricity prices forecasting using Generalized Regression Neural Networks,10.1109/sest.2018.8495726,2018-09-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9992,0.0008
+W2902025189,Short Term Load Forecasting by Adaptive Neural Network,10.1088/1757-899x/449/1/012028,2018-11-29,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9875,0.0124999999999999
+W2904308980,Analysis of Short-Term Load Forecasting Using Artificial Neural Network Algorithm According to Normalization and Selection of Input Data on Weekdays,10.1109/appeec.2018.8566293,2018-10-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9903,0.0097
+W2904530125,Short Term Electric Load Forecasting of Kathmandu Valley of Nepal using Artificial Neural Network,10.3126/kjem.v1i1.22022,2018-12-14,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.937,0.0629999999999999
+W2907938777,Forecasting Electrical Demand in Morocco Using the Multiple Linear Regression and Artificial Neural Networks,10.2139/ssrn.3178721,2018-01-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.9023,0.0977
+W2944154966,"A Short-Term Load Forecasting of 33kV, 11kV and 415V Electrical Systems using HMLP Network",10.1109/smartnets.2018.8707383,2018-11-01,2018,Tlate,2018,1995.0,2018.0,0.0,196.0,196.0,0.993,0.007
+W2918953981,"Performance Analysis of Artificial Neural Networks Training Algorithms and Activation Functions in Day-Ahead Base, Intermediate, and Peak Load Forecasting",10.1007/978-3-030-12385-7_23,2019-02-02,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9894,0.0106
+W2943067124,Learning Vector Quantization Neural Network (LVQNN): Can it be implemented on the Forecasting Electrical Loads?,10.1088/1755-1315/248/1/012027,2019-04-30,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9914,0.0086
+W2954482555,Next-Hour Electrical Load Forecasting using an Artificial Neural Network: Applicability in the Philippines,10.30534/ijatcse/2019/77832019,2019-06-25,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9481,0.0518999999999999
+W2979447102,Electric Load Analysis and Forecasting Using Artificial Neural Networks,10.1109/icoei.2019.8862695,2019-04-01,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9765,0.0234999999999999
+W2982284196,Short-term forecasting of electric load based on Kalman filter with elastic net method,10.1088/1755-1315/354/1/012112,2019-10-01,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9762,0.0238
+W2982462986,Daily Peak Load Forecast Using Artificial Neural Network,10.11591/ijece.v9i4.pp2256-2263,2019-08-01,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9769,0.0231
+W2983713480,Short-Term Load Forecasting Using Hourly Temperature Sensitivity on Summer Weekdays,10.5370/kiee.2019.68.9.1045,2019-09-30,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9236,0.0764
+W2992859584,A Hybrid Model of Autoregressive Integrated Moving Average and Artificial Neural Network for Load Forecasting,10.14569/ijacsa.2019.0101103,2019-01-01,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9832,0.0168
+W2994816140,Short-Term Load Forecasting using Artificial Neural Networks and Multiple Linear Regression,10.1109/powerafrica.2019.8928857,2019-08-01,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9834,0.0165999999999999
+W2998736909,Teaching–Learning-Based Functional Link Artificial Neural Network for Short-Term Electrical Load Forecasting,10.1007/978-981-15-0633-8_42,2019-12-20,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9948,0.0051999999999999
+W3006488856,ERBFNN Based Electricity Load and Price Forecasting,10.1109/fit47737.2019.00044,2019-12-01,2019,Tlate,2019,1995.0,2019.0,0.0,196.0,196.0,0.9856,0.0143999999999999
+W2971994384,Electrical Charge of Niamey City Modelisation by Neural Network,10.11648/j.sjee.20190701.12,2019-01-01,2019,TODlate,2019,1995.0,2020.0,1.0,196.0,196.0,0.981,0.019
+W2999088795,Long-Term Load Forecasting Approach Using Dynamic Feed-Forward Back-Propagation Artificial Neural Network,10.1007/978-3-030-34050-6_11,2020-01-01,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9943,0.0057
+W3011592978,Application of Neural Networks to Power Systems for Electrical Load Forecasting,10.30732/rjet.20190802007,2020-01-27,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9941,0.0059
+W3013645199,Short Term Electricity Load Forecasting Through Machine Learning,10.1007/978-3-030-44289-7_40,2020-01-01,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9957,0.0042999999999999
+W3014932041,Medium term load demand forecast of Kano zone using neural network algorithms,10.12928/telkomnika.v18i4.14032,2020-08-01,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9847,0.0152999999999999
+W3021693722,Generalized Regression Neural Network For Long-Term Electricity Load Forecasting,10.1109/icosta48221.2020.1570611361,2020-02-01,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9943,0.0057
+W3033827294,A novel Monte Carlo-based neural network model for electricity load forecasting,10.1504/ijes.2020.107631,2020-01-01,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9955,0.0044999999999999
+W3045325249,Short Term Load Forecasting Using Artificial Neural Network & Time Series Methods,10.31873/ijeas.7.04.08,2020-04-30,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9647,0.0353
+W3049210701,Daily Load Curve Forecasting. Comparative Analysis: Conventional vs. Unconventional Methods,10.1007/978-3-030-51992-6_1,2020-08-15,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9873,0.0127
+W3106525249,Investigation of Weather Impact on Electric Load Power Forecasting based on Cascade Forward Neural Network Technique,10.1109/iccca49541.2020.9250777,2020-10-30,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9907,0.0092999999999999
+W3107863659,Improvement of forecasting and classification in smart metering systems using a neural compute stick,10.1109/ropec50909.2020.9258745,2020-11-04,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9913,0.0087
+W3123040016,Short-term electric load forecasting using neural networks: A comparative study,10.1109/tdla47668.2020.9326196,2020-09-28,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9972,0.0028
+W4253575337,Neural Nework-Based Time Series Methods for Load Forecasting,10.35940/ijrte.a2942.059120,2020-05-30,2020,Tlate,2020,1995.0,2020.0,0.0,196.0,196.0,0.9815,0.0184999999999999
+W3158485030,A comparative study of short-term load forecasting methods in distribution network,10.52111/qnjs.2021.15103,2021-02-25,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9779,0.0221
+W3176732697,Application of Elman and NCA to uncover most informative parameter for load forecasting,10.1109/ecti-con51831.2021.9454932,2021-05-19,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9852,0.0148
+W3185083282,A New Regression Model for Short Term Load Forecasting.(Dept.E),10.21608/bfemu.2021.185481,2021-07-26,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9704,0.0295999999999999
+W3187242807,A method for forecasting alpine area load based on artificial neural network model,10.1088/1742-6596/1994/1/012019,2021-08-01,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.993,0.007
+W3199970109,Hour-Ahead Electric Load Forecasting Using Artificial Neural Networks,10.1007/978-981-16-1781-2_73,2021-09-10,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.994,0.006
+W3216995131,Artificial Neural Network Modelling for Short Term Load Forecasting,10.1109/ict-pep53949.2021.9601105,2021-09-29,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9933,0.0067
+W4200430433,Comparison of Regression and Neural Network Model for Short Term Load Forecasting: A Case Study,10.3390/engproc2021012029,2021-12-24,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9961,0.0039
+W4211228818,Improving Short-term Output Power Forecasting Using Topological Data Analysis and Machine Learning,10.1109/icecet52533.2021.9698599,2021-12-09,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9777,0.0222999999999999
+W4214574353,Short-term Load Forecasting Method Based on Artificial Intelligence Highway Neural Network,10.1109/ei252483.2021.9713655,2021-10-22,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9938,0.0061999999999999
+W4236272540,Long-Term Power Load Forecasting via Sine Neural Network Using Multiple Functions Decomposition Method,10.1109/cac53003.2021.9728371,2021-10-22,2021,Tlate,2021,1995.0,2021.0,0.0,196.0,196.0,0.9903,0.0097
+W4205460871,Learning Vector Quantization based predictor model selection for hourly load demand forecasting,10.1016/j.asoc.2022.108421,2022-03-01,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9918,0.0081999999999999
+W4205474888,Performance analysis of artificial neural network models for hour-ahead electric load forecasting,10.1016/j.procs.2021.12.113,2022-01-01,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9916,0.0083999999999999
+W4220768229,Artificial neural network based short term electrical load forecasting,10.11591/ijpeds.v13.i1.pp586-593,2022-03-01,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9885,0.0114999999999999
+W4283387707,Short-term power system hourly load forecasting using artificial neural networks,10.37798/2017661-4107,2022-06-23,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9936,0.0063999999999999
+W4286217679,Application of Artificial Neural Network for Short Term Electricity Demand Forecasting,10.4038/kjms.v4i1.44,2022-07-19,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9789,0.0211
+W4293392642,An Effective Short-Term Electrical Load Forecasting Model: A Constructive Neural Network Approach,10.24018/ejeng.2022.7.4.2855,2022-08-02,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9852,0.0148
+W4309603435,Short Term Load Forecasting under extensive Power Outages using Domestic Energy Meter Load Profile; A case study,10.36909/jer.icepe.19559,2022-11-16,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9525,0.0474999999999999
+W4362014858,Short-term load forecasting using artificial neural network,10.26634/jps.10.1.18841,2022-01-01,2022,Tlate,2022,1995.0,2022.0,0.0,196.0,196.0,0.9898,0.0101999999999999
+W2019968694,Improving the Identification of RBF Predictive Models to Forecast the Portuguese Electricity Consumption,10.3182/20100329-3-pt-3006.00039,2010-01-01,2010,TODlate,2010,1995.0,2023.0,13.0,196.0,196.0,0.9941,0.0059
+W4387006109,Supervised Federated Neural Architecture Search and Its Application in Power System Forecasting,10.1109/pesgm52003.2023.10252675,2023-07-16,2023,Tlate,2023,1995.0,2023.0,0.0,196.0,196.0,0.9967,0.0032999999999999
+W4392174433,Short-Term Load Forecasting Using Nonlinear Dynamic Time Series Autoregressive with Feedback for AZADI Control-Station Erbil-Iraq,10.33103/uot.ijccce.23.4.3,2023-12-31,2023,Tlate,2023,1995.0,2023.0,0.0,196.0,196.0,0.9531,0.0469
+W4396766267,Adaptive Persistent Load Prediction Framework,10.1109/ei259745.2023.10512497,2023-12-15,2023,Tlate,2023,1995.0,2023.0,0.0,196.0,196.0,0.9571,0.0429
+W4391234540,Multi-layered perceptron network for short-term load forecasting,10.1088/1742-6596/2689/1/012005,2024-01-01,2024,Tlate,2024,1995.0,2024.0,0.0,196.0,196.0,0.9908,0.0091999999999999
+W4400624475,Load Forecasting using ANN,10.55041/ijsrem36484,2024-07-14,2024,Tlate,2024,1995.0,2024.0,0.0,196.0,196.0,0.9782,0.0218

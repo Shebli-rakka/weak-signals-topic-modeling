@@ -1,12 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2034734920,Optical Density Ratios of Human Immunodeficiency Virus Screening Tests from HIV-Seronegative Intravenous Drug Abusers,10.1089/aid.1989.5.367,1989-08-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,120.0,
-W2399909658,ChemInform Abstract: Search for Anti AIDS Drugs,10.1002/chin.198925351,1989-06-20,1989,TOAfirst,1989,1992.0,1992.0,3.0,120.0,120.0
-W1517095839,Antiviral Drugs: Molecular Modeling and QSAR.,10.21236/ada256419,1990-12-10,1990,TOAfirst,1990,1992.0,1992.0,2.0,120.0,
-W1542438560,Chapter 9 The Role of Exploratory Data Analysis in the Development of Novel Antiviral Compounds,10.1016/s0922-3487(08)70159-x,1990-01-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,120.0,
-W2032862135,"Using three-dimensional substructure searching to identify novel, non-peptidic inhibitors of HIV-1 protease",10.1016/0898-5529(90)90166-6,1990-01-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,120.0,120.0
-W2076779158,Electronic structure and hypolipidemic activity of phthalimide and related compounds. A QSAR study,10.1002/jcc.540110505,1990-06-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,120.0,
-W2083065483,Relative differences in the binding free energies of human immunodeficiency virus 1 protease inhibitors: a thermodynamic cycle-perturbation approach.,10.1073/pnas.88.22.10287,1991-11-15,1991,TOAfirst,1991,1992.0,1992.0,1.0,120.0,120.0
-W4231480000,Classification of biomolecules by information entropy,10.1051/jcp/1991882645,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,120.0,726.0
-W4254663546,A three-dimensional model to analyze drug-drug interactions,10.1016/0166-3542(91)90219-h,1991-04-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,120.0,120.0
-W2052288741,ChemInform Abstract: HIV Infection and AIDS. Biological Fundamentals and Chemotherapeutical Approaches,10.1002/chin.199229319,1992-07-21,1992,Tfirst,1992,1992.0,1992.0,0.0,120.0,120.0
-W2094473117,Structure-activity relationships for some anti-HIV drugs using electric field mapping,10.1016/0166-1280(92)87148-s,1992-12-01,1992,Tfirst,1992,1992.0,1992.0,0.0,120.0,120.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2034734920,Optical Density Ratios of Human Immunodeficiency Virus Screening Tests from HIV-Seronegative Intravenous Drug Abusers,10.1089/aid.1989.5.367,1989-08-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,116.0,116.0,0.9591,0.0409
+W2399909658,ChemInform Abstract: Search for Anti AIDS Drugs,10.1002/chin.198925351,1989-06-20,1989,TOAfirst,1989,1992.0,1992.0,3.0,116.0,116.0,0.9775,0.0224999999999999
+W1517095839,Antiviral Drugs: Molecular Modeling and QSAR.,10.21236/ada256419,1990-12-10,1990,TOAfirst,1990,1992.0,1992.0,2.0,116.0,116.0,0.9731,0.0269
+W1542438560,Chapter 9 The Role of Exploratory Data Analysis in the Development of Novel Antiviral Compounds,10.1016/s0922-3487(08)70159-x,1990-01-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,116.0,116.0,0.9897,0.0102999999999999
+W2032862135,"Using three-dimensional substructure searching to identify novel, non-peptidic inhibitors of HIV-1 protease",10.1016/0898-5529(90)90166-6,1990-01-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,116.0,116.0,0.9892,0.0108
+W2076779158,Electronic structure and hypolipidemic activity of phthalimide and related compounds. A QSAR study,10.1002/jcc.540110505,1990-06-01,1990,TOAfirst,1990,1992.0,1992.0,2.0,116.0,116.0,0.9988,0.0011999999999999
+W2083065483,Relative differences in the binding free energies of human immunodeficiency virus 1 protease inhibitors: a thermodynamic cycle-perturbation approach.,10.1073/pnas.88.22.10287,1991-11-15,1991,TOAfirst,1991,1992.0,1992.0,1.0,116.0,116.0,0.9966,0.0033999999999999
+W4231480000,Classification of biomolecules by information entropy,10.1051/jcp/1991882645,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,116.0,116.0,0.9614,0.0385999999999999
+W4254663546,A three-dimensional model to analyze drug-drug interactions,10.1016/0166-3542(91)90219-h,1991-04-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,116.0,116.0,0.9329,0.0671
+W2052288741,ChemInform Abstract: HIV Infection and AIDS. Biological Fundamentals and Chemotherapeutical Approaches,10.1002/chin.199229319,1992-07-21,1992,Tfirst,1992,1992.0,1992.0,0.0,116.0,116.0,0.9843,0.0157
+W2094473117,Structure-activity relationships for some anti-HIV drugs using electric field mapping,10.1016/0166-1280(92)87148-s,1992-12-01,1992,Tfirst,1992,1992.0,1992.0,0.0,116.0,116.0,0.9938,0.0061999999999999

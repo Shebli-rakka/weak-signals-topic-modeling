@@ -3,42 +3,42 @@
   "candidate_id": "T10320_neural_networks__W2136593597",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 59
+      "Tlate": 44
     },
-    "articles_at_topic_creation": 6,
-    "articles_in_same_final_topic": 65,
-    "articles_integrated_after_creation": 59,
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 55,
+    "articles_integrated_after_creation": 44,
     "creation_taxonomy_counts": {
-      "TOAfirst": 5,
-      "Tfirst": 1
+      "TOAfirst": 9,
+      "Tfirst": 2
     }
   },
   "date": "1989-01-01",
   "doi": "10.1111/j.1467-8640.1989.tb00314.x",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
-  "max_toafirst_votes": 8,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 6,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 5,
+  "n_supporting_settings": 13,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 164,
-    "hdbscan_min_cluster_size": 5,
-    "hdbscan_min_samples": 5,
+    "config_id": 177,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs5",
+    "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d5_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1989,
-    "TI": 1999.0,
-    "TT": 1999.0,
-    "final_global_topic_id": 791.0,
-    "global_topic_id_at_TI": 791.0,
-    "integration_delay_years": 10.0,
+    "TI": 2007.0,
+    "TT": 2007.0,
+    "final_global_topic_id": 765.0,
+    "global_topic_id_at_TI": 765.0,
+    "integration_delay_years": 18.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Learning and classification of monotonic ordinal concepts",

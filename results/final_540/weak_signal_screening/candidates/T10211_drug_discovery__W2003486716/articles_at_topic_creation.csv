@@ -1,14 +1,15 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2023585673,Optimized intermolecular potential functions for amides and peptides. Hydration of amides,10.1021/ja00292a007,1985-03-01,1985,TOAfirst,1985,2004.0,2004.0,19.0,322.0,322.0
-W2061022573,Complex systems in drug research: II. The ligand—active site—water confluence as a complex system,10.1002/cplx.6130010408,1996-03-01,1996,TOAfirst,1996,2004.0,2004.0,8.0,322.0,322.0
-W2121954997,Predicting conserved water-mediated and polar ligand interactions in proteins using a K-nearest-neighbors genetic algorithm,10.1006/jmbi.1996.0746,1997-01-01,1997,TOAfirst,1997,2004.0,2004.0,7.0,322.0,322.0
-W2028375832,Cluster analysis of consensus water sites in thrombin and trypsin shows conservation between serine proteases and contributions to ligand specificity,10.1002/pro.5560071002,1998-10-01,1998,TOAfirst,1998,2004.0,2004.0,6.0,322.0,322.0
-W2003486716,The particle concept: placing discrete water molecules during protein-ligand docking predictions,10.1002/(sici)1097-0134(19990101)34:13.0.co;2-1,1999-01-01,1999,TOAfirst,1999,2004.0,2004.0,5.0,322.0,322.0
-W2064922412,Molecular recognition—viewed through the eyes of the solvent,10.1016/s0301-4622(02)00165-5,2002-12-01,2002,TOAfirst,2002,2004.0,2004.0,2.0,322.0,322.0
-W1985032660,Role of Water Mediated Interactions in Protein−Protein Recognition Landscapes,10.1021/ja034729u,2003-07-01,2003,TOAfirst,2003,2004.0,2004.0,1.0,322.0,322.0
-W2037732343,Thermodynamic Contributions of the Ordered Water Molecule in HIV-1 Protease,10.1021/ja0299203,2003-05-10,2003,TOAfirst,2003,2004.0,2004.0,1.0,322.0,322.0
-W1571241443,GA-Facilitated Knowledge Discovery and Pattern Recognition Optimization Applied to the Biochemistry of Protein Solvation,10.1007/978-3-540-24854-5_43,2004-01-01,2004,Tfirst,2004,2004.0,2004.0,0.0,322.0,322.0
-W2050629267,"Simple, Intuitive Calculations of Free Energy of Binding for Protein−Ligand Complexes. 3. The Free Energy Contribution of Structural Water Molecules in HIV-1 Protease Complexes",10.1021/jm030596b,2004-07-29,2004,Tfirst,2004,2004.0,2004.0,0.0,322.0,322.0
-W2087186478,A new explicit hydration penalty score for ligand–protein interactions,10.1016/j.cplett.2004.10.019,2004-11-01,2004,Tfirst,2004,2004.0,2004.0,0.0,322.0,322.0
-W2092062183,Free Energy of Ligand Binding to Protein: Evaluation of the Contribution of Water Molecules by Computational Methods,10.2174/0929867043363929,2004-12-01,2004,Tfirst,2004,2004.0,2004.0,0.0,322.0,322.0
-W2131758362,Cluster analysis of water molecules in alanine racemase and their putative structural role,10.1093/protein/gzh033,2004-02-27,2004,Tfirst,2004,2004.0,2004.0,0.0,322.0,322.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2057678159,Predicting and analyzing determinants of water-mediated ligand recognition,10.1107/s0108767396095621,1996-08-08,1996,TOAfirst,1996,2008.0,2008.0,12.0,483.0,483.0,0.9621,0.0379
+W2061022573,Complex systems in drug research: II. The ligand—active site—water confluence as a complex system,10.1002/cplx.6130010408,1996-03-01,1996,TOAfirst,1996,2008.0,2008.0,12.0,483.0,483.0,0.9811,0.0189
+W2121954997,Predicting conserved water-mediated and polar ligand interactions in proteins using a K-nearest-neighbors genetic algorithm,10.1006/jmbi.1996.0746,1997-01-01,1997,TOAfirst,1997,2008.0,2008.0,11.0,483.0,483.0,0.9954,0.0046
+W2003486716,The particle concept: placing discrete water molecules during protein-ligand docking predictions,10.1002/(sici)1097-0134(19990101)34:13.0.co;2-1,1999-01-01,1999,TOAfirst,1999,2008.0,2008.0,9.0,483.0,483.0,0.9982,0.0018
+W2087186478,A new explicit hydration penalty score for ligand–protein interactions,10.1016/j.cplett.2004.10.019,2004-11-01,2004,TOAfirst,2004,2008.0,2008.0,4.0,483.0,483.0,0.9996,0.0003999999999999
+W2063535987,Modeling Water Molecules in Protein−Ligand Docking Using GOLD,10.1021/jm050543p,2005-09-14,2005,TOAfirst,2005,2008.0,2008.0,3.0,483.0,483.0,0.9999,9.9999999999989e-05
+W2167564554,Water: How to evaluate its contribution in protein–ligand interactions,10.1002/qua.20812,2005-09-26,2005,TOAfirst,2005,2008.0,2008.0,3.0,483.0,483.0,0.9993,0.0007
+W2037392720,Mapping the Energetics of Water–Protein and Water–Ligand Interactions with the “Natural” HINT Forcefield: Predictive Tools for Characterizing the Roles of Water in Biomolecules,10.1016/j.jmb.2006.01.053,2006-04-01,2006,TOAfirst,2006,2008.0,2008.0,2.0,483.0,483.0,0.9959,0.0040999999999999
+W2065009334,Classification of Water Molecules in Protein Binding Sites,10.1021/ja066980q,2007-02-09,2007,TOAfirst,2007,2008.0,2008.0,1.0,483.0,483.0,0.9997,0.0002999999999999
+W2169022004,Acidic groups docked to well defined wetted pockets at the core of the binding interface: A tale of scoring and missing protein interactions in CAPRI,10.1002/prot.21722,2007-10-31,2007,TOAfirst,2007,2008.0,2008.0,1.0,483.0,483.0,0.9996,0.0003999999999999
+W1971652848,Role of the Active-Site Solvent in the Thermodynamics of Factor Xa Ligand Binding,10.1021/ja0771033,2008-02-12,2008,Tfirst,2008,2008.0,2008.0,0.0,483.0,483.0,0.9986,0.0013999999999999
+W1992786240,Ligand−Protein Docking with Water Molecules,10.1021/ci700285e,2008-01-23,2008,Tfirst,2008,2008.0,2008.0,0.0,483.0,483.0,0.9996,0.0003999999999999
+W2077556050,Robust Classification of “Relevant” Water Molecules in Putative Protein Binding Sites,10.1021/jm701023h,2008-01-31,2008,Tfirst,2008,2008.0,2008.0,0.0,483.0,483.0,0.9986,0.0013999999999999
+W2154437204,Multi-body interactions in molecular docking: treatment of water molecules and multiple ligands,10.1186/1752-153x-2-s1-p5,2008-03-01,2008,Tfirst,2008,2008.0,2008.0,0.0,483.0,483.0,0.9986,0.0013999999999999

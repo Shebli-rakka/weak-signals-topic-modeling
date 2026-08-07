@@ -1,8 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1975328862,Excipients as stabilizers,10.1016/s1461-5347(99)00158-3,1999-06-01,1999,TOAfirst,1999,2017.0,2017.0,18.0,2100.0,214.0
-W2141181810,Excipients and Their Role in Approved Injectable Products: Current Usage and Future Directions,10.5731/pdajpst.2011.00634,2011-05-01,2011,TOAfirst,2011,2017.0,2017.0,6.0,2100.0,214.0
-W2088154359,Mediated Business Interactions: Intercultural Communication Between Speakers of Spanish,10.1016/j.pragma.2012.06.006,2012-08-01,2012,TOAfirst,2012,2017.0,2017.0,5.0,2100.0,214.0
-W2039367290,In vivo toxicology of excipients commonly employed in drug discovery in rats,10.1016/j.vascn.2013.02.009,2013-09-01,2013,TOAfirst,2013,2017.0,2017.0,4.0,2100.0,214.0
-W2075025746,Excipient pharmacokinetics and profiling,10.1016/j.ijpharm.2015.01.022,2015-03-01,2015,TOAfirst,2015,2017.0,2017.0,2.0,2100.0,214.0
-W2507829444,A Molecular Basis for Innovation in Drug Excipients,10.1002/cpt.458,2016-09-28,2016,TOAfirst,2016,2017.0,2017.0,1.0,2100.0,214.0
-W2567774772,Excipient Compatibility and Functionality,10.1016/b978-0-12-802447-8.00006-6,2017-01-01,2017,Tfirst,2017,2017.0,2017.0,0.0,2100.0,214.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1975328862,Excipients as stabilizers,10.1016/s1461-5347(99)00158-3,1999-06-01,1999,TOAfirst,1999,2019.0,2019.0,20.0,1056.0,1056.0,0.972,0.028
+W2141181810,Excipients and Their Role in Approved Injectable Products: Current Usage and Future Directions,10.5731/pdajpst.2011.00634,2011-05-01,2011,TOAfirst,2011,2019.0,2019.0,8.0,1056.0,1056.0,0.9249,0.0750999999999999
+W2039367290,In vivo toxicology of excipients commonly employed in drug discovery in rats,10.1016/j.vascn.2013.02.009,2013-09-01,2013,TOAfirst,2013,2019.0,2019.0,6.0,1056.0,1056.0,0.9933,0.0067
+W2012176985,Systemic delivery of alpha-asarone with Kolliphor HS 15 improves its safety and therapeutic effect on asthma,10.3109/10717544.2014.889776,2014-03-03,2014,TOAfirst,2014,2019.0,2019.0,5.0,1056.0,,0.9828,0.0171999999999999
+W2075025746,Excipient pharmacokinetics and profiling,10.1016/j.ijpharm.2015.01.022,2015-03-01,2015,TOAfirst,2015,2019.0,2019.0,4.0,1056.0,1056.0,0.9995,0.0004999999999999
+W2507829444,A Molecular Basis for Innovation in Drug Excipients,10.1002/cpt.458,2016-09-28,2016,TOAfirst,2016,2019.0,2019.0,3.0,1056.0,1056.0,0.9999,9.9999999999989e-05
+W2567774772,Excipient Compatibility and Functionality,10.1016/b978-0-12-802447-8.00006-6,2017-01-01,2017,TOAfirst,2017,2019.0,2019.0,2.0,1056.0,1056.0,0.9781,0.0219
+W2767968311,Molecular Electrophilicity Index - A Promising Descriptor for Predicting Toxicological Property,10.4172/jbb.1000356,2017-01-01,2017,TOAfirst,2017,2019.0,2019.0,2.0,1056.0,,0.9987,0.0012999999999999
+W2804456014,Novel excipients – Regulatory challenges and perspectives – The EU insight,10.1016/j.ijpharm.2018.05.048,2018-07-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,1056.0,1056.0,0.9524,0.0475999999999999
+W2901984249,Excipients: The Real Players behind Robust Formulation,10.5530/ijper.53.1.2,2019-01-04,2019,Tfirst,2019,2019.0,2019.0,0.0,1056.0,1056.0,0.9858,0.0141999999999999

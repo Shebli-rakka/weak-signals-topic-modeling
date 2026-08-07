@@ -1,0 +1,16 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1983881113,Real-Time Classification of Multiunit Neural Signals Using Reduced Feature Sets,10.1109/tbme.1981.324679,1981-12-01,1981,TOAfirst,1981,1992.0,1992.0,11.0,158.0,,0.9979,0.0020999999999999
+W1994740482,An Efficient Method for the Fourier Transform of a Neuronal Spike Train,10.3109/00207458208985921,1982-01-01,1982,TOAfirst,1982,1992.0,1992.0,10.0,158.0,155.0,0.9973,0.0027
+W2010022748,A microcomputer based system for spike processing at low cost,10.1016/0165-0270(83)90102-4,1983-09-01,1983,TOAfirst,1983,1992.0,1992.0,9.0,158.0,,0.9948,0.0051999999999999
+W2046622513,Detection of extracellular action potentials in noise for the control of microelectrode advancement,10.1016/0010-468x(83)90020-x,1983-08-01,1983,TOAfirst,1983,1992.0,1992.0,9.0,158.0,,0.9846,0.0153999999999999
+W2053985168,A computerized discriminator for action potentials,10.1016/0013-4694(83)90238-9,1983-11-01,1983,TOAfirst,1983,1992.0,1992.0,9.0,158.0,,0.9885,0.0114999999999999
+W1970239156,A computerized system for the detection and analysis of spontaneously occurring synaptic potentials,10.1016/0165-0270(85)90041-x,1985-03-01,1985,TOAfirst,1985,1992.0,1992.0,7.0,158.0,,0.9954,0.0046
+W2073715741,A Multichannel Counter/Timer Interface for the Acquisition of Neuronal Spike Trains,10.1109/tbme.1985.325553,1985-05-01,1985,TOAfirst,1985,1992.0,1992.0,7.0,158.0,,0.9822,0.0178
+W1986683741,A turbo pascal program for on line spike data acquisition and analysis using a standard serial port,10.1016/0165-0270(87)90021-5,1987-01-01,1987,TOAfirst,1987,1992.0,1992.0,5.0,158.0,,0.9938,0.0061999999999999
+W1966397619,"Unsupervised waveform classification for multi-neuron recordings: a real-time, software-based system. I. Algorithms and implementation",10.1016/0165-0270(88)90132-x,1988-10-01,1988,TOAfirst,1988,1992.0,1992.0,4.0,158.0,155.0,0.9927,0.0072999999999999
+W2034166378,"Unsupervised waveform classification for multi-neuron recordings: a real-time, software-based system. II. Performance comparison to other sorters",10.1016/0165-0270(88)90133-1,1988-10-01,1988,TOAfirst,1988,1992.0,1992.0,4.0,158.0,155.0,0.9942,0.0058
+W1994726561,Sorting action potentials one hundred channels at a time,10.1109/iembs.1992.5761725,1992-10-01,1992,Tfirst,1992,1992.0,1992.0,0.0,158.0,155.0,0.9748,0.0252
+W2024247114,Automatic wave form classification of extracellular multineuron recordings,10.1016/0165-0270(92)90055-i,1992-02-01,1992,Tfirst,1992,1992.0,1992.0,0.0,158.0,155.0,0.994,0.006
+W2050263293,Separation of synaptic and spike activity in intracellular recordings for selective analysis,10.1016/0165-0270(92)90138-4,1992-04-01,1992,Tfirst,1992,1992.0,1992.0,0.0,158.0,,0.9755,0.0244999999999999
+W2060601844,Automated segmentation of neural recordings for optimal on-line recognition of neural waveforms,10.1109/iembs.1992.5761587,1992-10-01,1992,Tfirst,1992,1992.0,1992.0,0.0,158.0,,0.9872,0.0128
+W2100767304,Recognition of multiunit neural signals,10.1109/10.142647,1992-07-01,1992,Tfirst,1992,1992.0,1992.0,0.0,158.0,,0.9813,0.0187

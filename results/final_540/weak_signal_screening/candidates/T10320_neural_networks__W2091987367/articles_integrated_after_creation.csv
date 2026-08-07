@@ -1,53 +1,80 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2006614859,Analysis of the process of visual pattern recognition by the neocognitron,10.1016/0893-6080(89)90041-5,1989-01-01,1989,Tlate,1989,1988.0,1989.0,0.0,149.0,3348.0
-W2085970251,Percognitron: Neocognitron coupled with perceptron,10.1109/ijcnn.1990.137928,1990-01-01,1990,Tlate,1990,1988.0,1990.0,0.0,149.0,3348.0
-W2058277178,&lt;title&gt;Generalized neocognitron model for facial recognition&lt;/title&gt;,10.1117/12.48401,1991-10-01,1991,Tlate,1991,1988.0,1991.0,0.0,149.0,3348.0
-W2165550102,Handwritten alphanumeric character recognition by the neocognitron,10.1109/72.97912,1991-05-01,1991,Tlate,1991,1988.0,1991.0,0.0,149.0,3348.0
-W82671344,"ACQUIRED STRUCTURE, ADAPTED PARAMETERS: MODIFICATIONS OF THE NEOCOGNITRON",10.1016/b978-0-444-89178-5.50030-0,1991-01-01,1991,Tlate,1991,1988.0,1991.0,0.0,149.0,3348.0
-W1556262934,Visual pattern recognition with neural networks,10.1007/3-540-56346-6_26,1992-01-01,1992,Tlate,1992,1988.0,1992.0,0.0,149.0,3348.0
-W2040627183,An adaptive algorithm for neocognitron to recognize analog images,10.1016/0893-6080(93)90022-o,1993-01-01,1993,Tlate,1993,1988.0,1993.0,0.0,149.0,3348.0
-W2088319429,"Comments on ""Optimal training of thresholded linear correlation classifiers"" [with reply]",10.1109/72.207625,1993-03-01,1993,Tlate,1993,1988.0,1993.0,0.0,149.0,3348.0
-W2021058423,A learning model of the feature-detecting cells for unsupervised pattern classification,10.1016/0167-8655(94)90155-4,1994-09-01,1994,Tlate,1994,1988.0,1994.0,0.0,149.0,3348.0
-W2027051739,A HYBRID COGNITIVE SYSTEM USING PRODUCTION RULES TO SYNTHESIZE NEOCOGNITRONS,10.1142/s0129065794000335,1994-12-01,1994,Tlate,1994,1988.0,1994.0,0.0,149.0,3348.0
-W2034410575,How to adjust the thresholds of feature‐extracting cells in the neocognitron,10.1002/scj.4690251009,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,149.0,3348.0
-W2064348701,INCORPORATING PRODUCTION RULES WITH SPATIAL INFORMATION ONTO A NEOCOGNITRON NEURAL NETWORK,10.1142/s0129065794000153,1994-06-01,1994,Tlate,1994,1988.0,1994.0,0.0,149.0,3348.0
-W2161370229,Neocognitron with dual C-cell layers,10.1016/0893-6080(94)90054-x,1994-01-01,1994,Tlate,1994,1988.0,1994.0,0.0,149.0,3348.0
-W1963492712,Neocognitron learning by backpropagation,10.1002/scj.4690260502,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,149.0,3348.0
-W2039398430,A modified s neuron and its application to scale-invariant classification,10.1016/0031-3203(94)00018-h,1995-09-01,1995,Tlate,1995,1988.0,1995.0,0.0,149.0,3348.0
-W2039685156,Training the neocognitron network using design of experiments,10.1016/0954-1810(95)95752-r,1995-01-01,1995,Tlate,1995,1988.0,1995.0,0.0,149.0,3348.0
-W2026355455,Modified neocognitron for improved 2-D pattern recognition,10.1049/ip-vis:19960369,1996-01-01,1996,Tlate,1996,1988.0,1996.0,0.0,149.0,3348.0
-W2147058660,Use of different thresholds in learning and recognition,10.1016/0925-2312(94)00065-4,1996-05-01,1996,Tlate,1996,1988.0,1996.0,0.0,149.0,3348.0
-W2154059084,An evaluation of the neocognitron,10.1109/72.623211,1997-09-01,1997,Tlate,1997,1988.0,1997.0,0.0,149.0,3348.0
-W2091969937,NEOCOGNITRON'S PARAMETER TUNING BY GENETIC ALGORITHMS,10.1142/s012906579900054x,1999-12-01,1999,Tlate,1999,1988.0,1999.0,0.0,149.0,3348.0
-W2106076725,Sensitivity analysis of neocognitron,10.1109/5326.760568,1999-05-01,1999,Tlate,1999,1988.0,1999.0,0.0,149.0,3348.0
-W1574636741,Neocognitron of a New Version: Handwritten Digit Recognition,10.1007/3-540-44668-0_136,2001-01-01,2001,Tlate,2001,1988.0,2001.0,0.0,149.0,3348.0
-W1584985141,Neural network-based regions detection,10.1109/icnn.1995.487374,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W1851993448,A new feature extraction method by neural networks,10.1109/iscas.1990.112704,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W1926315072,COGNI-neocognitron simulation software,10.1109/cnna.1990.207508,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W2102924567,"An application of ""neocognitron"" neural network for integral chip image processing",10.1109/idaacs.2001.942014,2002-11-13,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W2111097958,Optimization of a cognitron type neural network,10.1109/secon.1991.147855,2002-12-09,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W2118238379,Training neocognitron to recognize handwritten digits in the real world,10.1109/aispas.1997.581680,2002-11-22,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W2129844080,"Distortion-tolerance curve of the neocognitron with various structures, including pyramid",10.1109/icpr.1990.118241,2002-12-04,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W2130559408,A neocognitron synthesized by production rule for handwritten character recognition,10.1109/inbs.1995.404260,2002-11-19,2002,Tlate,2002,1988.0,2002.0,0.0,149.0,3348.0
-W2103118635,Neocognitron capable of incremental learning,10.1109/iconip.2002.1198990,2003-08-27,2003,Tlate,2003,1988.0,2003.0,0.0,149.0,3348.0
-W2113625916,Neocognitron for handwritten digit recognition,10.1016/s0925-2312(02)00614-8,2003-04-01,2003,Tlate,2003,1988.0,2003.0,0.0,149.0,3348.0
-W2131000380,Improved neocognitron with bend-detecting cells,10.1109/ijcnn.1992.227343,2003-01-02,2003,Tlate,2003,1988.0,2003.0,0.0,149.0,3348.0
-W2069735525,Neocognitron capable of incremental learning,10.1016/s0893-6080(03)00078-9,2004-01-01,2004,Tlate,2004,1988.0,2004.0,0.0,149.0,3348.0
-W2134184411,Interpolating vectors for robust pattern recognition,10.1016/j.neunet.2007.06.003,2007-10-01,2007,Tlate,2007,1988.0,2007.0,0.0,149.0,3348.0
-W2165099767,Robust Pattern Recognition by Interpolating Vectors,10.1109/ijcnn.2007.4370941,2007-08-01,2007,Tlate,2007,1988.0,2007.0,0.0,149.0,3348.0
-W1484608980,Recent Advances in the Neocognitron,10.1007/978-3-540-69158-7_107,2008-07-31,2008,Tlate,2008,2005.0,2008.0,0.0,1654.0,3348.0
-W1512908718,Recent Studies Around the Neocognitron,10.1007/978-3-540-69158-7_109,2008-07-31,2008,Tlate,2008,2005.0,2008.0,0.0,1654.0,3348.0
-W1552347138,Interpolating Vectors: Powerful Algorithm for Pattern Recognition,10.1007/978-3-540-69162-4_1,2008-07-31,2008,Tlate,2008,2005.0,2008.0,0.0,1654.0,3348.0
-W1504597845,Increased Robustness against Background Noise: Pattern Recognition by a Neocognitron,10.1007/978-3-642-17534-3_71,2010-01-01,2010,Tlate,2010,2007.0,2010.0,0.0,1926.0,3348.0
-W2023630909,Increasing robustness against background noise: Visual pattern recognition by a neocognitron,10.1016/j.neunet.2011.03.017,2011-09-01,2011,Tlate,2011,2005.0,2011.0,0.0,1654.0,3348.0
-W4255713079,Neocognitron Trained by Winner-Kill-Loser with Triple Threshold,10.1007/978-3-642-24958-7_73,2011-01-01,2011,Tlate,2011,2005.0,2011.0,0.0,1654.0,3348.0
-W2072690564,Online learning of feature detectors from natural images with the probabilistic WKL rule,10.1109/scis-isis.2012.6505397,2012-11-01,2012,Tlate,2012,2005.0,2012.0,0.0,1654.0,3348.0
-W2063063428,Training multi-layered neural network neocognitron,10.1016/j.neunet.2013.01.001,2013-04-01,2013,Tlate,2013,2005.0,2013.0,0.0,1654.0,3348.0
-W1859349400,Neocognitron trained by winner-kill-loser with triple threshold,10.1016/j.neucom.2012.05.038,2014-04-01,2014,Tlate,2014,2005.0,2014.0,0.0,1654.0,3348.0
-W2142081589,Noise tolerance in a Neocognitron-like network,10.1016/j.neunet.2013.09.007,2014-01-01,2014,Tlate,2014,2005.0,2014.0,0.0,1654.0,3348.0
-W351354842,One-Shot Learning with Feedback for Multi-layered Convolutional Network,10.1007/978-3-319-11179-7_37,2014-01-01,2014,Tlate,2014,2005.0,2014.0,0.0,1654.0,3348.0
-W2556569245,Margined Winner-Take-All: New learning rule for pattern recognition,10.1109/ijcnn.2016.7727304,2016-07-01,2016,Tlate,2016,2007.0,2016.0,0.0,1926.0,3348.0
-W2767921883,Margined winner-take-all: New learning rule for pattern recognition,10.1016/j.neunet.2017.10.005,2018-01-01,2018,Tlate,2018,2007.0,2018.0,0.0,1926.0,3348.0
-W2971289628,Efficient IntVec: High recognition rate with reduced computational cost,10.1016/j.neunet.2019.08.024,2019-11-01,2019,Tlate,2019,2007.0,2019.0,0.0,1926.0,3348.0
-W2976216312,Recent advances in the deep CNN neocognitron,10.1587/nolta.10.304,2019-01-01,2019,Tlate,2019,2007.0,2019.0,0.0,1926.0,3348.0
-W3118389228,Artificial Vision by Deep CNN Neocognitron,10.1109/tsmc.2020.3042785,2021-01-01,2021,Tlate,2021,2005.0,2021.0,0.0,1654.0,3348.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1969779243,A Connectionist Structured Object Recognizer For Noisy Images,10.1117/12.946993,1988-03-29,1988,Tlate,1988,1987.0,1988.0,0.0,85.0,2674.0,0.9732,0.0268
+W1995126575,Classification of patterns using a self-organizing neural network,10.1016/0893-6080(88)90026-3,1988-01-01,1988,Tlate,1988,1987.0,1988.0,0.0,85.0,2674.0,0.9896,0.0103999999999999
+W2000785967,Simulation and implementation considerations with classification networks,10.1016/0893-6080(88)90565-5,1988-01-01,1988,Tlate,1988,1987.0,1988.0,0.0,85.0,2674.0,0.9839,0.0161
+W2068470708,Neocognitron: A hierarchical neural network capable of visual pattern recognition,10.1016/0893-6080(88)90014-7,1988-01-01,1988,Tlate,1988,1987.0,1988.0,0.0,85.0,2674.0,0.9932,0.0068
+W2006614859,Analysis of the process of visual pattern recognition by the neocognitron,10.1016/0893-6080(89)90041-5,1989-01-01,1989,Tlate,1989,1987.0,1989.0,0.0,85.0,2674.0,0.9774,0.0225999999999999
+W2055550204,An extended model of the neocognitron for pattern partitioning and pattern composition,10.1109/ijcnn.1989.118709,1989-01-01,1989,Tlate,1989,1987.0,1989.0,0.0,85.0,2674.0,0.9969,0.0030999999999999
+W2019970311,A two-dimensional shift invariant image classification neural network which overcomes the stability/plasticity dilemma,10.1109/ijcnn.1990.137798,1990-01-01,1990,Tlate,1990,1987.0,1990.0,0.0,85.0,2674.0,0.9987,0.0012999999999999
+W2030565235,REALIZATION OF A NEURAL NETWORK MODEL NEOCOGNITRON ON A HYPERCUBE PARALLEL COMPUTER,10.1142/s0129053390000029,1990-03-01,1990,Tlate,1990,1987.0,1990.0,0.0,85.0,2674.0,0.9697,0.0302999999999999
+W2057557857,&lt;title&gt;Analog hardware implementation of neocognitron networks&lt;/title&gt;,10.1117/12.21176,1990-08-01,1990,Tlate,1990,1987.0,1990.0,0.0,85.0,2674.0,0.9812,0.0188
+W2085970251,Percognitron: Neocognitron coupled with perceptron,10.1109/ijcnn.1990.137928,1990-01-01,1990,Tlate,1990,1987.0,1990.0,0.0,85.0,2674.0,0.998,0.002
+W4321265514,Optoelectronic implementation of neocognitron for pattern recognition,10.1364/oam.1990.mvv10,1990-01-01,1990,Tlate,1990,1987.0,1990.0,0.0,85.0,2674.0,0.9811,0.0189
+W1760123724,Rotation invariant neocognitron,10.1109/ijcnn.1991.170717,1991-01-01,1991,Tlate,1991,1987.0,1991.0,0.0,85.0,2674.0,0.9777,0.0222999999999999
+W2058277178,&lt;title&gt;Generalized neocognitron model for facial recognition&lt;/title&gt;,10.1117/12.48401,1991-10-01,1991,Tlate,1991,1987.0,1991.0,0.0,85.0,2674.0,0.9179,0.0820999999999999
+W2165550102,Handwritten alphanumeric character recognition by the neocognitron,10.1109/72.97912,1991-05-01,1991,Tlate,1991,1987.0,1991.0,0.0,85.0,2674.0,0.9576,0.0423999999999999
+W82671344,"ACQUIRED STRUCTURE, ADAPTED PARAMETERS: MODIFICATIONS OF THE NEOCOGNITRON",10.1016/b978-0-444-89178-5.50030-0,1991-01-01,1991,Tlate,1991,1987.0,1991.0,0.0,85.0,2674.0,0.9945,0.0054999999999999
+W1556262934,Visual pattern recognition with neural networks,10.1007/3-540-56346-6_26,1992-01-01,1992,Tlate,1992,1987.0,1992.0,0.0,85.0,2674.0,0.9873,0.0127
+W2027367059,Neocognitron of a neural network for seismic pattern recognition,10.1190/1.1822062,1992-01-01,1992,Tlate,1992,1987.0,1992.0,0.0,85.0,2674.0,0.9978,0.0021999999999999
+W2054755870,&lt;title&gt;Study of the neural network application in handwritten-digit recognition&lt;/title&gt;,10.1117/12.130874,1992-12-16,1992,Tlate,1992,1987.0,1992.0,0.0,85.0,2674.0,0.9605,0.0394999999999999
+W1973304434,&lt;title&gt;Shift-invariant optical neural network with holographic bipolar synapses&lt;/title&gt;,10.1117/12.160313,1993-10-25,1993,Tlate,1993,1987.0,1993.0,0.0,85.0,2674.0,0.9817,0.0182999999999999
+W1985382669,Summary of the interactive neocognitron: an environment for pattern classification performance enhancement,10.1006/jmca.1993.1019,1993-04-01,1993,Tlate,1993,1987.0,1993.0,0.0,85.0,2674.0,0.9304,0.0696
+W2040627183,An adaptive algorithm for neocognitron to recognize analog images,10.1016/0893-6080(93)90022-o,1993-01-01,1993,Tlate,1993,1987.0,1993.0,0.0,85.0,2674.0,0.9967,0.0032999999999999
+W2088319429,"Comments on ""Optimal training of thresholded linear correlation classifiers"" [with reply]",10.1109/72.207625,1993-03-01,1993,Tlate,1993,1987.0,1993.0,0.0,85.0,2674.0,0.9985,0.0014999999999999
+W2092662386,MAGNOCELLULAR PATHWAY FOR ROTATION INVARIANT NEOCOGNITRON,10.1142/s0129065793000067,1993-03-01,1993,Tlate,1993,1987.0,1993.0,0.0,85.0,2674.0,0.9463,0.0536999999999999
+W4210676491,Optical implementation of a shift-invariant neocognitron,10.1117/12.983186,1993-02-02,1993,Tlate,1993,1987.0,1993.0,0.0,85.0,2674.0,0.9706,0.0293999999999999
+W2027051739,A HYBRID COGNITIVE SYSTEM USING PRODUCTION RULES TO SYNTHESIZE NEOCOGNITRONS,10.1142/s0129065794000335,1994-12-01,1994,Tlate,1994,1980.0,1994.0,0.0,9.0,2674.0,0.9683,0.0316999999999999
+W2034410575,How to adjust the thresholds of feature‐extracting cells in the neocognitron,10.1002/scj.4690251009,1994-01-01,1994,Tlate,1994,1980.0,1994.0,0.0,9.0,2674.0,0.9741,0.0259
+W2064348701,INCORPORATING PRODUCTION RULES WITH SPATIAL INFORMATION ONTO A NEOCOGNITRON NEURAL NETWORK,10.1142/s0129065794000153,1994-06-01,1994,Tlate,1994,1980.0,1994.0,0.0,9.0,2674.0,0.9748,0.0252
+W2161370229,Neocognitron with dual C-cell layers,10.1016/0893-6080(94)90054-x,1994-01-01,1994,Tlate,1994,1980.0,1994.0,0.0,9.0,2674.0,0.9853,0.0147
+W1963492712,Neocognitron learning by backpropagation,10.1002/scj.4690260502,1995-01-01,1995,Tlate,1995,1987.0,1995.0,0.0,85.0,2674.0,0.9989,0.0010999999999999
+W2039398430,A modified s neuron and its application to scale-invariant classification,10.1016/0031-3203(94)00018-h,1995-09-01,1995,Tlate,1995,1987.0,1995.0,0.0,85.0,2674.0,0.9996,0.0003999999999999
+W2039685156,Training the neocognitron network using design of experiments,10.1016/0954-1810(95)95752-r,1995-01-01,1995,Tlate,1995,1987.0,1995.0,0.0,85.0,2674.0,0.9904,0.0096
+W2026355455,Modified neocognitron for improved 2-D pattern recognition,10.1049/ip-vis:19960369,1996-01-01,1996,Tlate,1996,1987.0,1996.0,0.0,85.0,2674.0,0.9996,0.0003999999999999
+W2147058660,Use of different thresholds in learning and recognition,10.1016/0925-2312(94)00065-4,1996-05-01,1996,Tlate,1996,1987.0,1996.0,0.0,85.0,2674.0,0.9996,0.0003999999999999
+W2015667814,&lt;title&gt;Application of the Neocognitron to target identification&lt;/title&gt;,10.1117/12.271489,1997-04-04,1997,Tlate,1997,1980.0,1997.0,0.0,9.0,2674.0,0.9553,0.0446999999999999
+W2096728756,Enhancing flexibility of vision‐based robots using an artificial neural network approach,10.1108/09576069710158790,1997-02-01,1997,Tlate,1997,1980.0,1997.0,0.0,9.0,2674.0,0.9952,0.0048
+W2150803322,Marr's Theory of the Neocortex as a Self-Organizing Neural Network,10.1162/neco.1997.9.4.911,1997-05-01,1997,Tlate,1997,1980.0,1997.0,0.0,9.0,2674.0,0.9935,0.0064999999999999
+W2154059084,An evaluation of the neocognitron,10.1109/72.623211,1997-09-01,1997,Tlate,1997,1980.0,1997.0,0.0,9.0,2674.0,0.9962,0.0038
+W2091969937,NEOCOGNITRON'S PARAMETER TUNING BY GENETIC ALGORITHMS,10.1142/s012906579900054x,1999-12-01,1999,Tlate,1999,1987.0,1999.0,0.0,85.0,2674.0,0.9894,0.0106
+W2106076725,Sensitivity analysis of neocognitron,10.1109/5326.760568,1999-05-01,1999,Tlate,1999,1987.0,1999.0,0.0,85.0,2674.0,0.999,0.001
+W2105141346,A novel feature recognition neural network and its application to character recognition,10.1109/34.273711,1994-01-01,1994,TODlate,1994,1988.0,2000.0,6.0,101.0,2674.0,0.9996,0.0003999999999999
+W2116850143,Identification of complex shapes using a self organizing neural system,10.1109/72.857772,2000-07-01,2000,Tlate,2000,1987.0,2000.0,0.0,85.0,2674.0,0.9945,0.0054999999999999
+W1574636741,Neocognitron of a New Version: Handwritten Digit Recognition,10.1007/3-540-44668-0_136,2001-01-01,2001,Tlate,2001,1987.0,2001.0,0.0,85.0,2674.0,0.9904,0.0096
+W1499951804,Neocognitron-Type Network for Recognizing Rotated and Shifted Patterns with Reduction of Resources,10.1007/3-540-45720-8_25,2001-01-01,2001,TODlate,2001,1987.0,2002.0,1.0,85.0,2674.0,0.9979,0.0020999999999999
+W1926315072,COGNI-neocognitron simulation software,10.1109/cnna.1990.207508,2002-12-04,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9213,0.0786999999999999
+W1958326397,Winner-take-all neural network for visual handwritten character recognition,10.1109/nrsc.1996.551115,2002-12-24,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9991,0.0009
+W2102924567,"An application of ""neocognitron"" neural network for integral chip image processing",10.1109/idaacs.2001.942014,2002-11-13,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9913,0.0087
+W2111097958,Optimization of a cognitron type neural network,10.1109/secon.1991.147855,2002-12-09,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9903,0.0097
+W2111340299,Implementation of a 3-D model for neocognitron,10.1109/icnn.1996.548998,2002-12-24,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9919,0.0080999999999999
+W2118238379,Training neocognitron to recognize handwritten digits in the real world,10.1109/aispas.1997.581680,2002-11-22,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9899,0.0100999999999999
+W2129844080,"Distortion-tolerance curve of the neocognitron with various structures, including pyramid",10.1109/icpr.1990.118241,2002-12-04,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9951,0.0049
+W2130559408,A neocognitron synthesized by production rule for handwritten character recognition,10.1109/inbs.1995.404260,2002-11-19,2002,Tlate,2002,1987.0,2002.0,0.0,85.0,2674.0,0.9988,0.0011999999999999
+W2106606153,Neural network application to container number recognition,10.1109/cmpsac.1990.139350,2002-12-04,2002,TODlate,2002,1987.0,2003.0,1.0,85.0,2674.0,0.9966,0.0033999999999999
+W2100131879,A shape cognitron neural network for breast cancer detection,10.1109/ijcnn.2002.1005580,2003-06-25,2003,Tlate,2003,1987.0,2003.0,0.0,85.0,2674.0,0.9929,0.0070999999999999
+W2103118635,Neocognitron capable of incremental learning,10.1109/iconip.2002.1198990,2003-08-27,2003,Tlate,2003,1987.0,2003.0,0.0,85.0,2674.0,0.993,0.007
+W2113625916,Neocognitron for handwritten digit recognition,10.1016/s0925-2312(02)00614-8,2003-04-01,2003,Tlate,2003,1987.0,2003.0,0.0,85.0,2674.0,0.999,0.001
+W2116981838,Staged training of Neocognitron by evolutionary algorithms,10.1109/cec.1999.785515,2003-01-20,2003,Tlate,2003,1987.0,2003.0,0.0,85.0,2674.0,0.9552,0.0447999999999999
+W2131000380,Improved neocognitron with bend-detecting cells,10.1109/ijcnn.1992.227343,2003-01-02,2003,Tlate,2003,1987.0,2003.0,0.0,85.0,2674.0,0.9847,0.0152999999999999
+W2001968625,Character recognition with neural networks,10.1016/0925-2312(92)90028-n,1992-08-01,1992,TODlate,1992,1987.0,2004.0,12.0,85.0,2674.0,0.9699,0.0301
+W2069735525,Neocognitron capable of incremental learning,10.1016/s0893-6080(03)00078-9,2004-01-01,2004,Tlate,2004,1987.0,2004.0,0.0,85.0,2674.0,0.993,0.007
+W2126946442,A framework for neural networks simulation and visualization - neocognitron case,10.1109/icip.2005.1530434,2005-01-01,2005,Tlate,2005,1987.0,2005.0,0.0,85.0,2674.0,0.995,0.005
+W2165099767,Robust Pattern Recognition by Interpolating Vectors,10.1109/ijcnn.2007.4370941,2007-08-01,2007,Tlate,2007,2002.0,2007.0,0.0,940.0,2674.0,0.999,0.001
+W2134184411,Interpolating vectors for robust pattern recognition,10.1016/j.neunet.2007.06.003,2007-10-01,2007,TODlate,2007,2002.0,2008.0,1.0,940.0,2674.0,0.9991,0.0009
+W1484608980,Recent Advances in the Neocognitron,10.1007/978-3-540-69158-7_107,2008-07-31,2008,Tlate,2008,2002.0,2008.0,0.0,940.0,2674.0,0.9823,0.0177
+W1512908718,Recent Studies Around the Neocognitron,10.1007/978-3-540-69158-7_109,2008-07-31,2008,Tlate,2008,2002.0,2008.0,0.0,940.0,2674.0,0.9853,0.0147
+W1552347138,Interpolating Vectors: Powerful Algorithm for Pattern Recognition,10.1007/978-3-540-69162-4_1,2008-07-31,2008,Tlate,2008,2002.0,2008.0,0.0,940.0,2674.0,0.9984,0.0016
+W1504597845,Increased Robustness against Background Noise: Pattern Recognition by a Neocognitron,10.1007/978-3-642-17534-3_71,2010-01-01,2010,Tlate,2010,1987.0,2010.0,0.0,85.0,2674.0,0.9949,0.0050999999999999
+W1994605718,Neocognitron and the Map Transformation Cascade,10.1016/j.neunet.2009.09.004,2010-01-01,2010,Tlate,2010,1987.0,2010.0,0.0,85.0,2674.0,0.9954,0.0046
+W2159368551,Recognition of Isolated Handwritten Characters of Gurumukhi Script using Neocognitron,10.5120/1503-2021,2010-11-10,2010,Tlate,2010,1987.0,2010.0,0.0,85.0,2674.0,0.9988,0.0011999999999999
+W2023630909,Increasing robustness against background noise: Visual pattern recognition by a neocognitron,10.1016/j.neunet.2011.03.017,2011-09-01,2011,Tlate,2011,1987.0,2011.0,0.0,85.0,2674.0,0.9921,0.0079
+W4255713079,Neocognitron Trained by Winner-Kill-Loser with Triple Threshold,10.1007/978-3-642-24958-7_73,2011-01-01,2011,Tlate,2011,1987.0,2011.0,0.0,85.0,2674.0,0.9983,0.0017
+W2063063428,Training multi-layered neural network neocognitron,10.1016/j.neunet.2013.01.001,2013-04-01,2013,Tlate,2013,2007.0,2013.0,0.0,1586.0,2674.0,0.9978,0.0021999999999999
+W1859349400,Neocognitron trained by winner-kill-loser with triple threshold,10.1016/j.neucom.2012.05.038,2014-04-01,2014,Tlate,2014,2007.0,2014.0,0.0,1586.0,2674.0,0.9974,0.0026
+W2142081589,Noise tolerance in a Neocognitron-like network,10.1016/j.neunet.2013.09.007,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,1586.0,2674.0,0.9971,0.0029
+W351354842,One-Shot Learning with Feedback for Multi-layered Convolutional Network,10.1007/978-3-319-11179-7_37,2014-01-01,2014,Tlate,2014,2007.0,2014.0,0.0,1586.0,2674.0,0.9983,0.0017
+W2556569245,Margined Winner-Take-All: New learning rule for pattern recognition,10.1109/ijcnn.2016.7727304,2016-07-01,2016,Tlate,2016,2014.0,2016.0,0.0,2214.0,2674.0,0.9993,0.0007
+W2767921883,Margined winner-take-all: New learning rule for pattern recognition,10.1016/j.neunet.2017.10.005,2018-01-01,2018,Tlate,2018,2014.0,2018.0,0.0,2214.0,2674.0,0.999,0.001
+W2971289628,Efficient IntVec: High recognition rate with reduced computational cost,10.1016/j.neunet.2019.08.024,2019-11-01,2019,Tlate,2019,2014.0,2019.0,0.0,2214.0,2674.0,0.9997,0.0002999999999999
+W2976216312,Recent advances in the deep CNN neocognitron,10.1587/nolta.10.304,2019-01-01,2019,Tlate,2019,2014.0,2019.0,0.0,2214.0,2674.0,0.9953,0.0047
+W3118389228,Artificial Vision by Deep CNN Neocognitron,10.1109/tsmc.2020.3042785,2021-01-01,2021,Tlate,2021,2014.0,2021.0,0.0,2214.0,2674.0,0.9948,0.0051999999999999

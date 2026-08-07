@@ -1,15 +1,6 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2040708657,Science and technology policies for development: A review of problems and issues,10.1016/0197-3975(80)90043-0,1980-01-01,1980,TOAfirst,1980,1988.0,1988.0,8.0,135.0,
-W2068952833,Pattern Trajectory Analysis of Nonstationary Multivariate Data,10.1109/tsmc.1980.4308519,1980-01-01,1980,TOAfirst,1980,1988.0,1988.0,8.0,135.0,3653.0
-W2031310197,THE FORMULATION AND EVALUATION OF PREDICTIONS,10.1080/03081078108934819,1981-09-01,1981,TOAfirst,1981,1988.0,1988.0,7.0,135.0,
-W1828212375,An Assessment of Global Economic Forecasts based on Kalman Filter Techniques and a Low-Order Econometric Model,10.23919/acc.1982.4787881,1982-06-01,1982,TOAfirst,1982,1988.0,1988.0,6.0,135.0,3298.0
-W2772172738,Modelling Subjective Time Series Prediction,10.1080/02286203.1982.11759792,1982-01-01,1982,TOAfirst,1982,1988.0,1988.0,6.0,135.0,
-W281544077,Use of Model-Segmentation Criteria in Clustering and Segmentation of Time Series and Digital Images.,10.21236/ada128840,1983-05-05,1983,TOAfirst,1983,1988.0,1988.0,5.0,135.0,3653.0
-W2058164525,Robust time series prediction by optimal algorithms theory,10.1109/cdc.1984.272340,1984-12-01,1984,TOAfirst,1984,1988.0,1988.0,4.0,135.0,
-W2125258641,The RM-CELL: A set of old ideas that produce new results,10.1145/15719.15723,1986-07-01,1986,TOAfirst,1986,1988.0,1988.0,2.0,135.0,
-W1510569944,Bond rating: a nonconservative application of neural networks,10.1109/icnn.1988.23958,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,135.0,519.0
-W2021904127,Decision support in time series modeling by pattern recognition,10.1016/0167-9236(88)90129-7,1988-06-01,1988,Tfirst,1988,1988.0,1988.0,0.0,135.0,
-W2049187715,Rule Induction in Investment Appraisal,10.1057/jors.1988.188,1988-12-01,1988,Tfirst,1988,1988.0,1988.0,0.0,135.0,
-W2120224355,Economic prediction using neural networks: the case of IBM daily stock returns,10.1109/icnn.1988.23959,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,135.0,999.0
-W2173461079,Learning to Predict: An Inductive Approach,10.1016/b978-0-444-70396-5.50016-9,1988-01-01,1988,Tfirst,1988,1988.0,1988.0,0.0,135.0,
-W4247623429,Rule Induction in Investment Appraisal,10.1057/palgrave.jors.0391205,1988-12-01,1988,Tfirst,1988,1988.0,1988.0,0.0,135.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2040708657,Science and technology policies for development: A review of problems and issues,10.1016/0197-3975(80)90043-0,1980-01-01,1980,TOAfirst,1980,1984.0,1984.0,4.0,61.0,631.0,0.9901,0.0099
+W2068952833,Pattern Trajectory Analysis of Nonstationary Multivariate Data,10.1109/tsmc.1980.4308519,1980-01-01,1980,TOAfirst,1980,1984.0,1984.0,4.0,61.0,3995.0,0.9974,0.0026
+W2772172738,Modelling Subjective Time Series Prediction,10.1080/02286203.1982.11759792,1982-01-01,1982,TOAfirst,1982,1984.0,1984.0,2.0,61.0,,0.9654,0.0345999999999999
+W1974288220,"Correspondence analysis, with an extension towards nominal time series",10.1016/0304-4076(83)90098-2,1983-05-01,1983,TOAfirst,1983,1984.0,1984.0,1.0,61.0,3995.0,0.9834,0.0165999999999999
+W2058164525,Robust time series prediction by optimal algorithms theory,10.1109/cdc.1984.272340,1984-12-01,1984,Tfirst,1984,1984.0,1984.0,0.0,61.0,2415.0,0.9797,0.0202999999999999

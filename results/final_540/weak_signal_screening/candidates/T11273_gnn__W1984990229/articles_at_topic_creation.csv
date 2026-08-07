@@ -1,8 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1984990229,Proceedings of the 26th International Conference on Defects in Semiconductors (ICDS-26),10.1016/s0921-4526(12)00510-8,2012-08-01,2012,TOAfirst,2012,2019.0,2019.0,7.0,288.0,288.0
-W2884134047,Leveraging Meta-path based Context for Top- N Recommendation with A Neural Co-Attention Model,10.1145/3219819.3219965,2018-07-19,2018,TOAfirst,2018,2019.0,2019.0,1.0,288.0,288.0
-W2897346171,Heterogeneous Neural Attentive Factorization Machine for Rating Prediction,10.1145/3269206.3271759,2018-10-17,2018,TOAfirst,2018,2019.0,2019.0,1.0,288.0,288.0
-W2897676029,Local and Global Information Fusion for Top-N Recommendation in Heterogeneous Information Network,10.1145/3269206.3269278,2018-10-17,2018,TOAfirst,2018,2019.0,2019.0,1.0,288.0,288.0
-W2942018288,Combining Meta-Graph and Attention for Recommendation over Heterogenous Information Network,10.1007/978-3-030-18576-3_23,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,288.0,288.0
-W2952544030,Meta-Graph Based Attention-Aware Recommendation over Heterogeneous Information Networks,10.1007/978-3-030-22741-8_41,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,288.0,288.0
-W2965568863,Unified Embedding Model over Heterogeneous Information Network for Personalized Recommendation,10.24963/ijcai.2019/529,2019-08-01,2019,Tfirst,2019,2019.0,2019.0,0.0,288.0,288.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1984990229,Proceedings of the 26th International Conference on Defects in Semiconductors (ICDS-26),10.1016/s0921-4526(12)00510-8,2012-08-01,2012,TOAfirst,2012,2019.0,2019.0,7.0,292.0,85.0,0.9833,0.0167
+W2798383927,An Information Retrieval Framework for Contextual Suggestion Based on Heterogeneous Information Network Embeddings,10.1145/3209978.3210103,2018-06-27,2018,TOAfirst,2018,2019.0,2019.0,1.0,292.0,85.0,0.9998,0.0001999999999999
+W2884134047,Leveraging Meta-path based Context for Top- N Recommendation with A Neural Co-Attention Model,10.1145/3219819.3219965,2018-07-19,2018,TOAfirst,2018,2019.0,2019.0,1.0,292.0,85.0,0.9952,0.0048
+W2897346171,Heterogeneous Neural Attentive Factorization Machine for Rating Prediction,10.1145/3269206.3271759,2018-10-17,2018,TOAfirst,2018,2019.0,2019.0,1.0,292.0,85.0,0.9893,0.0107
+W2897676029,Local and Global Information Fusion for Top-N Recommendation in Heterogeneous Information Network,10.1145/3269206.3269278,2018-10-17,2018,TOAfirst,2018,2019.0,2019.0,1.0,292.0,85.0,0.9995,0.0004999999999999
+W2942018288,Combining Meta-Graph and Attention for Recommendation over Heterogenous Information Network,10.1007/978-3-030-18576-3_23,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,292.0,85.0,0.9966,0.0033999999999999
+W2952544030,Meta-Graph Based Attention-Aware Recommendation over Heterogeneous Information Networks,10.1007/978-3-030-22741-8_41,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,292.0,85.0,0.9979,0.0020999999999999

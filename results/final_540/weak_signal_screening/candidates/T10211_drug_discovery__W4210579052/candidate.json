@@ -5,11 +5,11 @@
     "after_creation_taxonomy_counts": {
       "Tlate": 54
     },
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 64,
+    "articles_at_topic_creation": 11,
+    "articles_in_same_final_topic": 65,
     "articles_integrated_after_creation": 54,
     "creation_taxonomy_counts": {
-      "TOAfirst": 7,
+      "TOAfirst": 6,
       "Tfirst": 5
     }
   },
@@ -17,27 +17,27 @@
   "doi": "10.3410/f.718025942.793479702",
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
-  "max_toafirst_votes": 9,
-  "max_toalate_votes": 0,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 1,
   "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 529,
+    "config_id": 533,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs10",
+    "setting_id": "d20_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 2013,
     "TI": 2014.0,
     "TT": 2014.0,
-    "final_global_topic_id": 781.0,
-    "global_topic_id_at_TI": 781.0,
+    "final_global_topic_id": 782.0,
+    "global_topic_id_at_TI": 782.0,
     "integration_delay_years": 1.0,
     "taxonomy_case": "TOAfirst"
   },

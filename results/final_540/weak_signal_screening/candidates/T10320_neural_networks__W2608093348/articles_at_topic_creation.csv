@@ -1,0 +1,12 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2608093348,Efficient hardware architecture of softmax layer in deep neural network,10.1109/socc.2016.7905501,2016-09-01,2016,TOAfirst,2016,2021.0,2021.0,5.0,1409.0,1409.0,0.998,0.002
+W2903640996,A High Speed SoftMax VLSI Architecture Based on Basic-Split,10.1109/icsict.2018.8565706,2018-10-01,2018,TOAfirst,2018,2021.0,2021.0,3.0,1409.0,1409.0,0.9973,0.0027
+W2910396952,A High-Speed and Low-Complexity Architecture for Softmax Function in Deep Learning,10.1109/apccas.2018.8605654,2018-10-01,2018,TOAfirst,2018,2021.0,2021.0,3.0,1409.0,1409.0,0.9975,0.0024999999999999
+W2914968962,Efficient Hardware Architecture of Softmax Layer in Deep Neural Network,10.1109/icdsp.2018.8631588,2018-11-01,2018,TOAfirst,2018,2021.0,2021.0,3.0,1409.0,1409.0,0.998,0.002
+W3021972173,Hardware Implementation of Softmax Function Based on Piecewise LUT,10.1109/iwofc48002.2019.9078446,2019-12-01,2019,TOAfirst,2019,2021.0,2021.0,2.0,1409.0,1409.0,0.9967,0.0032999999999999
+W3023331847,A High-Accuracy Implementation for Softmax Layer in Deep Neural Networks,10.1109/dtis48698.2020.9081313,2020-04-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,1409.0,1409.0,0.9965,0.0034999999999999
+W3082834449,Hardware Implementation of a Softmax-Like Function for Deep Learning,10.3390/technologies8030046,2020-08-28,2020,TOAfirst,2020,2021.0,2021.0,1.0,1409.0,1409.0,0.9966,0.0033999999999999
+W3085998684,Cordic-based Softmax Acceleration Method of Convolution Neural Network on FPGA,10.1109/icaiis49377.2020.9194894,2020-03-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,1409.0,1409.0,0.9973,0.0027
+W3090555870,Design and Implementation of an Approximate Softmax Layer for Deep Neural Networks,10.1109/iscas45731.2020.9180870,2020-10-01,2020,TOAfirst,2020,2021.0,2021.0,1.0,1409.0,1409.0,0.9981,0.0019
+W3126895102,Efficient FPGA Implementation of softmax Layer in Deep Neural Network,10.1109/icsip49896.2020.9339290,2020-10-23,2020,TOAfirst,2020,2021.0,2021.0,1.0,1409.0,1409.0,0.9966,0.0033999999999999
+W3201247842,Hardware implementation of Multi-Rate input SoftMax activation function,10.1109/mwscas47672.2021.9531761,2021-08-09,2021,Tfirst,2021,2021.0,2021.0,0.0,1409.0,1409.0,0.9989,0.0010999999999999

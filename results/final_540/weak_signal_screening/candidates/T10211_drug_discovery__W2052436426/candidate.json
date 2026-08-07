@@ -3,45 +3,44 @@
   "candidate_id": "T10211_drug_discovery__W2052436426",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TOAfirst": 3,
-      "TODlate": 18,
-      "Tfirst": 6,
-      "Tlate": 134
+      "TOAlate": 3,
+      "TODlate": 2,
+      "Tlate": 100
     },
-    "articles_at_topic_creation": 14,
-    "articles_in_same_final_topic": 166,
-    "articles_integrated_after_creation": 161,
+    "articles_at_topic_creation": 24,
+    "articles_in_same_final_topic": 115,
+    "articles_integrated_after_creation": 105,
     "creation_taxonomy_counts": {
-      "TOAfirst": 8,
-      "Tfirst": 6
+      "TOAfirst": 13,
+      "Tfirst": 11
     }
   },
   "date": "2001-12-01",
   "doi": "10.1016/s1359-6446(01)02096-7",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 3,
+  "max_toafirst_votes": 4,
   "max_toalate_votes": 5,
-  "n_supporting_settings": 2,
+  "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 533,
+    "config_id": 517,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
-    "model_slug": "all_mpnet_base_v2",
+    "model_slug": "bge_small_en_v1_5",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d20_align0p5_mcs10",
+    "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 20
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d30_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 2001,
-    "TI": 2007.0,
-    "TT": 2007.0,
-    "final_global_topic_id": 486.0,
+    "TI": 2008.0,
+    "TT": 2008.0,
+    "final_global_topic_id": 523.0,
     "global_topic_id_at_TI": 447.0,
-    "integration_delay_years": 6.0,
+    "integration_delay_years": 7.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "The dynamics of molecular networks: applications to therapeutic discovery",

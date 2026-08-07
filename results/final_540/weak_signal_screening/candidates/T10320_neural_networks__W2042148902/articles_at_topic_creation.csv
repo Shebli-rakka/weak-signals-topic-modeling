@@ -1,15 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1972425002,Efficient implementation of piecewise linear activation function for digital VLSI neural networks,10.1049/el:19891114,1989-01-01,1989,TOAfirst,1989,2001.0,2001.0,12.0,408.0,
-W1966782580,Implementing nonlinear activation functions in neural network emulators,10.1049/el:19910645,1991-01-01,1991,TOAfirst,1991,2001.0,2001.0,10.0,408.0,
-W1599406862,Using Threshold Gates To Implement Sigmoid Nonlinearity,10.1016/b978-0-444-89488-5.50133-0,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,408.0,
-W2042148902,Implementation issues of sigmoid function and its derivative for VLSI digital neural networks,10.1049/ip-e.1992.0033,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,408.0,408.0
-W2082351840,Simple sigmoid-like activation function suitable for digital hardware implementation,10.1049/el:19920877,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,408.0,408.0
-W2043765230,A neural implementation of complex activation functions for digital VLSI neural networks,10.1016/0026-2692(93)90157-a,1993-05-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,408.0,408.0
-W1998379075,Sigmoid generators for neural computing using piecewise approximations,10.1109/12.537127,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,408.0,408.0
-W1973695593,Piecewise linear approximation applied to nonlinear function of a neural network,10.1049/ip-cds:19971587,1997-01-01,1997,TOAfirst,1997,2001.0,2001.0,4.0,408.0,408.0
-W2135407475,Elementary function generators for neural-network emulators,10.1109/72.883475,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,408.0,408.0
-W1556281229,An Efficient Hardware Implementation of Feed-Forward Neural Networks*,10.1007/3-540-45517-5_34,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,408.0,408.0
-W1592017348,Digital hardware implementation of sigmoid function and its derivative for artificial neural networks,10.1109/icm.2001.997519,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,408.0,408.0
-W2054344309,&lt;title&gt;Symmetric table addition methods for neural network approximations&lt;/title&gt;,10.1117/12.448641,2001-11-20,2001,Tfirst,2001,2001.0,2001.0,0.0,408.0,408.0
-W2144273827,Multidimensional binary search calculation of the neuron model,10.1002/eej.1116,2001-11-09,2001,Tfirst,2001,2001.0,2001.0,0.0,408.0,
-W2518592399,A Multi-dimensional Binary Search Calculation of the Neuron Model,10.1541/ieejeiss1987.121.2_315,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,408.0,408.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1966782580,Implementing nonlinear activation functions in neural network emulators,10.1049/el:19910645,1991-01-01,1991,TOAfirst,1991,2001.0,2001.0,10.0,386.0,,0.9995,0.0004999999999999
+W1599406862,Using Threshold Gates To Implement Sigmoid Nonlinearity,10.1016/b978-0-444-89488-5.50133-0,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,386.0,,0.9981,0.0019
+W2042148902,Implementation issues of sigmoid function and its derivative for VLSI digital neural networks,10.1049/ip-e.1992.0033,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,386.0,457.0,0.9945,0.0054999999999999
+W2082351840,Simple sigmoid-like activation function suitable for digital hardware implementation,10.1049/el:19920877,1992-01-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,386.0,,0.9999,9.9999999999989e-05
+W2043765230,A neural implementation of complex activation functions for digital VLSI neural networks,10.1016/0026-2692(93)90157-a,1993-05-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,386.0,,0.9986,0.0013999999999999
+W1998379075,Sigmoid generators for neural computing using piecewise approximations,10.1109/12.537127,1996-01-01,1996,TOAfirst,1996,2001.0,2001.0,5.0,386.0,457.0,0.9996,0.0003999999999999
+W1973695593,Piecewise linear approximation applied to nonlinear function of a neural network,10.1049/ip-cds:19971587,1997-01-01,1997,TOAfirst,1997,2001.0,2001.0,4.0,386.0,,0.9998,0.0001999999999999
+W2135407475,Elementary function generators for neural-network emulators,10.1109/72.883475,2000-01-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,386.0,457.0,0.9986,0.0013999999999999
+W1556281229,An Efficient Hardware Implementation of Feed-Forward Neural Networks*,10.1007/3-540-45517-5_34,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,386.0,,0.9999,9.9999999999989e-05
+W1592017348,Digital hardware implementation of sigmoid function and its derivative for artificial neural networks,10.1109/icm.2001.997519,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,386.0,,0.9989,0.0010999999999999
+W2054344309,&lt;title&gt;Symmetric table addition methods for neural network approximations&lt;/title&gt;,10.1117/12.448641,2001-11-20,2001,Tfirst,2001,2001.0,2001.0,0.0,386.0,457.0,0.9979,0.0020999999999999
+W2518592399,A Multi-dimensional Binary Search Calculation of the Neuron Model,10.1541/ieejeiss1987.121.2_315,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,386.0,,0.9993,0.0007

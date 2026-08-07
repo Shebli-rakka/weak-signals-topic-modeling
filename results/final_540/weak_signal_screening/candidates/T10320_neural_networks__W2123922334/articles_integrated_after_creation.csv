@@ -1,1 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1508391238,Fuzzy Modeling by Active Learning Method,10.5772/9431,2010-03-01,2010,Tlate,2010,2009.0,2010.0,0.0,863.0,863.0,0.9729,0.0271
+W2115675927,A novel pipeline architecture of replacing Ink Drop Spread,10.1109/nabic.2010.5716347,2010-12-01,2010,Tlate,2010,2009.0,2010.0,0.0,863.0,863.0,0.9974,0.0026
+W1997993388,Effective partitioning of input domains for ALM algorithm,10.1109/pria.2013.6528437,2013-03-01,2013,Tlate,2013,2009.0,2013.0,0.0,863.0,863.0,0.9993,0.0007
+W2069483971,A novel inference algorithm for Active Learning Method,10.1109/pria.2013.6528436,2013-03-01,2013,Tlate,2013,2009.0,2013.0,0.0,863.0,863.0,0.9963,0.0037
+W2085518997,A New Partitioning Method for the IDS Method,10.1109/smc.2013.670,2013-10-01,2013,Tlate,2013,2009.0,2013.0,0.0,863.0,863.0,0.9907,0.0092999999999999
+W1537569238,Pattern analysis by active learning method classifier,10.3233/ifs-120714,2014-01-01,2014,Tlate,2014,2009.0,2014.0,0.0,863.0,863.0,0.9974,0.0026
+W2901770705,Digital hardware realization of a novel adaptive ink drop spread operator and its application in modeling and classification and on-chip training,10.1007/s13042-018-0890-x,2018-11-20,2018,Tlate,2018,2009.0,2018.0,0.0,863.0,863.0,0.9986,0.0013999999999999
+W3046517452,Hardware-Algorithm Co-Design of a Compressed Fuzzy Active Learning Method,10.1109/tcsi.2020.3010723,2020-12-01,2020,Tlate,2020,2009.0,2020.0,0.0,863.0,863.0,0.9956,0.0043999999999999

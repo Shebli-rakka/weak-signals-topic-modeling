@@ -1,21 +1,19 @@
 #!/usr/bin/env python3
-"""Prepare the three selected scientific-topic corpora reproducibly."""
+"""Filter the TOP3 distance dataset separately for each selected topic."""
 
 from __future__ import annotations
 
 import argparse
-import json
 import logging
 import os
 import re
 import sys
 from datetime import datetime
 from pathlib import Path
-from typing import TYPE_CHECKING, Any
+from typing import Any
 
-if TYPE_CHECKING:
-    import pandas as pd
-    import pyarrow.parquet as pq
+import pandas as pd
+import pyarrow.parquet as pq
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
@@ -94,14 +92,7 @@ def first_existing(columns: list[str], candidates: list[str]) -> str | None:
 def parse_bool(value: str | bool) -> bool:
     if isinstance(value, bool):
         return value
-    normalized = value.strip().lower()
-    if normalized in {"1", "true", "yes", "y", "on"}:
-        return True
-    if normalized in {"0", "false", "no", "n", "off"}:
-        return False
-    raise argparse.ArgumentTypeError(
-        f"Expected a boolean value, found {value!r}"
-    )
+    return value.strip().lower() in {"1", "true", "yes", "y", "on"}
 
 
 def setup_logging(output_dir: Path) -> logging.Logger:
@@ -320,16 +311,6 @@ def write_text(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8")
 
 
-def json_default(value: object) -> object:
-    """Convert pandas/numpy scalar values used in provenance payloads."""
-    item = getattr(value, "item", None)
-    if callable(item):
-        return item()
-    if pd.isna(value):
-        return None
-    raise TypeError(f"Object of type {type(value).__name__} is not JSON serializable")
-
-
 def process_topic(
     topic_id: str,
     selected: pd.DataFrame,
@@ -350,32 +331,9 @@ def process_topic(
     save_parquet(df, base / "intermediate/step_00_topic_selected_raw.parquet", logger)
     add_summary(summary, "step_00_topic_selected_raw", len(df), len(df), df["work_id"].nunique(), f"{topic_id} {info['label']}")
 
-    distance_rows_before = len(df)
-    if args.apply_distance_filter:
-        df = df[df["topic_distance"] < args.distance_threshold].copy()
-        distance_step = "step_01_distance_filtered"
-        distance_note = f"topic_distance < {args.distance_threshold}"
-    else:
-        distance_step = "step_01_distance_filter_skipped"
-        distance_note = (
-            "distance filter disabled; all selected-topic rows retained, "
-            "including missing distances"
-        )
-    distance_rows_after = len(df)
-    distance_rows_at_or_above_threshold = int(
-        (df["topic_distance"].notna()
-         & (df["topic_distance"] >= args.distance_threshold)).sum()
-    )
-    distance_rows_missing = int(df["topic_distance"].isna().sum())
-    save_parquet(df, base / f"intermediate/{distance_step}.parquet", logger)
-    add_summary(
-        summary,
-        distance_step,
-        distance_rows_before,
-        distance_rows_after,
-        df["work_id"].nunique(),
-        distance_note,
-    )
+    before = len(df); df = df[df["topic_distance"] < args.distance_threshold].copy()
+    save_parquet(df, base / "intermediate/step_01_distance_filtered.parquet", logger)
+    add_summary(summary, "step_01_distance_filtered", before, len(df), df["work_id"].nunique(), f"topic_distance < {args.distance_threshold}")
 
     df = merge_left(df, date_df, input_dir / "global_files_filtered/work2date_filtered.parquet", ["year", "publication_year", "date", "publication_date"], merge_rows, logger)
     df = clean_year_column(df, logger=logger, context=f"{topic_id}: after merging date/year")
@@ -461,18 +419,8 @@ def process_topic(
 
     year_numeric = pd.to_numeric(df["year"], errors="coerce")
     year_check = bool(year_numeric.notna().all() and (year_numeric >= args.min_year).all())
-    if args.apply_distance_filter:
-        distance_check = (
-            "topic_distance < threshold",
-            bool((df["topic_distance"] < args.distance_threshold).all()),
-        )
-    else:
-        distance_check = (
-            "topic distance filter disabled",
-            distance_rows_after == distance_rows_before,
-        )
     checks = [
-        distance_check,
+        ("topic_distance < threshold", bool((df["topic_distance"] < args.distance_threshold).all())),
         ("year >= min-year", year_check),
         ("DOI available", bool(non_empty(df["doi"]).all())),
         ("title available", bool(non_empty(df["title"]).all())),
@@ -488,13 +436,8 @@ def process_topic(
 Final rows: {len(df)}
 Final unique articles: {df['work_id'].nunique()}
 Year min/max: {year_numeric.min() if len(df) else 'NA'} / {year_numeric.max() if len(df) else 'NA'}
-Distance filter applied: {str(args.apply_distance_filter).lower()}
-Distance threshold (inactive when filter is disabled): {args.distance_threshold}
+Distance threshold: {args.distance_threshold}
 Distance source: {distance_source}
-Rows before distance decision: {distance_rows_before}
-Rows after distance decision: {distance_rows_after}
-Rows at or above distance threshold after decision: {distance_rows_at_or_above_threshold}
-Rows with missing distance after decision: {distance_rows_missing}
 Topic-specific Q99.5 word threshold: {q995:.2f}
 Word count min/median/mean/q95/q99/q995/max: {wc.min() if len(wc) else 'NA'} / {wc.median() if len(wc) else 'NA'} / {wc.mean() if len(wc) else 'NA'} / {wc.quantile(.95) if len(wc) else 'NA'} / {wc.quantile(.99) if len(wc) else 'NA'} / {wc.quantile(.995) if len(wc) else 'NA'} / {wc.max() if len(wc) else 'NA'}
 Removed overlong rows: {len(overlong)}
@@ -505,52 +448,20 @@ Removed overlong rows: {len(overlong)}
     write_text(base / "reports/schema_and_merge_report.md", f"# Schema and Merge Report\n\n## Merges\n\n```csv\n{merge_table}```\n\n## Duplicate Column Renames\n\n```csv\n{dup_table}```\n")
     if not all(ok for _, ok in checks):
         raise AssertionError(f"Quality checks failed for {topic_id}")
-    return {
-        "topic_id": topic_id,
-        "slug": slug,
-        "label": info["label"],
-        "distance_filter_applied": args.apply_distance_filter,
-        "distance_threshold": args.distance_threshold,
-        "distance_rows_before": distance_rows_before,
-        "distance_rows_after": distance_rows_after,
-        "distance_rows_at_or_above_threshold_after_step": distance_rows_at_or_above_threshold,
-        "distance_rows_missing_after_step": distance_rows_missing,
-        "final_rows": len(df),
-        "final_unique_articles": df["work_id"].nunique(),
-        "q995_word_threshold": q995,
-        "year_min": year_numeric.min() if len(df) else None,
-        "year_max": year_numeric.max() if len(df) else None,
-    }
+    return {"topic_id": topic_id, "slug": slug, "label": info["label"], "final_rows": len(df), "final_unique_articles": df["work_id"].nunique(), "q995_word_threshold": q995, "year_min": year_numeric.min() if len(df) else None, "year_max": year_numeric.max() if len(df) else None}
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--input-dir", type=Path, default=DEFAULT_INPUT_DIR)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
-    parser.add_argument(
-        "--apply-distance-filter",
-        type=parse_bool,
-        default=True,
-        help=(
-            "Apply the strict topic-distance threshold. Set explicitly to "
-            "false for the controlled no-distance-filter experiment."
-        ),
-    )
     parser.add_argument("--distance-threshold", type=float, default=0.1)
     parser.add_argument("--min-year", type=int, default=1980)
     parser.add_argument("--min-words", type=int, default=20)
     parser.add_argument("--upper-quantile", type=float, default=0.995)
-    parser.add_argument("--require-english", type=parse_bool, default=True)
+    parser.add_argument("--require-english", type=lambda x: str(x).lower() in {"1", "true", "yes"}, default=True)
     parser.add_argument("--topics", default="T10320,T11273,T10211")
     args = parser.parse_args()
-
-    # Keep --help and argument-validation errors usable before the scientific
-    # environment is activated. The heavy tabular dependencies are required
-    # only after argparse has accepted a concrete preprocessing request.
-    global pd, pq
-    import pandas as pd
-    import pyarrow.parquet as pq
-
     topic_ids = [t.strip() for t in args.topics.split(",") if t.strip()]
     unknown = [t for t in topic_ids if t not in TOPICS]
     if unknown:
@@ -569,39 +480,6 @@ def main() -> None:
 
     summary_df = pd.DataFrame(summaries)
     save_csv(summary_df, args.output_dir / "comparison/separate_topics_summary.csv", logger)
-    write_text(
-        args.output_dir / "reports/preprocessing_contract.json",
-        json.dumps(
-            {
-                "schema_version": 1,
-                "experiment": (
-                    "canonical-distance-filtered"
-                    if args.apply_distance_filter
-                    else "no-distance-filter"
-                ),
-                "input_dir": str(args.input_dir.resolve()),
-                "selection_source": str(central_path.resolve()),
-                "topics": topic_ids,
-                "upstream_topic_selection_preserved": True,
-                "apply_distance_filter": args.apply_distance_filter,
-                "distance_threshold": args.distance_threshold,
-                "distance_threshold_active": args.apply_distance_filter,
-                "min_year": args.min_year,
-                "doi_required": True,
-                "title_required": True,
-                "text_required": True,
-                "require_english": args.require_english,
-                "concat_text_definition": "title + ' ' + text",
-                "min_words_strictly_greater_than": args.min_words,
-                "upper_word_count_quantile_per_topic": args.upper_quantile,
-                "topic_summaries": summaries,
-            },
-            indent=2,
-            ensure_ascii=False,
-            default=json_default,
-        )
-        + "\n",
-    )
     long_frames = []
     for t in topic_ids:
         df = pd.read_csv(topic_dir(args.output_dir, t) / "reports/filtering_summary.csv")

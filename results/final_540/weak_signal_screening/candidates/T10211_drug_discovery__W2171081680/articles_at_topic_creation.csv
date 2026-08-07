@@ -1,8 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2171081680,Græmlin: General and robust alignment of multiple large interaction networks,10.1101/gr.5235706,2006-08-09,2006,TOAfirst,2006,2009.0,2009.0,3.0,1117.0,1117.0
-W2028111526,GLOBAL ALIGNMENT OF MULTIPLE PROTEIN INTERACTION NETWORKS,10.1142/9789812776136_0030,2007-12-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,1117.0,1117.0
-W2160648174,Alignment of molecular networks by integer quadratic programming,10.1093/bioinformatics/btm156,2007-04-27,2007,TOAfirst,2007,2009.0,2009.0,2.0,1117.0,1117.0
-W1901274715,Dividing Protein Interaction Networks by Growing Orthologous Articulations,10.1007/978-3-540-88436-1_17,2008-01-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,1117.0,1117.0
-W2014553879,Automatic Parameter Learning for Multiple Network Alignment,10.1007/978-3-540-78839-3_19,2008-01-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,1117.0,1117.0
-W2110693008,Functionally guided alignment of protein interaction networks for module detection,10.1093/bioinformatics/btp569,2009-10-01,2009,Tfirst,2009,2009.0,2009.0,0.0,1117.0,1117.0
-W2134200006,Domain-oriented edge-based alignment of protein interaction networks,10.1093/bioinformatics/btp202,2009-05-27,2009,Tfirst,2009,2009.0,2009.0,0.0,1117.0,1117.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2171081680,Græmlin: General and robust alignment of multiple large interaction networks,10.1101/gr.5235706,2006-08-09,2006,TOAfirst,2006,2008.0,2008.0,2.0,931.0,931.0,0.9784,0.0215999999999999
+W4255513017,A New Seed Selection Algorithm that Maximizes Local Structural Similarity in Proteins,10.1109/iembs.2006.4398781,2006-08-01,2006,TOAfirst,2006,2008.0,2008.0,2.0,931.0,931.0,0.9375,0.0625
+W2028111526,GLOBAL ALIGNMENT OF MULTIPLE PROTEIN INTERACTION NETWORKS,10.1142/9789812776136_0030,2007-12-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,931.0,931.0,0.9768,0.0232
+W2160648174,Alignment of molecular networks by integer quadratic programming,10.1093/bioinformatics/btm156,2007-04-27,2007,TOAfirst,2007,2008.0,2008.0,1.0,931.0,931.0,0.9998,0.0001999999999999
+W1901274715,Dividing Protein Interaction Networks by Growing Orthologous Articulations,10.1007/978-3-540-88436-1_17,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,931.0,931.0,0.998,0.002
+W2014553879,Automatic Parameter Learning for Multiple Network Alignment,10.1007/978-3-540-78839-3_19,2008-01-01,2008,Tfirst,2008,2008.0,2008.0,0.0,931.0,931.0,0.9217,0.0783

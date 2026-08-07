@@ -1,8 +1,9 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2046033626,Predictive QSPR models for estimating soil sorption coefficients: potential and limitations based on dominating processes,10.1016/0048-9697(91)90189-l,1991-12-01,1991,TOAfirst,1991,2007.0,2007.0,16.0,1000.0,608.0
-W1971600408,General and Class Specific Models for Prediction of Soil Sorption Using Various Physicochemical Descriptors,10.1021/ci025540p,2002-09-24,2002,TOAfirst,2002,2007.0,2007.0,5.0,1000.0,608.0
-W2178594120,QSPR Treatment of the Soil Sorption Coefficients of Organic Pollutants,10.1021/ci0498766,2004-12-22,2004,TOAfirst,2004,2007.0,2007.0,3.0,1000.0,608.0
-W1987077938,QSAR analysis of soil sorption coefficients for polar organic chemicals: Substituted anilines and phenols,10.1016/j.watres.2005.03.030,2005-05-01,2005,TOAfirst,2005,2007.0,2007.0,2.0,1000.0,608.0
-W2019526580,Statistical external validation and consensus modeling: A QSPR case study for Koc prediction,10.1016/j.jmgm.2006.06.005,2007-03-01,2007,Tfirst,2007,2007.0,2007.0,0.0,1000.0,608.0
-W2045556632,Application of the replacement method as novel variable selection in QSPR. 2. Soil sorption coefficients,10.1016/j.chemolab.2007.05.001,2007-09-01,2007,Tfirst,2007,2007.0,2007.0,0.0,1000.0,608.0
-W2083669458,Study on adsorption behavior of volatile and semivolatile organic vapors to air-dry soils based on QSPR methods,10.1016/j.envpol.2006.08.030,2007-05-01,2007,Tfirst,2007,2007.0,2007.0,0.0,1000.0,608.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2046033626,Predictive QSPR models for estimating soil sorption coefficients: potential and limitations based on dominating processes,10.1016/0048-9697(91)90189-l,1991-12-01,1991,TOAfirst,1991,2007.0,2007.0,16.0,958.0,439.0,0.9892,0.0108
+W2028891927,Modelling and prediction of soil sorption coefficients of non-ionic organic pesticides by molecular descriptors,10.1016/s0045-6535(99)00463-4,2000-09-01,2000,TOAfirst,2000,2007.0,2007.0,7.0,958.0,439.0,0.9988,0.0011999999999999
+W1971600408,General and Class Specific Models for Prediction of Soil Sorption Using Various Physicochemical Descriptors,10.1021/ci025540p,2002-09-24,2002,TOAfirst,2002,2007.0,2007.0,5.0,958.0,439.0,0.9989,0.0010999999999999
+W2178594120,QSPR Treatment of the Soil Sorption Coefficients of Organic Pollutants,10.1021/ci0498766,2004-12-22,2004,TOAfirst,2004,2007.0,2007.0,3.0,958.0,439.0,0.9903,0.0097
+W1987077938,QSAR analysis of soil sorption coefficients for polar organic chemicals: Substituted anilines and phenols,10.1016/j.watres.2005.03.030,2005-05-01,2005,TOAfirst,2005,2007.0,2007.0,2.0,958.0,439.0,0.9911,0.0089
+W2019526580,Statistical external validation and consensus modeling: A QSPR case study for Koc prediction,10.1016/j.jmgm.2006.06.005,2007-03-01,2007,Tfirst,2007,2007.0,2007.0,0.0,958.0,439.0,0.9988,0.0011999999999999
+W2045556632,Application of the replacement method as novel variable selection in QSPR. 2. Soil sorption coefficients,10.1016/j.chemolab.2007.05.001,2007-09-01,2007,Tfirst,2007,2007.0,2007.0,0.0,958.0,439.0,0.9964,0.0036
+W2083669458,Study on adsorption behavior of volatile and semivolatile organic vapors to air-dry soils based on QSPR methods,10.1016/j.envpol.2006.08.030,2007-05-01,2007,Tfirst,2007,2007.0,2007.0,0.0,958.0,439.0,0.9759,0.0241

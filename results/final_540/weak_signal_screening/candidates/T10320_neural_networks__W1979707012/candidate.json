@@ -3,41 +3,42 @@
   "candidate_id": "T10320_neural_networks__W1979707012",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 23
+      "TODlate": 1,
+      "Tlate": 2
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 35,
-    "articles_integrated_after_creation": 23,
+    "articles_at_topic_creation": 15,
+    "articles_in_same_final_topic": 17,
+    "articles_integrated_after_creation": 3,
     "creation_taxonomy_counts": {
-      "TOAfirst": 6,
-      "Tfirst": 5
+      "TOAfirst": 8,
+      "Tfirst": 7
     }
   },
   "date": "1990-06-01",
   "doi": "10.1109/72.80229",
-  "max_agreement_ratio": 0.8888888888888888,
-  "max_toa_votes": 8,
-  "max_toafirst_votes": 6,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 8,
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 7,
+  "max_toalate_votes": 5,
+  "n_supporting_settings": 5,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 177,
+    "config_id": 117,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
-    "model_slug": "all_mpnet_base_v2",
+    "model_slug": "bge_m3",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d30_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/bge_m3/d30_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 30
   },
   "reference_temporal_information": {
     "TA": 1990,
     "TI": 2002.0,
     "TT": 2002.0,
-    "final_global_topic_id": 455.0,
-    "global_topic_id_at_TI": 455.0,
+    "final_global_topic_id": 372.0,
+    "global_topic_id_at_TI": 372.0,
     "integration_delay_years": 12.0,
     "taxonomy_case": "TOAfirst"
   },

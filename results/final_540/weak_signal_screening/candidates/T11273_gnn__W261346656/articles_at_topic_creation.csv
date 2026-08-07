@@ -1,13 +1,16 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W261346656,Modeling and analysis of manufacturing systems,10.1016/0377-2217(94)90128-7,1994-10-01,1994,TOAfirst,1994,2016.0,2016.0,22.0,77.0,77.0
-W2166986236,Reconstructing Big Semantic Similarity Networks,10.18653/v1/w13-5004,2013-10-01,2013,TOAfirst,2013,2016.0,2016.0,3.0,77.0,
-W2963053619,Multi-Task Metric Learning on Network Data,10.1007/978-3-319-18038-0_25,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,77.0,
-W2387462954,Asymmetric Transitivity Preserving Graph Embedding,10.1145/2939672.2939751,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,
-W2393319904,Structural Deep Network Embedding,10.1145/2939672.2939753,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
-W2511871973,Discriminative Deep Random Walk for Network Classification,10.18653/v1/p16-1095,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
-W2530863813,TLINE: Scalable Transductive Network Embedding,10.1007/978-3-319-48051-0_8,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
-W2536880093,Incorporate Group Information to Enhance Network Embedding,10.1145/2983323.2983869,2016-10-24,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
-W2554819193,Network classification using adjacency matrix embeddings and deep learning,10.5555/3192424.3192479,2016-08-18,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
-W2585247128,"Homophily, Structure, and Content Augmented Network Representation Learning",10.1109/icdm.2016.0072,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,
-W2962756421,node2vec,10.1145/2939672.2939754,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
-W4235263373,Network classification using adjacency matrix embeddings and deep learning,10.1109/asonam.2016.7752249,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,77.0,77.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W261346656,Modeling and analysis of manufacturing systems,10.1016/0377-2217(94)90128-7,1994-10-01,1994,TOAfirst,1994,2016.0,2016.0,22.0,83.0,83.0,0.9927,0.0072999999999999
+W1518128485,Graph Augmentation via Metric Embedding,10.1007/978-3-540-92221-6_15,2008-01-01,2008,TOAfirst,2008,2016.0,2016.0,8.0,83.0,,0.9949,0.0050999999999999
+W2166986236,Reconstructing Big Semantic Similarity Networks,10.18653/v1/w13-5004,2013-10-01,2013,TOAfirst,2013,2016.0,2016.0,3.0,83.0,,0.9987,0.0012999999999999
+W2263890399,Spectral Embedding of Directed Networks,10.1145/2808797.2809310,2015-08-25,2015,TOAfirst,2015,2016.0,2016.0,1.0,83.0,,0.9835,0.0164999999999999
+W2287074858,Learning Representations in Directed Networks,10.1007/978-3-319-26123-2_19,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,83.0,,0.9949,0.0050999999999999
+W2963053619,Multi-Task Metric Learning on Network Data,10.1007/978-3-319-18038-0_25,2015-01-01,2015,TOAfirst,2015,2016.0,2016.0,1.0,83.0,,0.9748,0.0252
+W2387462954,Asymmetric Transitivity Preserving Graph Embedding,10.1145/2939672.2939751,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,,0.9996,0.0003999999999999
+W2393319904,Structural Deep Network Embedding,10.1145/2939672.2939753,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9998,0.0001999999999999
+W2511871973,Discriminative Deep Random Walk for Network Classification,10.18653/v1/p16-1095,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9998,0.0001999999999999
+W2530863813,TLINE: Scalable Transductive Network Embedding,10.1007/978-3-319-48051-0_8,2016-01-01,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9993,0.0007
+W2536880093,Incorporate Group Information to Enhance Network Embedding,10.1145/2983323.2983869,2016-10-24,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9982,0.0018
+W2554819193,Network classification using adjacency matrix embeddings and deep learning,10.5555/3192424.3192479,2016-08-18,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9973,0.0027
+W2585247128,"Homophily, Structure, and Content Augmented Network Representation Learning",10.1109/icdm.2016.0072,2016-12-01,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,,0.999,0.001
+W2962756421,node2vec,10.1145/2939672.2939754,2016-08-13,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9998,0.0001999999999999
+W4235263373,Network classification using adjacency matrix embeddings and deep learning,10.1109/asonam.2016.7752249,2016-08-01,2016,Tfirst,2016,2016.0,2016.0,0.0,83.0,83.0,0.9984,0.0016

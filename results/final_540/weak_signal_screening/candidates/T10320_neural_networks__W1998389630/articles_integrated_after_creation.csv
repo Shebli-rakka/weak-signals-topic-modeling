@@ -1,0 +1,22 @@
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1965278233,Generation of Gaussian distributed random numbers by using a numerical inversion method,10.1016/0010-4655(93)90016-6,1993-03-01,1993,Tlate,1993,1992.0,1993.0,0.0,303.0,2872.0,0.9826,0.0173999999999999
+W2134394586,Simulation and sensitivity estimation,10.1007/978-1-4613-1449-3_4,1996-01-01,1996,Tlate,1996,1992.0,1996.0,0.0,303.0,2872.0,0.9708,0.0292
+W2074066775,A method for the high-speed generation of random numbers with arbitrary distributions,10.1016/0010-4655(92)90112-c,1992-07-01,1992,TODlate,1992,1992.0,1998.0,6.0,303.0,2872.0,0.9283,0.0716999999999999
+W2038914259,Statistic characteristics of logistic iteration and its application in generating even distributed random numbers,10.1016/s1007-5704(98)90066-1,1998-06-01,1998,Tlate,1998,1992.0,1998.0,0.0,303.0,2872.0,0.9765,0.0234999999999999
+W1526263316,Efficient Random Process Generation for Reliable Simulation of Complex Systems,10.1007/3-540-45718-6_96,2001-01-01,2001,Tlate,2001,1992.0,2001.0,0.0,303.0,2872.0,0.9391,0.0608999999999999
+W1996859484,Generation of pseudo random processes with given marginal distribution and autocorrelation function,10.1080/00207160108805129,2001-01-01,2001,Tlate,2001,1992.0,2001.0,0.0,303.0,2872.0,0.9571,0.0429
+W2052046459,Comment on “Algorithm for normal random numbers”,10.1103/physreve.63.058701,2001-04-09,2001,Tlate,2001,1992.0,2001.0,0.0,303.0,2872.0,0.9722,0.0278
+W2098767052,Dynamic random Weyl sampling for drastic reduction of randomness in Monte Carlo integration,10.1016/s0378-4754(02)00231-8,2003-03-01,2003,Tlate,2003,1992.0,2003.0,0.0,303.0,2872.0,0.9904,0.0096
+W2106627880,A control theory formulation for random variate generation,10.1109/nnsp.1999.788131,2003-01-20,2003,Tlate,2003,1992.0,2003.0,0.0,303.0,2872.0,0.9995,0.0004999999999999
+W1983002669,An FPGA generator for multipoint distributed random variables (abstract only),10.1145/1046192.1046266,2005-02-20,2005,Tlate,2005,1992.0,2005.0,0.0,303.0,2872.0,0.9723,0.0276999999999999
+W2955166818,Simulating Non-Realizable Processes,10.14209/jcis.2005.26,2005-12-30,2005,Tlate,2005,1992.0,2005.0,0.0,303.0,2872.0,0.9339,0.0661
+W2122443118,A hardware generator of multi-point distributed random numbers for Monte Carlo simulation,10.1016/j.matcom.2007.01.031,2008-02-01,2008,Tlate,2008,1992.0,2008.0,0.0,303.0,2872.0,0.9854,0.0145999999999999
+W2140502266,Using FPGA resources for direct generation of multivariate Gaussian random numbers,10.1109/fpt.2009.5377680,2009-12-01,2009,Tlate,2009,1992.0,2009.0,0.0,303.0,2872.0,0.9806,0.0193999999999999
+W2081506648,Hybrid Embarrassingly Parallel on heterogeneous platform,10.1109/iccsit.2010.5564662,2010-07-01,2010,Tlate,2010,2000.0,2010.0,0.0,809.0,2872.0,0.9808,0.0191999999999999
+W2030314651,Parallel random number generators in Monte Carlo derivative pricing: An application-based test,10.1515/mcma-2012-0005,2012-01-01,2012,Tlate,2012,2000.0,2012.0,0.0,809.0,2872.0,0.9167,0.0833
+W2076172179,Multiplierless Algorithm for Multivariate Gaussian Random Number Generation in FPGAs,10.1109/tvlsi.2012.2228017,2013-12-01,2013,Tlate,2013,2000.0,2013.0,0.0,809.0,2872.0,0.9923,0.0077
+W2101409283,Random number generation system improving simulations of stochastic models of neural cells,10.1007/s00607-012-0267-z,2013-01-03,2013,Tlate,2013,2000.0,2013.0,0.0,809.0,2872.0,0.9963,0.0037
+W2134326639,A fully pipelined probability density function engine for Gaussian Copula model,10.1109/tst.2014.6787373,2014-04-01,2014,Tlate,2014,2000.0,2014.0,0.0,809.0,2872.0,0.9378,0.0622
+W59894782,Gaussian Approximation Using Integer Sequences,10.1007/978-3-319-04960-1_19,2014-01-01,2014,Tlate,2014,2000.0,2014.0,0.0,809.0,2872.0,0.9822,0.0178
+W2580017162,Successive synthesis of latent Gaussian trees,10.1109/milcom.2017.8170791,2017-10-01,2017,Tlate,2017,2000.0,2017.0,0.0,809.0,2872.0,0.996,0.004
+W2969778561,Generation of k-wise independent random variables with small randomness,10.1515/mcma-2019-2046,2019-08-17,2019,Tlate,2019,2000.0,2019.0,0.0,809.0,2872.0,0.9922,0.0078

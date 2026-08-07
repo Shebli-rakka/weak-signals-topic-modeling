@@ -1,12 +1,12 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2804456014,Novel excipients – Regulatory challenges and perspectives – The EU insight,10.1016/j.ijpharm.2018.05.048,2018-07-01,2018,Tlate,2018,2017.0,2018.0,0.0,2100.0,214.0
-W2901984249,Excipients: The Real Players behind Robust Formulation,10.5530/ijper.53.1.2,2019-01-04,2019,Tlate,2019,2017.0,2019.0,0.0,2100.0,214.0
-W3043974889,Inactive ingredients may not be inert,10.1126/science.369.6502.387-b,2020-07-23,2020,Tlate,2020,2017.0,2020.0,0.0,2100.0,214.0
-W3044665829,The activities of drug inactive ingredients on biological targets,10.1126/science.aaz9906,2020-07-23,2020,Tlate,2020,2017.0,2020.0,0.0,2100.0,214.0
-W4211097540,Excipient toxicity and safety,10.1016/b978-0-323-98367-9.00025-1,2022-01-01,2022,Tlate,2022,1990.0,2022.0,0.0,214.0,214.0
-W4211169164,Emerging role of novel excipients in drug product development and their safety concerns,10.1016/b978-0-323-98367-9.00015-9,2022-01-01,2022,Tlate,2022,1990.0,2022.0,0.0,214.0,214.0
-W4312562398,Prediction of excipient-excipient incompatibility: A latent threat to pharmaceutical product development,10.56933/pharmaspire.2022.14208,2022-01-01,2022,Tlate,2022,1990.0,2022.0,0.0,214.0,214.0
-W4381660533,On the role of excipients and their future development,10.1051/bioconf/20236101029,2023-01-01,2023,Tlate,2023,1990.0,2023.0,0.0,214.0,214.0
-W4384283137,Pharmaceutical Industry Perspective on the Non-Clinical Evaluation of Novel Excipients: Results From an Industry Survey Conducted by the IQ Novel Excipient Working Group,10.1177/10915818231189703,2023-07-14,2023,Tlate,2023,1990.0,2023.0,0.0,214.0,214.0
-W4387860360,Reevaluating Excipients in Pharmaceuticals,10.61173/04tryy04,2023-10-22,2023,Tlate,2023,1990.0,2023.0,0.0,214.0,214.0
-W4390297927,The suggestions and directions for future research on excipients-- A summary and review of a paper,10.54097/hset.v66i.11705,2023-09-20,2023,Tlate,2023,1990.0,2023.0,0.0,214.0,214.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2088154359,Mediated Business Interactions: Intercultural Communication Between Speakers of Spanish,10.1016/j.pragma.2012.06.006,2012-08-01,2012,TOAlate,2012,2019.0,2020.0,8.0,1056.0,1056.0,0.9831,0.0169
+W3007439786,"Three-dimensional aspects of formulation excipients in drug discovery: a critical assessment on orphan excipients, matrix effects and drug interactions",10.1016/j.jpha.2020.02.007,2020-12-01,2020,Tlate,2020,2019.0,2020.0,0.0,1056.0,1056.0,0.9986,0.0013999999999999
+W3043974889,Inactive ingredients may not be inert,10.1126/science.369.6502.387-b,2020-07-23,2020,Tlate,2020,2019.0,2020.0,0.0,1056.0,1056.0,0.9963,0.0037
+W3044665829,The activities of drug inactive ingredients on biological targets,10.1126/science.aaz9906,2020-07-23,2020,Tlate,2020,2019.0,2020.0,0.0,1056.0,1056.0,0.9985,0.0014999999999999
+W4211097540,Excipient toxicity and safety,10.1016/b978-0-323-98367-9.00025-1,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,1056.0,1056.0,0.995,0.005
+W4211169164,Emerging role of novel excipients in drug product development and their safety concerns,10.1016/b978-0-323-98367-9.00015-9,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,1056.0,1056.0,0.947,0.053
+W4312562398,Prediction of excipient-excipient incompatibility: A latent threat to pharmaceutical product development,10.56933/pharmaspire.2022.14208,2022-01-01,2022,Tlate,2022,2019.0,2022.0,0.0,1056.0,1056.0,0.9957,0.0042999999999999
+W4381660533,On the role of excipients and their future development,10.1051/bioconf/20236101029,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,1056.0,1056.0,0.9969,0.0030999999999999
+W4384283137,Pharmaceutical Industry Perspective on the Non-Clinical Evaluation of Novel Excipients: Results From an Industry Survey Conducted by the IQ Novel Excipient Working Group,10.1177/10915818231189703,2023-07-14,2023,Tlate,2023,2019.0,2023.0,0.0,1056.0,1056.0,0.943,0.057
+W4387860360,Reevaluating Excipients in Pharmaceuticals,10.61173/04tryy04,2023-10-22,2023,Tlate,2023,2019.0,2023.0,0.0,1056.0,1056.0,0.9844,0.0155999999999999
+W4390297927,The suggestions and directions for future research on excipients-- A summary and review of a paper,10.54097/hset.v66i.11705,2023-09-20,2023,Tlate,2023,2019.0,2023.0,0.0,1056.0,1056.0,0.9984,0.0016

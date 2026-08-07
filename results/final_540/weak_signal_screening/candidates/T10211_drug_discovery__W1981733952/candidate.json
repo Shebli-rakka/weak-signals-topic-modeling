@@ -4,43 +4,43 @@
   "context_counts": {
     "after_creation_taxonomy_counts": {
       "TOAlate": 3,
-      "TODlate": 23,
-      "Tfirst": 12,
-      "Tlate": 231
+      "TODlate": 80,
+      "Tfirst": 10,
+      "Tlate": 189
     },
-    "articles_at_topic_creation": 21,
-    "articles_in_same_final_topic": 287,
-    "articles_integrated_after_creation": 269,
+    "articles_at_topic_creation": 19,
+    "articles_in_same_final_topic": 299,
+    "articles_integrated_after_creation": 282,
     "creation_taxonomy_counts": {
-      "TOAfirst": 7,
-      "Tfirst": 14
+      "TOAfirst": 6,
+      "Tfirst": 13
     }
   },
   "date": "1993-09-01",
   "doi": "10.1016/0890-6238(93)90138-w",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 8,
+  "max_toafirst_votes": 6,
   "max_toalate_votes": 2,
-  "n_supporting_settings": 10,
+  "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 537,
+    "config_id": 529,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d30_align0p5_mcs10",
+    "setting_id": "d10_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d30_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 30
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
   },
   "reference_temporal_information": {
     "TA": 1993,
     "TI": 2011.0,
     "TT": 2011.0,
-    "final_global_topic_id": 1254.0,
-    "global_topic_id_at_TI": 640.0,
+    "final_global_topic_id": 638.0,
+    "global_topic_id_at_TI": 638.0,
     "integration_delay_years": 18.0,
     "taxonomy_case": "TOAfirst"
   },

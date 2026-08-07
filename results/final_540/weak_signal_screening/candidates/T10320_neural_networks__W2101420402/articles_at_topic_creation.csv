@@ -1,15 +1,18 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2101420402,Passivity analysis of neural networks with time delay,10.1109/tcsii.2005.849023,2005-08-01,2005,TOAfirst,2005,2009.0,2009.0,4.0,2110.0,2110.0
-W2029538854,ON PASSIVITY ANALYSIS OF STOCHASTIC DELAYED NEURAL NETWORKS WITH RANDOM ABRUPT CHANGES,10.1142/s1793005707000811,2007-11-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2110.0,2110.0
-W2032540088,Passivity analysis of integro-differential neural networks with time-varying delays,10.1016/j.neucom.2006.09.007,2007-01-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2110.0,2110.0
-W2139574785,Passivity Analysis for Uncertain Time-Varying Delayed Neural Networks with Neutral Type,10.1109/icicic.2007.444,2007-09-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2110.0,2110.0
-W2148312290,Passivity Analysis for Fuzzy Stochastic Neural Net Works with Uncertainty and Time Varying Delays,10.1109/iita.2008.57,2008-12-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,2110.0,2110.0
-W1498701614,Passivity Analysis of Neural Networks with Time-Varying Delays of Neutral Type,10.1007/978-3-642-01507-6_62,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W1530906466,Passivity Analysis of a General Form of Recurrent Neural Network with Multiple Delays,10.1007/978-3-642-01513-7_86,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W1613590294,Global Passivity of Stochastic Neural Networks with Time-Varying Delays,10.1007/978-3-642-01507-6_47,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W1988210671,Stochastic Passivity of Uncertain Neural Networks with Time-Varying Delays,10.1155/2009/725846,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W2101626129,Passivity Analysis of Uncertain Neutral Fuzzy Systems,10.1109/ihmsc.2009.51,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W2123570827,Delay-Range-Dependent Global Robust Passivity Analysis of Discrete-Time Uncertain Recurrent Neural Networks with Interval Time-Varying Delay,10.1155/2009/430158,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W2125050634,Delay-dependent passivity analysis of a class of uncertain stochastic recurrent neural networks,10.1109/ical.2009.5262837,2009-08-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W2128058691,Passivity analysis for uncertain neural networks with discrete and distributed time-varying delays,10.1016/j.physleta.2009.01.047,2009-03-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
-W2149879029,Passivity Analysis of Neural Networks With Time-Varying Delays,10.1109/tcsii.2009.2015399,2009-04-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2110.0,2110.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2034961042,On the global dissipativity of dynamical neural networks with time delays,10.1016/j.physleta.2004.04.023,2004-05-01,2004,TOAfirst,2004,2009.0,2009.0,5.0,2050.0,2058.0,0.9978,0.0021999999999999
+W2101420402,Passivity analysis of neural networks with time delay,10.1109/tcsii.2005.849023,2005-08-01,2005,TOAfirst,2005,2009.0,2009.0,4.0,2050.0,2050.0,0.9961,0.0039
+W1972262258,Global point dissipativity of neural networks with mixed time-varying delays,10.1063/1.2126940,2006-01-12,2006,TOAfirst,2006,2009.0,2009.0,3.0,2050.0,2058.0,0.983,0.017
+W2029538854,ON PASSIVITY ANALYSIS OF STOCHASTIC DELAYED NEURAL NETWORKS WITH RANDOM ABRUPT CHANGES,10.1142/s1793005707000811,2007-11-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2050.0,2050.0,0.9901,0.0099
+W2032540088,Passivity analysis of integro-differential neural networks with time-varying delays,10.1016/j.neucom.2006.09.007,2007-01-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2050.0,2050.0,0.9993,0.0007
+W2139574785,Passivity Analysis for Uncertain Time-Varying Delayed Neural Networks with Neutral Type,10.1109/icicic.2007.444,2007-09-01,2007,TOAfirst,2007,2009.0,2009.0,2.0,2050.0,2050.0,0.9864,0.0135999999999999
+W2148312290,Passivity Analysis for Fuzzy Stochastic Neural Net Works with Uncertainty and Time Varying Delays,10.1109/iita.2008.57,2008-12-01,2008,TOAfirst,2008,2009.0,2009.0,1.0,2050.0,2050.0,0.9967,0.0032999999999999
+W1498701614,Passivity Analysis of Neural Networks with Time-Varying Delays of Neutral Type,10.1007/978-3-642-01507-6_62,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9915,0.0084999999999999
+W1530906466,Passivity Analysis of a General Form of Recurrent Neural Network with Multiple Delays,10.1007/978-3-642-01513-7_86,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9982,0.0018
+W1613590294,Global Passivity of Stochastic Neural Networks with Time-Varying Delays,10.1007/978-3-642-01507-6_47,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9906,0.0093999999999999
+W1988210671,Stochastic Passivity of Uncertain Neural Networks with Time-Varying Delays,10.1155/2009/725846,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9927,0.0072999999999999
+W2029769505,Global dissipativity of stochastic neural networks with time delay,10.1016/j.jfranklin.2009.04.003,2009-10-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2058.0,0.9962,0.0038
+W2101626129,Passivity Analysis of Uncertain Neutral Fuzzy Systems,10.1109/ihmsc.2009.51,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9817,0.0182999999999999
+W2123570827,Delay-Range-Dependent Global Robust Passivity Analysis of Discrete-Time Uncertain Recurrent Neural Networks with Interval Time-Varying Delay,10.1155/2009/430158,2009-01-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,,0.9924,0.0076
+W2125050634,Delay-dependent passivity analysis of a class of uncertain stochastic recurrent neural networks,10.1109/ical.2009.5262837,2009-08-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9961,0.0039
+W2128058691,Passivity analysis for uncertain neural networks with discrete and distributed time-varying delays,10.1016/j.physleta.2009.01.047,2009-03-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9956,0.0043999999999999
+W2149879029,Passivity Analysis of Neural Networks With Time-Varying Delays,10.1109/tcsii.2009.2015399,2009-04-01,2009,Tfirst,2009,2009.0,2009.0,0.0,2050.0,2050.0,0.9967,0.0032999999999999

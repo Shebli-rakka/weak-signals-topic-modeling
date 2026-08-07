@@ -1,64 +1,45 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2161986172,A data mining system for providing analytical information on brain tumors to public health decision makers,10.1016/j.cmpb.2012.10.010,2013-03-01,2013,Tlate,2013,2012.0,2013.0,0.0,35.0,381.0
-W2905047692,A BFS-Based Pruning Algorithm for Disease-Symptom Knowledge Graph Database,10.1007/978-981-13-1747-7_40,2018-12-15,2018,Tfirst,2018,2018.0,2018.0,0.0,114.0,381.0
-W2924361186,Incorporating Description Embeddings into Medical Knowledge Graphs Representation Learning,10.1007/978-3-030-15127-0_19,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,114.0,381.0
-W2974131421,CLMed: A Cross-lingual Knowledge Graph Framework for Cardiovascular Diseases,10.1007/978-3-030-30952-7_51,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,114.0,381.0
-W2985148741,DocKG: A Knowledge Graph Framework for Health with Doctor-in-the-Loop,10.1007/978-3-030-32962-4_1,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,114.0,381.0
-W2991493070,DEKGB: An Extensible Framework for Health Knowledge Graph,10.1007/978-3-030-34482-5_3,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,114.0,381.0
-W2995736800,Geriatric Disease Reasoning Based on Knowledge Graph,10.1007/978-981-15-1925-3_33,2019-01-01,2019,Tlate,2019,2018.0,2019.0,0.0,114.0,381.0
-W3004611733,Real-world data medical knowledge graph: construction and applications,10.1016/j.artmed.2020.101817,2020-03-01,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3044944225,Auxiliary Diagnosis Based on the Knowledge Graph of TCM Syndrome,10.32604/cmc.2020.010297,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3048303631,Long-distance disorder-disorder relation extraction with bootstrapped noisy data,10.1016/j.jbi.2020.103529,2020-09-01,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3085275657,TCMKG: A Deep Learning Based Traditional Chinese Medicine Knowledge Graph Platform,10.1109/icbk50248.2020.00084,2020-08-01,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3098266846,BERT-MK: Integrating Graph Contextualized Knowledge into Pre-trained Language Models,10.18653/v1/2020.findings-emnlp.207,2020-01-01,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3104650221,A Method to Learn Embedding of a Probabilistic Medical Knowledge Graph: Algorithm Development,10.2196/17645,2020-05-21,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3113185378,Design of Knowledge Graph of Traditional Chinese Medicine Prescription and Knowledge Analysis of Implicit Relationship,10.1145/3429889.3429900,2020-09-11,2020,Tlate,2020,2018.0,2020.0,0.0,114.0,381.0
-W3137562585,Research on Medical Knowledge Graph for Stroke,10.1155/2021/5531327,2021-03-24,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3139818692,A knowledge graph of medical institutions in Korea,10.1016/b978-0-12-822468-7.00001-8,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3164924750,Head and Tail Entity Fusion Model in Medical Knowledge Graph Construction: Case Study in Pituitary Adenoma (Preprint),10.2196/28218,2021-07-22,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3167494924,Medical Knowledge Graph in Chinese Using Deep Semantic Mobile Computation Based on IoT and WoT,10.1155/2021/5590754,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3171472346,A Chinese Knowledge Graph for Cardiovascular Disease,10.1007/978-981-15-8411-4_239,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3199484478,Mixture-of-Partitions: Infusing Large Biomedical Knowledge Graphs into BERT,10.18653/v1/2021.emnlp-main.383,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3211067982,Towards an Italian Healthcare Knowledge Graph,10.1007/978-3-030-89657-7_29,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3211977338,MKGB: A Medical Knowledge Graph Construction Framework Based on Data Lake and Active Learning,10.1007/978-3-030-90885-0_22,2021-01-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3215143984,Construction of Diabetes Knowledge Graph Based on Deep Learning,10.1109/icnisc54316.2021.00181,2021-07-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W3215349798,Path-based knowledge reasoning with textual semantic information for medical knowledge graph completion,10.1186/s12911-021-01622-7,2021-11-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W4205516449,Knowledge Graph Integrated Graph Neural Networks for Chinese Medical Text Classification,10.1109/bibm52615.2021.9669286,2021-12-09,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W4226000658,Knowledge map reasoning algorithm based on Weight,10.1109/cecit53797.2021.00130,2021-12-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W4248240295,An Integrated AI Medical Diagnosis Application Based on Deep Learning,10.1109/ainit54228.2021.00039,2021-10-01,2021,Tlate,2021,2018.0,2021.0,0.0,114.0,381.0
-W4224278993,Medical Knowledge Graph Completion Based on Word Embeddings,10.3390/info13040205,2022-04-18,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4283703531,Construction of heterogeneous medical knowledge graph from electronic health records,10.1080/09720529.2022.2068604,2022-05-19,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4283793864,Medical Knowledge Graph to Promote Rational Drug Use: Model Development and Performance Evaluation,10.1007/s44230-022-00005-z,2022-06-01,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4285047667,A General and Systematic Method for Constructing and Applying the Chinese Medical Knowledge Graph,10.1109/icaibd55127.2022.9820423,2022-05-27,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4285817739,Labeled Knowledge-Based Decision Making with Assumption-Based Argumentation,10.1007/978-3-031-10983-6_35,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4286008391,A Review on the Application of Knowledge Graph Technology in the Medical Field,10.1155/2022/3212370,2022-07-20,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4293685825,Artificial Intelligence for Biomedical Informatics,10.1201/9781003246688-6,2022-08-31,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4312734228,A Method for Traditional Chinese Medicine Knowledge Graph Dynamic Construction,10.1145/3565291.3565323,2022-09-23,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4312775222,Automated Knowledge Graph Construction for Healthcare Domain,10.1007/978-3-031-20627-6_24,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4312787301,EXPLOITING KNOWLEDGE GRAPHS IN HEALTHCARE,10.20472/efc.2022.016.009,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4313024095,A Multi-modal Knowledge Graph Platform Based on Medical Data Lake,10.1007/978-3-031-20309-1_2,2022-01-01,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4323029673,Research on knowledge reasoning of TCM based on knowledge graphs,10.1016/j.dcmed.2022.12.005,2022-12-01,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4364305186,Research on The Method of Constructing Knowledge Graph of Affective Disorder Based on Multi-Source Data Fusion,10.1145/3582935.3582945,2022-11-04,2022,Tlate,2022,2018.0,2022.0,0.0,114.0,381.0
-W4319438883,Construction and application of Chinese breast cancer knowledge graph based on multi-source heterogeneous data,10.3934/mbe.2023292,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4320525813,"Medical Knowledge Graph: Data Sources, Construction, Reasoning, and Applications",10.26599/bdma.2022.9020021,2023-06-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4364382698,"Research on Hierarchical Knowledge Graphs of Data, Information, and Knowledge Based on Multiple Data Sources",10.3390/app13084783,2023-04-11,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4377093262,Building a Disease Knowledge Graph,10.3233/shti230243,2023-05-18,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4383560758,A review on the construction and application of medical knowledge graph,10.54254/2755-2721/4/2023361,2023-06-14,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4385267623,Knowledge Graph Construction for Healthcare Services in Traditional Chinese Medicine,10.1007/978-981-99-4402-6_23,2023-01-01,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4385532448,Construction and Application of Knowledge Graph for Food Therapy,10.1109/sera57763.2023.10197781,2023-05-23,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4385759787,Diagnosis and Treatment Knowledge Graph Modeling Application Based on Chinese Medical Records,10.3390/electronics12163412,2023-08-11,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4386213283,Enhancing the effect of BERT model in the medical field based on the knowledge graph,10.1117/12.2687418,2023-08-28,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4388731491,A Knowledge Graph Embedding Model Based on Cyclic Consistency—Cyclic_CKGE,10.3390/app132212380,2023-11-16,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4389680839,Research on Feature Fusion Methods for Multimodal Medical Data,10.1007/978-981-99-8764-1_8,2023-12-14,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4390970133,Construction of Nursing Sequential Decision Knowledge Graph from the Perspective of International Standard Terminology,10.1109/bibm58861.2023.10385874,2023-12-05,2023,Tlate,2023,2018.0,2023.0,0.0,114.0,381.0
-W4390992162,Construction of a Traditional Chinese Medicine Dao Yin Science Knowledge Graph Based on Neo4j*,10.1109/bibm58861.2023.10385657,2023-12-05,2023,Tlate,2023,2022.0,2023.0,0.0,261.0,381.0
-W4367047518,Leveraging Existing Literature on the Web and Deep Neural Models to Build a Knowledge Graph Focused on Water Quality and Health Risks,10.1145/3543507.3584185,2023-04-30,2023,TODlate,2023,2018.0,2024.0,1.0,114.0,381.0
-W4394003140,An Entity Prediction Method for Chinese Medical Knowledge Graph via Bert Sentence Embedding and Classification,10.1145/3644116.3644179,2023-10-20,2023,TODlate,2023,2018.0,2024.0,1.0,114.0,381.0
-W4386453756,An Explainable and Personalized Cognitive Reasoning Model Based on Knowledge Graph: Toward Decision Making for General Practice,10.1109/jbhi.2023.3312154,2024-02-01,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4390146402,LMKG: A large-scale and multi-source medical knowledge graph for intelligent medicine applications,10.1016/j.knosys.2023.111323,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4391286686,Zero-Shot Medical Information Retrieval via Knowledge Graph Embedding,10.1007/978-3-031-52216-1_3,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4391381354,A novel Multi-Level Refined (MLR) knowledge graph design and chatbot system for healthcare applications,10.1371/journal.pone.0296939,2024-01-31,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4391427475,Research on Double-Graphs Knowledge-Enhanced Intelligent Diagnosis,10.1007/978-981-99-9864-7_21,2024-01-01,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4393028993,Medical knowledge graph completion via fusion of entity description and type information,10.1016/j.artmed.2024.102848,2024-05-01,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4394692482,Zero-Shot Construction of Chinese Medical Knowledge Graph with GPT-3.5-turbo and GPT-4,10.1145/3657305,2024-04-10,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
-W4400262563,Knowledge graph construction for heart failure using large language models with prompt engineering,10.3389/fncom.2024.1389475,2024-07-02,2024,Tlate,2024,2018.0,2024.0,0.0,114.0,381.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2161986172,A data mining system for providing analytical information on brain tumors to public health decision makers,10.1016/j.cmpb.2012.10.010,2013-03-01,2013,Tlate,2013,2012.0,2013.0,0.0,61.0,401.0,0.983,0.017
+W2763982433,Constructing Knowledge Graphs of Depression,10.1007/978-3-319-69182-4_16,2017-01-01,2017,Tlate,2017,2012.0,2017.0,0.0,61.0,401.0,0.9287,0.0713
+W2974131421,CLMed: A Cross-lingual Knowledge Graph Framework for Cardiovascular Diseases,10.1007/978-3-030-30952-7_51,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,61.0,401.0,0.9907,0.0092999999999999
+W2985148741,DocKG: A Knowledge Graph Framework for Health with Doctor-in-the-Loop,10.1007/978-3-030-32962-4_1,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,61.0,401.0,0.9889,0.0110999999999999
+W2991493070,DEKGB: An Extensible Framework for Health Knowledge Graph,10.1007/978-3-030-34482-5_3,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,61.0,401.0,0.9723,0.0276999999999999
+W2995736800,Geriatric Disease Reasoning Based on Knowledge Graph,10.1007/978-981-15-1925-3_33,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,61.0,401.0,0.996,0.004
+W3004611733,Real-world data medical knowledge graph: construction and applications,10.1016/j.artmed.2020.101817,2020-03-01,2020,Tlate,2020,2019.0,2020.0,0.0,263.0,401.0,0.997,0.003
+W3085275657,TCMKG: A Deep Learning Based Traditional Chinese Medicine Knowledge Graph Platform,10.1109/icbk50248.2020.00084,2020-08-01,2020,Tlate,2020,2019.0,2020.0,0.0,263.0,401.0,0.9917,0.0082999999999999
+W3137562585,Research on Medical Knowledge Graph for Stroke,10.1155/2021/5531327,2021-03-24,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9866,0.0133999999999999
+W3139818692,A knowledge graph of medical institutions in Korea,10.1016/b978-0-12-822468-7.00001-8,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9974,0.0026
+W3164924750,Head and Tail Entity Fusion Model in Medical Knowledge Graph Construction: Case Study in Pituitary Adenoma (Preprint),10.2196/28218,2021-07-22,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9778,0.0221999999999999
+W3171472346,A Chinese Knowledge Graph for Cardiovascular Disease,10.1007/978-981-15-8411-4_239,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9372,0.0627999999999999
+W3211067982,Towards an Italian Healthcare Knowledge Graph,10.1007/978-3-030-89657-7_29,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9973,0.0027
+W3211977338,MKGB: A Medical Knowledge Graph Construction Framework Based on Data Lake and Active Learning,10.1007/978-3-030-90885-0_22,2021-01-01,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9833,0.0167
+W3215143984,Construction of Diabetes Knowledge Graph Based on Deep Learning,10.1109/icnisc54316.2021.00181,2021-07-01,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9839,0.0161
+W4205516449,Knowledge Graph Integrated Graph Neural Networks for Chinese Medical Text Classification,10.1109/bibm52615.2021.9669286,2021-12-09,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.999,0.001
+W4226000658,Knowledge map reasoning algorithm based on Weight,10.1109/cecit53797.2021.00130,2021-12-01,2021,Tlate,2021,2019.0,2021.0,0.0,263.0,401.0,0.9961,0.0039
+W4285047667,A General and Systematic Method for Constructing and Applying the Chinese Medical Knowledge Graph,10.1109/icaibd55127.2022.9820423,2022-05-27,2022,Tlate,2022,2019.0,2022.0,0.0,263.0,401.0,0.9899,0.0100999999999999
+W4286008391,A Review on the Application of Knowledge Graph Technology in the Medical Field,10.1155/2022/3212370,2022-07-20,2022,Tlate,2022,2019.0,2022.0,0.0,263.0,401.0,0.9701,0.0299
+W4309077608,Ontology-based feature engineering in machine learning workflows for heterogeneous epilepsy patient records,10.1038/s41598-022-23101-3,2022-11-12,2022,Tlate,2022,2016.0,2022.0,0.0,136.0,401.0,0.9861,0.0139
+W4312775222,Automated Knowledge Graph Construction for Healthcare Domain,10.1007/978-3-031-20627-6_24,2022-01-01,2022,Tlate,2022,2016.0,2022.0,0.0,136.0,401.0,0.992,0.008
+W4312787301,EXPLOITING KNOWLEDGE GRAPHS IN HEALTHCARE,10.20472/efc.2022.016.009,2022-01-01,2022,Tlate,2022,2016.0,2022.0,0.0,136.0,401.0,0.9292,0.0707999999999999
+W4323029673,Research on knowledge reasoning of TCM based on knowledge graphs,10.1016/j.dcmed.2022.12.005,2022-12-01,2022,Tlate,2022,2019.0,2022.0,0.0,263.0,401.0,0.9957,0.0042999999999999
+W4364305186,Research on The Method of Constructing Knowledge Graph of Affective Disorder Based on Multi-Source Data Fusion,10.1145/3582935.3582945,2022-11-04,2022,Tlate,2022,2019.0,2022.0,0.0,263.0,401.0,0.9967,0.0032999999999999
+W4283703531,Construction of heterogeneous medical knowledge graph from electronic health records,10.1080/09720529.2022.2068604,2022-05-19,2022,TODlate,2022,2019.0,2023.0,1.0,263.0,401.0,0.9916,0.0083999999999999
+W4283793864,Medical Knowledge Graph to Promote Rational Drug Use: Model Development and Performance Evaluation,10.1007/s44230-022-00005-z,2022-06-01,2022,TODlate,2022,2019.0,2023.0,1.0,263.0,401.0,0.9873,0.0127
+W4293685825,Artificial Intelligence for Biomedical Informatics,10.1201/9781003246688-6,2022-08-31,2022,TODlate,2022,2019.0,2023.0,1.0,263.0,401.0,0.9324,0.0676
+W4313024095,A Multi-modal Knowledge Graph Platform Based on Medical Data Lake,10.1007/978-3-031-20309-1_2,2022-01-01,2022,TODlate,2022,2019.0,2023.0,1.0,263.0,401.0,0.9998,0.0001999999999999
+W4319438883,Construction and application of Chinese breast cancer knowledge graph based on multi-source heterogeneous data,10.3934/mbe.2023292,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.9816,0.0183999999999999
+W4320525813,"Medical Knowledge Graph: Data Sources, Construction, Reasoning, and Applications",10.26599/bdma.2022.9020021,2023-06-01,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.9954,0.0046
+W4364382698,"Research on Hierarchical Knowledge Graphs of Data, Information, and Knowledge Based on Multiple Data Sources",10.3390/app13084783,2023-04-11,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.997,0.003
+W4383560758,A review on the construction and application of medical knowledge graph,10.54254/2755-2721/4/2023361,2023-06-14,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.9277,0.0723
+W4385267623,Knowledge Graph Construction for Healthcare Services in Traditional Chinese Medicine,10.1007/978-981-99-4402-6_23,2023-01-01,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.9801,0.0199
+W4385759787,Diagnosis and Treatment Knowledge Graph Modeling Application Based on Chinese Medical Records,10.3390/electronics12163412,2023-08-11,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.9946,0.0053999999999999
+W4390970133,Construction of Nursing Sequential Decision Knowledge Graph from the Perspective of International Standard Terminology,10.1109/bibm58861.2023.10385874,2023-12-05,2023,Tlate,2023,2019.0,2023.0,0.0,263.0,401.0,0.9978,0.0021999999999999
+W4224278993,Medical Knowledge Graph Completion Based on Word Embeddings,10.3390/info13040205,2022-04-18,2022,TODlate,2022,2019.0,2024.0,2.0,263.0,401.0,0.9697,0.0302999999999999
+W4386213283,Enhancing the effect of BERT model in the medical field based on the knowledge graph,10.1117/12.2687418,2023-08-28,2023,TODlate,2023,2019.0,2024.0,1.0,263.0,401.0,0.9563,0.0436999999999999
+W4386453756,An Explainable and Personalized Cognitive Reasoning Model Based on Knowledge Graph: Toward Decision Making for General Practice,10.1109/jbhi.2023.3312154,2024-02-01,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9837,0.0162999999999999
+W4390146402,LMKG: A large-scale and multi-source medical knowledge graph for intelligent medicine applications,10.1016/j.knosys.2023.111323,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9907,0.0092999999999999
+W4391381354,A novel Multi-Level Refined (MLR) knowledge graph design and chatbot system for healthcare applications,10.1371/journal.pone.0296939,2024-01-31,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9875,0.0124999999999999
+W4391427475,Research on Double-Graphs Knowledge-Enhanced Intelligent Diagnosis,10.1007/978-981-99-9864-7_21,2024-01-01,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9949,0.0050999999999999
+W4393028993,Medical knowledge graph completion via fusion of entity description and type information,10.1016/j.artmed.2024.102848,2024-05-01,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9994,0.0006
+W4394692482,Zero-Shot Construction of Chinese Medical Knowledge Graph with GPT-3.5-turbo and GPT-4,10.1145/3657305,2024-04-10,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9962,0.0038
+W4400262563,Knowledge graph construction for heart failure using large language models with prompt engineering,10.3389/fncom.2024.1389475,2024-07-02,2024,Tlate,2024,2019.0,2024.0,0.0,263.0,401.0,0.9729,0.0271

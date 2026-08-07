@@ -1,19 +1,34 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2062213522,DATA-BASED MODELLING OF NONLINEAR SYSTEMS USING A MODIFIED LOLIMOT ALGORITHM,10.3182/20071029-2-fr-4913.00006,2007-01-01,2007,Tlate,2007,2006.0,2007.0,0.0,562.0,562.0
-W1784308333,Local Linear Model Tree (LOLIMOT) Reconfigurable Parallel Hardware,10.5281/zenodo.1056531,2008-01-24,2008,Tlate,2008,2006.0,2008.0,0.0,562.0,562.0
-W2104314201,Introducing an incremental learning method for fuzzy descriptor models to identify nonlinear singular systems,10.1109/med.2008.4602033,2008-06-01,2008,Tlate,2008,2006.0,2008.0,0.0,562.0,562.0
-W1975044486,Identification of Nonlinear Static Processes with Local Polynomial Regression and Subset Selection,10.3182/20090706-3-fr-2004.00023,2009-01-01,2009,Tlate,2009,2006.0,2009.0,0.0,562.0,562.0
-W2085409801,Incremental Local Linear Fuzzy Classifier in Fisher Space,10.1155/2009/360834,2009-05-10,2009,Tlate,2009,2006.0,2009.0,0.0,562.0,562.0
-W2126651170,Polynomial model tree (POLYMOT) — A new training algorithm for local model networks with higher degree polynomials,10.1109/icca.2009.5410547,2009-12-01,2009,Tlate,2009,2006.0,2009.0,0.0,562.0,562.0
-W2133266887,Introducing recursive learning algorithm for system identification of nonlinear time varying processes,10.1109/med.2009.5164631,2009-06-01,2009,Tlate,2009,2006.0,2009.0,0.0,562.0,562.0
-W2070041499,Prediction of financial time series with recurrent LoLiMot (locally linear model tree),10.1109/iccae.2010.5451678,2010-02-01,2010,Tlate,2010,2006.0,2010.0,0.0,562.0,562.0
-W1998289708,PiLiMoT: A Modified Combination of LoLiMoT and PLN Learning Algorithms for Local Linear Neurofuzzy Modeling,10.1155/2011/121320,2011-01-01,2011,Tlate,2011,2006.0,2011.0,0.0,562.0,562.0
-W2106781039,Multi-step-ahead optimal learning strategy for local model networks with higher degree polynomials,10.1109/acc.2011.5991241,2011-06-01,2011,Tlate,2011,2006.0,2011.0,0.0,562.0,562.0
-W2122398379,Online Implementation of Local Linear Neuro-fuzzy Technique on Partially Simulated Reaction Process,10.1109/uksim.2011.36,2011-03-01,2011,Tlate,2011,2006.0,2011.0,0.0,562.0,562.0
-W154082890,Merging Strategy for Local Model Networks Based on the Lolimot Algorithm,10.1007/978-3-319-11179-7_20,2014-01-01,2014,Tlate,2014,2006.0,2014.0,0.0,562.0,562.0
-W1979040909,A Developed Local Polynomial Neuro-Fuzzy Model for Nonlinear System Identification,10.1142/s0218213015500049,2015-06-01,2015,Tlate,2015,2006.0,2015.0,0.0,562.0,562.0
-W613630243,Interval Type-2 Locally Linear Neuro Fuzzy Model Based on Locally Linear Model Tree,10.1007/978-3-319-19324-3_27,2015-01-01,2015,Tlate,2015,2006.0,2015.0,0.0,562.0,562.0
-W2490392782,Ensembles of Fuzzy Linear Model Trees for the Identification of Multioutput Systems,10.1109/tfuzz.2015.2489234,2016-08-01,2016,Tlate,2016,2006.0,2016.0,0.0,562.0,562.0
-W3154877983,Local Linear Model Tree with Optimized Structure,10.1016/j.ifacol.2020.12.1326,2020-01-01,2020,Tlate,2020,2006.0,2020.0,0.0,562.0,562.0
-W4206969262,Compressing Interpretable Representations of Piecewise Linear Neural Networks using Neuro-Fuzzy Models,10.1109/ssci50451.2021.9659976,2021-12-05,2021,Tlate,2021,2006.0,2021.0,0.0,562.0,562.0
-W4315471992,Rectified Linear Unit based Local Linear Model Tree for Nonlinear System Identification Incorporating Prior Knowledge,10.1109/cdc51059.2022.9992822,2022-12-06,2022,Tlate,2022,2006.0,2022.0,0.0,562.0,562.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W33449284,Local Linear Model Trees (LOLIMOT) Toolbox for Nonlinear System Identification,10.1016/s1474-6670(17)39858-0,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,664.0,664.0,0.9905,0.0094999999999999
+W600332846,Comparison of a Hierarchically Constructed Neural Network and a Hierarchical Look-Up Table,10.1016/s1474-6670(17)39728-8,2000-06-01,2000,Tfirst,2000,2000.0,2000.0,0.0,664.0,664.0,0.9969,0.0030999999999999
+W2069262565,Genetic programming for model selection of TSK-fuzzy systems,10.1016/s0020-0255(01)00139-6,2001-08-01,2001,Tlate,2001,2000.0,2001.0,0.0,664.0,664.0,0.9977,0.0022999999999999
+W1555195839,Basis function networks for interpolation of local linear models,10.1109/cdc.1996.574356,2002-12-24,2002,Tlate,2002,2000.0,2002.0,0.0,664.0,664.0,0.9996,0.0003999999999999
+W2166670382,Comparison of two construction algorithms for local model networks,10.1080/0020772021000046243,2002-01-01,2002,Tlate,2002,2000.0,2002.0,0.0,664.0,664.0,0.9935,0.0064999999999999
+W864610336,Nonlinear system identification with local linear neuro-fuzzy models,10.1049/pbce070e_ch5,2005-01-01,2005,Tlate,2005,2000.0,2005.0,0.0,664.0,664.0,0.9913,0.0087
+W2013194871,Structure Optimization of Locally Linear Model Tree with Merging and Particle Swarm Optimization,10.1109/icit.2006.372466,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,664.0,664.0,0.9995,0.0004999999999999
+W2052671925,Nonlinear System Identification using Locally Linear Model Tree and Particle Swarm Optimization,10.1109/icit.2006.372461,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,664.0,664.0,0.9889,0.0110999999999999
+W2079887399,An Experimental Nonlinear System Identification Based on Local Linear Neuro-Fuzzy Models,10.1109/icit.2006.372552,2006-01-01,2006,Tlate,2006,2000.0,2006.0,0.0,664.0,664.0,0.9987,0.0012999999999999
+W2102151473,A Learning Algorithm for Local Linear Neuro-fuzzy Models with Self-construction through Merge &amp;amp; Split,10.1109/iccis.2006.252305,2006-06-01,2006,Tlate,2006,2000.0,2006.0,0.0,664.0,664.0,0.9996,0.0003999999999999
+W2125510964,Piecewise Linear Model Tree: A modified combination of two learning algorithms for neuro-fuzzy models,10.1109/cacsd-cca-isic.2006.4776974,2006-10-01,2006,Tlate,2006,2000.0,2006.0,0.0,664.0,664.0,0.9995,0.0004999999999999
+W2129971269,Reconfigurable Parallel Hardware for Computing Local Linear Neuro-Fuzzy Model,10.1109/parelec.2006.70,2006-10-24,2006,Tlate,2006,2000.0,2006.0,0.0,664.0,664.0,0.9989,0.0010999999999999
+W2062213522,DATA-BASED MODELLING OF NONLINEAR SYSTEMS USING A MODIFIED LOLIMOT ALGORITHM,10.3182/20071029-2-fr-4913.00006,2007-01-01,2007,Tlate,2007,2000.0,2007.0,0.0,664.0,664.0,0.9985,0.0014999999999999
+W1784308333,Local Linear Model Tree (LOLIMOT) Reconfigurable Parallel Hardware,10.5281/zenodo.1056531,2008-01-24,2008,Tlate,2008,2000.0,2008.0,0.0,664.0,664.0,0.9989,0.0010999999999999
+W2042310800,An Innovative Method for Identification of Dynamic Systems Based on LoLiMoT,10.3182/20080706-5-kr-1001.01266,2008-01-01,2008,Tlate,2008,2000.0,2008.0,0.0,664.0,664.0,0.9986,0.0013999999999999
+W2104314201,Introducing an incremental learning method for fuzzy descriptor models to identify nonlinear singular systems,10.1109/med.2008.4602033,2008-06-01,2008,Tlate,2008,2000.0,2008.0,0.0,664.0,664.0,0.9971,0.0029
+W1975044486,Identification of Nonlinear Static Processes with Local Polynomial Regression and Subset Selection,10.3182/20090706-3-fr-2004.00023,2009-01-01,2009,Tlate,2009,2000.0,2009.0,0.0,664.0,664.0,0.9955,0.0044999999999999
+W2085409801,Incremental Local Linear Fuzzy Classifier in Fisher Space,10.1155/2009/360834,2009-05-10,2009,Tlate,2009,2000.0,2009.0,0.0,664.0,664.0,0.9946,0.0053999999999999
+W2113070484,SUpervised HIerarchical CLUSTering (SUHICLUST) for nonlinear system identification,10.1109/cica.2009.4982781,2009-03-01,2009,Tlate,2009,2000.0,2009.0,0.0,664.0,664.0,0.9964,0.0036
+W2126651170,Polynomial model tree (POLYMOT) — A new training algorithm for local model networks with higher degree polynomials,10.1109/icca.2009.5410547,2009-12-01,2009,Tlate,2009,2000.0,2009.0,0.0,664.0,664.0,0.998,0.002
+W2133266887,Introducing recursive learning algorithm for system identification of nonlinear time varying processes,10.1109/med.2009.5164631,2009-06-01,2009,Tlate,2009,2000.0,2009.0,0.0,664.0,664.0,0.9972,0.0028
+W2070041499,Prediction of financial time series with recurrent LoLiMot (locally linear model tree),10.1109/iccae.2010.5451678,2010-02-01,2010,Tlate,2010,2000.0,2010.0,0.0,664.0,664.0,0.969,0.031
+W1998289708,PiLiMoT: A Modified Combination of LoLiMoT and PLN Learning Algorithms for Local Linear Neurofuzzy Modeling,10.1155/2011/121320,2011-01-01,2011,Tlate,2011,2000.0,2011.0,0.0,664.0,664.0,0.9999,9.9999999999989e-05
+W2106781039,Multi-step-ahead optimal learning strategy for local model networks with higher degree polynomials,10.1109/acc.2011.5991241,2011-06-01,2011,Tlate,2011,2000.0,2011.0,0.0,664.0,664.0,0.9994,0.0006
+W2122398379,Online Implementation of Local Linear Neuro-fuzzy Technique on Partially Simulated Reaction Process,10.1109/uksim.2011.36,2011-03-01,2011,Tlate,2011,2000.0,2011.0,0.0,664.0,664.0,0.9979,0.0020999999999999
+W154082890,Merging Strategy for Local Model Networks Based on the Lolimot Algorithm,10.1007/978-3-319-11179-7_20,2014-01-01,2014,Tlate,2014,2000.0,2014.0,0.0,664.0,664.0,0.9998,0.0001999999999999
+W1979040909,A Developed Local Polynomial Neuro-Fuzzy Model for Nonlinear System Identification,10.1142/s0218213015500049,2015-06-01,2015,Tlate,2015,2000.0,2015.0,0.0,664.0,664.0,0.9979,0.0020999999999999
+W613630243,Interval Type-2 Locally Linear Neuro Fuzzy Model Based on Locally Linear Model Tree,10.1007/978-3-319-19324-3_27,2015-01-01,2015,Tlate,2015,2000.0,2015.0,0.0,664.0,664.0,0.9994,0.0006
+W2490392782,Ensembles of Fuzzy Linear Model Trees for the Identification of Multioutput Systems,10.1109/tfuzz.2015.2489234,2016-08-01,2016,Tlate,2016,2000.0,2016.0,0.0,664.0,664.0,0.9903,0.0097
+W2550272088,Local model network with regularized MISO finite impulse response models,10.1109/fuzz-ieee.2016.7737660,2016-07-01,2016,Tlate,2016,2000.0,2016.0,0.0,664.0,664.0,0.9946,0.0053999999999999
+W3154877983,Local Linear Model Tree with Optimized Structure,10.1016/j.ifacol.2020.12.1326,2020-01-01,2020,Tlate,2020,2000.0,2020.0,0.0,664.0,664.0,0.9999,9.9999999999989e-05
+W4206969262,Compressing Interpretable Representations of Piecewise Linear Neural Networks using Neuro-Fuzzy Models,10.1109/ssci50451.2021.9659976,2021-12-05,2021,Tlate,2021,2000.0,2021.0,0.0,664.0,664.0,0.9988,0.0011999999999999
+W4315471992,Rectified Linear Unit based Local Linear Model Tree for Nonlinear System Identification Incorporating Prior Knowledge,10.1109/cdc51059.2022.9992822,2022-12-06,2022,Tlate,2022,2000.0,2022.0,0.0,664.0,664.0,0.9879,0.0121

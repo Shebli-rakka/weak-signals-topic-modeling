@@ -1,9 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1678897226,Core reactivity estimation in space reactors using recurrent dynamic networks,10.1063/1.40076,1991-01-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,1005.0,
-W2106817714,Training of Elman networks and dynamic system modelling,10.1080/00207729608929207,1996-02-01,1996,TOAfirst,1996,2002.0,2002.0,6.0,1005.0,2944.0
-W2618298749,Nonlinear Process Modeling Using a Dynamically Recurrent Neural Network,10.1016/s1474-6670(17)38951-6,1998-10-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,1005.0,2944.0
-W2029807239,Training Elman and Jordan networks for system identification using genetic algorithms,10.1016/s0954-1810(98)00013-2,1999-04-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,1005.0,2944.0
-W2096414054,Analysis and Comparison of Recurrent Neural Networks for the Identification of a Pilot Plant Distillation Column,10.1007/3-540-44399-1_46,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,1005.0,2944.0
-W1494591783,A modified Elman neural network model with application to dynamical systems identification,10.1109/icsmc.1996.571312,2002-12-24,2002,Tfirst,2002,2002.0,2002.0,0.0,1005.0,2944.0
-W1764049532,A comparative study on the channel modeling using feedforward and recurrent neural network structures,10.1109/icsmc.1998.726672,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,1005.0,2944.0
-W2039815249,Improved Self-Feedback Gain in the Context Layer of a Modified Elman Neural Network,10.1076/mcmd.8.3.307.14099,2002-09-01,2002,Tfirst,2002,2002.0,2002.0,0.0,1005.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2106817714,Training of Elman networks and dynamic system modelling,10.1080/00207729608929207,1996-02-01,1996,TOAfirst,1996,2003.0,2003.0,7.0,1085.0,1491.0,0.9994,0.0006
+W2618298749,Nonlinear Process Modeling Using a Dynamically Recurrent Neural Network,10.1016/s1474-6670(17)38951-6,1998-10-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,1085.0,1491.0,0.9994,0.0006
+W1494591783,A modified Elman neural network model with application to dynamical systems identification,10.1109/icsmc.1996.571312,2002-12-24,2002,TOAfirst,2002,2003.0,2003.0,1.0,1085.0,1491.0,0.9998,0.0001999999999999
+W1764049532,A comparative study on the channel modeling using feedforward and recurrent neural network structures,10.1109/icsmc.1998.726672,2002-11-27,2002,TOAfirst,2002,2003.0,2003.0,1.0,1085.0,1491.0,0.9998,0.0001999999999999
+W2039815249,Improved Self-Feedback Gain in the Context Layer of a Modified Elman Neural Network,10.1076/mcmd.8.3.307.14099,2002-09-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,1085.0,1491.0,0.9758,0.0242
+W2121232771,Dynamic properties of Elman and modified Elman neural network,10.1109/icmlc.2002.1174413,2003-06-26,2003,Tfirst,2003,2003.0,2003.0,0.0,1085.0,1491.0,0.9996,0.0003999999999999

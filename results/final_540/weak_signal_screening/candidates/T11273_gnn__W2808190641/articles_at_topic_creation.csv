@@ -1,8 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2808190641,Recurrent One-Hop Predictions for Reasoning over Knowledge Graphs,10.5282/ubm/epub.61860,2018-08-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,283.0,
-W2914846572,Path Reasoning over Knowledge Graph: A Multi-agent and Reinforcement Learning Based Method,10.1109/icdmw.2018.00135,2018-11-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,283.0,283.0
-W2941516907,Multi-hop Path Queries over Knowledge Graphs with Neural Memory Networks,10.1007/978-3-030-18576-3_46,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,283.0,
-W2970485665,Collaborative Policy Learning for Open Knowledge Graph Reasoning,10.18653/v1/d19-1269,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,283.0,
-W2971038186,DIVINE: A Generative Adversarial Imitation Learning Framework for Knowledge Graph Reasoning,10.18653/v1/d19-1266,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,283.0,283.0
-W2985059195,Path-Based Knowledge Graph Completion Combining Reinforcement Learning with Soft Rules,10.1007/978-3-030-32591-6_15,2019-11-07,2019,Tfirst,2019,2019.0,2019.0,0.0,283.0,283.0
-W2987084112,Knowledge Base Reasoning with Convolutional-based Recurrent Neural Networks,10.1109/tkde.2019.2951103,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,283.0,283.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2808190641,Recurrent One-Hop Predictions for Reasoning over Knowledge Graphs,10.5282/ubm/epub.61860,2018-08-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,287.0,,0.9999,9.9999999999989e-05
+W2914846572,Path Reasoning over Knowledge Graph: A Multi-agent and Reinforcement Learning Based Method,10.1109/icdmw.2018.00135,2018-11-01,2018,TOAfirst,2018,2019.0,2019.0,1.0,287.0,353.0,0.9998,0.0001999999999999
+W2941516907,Multi-hop Path Queries over Knowledge Graphs with Neural Memory Networks,10.1007/978-3-030-18576-3_46,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,287.0,,0.9999,9.9999999999989e-05
+W2971038186,DIVINE: A Generative Adversarial Imitation Learning Framework for Knowledge Graph Reasoning,10.18653/v1/d19-1266,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,287.0,353.0,0.9997,0.0002999999999999
+W2985059195,Path-Based Knowledge Graph Completion Combining Reinforcement Learning with Soft Rules,10.1007/978-3-030-32591-6_15,2019-11-07,2019,Tfirst,2019,2019.0,2019.0,0.0,287.0,353.0,0.9992,0.0008
+W2987084112,Knowledge Base Reasoning with Convolutional-based Recurrent Neural Networks,10.1109/tkde.2019.2951103,2019-01-01,2019,Tfirst,2019,2019.0,2019.0,0.0,287.0,,0.9995,0.0004999999999999

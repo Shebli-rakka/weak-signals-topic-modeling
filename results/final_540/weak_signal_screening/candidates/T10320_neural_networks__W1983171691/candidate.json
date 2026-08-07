@@ -3,45 +3,44 @@
   "candidate_id": "T10320_neural_networks__W1983171691",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TOAlate": 2,
-      "TODlate": 13,
-      "Tfirst": 2,
-      "Tlate": 322
+      "TODlate": 11,
+      "Tfirst": 1,
+      "Tlate": 294
     },
-    "articles_at_topic_creation": 12,
-    "articles_in_same_final_topic": 345,
-    "articles_integrated_after_creation": 339,
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 311,
+    "articles_integrated_after_creation": 306,
     "creation_taxonomy_counts": {
-      "TOAfirst": 10,
+      "TOAfirst": 11,
       "Tfirst": 2
     }
   },
   "date": "1982-09-01",
   "doi": "10.1109/tpas.1982.317537",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
   "max_toafirst_votes": 8,
   "max_toalate_votes": 1,
-  "n_supporting_settings": 6,
+  "n_supporting_settings": 2,
   "reference_configuration": {
-    "alignment_threshold": 0.5,
-    "config_id": 161,
+    "alignment_threshold": 0.7,
+    "config_id": 171,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d2_align0p5_mcs10",
+    "setting_id": "d10_align0p7_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/all_mpnet_base_v2/d2_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 2
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d10_align0p7_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
   },
   "reference_temporal_information": {
     "TA": 1982,
-    "TI": 1983.0,
-    "TT": 1983.0,
-    "final_global_topic_id": 1307.0,
-    "global_topic_id_at_TI": 28.0,
-    "integration_delay_years": 1.0,
+    "TI": 1986.0,
+    "TT": 1986.0,
+    "final_global_topic_id": 196.0,
+    "global_topic_id_at_TI": 37.0,
+    "integration_delay_years": 4.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Forecasting of Hourly Load By Pattern Recognition A Deterministic Approach",

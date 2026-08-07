@@ -3,16 +3,15 @@
   "candidate_id": "T11273_gnn__W2134152592",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TODlate": 7,
-      "Tfirst": 16,
-      "Tlate": 55
+      "Tfirst": 2,
+      "Tlate": 20
     },
-    "articles_at_topic_creation": 23,
-    "articles_in_same_final_topic": 80,
-    "articles_integrated_after_creation": 78,
+    "articles_at_topic_creation": 16,
+    "articles_in_same_final_topic": 24,
+    "articles_integrated_after_creation": 22,
     "creation_taxonomy_counts": {
-      "TOAfirst": 19,
-      "Tfirst": 4
+      "TOAfirst": 10,
+      "Tfirst": 6
     }
   },
   "date": "1993-01-01",
@@ -20,7 +19,7 @@
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
   "max_toafirst_votes": 9,
-  "max_toalate_votes": 1,
+  "max_toalate_votes": 0,
   "n_supporting_settings": 10,
   "reference_configuration": {
     "alignment_threshold": 0.5,
@@ -31,16 +30,16 @@
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
     "setting_id": "d5_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
     "umap_dim": 5
   },
   "reference_temporal_information": {
     "TA": 1993,
-    "TI": 1995.0,
-    "TT": 1995.0,
-    "final_global_topic_id": 40.0,
-    "global_topic_id_at_TI": 1.0,
-    "integration_delay_years": 2.0,
+    "TI": 1996.0,
+    "TT": 1996.0,
+    "final_global_topic_id": 0.0,
+    "global_topic_id_at_TI": 0.0,
+    "integration_delay_years": 3.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "<i>SubGemini</i>",

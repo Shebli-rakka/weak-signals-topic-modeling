@@ -2,45 +2,41 @@
   "TA": "1985",
   "candidate_id": "T10211_drug_discovery__W1988611953",
   "context_counts": {
-    "after_creation_taxonomy_counts": {
-      "TOAfirst": 1,
-      "TODlate": 1,
-      "Tlate": 2
-    },
-    "articles_at_topic_creation": 5,
-    "articles_in_same_final_topic": 5,
-    "articles_integrated_after_creation": 4,
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
     "creation_taxonomy_counts": {
-      "TOAfirst": 3,
-      "Tfirst": 2
+      "TOAfirst": 8,
+      "Tfirst": 4
     }
   },
   "date": "1985-05-01",
   "doi": "10.1016/0142-9612(85)90003-1",
-  "max_agreement_ratio": 1.0,
-  "max_toa_votes": 9,
-  "max_toafirst_votes": 6,
-  "max_toalate_votes": 3,
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 4,
+  "max_toalate_votes": 4,
   "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 520,
-    "hdbscan_min_cluster_size": 5,
-    "hdbscan_min_samples": 5,
+    "config_id": 525,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d2_align0p5_mcs5",
+    "setting_id": "d5_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d2_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 2
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d5_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 5
   },
   "reference_temporal_information": {
     "TA": 1985,
-    "TI": 1992.0,
-    "TT": 1992.0,
-    "final_global_topic_id": 3314.0,
-    "global_topic_id_at_TI": 280.0,
-    "integration_delay_years": 7.0,
+    "TI": 1991.0,
+    "TT": 1991.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 118.0,
+    "integration_delay_years": 6.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Potential and limitations of drug targeting: An overview",

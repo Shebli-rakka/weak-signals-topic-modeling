@@ -1,12 +1,10 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2082352332,Vitamin D: Structure‐function analyses and the design of analogs,10.1002/jcb.240490104,1992-05-01,1992,TOAfirst,1992,2002.0,2002.0,10.0,299.0,299.0
-W2002237621,"Synthesis and biological evaluation of some 25,26-epoxy-1α,24-dihydroxyvitamin D3 analogues",10.1016/s0960-894x(00)80121-3,1993-09-01,1993,TOAfirst,1993,2002.0,2002.0,9.0,299.0,299.0
-W2083102879,On the use of volume maps in the conformational analysis of vitamin D analogs,10.1016/s0960-894x(98)00155-3,1998-05-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,299.0,299.0
-W2065089377,Crystal Structure Analysis of Synthetic Cholestrol Compounds-Vitamin D3-Analogues,10.1002/1521-4079(200011)35:11/123.0.co;2-p,2000-11-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,299.0,299.0
-W2023201368,Three-dimensional structure-function relationship of vitamin D and vitamin D receptor model,10.1016/s0039-128x(00)00145-8,2001-03-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,299.0,299.0
-W2037038149,Ligand recognition by the vitamin D receptor,10.1016/s0968-0896(01)00060-8,2001-07-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,299.0,299.0
-W2047383253,"Synthesis and biological evaluation of all A-ring stereoisomers of 5,6-trans-2-methyl-1,25-dihydroxyvitamin D3 and their 20-epimers: possible binding modes of potent A-ring analogues to vitamin D receptor",10.1016/s1074-5521(01)00062-x,2001-11-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,299.0,299.0
-W2951945588,Three-dimensional Structure-activity Relationship of Vitamin D Based on Computational and Synthetic Chemistries.,10.5059/yukigoseikyokaishi.59.131,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,299.0,299.0
-W1978838586,Rational Design of Vitamin D3 Analogues Which Selectively Restore Activity to a Vitamin D Receptor Mutant Associated with Rickets,10.1021/ol0266931,2002-09-28,2002,Tfirst,2002,2002.0,2002.0,0.0,299.0,299.0
-W2098670437,Structurally and Functionally Important Amino Acids of the Agonistic Conformation of the Human Vitamin D Receptor,10.1124/mol.62.4.788,2002-10-01,2002,Tfirst,2002,2002.0,2002.0,0.0,299.0,299.0
-W2156494017,Structure–function relationships of vitamin D including ligand recognition by the vitamin D receptor,10.1002/med.10023,2002-11-07,2002,Tfirst,2002,2002.0,2002.0,0.0,299.0,299.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2082352332,Vitamin D: Structure‐function analyses and the design of analogs,10.1002/jcb.240490104,1992-05-01,1992,TOAfirst,1992,2001.0,2001.0,9.0,529.0,529.0,0.9951,0.0049
+W2002237621,"Synthesis and biological evaluation of some 25,26-epoxy-1α,24-dihydroxyvitamin D3 analogues",10.1016/s0960-894x(00)80121-3,1993-09-01,1993,TOAfirst,1993,2001.0,2001.0,8.0,529.0,529.0,0.9896,0.0103999999999999
+W1988663027,Induction of apoptosis in breast cancer cells in response to vitamin D and antiestrogens,10.1139/o94-072,1994-11-01,1994,TOAfirst,1994,2001.0,2001.0,7.0,529.0,529.0,0.9929,0.0070999999999999
+W2083102879,On the use of volume maps in the conformational analysis of vitamin D analogs,10.1016/s0960-894x(98)00155-3,1998-05-01,1998,TOAfirst,1998,2001.0,2001.0,3.0,529.0,529.0,0.9927,0.0072999999999999
+W2065089377,Crystal Structure Analysis of Synthetic Cholestrol Compounds-Vitamin D3-Analogues,10.1002/1521-4079(200011)35:11/123.0.co;2-p,2000-11-01,2000,TOAfirst,2000,2001.0,2001.0,1.0,529.0,529.0,0.996,0.004
+W2023201368,Three-dimensional structure-function relationship of vitamin D and vitamin D receptor model,10.1016/s0039-128x(00)00145-8,2001-03-01,2001,Tfirst,2001,2001.0,2001.0,0.0,529.0,529.0,0.9927,0.0072999999999999
+W2037038149,Ligand recognition by the vitamin D receptor,10.1016/s0968-0896(01)00060-8,2001-07-01,2001,Tfirst,2001,2001.0,2001.0,0.0,529.0,529.0,0.9973,0.0027
+W2047383253,"Synthesis and biological evaluation of all A-ring stereoisomers of 5,6-trans-2-methyl-1,25-dihydroxyvitamin D3 and their 20-epimers: possible binding modes of potent A-ring analogues to vitamin D receptor",10.1016/s1074-5521(01)00062-x,2001-11-01,2001,Tfirst,2001,2001.0,2001.0,0.0,529.0,529.0,0.9861,0.0139
+W2951945588,Three-dimensional Structure-activity Relationship of Vitamin D Based on Computational and Synthetic Chemistries.,10.5059/yukigoseikyokaishi.59.131,2001-01-01,2001,Tfirst,2001,2001.0,2001.0,0.0,529.0,529.0,0.9903,0.0097

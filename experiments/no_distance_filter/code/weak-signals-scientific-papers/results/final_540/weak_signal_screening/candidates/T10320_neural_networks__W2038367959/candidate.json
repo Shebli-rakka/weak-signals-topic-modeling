@@ -1,0 +1,53 @@
+{
+  "TA": "1980",
+  "candidate_id": "T10320_neural_networks__W2038367959",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAfirst": 5,
+      "TOAlate": 17,
+      "TODlate": 83,
+      "Tfirst": 29,
+      "Tlate": 739
+    },
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 881,
+    "articles_integrated_after_creation": 873,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 6,
+      "Tfirst": 3
+    }
+  },
+  "date": "1980-07-01",
+  "doi": "10.1016/0022-1694(80)90095-5",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 101,
+    "hdbscan_min_cluster_size": 10,
+    "hdbscan_min_samples": 10,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d2_align0p5_mcs10",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/verified_recompute/runs/T10320_neural_networks/bge_m3/d2_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 2
+  },
+  "reference_temporal_information": {
+    "TA": 1980,
+    "TI": 1989.0,
+    "TT": 1989.0,
+    "final_global_topic_id": 263.0,
+    "global_topic_id_at_TI": 82.0,
+    "integration_delay_years": 9.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "A stochastic model for daily streamflow",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W2038367959",
+  "year": 1980
+}

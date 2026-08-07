@@ -1,19 +1,14 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1989310633,A comparison between the performance of feed forward neural networks and the supervised growing neural gas algorithm,10.1016/s0168-9002(97)00085-5,1997-04-01,1997,TOAfirst,1997,2003.0,2003.0,6.0,430.0,357.0
-W1988736721,Combining classifiers based on confidence values,10.1109/icdar.1999.791719,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,430.0,357.0
-W990137453,"Growing self-organizing networks—history, status quo, and perspectives",10.1016/b978-044450270-4/50010-3,1999-01-01,1999,TOAfirst,1999,2003.0,2003.0,4.0,430.0,357.0
-W1536789814,Double Growing Neural Gas for Disease Diagnosis,10.1007/978-1-4471-0513-8_47,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,430.0,357.0
-W2000708393,Hierarchical overlapped neural gas network with application to pattern classification,10.1016/s0925-2312(00)00315-5,2000-11-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,430.0,357.0
-W2100503554,On the performance of the HONG network for pattern classification,10.1109/ijcnn.2000.857910,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,430.0,357.0
-W2108604431,An incremental growing neural network and its application to robot control,10.1109/ijcnn.2000.861486,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,430.0,357.0
-W2000669651,Hierarchical growing cell structures: TreeGCS,10.1109/69.917561,2001-01-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,430.0,
-W1767314858,Attributed relational graph matching by neural-gas networks,10.1109/nnsp.2000.889428,2002-11-07,2002,TOAfirst,2002,2003.0,2003.0,1.0,430.0,357.0
-W1927905778,Mapping the Growing Neural Gas to Situation Calculus,10.1007/3-540-46084-5_155,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,430.0,357.0
-W2037708691,"On the Optimal Partitioning of Data with K-Means, Growing K-Means, Neural Gas, and Growing Neural Gas",10.1021/ci020270w,2002-11-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,430.0,357.0
-W1503652263,Self-Organizing Maps versus Growing Neural Gas in a Robotic Application,10.1007/3-540-44869-1_26,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
-W1637926069,A Self-Growing Probabilistic Decision-Based Neural Network for Anchor/Speaker Identification,10.1007/3-540-44989-2_82,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
-W1652168645,Multiple HONG network fusion by fuzzy integral,10.1109/iconip.1999.845684,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
-W1885493754,Combining multiple HONG networks for recognizing unconstrained handwritten numerals,10.1109/ijcnn.1999.833551,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
-W2129766170,Topology representing network enables highly accurate classification of protein images taken by cryo electron-microscope without masking,10.1016/j.jsb.2003.08.005,2003-09-01,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
-W2135379564,Hierarchical overlapped growing neural gas networks with applications to video shot detection and motion characterization,10.1109/ijcnn.2002.1007642,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
-W2146168286,Automatic landmark extraction from image data using modified growing neural gas network,10.1109/titb.2003.808501,2003-06-01,2003,Tfirst,2003,2003.0,2003.0,0.0,430.0,357.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2166322089,'Neural-gas' network for vector quantization and its application to time-series prediction,10.1109/72.238311,1993-07-01,1993,TOAfirst,1993,2002.0,2002.0,9.0,349.0,978.0,0.9997,0.0002999999999999
+W1989310633,A comparison between the performance of feed forward neural networks and the supervised growing neural gas algorithm,10.1016/s0168-9002(97)00085-5,1997-04-01,1997,TOAfirst,1997,2002.0,2002.0,5.0,349.0,978.0,0.9916,0.0083999999999999
+W1988736721,Combining classifiers based on confidence values,10.1109/icdar.1999.791719,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,349.0,978.0,0.9998,0.0001999999999999
+W990137453,"Growing self-organizing networks—history, status quo, and perspectives",10.1016/b978-044450270-4/50010-3,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,349.0,978.0,0.9997,0.0002999999999999
+W1500865896,A Neural Network Tool to Organize Large Document Sets,10.1007/3-540-45331-8_29,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,349.0,,0.9986,0.0013999999999999
+W1536789814,Double Growing Neural Gas for Disease Diagnosis,10.1007/978-1-4471-0513-8_47,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,349.0,978.0,0.9998,0.0001999999999999
+W2000708393,Hierarchical overlapped neural gas network with application to pattern classification,10.1016/s0925-2312(00)00315-5,2000-11-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,349.0,978.0,0.9999,9.9999999999989e-05
+W2108604431,An incremental growing neural network and its application to robot control,10.1109/ijcnn.2000.861486,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,349.0,978.0,0.9998,0.0001999999999999
+W1767314858,Attributed relational graph matching by neural-gas networks,10.1109/nnsp.2000.889428,2002-11-07,2002,Tfirst,2002,2002.0,2002.0,0.0,349.0,978.0,0.9937,0.0062999999999999
+W1927905778,Mapping the Growing Neural Gas to Situation Calculus,10.1007/3-540-46084-5_155,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,349.0,978.0,0.9992,0.0008
+W2037708691,"On the Optimal Partitioning of Data with K-Means, Growing K-Means, Neural Gas, and Growing Neural Gas",10.1021/ci020270w,2002-11-01,2002,Tfirst,2002,2002.0,2002.0,0.0,349.0,978.0,0.9988,0.0011999999999999
+W2046372172,A self-organising network that grows when required,10.1016/s0893-6080(02)00078-3,2002-10-01,2002,Tfirst,2002,2002.0,2002.0,0.0,349.0,978.0,0.9999,9.9999999999989e-05
+W2127867554,Softmax-network and S-Map-models for density-generating topographic mappings,10.1109/ijcnn.1998.687214,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,349.0,978.0,0.9995,0.0004999999999999

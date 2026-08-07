@@ -1,15 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1584432800,An asymptotic analysis of AdaBoost in the binary classification case,10.1007/978-1-4471-1599-1_26,1998-01-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,488.0,488.0
-W2158144742,A Geometric Approach to Leveraging Weak Learners,10.1007/3-540-49097-3_3,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,488.0,488.0
-W1495236921,Robust Ensemble Learning for Data Mining,10.1007/3-540-45571-x_39,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,488.0,488.0
-W1482311224,Analysis of the Performance of AdaBoost.M2 for the Simulated Digit-Recognition-Example,10.1007/3-540-44795-4_10,2001-08-30,2001,TOAfirst,2001,2002.0,2002.0,1.0,488.0,488.0
-W1600725947,Boosting as a Monte Carlo Algorithm,10.1007/3-540-45411-x_2,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,488.0,488.0
-W1602307465,A Generalized Class of Boosting Algorithms Based on Recursive Decoding Models,10.1007/3-540-48219-9_3,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,488.0,488.0
-W1586632324,Is a Greedy Covering Strategy an Extreme Boosting?,10.1007/3-540-48050-1_12,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W1596216468,The Consistency of Greedy Algorithms for Classification,10.1007/3-540-45435-7_22,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W1983676942,&lt;title&gt;Use of boosting to improve LVQ ATR classifiers&lt;/title&gt;,10.1117/12.461671,2002-04-09,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W2069068807,&lt;title&gt;Boosting algorithm for LVQ ATR classifiers&lt;/title&gt;,10.1117/12.477026,2002-07-25,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W2154104389,Maximizing the Margin with Boosting,10.1007/3-540-45435-7_23,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W2158960658,Neural learning using AdaBoost,10.1109/ijcnn.2001.939503,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W2163308697,On the Convergence of Leveraging,10.7551/mitpress/1120.003.0067,2002-11-08,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
-W3017216254,Boosting strategy for classification,10.5555/1293986.1293989,2002-04-01,2002,Tfirst,2002,2002.0,2002.0,0.0,488.0,488.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1584432800,An asymptotic analysis of AdaBoost in the binary classification case,10.1007/978-1-4471-1599-1_26,1998-01-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,381.0,381.0,0.9974,0.0026
+W1980273653,"The application of AdaBoost for distributed, scalable and on-line learning",10.1145/312129.312283,1999-08-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,381.0,381.0,0.9965,0.0034999999999999
+W2128022812,Using boosting to improve a hybrid HMM/neural network speech recognizer,10.1109/icassp.1999.759874,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,381.0,381.0,0.9986,0.0013999999999999
+W2158144742,A Geometric Approach to Leveraging Weak Learners,10.1007/3-540-49097-3_3,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,381.0,381.0,0.9957,0.0042999999999999
+W1482311224,Analysis of the Performance of AdaBoost.M2 for the Simulated Digit-Recognition-Example,10.1007/3-540-44795-4_10,2001-08-30,2001,TOAfirst,2001,2002.0,2002.0,1.0,381.0,381.0,0.9987,0.0012999999999999
+W1602307465,A Generalized Class of Boosting Algorithms Based on Recursive Decoding Models,10.1007/3-540-48219-9_3,2001-01-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,381.0,381.0,0.9933,0.0067
+W1586632324,Is a Greedy Covering Strategy an Extreme Boosting?,10.1007/3-540-48050-1_12,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,381.0,381.0,0.9899,0.0100999999999999
+W1983676942,&lt;title&gt;Use of boosting to improve LVQ ATR classifiers&lt;/title&gt;,10.1117/12.461671,2002-04-09,2002,Tfirst,2002,2002.0,2002.0,0.0,381.0,381.0,0.9827,0.0172999999999999
+W2069068807,&lt;title&gt;Boosting algorithm for LVQ ATR classifiers&lt;/title&gt;,10.1117/12.477026,2002-07-25,2002,Tfirst,2002,2002.0,2002.0,0.0,381.0,381.0,0.9767,0.0232999999999999
+W2154104389,Maximizing the Margin with Boosting,10.1007/3-540-45435-7_23,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,381.0,381.0,0.9967,0.0032999999999999
+W2158960658,Neural learning using AdaBoost,10.1109/ijcnn.2001.939503,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,381.0,381.0,0.9998,0.0001999999999999
+W2163308697,On the Convergence of Leveraging,10.7551/mitpress/1120.003.0067,2002-11-08,2002,Tfirst,2002,2002.0,2002.0,0.0,381.0,,0.9978,0.0021999999999999

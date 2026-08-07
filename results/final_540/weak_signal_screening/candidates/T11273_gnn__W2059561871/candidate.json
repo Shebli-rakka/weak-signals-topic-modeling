@@ -1,0 +1,50 @@
+{
+  "TA": "2012",
+  "candidate_id": "T11273_gnn__W2059561871",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {
+      "TOAlate": 1,
+      "TODlate": 1,
+      "Tlate": 7
+    },
+    "articles_at_topic_creation": 3,
+    "articles_in_same_final_topic": 11,
+    "articles_integrated_after_creation": 9,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 3
+    }
+  },
+  "date": "2012-08-01",
+  "doi": "10.1109/icgec.2012.98",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 6,
+  "max_toalate_votes": 2,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 288,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "bge_m3",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d10_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T11273_gnn/bge_m3/d10_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
+  },
+  "reference_temporal_information": {
+    "TA": 2012,
+    "TI": 2016.0,
+    "TT": 2016.0,
+    "final_global_topic_id": 522.0,
+    "global_topic_id_at_TI": 127.0,
+    "integration_delay_years": 4.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Generalized Structural Holes Finding Algorithm by Bisection in Social Communities",
+  "topic_label": "Graph Neural Networks / GNN",
+  "topic_slug": "T11273_gnn",
+  "work_id": "W2059561871",
+  "year": 2012
+}

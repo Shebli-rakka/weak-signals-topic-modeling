@@ -1,151 +1,144 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1966105052,"Efficient anomaly detection in dynamic, attributed graphs: Emerging phenomena and big data",10.1109/isi.2013.6578815,2013-06-01,2013,Tlate,2013,2012.0,2013.0,0.0,33.0,33.0
-W1973635445,Incremental Anomaly Detection in Graphs,10.1109/icdmw.2013.93,2013-12-01,2013,Tlate,2013,2012.0,2013.0,0.0,33.0,33.0
-W2028637253,"Anomaly, event, and fraud detection in large network datasets",10.1145/2433396.2433496,2013-02-04,2013,Tlate,2013,2012.0,2013.0,0.0,33.0,33.0
-W2014184612,Detecting suspicious behavior using a graph-based approach,10.1109/vast.2014.7042564,2014-10-01,2014,Tlate,2014,2012.0,2014.0,0.0,33.0,33.0
-W2398390357,Local Learning for Mining Outlier Subgraphs from Network Datasets,10.1137/1.9781611973440.9,2014-04-28,2014,Tlate,2014,2012.0,2014.0,0.0,33.0,33.0
-W3161896327,Scalable anomaly detection in graphs,10.5555/3184222.3184227,2015-01-01,2015,Tlate,2015,2012.0,2015.0,0.0,33.0,33.0
-W2583913593,On Dense Subgraphs in Signed Network Streams,10.1109/icdm.2016.0016,2016-12-01,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,33.0
-W2626683938,Outlier and anomalous behavior detection in social networks using constraint programming,10.1109/aiccsa.2016.7945699,2016-11-01,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,33.0
-W2963486145,Scalable Anomaly Ranking of Attributed Neighborhoods,10.1137/1.9781611974348.24,2016-06-30,2016,Tlate,2016,2012.0,2016.0,0.0,33.0,33.0
-W2736858497,Unsupervised Anomaly Detection Algorithm of Graph Data Based on Graph Kernel,10.1109/cscloud.2017.23,2017-06-01,2017,Tlate,2017,2012.0,2017.0,0.0,33.0,33.0
-W2592654871,Generic anomalous vertices detection utilizing a link prediction algorithm,10.1007/s13278-018-0503-4,2018-04-05,2018,Tlate,2018,2012.0,2018.0,0.0,33.0,33.0
-W2783764463,Anomaly Detection in Multiplex Networks,10.1016/j.procs.2017.12.078,2018-01-01,2018,Tlate,2018,2012.0,2018.0,0.0,33.0,33.0
-W2805584692,Complex network anomaly recognition integrating multi-source and large data,10.1080/1206212x.2018.1475335,2018-06-06,2018,Tlate,2018,2012.0,2018.0,0.0,33.0,33.0
-W2808771744,NetWalk,10.1145/3219819.3220024,2018-07-19,2018,Tlate,2018,2012.0,2018.0,0.0,33.0,33.0
-W2896429681,Abnormal Event Detection via Heterogeneous Information Network Embedding,10.1145/3269206.3269281,2018-10-17,2018,Tlate,2018,2012.0,2018.0,0.0,33.0,33.0
-W2963190590,Coding of Graphs with Application to Graph Anomaly Detection,10.1109/isit.2018.8437551,2018-06-01,2018,Tlate,2018,2012.0,2018.0,0.0,33.0,33.0
-W2901437889,Incremental commute time and its online applications,10.1016/j.patcog.2018.11.012,2019-04-01,2019,Tlate,2019,2012.0,2019.0,0.0,33.0,33.0
-W2903762710,Uncovering Specific-Shape Graph Anomalies in Attributed Graphs,10.1609/aaai.v33i01.33015433,2019-07-17,2019,Tlate,2019,2012.0,2019.0,0.0,33.0,33.0
-W2944250323,Deep Anomaly Detection on Attributed Networks,10.1137/1.9781611975673.67,2019-05-06,2019,Tlate,2019,2012.0,2019.0,0.0,33.0,33.0
-W2966841471,AddGraph: Anomaly Detection in Dynamic Graph Using Attention-based Temporal GCN,10.24963/ijcai.2019/614,2019-08-01,2019,Tlate,2019,2012.0,2019.0,0.0,33.0,33.0
-W3004005148,Block-Structured Optimization for Anomalous Pattern Detection in Interdependent Networks,10.1109/icdm.2019.00137,2019-11-01,2019,Tlate,2019,2012.0,2019.0,0.0,33.0,33.0
-W3013308636,Anomaly Subgraph Mining in Large-Scale Social Networks,10.1109/ispa-bdcloud-sustaincom-socialcom48970.2019.00129,2019-12-01,2019,Tlate,2019,2012.0,2019.0,0.0,33.0,33.0
-W2992818769,Multi-Scale Anomaly Detection on Attributed Networks,10.1609/aaai.v34i01.5409,2020-04-03,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3014231516,Anomaly Detection by Learning Dynamics From a Graph,10.1109/access.2020.2983987,2020-01-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3034213836,Inductive Anomaly Detection on Attributed Networks,10.24963/ijcai.2020/179,2020-07-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3036939507,DeepAD: A Joint Embedding Approach for Anomaly Detection on Attributed Networks,10.1007/978-3-030-50417-5_22,2020-01-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3037541110,Deep Detection of Anomalies in Static Attributed Graph,10.1007/978-981-15-6318-8_50,2020-01-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3046329155,Detecting User Interaction Anomaly based on Social Network Graph Similarity,10.1109/iceiec49280.2020.9152339,2020-07-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3091193567,Unified Graph Embedding-Based Anomalous Edge Detection,10.1109/ijcnn48605.2020.9206720,2020-07-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3093649180,Error-Bounded Graph Anomaly Loss for GNNs,10.1145/3340531.3411979,2020-10-19,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3093773625,Anomaly Detection with Deep Graph Autoencoders on Attributed Networks,10.1109/iscc50000.2020.9219684,2020-07-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3126525704,AANE: Anomaly Aware Network Embedding for Anomalous Link Detection,10.1109/icdm50108.2020.00116,2020-11-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3132426156,A Flexible Attentive Temporal Graph Networks for Anomaly Detection in Dynamic Networks,10.1109/trustcom50675.2020.00117,2020-12-01,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3135966979,GEDet: Adversarially Learned Few-shot Detection of Erroneous Nodes in Graphs,10.1109/bigdata50022.2020.9377897,2020-12-10,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3138206269,Hierarchical Graph Convolutional Network for Data Evaluation of Dynamic Graphs,10.1109/bigdata50022.2020.9377789,2020-12-10,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3201277292,Large scale symmetric network malfunction detection,10.1145/3405837.3411373,2020-08-10,2020,Tlate,2020,2012.0,2020.0,0.0,33.0,33.0
-W3122568322,An Extended Oddball Technique to Detect Anomaly in Static Attributed Graphs,10.1007/978-981-33-4501-0_58,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3136518414,Robust Graph based Deep Anomaly Detection on Attributed networks,10.1109/confluence51648.2021.9376881,2021-01-28,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3151900735,One-class graph neural networks for anomaly detection in attributed networks,10.1007/s00521-021-05924-9,2021-03-25,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3153174646,Anomalous Subgraph Detection in Given Expected Degree Networks With Deep Learning,10.1109/access.2021.3073696,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3156835487,Detection of Contextual Anomalies in Attributed Graphs,10.1007/978-3-030-74251-5_27,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3163763856,Unveiling Anomalous Nodes Via Random Sampling and Consensus on Graphs,10.1109/icassp39728.2021.9414953,2021-06-06,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3172515294,Identifying and Evaluating Anomalous Structural Change-based Nodes in Generalized Dynamic Social Networks,10.1145/3457906,2021-06-14,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3177428536,Anomaly Link Detection Based on Weighted Dynamic Network Representation Learning,10.1007/978-3-030-70665-4_56,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3186613938,Unsupervised Anomaly Detection on Node Attributed Networks: A Deep Learning Approach,10.1145/3459955.3460597,2021-03-17,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3196715416,GEDet,10.14778/3476311.3476367,2021-07-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3198045493,DNEA: Dynamic Network Embedding Method for Anomaly Detection,10.1007/978-3-030-82153-1_20,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3199039290,CmaGraph: A TriBlocks Anomaly Detection Method in Dynamic Graph Using Evolutionary Community Representation Learning,10.1007/978-3-030-86362-3_9,2021-01-01,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3203965336,Relevance-Aware Anomalous Users Detection in Social Network via Graph Neural Network,10.1109/ijcnn52387.2021.9534136,2021-07-18,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3209320371,ResGCN: Attention-based Deep Residual Modeling for Anomaly Detection on Attributed Networks,10.1109/dsaa53316.2021.9564233,2021-10-06,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3209441117,Subtractive Aggregation for Attributed Network Anomaly Detection,10.1145/3459637.3482195,2021-10-26,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3210137232,Towards Anomaly-resistant Graph Neural Networks via Reinforcement Learning,10.1145/3459637.3482203,2021-10-26,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3210350882,ANEMONE,10.1145/3459637.3482057,2021-10-26,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W4205556599,Multi-layer Graph Neural Network-Based Random Anomalous Behavior Detection,10.1109/dsins54396.2021.9670589,2021-12-03,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W4205942400,Higher-order Structure Based Anomaly Detection on Attributed Networks,10.1109/bigdata52589.2021.9671990,2021-12-15,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W4210854477,GANAN: GAN-based for Anomaly Detection on Attributed Networks,10.1109/iaecst54258.2021.9695793,2021-12-10,2021,Tlate,2021,2012.0,2021.0,0.0,33.0,33.0
-W3133518153,Anomaly Detection on Attributed Networks via Contrastive Self-Supervised Learning,10.1109/tnnls.2021.3068344,2022-06-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W3197057534,A Synergistic Approach for Graph Anomaly Detection With Pattern Mining and Feature Learning,10.1109/tnnls.2021.3102609,2022-06-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W3203166992,Cross-Domain Graph Anomaly Detection,10.1109/tnnls.2021.3110982,2022-06-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4213224406,Deep Graph-level Anomaly Detection by Glocal Knowledge Distillation,10.1145/3488560.3498473,2022-02-11,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4221095033,ComGA,10.1145/3488560.3498389,2022-02-11,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4226147358,Anomaly Detection on Static and Dynamic Graphs Using Graph Convolutional Neural Networks,10.1007/978-3-030-96737-6_12,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4280545892,Can Abnormality be Detected by Graph Neural Networks?,10.24963/ijcai.2022/270,2022-07-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4281384964,Subset Node Anomaly Tracking over Large Dynamic Graphs,10.1145/3534678.3539389,2022-08-14,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4281761864,Density-based structural embedding for anomaly detection in dynamic networks,10.1016/j.neucom.2022.05.109,2022-08-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4281955767,Reconstruction Enhanced Multi-View Contrastive Learning for Anomaly Detection on Attributed Networks,10.24963/ijcai.2022/330,2022-07-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4283205460,Nadege: When Graph Kernels meet Network Anomaly Detection,10.1109/infocom48880.2022.9796978,2022-05-02,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4285066127,Contrastive Attributed Network Anomaly Detection with Data Augmentation,10.1007/978-3-031-05936-0_35,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4285602147,Understanding and Mitigating Data Contamination in Deep Anomaly Detection: A Kernel-based Approach,10.24963/ijcai.2022/322,2022-07-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4285813926,ANOM-DGCN: Detection of Anomalies in Dynamic Networks using Deviated Graph Convolution Network,10.1109/iwcmc55113.2022.9824978,2022-05-30,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4293704747,GCCAD: Graph Contrastive Learning for Anomaly Detection,10.1109/tkde.2022.3200459,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4294791747,Dual Perspective Contrastive Learning Based Subgraph Anomaly Detection on Attributed Networks,10.1007/978-3-031-15931-2_40,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4294831664,DuSAG: An Anomaly Detection Method in Dynamic Graph Based on Dual Self-attention,10.1007/978-3-031-15919-0_11,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4297911481,Time-Varying Graph Learning for Node-Wise Anomaly Detection,10.1109/iccc55456.2022.9880690,2022-08-11,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4304820427,Reinforced Contrastive Graph Neural Networks (RCGNN) for Anomaly Detection,10.1109/ipccc55026.2022.9894334,2022-11-11,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4309326938,Deep graph level anomaly detection with contrastive learning,10.1038/s41598-022-22086-3,2022-11-18,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4312371551,Context-Dependent Anomaly Detection with Knowledge Graph Embedding Models,10.1109/case49997.2022.9926631,2022-08-20,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4312378238,Ts-Gad: Two Stage Graph Anomaly Detection Approach Based on Graph Auto-Encoder,10.2139/ssrn.4263883,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4312702896,Graph Anomaly Detection With Graph Neural Networks: Current Status and Challenges,10.1109/access.2022.3211306,2022-01-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4313017036,Anomaly Detection in Dynamic Graph based on Deep Graph Auto-encoder,10.1109/mlise57402.2022.00069,2022-08-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4317876203,An Abnormal Pattern Detection Scheme Based on GCN and DBSCAN in a Large-Scale Graph,10.5392/ijoc.2022.18.4.001,2022-12-31,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4318811779,DAGAD: Data Augmentation for Graph Anomaly Detection,10.1109/icdm54844.2022.00036,2022-11-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W4319586682,Self-Organizing Map-Based Graph Clustering and Visualization on Streaming Graphs,10.1109/icdmw58026.2022.00097,2022-11-01,2022,Tlate,2022,2012.0,2022.0,0.0,33.0,33.0
-W3203701711,Hybrid-Order Anomaly Detection on Attributed Networks,10.1109/tkde.2021.3117842,2023-12-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W3206326321,Generative and Contrastive Self-Supervised Learning for Graph Anomaly Detection,10.1109/tkde.2021.3119326,2023-12-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W3206604724,A Comprehensive Survey on Graph Anomaly Detection With Deep Learning,10.1109/tkde.2021.3118815,2023-12-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W3210313187,Anomaly Detection in Dynamic Graphs via Transformer,10.1109/tkde.2021.3124061,2023-12-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4225378533,Detecting Anomalous Graphs in Labeled Multi-Graph Databases,10.1145/3533770,2023-02-20,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4312460987,EAGLE: Contrastive Learning for Efficient Graph Anomaly Detection,10.1109/mis.2022.3229147,2023-03-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4318018963,AnomMAN: Detect anomalies on multi-view attributed networks,10.1016/j.ins.2023.01.089,2023-05-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4321765868,Local2Global: a distributed approach for scaling representation learning on graphs,10.1007/s10994-022-06285-7,2023-02-24,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4322706754,Counterfactual Graph Learning for Anomaly Detection on Attributed Networks,10.1109/tkde.2023.3250523,2023-10-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4365802788,Efficient Anomaly Detection in Property Graphs,10.1007/978-3-031-30675-4_9,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4367046867,Robust Graph Representation Learning for Local Corruption Recovery,10.1145/3543507.3583399,2023-04-30,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4367047347,Addressing Heterophily in Graph Anomaly Detection: A Perspective of Graph Spectrum,10.1145/3543507.3583268,2023-04-30,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4368232640,Motif-Level Anomaly Detection in Dynamic Graphs,10.1109/tifs.2023.3272731,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4375798894,Improving Generalizability of Graph Anomaly Detection Models via Data Augmentation,10.1109/tkde.2023.3271771,2023-12-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4376480542,Graph Isomorphism Networks for Wireless Link Layer Anomaly Classification,10.1109/wcnc55385.2023.10118775,2023-03-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4379804997,RGSE: Robust Graph Structure Embedding for Anomalous Link Detection,10.1109/tbdata.2023.3284270,2023-10-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4382239148,Graph Anomaly Detection via Multi-Scale Contrastive Learning Networks with Augmented View,10.1609/aaai.v37i6.25907,2023-06-26,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4384832026,RegraphGAN: A graph generative adversarial network model for dynamic network anomaly detection,10.1016/j.neunet.2023.07.026,2023-09-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4385399167,Graph Neural Networks for Circuit Diagram Pattern Generation,10.1007/978-3-031-39059-3_24,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4385488626,Interaction-Focused Anomaly Detection on Bipartite Node-and-Edge-Attributed Graphs,10.1109/ijcnn54540.2023.10191331,2023-06-18,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4385562644,Towards Graph-level Anomaly Detection via Deep Evolutionary Mapping,10.1145/3580305.3599524,2023-08-04,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4385568413,Towards Reliable Rare Category Analysis on Graphs via Individual Calibration,10.1145/3580305.3599525,2023-08-04,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4385654078,Robust Few-Shot Graph Anomaly Detection via Graph Coarsening,10.1007/978-3-031-40283-8_35,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4385768064,Beyond Homophily: Robust Graph Anomaly Detection via Neural Sparsification,10.24963/ijcai.2023/234,2023-08-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4386025196,Relationship Prediction based Anomaly Detection in Heterogeneous Information Networks,10.1109/ainit59027.2023.10212939,2023-06-16,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4386172495,Rethinking graph anomaly detection: A self-supervised Group Discrimination paradigm with Structure-Aware,10.1109/icme55011.2023.00465,2023-07-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4386229438,The Effect of Small Eigenvalues on the Effectivity of Laplacian Anomaly Detection of Dynamic Networks,10.1007/978-3-031-40971-4_19,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4386474893,A Graph Autoencoder-based Anomaly Detection Method for Attributed Networks,10.1109/icnlp58431.2023.00067,2023-03-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4386973209,AHEAD: A Triple Attention Based Heterogeneous Graph Anomaly Detection Approach,10.1007/978-981-99-6187-0_53,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4387185386,Revisiting Graph Contrastive Learning for Anomaly Detection,10.3233/faia230440,2023-09-28,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4387413295,Identifying Abnormal Sessions via Adversarial Learning on Heterogeneous Information Network,10.1109/imip57114.2023.00024,2023-03-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4387489794,MFAD: a graph anomaly detection framework based on multi-frequency reconstruction,10.1117/12.3006042,2023-10-10,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4387951188,Attention Pooling for Beta Wavelet Filters in Anomaly Classification with Graph Neural Network,10.1109/mapr59823.2023.10288714,2023-10-05,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4387968290,Normality Learning-based Graph Anomaly Detection via Multi-Scale Contrastive Learning,10.1145/3581783.3612064,2023-10-26,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4388341480,Discriminative Graph-Level Anomaly Detection via Dual-Students-Teacher Model,10.1007/978-3-031-46671-7_18,2023-01-01,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4389010887,ADGCN: A Weakly Supervised Framework for Anomaly Detection in Social Networks,10.1007/978-981-99-8145-8_20,2023-11-27,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4389077639,Anomaly Detection in Dynamic Graphs Via Long Short-Term Temporal Attention Network,10.1109/icmlc58545.2023.10327925,2023-07-09,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W4394898275,A Novel Graph-level Anomaly Detection Model,10.1145/3650400.3650474,2023-10-20,2023,Tlate,2023,2012.0,2023.0,0.0,33.0,33.0
-W3093823951,Graph fairing convolutional networks for anomaly detection,10.1016/j.patcog.2023.109960,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4364856159,CaCo: Attributed Network Anomaly Detection via Canonical Correlation Analysis,10.1109/tii.2023.3266406,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4386783362,Controlled graph neural networks with denoising diffusion for anomaly detection,10.1016/j.eswa.2023.121533,2024-03-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4386918771,ARISE: Graph Anomaly Detection on Attributed Networks via Substructure Awareness,10.1109/tnnls.2023.3312655,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4388461443,Deep joint adversarial learning for anomaly detection on attribute networks,10.1016/j.ins.2023.119840,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4388469994,SAMCL: Subgraph-Aligned Multiview Contrastive Learning for Graph Anomaly Detection,10.1109/tnnls.2023.3323274,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4392384285,PhoGAD: Graph-based Anomaly Behavior Detection with Persistent Homology Optimization,10.1145/3616855.3635783,2024-03-04,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4392903747,A Simple and Effective Method for Anomaly Detection on Attributed Graphs via Feature Consistency,10.1109/icassp48485.2024.10447995,2024-04-14,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4393145596,Graph Anomaly Detection with Diffusion Model-Based Graph Enhancement (Student Abstract),10.1609/aaai.v38i21.30494,2024-03-24,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4393254145,DualGAD: Dual-Bootstrapped Self-Supervised Learning for Graph Anomaly Detection,10.1016/j.ins.2024.120520,2024-05-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4394932151,Improving Graph Convolutional Network with Learnable Edge Weights and Edge-Node Co-Embedding for Graph Anomaly Detection,10.3390/s24082591,2024-04-18,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4395659476,EA-GAT: Event aware graph attention network on cyber-physical systems,10.1016/j.compind.2024.104097,2024-08-01,2024,Tlate,2024,2021.0,2024.0,0.0,216.0,33.0
-W4396759419,Graph Anomaly Detection with Bi-level Optimization,10.1145/3589334.3645673,2024-05-13,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4396795045,Adversarial regularized attributed network embedding for graph anomaly detection,10.1016/j.patrec.2024.05.004,2024-07-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4396837981,PERTAD: Towards Pseudo Verification for Anomaly Detection in Partially Labeled Graphs,10.1007/978-981-97-2421-5_14,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4398163698,GRAPH-Guard: A Framework for Heterogeneous Graph Anomaly Detection using Supervised and Unsupervised Techniques,10.1109/icwr61162.2024.10533338,2024-04-24,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4399429991,AHD-SLE: Anomalous Hyperedge Detection on Hypergraph Symmetric Line Expansion,10.3390/axioms13060387,2024-06-07,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4399458225,GNAR: graph contrastive learning networks with adaptive readouts for anomaly detection,10.1117/12.3031986,2024-06-08,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4399557430,Multi-view discriminative edge heterophily contrastive learning network for attributed graph anomaly detection,10.1016/j.eswa.2024.124460,2024-06-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4399661606,GRAM: An interpretable approach for graph anomaly detection using gradient attention maps,10.1016/j.neunet.2024.106463,2024-10-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4399849661,Federated Graph Anomaly Detection via Contrastive Self-Supervised Learning,10.1109/tnnls.2024.3414326,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4400232047,Detection of misbehaving individuals in social networks using overlapping communities and machine learning,10.1016/j.jksuci.2024.102110,2024-07-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4400321263,Anomaly Detection Based on GCNs and DBSCAN in a Large-Scale Graph,10.3390/electronics13132625,2024-07-04,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4400410483,A Deep Graph Convolution Network-Based Abnormity Detection Model for Largescale Behavioral Data,10.1109/access.2024.3424879,2024-01-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4401024161,LG-FGAD: An Effective Federated Graph Anomaly Detection Framework,10.24963/ijcai.2024/416,2024-08-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4401024733,Implicit Anomaly Subgraph Detection (IASD) in Multi-Domain Attribute Networks,10.24963/ijcai.2024/970,2024-08-01,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4401755575,Attribute graph node anomaly detection based on training strategy optimization,10.1117/12.3038012,2024-08-22,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4401863459,Motif-Consistent Counterfactuals with Adversarial Refinement for Graph-level Anomaly Detection,10.1145/3637528.3672050,2024-08-24,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
-W4401864185,Graph Anomaly Detection with Few Labels: A Data-Centric Approach,10.1145/3637528.3671929,2024-08-24,2024,Tlate,2024,2012.0,2024.0,0.0,33.0,33.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2014184612,Detecting suspicious behavior using a graph-based approach,10.1109/vast.2014.7042564,2014-10-01,2014,Tlate,2014,2013.0,2014.0,0.0,42.0,42.0,0.9914,0.0086
+W2398390357,Local Learning for Mining Outlier Subgraphs from Network Datasets,10.1137/1.9781611973440.9,2014-04-28,2014,Tlate,2014,2013.0,2014.0,0.0,42.0,42.0,0.9973,0.0027
+W3161896327,Scalable anomaly detection in graphs,10.5555/3184222.3184227,2015-01-01,2015,Tlate,2015,2013.0,2015.0,0.0,42.0,42.0,0.9444,0.0555999999999999
+W2583913593,On Dense Subgraphs in Signed Network Streams,10.1109/icdm.2016.0016,2016-12-01,2016,Tlate,2016,2013.0,2016.0,0.0,42.0,42.0,0.9954,0.0046
+W2626683938,Outlier and anomalous behavior detection in social networks using constraint programming,10.1109/aiccsa.2016.7945699,2016-11-01,2016,Tlate,2016,2013.0,2016.0,0.0,42.0,42.0,0.9923,0.0077
+W2963486145,Scalable Anomaly Ranking of Attributed Neighborhoods,10.1137/1.9781611974348.24,2016-06-30,2016,Tlate,2016,2013.0,2016.0,0.0,42.0,42.0,0.9939,0.0060999999999999
+W2736858497,Unsupervised Anomaly Detection Algorithm of Graph Data Based on Graph Kernel,10.1109/cscloud.2017.23,2017-06-01,2017,Tlate,2017,2013.0,2017.0,0.0,42.0,42.0,0.996,0.004
+W2592654871,Generic anomalous vertices detection utilizing a link prediction algorithm,10.1007/s13278-018-0503-4,2018-04-05,2018,Tlate,2018,2013.0,2018.0,0.0,42.0,42.0,0.9956,0.0043999999999999
+W2783764463,Anomaly Detection in Multiplex Networks,10.1016/j.procs.2017.12.078,2018-01-01,2018,Tlate,2018,2013.0,2018.0,0.0,42.0,42.0,0.9949,0.0050999999999999
+W2805584692,Complex network anomaly recognition integrating multi-source and large data,10.1080/1206212x.2018.1475335,2018-06-06,2018,Tlate,2018,2013.0,2018.0,0.0,42.0,42.0,0.9883,0.0117
+W2808771744,NetWalk,10.1145/3219819.3220024,2018-07-19,2018,Tlate,2018,2013.0,2018.0,0.0,42.0,42.0,0.9983,0.0017
+W2896429681,Abnormal Event Detection via Heterogeneous Information Network Embedding,10.1145/3269206.3269281,2018-10-17,2018,Tlate,2018,2013.0,2018.0,0.0,42.0,42.0,0.9998,0.0001999999999999
+W2963190590,Coding of Graphs with Application to Graph Anomaly Detection,10.1109/isit.2018.8437551,2018-06-01,2018,Tlate,2018,2013.0,2018.0,0.0,42.0,42.0,0.985,0.015
+W2901437889,Incremental commute time and its online applications,10.1016/j.patcog.2018.11.012,2019-04-01,2019,Tlate,2019,2013.0,2019.0,0.0,42.0,42.0,0.9782,0.0218
+W2903762710,Uncovering Specific-Shape Graph Anomalies in Attributed Graphs,10.1609/aaai.v33i01.33015433,2019-07-17,2019,Tlate,2019,2013.0,2019.0,0.0,42.0,42.0,0.9953,0.0047
+W2944250323,Deep Anomaly Detection on Attributed Networks,10.1137/1.9781611975673.67,2019-05-06,2019,Tlate,2019,2013.0,2019.0,0.0,42.0,42.0,0.9998,0.0001999999999999
+W2966841471,AddGraph: Anomaly Detection in Dynamic Graph Using Attention-based Temporal GCN,10.24963/ijcai.2019/614,2019-08-01,2019,Tlate,2019,2013.0,2019.0,0.0,42.0,42.0,0.9971,0.0029
+W3004005148,Block-Structured Optimization for Anomalous Pattern Detection in Interdependent Networks,10.1109/icdm.2019.00137,2019-11-01,2019,Tlate,2019,2013.0,2019.0,0.0,42.0,42.0,0.9864,0.0135999999999999
+W3013308636,Anomaly Subgraph Mining in Large-Scale Social Networks,10.1109/ispa-bdcloud-sustaincom-socialcom48970.2019.00129,2019-12-01,2019,Tlate,2019,2013.0,2019.0,0.0,42.0,42.0,0.9959,0.0040999999999999
+W2992818769,Multi-Scale Anomaly Detection on Attributed Networks,10.1609/aaai.v34i01.5409,2020-04-03,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9952,0.0048
+W3014231516,Anomaly Detection by Learning Dynamics From a Graph,10.1109/access.2020.2983987,2020-01-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9975,0.0024999999999999
+W3034213836,Inductive Anomaly Detection on Attributed Networks,10.24963/ijcai.2020/179,2020-07-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9994,0.0006
+W3036939507,DeepAD: A Joint Embedding Approach for Anomaly Detection on Attributed Networks,10.1007/978-3-030-50417-5_22,2020-01-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W3037541110,Deep Detection of Anomalies in Static Attributed Graph,10.1007/978-981-15-6318-8_50,2020-01-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9994,0.0006
+W3046329155,Detecting User Interaction Anomaly based on Social Network Graph Similarity,10.1109/iceiec49280.2020.9152339,2020-07-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9962,0.0038
+W3091193567,Unified Graph Embedding-Based Anomalous Edge Detection,10.1109/ijcnn48605.2020.9206720,2020-07-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9989,0.0010999999999999
+W3093649180,Error-Bounded Graph Anomaly Loss for GNNs,10.1145/3340531.3411979,2020-10-19,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W3093773625,Anomaly Detection with Deep Graph Autoencoders on Attributed Networks,10.1109/iscc50000.2020.9219684,2020-07-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9996,0.0003999999999999
+W3126525704,AANE: Anomaly Aware Network Embedding for Anomalous Link Detection,10.1109/icdm50108.2020.00116,2020-11-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W3132426156,A Flexible Attentive Temporal Graph Networks for Anomaly Detection in Dynamic Networks,10.1109/trustcom50675.2020.00117,2020-12-01,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9973,0.0027
+W3135966979,GEDet: Adversarially Learned Few-shot Detection of Erroneous Nodes in Graphs,10.1109/bigdata50022.2020.9377897,2020-12-10,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.992,0.008
+W3201277292,Large scale symmetric network malfunction detection,10.1145/3405837.3411373,2020-08-10,2020,Tlate,2020,2013.0,2020.0,0.0,42.0,42.0,0.9966,0.0033999999999999
+W3122568322,An Extended Oddball Technique to Detect Anomaly in Static Attributed Graphs,10.1007/978-981-33-4501-0_58,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.996,0.004
+W3136518414,Robust Graph based Deep Anomaly Detection on Attributed networks,10.1109/confluence51648.2021.9376881,2021-01-28,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9994,0.0006
+W3151900735,One-class graph neural networks for anomaly detection in attributed networks,10.1007/s00521-021-05924-9,2021-03-25,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9891,0.0109
+W3153174646,Anomalous Subgraph Detection in Given Expected Degree Networks With Deep Learning,10.1109/access.2021.3073696,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9994,0.0006
+W3156449551,Decoupling Representation Learning and Classification for GNN-based Anomaly Detection,10.1145/3404835.3462944,2021-07-11,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9964,0.0036
+W3156835487,Detection of Contextual Anomalies in Attributed Graphs,10.1007/978-3-030-74251-5_27,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9969,0.0030999999999999
+W3163763856,Unveiling Anomalous Nodes Via Random Sampling and Consensus on Graphs,10.1109/icassp39728.2021.9414953,2021-06-06,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9935,0.0064999999999999
+W3172515294,Identifying and Evaluating Anomalous Structural Change-based Nodes in Generalized Dynamic Social Networks,10.1145/3457906,2021-06-14,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.976,0.024
+W3177428536,Anomaly Link Detection Based on Weighted Dynamic Network Representation Learning,10.1007/978-3-030-70665-4_56,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W3186613938,Unsupervised Anomaly Detection on Node Attributed Networks: A Deep Learning Approach,10.1145/3459955.3460597,2021-03-17,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9984,0.0016
+W3196715416,GEDet,10.14778/3476311.3476367,2021-07-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9909,0.0090999999999999
+W3198045493,DNEA: Dynamic Network Embedding Method for Anomaly Detection,10.1007/978-3-030-82153-1_20,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9983,0.0017
+W3199039290,CmaGraph: A TriBlocks Anomaly Detection Method in Dynamic Graph Using Evolutionary Community Representation Learning,10.1007/978-3-030-86362-3_9,2021-01-01,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9918,0.0081999999999999
+W3203965336,Relevance-Aware Anomalous Users Detection in Social Network via Graph Neural Network,10.1109/ijcnn52387.2021.9534136,2021-07-18,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.997,0.003
+W3209320371,ResGCN: Attention-based Deep Residual Modeling for Anomaly Detection on Attributed Networks,10.1109/dsaa53316.2021.9564233,2021-10-06,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9977,0.0022999999999999
+W3209441117,Subtractive Aggregation for Attributed Network Anomaly Detection,10.1145/3459637.3482195,2021-10-26,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9986,0.0013999999999999
+W3210137232,Towards Anomaly-resistant Graph Neural Networks via Reinforcement Learning,10.1145/3459637.3482203,2021-10-26,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W3210350882,ANEMONE,10.1145/3459637.3482057,2021-10-26,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9976,0.0023999999999999
+W4205556599,Multi-layer Graph Neural Network-Based Random Anomalous Behavior Detection,10.1109/dsins54396.2021.9670589,2021-12-03,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9962,0.0038
+W4205942400,Higher-order Structure Based Anomaly Detection on Attributed Networks,10.1109/bigdata52589.2021.9671990,2021-12-15,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9853,0.0147
+W4210854477,GANAN: GAN-based for Anomaly Detection on Attributed Networks,10.1109/iaecst54258.2021.9695793,2021-12-10,2021,Tlate,2021,2013.0,2021.0,0.0,42.0,42.0,0.9985,0.0014999999999999
+W3133518153,Anomaly Detection on Attributed Networks via Contrastive Self-Supervised Learning,10.1109/tnnls.2021.3068344,2022-06-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W3197057534,A Synergistic Approach for Graph Anomaly Detection With Pattern Mining and Feature Learning,10.1109/tnnls.2021.3102609,2022-06-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9998,0.0001999999999999
+W3203166992,Cross-Domain Graph Anomaly Detection,10.1109/tnnls.2021.3110982,2022-06-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.998,0.002
+W4213224406,Deep Graph-level Anomaly Detection by Glocal Knowledge Distillation,10.1145/3488560.3498473,2022-02-11,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9968,0.0031999999999999
+W4221095033,ComGA,10.1145/3488560.3498389,2022-02-11,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9985,0.0014999999999999
+W4226147358,Anomaly Detection on Static and Dynamic Graphs Using Graph Convolutional Neural Networks,10.1007/978-3-030-96737-6_12,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9994,0.0006
+W4280545892,Can Abnormality be Detected by Graph Neural Networks?,10.24963/ijcai.2022/270,2022-07-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9993,0.0007
+W4281384964,Subset Node Anomaly Tracking over Large Dynamic Graphs,10.1145/3534678.3539389,2022-08-14,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9896,0.0103999999999999
+W4281761864,Density-based structural embedding for anomaly detection in dynamic networks,10.1016/j.neucom.2022.05.109,2022-08-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9955,0.0044999999999999
+W4281955767,Reconstruction Enhanced Multi-View Contrastive Learning for Anomaly Detection on Attributed Networks,10.24963/ijcai.2022/330,2022-07-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9948,0.0051999999999999
+W4285066127,Contrastive Attributed Network Anomaly Detection with Data Augmentation,10.1007/978-3-031-05936-0_35,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9966,0.0033999999999999
+W4285602147,Understanding and Mitigating Data Contamination in Deep Anomaly Detection: A Kernel-based Approach,10.24963/ijcai.2022/322,2022-07-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9997,0.0002999999999999
+W4285813926,ANOM-DGCN: Detection of Anomalies in Dynamic Networks using Deviated Graph Convolution Network,10.1109/iwcmc55113.2022.9824978,2022-05-30,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W4293704747,GCCAD: Graph Contrastive Learning for Anomaly Detection,10.1109/tkde.2022.3200459,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9961,0.0039
+W4294791747,Dual Perspective Contrastive Learning Based Subgraph Anomaly Detection on Attributed Networks,10.1007/978-3-031-15931-2_40,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W4297911481,Time-Varying Graph Learning for Node-Wise Anomaly Detection,10.1109/iccc55456.2022.9880690,2022-08-11,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9989,0.0010999999999999
+W4304820427,Reinforced Contrastive Graph Neural Networks (RCGNN) for Anomaly Detection,10.1109/ipccc55026.2022.9894334,2022-11-11,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9952,0.0048
+W4309326938,Deep graph level anomaly detection with contrastive learning,10.1038/s41598-022-22086-3,2022-11-18,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9895,0.0104999999999999
+W4312378238,Ts-Gad: Two Stage Graph Anomaly Detection Approach Based on Graph Auto-Encoder,10.2139/ssrn.4263883,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9869,0.0131
+W4312702896,Graph Anomaly Detection With Graph Neural Networks: Current Status and Challenges,10.1109/access.2022.3211306,2022-01-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9989,0.0010999999999999
+W4313017036,Anomaly Detection in Dynamic Graph based on Deep Graph Auto-encoder,10.1109/mlise57402.2022.00069,2022-08-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W4317876203,An Abnormal Pattern Detection Scheme Based on GCN and DBSCAN in a Large-Scale Graph,10.5392/ijoc.2022.18.4.001,2022-12-31,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9934,0.0066
+W4318811779,DAGAD: Data Augmentation for Graph Anomaly Detection,10.1109/icdm54844.2022.00036,2022-11-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9975,0.0024999999999999
+W4319586682,Self-Organizing Map-Based Graph Clustering and Visualization on Streaming Graphs,10.1109/icdmw58026.2022.00097,2022-11-01,2022,Tlate,2022,2013.0,2022.0,0.0,42.0,42.0,0.9967,0.0032999999999999
+W4294831664,DuSAG: An Anomaly Detection Method in Dynamic Graph Based on Dual Self-attention,10.1007/978-3-031-15919-0_11,2022-01-01,2022,TODlate,2022,2013.0,2023.0,1.0,42.0,42.0,0.9979,0.0020999999999999
+W3203701711,Hybrid-Order Anomaly Detection on Attributed Networks,10.1109/tkde.2021.3117842,2023-12-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9997,0.0002999999999999
+W3206326321,Generative and Contrastive Self-Supervised Learning for Graph Anomaly Detection,10.1109/tkde.2021.3119326,2023-12-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9964,0.0036
+W3206604724,A Comprehensive Survey on Graph Anomaly Detection With Deep Learning,10.1109/tkde.2021.3118815,2023-12-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9973,0.0027
+W3210313187,Anomaly Detection in Dynamic Graphs via Transformer,10.1109/tkde.2021.3124061,2023-12-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9988,0.0011999999999999
+W4225378533,Detecting Anomalous Graphs in Labeled Multi-Graph Databases,10.1145/3533770,2023-02-20,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9876,0.0123999999999999
+W4312460987,EAGLE: Contrastive Learning for Efficient Graph Anomaly Detection,10.1109/mis.2022.3229147,2023-03-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9997,0.0002999999999999
+W4318018963,AnomMAN: Detect anomalies on multi-view attributed networks,10.1016/j.ins.2023.01.089,2023-05-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9994,0.0006
+W4320488935,GADAL: An Active Learning Framework for Graph Anomaly Detection,10.1007/978-3-031-25158-0_35,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9993,0.0007
+W4322706754,Counterfactual Graph Learning for Anomaly Detection on Attributed Networks,10.1109/tkde.2023.3250523,2023-10-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9885,0.0114999999999999
+W4365802788,Efficient Anomaly Detection in Property Graphs,10.1007/978-3-031-30675-4_9,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9989,0.0010999999999999
+W4367046867,Robust Graph Representation Learning for Local Corruption Recovery,10.1145/3543507.3583399,2023-04-30,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9996,0.0003999999999999
+W4367047347,Addressing Heterophily in Graph Anomaly Detection: A Perspective of Graph Spectrum,10.1145/3543507.3583268,2023-04-30,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W4375798894,Improving Generalizability of Graph Anomaly Detection Models via Data Augmentation,10.1109/tkde.2023.3271771,2023-12-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9981,0.0019
+W4376480542,Graph Isomorphism Networks for Wireless Link Layer Anomaly Classification,10.1109/wcnc55385.2023.10118775,2023-03-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9977,0.0022999999999999
+W4379804997,RGSE: Robust Graph Structure Embedding for Anomalous Link Detection,10.1109/tbdata.2023.3284270,2023-10-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9991,0.0009
+W4382239148,Graph Anomaly Detection via Multi-Scale Contrastive Learning Networks with Augmented View,10.1609/aaai.v37i6.25907,2023-06-26,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W4382239841,Cross-Domain Graph Anomaly Detection via Anomaly-Aware Contrastive Alignment,10.1609/aaai.v37i4.25591,2023-06-26,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9855,0.0144999999999999
+W4384832026,RegraphGAN: A graph generative adversarial network model for dynamic network anomaly detection,10.1016/j.neunet.2023.07.026,2023-09-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.999,0.001
+W4385399167,Graph Neural Networks for Circuit Diagram Pattern Generation,10.1007/978-3-031-39059-3_24,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9989,0.0010999999999999
+W4385488626,Interaction-Focused Anomaly Detection on Bipartite Node-and-Edge-Attributed Graphs,10.1109/ijcnn54540.2023.10191331,2023-06-18,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9946,0.0053999999999999
+W4385562644,Towards Graph-level Anomaly Detection via Deep Evolutionary Mapping,10.1145/3580305.3599524,2023-08-04,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.997,0.003
+W4385568413,Towards Reliable Rare Category Analysis on Graphs via Individual Calibration,10.1145/3580305.3599525,2023-08-04,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9565,0.0434999999999999
+W4385654078,Robust Few-Shot Graph Anomaly Detection via Graph Coarsening,10.1007/978-3-031-40283-8_35,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9699,0.0301
+W4385768064,Beyond Homophily: Robust Graph Anomaly Detection via Neural Sparsification,10.24963/ijcai.2023/234,2023-08-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9941,0.0059
+W4386025196,Relationship Prediction based Anomaly Detection in Heterogeneous Information Networks,10.1109/ainit59027.2023.10212939,2023-06-16,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9994,0.0006
+W4386172495,Rethinking graph anomaly detection: A self-supervised Group Discrimination paradigm with Structure-Aware,10.1109/icme55011.2023.00465,2023-07-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9984,0.0016
+W4386229438,The Effect of Small Eigenvalues on the Effectivity of Laplacian Anomaly Detection of Dynamic Networks,10.1007/978-3-031-40971-4_19,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9901,0.0099
+W4386474893,A Graph Autoencoder-based Anomaly Detection Method for Attributed Networks,10.1109/icnlp58431.2023.00067,2023-03-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.999,0.001
+W4386973209,AHEAD: A Triple Attention Based Heterogeneous Graph Anomaly Detection Approach,10.1007/978-981-99-6187-0_53,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W4387185386,Revisiting Graph Contrastive Learning for Anomaly Detection,10.3233/faia230440,2023-09-28,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9935,0.0064999999999999
+W4387413295,Identifying Abnormal Sessions via Adversarial Learning on Heterogeneous Information Network,10.1109/imip57114.2023.00024,2023-03-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9973,0.0027
+W4387489794,MFAD: a graph anomaly detection framework based on multi-frequency reconstruction,10.1117/12.3006042,2023-10-10,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W4387951188,Attention Pooling for Beta Wavelet Filters in Anomaly Classification with Graph Neural Network,10.1109/mapr59823.2023.10288714,2023-10-05,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.999,0.001
+W4387968290,Normality Learning-based Graph Anomaly Detection via Multi-Scale Contrastive Learning,10.1145/3581783.3612064,2023-10-26,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9994,0.0006
+W4388341480,Discriminative Graph-Level Anomaly Detection via Dual-Students-Teacher Model,10.1007/978-3-031-46671-7_18,2023-01-01,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9966,0.0033999999999999
+W4389010887,ADGCN: A Weakly Supervised Framework for Anomaly Detection in Social Networks,10.1007/978-981-99-8145-8_20,2023-11-27,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9978,0.0021999999999999
+W4394898275,A Novel Graph-level Anomaly Detection Model,10.1145/3650400.3650474,2023-10-20,2023,Tlate,2023,2013.0,2023.0,0.0,42.0,42.0,0.9992,0.0008
+W3093823951,Graph fairing convolutional networks for anomaly detection,10.1016/j.patcog.2023.109960,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9942,0.0058
+W4364856159,CaCo: Attributed Network Anomaly Detection via Canonical Correlation Analysis,10.1109/tii.2023.3266406,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9987,0.0012999999999999
+W4386783362,Controlled graph neural networks with denoising diffusion for anomaly detection,10.1016/j.eswa.2023.121533,2024-03-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9979,0.0020999999999999
+W4386918771,ARISE: Graph Anomaly Detection on Attributed Networks via Substructure Awareness,10.1109/tnnls.2023.3312655,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9983,0.0017
+W4388461443,Deep joint adversarial learning for anomaly detection on attribute networks,10.1016/j.ins.2023.119840,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.999,0.001
+W4388469994,SAMCL: Subgraph-Aligned Multiview Contrastive Learning for Graph Anomaly Detection,10.1109/tnnls.2023.3323274,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.999,0.001
+W4392384285,PhoGAD: Graph-based Anomaly Behavior Detection with Persistent Homology Optimization,10.1145/3616855.3635783,2024-03-04,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9765,0.0234999999999999
+W4392903747,A Simple and Effective Method for Anomaly Detection on Attributed Graphs via Feature Consistency,10.1109/icassp48485.2024.10447995,2024-04-14,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9766,0.0233999999999999
+W4393145596,Graph Anomaly Detection with Diffusion Model-Based Graph Enhancement (Student Abstract),10.1609/aaai.v38i21.30494,2024-03-24,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.965,0.035
+W4393254145,DualGAD: Dual-Bootstrapped Self-Supervised Learning for Graph Anomaly Detection,10.1016/j.ins.2024.120520,2024-05-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9977,0.0022999999999999
+W4394932151,Improving Graph Convolutional Network with Learnable Edge Weights and Edge-Node Co-Embedding for Graph Anomaly Detection,10.3390/s24082591,2024-04-18,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9993,0.0007
+W4396759419,Graph Anomaly Detection with Bi-level Optimization,10.1145/3589334.3645673,2024-05-13,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9987,0.0012999999999999
+W4396795045,Adversarial regularized attributed network embedding for graph anomaly detection,10.1016/j.patrec.2024.05.004,2024-07-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9997,0.0002999999999999
+W4396837981,PERTAD: Towards Pseudo Verification for Anomaly Detection in Partially Labeled Graphs,10.1007/978-981-97-2421-5_14,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9983,0.0017
+W4398163698,GRAPH-Guard: A Framework for Heterogeneous Graph Anomaly Detection using Supervised and Unsupervised Techniques,10.1109/icwr61162.2024.10533338,2024-04-24,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9903,0.0097
+W4399429991,AHD-SLE: Anomalous Hyperedge Detection on Hypergraph Symmetric Line Expansion,10.3390/axioms13060387,2024-06-07,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9965,0.0034999999999999
+W4399458225,GNAR: graph contrastive learning networks with adaptive readouts for anomaly detection,10.1117/12.3031986,2024-06-08,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9847,0.0152999999999999
+W4399557430,Multi-view discriminative edge heterophily contrastive learning network for attributed graph anomaly detection,10.1016/j.eswa.2024.124460,2024-06-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9995,0.0004999999999999
+W4399661606,GRAM: An interpretable approach for graph anomaly detection using gradient attention maps,10.1016/j.neunet.2024.106463,2024-10-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9833,0.0167
+W4399849661,Federated Graph Anomaly Detection via Contrastive Self-Supervised Learning,10.1109/tnnls.2024.3414326,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9779,0.0221
+W4400321263,Anomaly Detection Based on GCNs and DBSCAN in a Large-Scale Graph,10.3390/electronics13132625,2024-07-04,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9975,0.0024999999999999
+W4400410483,A Deep Graph Convolution Network-Based Abnormity Detection Model for Largescale Behavioral Data,10.1109/access.2024.3424879,2024-01-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9983,0.0017
+W4401024161,LG-FGAD: An Effective Federated Graph Anomaly Detection Framework,10.24963/ijcai.2024/416,2024-08-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9602,0.0397999999999999
+W4401024733,Implicit Anomaly Subgraph Detection (IASD) in Multi-Domain Attribute Networks,10.24963/ijcai.2024/970,2024-08-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9877,0.0122999999999999
+W4401502668,CGAD: A Novel Contrastive Learning-Based Framework for Anomaly Detection in Attributed Networks,10.1016/j.neucom.2024.128379,2024-08-01,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9898,0.0101999999999999
+W4401755575,Attribute graph node anomaly detection based on training strategy optimization,10.1117/12.3038012,2024-08-22,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9337,0.0663
+W4401863459,Motif-Consistent Counterfactuals with Adversarial Refinement for Graph-level Anomaly Detection,10.1145/3637528.3672050,2024-08-24,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9778,0.0221999999999999
+W4401864185,Graph Anomaly Detection with Few Labels: A Data-Centric Approach,10.1145/3637528.3671929,2024-08-24,2024,Tlate,2024,2013.0,2024.0,0.0,42.0,42.0,0.9921,0.0079

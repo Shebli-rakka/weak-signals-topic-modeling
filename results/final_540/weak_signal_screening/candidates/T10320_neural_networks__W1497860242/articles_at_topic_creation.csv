@@ -1,15 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1497860242,Best Harmony Learning,10.1007/3-540-44491-2_18,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,604.0,464.0
-W2126816458,"Best Harmony, Unified RPCL and Automated Model Selection for Unsupervised and Supervised Learning on Gaussian Mixtures, Three-Layer Nets and ME-RBF-SVM Models",10.1142/s0129065701000497,2001-02-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,604.0,464.0
-W2164930940,"BYY harmony learning, independent state space, and generalized APT financial analyses",10.1109/72.935094,2001-07-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,604.0,464.0
-W1536805694,"BYY binary independent systems, unsupervised harmony learning, and data mining of production rules",10.1109/ijcnn.2001.938457,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,604.0,464.0
-W1935284999,"BYY harmony learning, local independent analyses, and APT financial applications",10.1109/ijcnn.2001.938438,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,604.0,464.0
-W2107795320,"Bayesian Ying-Yang harmony learning, information theory and information geometry",10.1109/ijcnn.2001.938807,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,604.0,464.0
-W2108301410,"BYY harmony learning, structural RPCL, and topological self-organizing on mixture models",10.1016/s0893-6080(02)00084-9,2002-10-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,604.0,464.0
-W2128573071,Bayesian Ying-Yang system and theory as a unified statistical learning approach. IV. Further advances,10.1109/ijcnn.1998.685958,2002-11-27,2002,TOAfirst,2002,2003.0,2003.0,1.0,604.0,464.0
-W2170271303,New advances on Bayesian Ying-Yang learning system with Kullback and non-Kullback separation functionals,10.1109/icnn.1997.614196,2002-11-22,2002,TOAfirst,2002,2003.0,2003.0,1.0,604.0,464.0
-W1501015554,"Bayesian ying-yang supervised learning, modular models, and three layer nets",10.1109/ijcnn.1999.831555,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,604.0,464.0
-W1569447425,An adaptive BYY harmony learning algorithm and its relation to rewarding and penalizing competitive learning mechanism,10.1109/icosp.2002.1179994,2003-10-01,2003,Tfirst,2003,2003.0,2003.0,0.0,604.0,464.0
-W1603928369,"Data mining, unsupervised learning and Bayesian ying-yang theory",10.1109/ijcnn.1999.833469,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,604.0,464.0
-W1914766891,"Bayesian ying-yang theory for empirical learning, regularization and model selection: general formulation",10.1109/ijcnn.1999.831557,2003-01-22,2003,Tfirst,2003,2003.0,2003.0,0.0,604.0,464.0
-W2135471987,"Data smoothing regularization, multi-sets-learning, and problem solving strategies",10.1016/s0893-6080(03)00119-9,2003-06-01,2003,Tfirst,2003,2003.0,2003.0,0.0,604.0,464.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1497860242,Best Harmony Learning,10.1007/3-540-44491-2_18,2000-01-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,1033.0,1033.0,0.995,0.005
+W2126816458,"Best Harmony, Unified RPCL and Automated Model Selection for Unsupervised and Supervised Learning on Gaussian Mixtures, Three-Layer Nets and ME-RBF-SVM Models",10.1142/s0129065701000497,2001-02-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,1033.0,215.0,0.9981,0.0019
+W2164930940,"BYY harmony learning, independent state space, and generalized APT financial analyses",10.1109/72.935094,2001-07-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,1033.0,1033.0,0.9974,0.0026
+W1536805694,"BYY binary independent systems, unsupervised harmony learning, and data mining of production rules",10.1109/ijcnn.2001.938457,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,1033.0,0.9909,0.0090999999999999
+W1935284999,"BYY harmony learning, local independent analyses, and APT financial applications",10.1109/ijcnn.2001.938438,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,1033.0,0.9933,0.0067
+W1956929239,Unsupervised learning for multivariate probability density estimation: radial basis and projection pursuit,10.1109/icnn.1993.298776,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,,0.9885,0.0114999999999999
+W2107795320,"Bayesian Ying-Yang harmony learning, information theory and information geometry",10.1109/ijcnn.2001.938807,2002-11-13,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,1033.0,0.9931,0.0069
+W2108301410,"BYY harmony learning, structural RPCL, and topological self-organizing on mixture models",10.1016/s0893-6080(02)00084-9,2002-10-01,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,,0.9809,0.0191
+W2128573071,Bayesian Ying-Yang system and theory as a unified statistical learning approach. IV. Further advances,10.1109/ijcnn.1998.685958,2002-11-27,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,215.0,0.9978,0.0021999999999999
+W2170271303,New advances on Bayesian Ying-Yang learning system with Kullback and non-Kullback separation functionals,10.1109/icnn.1997.614196,2002-11-22,2002,Tfirst,2002,2002.0,2002.0,0.0,1033.0,,0.9814,0.0185999999999999

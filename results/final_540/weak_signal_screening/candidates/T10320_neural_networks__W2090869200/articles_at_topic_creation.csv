@@ -1,18 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2064715208,An Experimental Study of Strategies for Integrating Sensor Information in Machining,10.1016/s0007-8506(07)62738-3,1989-01-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,317.0,2475.0
-W2090869200,Statistical process control of acoustic emission for cutting tool monitoring,10.1016/0888-3270(89)90046-0,1989-10-01,1989,TOAfirst,1989,1992.0,1992.0,3.0,317.0,
-W1972062391,Identification of Chip Form in Turning Process.,10.1299/jsmec1988.34.553,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,317.0,
-W1986800725,Multi-sensor integration—An automatic feature selection and state identification methodology for tool wear estimation,10.1016/0166-3615(91)90025-5,1991-11-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,317.0,2475.0
-W2025770168,Monitoring machining processes using multi-sensor readings fused by artificial neural network,10.1016/0924-0136(91)90222-z,1991-09-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,317.0,2475.0
-W2058062022,Identification of the internal forces of structural systems using feedforward multilayer networks,10.1016/0956-0521(91)90044-6,1991-01-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,317.0,2252.0
-W2106782189,Identification of Linear Structures Using Discrete‐Time Filters,10.1061/(asce)0733-9445(1991)117:10(3064),1991-10-01,1991,TOAfirst,1991,1992.0,1992.0,1.0,317.0,
-W3153783552,Distributed Piezoelectric Neurons and Muscles for Shell Continua,10.1115/detc1991-0178,1991-09-22,1991,TOAfirst,1991,1992.0,1992.0,1.0,317.0,
-W1488879437,Sensor Synthesis for Control of Manufacturing Processes,10.1115/1.2899768,1992-05-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,
-W1540356669,Sensor synthesis for manufacturing processes,10.1016/b978-0-444-89465-6.50018-1,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,
-W1966332297,Use of neural networks in detection of structural damage,10.1016/0045-7949(92)90132-j,1992-02-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,390.0
-W1973376208,Tool wear modeling using abductive networks,10.1117/12.140036,1992-09-16,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,
-W2025106237,Integrated statistical processing of NDE signals for class discrimination,10.1007/bf01625879,1992-06-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,
-W2081101948,Probabilistic Neural Network Approaches for Autonomous Identification of Structural Dynamics,10.1177/1045389x9200300402,1992-10-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,317.0
-W2168588303,Competitive learning based approaches to tool-wear identification,10.1109/21.155957,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,2475.0
-W2211432968,Introduction to Non-linear Control Using Artificial Neural Networks,10.1016/b978-0-12-012753-5.50016-8,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,390.0
-W4254407927,Integrated Statistical Processing of NDE Signals for Class Discrimination,10.1080/09349849209409525,1992-01-01,1992,Tfirst,1992,1992.0,1992.0,0.0,317.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2004950994,Experimental characterization of ultrasonic phenomena by a learning system,10.1063/1.344007,1989-11-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,259.0,547.0,0.9989,0.0010999999999999
+W2006933533,Application of an intelligent signal processing system to acoustic emission analysis,10.1121/1.397453,1989-03-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,259.0,547.0,0.9804,0.0195999999999999
+W2090869200,Statistical process control of acoustic emission for cutting tool monitoring,10.1016/0888-3270(89)90046-0,1989-10-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,259.0,,0.9894,0.0106
+W104783662,ULTRASONIC SIGNAL CLASSIFICATION USING ARTIFICIAL NEURAL NETWORKS,10.1016/b978-0-7506-0389-8.50148-7,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,547.0,0.999,0.001
+W1510570387,Machine Learning for Nondestructive Evaluation,10.1016/b978-1-55860-200-7.50126-4,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,,0.9898,0.0101999999999999
+W1972062391,Identification of Chip Form in Turning Process.,10.1299/jsmec1988.34.553,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,,0.9731,0.0269
+W2050156560,Automatic modeling of physical phenomena: Application to ultrasonic data,10.1063/1.348820,1991-05-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,547.0,0.9997,0.0002999999999999
+W2065394556,AUTOMATIC MODELING OF ULTRASONIC PHENOMENA,10.1016/b978-0-7506-0389-8.50150-5,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,547.0,0.9976,0.0023999999999999
+W2070319041,Intelligent ultrasonic signal processing for solving inverse scattering problems,10.1121/1.2029644,1991-04-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,547.0,0.9191,0.0808999999999999
+W2169472469,An application of neural networks to an ultrasonic 3-D visual sensor,10.1109/ijcnn.1991.170595,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,259.0,373.0,0.9984,0.0016

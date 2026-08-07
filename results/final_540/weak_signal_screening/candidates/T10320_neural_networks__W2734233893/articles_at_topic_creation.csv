@@ -1,12 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2734233893,The Application of Fuzzy Sets Theory to the Temperature Control of Box Annealing Furnaces Using Simulation Techniques,10.1016/s1474-6670(17)63576-6,1981-08-01,1981,TOAfirst,1981,1999.0,1999.0,18.0,323.0,
-W2171901873,Structured logic control in glass preparation processes,10.1109/28.67540,1991-01-01,1991,TOAfirst,1991,1999.0,1999.0,8.0,323.0,354.0
-W2115539189,Adaptive fuzzy-neuro control with application to a water bath process,10.1109/cca.1994.381231,1994-01-01,1994,TOAfirst,1994,1999.0,1999.0,5.0,323.0,1259.0
-W2151907884,Temperature regulation with neural networks and alternative control schemes,10.1109/72.377964,1995-05-01,1995,TOAfirst,1995,1999.0,1999.0,4.0,323.0,
-W2165362567,A new methodology for designing a fuzzy logic controller,10.1109/21.364863,1995-03-01,1995,TOAfirst,1995,1999.0,1999.0,4.0,323.0,
-W2620954232,Fuzzy Logic Techniques for an Intelligent Low Cost Thermoregulator System,10.1016/s1474-6670(17)45064-6,1995-09-01,1995,TOAfirst,1995,1999.0,1999.0,4.0,323.0,354.0
-W2619866717,Fuzzy Modelling of a Rotary Lime Kiln Using Linguistic Equations and Neuro-Fuzzy Methods,10.1016/s1474-6670(17)43320-9,1997-06-01,1997,TOAfirst,1997,1999.0,1999.0,2.0,323.0,
-W2334701155,Fuzzy Visual Feedback Control System for Swirling Flow Melting Furnace,10.9746/sicetr1965.34.1448,1998-01-01,1998,TOAfirst,1998,1999.0,1999.0,1.0,323.0,354.0
-W1994400352,Temperature control of rapid thermal processing system using adaptive fuzzy network,10.1016/s0165-0114(97)00178-4,1999-04-01,1999,Tfirst,1999,1999.0,1999.0,0.0,323.0,
-W2103740105,Temperature control with a neural fuzzy inference network,10.1109/5326.777078,1999-01-01,1999,Tfirst,1999,1999.0,1999.0,0.0,323.0,1259.0
-W2724623791,A Fast Fuzzy-Neural Feedback Network in Application to Temperature Control,10.1016/s1474-6670(17)57271-7,1999-07-01,1999,Tfirst,1999,1999.0,1999.0,0.0,323.0,1259.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2734233893,The Application of Fuzzy Sets Theory to the Temperature Control of Box Annealing Furnaces Using Simulation Techniques,10.1016/s1474-6670(17)63576-6,1981-08-01,1981,TOAfirst,1981,1993.0,1993.0,12.0,434.0,,0.9845,0.0154999999999999
+W2074454494,Application of fuzzy control logic for dead-time processes in a glass melting furnace,10.1016/0165-0114(90)90200-p,1990-12-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,434.0,2506.0,0.9404,0.0595999999999999
+W2413655199,Simultaneous Nonlinear Learning Curve Estimation,10.1007/978-3-642-75639-9_95,1990-01-01,1990,TOAfirst,1990,1993.0,1993.0,3.0,434.0,1529.0,0.9436,0.0564
+W1982904439,Automated rule-based model generation for uncertain complex dynamic systems,10.1016/0952-1976(91)90004-p,1991-01-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,434.0,4419.0,0.9811,0.0189
+W2171901873,Structured logic control in glass preparation processes,10.1109/28.67540,1991-01-01,1991,TOAfirst,1991,1993.0,1993.0,2.0,434.0,2506.0,0.9544,0.0455999999999999
+W2315909923,Fuzzy Modeling by Machine Learning and Its Application to Prediction of Heater Temperature,10.9746/sicetr1965.29.1444,1993-01-01,1993,Tfirst,1993,1993.0,1993.0,0.0,434.0,1529.0,0.9917,0.0082999999999999

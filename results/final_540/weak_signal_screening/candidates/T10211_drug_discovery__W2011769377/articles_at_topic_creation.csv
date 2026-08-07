@@ -1,11 +1,11 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2011769377,Analysis of BRAF Mutation in Primary and Metastatic Melanoma,10.4161/cc.4.10.2026,2005-09-23,2005,TOAfirst,2005,2011.0,2011.0,6.0,1307.0,1307.0
-W2145788191,Rapid Screening of 4000 Individuals for Germ-line Variations in the BRAF Gene,10.1373/clinchem.2006.070169,2006-09-01,2006,TOAfirst,2006,2011.0,2011.0,5.0,1307.0,1307.0
-W2133535967,Correlation of histopathological patterns in cutaneous melanoma with BRAF mutations,10.1590/s1676-24442010000600011,2010-12-01,2010,TOAfirst,2010,2011.0,2011.0,1.0,1307.0,1307.0
-W1510419345,BRAF V600E Mutated Gene Variant as a Circulating Molecular Marker in Metastatic Melanoma Patients,10.5772/20779,2011-09-12,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
-W1976107191,Stability of BRAF V600E mutation in metastatic melanoma: new insights for therapeutic success?,10.1038/bjc.2011.239,2011-06-21,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
-W2135925159,Prognostic and Clinicopathologic Associations of Oncogenic BRAF in Metastatic Melanoma,10.1200/jco.2010.32.4327,2011-04-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
-W2317065398,CO18. The analytic performance of the cobasR 4800 BRAF V600 Mutation Test in the detection of V600E mutations in malignant melanoma,10.1097/01.cmr.0000399452.88739.b0,2011-06-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
-W2589217130,Molecular testing for BRAF V600 mutations in the BRIM-2 trial of the BRAF inhibitor vemurafenib in metastatic melanoma.,10.1200/jco.2011.29.15_suppl.10523,2011-05-20,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
-W2737478724,Mulling Over Mutations: NRAS-Mutated and BRAF-Mutated Melanomas Are Biologically Distinct,10.1056/jd201104290000002,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
-W4211158175,Assessment of the BRAF status in patients with skin melanoma,10.25208/vdv1081,2011-12-15,2011,Tfirst,2011,2011.0,2011.0,0.0,1307.0,1307.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2011769377,Analysis of BRAF Mutation in Primary and Metastatic Melanoma,10.4161/cc.4.10.2026,2005-09-23,2005,TOAfirst,2005,2011.0,2011.0,6.0,1315.0,1315.0,0.9899,0.0100999999999999
+W2145788191,Rapid Screening of 4000 Individuals for Germ-line Variations in the BRAF Gene,10.1373/clinchem.2006.070169,2006-09-01,2006,TOAfirst,2006,2011.0,2011.0,5.0,1315.0,1315.0,0.9918,0.0081999999999999
+W2133535967,Correlation of histopathological patterns in cutaneous melanoma with BRAF mutations,10.1590/s1676-24442010000600011,2010-12-01,2010,TOAfirst,2010,2011.0,2011.0,1.0,1315.0,1315.0,0.9716,0.0283999999999999
+W1510419345,BRAF V600E Mutated Gene Variant as a Circulating Molecular Marker in Metastatic Melanoma Patients,10.5772/20779,2011-09-12,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9904,0.0096
+W1976107191,Stability of BRAF V600E mutation in metastatic melanoma: new insights for therapeutic success?,10.1038/bjc.2011.239,2011-06-21,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9867,0.0132999999999999
+W2135925159,Prognostic and Clinicopathologic Associations of Oncogenic BRAF in Metastatic Melanoma,10.1200/jco.2010.32.4327,2011-04-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9891,0.0109
+W2317065398,CO18. The analytic performance of the cobasR 4800 BRAF V600 Mutation Test in the detection of V600E mutations in malignant melanoma,10.1097/01.cmr.0000399452.88739.b0,2011-06-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9924,0.0076
+W2589217130,Molecular testing for BRAF V600 mutations in the BRIM-2 trial of the BRAF inhibitor vemurafenib in metastatic melanoma.,10.1200/jco.2011.29.15_suppl.10523,2011-05-20,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9813,0.0187
+W2737478724,Mulling Over Mutations: NRAS-Mutated and BRAF-Mutated Melanomas Are Biologically Distinct,10.1056/jd201104290000002,2011-01-01,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9853,0.0147
+W4211158175,Assessment of the BRAF status in patients with skin melanoma,10.25208/vdv1081,2011-12-15,2011,Tfirst,2011,2011.0,2011.0,0.0,1315.0,1315.0,0.9886,0.0113999999999999

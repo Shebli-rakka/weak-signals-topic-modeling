@@ -3,17 +3,15 @@
   "candidate_id": "T11273_gnn__W1601492989",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "TOAfirst": 2,
-      "TODlate": 15,
-      "Tfirst": 15,
-      "Tlate": 189
+      "TODlate": 5,
+      "Tlate": 186
     },
-    "articles_at_topic_creation": 19,
-    "articles_in_same_final_topic": 222,
-    "articles_integrated_after_creation": 221,
+    "articles_at_topic_creation": 9,
+    "articles_in_same_final_topic": 193,
+    "articles_integrated_after_creation": 191,
     "creation_taxonomy_counts": {
-      "TOAfirst": 17,
-      "Tfirst": 2
+      "TOAfirst": 3,
+      "Tfirst": 6
     }
   },
   "date": "1987-01-01",
@@ -21,27 +19,27 @@
   "max_agreement_ratio": 1.0,
   "max_toa_votes": 9,
   "max_toafirst_votes": 9,
-  "max_toalate_votes": 2,
+  "max_toalate_votes": 3,
   "n_supporting_settings": 20,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 344,
+    "config_id": 348,
     "hdbscan_min_cluster_size": 5,
     "hdbscan_min_samples": 5,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d5_align0p5_mcs5",
+    "setting_id": "d10_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T11273_gnn/all_mpnet_base_v2/d5_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 5
+    "trajectory_path": "outputs/runs/T11273_gnn/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 10
   },
   "reference_temporal_information": {
     "TA": 1987,
-    "TI": 1991.0,
-    "TT": 1991.0,
-    "final_global_topic_id": 38.0,
-    "global_topic_id_at_TI": 1.0,
-    "integration_delay_years": 4.0,
+    "TI": 2008.0,
+    "TT": 2008.0,
+    "final_global_topic_id": 325.0,
+    "global_topic_id_at_TI": 29.0,
+    "integration_delay_years": 21.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Parallel garbage collection for graph machines",

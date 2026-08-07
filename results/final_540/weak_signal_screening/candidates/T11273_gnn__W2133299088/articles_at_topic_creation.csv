@@ -1,5 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2133299088,Fast Random Walk with Restart and Its Applications,10.1109/icdm.2006.70,2006-12-01,2006,TOAfirst,2006,2014.0,2014.0,8.0,101.0,106.0
-W2089750292,IRWR,10.1145/2484028.2484114,2013-07-28,2013,TOAfirst,2013,2014.0,2014.0,1.0,101.0,106.0
-W2208804791,Fast Nearest Neighbor Search on Large Time-Evolving Graphs,10.1007/978-3-662-44848-9_2,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,101.0,
-W625752252,Efficient Processing Node Proximity via Random Walk with Restart,10.1007/978-3-319-11116-2_50,2014-01-01,2014,Tfirst,2014,2014.0,2014.0,0.0,101.0,106.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2133299088,Fast Random Walk with Restart and Its Applications,10.1109/icdm.2006.70,2006-12-01,2006,TOAfirst,2006,2015.0,2015.0,9.0,54.0,54.0,0.9993,0.0007
+W2161984370,Random-Walk Computation of Similarities between Nodes of a Graph with Application to Collaborative Recommendation,10.1109/tkde.2007.46,2007-03-01,2007,TOAfirst,2007,2015.0,2015.0,8.0,54.0,,0.9985,0.0014999999999999
+W2109865732,Measuring Proximity on Graphs with Side Information,10.1109/icdm.2008.42,2008-12-01,2008,TOAfirst,2008,2015.0,2015.0,7.0,54.0,54.0,0.9995,0.0004999999999999
+W2095801504,Bi-relational Network Analysis Using a Fast Random Walk with Restart,10.1109/icdm.2009.134,2009-12-01,2009,TOAfirst,2009,2015.0,2015.0,6.0,54.0,54.0,0.9927,0.0072999999999999
+W2029249040,Relational retrieval using a combination of path-constrained random walks,10.1007/s10994-010-5205-8,2010-07-22,2010,TOAfirst,2010,2015.0,2015.0,5.0,54.0,54.0,0.9943,0.0057
+W2163172587,A Probabilistic Model for Correspondence Problems Using Random Walks with Restart,10.1007/978-3-642-12297-2_40,2010-01-01,2010,TOAfirst,2010,2015.0,2015.0,5.0,54.0,54.0,0.9971,0.0029
+W12980109,Measuring Structural Similarities of Graphs in Linear Time,10.1007/978-3-642-31770-5_34,2012-01-01,2012,TOAfirst,2012,2015.0,2015.0,3.0,54.0,54.0,0.9959,0.0040999999999999
+W2089750292,IRWR,10.1145/2484028.2484114,2013-07-28,2013,TOAfirst,2013,2015.0,2015.0,2.0,54.0,54.0,0.9945,0.0054999999999999
+W625752252,Efficient Processing Node Proximity via Random Walk with Restart,10.1007/978-3-319-11116-2_50,2014-01-01,2014,TOAfirst,2014,2015.0,2015.0,1.0,54.0,54.0,0.9996,0.0003999999999999
+W1558755690,On random walk based graph sampling,10.1109/icde.2015.7113345,2015-04-01,2015,Tfirst,2015,2015.0,2015.0,0.0,54.0,,0.9928,0.0071999999999999
+W2171774716,BEAR,10.1145/2723372.2723716,2015-05-27,2015,Tfirst,2015,2015.0,2015.0,0.0,54.0,54.0,0.9952,0.0048
+W2247728953,Measuring Large-Scale Dynamic Graph Similarity by RICom: RWR with Intergraph Compression,10.1109/icdm.2015.123,2015-11-01,2015,Tfirst,2015,2015.0,2015.0,0.0,54.0,54.0,0.9975,0.0024999999999999

@@ -1,12 +1,13 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1971982595,"Strategies in the Design of Solution-Stable, Water-Soluble Prodrugs Ill: Influence of the Pro-Moiety on the Bioconversion of 21-Esters of Corticosteroids",10.1002/jps.2600740404,1985-04-01,1985,TOAfirst,1985,2014.0,2014.0,29.0,795.0,795.0
-W979989813,[25] Prodrug lability prediction through the use of substituent effects,10.1016/s0076-6879(85)12027-6,1985-01-01,1985,TOAfirst,1985,2014.0,2014.0,29.0,795.0,795.0
-W2030965798,"Coumarin-based prodrugs 2. Synthesis and bioreversibility studies of an esterase-sensitive cyclic prodrug of dadle, an opioid peptide",10.1016/s0960-894x(96)00526-4,1996-12-01,1996,TOAfirst,1996,2014.0,2014.0,18.0,795.0,795.0
-W2121474252,Design of Intramolecularly Activated Prodrugs,10.3109/03602539808996330,1998-01-01,1998,TOAfirst,1998,2014.0,2014.0,16.0,795.0,795.0
-W2007086379,Synthesis and in vitro Modeling and Characterization of Self-AssemblingDrug Conjugates for Targeted Medicinal Application,10.2174/138955706777698679,2006-07-01,2006,TOAfirst,2006,2014.0,2014.0,8.0,795.0,795.0
-W1970361809,Prodrug Design of Phenolic Drugs,10.2174/138161210791293042,2010-06-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,795.0,795.0
-W2053402936,"Design, synthesis and in vitro/in vivo evaluation of orally bioavailable prodrugs of a catechol-O-methyltransferase inhibitor",10.1016/j.bmcl.2010.02.057,2010-04-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,795.0,795.0
-W2064887467,Codrug: An efficient approach for drug optimization,10.1016/j.ejps.2010.09.014,2010-12-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,795.0,795.0
-W2115062514,Prodrug Design to Improve Pharmacokinetic and Drug Delivery Properties: Challenges to the Discovery Scientists,10.2174/092986710793205426,2010-11-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,795.0,795.0
-W1979921174,Prodrugs - An Efficient Way to Breach Delivery and Targeting Barriers,10.2174/156802611797183230,2011-09-01,2011,TOAfirst,2011,2014.0,2014.0,3.0,795.0,795.0
-W2326771686,Prodrugs-Current and Future Drug Development Strategy,10.9734/ijmpcr/2014/13183,2014-01-10,2014,Tfirst,2014,2014.0,2014.0,0.0,795.0,795.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1971982595,"Strategies in the Design of Solution-Stable, Water-Soluble Prodrugs Ill: Influence of the Pro-Moiety on the Bioconversion of 21-Esters of Corticosteroids",10.1002/jps.2600740404,1985-04-01,1985,TOAfirst,1985,2014.0,2014.0,29.0,789.0,789.0,0.9751,0.0249
+W979989813,[25] Prodrug lability prediction through the use of substituent effects,10.1016/s0076-6879(85)12027-6,1985-01-01,1985,TOAfirst,1985,2014.0,2014.0,29.0,789.0,789.0,0.9969,0.0030999999999999
+W2030965798,"Coumarin-based prodrugs 2. Synthesis and bioreversibility studies of an esterase-sensitive cyclic prodrug of dadle, an opioid peptide",10.1016/s0960-894x(96)00526-4,1996-12-01,1996,TOAfirst,1996,2014.0,2014.0,18.0,789.0,789.0,0.9963,0.0037
+W2121474252,Design of Intramolecularly Activated Prodrugs,10.3109/03602539808996330,1998-01-01,1998,TOAfirst,1998,2014.0,2014.0,16.0,789.0,789.0,0.9971,0.0029
+W2007086379,Synthesis and in vitro Modeling and Characterization of Self-AssemblingDrug Conjugates for Targeted Medicinal Application,10.2174/138955706777698679,2006-07-01,2006,TOAfirst,2006,2014.0,2014.0,8.0,789.0,789.0,0.9751,0.0249
+W1970361809,Prodrug Design of Phenolic Drugs,10.2174/138161210791293042,2010-06-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,789.0,789.0,0.979,0.021
+W2053402936,"Design, synthesis and in vitro/in vivo evaluation of orally bioavailable prodrugs of a catechol-O-methyltransferase inhibitor",10.1016/j.bmcl.2010.02.057,2010-04-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,789.0,,0.9922,0.0078
+W2064887467,Codrug: An efficient approach for drug optimization,10.1016/j.ejps.2010.09.014,2010-12-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,789.0,789.0,0.9908,0.0091999999999999
+W2092449327,Development of acetaminophen proline prodrug,10.1016/j.bmcl.2010.05.050,2010-07-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,789.0,1550.0,0.9967,0.0032999999999999
+W2115062514,Prodrug Design to Improve Pharmacokinetic and Drug Delivery Properties: Challenges to the Discovery Scientists,10.2174/092986710793205426,2010-11-01,2010,TOAfirst,2010,2014.0,2014.0,4.0,789.0,789.0,0.9898,0.0101999999999999
+W1979921174,Prodrugs - An Efficient Way to Breach Delivery and Targeting Barriers,10.2174/156802611797183230,2011-09-01,2011,TOAfirst,2011,2014.0,2014.0,3.0,789.0,789.0,0.9991,0.0009
+W2326771686,Prodrugs-Current and Future Drug Development Strategy,10.9734/ijmpcr/2014/13183,2014-01-10,2014,Tfirst,2014,2014.0,2014.0,0.0,789.0,789.0,0.9945,0.0054999999999999

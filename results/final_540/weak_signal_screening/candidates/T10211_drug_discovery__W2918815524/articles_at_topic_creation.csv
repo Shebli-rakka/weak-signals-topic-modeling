@@ -1,12 +1,8 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2014181602,The use of mass spectrometric data to predict biological activity,10.1002/bms.1200080916,1981-09-01,1981,TOAfirst,1981,2002.0,2002.0,21.0,205.0,64.0
-W1982584076,The microcomputer OASIS system for predicting the biological activity of chemical compounds,10.1016/0097-8485(90)80046-5,1990-01-01,1990,TOAfirst,1990,2002.0,2002.0,12.0,205.0,64.0
-W2918815524,Prediction of Biological Activity Spectra for Substances: in House Applications and Internet Feasibility,10.3390/ecsoc-2-01706,1998-11-01,1998,TOAfirst,1998,2002.0,2002.0,4.0,205.0,64.0
-W2039012297,Computer Aided Predicting the Biological Activity Spectra and Experimental Testing of New Thiazole Derivatives,10.1002/(sici)1521-3838(199901)18:13.0.co;2-o,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,205.0,64.0
-W4251782906,Computer Aided Predicting the Biological Activity Spectra and Experimental Testing of New Thiazole Derivatives,10.1002/(sici)1521-3838(199901)18:13.3.co;2-f,1999-01-01,1999,TOAfirst,1999,2002.0,2002.0,3.0,205.0,64.0
-W2039369430,Robustness of Biological Activity Spectra Predicting by Computer Program PASS for Noncongeneric Sets of Chemical Compounds,10.1021/ci000383k,2000-09-30,2000,TOAfirst,2000,2002.0,2002.0,2.0,205.0,64.0
-W2116623522,PASS: prediction of activity spectra for biologically active substances,10.1093/bioinformatics/16.8.747,2000-08-01,2000,TOAfirst,2000,2002.0,2002.0,2.0,205.0,64.0
-W2128672435,Top 200 Medicines: Can New Actions be Discovered Through Computer-aided Prediction?,10.1080/10629360108033242,2001-08-01,2001,TOAfirst,2001,2002.0,2002.0,1.0,205.0,64.0
-W2166465687,Discriminating between Drugs and Nondrugs by Prediction of Activity Spectra for Substances (PASS),10.1021/jm0010670,2001-06-14,2001,TOAfirst,2001,2002.0,2002.0,1.0,205.0,64.0
-W2010729352,PASS Biological Activity Spectrum Predictions in the Enhanced Open NCI Database Browser,10.1021/ci020048r,2002-12-13,2002,Tfirst,2002,2002.0,2002.0,0.0,205.0,64.0
-W2040461853,Computer aided prediction of biological activity spectra: Evaluating versus known and predicting of new activities for thiazole derivatives,10.1080/10629360290014322,2002-01-01,2002,Tfirst,2002,2002.0,2002.0,0.0,205.0,64.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2918815524,Prediction of Biological Activity Spectra for Substances: in House Applications and Internet Feasibility,10.3390/ecsoc-2-01706,1998-11-01,1998,TOAfirst,1998,2003.0,2003.0,5.0,672.0,912.0,0.9872,0.0128
+W2116623522,PASS: prediction of activity spectra for biologically active substances,10.1093/bioinformatics/16.8.747,2000-08-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,672.0,912.0,0.9966,0.0033999999999999
+W2128672435,Top 200 Medicines: Can New Actions be Discovered Through Computer-aided Prediction?,10.1080/10629360108033242,2001-08-01,2001,TOAfirst,2001,2003.0,2003.0,2.0,672.0,912.0,1.0,0.0
+W2952356661,ChemInform Abstract: Robustness of Biological Activity Spectra Predicting by Computer Program PASS for Noncongeneric Sets of Chemical Compounds.,10.1002/chin.200105249,2001-01-30,2001,TOAfirst,2001,2003.0,2003.0,2.0,672.0,912.0,0.999,0.001
+W2010729352,PASS Biological Activity Spectrum Predictions in the Enhanced Open NCI Database Browser,10.1021/ci020048r,2002-12-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,672.0,912.0,0.9998,0.0001999999999999
+W1997999713,Prediction of Biological Activity Spectra via The Internet,10.1080/10629360310001623935,2003-10-01,2003,Tfirst,2003,2003.0,2003.0,0.0,672.0,912.0,0.9991,0.0009
+W2160147788,Prediction of Biological Activity Spectra for Substances: Evaluation on the Diverse Sets of Drug-Like Structures,10.2174/0929867033368510,2003-02-01,2003,Tfirst,2003,2003.0,2003.0,0.0,672.0,912.0,0.9995,0.0004999999999999

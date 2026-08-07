@@ -1,21 +1,19 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W829411798,Particle Swarm Optimisation in Feedforward Neural Network,10.1007/978-1-4471-0513-8_50,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,585.0,
-W1526960713,A Genetic-Designed Beta Basis Function Neural Network for Multi-Variable Functions Approximation,10.1080/716067203,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,784.0
-W1835176610,Tracking and optimizing dynamic systems with particle swarms,10.1109/cec.2001.934376,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,1051.0
-W1840945935,A new evolved artificial neural network and its application,10.1109/wcica.2000.863401,2002-11-07,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,
-W2031866229,Training feedforward neural networks using multi-phase particle swarm optimization,10.1109/iconip.2002.1201969,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,1051.0
-W2109364787,A new optimizer using particle swarm theory,10.1109/mhs.1995.494215,2002-11-19,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,1051.0
-W2116640126,Particle swarm optimisation for evolving artificial neural network,10.1109/icsmc.2000.884366,2002-11-08,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,
-W2152195021,Particle swarm optimization,10.1109/icnn.1995.488968,2002-11-19,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,1051.0
-W2163655817,Using the particle swarm optimization technique to train a recurrent neural model,10.1109/tai.1997.632235,2002-11-23,2002,TOAfirst,2002,2003.0,2003.0,1.0,585.0,
-W1535186296,Two Industrial Problems Solved through a Novel Optimization Algorithm,10.1007/978-3-540-45226-3_86,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,
-W1552866645,Comparison of Genetic Algorithm and Particle Swarm Optimizer When Evolving a Recurrent Neural Network,10.1007/3-540-45105-6_17,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,1051.0
-W1594097892,A multi-agent approach for genetic algorithm implementation,10.1109/icsmc.2002.1175723,2003-08-27,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,784.0
-W1598547911,A comparative study between real and discrete genetic algorithms for the design of beta basis function neural networks,10.1109/icsmc.2002.1176110,2003-08-27,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,784.0
-W2099718215,Design of beta neural systems using differential evolution,10.1109/icsmc.2002.1176111,2003-08-27,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,784.0
-W2106057311,A hierarchical genetic algorithm for the design of beta basis function neural network,10.1109/ijcnn.2002.1007673,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,784.0
-W2108604074,Tuning of the structure and parameters of a neural network using an improved genetic algorithm,10.1109/tnn.2002.804317,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,
-W2110576630,Particle swarms for feedforward neural network training,10.1109/ijcnn.2002.1007808,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,1051.0
-W2157107726,Particle swarm optimiser with neighbourhood operator,10.1109/cec.1999.785514,2003-01-20,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,1051.0
-W2167894932,Adaptive particle swarm optimization: detection and response to dynamic systems,10.1109/cec.2002.1004492,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,1051.0
-W22214460,Population Learning Metaheuristic for Neural Network Training,10.1007/978-3-7908-1902-1_21,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,585.0,
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W829411798,Particle Swarm Optimisation in Feedforward Neural Network,10.1007/978-1-4471-0513-8_50,2000-01-01,2000,TOAfirst,2000,2003.0,2003.0,3.0,557.0,557.0,0.9992,0.0008
+W1526960713,A Genetic-Designed Beta Basis Function Neural Network for Multi-Variable Functions Approximation,10.1080/716067203,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,942.0,1.0,0.0
+W1835176610,Tracking and optimizing dynamic systems with particle swarms,10.1109/cec.2001.934376,2002-11-13,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.947,0.053
+W1840945935,A new evolved artificial neural network and its application,10.1109/wcica.2000.863401,2002-11-07,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.9958,0.0041999999999999
+W2031866229,Training feedforward neural networks using multi-phase particle swarm optimization,10.1109/iconip.2002.1201969,2002-01-01,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.9927,0.0072999999999999
+W2109364787,A new optimizer using particle swarm theory,10.1109/mhs.1995.494215,2002-11-19,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.9937,0.0062999999999999
+W2116640126,Particle swarm optimisation for evolving artificial neural network,10.1109/icsmc.2000.884366,2002-11-08,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.9991,0.0009
+W2152195021,Particle swarm optimization,10.1109/icnn.1995.488968,2002-11-19,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.9968,0.0031999999999999
+W2163655817,Using the particle swarm optimization technique to train a recurrent neural model,10.1109/tai.1997.632235,2002-11-23,2002,TOAfirst,2002,2003.0,2003.0,1.0,557.0,557.0,0.987,0.013
+W1552866645,Comparison of Genetic Algorithm and Particle Swarm Optimizer When Evolving a Recurrent Neural Network,10.1007/3-540-45105-6_17,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,557.0,0.998,0.002
+W1594097892,A multi-agent approach for genetic algorithm implementation,10.1109/icsmc.2002.1175723,2003-08-27,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,942.0,0.9913,0.0087
+W1598547911,A comparative study between real and discrete genetic algorithms for the design of beta basis function neural networks,10.1109/icsmc.2002.1176110,2003-08-27,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,942.0,0.9998,0.0001999999999999
+W2099718215,Design of beta neural systems using differential evolution,10.1109/icsmc.2002.1176111,2003-08-27,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,942.0,0.9979,0.0020999999999999
+W2106057311,A hierarchical genetic algorithm for the design of beta basis function neural network,10.1109/ijcnn.2002.1007673,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,942.0,0.9998,0.0001999999999999
+W2110576630,Particle swarms for feedforward neural network training,10.1109/ijcnn.2002.1007808,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,557.0,0.9993,0.0007
+W2157107726,Particle swarm optimiser with neighbourhood operator,10.1109/cec.1999.785514,2003-01-20,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,557.0,0.9994,0.0006
+W2167894932,Adaptive particle swarm optimization: detection and response to dynamic systems,10.1109/cec.2002.1004492,2003-06-25,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,557.0,0.9847,0.0152999999999999
+W22214460,Population Learning Metaheuristic for Neural Network Training,10.1007/978-3-7908-1902-1_21,2003-01-01,2003,Tfirst,2003,2003.0,2003.0,0.0,557.0,,0.999,0.001

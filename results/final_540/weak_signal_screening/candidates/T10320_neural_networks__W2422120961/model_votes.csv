@@ -1,0 +1,10 @@
+candidate_id,topic_slug,work_id,setting_id,umap_dim,alignment_threshold,hdbscan_min_cluster_size,model_slug,taxonomy_case,is_toa_vote,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,all_mpnet_base_v2,TOAfirst,True,2019.0,2019.0,3.0,3028.0,3028.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,bge_m3,TOAfirst,True,2019.0,2019.0,3.0,2535.0,2535.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,bge_small_en_v1_5,TOAfirst,True,2019.0,2019.0,3.0,2955.0,2955.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,labse,TOAfirst,True,2019.0,2019.0,3.0,1813.0,1813.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,multilingual_e5_large,TOAfirst,True,2019.0,2019.0,3.0,2677.0,2677.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,paraphrase_multilingual_minilm_l12_v2,TOAfirst,True,2019.0,2019.0,3.0,2265.0,2265.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,paraphrase_multilingual_mpnet_base_v2,TOAfirst,True,2019.0,2019.0,3.0,2295.0,2295.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,qwen3_embedding_0_6b,TOAfirst,True,2019.0,2019.0,3.0,2890.0,2890.0
+T10320_neural_networks__W2422120961,T10320_neural_networks,W2422120961,d10_align0p7_mcs5,10,0.7,5,snowflake_arctic_embed_l_v2,TODlate,False,2012.0,2019.0,3.0,2343.0,2343.0

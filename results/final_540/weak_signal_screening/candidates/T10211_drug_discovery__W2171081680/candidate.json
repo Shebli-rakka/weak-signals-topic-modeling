@@ -3,42 +3,42 @@
   "candidate_id": "T10211_drug_discovery__W2171081680",
   "context_counts": {
     "after_creation_taxonomy_counts": {
-      "Tlate": 73
+      "Tlate": 75
     },
-    "articles_at_topic_creation": 7,
-    "articles_in_same_final_topic": 80,
-    "articles_integrated_after_creation": 73,
+    "articles_at_topic_creation": 6,
+    "articles_in_same_final_topic": 81,
+    "articles_integrated_after_creation": 75,
     "creation_taxonomy_counts": {
-      "TOAfirst": 5,
+      "TOAfirst": 4,
       "Tfirst": 2
     }
   },
   "date": "2006-08-09",
   "doi": "10.1101/gr.5235706",
-  "max_agreement_ratio": 0.8888888888888888,
-  "max_toa_votes": 8,
-  "max_toafirst_votes": 6,
-  "max_toalate_votes": 5,
-  "n_supporting_settings": 6,
+  "max_agreement_ratio": 1.0,
+  "max_toa_votes": 9,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 6,
+  "n_supporting_settings": 4,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 528,
+    "config_id": 512,
     "hdbscan_min_cluster_size": 5,
     "hdbscan_min_samples": 5,
-    "model_slug": "all_mpnet_base_v2",
+    "model_slug": "bge_small_en_v1_5",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d10_align0p5_mcs5",
+    "setting_id": "d20_align0p5_mcs5",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs5/document_trajectories.parquet",
-    "umap_dim": 10
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/bge_small_en_v1_5/d20_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 20
   },
   "reference_temporal_information": {
     "TA": 2006,
-    "TI": 2009.0,
-    "TT": 2009.0,
-    "final_global_topic_id": 1117.0,
-    "global_topic_id_at_TI": 1117.0,
-    "integration_delay_years": 3.0,
+    "TI": 2008.0,
+    "TT": 2008.0,
+    "final_global_topic_id": 931.0,
+    "global_topic_id_at_TI": 931.0,
+    "integration_delay_years": 2.0,
     "taxonomy_case": "TOAfirst"
   },
   "title": "Græmlin: General and robust alignment of multiple large interaction networks",

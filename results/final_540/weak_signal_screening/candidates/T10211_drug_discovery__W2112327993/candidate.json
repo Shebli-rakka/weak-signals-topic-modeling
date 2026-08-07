@@ -4,42 +4,43 @@
   "context_counts": {
     "after_creation_taxonomy_counts": {
       "TOAlate": 1,
-      "TODlate": 7,
-      "Tlate": 177
+      "TODlate": 12,
+      "Tfirst": 8,
+      "Tlate": 163
     },
-    "articles_at_topic_creation": 11,
-    "articles_in_same_final_topic": 192,
-    "articles_integrated_after_creation": 185,
+    "articles_at_topic_creation": 13,
+    "articles_in_same_final_topic": 191,
+    "articles_integrated_after_creation": 184,
     "creation_taxonomy_counts": {
-      "TOAfirst": 7,
-      "Tfirst": 4
+      "TOAfirst": 8,
+      "Tfirst": 5
     }
   },
   "date": "2001-01-01",
   "doi": "10.1351/pac200173030555",
   "max_agreement_ratio": 0.8888888888888888,
   "max_toa_votes": 8,
-  "max_toafirst_votes": 5,
-  "max_toalate_votes": 4,
-  "n_supporting_settings": 4,
+  "max_toafirst_votes": 8,
+  "max_toalate_votes": 0,
+  "n_supporting_settings": 2,
   "reference_configuration": {
     "alignment_threshold": 0.5,
-    "config_id": 533,
+    "config_id": 529,
     "hdbscan_min_cluster_size": 10,
     "hdbscan_min_samples": 10,
     "model_slug": "all_mpnet_base_v2",
     "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
-    "setting_id": "d20_align0p5_mcs10",
+    "setting_id": "d10_align0p5_mcs10",
     "taxonomy_case": "TOAfirst",
-    "trajectory_path": "outputs/verified_recompute/runs/T10211_drug_discovery/all_mpnet_base_v2/d20_align0p5_mcs10/document_trajectories.parquet",
-    "umap_dim": 20
+    "trajectory_path": "outputs/runs/T10211_drug_discovery/all_mpnet_base_v2/d10_align0p5_mcs10/document_trajectories.parquet",
+    "umap_dim": 10
   },
   "reference_temporal_information": {
     "TA": 2001,
     "TI": 2002.0,
     "TT": 2002.0,
-    "final_global_topic_id": 229.0,
-    "global_topic_id_at_TI": 283.0,
+    "final_global_topic_id": 899.0,
+    "global_topic_id_at_TI": 284.0,
     "integration_delay_years": 1.0,
     "taxonomy_case": "TOAfirst"
   },

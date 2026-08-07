@@ -1,79 +1,86 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W141197097,On link-based similarity join,10.14778/3402707.3402712,2011-08-01,2011,Tlate,2011,2010.0,2011.0,0.0,26.0,26.0
-W2048326416,Finding information nebula over large networks,10.1145/2063576.2063787,2011-10-24,2011,Tlate,2011,2010.0,2011.0,0.0,26.0,26.0
-W52088004,Pairwise Similarity Calculation of Information Networks,10.1007/978-3-642-23544-3_24,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,26.0,26.0
-W78474372,"ASAP : Towards Accurate, Stable and Accelerative Penetrating-Rank Estimation on Large Graphs",10.1007/978-3-642-23535-1_36,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,26.0,26.0
-W125066718,On the Efficiency of Estimating Penetrating Rank on Large Graphs,10.1007/978-3-642-31235-9_15,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W2021845442,Similarity search in real world networks,10.1145/2339530.2339749,2012-08-12,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W2068240514,E-rank: A Structural-Based Similarity Measure in Social Networks,10.5555/2457524.2457623,2012-12-04,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W2095121807,Delta-SimRank computing on MapReduce,10.1145/2351316.2351321,2012-08-12,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W2118476398,Finding representative objects using link analysis ranking,10.1145/2413097.2413105,2012-06-06,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W2136286873,SimFusion+,10.1145/2348283.2348334,2012-08-12,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W4248198101,E-rank: A Structural-Based Similarity Measure in Social Networks,10.1109/wi-iat.2012.111,2012-12-01,2012,Tlate,2012,2010.0,2012.0,0.0,26.0,26.0
-W109011201,Fast SimRank Computation over Disk-Resident Graphs,10.1007/978-3-642-37450-0_2,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W1545879303,More is simpler,10.14778/2732219.2732221,2013-09-01,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W2023210016,Towards efficient SimRank computation on large networks,10.1109/icde.2013.6544859,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W2057169561,Efficient simrank-based similarity join over large graphs,10.14778/2536349.2536350,2013-05-01,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W2063131624,Efficient search algorithm for SimRank,10.1109/icde.2013.6544858,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W2081659778,MapReduce-Based SimRank Computation and Its Application in Social Recommender System,10.1109/bigdata.congress.2013.26,2013-06-01,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W2095377587,ASCOS,10.1145/2492517.2492539,2013-08-25,2013,Tlate,2013,2010.0,2013.0,0.0,26.0,26.0
-W129927440,Accuracy Estimation of Link-Based Similarity Measures and Its Application,10.1007/978-3-319-08010-9_13,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W1852012889,Efficient top-k simrank-based similarity join,10.14778/2735508.2735520,2014-11-01,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W1985921582,Efficient top-K SimRank-based similarity join,10.1145/2588555.2612662,2014-06-18,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W1989492890,Assessing single-pair similarity over graphs by aggregating first-meeting probabilities,10.1016/j.is.2013.12.008,2014-06-01,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W2000893191,Fast incremental SimRank on link-evolving graphs,10.1109/icde.2014.6816660,2014-03-01,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W2005604861,Sig-SR,10.1145/2600428.2609459,2014-07-03,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W2097921823,CoSimRank: A Flexible and Efficient Graph-Theoretic Similarity Measure,10.3115/v1/p14-1131,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W2136202256,S2R&amp;R2S: A framework for ranking vertex and computing vertex-pair similarity simultaneously,10.1177/0165551514542902,2014-08-14,2014,Tlate,2014,2010.0,2014.0,0.0,26.0,26.0
-W1007208754,Efficient partial-pairs simrank search on large networks,10.14778/2735479.2735489,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W1892424763,Efficient link-based similarity search in web networks,10.1016/j.eswa.2015.07.042,2015-12-01,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W1968388437,High Quality Graph-Based Similarity Search,10.1145/2766462.2767720,2015-08-09,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W1980158057,Gauging Correct Relative Rankings For Similarity Search,10.1145/2806416.2806610,2015-10-17,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W2087869819,Fast All-Pairs SimRank Assessment on Large Graphs and Bipartite Domains,10.1109/tkde.2014.2339828,2015-07-01,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W2394662438,SimRank Based Top-k Query Aggregation for Multi-Relational Networks,10.1007/978-3-319-21042-1_59,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W262620370,A comprehensive structural-based similarity measure in directed graphs,10.1016/j.neucom.2015.04.084,2015-11-01,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W613247237,Integrating Entity and Attribute for Object Similarity,10.2174/1874444301507010398,2015-05-29,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W842283414,An efficient similarity search framework for SimRank over large dynamic graphs,10.14778/2757807.2757809,2015-04-01,2015,Tlate,2015,2010.0,2015.0,0.0,26.0,26.0
-W2341808083,SLING,10.1145/2882903.2915243,2016-06-26,2016,Tlate,2016,2010.0,2016.0,0.0,26.0,26.0
-W2504191828,An efficient and effective link-based similarity measure in social and information networks,10.1145/2851613.2852022,2016-04-04,2016,Tlate,2016,2010.0,2016.0,0.0,26.0,26.0
-W2576782617,Scalable Single-Source SimRank Computation for Large Graphs,10.1109/icpads.2016.0143,2016-12-01,2016,Tlate,2016,2010.0,2016.0,0.0,26.0,26.0
-W2524555617,Dynamic Weight-Based Individual Similarity Calculation for Information Searching in Social Computing,10.1109/jsyst.2015.2443806,2017-03-01,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2551190520,A Novel and Fast SimRank Algorithm,10.1109/tkde.2016.2626282,2017-03-01,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2556944587,Fast top- k similarity join for SimRank,10.1016/j.ins.2016.10.042,2017-03-01,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2616611960,UniWalk: Unidirectional Random Walk Based Scalable SimRank Computation over Large Graph,10.1109/icde.2017.92,2017-04-01,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2624657645,JacSim: An accurate and efficient link-based similarity measure in graphs,10.1016/j.ins.2017.06.005,2017-11-01,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2740100068,Efficient SimRank-Based Similarity Join,10.1145/3083899,2017-07-31,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2743450798,Partial sums-based P-Rank computation in information networks,10.1145/3106426.3109447,2017-08-23,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W3105426077,Probesim,10.14778/3151113.3151115,2017-09-01,2017,Tlate,2017,2010.0,2017.0,0.0,26.0,26.0
-W2773234418,UniWalk: Unidirectional Random Walk Based Scalable SimRank Computation over Large Graph,10.1109/tkde.2017.2779126,2018-05-01,2018,Tlate,2018,2010.0,2018.0,0.0,26.0,26.0
-W2788272501,Fast Exact CoSimRank Search on Evolving and Static Graphs,10.1145/3178876.3186126,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,26.0,26.0
-W2794598252,Efficient SimRank Tracking in Dynamic Graphs,10.1109/icde.2018.00056,2018-04-01,2018,Tlate,2018,2010.0,2018.0,0.0,26.0,26.0
-W2905053365,A Parallel Method for All-Pair SimRank Similarity Computation,10.1007/978-3-030-05051-1_41,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,26.0,26.0
-W2945440021,Node Similarity Top-k Query of the Large-Scale Dynamic Graph With Weak Repeated Path Constraint,10.1109/access.2019.2917325,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,26.0,26.0
-W2960185556,Second-Order CoSimRank for Similarity Measures in Social Networks,10.1109/icc.2019.8761899,2019-05-01,2019,Tlate,2019,2010.0,2019.0,0.0,26.0,26.0
-W2964499580,Efficient Similarity Search for Sets over Graphs,10.1109/tkde.2019.2931901,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,26.0,26.0
-W2995959085,Efficient Pairwise Penetrating-rank Similarity Retrieval,10.1145/3368616,2019-11-30,2019,Tlate,2019,2010.0,2019.0,0.0,26.0,26.0
-W2999057568,Generalized random Surfer-Pair models,10.1145/3341161.3342914,2019-08-27,2019,Tlate,2019,2010.0,2019.0,0.0,26.0,26.0
-W3005858266,Speeding up SimRank computations by polynomial preconditioners,10.1016/j.apnum.2020.02.009,2020-07-01,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W3012863601,P-Simrank: Extending Simrank to Scale-Free Bipartite Networks,10.1145/3366423.3380081,2020-04-20,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W3013763460,Realtime index-free single source SimRank processing on web-scale graphs,10.14778/3384345.3384347,2020-03-01,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W3036823210,Towards distributed node similarity search on graphs,10.1007/s11280-020-00819-6,2020-06-18,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W3082897232,SimTab,10.14778/3407790.3407819,2020-08-01,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W3096536740,LSimRank: Node Similarity in a Labeled Graph,10.1007/978-3-030-60259-8_10,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W4205268971,Disk,10.14778/3430915.3430925,2020-11-01,2020,Tlate,2020,2010.0,2020.0,0.0,26.0,26.0
-W3009008719,Fast and Accurate SimRank Computation via Forward Local Push and its Parallelization,10.1109/tkde.2020.2976988,2021-12-01,2021,Tlate,2021,2010.0,2021.0,0.0,26.0,26.0
-W3113599675,A matrix sampling approach for efficient SimRank computation,10.1016/j.ins.2020.12.046,2021-05-01,2021,Tlate,2021,2010.0,2021.0,0.0,26.0,26.0
-W3184982642,VSIM: Distributed local structural vertex similarity calculation on big graphs,10.1016/j.jpdc.2021.07.009,2021-12-01,2021,Tlate,2021,2010.0,2021.0,0.0,26.0,26.0
-W3208081273,AdaSim,10.1145/3459637.3482316,2021-10-26,2021,Tlate,2021,2010.0,2021.0,0.0,26.0,26.0
-W3208408920,Comprehensively Computing Link-based Similarities by Building A Random Surfer Graph,10.1145/3459637.3482329,2021-10-26,2021,Tlate,2021,2010.0,2021.0,0.0,26.0,26.0
-W3210139475,JacSim*: An Effective and Efficient Solution to the Pairwise Normalization Problem in SimRank,10.1109/access.2021.3123114,2021-01-01,2021,Tlate,2021,2010.0,2021.0,0.0,26.0,26.0
-W4205911334,Scaling High-Quality Pairwise Link-Based Similarity Retrieval on Billion-Edge Graphs,10.1145/3495209,2022-01-11,2022,Tlate,2022,2010.0,2022.0,0.0,26.0,26.0
-W4224308422,CoSimHeat: An Effective Heat Kernel Similarity Measure Based on Billion-Scale Network Topology✱,10.1145/3485447.3511952,2022-04-25,2022,Tlate,2022,2010.0,2022.0,0.0,26.0,26.0
-W4282975968,Efficient index-free SimRank similarity search in large graphs by discounting path lengths,10.1016/j.eswa.2022.117746,2022-11-01,2022,Tlate,2022,2010.0,2022.0,0.0,26.0,26.0
-W4289533872,Unified and Incremental SimRank: Index-free Approximation with Scheduled Principle (Extended Abstract),10.1109/icde53745.2022.00161,2022-05-01,2022,Tlate,2022,2010.0,2022.0,0.0,26.0,26.0
-W4365802899,Hierarchical All-Pairs SimRank Calculation,10.1007/978-3-031-30675-4_17,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,26.0,26.0
-W4378770496,DotHash: Estimating Set Similarity Metrics for Link Prediction and Document Deduplication,10.1145/3580305.3599314,2023-08-04,2023,Tlate,2023,2010.0,2023.0,0.0,26.0,26.0
-W4380433108,ClipSim: A GPU-friendly Parallel Framework for Single-Source SimRank with Accuracy Guarantee,10.1145/3588707,2023-05-26,2023,Tlate,2023,2010.0,2023.0,0.0,26.0,26.0
-W4385562513,Efficient Single-Source SimRank Query by Path Aggregation,10.1145/3580305.3599328,2023-08-04,2023,Tlate,2023,2010.0,2023.0,0.0,26.0,26.0
-W4386804255,SimSky: An Accuracy-Aware Algorithm for Single-Source SimRank Search,10.1007/978-3-031-43418-1_14,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,26.0,26.0
-W4399606891,HitSim: An Efficient Algorithm for Single-Source and Top-k SimRank Computation,10.3390/info15060348,2024-06-12,2024,Tlate,2024,2010.0,2024.0,0.0,26.0,26.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W141197097,On link-based similarity join,10.14778/3402707.3402712,2011-08-01,2011,Tlate,2011,2010.0,2011.0,0.0,17.0,17.0,0.9993,0.0007
+W52088004,Pairwise Similarity Calculation of Information Networks,10.1007/978-3-642-23544-3_24,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,17.0,17.0,0.9972,0.0028
+W78474372,"ASAP : Towards Accurate, Stable and Accelerative Penetrating-Rank Estimation on Large Graphs",10.1007/978-3-642-23535-1_36,2011-01-01,2011,Tlate,2011,2010.0,2011.0,0.0,17.0,17.0,0.9994,0.0006
+W125066718,On the Efficiency of Estimating Penetrating Rank on Large Graphs,10.1007/978-3-642-31235-9_15,2012-01-01,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.9999,9.9999999999989e-05
+W2029168769,Privacy-Preserving SimRank over Distributed Information Network,10.1109/icdm.2012.17,2012-12-01,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.9973,0.0027
+W2068240514,E-rank: A Structural-Based Similarity Measure in Social Networks,10.5555/2457524.2457623,2012-12-04,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.9995,0.0004999999999999
+W2095121807,Delta-SimRank computing on MapReduce,10.1145/2351316.2351321,2012-08-12,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.997,0.003
+W2136286873,SimFusion+,10.1145/2348283.2348334,2012-08-12,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.9996,0.0003999999999999
+W2166851828,SRank: Shortest paths as distance between nodes of a graph with application to RDF clustering,10.1177/0165551512463994,2012-11-08,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.9987,0.0012999999999999
+W4248198101,E-rank: A Structural-Based Similarity Measure in Social Networks,10.1109/wi-iat.2012.111,2012-12-01,2012,Tlate,2012,2010.0,2012.0,0.0,17.0,17.0,0.9995,0.0004999999999999
+W109011201,Fast SimRank Computation over Disk-Resident Graphs,10.1007/978-3-642-37450-0_2,2013-01-01,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.9987,0.0012999999999999
+W1545879303,More is simpler,10.14778/2732219.2732221,2013-09-01,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.9946,0.0053999999999999
+W2023210016,Towards efficient SimRank computation on large networks,10.1109/icde.2013.6544859,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.999,0.001
+W2057169561,Efficient simrank-based similarity join over large graphs,10.14778/2536349.2536350,2013-05-01,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.9991,0.0009
+W2063131624,Efficient search algorithm for SimRank,10.1109/icde.2013.6544858,2013-04-01,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.9974,0.0026
+W2081659778,MapReduce-Based SimRank Computation and Its Application in Social Recommender System,10.1109/bigdata.congress.2013.26,2013-06-01,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.9962,0.0038
+W2095377587,ASCOS,10.1145/2492517.2492539,2013-08-25,2013,Tlate,2013,2010.0,2013.0,0.0,17.0,17.0,0.9993,0.0007
+W1852012889,Efficient top-k simrank-based similarity join,10.14778/2735508.2735520,2014-11-01,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9995,0.0004999999999999
+W1985921582,Efficient top-K SimRank-based similarity join,10.1145/2588555.2612662,2014-06-18,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9995,0.0004999999999999
+W1989492890,Assessing single-pair similarity over graphs by aggregating first-meeting probabilities,10.1016/j.is.2013.12.008,2014-06-01,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9995,0.0004999999999999
+W2000893191,Fast incremental SimRank on link-evolving graphs,10.1109/icde.2014.6816660,2014-03-01,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9981,0.0019
+W2005604861,Sig-SR,10.1145/2600428.2609459,2014-07-03,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9991,0.0009
+W2064127653,Scalable and axiomatic ranking of network role similarity,10.1145/2518176,2014-02-01,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9989,0.0010999999999999
+W2097921823,CoSimRank: A Flexible and Efficient Graph-Theoretic Similarity Measure,10.3115/v1/p14-1131,2014-01-01,2014,Tlate,2014,2010.0,2014.0,0.0,17.0,17.0,0.9998,0.0001999999999999
+W1007208754,Efficient partial-pairs simrank search on large networks,10.14778/2735479.2735489,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9983,0.0017
+W1030133576,An evaluation of SimRank and Personalized PageRank to build a recommender system for the Web of Data,10.1145/2740908.2742141,2015-05-18,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9938,0.0061999999999999
+W1193719148,Fast and Accurate Computation of Role Similarity via Vertex Centrality,10.1007/978-3-319-21042-1_10,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9935,0.0064999999999999
+W1892424763,Efficient link-based similarity search in web networks,10.1016/j.eswa.2015.07.042,2015-12-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9981,0.0019
+W1968388437,High Quality Graph-Based Similarity Search,10.1145/2766462.2767720,2015-08-09,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9986,0.0013999999999999
+W1980158057,Gauging Correct Relative Rankings For Similarity Search,10.1145/2806416.2806610,2015-10-17,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9926,0.0073999999999999
+W1991711391,Probabilistic SimRank computation over uncertain graphs,10.1016/j.ins.2014.10.030,2015-02-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9981,0.0019
+W2055378546,Top-k similarity search in heterogeneous information networks with x-star network schema,10.1016/j.eswa.2014.08.039,2015-02-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9989,0.0010999999999999
+W2087869819,Fast All-Pairs SimRank Assessment on Large Graphs and Bipartite Domains,10.1109/tkde.2014.2339828,2015-07-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9997,0.0002999999999999
+W2136802457,Scalable SimRank join algorithm,10.1109/icde.2015.7113318,2015-04-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9894,0.0106
+W2394662438,SimRank Based Top-k Query Aggregation for Multi-Relational Networks,10.1007/978-3-319-21042-1_59,2015-01-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9965,0.0034999999999999
+W262620370,A comprehensive structural-based similarity measure in directed graphs,10.1016/j.neucom.2015.04.084,2015-11-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9935,0.0064999999999999
+W842283414,An efficient similarity search framework for SimRank over large dynamic graphs,10.14778/2757807.2757809,2015-04-01,2015,Tlate,2015,2010.0,2015.0,0.0,17.0,17.0,0.9924,0.0076
+W2291120494,SimRank computation on uncertain graphs,10.1109/icde.2016.7498271,2016-05-01,2016,Tlate,2016,2010.0,2016.0,0.0,17.0,17.0,0.9992,0.0008
+W2341808083,SLING,10.1145/2882903.2915243,2016-06-26,2016,Tlate,2016,2010.0,2016.0,0.0,17.0,17.0,0.9991,0.0009
+W2504191828,An efficient and effective link-based similarity measure in social and information networks,10.1145/2851613.2852022,2016-04-04,2016,Tlate,2016,2010.0,2016.0,0.0,17.0,17.0,0.9991,0.0009
+W2576782617,Scalable Single-Source SimRank Computation for Large Graphs,10.1109/icpads.2016.0143,2016-12-01,2016,Tlate,2016,2010.0,2016.0,0.0,17.0,17.0,0.9984,0.0016
+W2551190520,A Novel and Fast SimRank Algorithm,10.1109/tkde.2016.2626282,2017-03-01,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9993,0.0007
+W2556944587,Fast top- k similarity join for SimRank,10.1016/j.ins.2016.10.042,2017-03-01,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9941,0.0059
+W2616611960,UniWalk: Unidirectional Random Walk Based Scalable SimRank Computation over Large Graph,10.1109/icde.2017.92,2017-04-01,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9989,0.0010999999999999
+W2624657645,JacSim: An accurate and efficient link-based similarity measure in graphs,10.1016/j.ins.2017.06.005,2017-11-01,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9996,0.0003999999999999
+W2734374478,SimRank on Uncertain Graphs,10.1109/tkde.2017.2725275,2017-11-01,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9825,0.0174999999999999
+W2740100068,Efficient SimRank-Based Similarity Join,10.1145/3083899,2017-07-31,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9991,0.0009
+W2743450798,Partial sums-based P-Rank computation in information networks,10.1145/3106426.3109447,2017-08-23,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9991,0.0009
+W3105426077,Probesim,10.14778/3151113.3151115,2017-09-01,2017,Tlate,2017,2010.0,2017.0,0.0,17.0,17.0,0.9988,0.0011999999999999
+W2773234418,UniWalk: Unidirectional Random Walk Based Scalable SimRank Computation over Large Graph,10.1109/tkde.2017.2779126,2018-05-01,2018,Tlate,2018,2010.0,2018.0,0.0,17.0,17.0,0.9968,0.0031999999999999
+W2788272501,Fast Exact CoSimRank Search on Evolving and Static Graphs,10.1145/3178876.3186126,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,17.0,17.0,0.9918,0.0081999999999999
+W2794598252,Efficient SimRank Tracking in Dynamic Graphs,10.1109/icde.2018.00056,2018-04-01,2018,Tlate,2018,2010.0,2018.0,0.0,17.0,17.0,0.9978,0.0021999999999999
+W2897798273,Multiperspective Graph-Theoretic Similarity Measure,10.1145/3269206.3271758,2018-10-17,2018,Tlate,2018,2010.0,2018.0,0.0,17.0,17.0,0.9959,0.0040999999999999
+W2905053365,A Parallel Method for All-Pair SimRank Similarity Computation,10.1007/978-3-030-05051-1_41,2018-01-01,2018,Tlate,2018,2010.0,2018.0,0.0,17.0,17.0,0.9871,0.0129
+W2960185556,Second-Order CoSimRank for Similarity Measures in Social Networks,10.1109/icc.2019.8761899,2019-05-01,2019,Tlate,2019,2010.0,2019.0,0.0,17.0,17.0,0.9992,0.0008
+W2964499580,Efficient Similarity Search for Sets over Graphs,10.1109/tkde.2019.2931901,2019-01-01,2019,Tlate,2019,2010.0,2019.0,0.0,17.0,17.0,0.9996,0.0003999999999999
+W2995959085,Efficient Pairwise Penetrating-rank Similarity Retrieval,10.1145/3368616,2019-11-30,2019,Tlate,2019,2010.0,2019.0,0.0,17.0,17.0,0.9996,0.0003999999999999
+W2999057568,Generalized random Surfer-Pair models,10.1145/3341161.3342914,2019-08-27,2019,Tlate,2019,2010.0,2019.0,0.0,17.0,17.0,0.9928,0.0071999999999999
+W3005858266,Speeding up SimRank computations by polynomial preconditioners,10.1016/j.apnum.2020.02.009,2020-07-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9982,0.0018
+W3012863601,P-Simrank: Extending Simrank to Scale-Free Bipartite Networks,10.1145/3366423.3380081,2020-04-20,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9975,0.0024999999999999
+W3013763460,Realtime index-free single source SimRank processing on web-scale graphs,10.14778/3384345.3384347,2020-03-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9978,0.0021999999999999
+W3029598832,StructSim: Querying Structural Node Similarity at Billion Scale,10.1109/icde48307.2020.00211,2020-04-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9996,0.0003999999999999
+W3082897232,SimTab,10.14778/3407790.3407819,2020-08-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9981,0.0019
+W3096237635,An Axiomatic Role Similarity Measure Based on Graph Topology,10.1007/978-3-030-61133-0_3,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9994,0.0006
+W3096536740,LSimRank: Node Similarity in a Labeled Graph,10.1007/978-3-030-60259-8_10,2020-01-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9998,0.0001999999999999
+W4205268971,Disk,10.14778/3430915.3430925,2020-11-01,2020,Tlate,2020,2010.0,2020.0,0.0,17.0,17.0,0.9994,0.0006
+W3009008719,Fast and Accurate SimRank Computation via Forward Local Push and its Parallelization,10.1109/tkde.2020.2976988,2021-12-01,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9994,0.0006
+W3113599675,A matrix sampling approach for efficient SimRank computation,10.1016/j.ins.2020.12.046,2021-05-01,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9994,0.0006
+W3173174187,Fast Similarity Computation for t-SNE,10.1109/icde51399.2021.00149,2021-04-01,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9985,0.0014999999999999
+W3184982642,VSIM: Distributed local structural vertex similarity calculation on big graphs,10.1016/j.jpdc.2021.07.009,2021-12-01,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9994,0.0006
+W3197722468,RoleSim*: Scaling axiomatic role-based similarity ranking on large graphs,10.1007/s11280-021-00925-z,2021-08-11,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9999,9.9999999999989e-05
+W3208408920,Comprehensively Computing Link-based Similarities by Building A Random Surfer Graph,10.1145/3459637.3482329,2021-10-26,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9985,0.0014999999999999
+W3210139475,JacSim*: An Effective and Efficient Solution to the Pairwise Normalization Problem in SimRank,10.1109/access.2021.3123114,2021-01-01,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9998,0.0001999999999999
+W4212915184,No More Leaky PageRank,10.1109/ia354616.2021.00011,2021-11-01,2021,Tlate,2021,2010.0,2021.0,0.0,17.0,17.0,0.9958,0.0041999999999999
+W4205911334,Scaling High-Quality Pairwise Link-Based Similarity Retrieval on Billion-Edge Graphs,10.1145/3495209,2022-01-11,2022,Tlate,2022,2010.0,2022.0,0.0,17.0,17.0,0.9978,0.0021999999999999
+W4224308422,CoSimHeat: An Effective Heat Kernel Similarity Measure Based on Billion-Scale Network Topology✱,10.1145/3485447.3511952,2022-04-25,2022,Tlate,2022,2010.0,2022.0,0.0,17.0,17.0,0.9995,0.0004999999999999
+W4282975968,Efficient index-free SimRank similarity search in large graphs by discounting path lengths,10.1016/j.eswa.2022.117746,2022-11-01,2022,Tlate,2022,2010.0,2022.0,0.0,17.0,17.0,0.9987,0.0012999999999999
+W4285606315,Online Matching with Controllable Rewards and Arrival Probabilities,10.24963/ijcai.2022/254,2022-07-01,2022,Tlate,2022,2010.0,2022.0,0.0,17.0,17.0,0.9851,0.0149
+W4289533872,Unified and Incremental SimRank: Index-free Approximation with Scheduled Principle (Extended Abstract),10.1109/icde53745.2022.00161,2022-05-01,2022,Tlate,2022,2010.0,2022.0,0.0,17.0,17.0,0.9989,0.0010999999999999
+W4365802899,Hierarchical All-Pairs SimRank Calculation,10.1007/978-3-031-30675-4_17,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,17.0,17.0,0.9817,0.0182999999999999
+W4380433108,ClipSim: A GPU-friendly Parallel Framework for Single-Source SimRank with Accuracy Guarantee,10.1145/3588707,2023-05-26,2023,Tlate,2023,2010.0,2023.0,0.0,17.0,17.0,0.9991,0.0009
+W4385562513,Efficient Single-Source SimRank Query by Path Aggregation,10.1145/3580305.3599328,2023-08-04,2023,Tlate,2023,2010.0,2023.0,0.0,17.0,17.0,0.9951,0.0049
+W4386804255,SimSky: An Accuracy-Aware Algorithm for Single-Source SimRank Search,10.1007/978-3-031-43418-1_14,2023-01-01,2023,Tlate,2023,2010.0,2023.0,0.0,17.0,17.0,0.996,0.004
+W4387363019,Approximate Similarity Joins over Dense Vector Embeddings,10.5753/sbbd.2023.232512,2023-09-25,2023,Tlate,2023,2010.0,2023.0,0.0,17.0,17.0,0.9972,0.0028
+W4399606891,HitSim: An Efficient Algorithm for Single-Source and Top-k SimRank Computation,10.3390/info15060348,2024-06-12,2024,Tlate,2024,2010.0,2024.0,0.0,17.0,17.0,0.9991,0.0009

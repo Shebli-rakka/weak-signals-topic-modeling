@@ -1,1 +1,17 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2006836707,A Lagrangian relaxation network for graph matching,10.1109/72.548165,1996-11-01,1996,Tlate,1996,1993.0,1996.0,0.0,2.0,745.0,0.9971,0.0029
+W1495953172,Evaluation of Convex Optimization Techniques for the Weighted Graph-Matching Problem in Computer Vision,10.1007/3-540-45404-7_48,2001-01-01,2001,Tlate,2001,1993.0,2001.0,0.0,2.0,745.0,0.9717,0.0282999999999999
+W2144404137,Successive Projection Graph Matching,10.1007/3-540-70659-3_27,2002-01-01,2002,Tlate,2002,1993.0,2002.0,0.0,2.0,745.0,0.9899,0.0100999999999999
+W2980051877,A Lagrangian relaxation network for graph matching,10.1109/icnn.1994.375022,2002-12-17,2002,Tlate,2002,1993.0,2002.0,0.0,2.0,745.0,0.9975,0.0024999999999999
+W1997356360,A POCS-based graph matching algorithm,10.1109/tpami.2004.95,2004-11-01,2004,Tlate,2004,2003.0,2004.0,0.0,11.0,745.0,0.9932,0.0068
+W1480864994,A Path Following Algorithm for Graph Matching,10.1007/978-3-540-69905-7_38,2008-01-01,2008,Tlate,2008,2006.0,2008.0,0.0,24.0,745.0,0.9955,0.0044999999999999
+W1967198948,A gradient-type algorithm optimizing the coupling between matrices,10.1016/j.laa.2007.10.015,2008-09-01,2008,Tlate,2008,2006.0,2008.0,0.0,24.0,745.0,0.9922,0.0078
+W2166524953,A Path Following Algorithm for the Graph Matching Problem,10.1109/tpami.2008.245,2009-12-01,2009,Tlate,2009,2006.0,2009.0,0.0,24.0,745.0,0.993,0.007
+W1972596510,A New Model for Graph Matching and Its Algorithm,10.1587/transinf.e93.d.1294,2010-01-01,2010,Tlate,2010,2006.0,2010.0,0.0,24.0,745.0,0.986,0.014
+W1986451263,A sparse nonnegative matrix factorization technique for graph matching problems,10.1016/j.patcog.2013.08.024,2014-02-01,2014,Tlate,2014,2006.0,2014.0,0.0,24.0,745.0,0.996,0.004
+W2165107571,Graph Matching by Simplified Convex-Concave Relaxation Procedure,10.1007/s11263-014-0707-7,2014-03-22,2014,Tlate,2014,2006.0,2014.0,0.0,24.0,745.0,0.9947,0.0052999999999999
+W2400692880,Attributed Relational Graph Matching with Sparse Relaxation and Bistochastic Normalization,10.1007/978-3-319-18224-7_22,2015-01-01,2015,Tlate,2015,2014.0,2015.0,0.0,103.0,745.0,0.9947,0.0052999999999999
+W1976430844,Graph Matching: Relax at Your Own Risk,10.1109/tpami.2015.2424894,2016-01-01,2016,Tlate,2016,2014.0,2016.0,0.0,103.0,745.0,0.9984,0.0016
+W2737230187,Binary Constraint Preserving Graph Matching,10.1109/cvpr.2017.66,2017-07-01,2017,Tlate,2017,2014.0,2017.0,0.0,103.0,745.0,0.9888,0.0111999999999999
+W3118764704,Distributed Computation of Graph Matching in Multi-Agent Networks,10.1109/cdc42340.2020.9304187,2020-12-14,2020,Tlate,2020,2014.0,2020.0,0.0,103.0,745.0,0.9894,0.0106
+W4210360684,Distributed Optimization for Graph Matching,10.1109/tcyb.2022.3140338,2023-08-01,2023,Tlate,2023,2021.0,2023.0,0.0,493.0,745.0,0.9944,0.0056

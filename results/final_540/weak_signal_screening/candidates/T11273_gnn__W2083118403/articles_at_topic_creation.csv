@@ -1,11 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2083118403,"G.W. Barlow and J. Silverberg, Editors, Sociobiology: Beyond Nature/Nurture?, Westview Press, New Brunswick (1980).",10.1016/0140-1750(81)80033-4,1981-04-01,1981,TOAfirst,1981,1991.0,1991.0,10.0,0.0,
-W2087284486,Distributed revision of composite beliefs,10.1016/0004-3702(87)90034-8,1987-10-01,1987,TOAfirst,1987,1991.0,1991.0,4.0,0.0,
-W1992552645,Computations in massively parallel networks based on the Boltzmann machine: A review,10.1016/0167-8191(89)90124-5,1989-01-01,1989,TOAfirst,1989,1991.0,1991.0,2.0,0.0,521.0
-W1964626535,How connectionist models learn: The course of learning in connectionist networks,10.1017/s0140525x00079851,1990-09-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,0.0,
-W2029053187,Algebraic transformations of objective functions,10.1016/0893-6080(90)90055-p,1990-01-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,0.0,
-W2032945331,Adapting connectionist learning to Bayes networks,10.1016/0888-613x(90)90002-j,1990-07-01,1990,TOAfirst,1990,1991.0,1991.0,1.0,0.0,792.0
-W1975062332,An Algorithm for Fast Recovery of Sparse Causal Graphs,10.1177/089443939100900106,1991-04-01,1991,Tfirst,1991,1991.0,1991.0,0.0,0.0,238.0
-W1983572867,Symmetric Neural Networks and Propositional Logic Satisfiability,10.1162/neco.1991.3.2.282,1991-06-01,1991,Tfirst,1991,1991.0,1991.0,0.0,0.0,792.0
-W2078875869,Evaluation of an inference network-based retrieval model,10.1145/125187.125188,1991-07-01,1991,Tfirst,1991,1991.0,1991.0,0.0,0.0,
-W2138684507,Exploiting locality in maintaining potential causality,10.1145/112600.112620,1991-01-01,1991,Tfirst,1991,1991.0,1991.0,0.0,0.0,238.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2083118403,"G.W. Barlow and J. Silverberg, Editors, Sociobiology: Beyond Nature/Nurture?, Westview Press, New Brunswick (1980).",10.1016/0140-1750(81)80033-4,1981-04-01,1981,TOAfirst,1981,1995.0,1995.0,14.0,3.0,,0.9252,0.0747999999999999
+W1992552645,Computations in massively parallel networks based on the Boltzmann machine: A review,10.1016/0167-8191(89)90124-5,1989-01-01,1989,TOAfirst,1989,1995.0,1995.0,6.0,3.0,,0.9955,0.0044999999999999
+W2029053187,Algebraic transformations of objective functions,10.1016/0893-6080(90)90055-p,1990-01-01,1990,TOAfirst,1990,1995.0,1995.0,5.0,3.0,,0.9925,0.0074999999999999
+W2026716993,Distributed cooperative multiagent model for intelligent telecommunication networks,10.1002/ecja.4410751203,1992-01-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,3.0,534.0,0.9897,0.0102999999999999
+W54659213,A Study of Maximum Matching on Boltzmann Machines,10.1016/b978-0-444-89488-5.50030-0,1992-01-01,1992,TOAfirst,1992,1995.0,1995.0,3.0,3.0,,0.9987,0.0012999999999999
+W1989869428,&lt;title&gt;ReverbaProp: simultaneous learning of credit and weight&lt;/title&gt;,10.1117/12.205159,1995-04-17,1995,Tfirst,1995,1995.0,1995.0,0.0,3.0,606.0,0.9373,0.0626999999999999

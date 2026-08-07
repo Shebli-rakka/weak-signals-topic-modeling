@@ -1,6 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W111588642,Hierarchical Temporal Memory Cortical Learning Algorithm for Pattern Recognition on Multi-core Architectures,10.15760/etd.202,2000-01-01,2000,TOAfirst,2000,2008.0,2008.0,8.0,1950.0,1950.0
-W1994026498,Why Can't a Computer be more Like a Brain?,10.1109/mspec.2007.339647,2007-04-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,1950.0,1950.0
-W2128731358,Anticipation-Based Temporal Sequences Learning in Hierarchical Structure,10.1109/tnn.2006.884681,2007-03-01,2007,TOAfirst,2007,2008.0,2008.0,1.0,1950.0,
-W2096425558,Accelerating cogent confabulation: An exploration in the architecture design space,10.1109/ijcnn.2008.4633965,2008-06-01,2008,Tfirst,2008,2008.0,2008.0,0.0,1950.0,
-W2168977895,Spoken digit recognition using a hierarchical temporal memory,10.21437/interspeech.2008-636,2008-09-22,2008,Tfirst,2008,2008.0,2008.0,0.0,1950.0,1950.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W111588642,Hierarchical Temporal Memory Cortical Learning Algorithm for Pattern Recognition on Multi-core Architectures,10.15760/etd.202,2000-01-01,2000,TOAfirst,2000,2010.0,2010.0,10.0,1757.0,1757.0,0.9984,0.0016
+W2160525801,Object Categorization Using VFA-generated Nodemaps and Hierarchical Temporal Memories,10.1109/icccyb.2007.4402045,2007-10-01,2007,TOAfirst,2007,2010.0,2010.0,3.0,1757.0,1757.0,0.9811,0.0189
+W1566962711,Character Recognition Using Hierarchical Vector Quantization and Temporal Pooling,10.1007/978-3-540-89378-3_57,2008-01-01,2008,TOAfirst,2008,2010.0,2010.0,2.0,1757.0,1757.0,0.9901,0.0099
+W1481933214,A Neural Network Model for a Hierarchical Spatio-temporal Memory,10.1007/978-3-642-02490-0_53,2009-01-01,2009,TOAfirst,2009,2010.0,2010.0,1.0,1757.0,1757.0,0.9951,0.0049
+W1688570147,Application of Numenta&lt;sup&gt;®&lt;/sup&gt; Hierarchical Temporal Memory for land-use classification,10.4102/sajs.v105i9/10.114,2010-01-19,2010,Tfirst,2010,2010.0,2010.0,0.0,1757.0,1757.0,0.9849,0.0151
+W60928887,Optimizing Hierarchical Temporal Memory for Multivariable Time Series,10.1007/978-3-642-15822-3_62,2010-01-01,2010,Tfirst,2010,2010.0,2010.0,0.0,1757.0,1757.0,0.9772,0.0228

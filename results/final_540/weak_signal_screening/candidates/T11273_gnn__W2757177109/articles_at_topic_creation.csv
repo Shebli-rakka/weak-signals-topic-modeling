@@ -1,7 +1,6 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2757177109,Reasoning with Heterogeneous Knowledge for Commonsense Machine Comprehension,10.18653/v1/d17-1216,2017-01-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,246.0,499.0
-W2770027931,Recognizing and Justifying Text Entailment Through Distributional Navigation on Definition Graphs,10.1609/aaai.v32i1.11914,2018-04-26,2018,Tfirst,2018,2018.0,2018.0,0.0,246.0,246.0
-W2799998549,Recognizing Textual Entailment with Attentive Reading and Writing Operations,10.1007/978-3-319-91452-7_54,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,246.0,
-W2805132522,GIST at SemEval-2018 Task 12: A network transferring inference knowledge to Argument Reasoning Comprehension task,10.18653/v1/s18-1122,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,246.0,
-W2805441624,MITRE at SemEval-2018 Task 11: Commonsense Reasoning without Commonsense Knowledge,10.18653/v1/s18-1181,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,246.0,
-W2886416400,Multi-turn Inference Matching Network for Natural Language Inference,10.1007/978-3-319-99501-4_11,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,246.0,246.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2757177109,Reasoning with Heterogeneous Knowledge for Commonsense Machine Comprehension,10.18653/v1/d17-1216,2017-01-01,2017,TOAfirst,2017,2018.0,2018.0,1.0,215.0,342.0,0.9986,0.0013999999999999
+W2770027931,Recognizing and Justifying Text Entailment Through Distributional Navigation on Definition Graphs,10.1609/aaai.v32i1.11914,2018-04-26,2018,Tfirst,2018,2018.0,2018.0,0.0,215.0,215.0,0.9907,0.0092999999999999
+W2790082009,GpSense: A GPU-Friendly Method for Commonsense Subgraph Matching in Massively Parallel Architectures,10.1007/978-3-319-75477-2_39,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,215.0,342.0,0.9996,0.0003999999999999
+W2805441624,MITRE at SemEval-2018 Task 11: Commonsense Reasoning without Commonsense Knowledge,10.18653/v1/s18-1181,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,215.0,,0.986,0.014
+W2886416400,Multi-turn Inference Matching Network for Natural Language Inference,10.1007/978-3-319-99501-4_11,2018-01-01,2018,Tfirst,2018,2018.0,2018.0,0.0,215.0,215.0,0.9903,0.0097

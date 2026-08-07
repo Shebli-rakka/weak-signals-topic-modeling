@@ -1,27 +1,42 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2146986739,Multi-step adaptive elastic-net: reducing false positives in high-dimensional variable selection,10.1080/00949655.2015.1016944,2015-02-27,2015,Tlate,2015,2014.0,2015.0,0.0,1183.0,1183.0
-W2184766966,High Dimensional Logistic Regression Model using Adjusted Elastic Net Penalty,10.18187/pjsor.v11i4.990,2015-12-03,2015,Tlate,2015,2014.0,2015.0,0.0,1183.0,1183.0
-W2284489323,Variable Selection in Logistic Regression Model,10.1049/cje.2015.10.025,2015-10-01,2015,Tlate,2015,2014.0,2015.0,0.0,1183.0,1183.0
-W2584612193,An Efficient Elastic Net with Regression Coefficients Method for Variable Selection of Spectrum Data,10.1371/journal.pone.0171122,2017-02-02,2017,Tlate,2017,2014.0,2017.0,0.0,1183.0,1183.0
-W2910575305,"High-Dimensional LASSO-Based Computational Regression Models: Regularization, Shrinkage, and Selection",10.3390/make1010021,2019-01-14,2019,Tlate,2019,2014.0,2019.0,0.0,1183.0,1183.0
-W2952965150,Rates of convergence of the adaptive elastic net and the post-selection procedure in ultra-high dimensional sparse models,10.1080/03610926.2019.1628991,2019-06-19,2019,Tlate,2019,2014.0,2019.0,0.0,1183.0,1183.0
-W2963614308,Nonnegative estimation and variable selection via adaptive elastic-net for high-dimensional data,10.1080/03610918.2019.1642484,2019-07-24,2019,Tlate,2019,2014.0,2019.0,0.0,1183.0,1183.0
-W2966753957,Choosing the optimal hybrid covariance estimators in adaptive elastic net regression models using information complexity,10.1080/00949655.2019.1647431,2019-07-28,2019,Tlate,2019,2014.0,2019.0,0.0,1183.0,1183.0
-W2960386711,Variable Selection via the Sparse Net,10.37727/jkdas.2019.21.3.1111,2019-06-30,2019,TODlate,2019,2014.0,2020.0,1.0,1183.0,1183.0
-W2955654906,Consistency of the Elastic Net under a finite second moment assumption on the noise,10.1016/j.jspi.2019.04.007,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,1183.0,1183.0
-W3049066030,Sparse minimum average variance estimation via the adaptive elastic net when the predictors correlated,10.1088/1742-6596/1591/1/012041,2020-07-01,2020,Tlate,2020,2014.0,2020.0,0.0,1183.0,1183.0
-W3083105374,Semi-analytic approximate stability selection for correlated data in generalized linear models,10.1088/1742-5468/ababff,2020-09-01,2020,Tlate,2020,2014.0,2020.0,0.0,1183.0,1183.0
-W4237511231,Ridge Regression and the Elastic Net: How do they do as Finders of True Regressors and their Coefficients?,10.2139/ssrn.3684000,2020-01-01,2020,Tlate,2020,2014.0,2020.0,0.0,1183.0,1183.0
-W2998426454,Nonparametric sparsity and regularization,10.5555/2567709.2567717,2013-01-01,2013,TOAlate,2013,2014.0,2021.0,8.0,1183.0,1183.0
-W3167965099,Sparse HJ Biplot: A New Methodology via Elastic Net,10.3390/math9111298,2021-06-05,2021,Tlate,2021,2014.0,2021.0,0.0,1183.0,1183.0
-W3196322361,Sparse STATIS-Dual via Elastic Net,10.3390/math9172094,2021-08-30,2021,Tlate,2021,2014.0,2021.0,0.0,1183.0,1183.0
-W2010441486,The Bayesian elastic net,10.1214/10-ba506,2010-03-01,2010,TOAlate,2010,2014.0,2022.0,12.0,1183.0,1183.0
-W3033173380,A Generalized Linear Joint Trained Framework for Semi-Supervised Learning of Sparse Features,10.3390/math10163001,2022-08-19,2022,Tlate,2022,2014.0,2022.0,0.0,1183.0,1183.0
-W4293065894,BOAREN: IMPROVING REGULARIZATION IN LINEAR REGRESSION WITH AN APPLICATION TO INDEX TRACKING,10.24135/afl.v11i1.525,2022-05-24,2022,Tlate,2022,2014.0,2022.0,0.0,1183.0,1183.0
-W392809914,Linear Regression via Elastic Net: Non-enumerative Leave-One-Out Verification of Feature Selection,10.1007/978-1-4939-0742-7_22,2014-01-01,2014,TODlate,2014,2014.0,2023.0,9.0,1183.0,1183.0
-W4312844529,Variable selection in high-dimensional extremile regression via the quasi elastic net,10.52396/justc-2022-0099,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,1183.0,1183.0
-W4378672857,The Square-root Elastic Net With a New Calculating Method,10.54097/hset.v49i.8597,2023-05-21,2023,Tlate,2023,2014.0,2023.0,0.0,1183.0,1183.0
-W4386324507,LASSO and Elastic Net Tend to Over-Select Features,10.3390/math11173738,2023-08-30,2023,Tlate,2023,2014.0,2023.0,0.0,1183.0,1183.0
-W4386382753,"Making Elastic Net, Lasso, and Ridge Regression Less Naive",10.2139/ssrn.4544545,2023-01-01,2023,Tlate,2023,2014.0,2023.0,0.0,1183.0,1183.0
-W4385061094,Variance estimation in high-dimensional linear regression via adaptive elastic-net,10.3934/jimo.2023094,2024-01-01,2024,Tlate,2024,2014.0,2024.0,0.0,1183.0,1183.0
-W4391031359,Variable selection through adaptive elastic net for proportional odds model,10.1007/s42081-023-00235-w,2024-01-19,2024,Tlate,2024,2014.0,2024.0,0.0,1183.0,1183.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1480096517,EDA-Based Logistic Regression Applied to Biomarkers Selection in Breast Cancer,10.1007/978-3-642-02481-8_149,2009-01-01,2009,TOAlate,2009,2012.0,2014.0,5.0,798.0,226.0,0.9792,0.0208
+W2098337454,Elastic SCAD as a novel penalization method for SVM classification tasks in high-dimensional data,10.1186/1471-2105-12-138,2011-05-09,2011,TOAlate,2011,2012.0,2014.0,3.0,798.0,226.0,0.997,0.003
+W1973952389,On grouping effect of elastic net,10.1016/j.spl.2013.05.014,2013-09-01,2013,TODlate,2013,2012.0,2014.0,1.0,798.0,226.0,0.9688,0.0312
+W2000260853,Nonnegative Elastic Net and application in index tracking,10.1016/j.amc.2013.11.049,2014-01-01,2014,Tlate,2014,2012.0,2014.0,0.0,798.0,226.0,0.988,0.012
+W2074123605,Group Variable Selection with Oracle Property by Weight-Fused Adaptive Elastic Net Model for Strongly Correlated Data,10.1080/03610918.2012.752841,2014-06-09,2014,Tlate,2014,2012.0,2014.0,0.0,798.0,226.0,0.9729,0.0271
+W3152008350,Data mining for longitudinal data under multicollinearity and time dependence using penalized generalized estimating equations,10.5555/2749482.2749946,2014-03-01,2014,Tlate,2014,2012.0,2014.0,0.0,798.0,226.0,0.9611,0.0389
+W4394135836,GLMMLasso: An Algorithm for High-Dimensional Generalized Linear Mixed Models Using ℓ1-Penalization,10.6084/m9.figshare.1008434,2014-01-01,2014,Tlate,2014,2012.0,2014.0,0.0,798.0,226.0,0.9063,0.0937
+W2146986739,Multi-step adaptive elastic-net: reducing false positives in high-dimensional variable selection,10.1080/00949655.2015.1016944,2015-02-27,2015,Tlate,2015,2012.0,2015.0,0.0,798.0,226.0,0.9967,0.0032999999999999
+W2184766966,High Dimensional Logistic Regression Model using Adjusted Elastic Net Penalty,10.18187/pjsor.v11i4.990,2015-12-03,2015,Tlate,2015,2012.0,2015.0,0.0,798.0,226.0,0.9854,0.0145999999999999
+W2284489323,Variable Selection in Logistic Regression Model,10.1049/cje.2015.10.025,2015-10-01,2015,Tlate,2015,2012.0,2015.0,0.0,798.0,226.0,0.9594,0.0405999999999999
+W2560999572,Fastfood Elastic Net: Combining Variable Selection with Kernel Expansion Approximations,10.1007/978-3-319-51469-7_37,2016-01-01,2016,Tlate,2016,2012.0,2016.0,0.0,798.0,226.0,0.9989,0.0010999999999999
+W2584612193,An Efficient Elastic Net with Regression Coefficients Method for Variable Selection of Spectrum Data,10.1371/journal.pone.0171122,2017-02-02,2017,Tlate,2017,2012.0,2017.0,0.0,798.0,226.0,0.991,0.009
+W2760824125,Microarray classification with noise via weighted adaptive elastic net,10.1109/ddcls.2017.8068109,2017-05-01,2017,Tlate,2017,2012.0,2017.0,0.0,798.0,226.0,0.9941,0.0059
+W4394420691,Sequential Lasso Cum EBIC for Feature Selection With Ultra-High Dimensional Feature Space,10.6084/m9.figshare.7429616,2018-01-01,2018,Tlate,2018,2012.0,2018.0,0.0,798.0,226.0,0.9522,0.0477999999999999
+W2952965150,Rates of convergence of the adaptive elastic net and the post-selection procedure in ultra-high dimensional sparse models,10.1080/03610926.2019.1628991,2019-06-19,2019,Tlate,2019,2012.0,2019.0,0.0,798.0,226.0,0.943,0.057
+W2960386711,Variable Selection via the Sparse Net,10.37727/jkdas.2019.21.3.1111,2019-06-30,2019,Tlate,2019,2012.0,2019.0,0.0,798.0,226.0,0.979,0.021
+W2963614308,Nonnegative estimation and variable selection via adaptive elastic-net for high-dimensional data,10.1080/03610918.2019.1642484,2019-07-24,2019,Tlate,2019,2012.0,2019.0,0.0,798.0,226.0,0.9775,0.0224999999999999
+W2963953338,Informative gene selection for microarray classification via adaptive elastic net with conditional mutual information,10.1016/j.apm.2019.01.044,2019-07-01,2019,Tlate,2019,2012.0,2019.0,0.0,798.0,226.0,0.9963,0.0037
+W2966753957,Choosing the optimal hybrid covariance estimators in adaptive elastic net regression models using information complexity,10.1080/00949655.2019.1647431,2019-07-28,2019,Tlate,2019,2012.0,2019.0,0.0,798.0,226.0,0.9798,0.0201999999999999
+W2996919215,Identification of Whole Elastic Property of an Elastic Rod along Its Body Trunk,10.1299/jsmermd.2019.1p2-f04,2019-01-01,2019,Tlate,2019,2012.0,2019.0,0.0,798.0,226.0,0.9749,0.0251
+W3034510297,Comprehensive relative importance analysis and its applications to high dimensional gene expression data analysis,10.1016/j.knosys.2020.106120,2020-09-01,2020,Tlate,2020,1998.0,2020.0,0.0,226.0,226.0,0.9625,0.0374999999999999
+W3049066030,Sparse minimum average variance estimation via the adaptive elastic net when the predictors correlated,10.1088/1742-6596/1591/1/012041,2020-07-01,2020,Tlate,2020,1998.0,2020.0,0.0,226.0,226.0,0.9962,0.0038
+W3107162496,Elastic Parameter Identificaton of an Elastic Rod,10.1299/jsmermd.2020.1p2-j01,2020-01-01,2020,Tlate,2020,1998.0,2020.0,0.0,226.0,226.0,0.9482,0.0517999999999999
+W3195773276,Maximal Covariance Complexity-Based Penalized Likelihood Method in High Dimensional Data,10.35940/ijmh.i0904.0641020,2020-06-15,2020,Tlate,2020,1998.0,2020.0,0.0,226.0,226.0,0.9106,0.0894
+W3160543286,Adaptive function-on-scalar regression with a smoothing elastic net,10.1016/j.jmva.2021.104765,2021-09-01,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.9883,0.0117
+W3167965099,Sparse HJ Biplot: A New Methodology via Elastic Net,10.3390/math9111298,2021-06-05,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.9386,0.0614
+W3169493182,Gene selection and classification of microarray gene expression data based on a new adaptive L1-norm elastic net penalty,10.1016/j.imu.2021.100622,2021-01-01,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.989,0.011
+W3172382836,Regression shrinkage and selection variables via an adaptive elastic net model,10.1088/1742-6596/1879/3/032014,2021-05-01,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.9709,0.0291
+W3196322361,Sparse STATIS-Dual via Elastic Net,10.3390/math9172094,2021-08-30,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.9885,0.0114999999999999
+W3206105606,Sure independent screening elastic net for ultra-high dimensional survival data,10.1063/5.0069137,2021-01-01,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.9774,0.0225999999999999
+W3208590461,Improving the Diagnosis of Breast Cancer Using Regularized Logistic Regression with Adaptive Elastic Net,10.13189/ujph.2021.090514,2021-10-01,2021,Tlate,2021,1998.0,2021.0,0.0,226.0,226.0,0.9597,0.0403
+W4221035487,A feature selection method for classification based on ensemble of penalized logistic models,10.1080/03610918.2022.2044054,2022-03-16,2022,Tlate,2022,1998.0,2022.0,0.0,226.0,226.0,0.996,0.004
+W4285814086,Applications of Elastic Net technology in survival analysis of high-dimensional data,10.1145/3538950.3538955,2022-05-26,2022,Tlate,2022,1998.0,2022.0,0.0,226.0,226.0,0.9905,0.0094999999999999
+W4293065894,BOAREN: IMPROVING REGULARIZATION IN LINEAR REGRESSION WITH AN APPLICATION TO INDEX TRACKING,10.24135/afl.v11i1.525,2022-05-24,2022,Tlate,2022,1998.0,2022.0,0.0,226.0,226.0,0.9844,0.0155999999999999
+W4394420320,Fast Marginal Likelihood Estimation of Penalties for Group-Adaptive Elastic Net,10.6084/m9.figshare.21277187,2022-01-01,2022,Tlate,2022,1998.0,2022.0,0.0,226.0,226.0,0.9888,0.0111999999999999
+W4312844529,Variable selection in high-dimensional extremile regression via the quasi elastic net,10.52396/justc-2022-0099,2023-01-01,2023,Tlate,2023,1998.0,2023.0,0.0,226.0,226.0,0.946,0.054
+W4378672857,The Square-root Elastic Net With a New Calculating Method,10.54097/hset.v49i.8597,2023-05-21,2023,Tlate,2023,1998.0,2023.0,0.0,226.0,226.0,0.9955,0.0044999999999999
+W4386324507,LASSO and Elastic Net Tend to Over-Select Features,10.3390/math11173738,2023-08-30,2023,Tlate,2023,1998.0,2023.0,0.0,226.0,226.0,0.9807,0.0192999999999999
+W4388594321,The reciprocal elastic net,10.1080/23737484.2023.2278106,2023-10-02,2023,Tlate,2023,1998.0,2023.0,0.0,226.0,226.0,0.9697,0.0302999999999999
+W4385061094,Variance estimation in high-dimensional linear regression via adaptive elastic-net,10.3934/jimo.2023094,2024-01-01,2024,Tlate,2024,1998.0,2024.0,0.0,226.0,226.0,0.9963,0.0037
+W4391031359,Variable selection through adaptive elastic net for proportional odds model,10.1007/s42081-023-00235-w,2024-01-19,2024,Tlate,2024,1998.0,2024.0,0.0,226.0,226.0,0.9786,0.0213999999999999

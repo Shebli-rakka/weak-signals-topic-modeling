@@ -1,12 +1,7 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2411418084,Identification of the urinary metabolites of tacrine in the rat.,10.1016/s0090-9556(25)08651-9,1990-09-01,1990,TOAfirst,1990,1996.0,1996.0,6.0,160.0,418.0
-W2278871940,Pharmacodynamics of Oral E2020 and Tacrine in Humans: Novel Approaches,10.1007/978-1-4899-6738-1_34,1991-01-01,1991,TOAfirst,1991,1996.0,1996.0,5.0,160.0,418.0
-W4254179966,Introduction,10.1016/0924-977x(91)90518-y,1991-09-01,1991,TOAfirst,1991,1996.0,1996.0,5.0,160.0,418.0
-W2005598755,A novel anticholinesterase THB013: A possible drug for the treatment of Alzheimer's disease?,10.1016/0197-4580(92)90642-b,1992-01-01,1992,TOAfirst,1992,1996.0,1996.0,4.0,160.0,418.0
-W2147879518,Tacrine: First Drug Approved for Alzheimer's Disease,10.1177/106002809402800612,1994-06-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,160.0,418.0
-W2611027218,High-dose tacrine improved symptoms in patients with Alzheimer disease,10.7326/acpjc-1994-121-2-037,1994-09-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,160.0,418.0
-W2953341487,Synthesis and evaluation of tacrine-related compounds for the treatment of Alzheimer's disease,10.1016/0223-5234(94)90039-6,1994-01-01,1994,TOAfirst,1994,1996.0,1996.0,2.0,160.0,418.0
-W2014997033,"281 Characteristics of neuropharmacological effects of TAK-147, a novel acetylcholinesterase inhibitor, in rats",10.1016/s0197-4580(96)80283-1,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,160.0,418.0
-W2027379901,Steady-State Pharmacokinetics of Tacrine in Long-Term Treatment of Alzheimer Patients,10.1159/000106863,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,160.0,418.0
-W2093216480,"An Enriched-Population, Double-Blind, Placebo-Controlled, Crossover Study of Tacrine and Lecithin in Alzheimer's Disease",10.1159/000106890,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,160.0,
-W2461388775,Distribution of tacrine and metabolites in rat brain and plasma after single- and multiple-dose regimens. Evidence for accumulation of tacrine in brain tissue.,10.1016/s0090-9556(25)07381-7,1996-06-01,1996,Tfirst,1996,1996.0,1996.0,0.0,160.0,418.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2007580188,GABA uptake inhibitors: relevance to antiepileptic drug research,10.1016/0920-1211(87)90012-x,1987-03-01,1987,TOAfirst,1987,2000.0,2000.0,13.0,509.0,,0.9993,0.0007
+W4254179966,Introduction,10.1016/0924-977x(91)90518-y,1991-09-01,1991,TOAfirst,1991,2000.0,2000.0,9.0,509.0,3146.0,0.9951,0.0049
+W2953341487,Synthesis and evaluation of tacrine-related compounds for the treatment of Alzheimer's disease,10.1016/0223-5234(94)90039-6,1994-01-01,1994,TOAfirst,1994,2000.0,2000.0,6.0,509.0,3146.0,0.9964,0.0036
+W2044695391,Novel Tacrine Analogues for Potential Use against Alzheimer's Disease: Potent and Selective Acetylcholinesterase Inhibitors and 5-HT Uptake Inhibitors,10.1021/jm970150t,1997-10-01,1997,TOAfirst,1997,2000.0,2000.0,3.0,509.0,3146.0,0.9892,0.0108
+W2095064953,"Synthesis, in Vitro Pharmacology, and Molecular Modeling of Very Potent Tacrine−Huperzine A Hybrids as Acetylcholinesterase Inhibitors of Potential Interest for the Treatment of Alzheimer's Disease",10.1021/jm980620z,1999-07-30,1999,TOAfirst,1999,2000.0,2000.0,1.0,509.0,,0.9872,0.0128
+W2029954340,New Tacrine−Huperzine A Hybrids (Huprines): Highly Potent Tight-Binding Acetylcholinesterase Inhibitors of Interest for the Treatment of Alzheimer's Disease,10.1021/jm000980y,2000-11-01,2000,Tfirst,2000,2000.0,2000.0,0.0,509.0,,0.9918,0.0081999999999999

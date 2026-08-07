@@ -1,0 +1,47 @@
+{
+  "TA": "1983",
+  "candidate_id": "T10320_neural_networks__W1979889176",
+  "context_counts": {
+    "after_creation_taxonomy_counts": {},
+    "articles_at_topic_creation": 12,
+    "articles_in_same_final_topic": 0,
+    "articles_integrated_after_creation": 0,
+    "creation_taxonomy_counts": {
+      "TOAfirst": 3,
+      "Tfirst": 9
+    }
+  },
+  "date": "1983-01-01",
+  "doi": "10.1016/0303-2647(83)90030-8",
+  "max_agreement_ratio": 0.8888888888888888,
+  "max_toa_votes": 8,
+  "max_toafirst_votes": 5,
+  "max_toalate_votes": 3,
+  "n_supporting_settings": 2,
+  "reference_configuration": {
+    "alignment_threshold": 0.5,
+    "config_id": 176,
+    "hdbscan_min_cluster_size": 5,
+    "hdbscan_min_samples": 5,
+    "model_slug": "all_mpnet_base_v2",
+    "selection": "Highest TOA vote count, then highest TOAfirst count, then deterministic parameter/model order. This selects context only; it does not order candidates.",
+    "setting_id": "d30_align0p5_mcs5",
+    "taxonomy_case": "TOAfirst",
+    "trajectory_path": "outputs/runs/T10320_neural_networks/all_mpnet_base_v2/d30_align0p5_mcs5/document_trajectories.parquet",
+    "umap_dim": 30
+  },
+  "reference_temporal_information": {
+    "TA": 1983,
+    "TI": 1990.0,
+    "TT": 1990.0,
+    "final_global_topic_id": null,
+    "global_topic_id_at_TI": 203.0,
+    "integration_delay_years": 7.0,
+    "taxonomy_case": "TOAfirst"
+  },
+  "title": "Non-linear ESS-models and frequency dependent selection",
+  "topic_label": "Neural Networks",
+  "topic_slug": "T10320_neural_networks",
+  "work_id": "W1979889176",
+  "year": 1983
+}

@@ -1,10 +1,10 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W1989874318,A self-adjusting dynamic logic module,10.1016/0743-7315(91)90037-a,1991-04-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,1114.0,1114.0
-W2007485625,A self-organizing binary decision tree for incrementally defined rule-based systems,10.1109/21.120075,1991-01-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,1114.0,1114.0
-W2113889068,Proof of correctness for ASOCS AA3 networks,10.1109/21.278998,1994-03-01,1994,TOAfirst,1994,2002.0,2002.0,8.0,1114.0,1114.0
-W1969232179,Analysis of the Convergence and Generalization of AA1,10.1006/jpdc.1995.1053,1995-04-01,1995,TOAfirst,1995,2002.0,2002.0,7.0,1114.0,1114.0
-W2143153318,LIA: A LOCATION-INDEPENDENT TRANSFORMATION FOR ASOCS ADAPTIVE ALGORITHM 2,10.1142/s0129065796000622,1996-11-01,1996,TOAfirst,1996,2002.0,2002.0,6.0,1114.0,1114.0
-W2098931751,Towards extending adaptive self-organizing concurrent system architecture,10.1109/sipnn.1994.344958,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,1114.0,1114.0
-W2107038583,"A VLSI implementation of a parallel, self-organizing learning model",10.1109/icpr.1994.577207,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,1114.0,1114.0
-W2117363932,CAM-based ASOCS implementation,10.1109/icnn.1994.374539,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,1114.0,1114.0
-W2153365240,Towards a general distributed platform for learning and generalization,10.1109/annes.1993.323040,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,1114.0,1114.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W1989874318,A self-adjusting dynamic logic module,10.1016/0743-7315(91)90037-a,1991-04-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,992.0,2552.0,0.9964,0.0036
+W2007485625,A self-organizing binary decision tree for incrementally defined rule-based systems,10.1109/21.120075,1991-01-01,1991,TOAfirst,1991,2002.0,2002.0,11.0,992.0,2552.0,0.9956,0.0043999999999999
+W2113889068,Proof of correctness for ASOCS AA3 networks,10.1109/21.278998,1994-03-01,1994,TOAfirst,1994,2002.0,2002.0,8.0,992.0,2552.0,0.9974,0.0026
+W1969232179,Analysis of the Convergence and Generalization of AA1,10.1006/jpdc.1995.1053,1995-04-01,1995,TOAfirst,1995,2002.0,2002.0,7.0,992.0,2552.0,0.9977,0.0022999999999999
+W2143153318,LIA: A LOCATION-INDEPENDENT TRANSFORMATION FOR ASOCS ADAPTIVE ALGORITHM 2,10.1142/s0129065796000622,1996-11-01,1996,TOAfirst,1996,2002.0,2002.0,6.0,992.0,2552.0,0.9988,0.0011999999999999
+W2098931751,Towards extending adaptive self-organizing concurrent system architecture,10.1109/sipnn.1994.344958,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,992.0,2552.0,0.9921,0.0079
+W2107038583,"A VLSI implementation of a parallel, self-organizing learning model",10.1109/icpr.1994.577207,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,992.0,2552.0,0.9998,0.0001999999999999
+W2117363932,CAM-based ASOCS implementation,10.1109/icnn.1994.374539,2002-12-17,2002,Tfirst,2002,2002.0,2002.0,0.0,992.0,2552.0,0.9972,0.0028
+W2153365240,Towards a general distributed platform for learning and generalization,10.1109/annes.1993.323040,2002-12-30,2002,Tfirst,2002,2002.0,2002.0,0.0,992.0,2552.0,0.9995,0.0004999999999999

@@ -1,11 +1,10 @@
-work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id
-W2612500909,Library automation at the polytechnic of the South Bank,10.1016/0143-6236(84)90009-7,1984-10-01,1984,TOAfirst,1984,1996.0,1996.0,12.0,418.0,
-W115476201,Looking for buried treasures: The search for new drug leads in large chemical databases,10.1016/0895-7177(88)90568-7,1988-01-01,1988,TOAfirst,1988,1996.0,1996.0,8.0,418.0,563.0
-W4254022846,"The Challenge of Preparing and Testing Combinatorial Compound Libraries in the Fast Lane, at the Front End of Drug Development",10.2533/chimia.1994.531,1994-12-21,1994,TOAfirst,1994,1996.0,1996.0,2.0,418.0,
-W1984906225,Sample size determination in combinatorial chemistry.,10.1073/pnas.92.22.10212,1995-10-24,1995,TOAfirst,1995,1996.0,1996.0,1.0,418.0,1989.0
-W2038531883,Identifying small-molecule lead compounds: The screening approach to drug discovery,10.1016/s0167-7799(00)88916-7,1995-03-01,1995,TOAfirst,1995,1996.0,1996.0,1.0,418.0,
-W2058722058,Solution Phase Synthesis of Chemical Libraries for Lead Discovery,10.1177/108705719600100404,1996-06-01,1996,Tfirst,1996,1996.0,1996.0,0.0,418.0,
-W2060531713,The Properties of Known Drugs. 1. Molecular Frameworks,10.1021/jm9602928,1996-01-01,1996,Tfirst,1996,1996.0,1996.0,0.0,418.0,
-W2070505475,Parallel-compound synthesis: Methodology for accelerating drug discovery,10.1016/0968-0896(96)00058-2,1996-05-01,1996,Tfirst,1996,1996.0,1996.0,0.0,418.0,866.0
-W2095436877,Designing Chemical Libraries for Lead Discovery,10.1177/108705719600100204,1996-03-01,1996,Tfirst,1996,1996.0,1996.0,0.0,418.0,
-W2465515669,Recent Advances at the Interface of Medicinal and Combinatorial Chemistry. Views on Methodologies for the Generation and Evaluation of Diversity and Application to Molecular Recognition and Catalysis,10.2174/092986730305220302123912,1996-10-01,1996,Tfirst,1996,1996.0,1996.0,0.0,418.0,866.0
+work_id,title,doi,date,year,taxonomy_case,TA,TT,TI,integration_delay_years,global_topic_id_at_TI,final_global_topic_id,topic_score,topic_distance
+W2612500909,Library automation at the polytechnic of the South Bank,10.1016/0143-6236(84)90009-7,1984-10-01,1984,TOAfirst,1984,1996.0,1996.0,12.0,380.0,,0.9492,0.0507999999999999
+W4254022846,"The Challenge of Preparing and Testing Combinatorial Compound Libraries in the Fast Lane, at the Front End of Drug Development",10.2533/chimia.1994.531,1994-12-21,1994,TOAfirst,1994,1996.0,1996.0,2.0,380.0,639.0,0.9817,0.0182999999999999
+W1984906225,Sample size determination in combinatorial chemistry.,10.1073/pnas.92.22.10212,1995-10-24,1995,TOAfirst,1995,1996.0,1996.0,1.0,380.0,639.0,0.9946,0.0053999999999999
+W2038531883,Identifying small-molecule lead compounds: The screening approach to drug discovery,10.1016/s0167-7799(00)88916-7,1995-03-01,1995,TOAfirst,1995,1996.0,1996.0,1.0,380.0,,0.9984,0.0016
+W2058722058,Solution Phase Synthesis of Chemical Libraries for Lead Discovery,10.1177/108705719600100404,1996-06-01,1996,Tfirst,1996,1996.0,1996.0,0.0,380.0,639.0,0.9995,0.0004999999999999
+W2070505475,Parallel-compound synthesis: Methodology for accelerating drug discovery,10.1016/0968-0896(96)00058-2,1996-05-01,1996,Tfirst,1996,1996.0,1996.0,0.0,380.0,639.0,0.9962,0.0038
+W2091561745,Challenges for medicinal chemistry,10.1016/s1359-6446(96)10047-7,1996-12-01,1996,Tfirst,1996,1996.0,1996.0,0.0,380.0,,0.9926,0.0073999999999999
+W2095436877,Designing Chemical Libraries for Lead Discovery,10.1177/108705719600100204,1996-03-01,1996,Tfirst,1996,1996.0,1996.0,0.0,380.0,,0.9957,0.0042999999999999
+W2465515669,Recent Advances at the Interface of Medicinal and Combinatorial Chemistry. Views on Methodologies for the Generation and Evaluation of Diversity and Application to Molecular Recognition and Catalysis,10.2174/092986730305220302123912,1996-10-01,1996,Tfirst,1996,1996.0,1996.0,0.0,380.0,639.0,0.9912,0.0088

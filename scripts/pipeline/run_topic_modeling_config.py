@@ -372,6 +372,35 @@ def main() -> None:
     cfg = load_config(config_id)
     out_dir = ensure_dir(Path(cfg["run_output_dir"]))
     summary_path = out_dir / "topic_modeling_summary.json"
+    if summary_path.exists() and not args.overwrite:
+        existing = json.loads(summary_path.read_text(encoding="utf-8"))
+        requested_revision = str(cfg.get("model_revision", ""))
+        if (
+            str(existing.get("model_revision", ""))
+            != requested_revision
+            or str(
+                existing.get(
+                    "embedding_model_revision_resolved",
+                    "",
+                )
+            )
+            != requested_revision
+        ):
+            raise ValueError(
+                "Existing run lacks matching immutable model revision "
+                f"provenance: {summary_path}. Use --overwrite to recompute "
+                "this configuration."
+            )
+        print(
+            "Run already exists with the pinned model revision, skipping: "
+            f"{summary_path}"
+        )
+        return
+
+    ensure_dir(out_dir / "figures/png")
+    ensure_dir(out_dir / "figures/pdf")
+    ensure_dir(out_dir / "logs")
+    started = time.time()
 
     emb_dir = Path(cfg["embedding_output_dir"])
     embedding_metadata_path = emb_dir / "embedding_metadata.json"
@@ -389,61 +418,17 @@ def main() -> None:
     metadata_requested_revision = str(
         embedding_metadata.get("model_revision_requested", "")
     )
-    input_dataset_sha256 = str(
-        embedding_metadata.get("input_dataset_sha256", "")
-    )
-    input_dataset_size_bytes = int(
-        embedding_metadata.get("input_dataset_size_bytes", -1)
-    )
-    current_input_size = Path(cfg["input_dataset_path"]).stat().st_size
     if (
         not requested_revision
         or metadata_requested_revision != requested_revision
         or resolved_revision != requested_revision
-        or len(input_dataset_sha256) != 64
-        or input_dataset_size_bytes != current_input_size
     ):
         raise ValueError(
-            "Embedding provenance mismatch for "
-            f"config_id={config_id}: grid_revision={requested_revision!r}, "
+            "Embedding revision mismatch for "
+            f"config_id={config_id}: grid={requested_revision!r}, "
             f"metadata_requested={metadata_requested_revision!r}, "
-            f"metadata_resolved={resolved_revision!r}, "
-            f"input_dataset_sha256={input_dataset_sha256!r}, "
-            f"metadata_size={input_dataset_size_bytes}, "
-            f"current_size={current_input_size}"
+            f"metadata_resolved={resolved_revision!r}"
         )
-
-    if summary_path.exists() and not args.overwrite:
-        existing = json.loads(summary_path.read_text(encoding="utf-8"))
-        if (
-            str(existing.get("model_revision", ""))
-            != requested_revision
-            or str(
-                existing.get(
-                    "embedding_model_revision_resolved",
-                    "",
-                )
-            )
-            != requested_revision
-            or str(existing.get("input_dataset_sha256", ""))
-            != input_dataset_sha256
-        ):
-            raise ValueError(
-                "Existing run lacks matching immutable model and dataset "
-                f"provenance: {summary_path}. Use --overwrite to recompute "
-                "this configuration."
-            )
-        print(
-            "Run already exists with the pinned model revision, skipping: "
-            f"{summary_path}"
-        )
-        return
-
-    ensure_dir(out_dir / "figures/png")
-    ensure_dir(out_dir / "figures/pdf")
-    ensure_dir(out_dir / "logs")
-    started = time.time()
-
     embeddings = np.load(emb_dir / "embeddings.npy")
     ids = pd.read_parquet(emb_dir / "article_ids.parquet")
     meta = pd.read_parquet(cfg["input_dataset_path"])
@@ -516,8 +501,6 @@ def main() -> None:
     summary = {
         **cfg,
         "embedding_model_revision_resolved": resolved_revision,
-        "input_dataset_sha256": input_dataset_sha256,
-        "input_dataset_size_bytes": input_dataset_size_bytes,
         "run_type": "cumulative_temporal_topic_modeling",
         "time_granularity": args.time_granularity,
         "n_articles": int(len(clusters)),

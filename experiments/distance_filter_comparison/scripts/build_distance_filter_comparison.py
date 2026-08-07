@@ -79,6 +79,65 @@ TAXONOMY = [
 ]
 
 
+
+def add_bar_value_labels(ax, fontsize=8, padding=3):
+    """Display numeric values on top of vertical bars."""
+    ymax = 0.0
+
+    for container in ax.containers:
+        # Only process matplotlib bar containers.
+        if not hasattr(container, "patches"):
+            continue
+
+        labels = []
+        has_bars = False
+
+        for bar in container:
+            if not hasattr(bar, "get_height"):
+                labels.append("")
+                continue
+
+            h = bar.get_height()
+
+            try:
+                h = float(h)
+            except (TypeError, ValueError):
+                labels.append("")
+                continue
+
+            if not np.isfinite(h):
+                labels.append("")
+                continue
+
+            has_bars = True
+            ymax = max(ymax, h)
+
+            # Adaptive precision.
+            if abs(h) >= 100:
+                labels.append(f"{h:,.0f}")
+            elif abs(h) >= 10:
+                labels.append(f"{h:.1f}")
+            elif abs(h) >= 1:
+                labels.append(f"{h:.2f}".rstrip("0").rstrip("."))
+            else:
+                labels.append(f"{h:.3f}".rstrip("0").rstrip("."))
+
+        if has_bars:
+            ax.bar_label(
+                container,
+                labels=labels,
+                padding=padding,
+                fontsize=fontsize,
+            )
+
+    # Leave enough room above labels.
+    if ymax > 0:
+        current_bottom, current_top = ax.get_ylim()
+        required_top = ymax * 1.13
+        if required_top > current_top:
+            ax.set_ylim(current_bottom, required_top)
+
+
 def sha256(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -130,6 +189,7 @@ def paired_topic_bars(df: pd.DataFrame, filtered_col: str, nofilter_col: str, yl
     ax.set_ylabel(ylabel)
     ax.legend(handles=condition_legend(), frameon=False)
     ax.grid(axis="y", alpha=0.2)
+    add_bar_value_labels(ax)
     savefig(fig, stem)
 
 
@@ -467,6 +527,7 @@ def main() -> None:
         ax.set_title(TOPIC_LABELS[topic])
         ax.legend(frameon=False)
         ax.grid(axis="y", alpha=0.2)
+        add_bar_value_labels(ax)
         savefig(fig, f"{idx:02d}_taxonomy_shares_{topic}")
 
     # Screening candidate counts.
@@ -487,6 +548,7 @@ def main() -> None:
     ax.set_ylabel("Candidates")
     ax.legend(handles=[Patch(facecolor="white", edgecolor="black", hatch=h, label=l) for h, l in zip(hatches, labels)], frameon=False)
     ax.grid(axis="y", alpha=0.2)
+    add_bar_value_labels(ax)
     savefig(fig, "12_screening_candidate_overlap_by_topic")
 
     # Candidate set rates.
@@ -502,6 +564,7 @@ def main() -> None:
     ax.set_ylabel("Candidate-set rate (%)")
     ax.legend(handles=[Patch(facecolor="white", edgecolor="black", hatch=h, label=l) for h, l in zip(hatches, rate_labels)], frameon=False)
     ax.grid(axis="y", alpha=0.2)
+    add_bar_value_labels(ax)
     savefig(fig, "13_screening_candidate_set_rates_by_topic")
 
     # Retained candidate agreement ratio, paired medians by topic.
@@ -525,6 +588,7 @@ def main() -> None:
         ax.set_ylabel("Median supporting-setting Jaccard (%)")
         ax.tick_params(axis="x", rotation=12)
         ax.grid(axis="y", alpha=0.2)
+        add_bar_value_labels(ax)
         savefig(fig, "15_screening_support_setting_stability")
 
     # ---------- Manifest and README ----------

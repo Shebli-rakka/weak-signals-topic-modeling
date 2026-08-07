@@ -42,6 +42,65 @@ TOPIC_COLORS = {
 }
 
 
+
+def add_bar_value_labels(ax, fontsize=8, padding=3):
+    """Display numeric values on top of vertical bars."""
+    ymax = 0.0
+
+    for container in ax.containers:
+        # Only process matplotlib bar containers.
+        if not hasattr(container, "patches"):
+            continue
+
+        labels = []
+        has_bars = False
+
+        for bar in container:
+            if not hasattr(bar, "get_height"):
+                labels.append("")
+                continue
+
+            h = bar.get_height()
+
+            try:
+                h = float(h)
+            except (TypeError, ValueError):
+                labels.append("")
+                continue
+
+            if not np.isfinite(h):
+                labels.append("")
+                continue
+
+            has_bars = True
+            ymax = max(ymax, h)
+
+            # Adaptive precision.
+            if abs(h) >= 100:
+                labels.append(f"{h:,.0f}")
+            elif abs(h) >= 10:
+                labels.append(f"{h:.1f}")
+            elif abs(h) >= 1:
+                labels.append(f"{h:.2f}".rstrip("0").rstrip("."))
+            else:
+                labels.append(f"{h:.3f}".rstrip("0").rstrip("."))
+
+        if has_bars:
+            ax.bar_label(
+                container,
+                labels=labels,
+                padding=padding,
+                fontsize=fontsize,
+            )
+
+    # Leave enough room above labels.
+    if ymax > 0:
+        current_bottom, current_top = ax.get_ylim()
+        required_top = ymax * 1.13
+        if required_top > current_top:
+            ax.set_ylim(current_bottom, required_top)
+
+
 def read(path: Path) -> pd.DataFrame:
     if not path.is_file():
         raise FileNotFoundError(path)
@@ -401,6 +460,7 @@ def main() -> None:
         frameon=False,
     )
     ax.grid(axis="y", alpha=0.2)
+    add_bar_value_labels(ax)
     savefig(fig, "16_screening_candidate_unanimity_by_status")
 
     # Figure 17: overlap coverage contextualizes conditional vote stability.
@@ -422,6 +482,7 @@ def main() -> None:
         Patch(facecolor="white", edgecolor="black", hatch="///", label="Candidate-setting-model vote keys"),
     ], frameon=False)
     ax.grid(axis="y", alpha=0.2)
+    add_bar_value_labels(ax)
     savefig(fig, "17_screening_overlap_coverage_by_topic")
 
     # Figure 18: direction of agreement-ratio changes for retained candidates.
@@ -448,6 +509,7 @@ def main() -> None:
         for _, l, h in direction_cols
     ], frameon=False)
     ax.grid(axis="y", alpha=0.2)
+    add_bar_value_labels(ax)
     savefig(fig, "18_screening_retained_agreement_change_direction")
 
     # ------------------------------------------------------------------

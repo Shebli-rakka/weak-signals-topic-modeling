@@ -1,6 +1,6 @@
 # Weak Signals in Scientific Corpora
 
-This repository contains the code and lightweight result summaries for a research internship project on detecting weak signals in scientific corpora using cumulative topic modeling.
+This repository contains the code and lightweight result summaries for a research project on detecting weak signals in scientific corpora using cumulative topic modeling.
 
 ## Objective
 

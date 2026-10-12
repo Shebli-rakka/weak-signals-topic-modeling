@@ -37,7 +37,7 @@ immutable Hugging Face commit revisions. Embeddings are computed once for each
 corpus/model pair and reused by all corresponding UMAP/HDBSCAN configurations.
 The requested and resolved revisions are recorded in the embedding and run
 metadata. Existing embeddings or runs without matching revision provenance are
-not silently reused. See `docs/MODEL_REVISION_BASELINE.md`.
+not silently reused.
 
 ## Experiment grid
 
@@ -200,7 +200,7 @@ These flags never make historical artifacts revision-verified.
 Monitor jobs and inspect logs:
 
 ```bash
-squeue -u shebli
+squeue -u "$USER"
 find logs -maxdepth 1 -type f -name '*.err' -size +0 -print
 tail -n 100 logs/*.out
 ```

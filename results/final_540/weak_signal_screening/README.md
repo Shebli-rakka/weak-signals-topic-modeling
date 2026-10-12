@@ -136,35 +136,6 @@ candidates.
 
 See `../case_studies/README.md` for the detailed case-study selection logic.
 
-## Relationship to the no-distance-filter experiment
-
-The complementary experiment without the topic-distance filter is isolated under:
-
-```text
-experiments/no_distance_filter/
-```
-
-Its weak-signal screening contains 1,048 candidates. The controlled comparison
-between the two experiments is documented under:
-
-```text
-experiments/distance_filter_comparison/
-```
-
-The comparison shows:
-
-```text
-with filter        1,123 candidates
-without filter     1,048 candidates
-retained             652
-added without filter 396
-removed without filter 471
-Jaccard             0.429
-```
-
-These figures should be used for comparisons; this directory itself contains
-only the canonical screening output for the **with-distance-filter** experiment.
-
 ## Regeneration
 
 The final 540-artifact pipeline regenerates and validates the screening from

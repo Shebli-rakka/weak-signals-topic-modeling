@@ -61,7 +61,7 @@ unique configuration summaries (`config_id` 0 through 539). See
   - maintenance/: output-cleaning and storage utilities
   - preprocessing/: dataset preparation and validation
   - lib/: shared Python helpers
-- slurm/: Slurm job scripts for the LIP6 cluster
+- slurm/: Slurm job scripts for batch execution
 - docs/: documentation and result inventory
 - results/: lightweight final results, figures, tables, and selected case-study outputs
 
@@ -86,8 +86,4 @@ Large experimental artifacts are not included in this repository:
 - cache folders
 - cluster logs
 
-These files are stored separately on the LIP6 cluster.
-
-## Cluster data layout
-
-See [`docs/CLUSTER_LAYOUT.md`](docs/CLUSTER_LAYOUT.md) for the portable GitLab/cluster organization and path conventions.
+These large artifacts are stored separately and are not included in this repository.

@@ -1,7 +1,0 @@
-# Append these rules to the repository .gitignore.
-configs/preprocessing.env
-logs/
-results/preprocessing/by_topic/*/intermediate/
-results/preprocessing/by_topic/*/final/
-*.pyc
-__pycache__/

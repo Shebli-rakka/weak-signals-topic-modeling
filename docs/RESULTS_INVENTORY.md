@@ -122,8 +122,8 @@ metadata file. The obsolete ambiguous `git_commit` field is not valid final
 provenance.
 
 The one-time
-`scripts/screening/resynchronize_checked_in_screening.py` migration repairs the
-audited PR4 snapshot's legacy IDs, paths, empty-table headers, and provenance.
+`scripts/screening/resynchronize_checked_in_screening.py` migration repairs a
+legacy screening snapshot's IDs, paths, empty-table headers, and provenance.
 It is not part of normal pipeline execution. Fresh runs always invoke
 `generate_weak_signal_candidate_listing.py` from the central final-artifact
 builder and recompute screening from the 540 trajectory files.
@@ -132,28 +132,3 @@ The deleted legacy files
 `weak_signal_candidates_ranked.csv`,
 `weak_signal_screening_report.md`, and `candidate_details/` are not canonical
 outputs and must not be referenced.
-
-## Sensitivity analysis
-
-The quick `align=0.3` sensitivity test is not part of the canonical
-540-configuration grid. It is stored separately in:
-
-```text
-results/sensitivity/align03/
-```
-
-Use:
-
-- `align03_quick_comparison_v2.csv`
-- `align03_quick_conclusion_v2.md`
-
-Older `align=0.3` files without the `_v2` suffix are obsolete.
-
-## Legacy 324-configuration experiment
-
-The older 324-configuration experiment used only UMAP dimensions `2`, `5`, and
-`10`. Its assets are intentionally absent from the active result tree because
-the final analysis uses dimensions `2`, `5`, `10`, `20`, and `30`.
-
-Historical versions remain recoverable from Git history and from the original
-working environments if needed.

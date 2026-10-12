@@ -106,9 +106,7 @@ outputs/runs/ (exact 540 grid-selected runs)
 
 The final stage builds into a temporary staging tree, validates the canonical
 source, all derived CSV/JSON files, and the complete 44-PNG/44-PDF inventory,
-then promotes the result with rollback protection. It never scans unrelated
-historical or align-0.3 sensitivity runs and never falls back to archived
-figure data.
+then promotes the result with rollback protection. It never scans unrelated historical runs and never falls back to archived figure data.
 
 To rebuild only the final artifact stage after all 540 canonical runs are
 complete:
